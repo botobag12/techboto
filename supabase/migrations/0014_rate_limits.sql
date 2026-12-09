@@ -1,5 +1,6 @@
 -- ============================================================================
--- TechBoto migration 0014 — rate-limit store (DRAFT — NOT APPLIED)
+-- TechBoto migration 0014 — rate-limit store (APPLIED 2026-12-10 ~02:12 PKT,
+-- verified live: rate_limits table + check_rate_limit + prune_rate_limits)
 -- ============================================================================
 -- Purpose:
 --   Back the public-endpoint rate limiter (SECURITY.md §6, Phase 2
@@ -30,6 +31,7 @@
 --     window if it ever matters.
 --   * DRAFT: this file is not applied to any database. Applying it
 --     needs the owner's approval, like migrations 0001–0013.
+--     (Applied 2026-12-10 ~02:12 PKT with owner approval.)
 -- Source:
 --   SECURITY.md §6; DATABASE_SCHEMA.md §4 (RLS approach).
 -- ============================================================================
