@@ -156,7 +156,7 @@ Exit criteria: all major workflows tested end-to-end; security checklist (SECURI
 | Vercel project connection | **Not set up** | Preview deployments (Phase 1+), production (Phase 9, with approval) |
 | Domain (Spaceship) | Purchased; **no DNS changes** | Production domain connection (Phase 9, owner approval required) |
 | Repository visibility | Private (current) | Owner decision: private or public |
-| Product data source | **No data yet** | Phase 2+ population; biggest open decision (manual curation vs licensed provider vs manufacturer feeds) |
+| Product data source | **Decided 2026-12-10: official manufacturer websites — publicly available, allowable data only; real products/specs/prices in backend, relative price tags on frontend** | Phase 3+ population; target ~100 real products to start (user: "100 not 800"); no products populated yet (0 in DB) |
 | Affiliate programmes | None approved | Phase 8 infrastructure only; no live links until approved |
 
 Credentials must be provided through the secure credential flow or set directly in Vercel/Supabase dashboards — never pasted into chat, never committed to the repository.
