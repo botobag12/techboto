@@ -1,0 +1,30 @@
+{
+  "name": "techboto",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "sanity": "sanity dev"
+  },
+  "dependencies": {
+    "@supabase/ssr": "^0.12.7",
+    "@supabase/supabase-js": "^2.120.0",
+    "next": "16.5.1",
+    "next-sanity": "^13.5.2",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "sanity": "^7.0.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.7.1",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.1",
+    "eslint-plugin-jsdoc": "^65.7.5",
+    "postcss": "^8.5.34",
+    "tailwindcss": "^3.4.19"
+  }
+}

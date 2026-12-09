@@ -72,12 +72,40 @@ Rules:
 ```bash
 git clone https://github.com/botobag12/techboto.git
 cd techboto
+nvm use          # Node 24 (see .nvmrc); use `nvm install` if needed
 npm install
 cp .env.example .env.local
-# Fill in .env.local with the values from the secure credential store.
-# Never commit .env.local and never paste real keys into chat.
-npm run dev
 ```
+
+Fill in `.env.local` (never commit it, never paste real keys into chat):
+
+- **Supabase** — project URL and publishable (anon) key: Supabase dashboard
+  → Settings → API. The service-role key is on the same page; it is
+  server-only and must never appear in browser code.
+- **Sanity** — create a Sanity project first, then set
+  `NEXT_PUBLIC_SANITY_PROJECT_ID` (dataset defaults to `production`).
+  Until then, editorial pages fall back gracefully and `npm run sanity`
+  will not start.
+
+Then verify the setup:
+
+```bash
+npm run lint     # ESLint (Next.js rules + JSDoc discipline)
+npm run build    # Production build; must pass with no errors
+npm run dev      # Development server at http://localhost:3000
+```
+
+Without Supabase configured, the site still builds and renders — the
+categories section on the homepage shows an empty state instead of
+invented data. With `.env.local` in place, the homepage reads the five
+live categories from the database.
+
+Useful pages while developing:
+
+- `/` — homepage (live categories from Supabase when configured)
+- `/design-system` — every design-system component on one page, for
+  checking desktop, tablet and mobile widths. Development reference
+  only; not linked from the public site.
 
 Required environment variables are listed in `.env.example` with placeholder values only. Real values live in the secure credential store and in Vercel project settings — never in this repository.
 
@@ -97,7 +125,7 @@ Required environment variables are listed in `.env.example` with placeholder val
 
 ## Status
 
-**Phase 0 complete** — repository created 2026-12-09. Architecture proposal drafted and awaiting owner approval before any application code is written. See [IMPLEMENTATION_PROGRESS.md](IMPLEMENTATION_PROGRESS.md).
+**Phase 1 in progress** — Next.js foundation scaffolded 2026-12-09 (App Router, JavaScript, Tailwind CSS, design system, Supabase clients, Sanity schemas). All 13 database migrations applied to the development Supabase project and verified (19 tables, RLS policies, grants, seed data: 5 categories, 37 product types, 120 spec definitions). Sanity project not yet created; Vercel not yet connected. See [IMPLEMENTATION_PROGRESS.md](IMPLEMENTATION_PROGRESS.md).
 
 ## Approval policy (summary)
 

@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+ * TechBoto design tokens (ARCHITECTURE.md §5).
+ * The same values live in tailwind.config.js; these CSS variables are
+ * the single source for anything that needs a raw value (e.g. inline
+ * styles, third-party widgets). Green/red are reserved for
+ * compatibility statuses; amber for conditional; slate for unknown.
+ */
+:root {
+  --navy: #0f2d5c;
+  --navy-dark: #0a1f42;
+  --navy-soft: #e8eef7;
+  --white: #ffffff;
+  --grey-50: #f4f5f7;
+  --grey-200: #e3e6ea;
+  --grey-600: #5b6470;
+  --text: #2b2f36;
+  --green: #15803d;
+  --green-soft: #e7f4eb;
+  --red: #c81e1e;
+  --red-soft: #fdecec;
+  --amber: #b45309;
+  --amber-soft: #fef3c7;
+  --slate: #64748b;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-white font-sans text-base leading-relaxed text-ink antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-semibold tracking-tight text-ink;
+  }
+
+  /* Visible keyboard focus on every interactive element. */
+  :focus-visible {
+    outline: 2px solid var(--navy);
+    outline-offset: 2px;
+    border-radius: 2px;
+  }
+
+  ::selection {
+    background: var(--navy-soft);
+  }
+}
+
+@layer utilities {
+  /* Tabular numerals for spec tables and other comparable numbers. */
+  .tnum {
+    font-variant-numeric: tabular-nums;
+  }
+}

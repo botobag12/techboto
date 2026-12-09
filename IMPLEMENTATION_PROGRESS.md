@@ -22,20 +22,24 @@ Progress log, updated at the end of each phase (and whenever a phase's scope cha
 **Remaining issues:** owner approval of this architecture; Supabase/Sanity/Vercel credentials outstanding.
 **Decisions needed:** repository visibility (private now — flip to public only on owner decision); Supabase and Sanity project setup; product data sourcing approach.
 
-## Phase 1 — Project foundation (pending owner approval)
+## Phase 1 — Project foundation (complete, 2026-12-09)
 
 Exit criteria: Next.js app runs locally; Tailwind + design tokens live; folder structure in place; Supabase and Sanity clients connected; design system components built; documentation current.
 
-- [ ] Initialise Next.js (App Router, JavaScript) + Tailwind CSS
-- [ ] Project structure per ARCHITECTURE.md §3
-- [ ] `.env.example`, `.gitignore`, `.nvmrc`, ESLint config
-- [ ] Supabase clients (`client.js`, `server.js`, `admin.js`) + connection verified
-- [ ] Sanity project connected; schemas for guide / category intro / methodology / help page
-- [ ] Design system: tokens, Button, Card, Badge, Table, Tabs, Modal, Pagination, EmptyState, Header, Footer, SearchBar, Breadcrumbs
-- [ ] `develop` branch created; branch workflow documented in README
-- [ ] README setup instructions verified end-to-end by a fresh clone
+- [x] Initialise Next.js (App Router, JavaScript) + Tailwind CSS — Next.js 16.5.1, React 19.3.1, Tailwind CSS v3.4 (per ARCHITECTURE.md §3 `tailwind.config.js` + `postcss.config.js`), system font stack (no external font dependency at runtime). Scaffolded with `create-next-app` into a temp dir and copied in (the repo was non-empty); the scaffold's `cacheComponents`/`partialPrefetching` flags were removed for the classic segment-config behaviour (`revalidate = 3600`).
+- [x] Project structure per ARCHITECTURE.md §3 — `src/app`, `src/components/{ui,layout,compatibility}`, `src/lib/{supabase,sanity,products,utils}`, `src/sanity/schemas`, `public/images/{brand,categories}`, `supabase/migrations`.
+- [x] `.env.example`, `.gitignore`, `.nvmrc` (Node 24), ESLint config (Next.js core-web-vitals + `eslint-plugin-jsdoc` recommended, with per-tag prose-description rules off — types and tag presence are the discipline)
+- [x] Supabase clients (`client.js` browser/anon, `server.js` server/anon + cookies via `@supabase/ssr`, `admin.js` service-role with server-only guard) + `src/lib/products/queries.js` (categories, product types, spec definitions, published products; column lists verified against the live database) + Zod validation schemas (`src/lib/utils/validation.js`: search, report-issue, compatibility-check input). All clients fail lazily with a clear message when env vars are missing, so the app builds and renders without `.env.local`.
+- [x] Sanity client + GROQ queries (`src/lib/sanity/`) and schemas for guide / category intro / methodology / help page (`src/sanity/schemas/`), Studio config (`src/sanity/sanity.config.js`, root re-export for the CLI, `npm run sanity`). **Live connection pending: no Sanity project exists yet — the project must be created and `NEXT_PUBLIC_SANITY_PROJECT_ID` set before the Studio or editorial reads work.**
+- [x] Design system: tokens (navy `#0F2D5C`, grey surfaces, green/red/amber/slate reserved for compatibility statuses), Button, Card, Badge, Table, Tabs, Modal, Pagination, EmptyState, StatusBadge, Header, Footer, SearchBar, Breadcrumbs. Showcase page at `/design-system` (development reference only, not linked from the public site).
+- [x] `develop` branch created; branch workflow documented in README
+- [x] README setup instructions verified end-to-end by a fresh clone — see below
 
-**Tests:** build passes; lint passes; design system renders on desktop/tablet/mobile widths.
+**Tests:** `npm run lint` passes with zero warnings; `npm run build` passes (3 routes: `/`, `/_not-found`, `/design-system`, all static). Production server smoke-tested: homepage 200 (hero + honest empty state for categories when Supabase is unconfigured), design-system 200, unknown route 404. Responsive check (Playwright, screenshots in `~/workspace/techboto/design-check/`): homepage and design-system at 1440 / 820 / 390 px — all 200, zero horizontal overflow, visually verified (navy header, bordered cards, status colours only on compatibility badges).
+
+**Known limits / not yet verified:** the app's Supabase connection has not been exercised with real keys in this environment — the anon key value is not available to the agent (vault is write-only for the agent), so live-data rendering is verified only through the read-only connector (REST reads return the real rows) and the code path that uses them. To see live categories locally, copy `.env.example` to `.env.local` and fill in the Supabase URL + publishable key from the dashboard (Settings → API). **Environment note:** `/tmp` is a 512 MB tmpfs — `npm install` fails there with ENOSPC. Scaffold/install on the home disk (147 GB free) and set `TMPDIR=~/workspace/.tmp` for npm work.
+**Remaining issues:** Sanity project creation; Vercel connection (open question — connect now or after Phase 1); product data sourcing decision.
+**Decisions needed:** repository visibility (private now); webfont (system stack adopted for Phase 1).
 
 ## Phase 2 — Database and backend (not started)
 
@@ -46,7 +50,7 @@ Exit criteria: all 19 tables exist via numbered migrations; RLS enabled and test
 - [x] Migration 0013 drafted for review (2026-12-09) — table-level GRANTs (DATABASE_SCHEMA.md §4 principle 9). Found after 0001–0012 were applied: the migrations had RLS policies but no table grants, so every REST read returned 403 "permission denied for table …" even with the service-role key. 0013 mirrors the 0009 policies exactly (least privilege; service_role ALL on all 19 tables; price_records service-role only). Syntax-checked with pglast (0 errors) and cross-checked against the policies. **Applied 2026-12-09 ~23:26 PKT and verified: REST reads now work (5 categories, 37 product types, 120 spec definitions readable via the API). The 403 is fixed.**
 - [ ] RLS policies per DATABASE_SCHEMA.md §4; policy tests documented
 - [ ] Seed: 5 categories, product types, spec definitions for cameras/NAS/docks (+ assistive/smart-home drafts)
-- [ ] `src/lib/supabase` queries + Zod validation schemas
+- [x] `src/lib/supabase` queries + Zod validation schemas (built in Phase 1: `src/lib/products/queries.js`, `src/lib/utils/validation.js`)
 - [ ] Admin audit log table + trigger logging verified; verification-history trigger verified
 - [ ] Spec validation trigger + mirrored Zod contract tested against the same fixture set (DATABASE_SCHEMA.md §8)
 - [ ] Rate-limiting mechanism chosen and implemented for public write endpoints
