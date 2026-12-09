@@ -41,22 +41,24 @@ Exit criteria: Next.js app runs locally; Tailwind + design tokens live; folder s
 **Remaining issues:** Sanity project creation; Vercel connection (open question — connect now or after Phase 1); product data sourcing decision.
 **Decisions needed:** repository visibility (private now); webfont (system stack adopted for Phase 1).
 
-## Phase 2 — Database and backend (not started)
+## Phase 2 — Database and backend (in progress)
 
 Exit criteria: all 19 tables exist via numbered migrations; RLS enabled and tested with anon/user/admin sessions; seed data (categories, product types, spec definitions) applied; server-side data operations working.
 
 - [x] Migrations 0001–0012 drafted for review (files in `supabase/migrations/`, see DATABASE_SCHEMA.md §5) — includes the v2 additions: composite-FK category integrity, spec validation trigger, verification-history trigger, audit-log trigger, rule versioning, `saved_comparison_items`, media licensing columns, token-based check lookup. NOT applied anywhere yet; application is a separate step needing owner approval and a Supabase project.
 - [x] Migrations 0001–0012 applied to the development Supabase project (2026-12-09, via the dashboard SQL editor) and verified: all 19 tables exist, seed counts confirmed (5 categories, 37 product types, 120 spec definitions).
 - [x] Migration 0013 drafted for review (2026-12-09) — table-level GRANTs (DATABASE_SCHEMA.md §4 principle 9). Found after 0001–0012 were applied: the migrations had RLS policies but no table grants, so every REST read returned 403 "permission denied for table …" even with the service-role key. 0013 mirrors the 0009 policies exactly (least privilege; service_role ALL on all 19 tables; price_records service-role only). Syntax-checked with pglast (0 errors) and cross-checked against the policies. **Applied 2026-12-09 ~23:26 PKT and verified: REST reads now work (5 categories, 37 product types, 120 spec definitions readable via the API). The 403 is fixed.**
-- [ ] RLS policies per DATABASE_SCHEMA.md §4; policy tests documented
-- [ ] Seed: 5 categories, product types, spec definitions for cameras/NAS/docks (+ assistive/smart-home drafts)
+- [ ] RLS policies per DATABASE_SCHEMA.md §4; policy tests documented — test script `supabase/tests/rls_matrix.sql` (51 cases: anon 19, user 22, admin 10) written and syntax-checked with pglast; running against the dev database via the dashboard SQL editor (2026-12-09, awaiting results).
+- [x] Seed: 5 categories, product types, spec definitions for cameras/NAS/docks (+ assistive/smart-home drafts) — applied with migrations 0001–0012 (5 categories, 37 product types, 120 spec definitions verified live).
 - [x] `src/lib/supabase` queries + Zod validation schemas (built in Phase 1: `src/lib/products/queries.js`, `src/lib/utils/validation.js`)
-- [ ] Admin audit log table + trigger logging verified; verification-history trigger verified
-- [ ] Spec validation trigger + mirrored Zod contract tested against the same fixture set (DATABASE_SCHEMA.md §8)
-- [ ] Rate-limiting mechanism chosen and implemented for public write endpoints
-- [ ] Initial admin architecture (layout guard, role checks)
+- [ ] Admin audit log table + trigger logging verified; verification-history trigger verified — test script `supabase/tests/triggers_validation.sql` (V1–V24 spec fixtures + H1–H4 verification-history + A1–A5 audit) written and syntax-checked with pglast; runs after the RLS matrix (same test admin UUID — the two scripts must not run concurrently).
+- [ ] Spec validation trigger + mirrored Zod contract tested against the same fixture set (DATABASE_SCHEMA.md §8) — Zod side done: `buildSpecValueSchema()` in `src/lib/utils/validation.js` + `tests/validation.test.js` (23 tests, all passing, `npm test`). DB side: the triggers script above (V1–V24); both layers must pass/fail identically per fixture.
+- [x] Rate-limiting mechanism chosen and implemented for public write endpoints — **Phase 2 decision (2026-12-09): Supabase-backed store** (migration 0014 DRAFT, `rate_limits` table + `check_rate_limit()` + `prune_rate_limits()`; library `src/lib/rate-limit/` with the SECURITY.md §6 presets — 30/10 min reports, 60/10 min checks and result lookups — hashed keys, fail-closed, `withRateLimit()` wrapper). The library is store-agnostic: when Vercel is connected the store swaps to Edge Config / Upstash Redis and callers do not change. SECURITY.md §6 updated. **Migration 0014 is a draft only — not applied; applying it needs owner approval.** Unit tests `tests/rate-limit.test.js` (5 tests, passing); the store function itself is verified after 0014 is applied.
+- [x] Initial admin architecture (layout guard, role checks) — `src/lib/auth/roles.js` (role constants + helpers), `src/lib/auth/guards.js` (`getCurrentUserWithRole()`, `requireAdmin()`), `src/app/admin/layout.js` (force-dynamic + guard; nav grows in Phase 4) and a placeholder `src/app/admin/page.js` so the guard is exercisable. The sign-in page (/auth/login) lands in Phase 8; the admin area is not linked from the public site.
 
-**Tests:** migration up/down on a throwaway project; RLS matrix test; validation schema tests.
+**Tests:** migration up/down on a throwaway project (deferred — needs a second Supabase project or a local Postgres; no throwaway project exists yet); RLS matrix test (script written, running); validation schema tests (`npm test`: 28 tests, all passing).
+
+**Notes:** adding `"type": "module"` to package.json (so `node --test` runs the ESM test files) forced `postcss.config.js` / `tailwind.config.js` to become `postcss.config.mjs` / `tailwind.config.mjs` (ESM default exports, assigned to a named const first for the import/no-anonymous-default-export rule). Build verified after the rename (routes: `/`, `/_not-found`, `/design-system` static; `/admin` dynamic).
 
 ## Phase 3 — Frontend and public website (not started)
 
