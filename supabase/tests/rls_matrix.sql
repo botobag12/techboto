@@ -47,6 +47,12 @@ DELETE FROM public.compatibility_checks
 DELETE FROM public.products WHERE slug LIKE 'test-rls-%';
 DELETE FROM public.brands WHERE slug = 'test-rls-brand';
 DELETE FROM public.categories WHERE slug = 'test-rls-inactive-category';
+-- A rule that has been active cannot be deleted
+-- (prevent_rule_version_delete, migration 0005) — demote test rules to
+-- draft first; the immutability trigger allows a status-only change
+-- on an active version.
+UPDATE public.compatibility_rules SET status = 'draft'
+ WHERE feature_key LIKE 'test_rls_%';
 DELETE FROM public.compatibility_rules WHERE feature_key LIKE 'test_rls_%';
 DELETE FROM auth.users
  WHERE id IN ('11111111-1111-4111-8111-111111111111'::uuid,
@@ -857,6 +863,12 @@ DELETE FROM public.compatibility_checks
 DELETE FROM public.products WHERE slug LIKE 'test-rls-%';
 DELETE FROM public.brands WHERE slug = 'test-rls-brand';
 DELETE FROM public.categories WHERE slug = 'test-rls-inactive-category';
+-- A rule that has been active cannot be deleted
+-- (prevent_rule_version_delete, migration 0005) — demote test rules to
+-- draft first; the immutability trigger allows a status-only change
+-- on an active version.
+UPDATE public.compatibility_rules SET status = 'draft'
+ WHERE feature_key LIKE 'test_rls_%';
 DELETE FROM public.compatibility_rules WHERE feature_key LIKE 'test_rls_%';
 DELETE FROM auth.users
  WHERE id IN ('11111111-1111-4111-8111-111111111111'::uuid,
