@@ -535,13 +535,16 @@ SELECT 'A4 spec DELETE logged', 'allow',
        (SELECT id::text FROM public.specification_definitions
          WHERE key = 'sensor_resolution_mp');
 
--- A5: deleting a product is logged.
+-- A5: deleting a product is logged. The check is "at least one" rather
+-- than "exactly one", matching A4: the audit log is append-only by
+-- design, so a re-run finds the previous run's product-2 delete as
+-- well as this run's, and an exact count would fail on every re-run.
 DELETE FROM public.products WHERE slug = 'test-trig-product-2';
 INSERT INTO test_results
 SELECT 'A5 product DELETE logged', 'allow',
-       CASE WHEN count(*) = 1 THEN 'allow'
-            ELSE 'deny (' || count(*) || ' rows, expected 1)' END,
-       count(*) = 1
+       CASE WHEN count(*) >= 1 THEN 'allow'
+            ELSE 'deny (0 rows, expected at least 1)' END,
+       count(*) >= 1
   FROM public.admin_audit_log
  WHERE table_name = 'products' AND action = 'delete'
    AND new_values IS NULL
