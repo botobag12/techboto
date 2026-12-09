@@ -567,8 +567,12 @@ DELETE FROM auth.users WHERE id = '11111111-1111-4111-8111-111111111111'::uuid;
 
 -- ---------------------------------------------------------------------------
 -- Results
+-- The per-case table is LAST: the SQL editor displays only the final
+-- statement's result, so the summary must come first or the failing
+-- cases can never be identified (the 2026-12-10 run showed 31/33 with
+-- the two failures invisible for exactly this reason).
 -- ---------------------------------------------------------------------------
-SELECT test, expected, actual, passed FROM test_results ORDER BY test;
 SELECT count(*) FILTER (WHERE passed) AS passed_cases,
        count(*) AS total_cases
   FROM test_results;
+SELECT test, expected, actual, passed FROM test_results ORDER BY test;
