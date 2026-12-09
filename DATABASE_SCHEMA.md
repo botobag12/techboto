@@ -812,6 +812,7 @@ Principles:
 6. **Spec visibility:** `product_specifications` public read is enforced through a policy that joins to `products` and requires `status = 'published'`. If the join policy proves awkward in practice, the fallback is a `security definer` view `public.product_specs_public` with the same filter — the decision is recorded in the migration that implements it.
 7. **Audit:** admin writes are logged to `admin_audit_log` (append-only, service-role insert only, no update/delete policies for anyone) — see §2.19 and [SECURITY.md](SECURITY.md).
 8. **Compatibility results are not enumerable.** There is no public `SELECT` policy on `compatibility_checks` at all. Anonymous results are returned only through the `SECURITY DEFINER` function `public.get_compatibility_check(p_token text)`, which returns at most the single row matching the token and `is_public = true`. Owners read their own rows. See §2.12.
+9. **Table-level grants are a prerequisite, not an afterthought.** A policy controls which rows a role may see, but a role cannot touch a table at all without a `GRANT` — without one, every REST call returns 403 "permission denied for table …", including calls made with the service-role key (which bypasses RLS but not the privilege check). This was found on 2026-12-09 after 0001–0012 were applied: the migrations had policies but no table grants. Migration 0013 grants the privileges, mirroring the §4 policies exactly (least privilege): `anon` gets `SELECT` on the public catalogue tables and `INSERT` only on `reported_data_issues`; `authenticated` gets what its owner/admin policies allow and nothing more (no `INSERT` on `user_accounts`, `SELECT` only on `compatibility_checks`); `service_role` gets `ALL` on every table; `price_records` is service-role only. A grant never widens access beyond its policy.
 
 ## 5. Migrations
 
@@ -840,6 +841,10 @@ Migrations live in `supabase/migrations/` as numbered SQL files. **No migration 
 0010_indexes_search.sql         -- search_vector GIN, trgm, review-due, history indexes
 0011_seed_categories_types.sql  -- the five categories + product types (no products)
 0012_seed_spec_definitions.sql  -- §3 definitions (no product values)
+0013_table_grants.sql           -- table-level GRANTs per §4 principle 9, mirroring the
+                                -- 0009 policies (anon/authenticated least privilege,
+                                -- service_role ALL on all 19 tables, price_records
+                                -- service-role only)
 ```
 
 Each migration is reviewed before it is applied. Migrations are never edited after they have been applied to the shared Supabase project; corrections are new migrations. Seed data contains categories, product types and spec definitions only — no invented products, prices or specification values.

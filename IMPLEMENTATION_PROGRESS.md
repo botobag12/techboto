@@ -42,6 +42,8 @@ Exit criteria: Next.js app runs locally; Tailwind + design tokens live; folder s
 Exit criteria: all 19 tables exist via numbered migrations; RLS enabled and tested with anon/user/admin sessions; seed data (categories, product types, spec definitions) applied; server-side data operations working.
 
 - [x] Migrations 0001–0012 drafted for review (files in `supabase/migrations/`, see DATABASE_SCHEMA.md §5) — includes the v2 additions: composite-FK category integrity, spec validation trigger, verification-history trigger, audit-log trigger, rule versioning, `saved_comparison_items`, media licensing columns, token-based check lookup. NOT applied anywhere yet; application is a separate step needing owner approval and a Supabase project.
+- [x] Migrations 0001–0012 applied to the development Supabase project (2026-12-09, via the dashboard SQL editor) and verified: all 19 tables exist, seed counts confirmed (5 categories, 37 product types, 120 spec definitions).
+- [x] Migration 0013 drafted for review (2026-12-09) — table-level GRANTs (DATABASE_SCHEMA.md §4 principle 9). Found after 0001–0012 were applied: the migrations had RLS policies but no table grants, so every REST read returned 403 "permission denied for table …" even with the service-role key. 0013 mirrors the 0009 policies exactly (least privilege; service_role ALL on all 19 tables; price_records service-role only). Syntax-checked with pglast (0 errors) and cross-checked against the policies. NOT applied yet — application needs the owner's approval.
 - [ ] RLS policies per DATABASE_SCHEMA.md §4; policy tests documented
 - [ ] Seed: 5 categories, product types, spec definitions for cameras/NAS/docks (+ assistive/smart-home drafts)
 - [ ] `src/lib/supabase` queries + Zod validation schemas
