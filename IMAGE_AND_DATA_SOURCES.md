@@ -1,0 +1,85 @@
+# TechBoto — Image and Data Sources
+
+## 1. Why this document exists
+
+TechBoto's value is accurate, sourced information. Every image and every product fact must be traceable to a source with a known licence or permission. This document sets the rules and the audit mechanism. It is a living document: every new source type is added here before it is used.
+
+## 2. Image sources — what is allowed
+
+### 2.1 Product photographs (exact products)
+
+Product photographs must come from one of these sources:
+
+| Source | Conditions |
+| --- | --- |
+| Manufacturer media resources / press kits | Only where the manufacturer's terms permit use on a product comparison platform. Permission must be recorded (URL of the terms, or written permission reference). |
+| Properly licensed image providers | Stock or catalogue providers whose licence explicitly covers commercial use on a comparison platform. Licence terms recorded. |
+| Our own photography | Products photographed by us. No permission needed; creator recorded as TechBoto. |
+
+**Not allowed for product photographs:** random image search results, images scraped from retailers or other websites, social media images, AI-generated images, renders or illustrations presented as photographs.
+
+### 2.2 Generic editorial and category imagery
+
+- **Unsplash** may be used for generic editorial and category imagery (e.g. a category hero image of a desk setup), subject to the Unsplash Licence as it stands at the time of use.
+- The Unsplash Licence permits free use, including commercial use, without attribution (though attribution is given where practical). Two limits apply and must be respected:
+  1. **Do not systematically compile Unsplash images into a competing product catalogue.** Unsplash images are for editorial and illustrative use on TechBoto — not for building a product image database out of Unsplash content, and not for resale or redistribution as a stock library.
+  2. **Do not misrepresent people or imply endorsement.** Standard Unsplash Licence limits apply (no selling unaltered copies, no implying the photographer or subject endorses TechBoto).
+- Because licences change, the licence text in force is recorded with a verification date each time an Unsplash image is added. If the Unsplash Licence changes in a way that affects our use, affected images are reviewed.
+- Other generic sources (Pexels, manufacturer lifestyle imagery) follow the same rule: the licence is checked and recorded before use, not after.
+
+### 2.3 AI-generated imagery
+
+- AI-generated illustrations may be used only as clearly labelled illustrations (e.g. a diagram or a decorative header) — **never as product photographs** and never in a way that could make a user believe they are looking at the real product.
+- Every AI-generated image has `is_ai_generated = true` in `product_media` and a caption stating it is an illustration.
+- AI imagery is not a substitute for a missing product photograph. If no legitimate product photograph is available, the product page shows a neutral placeholder (no image) with the text "Product image not yet available" — never a fake photo.
+
+### 2.4 Logos and brand marks
+
+- Brand logos are used under nominative fair use to identify the brand, at a size appropriate for identification, and are stored as `media_type = 'logo'` with the source recorded.
+- If a brand owner objects, the logo is removed promptly and the product page continues without it.
+
+## 3. Product data sources — what is allowed
+
+| Source | Conditions |
+| --- | --- |
+| Manufacturer spec sheets and official product pages | Primary source. Every spec value traces to a `product_sources` row. |
+| Manufacturer manuals and press releases | Allowed; record title, URL, access date. |
+| Licensed data providers | Only with a written agreement. Agreement reference recorded in `product_sources.permission_reference` or an internal record. |
+| Own measurement | Allowed where we physically test a product; recorded as `own_measurement` with method notes. |
+
+**Not allowed:** scraping restricted or terms-prohibited sources; copying spec data from competing comparison sites; inventing, estimating or interpolating specification values; using review scores or ratings as if they were specifications.
+
+**Unconfirmed values:** if a value cannot be verified from an allowed source, the specification is left empty and displayed as "No data". A missing value never counts for or against a product in comparisons, and the compatibility engine treats it as Unknown.
+
+## 4. Price data sources
+
+- Only approved affiliate feeds, authorised APIs, or other permitted sources. Each `price_records` row stores `source_type`, `merchant_name`, `permission_reference` and `collected_at`.
+- No scraping of restricted price data. No assumption that an affiliate relationship grants unrestricted price-data rights.
+- No exact prices are displayed publicly at launch regardless of source.
+
+## 5. The image and data audit registry
+
+Every image is a row in `product_media` with: `source_name`, `creator`, `licence`, `attribution_required`, `attribution_text`, `verified_at`, `original_url`, `is_ai_generated`. Every product fact traces to `product_sources` (and per-value `source_id` on `product_specifications`).
+
+Audit rules:
+
+1. **No image is used without a registry row.** An image file with no `product_media` row is not referenced by any page.
+2. **Verification date is mandatory.** `verified_at` is the date the licence was last checked. Images with no verification date are not publishable.
+3. **Attribution is rendered where required.** If `attribution_required` is true, the attribution text is shown with the image. There is no "attribution later" state.
+4. **Quarterly review.** Every quarter, a sample of registry rows is re-checked against the source licence. Any licence change triggers a review of all affected images.
+5. **Removal is fast.** If a licence is withdrawn or a source objects, the image is unpublished from the site the same day (set the media row inactive; the file is removed from Storage in the same change).
+
+## 6. Unsplash — practical workflow
+
+1. Choose an image for an editorial/category purpose (never as a product photograph).
+2. Record in `product_media`: source "Unsplash", creator (photographer name + Unsplash profile URL), licence "Unsplash Licence", `attribution_required` false (attribution still given as a caption credit where practical), `verified_at` = today, `original_url` = the Unsplash photo page URL.
+3. Download the file once and store it in Supabase Storage. Do not hotlink Unsplash URLs in production pages (hotlinking is fragile and bypasses our audit trail).
+4. If the same image is used in more than one place, it is still one registry row, referenced by each use.
+
+No Unsplash API key is required for this workflow (direct download + documentation). If programmatic access is needed later, an API key is added through the secure credential flow and recorded here.
+
+## 7. Open licensing questions (owner decisions)
+
+1. **Manufacturer media permission:** do we have, or will we seek, written permission from major manufacturers to use their press-kit photography? Until permission is confirmed per brand, product pages for that brand use a neutral placeholder.
+2. **Licensed data provider:** is there a provider we should evaluate for product data (specifications, images) under a commercial licence? This is the main alternative to slow manual curation — see ARCHITECTURE.md open question 6.
+3. **Unsplash API:** not needed at launch (see §6). Revisit if editorial volume grows.
