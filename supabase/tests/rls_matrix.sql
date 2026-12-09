@@ -178,19 +178,27 @@ SELECT '11111111-1111-4111-8111-111111111111'::uuid, p.id,
 
 -- Saved comparisons: one public and one private owned by the test user,
 -- one private owned by the test admin (inserted as postgres).
-INSERT INTO public.saved_comparisons (user_id, title, is_public)
-VALUES ('22222222-2222-4222-8222-222222222222'::uuid,
+-- public_id has no default (generated server-side in production), so the
+-- test supplies its own values.
+INSERT INTO public.saved_comparisons (public_id, user_id, title, is_public)
+VALUES ('test-rls-public-comparison',
+        '22222222-2222-4222-8222-222222222222'::uuid,
         'TEST RLS public comparison', true),
-       ('22222222-2222-4222-8222-222222222222'::uuid,
+       ('test-rls-private-comparison-user',
+        '22222222-2222-4222-8222-222222222222'::uuid,
         'TEST RLS private comparison (user)', false),
-       ('11111111-1111-4111-8111-111111111111'::uuid,
+       ('test-rls-private-comparison-admin',
+        '11111111-1111-4111-8111-111111111111'::uuid,
         'TEST RLS private comparison (admin)', false);
 
 -- A device profile owned by the test admin (inserted as postgres, so the
 -- user cross-read tests have a foreign-owned row to try to reach).
-INSERT INTO public.device_profiles (user_id, name)
-VALUES ('11111111-1111-4111-8111-111111111111'::uuid,
-        'TEST RLS Admin Device');
+-- category_id is NOT NULL with no default, so it comes from the seed
+-- photography category.
+INSERT INTO public.device_profiles (user_id, category_id, name)
+SELECT '11111111-1111-4111-8111-111111111111'::uuid, c.id,
+       'TEST RLS Admin Device'
+  FROM public.categories c WHERE c.slug = 'photography';
 
 -- ---------------------------------------------------------------------------
 -- Test cases (one DO block; roles are switched with SET LOCAL and reset to
@@ -206,6 +214,7 @@ DECLARE
   v_user_private_comp_id uuid;
   v_admin_private_comp_id uuid;
   v_admin_device_id uuid;
+  v_photography_category_id uuid;
   v_anon_jwt text := '{"role":"anon","aud":"anon"}';
   v_user_jwt text := '{"sub":"22222222-2222-4222-8222-222222222222","role":"authenticated","aud":"authenticated"}';
   v_admin_jwt text := '{"sub":"11111111-1111-4111-8111-111111111111","role":"authenticated","aud":"authenticated"}';
@@ -215,6 +224,7 @@ BEGIN
   SELECT id INTO v_user_private_comp_id FROM public.saved_comparisons WHERE title = 'TEST RLS private comparison (user)';
   SELECT id INTO v_admin_private_comp_id FROM public.saved_comparisons WHERE title = 'TEST RLS private comparison (admin)';
   SELECT id INTO v_admin_device_id FROM public.device_profiles WHERE name = 'TEST RLS Admin Device';
+  SELECT id INTO v_photography_category_id FROM public.categories WHERE slug = 'photography';
 
   -- ============================ ANON ============================
   -- A1: anon reads active categories only (the inactive test category
@@ -505,8 +515,9 @@ BEGIN
   PERFORM set_config('role', 'authenticated', true);
   PERFORM set_config('request.jwt.claims', v_user_jwt, true);
   BEGIN
-    INSERT INTO public.device_profiles (user_id, name)
-    VALUES ('22222222-2222-4222-8222-222222222222'::uuid, 'TEST RLS User Device');
+    INSERT INTO public.device_profiles (user_id, category_id, name)
+    VALUES ('22222222-2222-4222-8222-222222222222'::uuid,
+            v_photography_category_id, 'TEST RLS User Device');
     v_actual := 'allow';
   EXCEPTION WHEN OTHERS THEN v_actual := 'deny (' || SQLERRM || ')';
   END;
@@ -640,8 +651,9 @@ BEGIN
   PERFORM set_config('role', 'authenticated', true);
   PERFORM set_config('request.jwt.claims', v_user_jwt, true);
   BEGIN
-    INSERT INTO public.saved_comparisons (user_id, title, is_public)
-    VALUES ('22222222-2222-4222-8222-222222222222'::uuid,
+    INSERT INTO public.saved_comparisons (public_id, user_id, title, is_public)
+    VALUES ('test-rls-user-comparison-new',
+            '22222222-2222-4222-8222-222222222222'::uuid,
             'TEST RLS user comparison (new)', false);
     v_actual := 'allow';
   EXCEPTION WHEN OTHERS THEN v_actual := 'deny (' || SQLERRM || ')';
