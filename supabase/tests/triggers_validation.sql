@@ -53,6 +53,14 @@ VALUES ('TEST TRIG Brand', 'test-trig-brand', true);
 -- Test admin identity, so the attribution tests (A3, H2) have a real
 -- user_accounts row for the actor/reviewer foreign keys. SQL-only test
 -- account (dummy password hash, .invalid domain); deleted in cleanup.
+-- The audit trigger logged this run's test-admin actions with actor_id
+-- = the test admin, and actor_id's FK (no ON DELETE action) blocks
+-- deleting that user. Remove the test run's own audit rows first.
+-- (Postgres-run test cleanup; the app has no delete policy on the
+-- audit log at all. Verification-history rows need no handling:
+-- they cascade away with their test products, deleted above.)
+DELETE FROM public.admin_audit_log
+ WHERE actor_id = '11111111-1111-4111-8111-111111111111'::uuid;
 DELETE FROM auth.users WHERE id = '11111111-1111-4111-8111-111111111111'::uuid;
 INSERT INTO auth.users
   (id, instance_id, aud, role, email, encrypted_password,
@@ -544,6 +552,14 @@ DELETE FROM public.brands WHERE slug = 'test-trig-brand';
 DELETE FROM public.specification_definitions
  WHERE key LIKE 'test\_%' AND product_type_id =
        (SELECT id FROM public.product_types WHERE slug = 'mirrorless-camera');
+-- The audit trigger logged this run's test-admin actions with actor_id
+-- = the test admin, and actor_id's FK (no ON DELETE action) blocks
+-- deleting that user. Remove the test run's own audit rows first.
+-- (Postgres-run test cleanup; the app has no delete policy on the
+-- audit log at all. Verification-history rows need no handling:
+-- they cascade away with their test products, deleted above.)
+DELETE FROM public.admin_audit_log
+ WHERE actor_id = '11111111-1111-4111-8111-111111111111'::uuid;
 DELETE FROM auth.users WHERE id = '11111111-1111-4111-8111-111111111111'::uuid;
 
 -- ---------------------------------------------------------------------------
