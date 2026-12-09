@@ -54,6 +54,16 @@ DELETE FROM public.categories WHERE slug = 'test-rls-inactive-category';
 UPDATE public.compatibility_rules SET status = 'draft'
  WHERE feature_key LIKE 'test_rls_%';
 DELETE FROM public.compatibility_rules WHERE feature_key LIKE 'test_rls_%';
+-- The audit trigger logged this run's test-user actions with actor_id
+-- = the test users, and actor_id's FK (no ON DELETE action) blocks
+-- deleting those users. Remove the test run's own audit rows first.
+-- This is a postgres-run test cleanup, not an app action (the app has
+-- no delete policy on the audit log at all). NULL-actor rows written
+-- by the postgres-run setup stay behind — they cannot be attributed
+-- to the test users and do not block anything.
+DELETE FROM public.admin_audit_log
+ WHERE actor_id IN ('11111111-1111-4111-8111-111111111111'::uuid,
+                    '22222222-2222-4222-8222-222222222222'::uuid);
 DELETE FROM auth.users
  WHERE id IN ('11111111-1111-4111-8111-111111111111'::uuid,
               '22222222-2222-4222-8222-222222222222'::uuid);
@@ -870,6 +880,16 @@ DELETE FROM public.categories WHERE slug = 'test-rls-inactive-category';
 UPDATE public.compatibility_rules SET status = 'draft'
  WHERE feature_key LIKE 'test_rls_%';
 DELETE FROM public.compatibility_rules WHERE feature_key LIKE 'test_rls_%';
+-- The audit trigger logged this run's test-user actions with actor_id
+-- = the test users, and actor_id's FK (no ON DELETE action) blocks
+-- deleting those users. Remove the test run's own audit rows first.
+-- This is a postgres-run test cleanup, not an app action (the app has
+-- no delete policy on the audit log at all). NULL-actor rows written
+-- by the postgres-run setup stay behind — they cannot be attributed
+-- to the test users and do not block anything.
+DELETE FROM public.admin_audit_log
+ WHERE actor_id IN ('11111111-1111-4111-8111-111111111111'::uuid,
+                    '22222222-2222-4222-8222-222222222222'::uuid);
 DELETE FROM auth.users
  WHERE id IN ('11111111-1111-4111-8111-111111111111'::uuid,
               '22222222-2222-4222-8222-222222222222'::uuid);
