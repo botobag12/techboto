@@ -1,0 +1,303 @@
+import { Suspense } from "react";
+import { notFound } from "next/navigation";
+import Breadcrumbs from "@/components/layout/Breadcrumbs";
+import EmptyState from "@/components/ui/EmptyState";
+import Pagination from "@/components/ui/Pagination";
+import JsonLd from "@/components/seo/JsonLd";
+import { SITE_URL } from "@/lib/site";
+import ProductCard from "@/components/products/ProductCard";
+import NoProductsYet from "@/components/products/NoProductsYet";
+import CategoryFilters from "@/components/products/CategoryFilters";
+import {
+  getCategories,
+  getCategoryBySlug,
+  getProductTypes,
+  getPublishedProducts,
+  getPublishedProductCount,
+} from "@/lib/products/queries";
+import { getCategoryIntro } from "@/lib/sanity/queries";
+import { portableTextToParagraphs } from "@/lib/sanity/portableText";
+
+// Public pages are static with revalidation (ARCHITECTURE.md §4);
+// on-demand revalidation on admin publish arrives in Phase 4.
+export const revalidate = 3600;
+export const dynamicParams = true;
+
+const PAGE_SIZE = 12;
+const VALID_SORTS = ["newest", "name-asc", "name-desc"];
+
+/**
+ * Pre-render the known category pages at build time. If Supabase is
+ * not configured at build time, no params are returned and the pages
+ * render on demand instead — the build must never fail for that.
+ * @returns {Promise<Array<{ slug: string }>>}
+ */
+export async function generateStaticParams() {
+  try {
+    const categories = await getCategories();
+    return categories.map((category) => ({ slug: category.slug }));
+  } catch {
+    return [];
+  }
+}
+
+/**
+ * Per-category metadata from the live category record.
+ * @param {object} props
+ * @param {Promise<{ slug: string }>} props.params
+ * @returns {Promise<import("next").Metadata>}
+ */
+export async function generateMetadata({ params }) {
+  const { slug } = await params;
+  try {
+    const category = await getCategoryBySlug(slug);
+    if (!category) return { title: "Category not found" };
+    const description =
+      category.description ||
+      `Browse ${category.name} products on TechBoto — compare specifications side by side and check compatibility.`;
+    return {
+      title: category.name,
+      description,
+      alternates: {
+        canonical: `/categories/${slug}`,
+      },
+      openGraph: {
+        title: `${category.name} | TechBoto`,
+        description,
+        url: `/categories/${slug}`,
+        type: "website",
+      },
+    };
+  } catch {
+    return { title: "Categories" };
+  }
+}
+
+/**
+ * The filtered product listing — filters, sort, count, grid and
+ * pagination. Reads `searchParams`, so it must live behind a Suspense
+ * boundary: the page shell above prerenders statically, and this part
+ * streams in at request time. Reading searchParams in the page itself
+ * would force the whole page dynamic (and 500 on an on-demand static
+ * render).
+ * @param {object} props
+ * @param {import("@/lib/products/queries").Category} props.category
+ * @param {Promise<{ type?: string, sort?: string, page?: string }>} props.searchParams
+ * @returns {Promise<import("react").ReactElement>}
+ */
+async function CategoryProducts({ category, searchParams }) {
+  const search = await searchParams;
+  const typeSlug = typeof search.type === "string" ? search.type : "";
+  const sortRaw = typeof search.sort === "string" ? search.sort : "newest";
+  const sort = VALID_SORTS.includes(sortRaw) ? sortRaw : "newest";
+  const pageRaw = parseInt(
+    typeof search.page === "string" ? search.page : "1",
+    10,
+  );
+  const page = Number.isFinite(pageRaw) && pageRaw > 0 ? pageRaw : 1;
+  const basePath = `/categories/${category.slug}`;
+
+  let productTypes = [];
+  try {
+    productTypes = await getProductTypes(category.id);
+  } catch {
+    productTypes = [];
+  }
+
+  const activeType =
+    productTypes.find((type) => type.slug === typeSlug) || null;
+
+  let products = [];
+  let total = 0;
+  try {
+    [products, total] = await Promise.all([
+      getPublishedProducts({
+        categoryId: category.id,
+        productTypeId: activeType ? activeType.id : undefined,
+        sort,
+        limit: PAGE_SIZE,
+        offset: (page - 1) * PAGE_SIZE,
+      }),
+      getPublishedProductCount({
+        categoryId: category.id,
+        productTypeId: activeType ? activeType.id : undefined,
+      }),
+    ]);
+  } catch {
+    products = [];
+    total = 0;
+  }
+  const totalPages = Math.max(1, Math.ceil(total / PAGE_SIZE));
+
+  const buildPageHref = (targetPage) => {
+    const query = new URLSearchParams();
+    if (activeType) query.set("type", activeType.slug);
+    if (sort !== "newest") query.set("sort", sort);
+    if (targetPage > 1) query.set("page", String(targetPage));
+    const queryString = query.toString();
+    return queryString ? `${basePath}?${queryString}` : basePath;
+  };
+
+  // ItemList only when products exist; with none listed yet there is
+  // nothing truthful to enumerate.
+  const itemListJsonLd =
+    products.length > 0
+      ? {
+          "@context": "https://schema.org",
+          "@type": "ItemList",
+          itemListElement: products.map((product, i) => ({
+            "@type": "ListItem",
+            position: (page - 1) * PAGE_SIZE + i + 1,
+            name: product.name,
+            url: `${SITE_URL}/products/${product.slug}`,
+          })),
+        }
+      : null;
+
+  return (
+    <>
+      {itemListJsonLd ? <JsonLd data={itemListJsonLd} /> : null}
+      <div className="mt-8">
+        <CategoryFilters
+          productTypes={productTypes}
+          activeType={activeType ? activeType.slug : ""}
+          sort={sort}
+          basePath={basePath}
+        />
+      </div>
+
+      <p className="mt-6 text-sm text-muted" aria-live="polite">
+        {total === 0
+          ? "No products listed in this category yet."
+          : `${total} product${total === 1 ? "" : "s"} in this category${
+              activeType ? ` — ${activeType.name}` : ""
+            }.`}
+      </p>
+
+      <div className="mt-4">
+        {products.length > 0 ? (
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {products.map((product) => (
+              <ProductCard key={product.id} product={product} />
+            ))}
+          </div>
+        ) : (
+          <NoProductsYet categoryName={category.name} />
+        )}
+      </div>
+
+      <div className="mt-8">
+        <Pagination
+          page={page}
+          totalPages={totalPages}
+          buildHref={buildPageHref}
+        />
+      </div>
+    </>
+  );
+}
+
+/**
+ * Category page — description and optional editorial intro (Sanity)
+ * in the static shell, with the filtered product listing streamed in
+ * behind Suspense. With no published products yet the grid is an
+ * honest empty state, never placeholder products.
+ * @param {object} props
+ * @param {Promise<{ slug: string }>} props.params
+ * @param {Promise<{ type?: string, sort?: string, page?: string }>} props.searchParams
+ * @returns {Promise<import("react").ReactElement>}
+ */
+export default async function CategoryPage({ params, searchParams }) {
+  const { slug } = await params;
+
+  let category = null;
+  let loadError = false;
+  try {
+    category = await getCategoryBySlug(slug);
+  } catch {
+    loadError = true;
+  }
+
+  if (loadError) {
+    return (
+      <div className="mx-auto max-w-6xl px-4 py-10">
+        <Breadcrumbs
+          items={[
+            { label: "Home", href: "/" },
+            { label: "Categories", href: "/categories" },
+          ]}
+        />
+        <div className="mt-8">
+          <EmptyState
+            title="This category is unavailable right now"
+            description="The product catalogue could not be loaded. Check the Supabase connection and try again."
+          />
+        </div>
+      </div>
+    );
+  }
+  if (!category) notFound();
+
+  // Editorial intro (Sanity). Unconfigured or unpublished: skip
+  // silently — the category still renders from Supabase alone.
+  let introParagraphs = [];
+  try {
+    const intro = await getCategoryIntro(slug);
+    if (intro) introParagraphs = portableTextToParagraphs(intro.intro);
+  } catch {
+    introParagraphs = [];
+  }
+
+  const breadcrumbJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Home", item: `${SITE_URL}/` },
+      {
+        "@type": "ListItem",
+        position: 2,
+        name: "Categories",
+        item: `${SITE_URL}/categories`,
+      },
+      {
+        "@type": "ListItem",
+        position: 3,
+        name: category.name,
+        item: `${SITE_URL}/categories/${slug}`,
+      },
+    ],
+  };
+
+  return (
+    <div className="mx-auto max-w-6xl px-4 py-10">
+      <JsonLd data={breadcrumbJsonLd} />
+      <Breadcrumbs
+        items={[
+          { label: "Home", href: "/" },
+          { label: "Categories", href: "/categories" },
+          { label: category.name },
+        ]}
+      />
+
+      <h1 className="mt-4 text-3xl font-bold">{category.name}</h1>
+      {category.description ? (
+        <p className="mt-2 max-w-2xl text-muted">{category.description}</p>
+      ) : null}
+      {introParagraphs.map((paragraph, i) => (
+        <p key={i} className="mt-2 max-w-2xl text-muted">
+          {paragraph}
+        </p>
+      ))}
+
+      <Suspense
+        fallback={
+          <div className="mt-8 rounded-lg border border-dashed border-line bg-surface px-6 py-10 text-center">
+            <p className="text-sm text-muted">Loading products…</p>
+          </div>
+        }
+      >
+        <CategoryProducts category={category} searchParams={searchParams} />
+      </Suspense>
+    </div>
+  );
+}

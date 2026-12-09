@@ -1,4 +1,9 @@
-# TechBoto — Phase 1 placeholder. A generated sitemap and full
-# robots rules arrive with the SEO work in Phase 3.
+# TechBoto robots rules. Public pages are crawlable; the admin area
+# is not linked from the public site and requires authentication, and
+# the design-system page is a development reference.
 User-agent: *
 Allow: /
+Disallow: /admin
+Disallow: /design-system
+
+Sitemap: https://www.techboto.com/sitemap.xml

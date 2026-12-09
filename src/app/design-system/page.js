@@ -12,6 +12,37 @@ import EmptyState from "@/components/ui/EmptyState";
 import Breadcrumbs from "@/components/layout/Breadcrumbs";
 import SearchBar from "@/components/layout/SearchBar";
 import StatusBadge from "@/components/compatibility/StatusBadge";
+import ProductCard from "@/components/products/ProductCard";
+import SpecTable from "@/components/products/SpecTable";
+import NoProductsYet from "@/components/products/NoProductsYet";
+import CategoryFilters from "@/components/products/CategoryFilters";
+
+// Sample data for the Phase 3 components below. Design reference
+// only — clearly labelled, and not a real product listing.
+const SAMPLE_PRODUCT = {
+  id: "sample",
+  name: "Example USB-C Dock",
+  model: "EX-100",
+  slug: "example-usb-c-dock",
+  tagline: "Sample product for the design system only — not a real listing.",
+  price_position: "cheaper",
+  verification_status: "verified",
+  brands: { name: "Example Brand", slug: "example-brand" },
+};
+
+const SAMPLE_DEFINITIONS = [
+  { key: "host", label: "Host connection", area: "Connectivity", unit: null },
+  { key: "usb", label: "USB standard", area: "Connectivity", unit: null },
+  { key: "power", label: "Power delivery", area: "Power", unit: "W" },
+  { key: "weight", label: "Weight", area: "Physical", unit: "g" },
+];
+
+const SAMPLE_SPEC_VALUES = {
+  host: "USB-C",
+  usb: "USB 3.2 Gen 2",
+  power: "100",
+  weight: null,
+};
 
 /**
  * Design-system showcase (development reference only).
@@ -154,6 +185,63 @@ export default function DesignSystemPage() {
         <h2 className="text-xl font-bold">Search bar</h2>
         <div className="mt-4 max-w-xl">
           <SearchBar />
+        </div>
+      </section>
+
+      <section className="mt-10">
+        <h2 className="text-xl font-bold">Product card</h2>
+        <p className="mt-2 text-sm text-muted">
+          Sample data — design reference only, not a real product.
+        </p>
+        <div className="mt-4 grid gap-4 sm:grid-cols-2">
+          <ProductCard product={SAMPLE_PRODUCT} />
+          <ProductCard
+            product={{
+              ...SAMPLE_PRODUCT,
+              id: "sample-2",
+              name: "Example USB-C Dock Pro",
+              model: "EX-200",
+              slug: "example-usb-c-dock-pro",
+              price_position: "more_expensive",
+              verification_status: "pending",
+            }}
+          />
+        </div>
+      </section>
+
+      <section className="mt-10">
+        <h2 className="text-xl font-bold">Specification table</h2>
+        <p className="mt-2 text-sm text-muted">
+          Sample data — design reference only. A missing value renders as
+          “No data”.
+        </p>
+        <div className="mt-4">
+          <SpecTable
+            definitions={SAMPLE_DEFINITIONS}
+            values={SAMPLE_SPEC_VALUES}
+          />
+        </div>
+      </section>
+
+      <section className="mt-10">
+        <h2 className="text-xl font-bold">No products yet</h2>
+        <div className="mt-4">
+          <NoProductsYet categoryName="Photography" />
+        </div>
+      </section>
+
+      <section className="mt-10">
+        <h2 className="text-xl font-bold">Category filters</h2>
+        <div className="mt-4">
+          <CategoryFilters
+            productTypes={[
+              { id: "1", slug: "usb-c-docks", name: "USB-C docks" },
+              { id: "2", slug: "cables", name: "Cables" },
+            ]}
+            activeType=""
+            sort="newest"
+            basePath="/categories/computer-accessories"
+          />
         </div>
       </section>
     </div>

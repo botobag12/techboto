@@ -68,6 +68,8 @@ import { getSupabaseServerClient } from "@/lib/supabase/server";
  * @property {string} status
  * @property {string} verification_status
  * @property {string|null} price_position
+ * @property {{ name: string, slug: string } | null} brands Embedded brand
+ *   (name and slug only) — resolved through the brand_id foreign key.
  */
 
 const CATEGORY_COLUMNS =
@@ -80,7 +82,8 @@ const SPEC_DEFINITION_COLUMNS =
   "difference_threshold_pct, display_order, help_text";
 const PRODUCT_COLUMNS =
   "id, category_id, product_type_id, brand_id, name, model, slug, tagline, " +
-  "description, release_date, status, verification_status, price_position";
+  "description, release_date, status, verification_status, price_position, " +
+  "brands ( name, slug )";
 
 /**
  * All active categories, in display order.
@@ -155,25 +158,59 @@ export async function getSpecDefinitions(productTypeId) {
  * @param {string} [options.categoryId]
  * @param {string} [options.productTypeId]
  * @param {number} [options.limit]
+ * @param {number} [options.offset]
+ * @param {"newest"|"name-asc"|"name-desc"} [options.sort]
  * @returns {Promise<Product[]>}
  */
 export async function getPublishedProducts({
   categoryId,
   productTypeId,
   limit = 24,
+  offset = 0,
+  sort = "newest",
 } = {}) {
   const supabase = await getSupabaseServerClient();
   let query = supabase
     .from("products")
     .select(PRODUCT_COLUMNS)
-    .eq("status", "published")
-    .order("created_at", { ascending: false })
-    .limit(limit);
+    .eq("status", "published");
   if (categoryId) query = query.eq("category_id", categoryId);
   if (productTypeId) query = query.eq("product_type_id", productTypeId);
+  if (sort === "name-asc") {
+    query = query.order("name", { ascending: true });
+  } else if (sort === "name-desc") {
+    query = query.order("name", { ascending: false });
+  } else {
+    query = query.order("created_at", { ascending: false });
+  }
+  query = query.range(offset, offset + limit - 1);
   const { data, error } = await query;
   if (error) throw error;
   return /** @type {Product[]} */ (data ?? []);
+}
+
+/**
+ * Count of published products matching the same filters as
+ * getPublishedProducts. Used for pagination on listing pages.
+ * @param {object} [options]
+ * @param {string} [options.categoryId]
+ * @param {string} [options.productTypeId]
+ * @returns {Promise<number>}
+ */
+export async function getPublishedProductCount({
+  categoryId,
+  productTypeId,
+} = {}) {
+  const supabase = await getSupabaseServerClient();
+  let query = supabase
+    .from("products")
+    .select("id", { count: "exact", head: true })
+    .eq("status", "published");
+  if (categoryId) query = query.eq("category_id", categoryId);
+  if (productTypeId) query = query.eq("product_type_id", productTypeId);
+  const { count, error } = await query;
+  if (error) throw error;
+  return count ?? 0;
 }
 
 /**
