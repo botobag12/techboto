@@ -102,11 +102,14 @@ SELECT id, 'test_number_list', 'TEST number list', 'Testing', 'list', 'number'
   FROM public.product_types WHERE slug = 'mirrorless-camera';
 
 -- An enum definition with no allowed values (the trigger rejects
--- every value for it; V24).
+-- every value for it; V24). NULL is unrepresentable by design — the
+-- specification_definitions_enum_check constraint forbids an enum
+-- without its allowed values — so the fixture uses an empty array,
+-- which the schema allows and the trigger rejects every value against.
 INSERT INTO public.specification_definitions
   (product_type_id, key, label, area, data_type, enum_values, list_element_type)
 SELECT id, 'test_enum_no_values', 'TEST enum with no values', 'Testing',
-       'enum', NULL, NULL
+       'enum', '[]'::jsonb, NULL
   FROM public.product_types WHERE slug = 'mirrorless-camera';
 
 -- One source row, used as the verification evidence in H2.

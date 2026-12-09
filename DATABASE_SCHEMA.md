@@ -238,7 +238,7 @@ A specification row can only reference a definition that belongs to the product'
    - `boolean` → `value_boolean` only;
    - `list` → `value_json` only.
    All other value columns must be NULL.
-2. **Enum membership:** when `data_type = 'enum'`, `value_text` must be an element of the definition's `enum_values` array.
+2. **Enum membership:** when `data_type = 'enum'`, `value_text` must be an element of the definition's `enum_values` array. An enum definition with an empty `enum_values` array is representable (the CHECK only forbids NULL) and rejects every value — that is the "no allowed values" state the validation tests exercise (V24).
 3. **Date shape:** when `data_type = 'date'`, `value_text` must match `YYYY-MM-DD` and be a real calendar date.
 4. **List shape:** when `data_type = 'list'`, `value_json` must be a JSON array, and every element must have the type declared in the definition's `list_element_type` (`string` for `text`, `number` for `number`). An empty array is allowed (it means "none of these").
 5. **Ownership:** enforced by the composite foreign key above; the trigger additionally verifies that the row's `product_type_id` matches the product's, as a defence in depth.

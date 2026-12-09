@@ -78,7 +78,10 @@ const definitions = {
   enumNoValues: {
     key: "test_enum_no_values",
     data_type: "enum",
-    enum_values: null,
+    // No allowed values. NULL is unrepresentable in the database (the
+    // enum CHECK forbids it), so the fixture uses the empty array —
+    // the state both layers must reject every value for.
+    enum_values: [],
     list_element_type: null,
   },
 };
