@@ -1,16 +1,22 @@
 import Link from "next/link";
 import { requireAdmin } from "@/lib/auth/guards.js";
+import AdminNav from "@/components/admin/AdminNav";
 
 // The admin area is never static: every page reads the session.
 export const dynamic = "force-dynamic";
 
+// Admin pages are never indexed (robots.txt also disallows /admin).
+export const metadata = {
+  robots: { index: false, follow: false },
+};
+
 /**
  * Admin area layout.
  *
- * Phase 2 scope is the guard: every /admin page requires an admin
- * session (requireAdmin redirects otherwise). The sections
- * themselves — products, categories, compatibility rules, reported
- * issues, users — land in Phase 4; the nav grows with them.
+ * Every /admin page requires an admin session (requireAdmin
+ * redirects otherwise). The nav lists the sections that exist:
+ * Dashboard and Products in slice 1; specifications, sources/media,
+ * compatibility rules and reported issues arrive in later slices.
  * @param {{children: import("react").ReactNode}} props - The admin
  *   page being rendered.
  * @returns {Promise<import("react").JSX.Element>} The admin shell.
@@ -27,11 +33,7 @@ export default async function AdminLayout({ children }) {
             Back to site
           </Link>
         </div>
-        <nav className="mt-4 flex gap-6 text-sm" aria-label="Admin">
-          <Link href="/admin" className="font-medium text-brand">
-            Dashboard
-          </Link>
-        </nav>
+        <AdminNav />
       </header>
       <main>{children}</main>
     </div>

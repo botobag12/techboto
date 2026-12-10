@@ -83,16 +83,23 @@ Exit criteria: homepage complete per PROJECT_REQUIREMENTS.md §6; all five categ
 
 **Second slice (2026-12-10):** product detail, brand pages, search, six static pages, Product JSON-LD, sitemap brand/product URLs. Playwright re-run (same script, extended): 15 pages × 3 viewports = 45 checks, all 200 with zero horizontal overflow; screenshots in `~/workspace/techboto/design-check/phase3/` and visually checked (search and product-unavailable states render the honest empty state). `sitemap.xml` and `robots.txt` verified 200 by curl (not viewport-checked — raw XML/text does not wrap in the browser). Lint zero errors/warnings; `npm test` 35/35 (28 + 7 new spec-values tests); production build passes (new routes: `/products/[slug]`, `/brands/[slug]`, `/search` dynamic, six static pages). Verified in served HTML: search page carries `noindex, follow`; about page canonical is `https://www.techboto.com/about`. **Still not verified in the sandbox:** the live-data success paths (a real product page with specs/sources/related, a real brand page, real search results) and the 404 for an unknown product/brand slug — with no Supabase keys the sandbox exercises only the "unavailable" state; both need the app's `.env.local` keys or a Vercel preview. Lighthouse ≥ 90 still to run.
 
-## Phase 4 — Administration (not started)
+## Phase 4 — Administration (in progress — slice 1 done 2026-12-10)
 
 Exit criteria: admin can add/edit/publish/unpublish products, manage categories/types/brands/specs/rules/media/sources, verify products, review reported issues — all behind auth + role checks, all audit-logged.
 
-- [ ] Admin dashboard overview
-- [ ] Product management (CRUD, publish flow, verification)
+- [x] Admin dashboard overview
+- [x] Product management (CRUD, publish flow, verification)
 - [ ] Specification definition management
 - [ ] Source and image management (signed uploads, licence registry)
 - [ ] Compatibility rule management
 - [ ] Reported-issues review queue
+
+**Slice 1 (2026-12-10): admin dashboard overview + product management.** Dashboard (`/admin`): counts by product status and verification status, open reported issues, recent audit activity (last 10), quick links; honest empty states. Product management (`/admin/products`, `/admin/products/new`, `/admin/products/[id]`): server-side search/status/verification filters + pagination (12 per page), create/edit forms, spec editor (typed values via the existing `buildSpecValueSchema` Zod validation), source editor (list/add), price editor (view/add/deactivate — exact prices admin-only, never public), publish/unpublish/archive with the server-side publish gate (verification `verified` + ≥1 source + primary image `commercial_use_allowed`, unless an explicit override with a recorded reason — override is audit-logged), verification workflow (status + reviewer note + source; the verification-history trigger records it), on-demand revalidation of `/`, `/categories/[slug]`, `/brands/[slug]`, `/products/[slug]`, `/sitemap.xml` on publish/unpublish/archive. Admin nav extended (Dashboard, Products). No migration created or applied.
+
+- **Audit:** every admin write inserts an explicit app-level audit row (`src/lib/admin/audit.js`) with actor, action, table, record and before/after values. The row-level trigger cannot see the actor through supabase-js: `set_audit_context()` cannot be used via `supabase.rpc()` (migration 0008's own comment — each RPC call is a separate transaction and the settings would be discarded; DATABASE_SCHEMA.md §9 says the same), so trigger-level audit rows fire with actor NULL in this path (the documented fallback). The pooled-`pg` pattern (§9 pattern 1, needs a `DATABASE_URL`/DB password the app does not have) is a future hardening, not a launch requirement.
+- **Verified 2026-12-10:** `npm test` 69/69 (35 pre-existing + 34 new: 8 publish-gate, 5 guard/audit, 21 admin-product incl. gate-refuses-before-any-write and audit-row assertions, all against an in-memory fake Supabase client in `tests/fake-supabase.js`); `npm run lint` zero errors/warnings; production build passes (14 static pages; the four admin routes are dynamic). Playwright smoke (`~/workspace/techboto/phase4-check.js`, screenshots in `~/workspace/techboto/design-check/phase4/`): 12/12 checks — unauthenticated `/admin`, `/admin/products`, `/admin/products/new` and `/admin/products/[id]` all 307-redirect to `/auth/login?next=/admin` (destination 404s — the login page is Phase 8, expected) with zero horizontal overflow at 1440/820/390 px.
+- **Still unverified:** authenticated rendering of the admin pages (no login page, no Supabase keys in the sandbox — needs `.env.local` keys or a Vercel preview); audit rows and the verification-history trigger firing against the live database (the trigger behaviour itself was verified in Phase 2, 33/33); live publish revalidation.
+- **Deliberately not built (later slices):** spec-definition management, sources/media uploads, compatibility-rule management, reported-issues queue (the dashboard only counts open issues). No login page (Phase 8). No new dependencies.
 
 **Tests:** role-guard tests (403 for non-admins); audit log verification; publish flow end-to-end.
 

@@ -1,22 +1,118 @@
+import { getSupabaseAdminClient } from "@/lib/supabase/admin";
+import { getAdminDashboardStats } from "@/lib/admin/products";
+import Card from "@/components/ui/Card";
+import Button from "@/components/ui/Button";
+import Table from "@/components/ui/Table";
+import EmptyState from "@/components/ui/EmptyState";
+
 /**
- * Admin dashboard (placeholder).
+ * Admin dashboard overview (Phase 4, slice 1).
  *
- * Phase 2 provides the layout guard and role checks; the dashboard
- * itself — catalogue management, compatibility rules, reported
- * issues, users and the audit log — is built in Phase 4. This page
- * exists so the guard is exercisable end to end.
- * @returns {import("react").JSX.Element} The placeholder dashboard.
+ * Counts from the live database via the service-role client:
+ * products by status and by verification status, open reported
+ * issues, and the ten most recent audit rows. With zero products
+ * the counts read 0 and the lists are honest empty states — nothing
+ * is invented to fill the gap.
+ * @returns {Promise<import("react").JSX.Element>}
  */
-export default function AdminDashboardPage() {
+export const metadata = {
+  title: "Dashboard | TechBoto Admin",
+};
+
+/**
+ * Admin dashboard overview: counts by product status and
+ * verification status, open reported issues, recent audit activity
+ * and quick links. With no products yet every section is an honest
+ * empty state. Reads go through the service-role client, behind
+ * requireAdmin() in the layout.
+ * @returns {Promise<import("react").ReactElement>} The dashboard.
+ */
+export default async function AdminDashboardPage() {
+  let stats = null;
+  let loadError = null;
+  try {
+    stats = await getAdminDashboardStats(getSupabaseAdminClient());
+  } catch (error) {
+    loadError = error instanceof Error ? error.message : "Unknown error.";
+  }
+
+  if (!stats) {
+    return (
+      <div>
+        <h2 className="text-xl font-semibold text-ink">Dashboard</h2>
+        <EmptyState
+          title="Admin data unavailable"
+          description={`The dashboard could not load its counts: ${loadError}`}
+        />
+      </div>
+    );
+  }
+
+  const countRow = (label, value) => (
+    <p className="flex items-baseline justify-between border-b border-line py-2 text-sm last:border-b-0">
+      <span className="text-muted">{label}</span>
+      <span className="tnum text-lg font-semibold text-ink">{value}</span>
+    </p>
+  );
+
   return (
     <div>
-      <h2 className="text-xl font-semibold text-ink">Dashboard</h2>
-      <p className="mt-2 max-w-2xl text-muted">
-        The admin dashboard lands in Phase 4: product and category
-        management, compatibility rules, reported data issues, user
-        management and the audit log. If you can read this, the admin
-        guard is working — only signed-in admins reach this page.
-      </p>
+      <div className="flex flex-wrap items-center justify-between gap-4">
+        <h2 className="text-xl font-semibold text-ink">Dashboard</h2>
+        <div className="flex gap-2">
+          <Button href="/admin/products" variant="secondary">
+            Manage products
+          </Button>
+          <Button href="/admin/products/new">Add product</Button>
+        </div>
+      </div>
+
+      <div className="mt-6 grid gap-4 md:grid-cols-3">
+        <Card title="Products by status">
+          {countRow("Draft", stats.byStatus.draft)}
+          {countRow("Published", stats.byStatus.published)}
+          {countRow("Archived", stats.byStatus.archived)}
+        </Card>
+        <Card title="Products by verification">
+          {countRow("Unverified", stats.byVerification.unverified)}
+          {countRow("Pending", stats.byVerification.pending)}
+          {countRow("Verified", stats.byVerification.verified)}
+          {countRow("Disputed", stats.byVerification.disputed)}
+        </Card>
+        <Card title="Reported issues">
+          {countRow("Open", stats.openIssues)}
+          <p className="mt-2 text-sm text-muted">
+            The reported-issues review queue arrives in a later Phase 4
+            slice.
+          </p>
+        </Card>
+      </div>
+
+      <div className="mt-8">
+        <h3 className="text-lg font-semibold text-ink">Recent activity</h3>
+        {stats.recentAudit.length === 0 ? (
+          <div className="mt-3">
+            <EmptyState
+              title="No admin activity yet"
+              description="Audit rows appear here once an admin creates, updates, publishes or verifies a product."
+            />
+          </div>
+        ) : (
+          <div className="mt-3">
+            <Table
+              caption="Most recent admin audit rows"
+              headers={["Action", "Table", "Record", "Actor", "When"]}
+              rows={stats.recentAudit.map((row) => [
+                row.action,
+                row.table_name ?? "—",
+                row.record_id ? row.record_id.slice(0, 8) : "—",
+                row.actor_id ? row.actor_id.slice(0, 8) : "—",
+                new Date(row.created_at).toLocaleString(),
+              ])}
+            />
+          </div>
+        )}
+      </div>
     </div>
   );
 }

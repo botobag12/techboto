@@ -1,6 +1,9 @@
 import { redirect } from "next/navigation";
 import { getSupabaseServerClient } from "../supabase/server.js";
-import { isAdmin } from "./roles.js";
+import { decideAdminAccess } from "./access.js";
+
+// Re-exported so existing callers keep one import site.
+export { decideAdminAccess } from "./access.js";
 
 /**
  * Server-side auth guards for the admin area (ARCHITECTURE.md §7,
@@ -20,12 +23,29 @@ import { isAdmin } from "./roles.js";
 
 /**
  * Load the signed-in user and their role, if any.
+ *
+ * When Supabase is not configured at all there can be no session,
+ * so this returns null (and the caller redirects to sign-in) instead
+ * of throwing — the admin area is unreachable without a session
+ * either way, and the sandbox exercises the redirect path this way.
+ * Any other failure (network, malformed session) still throws.
  * @returns {Promise<{user: import("@supabase/supabase-js").User,
  *   role: string | null} | null>} The user and role, or null when
  *   there is no session.
  */
 export async function getCurrentUserWithRole() {
-  const supabase = await getSupabaseServerClient();
+  let supabase;
+  try {
+    supabase = await getSupabaseServerClient();
+  } catch (error) {
+    if (
+      error instanceof Error &&
+      error.message.includes("not configured")
+    ) {
+      return null;
+    }
+    throw error;
+  }
   const {
     data: { user },
   } = await supabase.auth.getUser();
@@ -40,6 +60,11 @@ export async function getCurrentUserWithRole() {
   return { user, role: account?.role ?? null };
 }
 
+/* The guard decision itself lives in src/lib/auth/access.js — a
+ * module with no Next.js imports, so the behaviour is unit-tested
+ * without mocking Next.js internals (tests/admin-guards.test.js).
+ * requireAdmin() below applies the decision with real redirects. */
+
 /**
  * Require an admin session. Used by the admin layout (and, in
  * Phase 4, by admin Route Handlers).
@@ -52,12 +77,12 @@ export async function getCurrentUserWithRole() {
  *   role: "admin"}>} The admin user.
  */
 export async function requireAdmin() {
-  const current = await getCurrentUserWithRole();
-  if (!current) {
+  const decision = decideAdminAccess(await getCurrentUserWithRole());
+  if (decision.action === "redirect-login") {
     redirect("/auth/login?next=/admin");
   }
-  if (!isAdmin(current.role)) {
+  if (decision.action === "redirect-home") {
     redirect("/");
   }
-  return { user: current.user, role: "admin" };
+  return { user: decision.user, role: "admin" };
 }

@@ -1,0 +1,40 @@
+"use client";
+
+import Link from "next/link";
+import { usePathname } from "next/navigation";
+
+/**
+ * Admin section navigation, with the current section highlighted.
+ * Only links to pages that exist (Dashboard, Products); the nav
+ * grows as Phase 4 slices land (specifications, sources/media,
+ * compatibility rules, reported issues).
+ * @returns {import("react").ReactElement}
+ */
+export default function AdminNav() {
+  const pathname = usePathname();
+  const link = (href, label) => {
+    const active =
+      href === "/admin" ? pathname === "/admin" : pathname.startsWith(href);
+    return (
+      <Link
+        key={href}
+        href={href}
+        aria-current={active ? "page" : undefined}
+        className={
+          active
+            ? "font-medium text-brand"
+            : "text-muted hover:text-brand"
+        }
+      >
+        {label}
+      </Link>
+    );
+  };
+
+  return (
+    <nav className="mt-4 flex gap-6 text-sm" aria-label="Admin">
+      {link("/admin", "Dashboard")}
+      {link("/admin/products", "Products")}
+    </nav>
+  );
+}
