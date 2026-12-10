@@ -1,6 +1,7 @@
 import { defineConfig } from "sanity";
 import { structureTool } from "sanity/structure";
 import guide from "./schemas/guide";
+import post from "./schemas/post";
 import categoryIntro from "./schemas/categoryIntro";
 import methodologyPage from "./schemas/methodologyPage";
 import helpPage from "./schemas/helpPage";
@@ -21,6 +22,6 @@ export default defineConfig({
   basePath: "/studio",
   plugins: [structureTool()],
   schema: {
-    types: [guide, categoryIntro, methodologyPage, helpPage],
+    types: [guide, post, categoryIntro, methodologyPage, helpPage],
   },
 });

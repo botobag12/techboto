@@ -55,6 +55,51 @@ export default defineType({
       of: [{ type: "string" }],
     }),
     defineField({
+      name: "seoTitle",
+      title: "SEO title",
+      type: "string",
+      validation: (rule) => rule.max(60),
+    }),
+    defineField({
+      name: "seoDescription",
+      title: "SEO description",
+      type: "text",
+      rows: 2,
+      validation: (rule) => rule.max(160),
+    }),
+    defineField({
+      name: "featuredImage",
+      title: "Featured image",
+      type: "image",
+      options: { hotspot: true },
+    }),
+    defineField({
+      name: "steps",
+      title: "Steps",
+      description:
+        "Only for genuinely step-by-step guides. Each step renders as a numbered list on the guide page and drives HowTo structured data.",
+      type: "array",
+      of: [
+        {
+          type: "object",
+          fields: [
+            defineField({
+              name: "title",
+              title: "Step title",
+              type: "string",
+              validation: (rule) => rule.required(),
+            }),
+            defineField({
+              name: "text",
+              title: "Step text",
+              type: "text",
+              validation: (rule) => rule.required(),
+            }),
+          ],
+        },
+      ],
+    }),
+    defineField({
       name: "publishedAt",
       title: "Published at",
       type: "datetime",

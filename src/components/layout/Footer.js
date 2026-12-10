@@ -7,6 +7,8 @@ const COLUMNS = [
       { label: "All categories", href: "/categories" },
       { label: "Compare products", href: "/compare" },
       { label: "Check compatibility", href: "/compatibility" },
+      { label: "Buying guides", href: "/guides" },
+      { label: "Blog", href: "/blog" },
       { label: "Search", href: "/search" },
     ],
   },

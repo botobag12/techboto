@@ -426,13 +426,16 @@ export default async function Home() {
         </div>
       </section>
 
-      {/* Buying guides — editorial content (Sanity, Phase 7). The
-          Guides navigation link stays hidden until the /guides route
-          exists, so this section has no link out for now. */}
+      {/* Buying guides — editorial content (Sanity, Phase 7). */}
       <section className="mx-auto max-w-6xl px-4 py-14 md:py-16">
-        <div>
-          <p className="eyebrow">Learn before you buy</p>
-          <h2 className="mt-2 text-2xl font-bold md:text-3xl">Buying guides</h2>
+        <div className="flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <p className="eyebrow">Learn before you buy</p>
+            <h2 className="mt-2 text-2xl font-bold md:text-3xl">Buying guides</h2>
+          </div>
+          <Link href="/guides" className="text-sm font-medium text-brand hover:underline">
+            All guides →
+          </Link>
         </div>
         <div className="mt-8">
           {guides.length > 0 ? (
