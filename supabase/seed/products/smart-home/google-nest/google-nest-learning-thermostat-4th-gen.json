@@ -1,0 +1,118 @@
+{
+  "brand": {
+    "country_of_origin": "US",
+    "description": "Google's smart home brand, maker of Nest thermostats, doorbells, cameras and speakers.",
+    "name": "Google Nest",
+    "slug": "google-nest",
+    "website_url": "https://store.google.com"
+  },
+  "media": {
+    "alt_text": "Google Nest Learning Thermostat 4th gen in Polished Obsidian showing 70 degrees, front view",
+    "attribution_required": false,
+    "attribution_text": null,
+    "caption": null,
+    "commercial_use_allowed": true,
+    "filename": "google-nest-learning-thermostat-4th-gen.png",
+    "licence": "Manufacturer media use",
+    "licence_evidence_url": "https://policies.google.com/terms",
+    "original_url": "https://lh3.googleusercontent.com/XxwSWRqofPLTTO09iEw_xxknHCHTA_rYl59Ru4CYVAcJEuExZMJeRZhQqs3lQ6aQ5Rt2r9rUm306kzzhXa0dSHk12h75-yTgLg4=rj-sc0xffffffff",
+    "source_name": "Google Store product page",
+    "permission_reference": "Owner decision 2026-12-10: editorial / nominative fair use — manufacturer product photo used to identify the product on a comparison page, with source and licence evidence recorded; remove immediately if the brand objects."
+  },
+  "price": {
+    "collected_at": "2026-12-10T00:00:00Z",
+    "currency": "USD",
+    "merchant_name": "Google Store",
+    "merchant_url": "https://store.google.com/us/product/nest_learning_thermostat_4th_gen?hl=en-US",
+    "permission_reference": "Manufacturer list price as published on store.google.com (holiday deal, $50 off the $279.99 list price, ends 2026-01-06)",
+    "price": 229.99,
+    "source_type": "manual_entry"
+  },
+  "product": {
+    "category_slug": "smart-home",
+    "description": "A learning thermostat that builds its own schedule from your routine, manages heating and cooling room by room with an included temperature sensor, and works with Google Home and Matter-enabled apps.",
+    "model": "Nest Learning Thermostat (4th gen)",
+    "name": "Nest Learning Thermostat (4th gen)",
+    "price_position": null,
+    "product_type_slug": "home-automation-device",
+    "slug": "google-nest-learning-thermostat-4th-gen",
+    "tagline": "Self-programming thermostat with a borderless display and Matter support."
+  },
+  "sources": [
+    {
+      "accessed_at": "2026-12-10",
+      "notes": "Listed at $229.99 on a $50 holiday deal (list price $279.99) on 2026-12-10; Matter-certified.",
+      "publisher": "Google",
+      "source_type": "manufacturer_website",
+      "title": "Nest Learning Thermostat (4th gen)",
+      "url": "https://store.google.com/us/product/nest_learning_thermostat_4th_gen?hl=en-US"
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "notes": "Wi-Fi 802.11n 2.4/5 GHz; power from HVAC wiring with built-in rechargeable lithium battery; works with Google Home and Matter.",
+      "publisher": "Google",
+      "source_type": "manufacturer_spec_sheet",
+      "title": "Nest Learning Thermostat (4th gen) tech specs",
+      "url": "https://store.google.com/product/nest_learning_thermostat_4th_gen_specs?hl=en-US"
+    },
+    {
+      "source_type": "manufacturer_website",
+      "title": "Compare Google Nest smart thermostat specs",
+      "url": "https://store.google.com/ca/magazine/compare_thermostats?hl=en-GB",
+      "publisher": "Google Nest",
+      "accessed_at": "2026-12-10",
+      "notes": ""
+    }
+  ],
+  "specs": [
+    {
+      "accessed_at": "2026-12-10",
+      "key": "protocols",
+      "source_title": "Nest Learning Thermostat (4th gen) tech specs",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://store.google.com/product/nest_learning_thermostat_4th_gen_specs?hl=en-US",
+      "value": [
+        "Wi-Fi",
+        "Matter"
+      ]
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "display": "No — set up and controlled in the Google Home app",
+      "key": "hub_required",
+      "source_title": "Nest Learning Thermostat (4th gen)",
+      "source_type": "manufacturer_website",
+      "source_url": "https://store.google.com/us/product/nest_learning_thermostat_4th_gen?hl=en-US",
+      "value": false
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "matter_support",
+      "source_title": "Nest Learning Thermostat (4th gen)",
+      "source_type": "manufacturer_website",
+      "source_url": "https://store.google.com/us/product/nest_learning_thermostat_4th_gen?hl=en-US",
+      "value": true
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "voice_assistants",
+      "source_title": "Compare Google Nest smart thermostat specs",
+      "source_type": "manufacturer_website",
+      "source_url": "https://store.google.com/ca/magazine/compare_thermostats?hl=en-GB",
+      "value": [
+        "Google Assistant",
+        "Amazon Alexa",
+        "Apple HomeKit"
+      ]
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "display": "HVAC system wiring (24V) with built-in rechargeable battery",
+      "key": "power_source",
+      "source_title": "Nest Learning Thermostat (4th gen) tech specs",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://store.google.com/product/nest_learning_thermostat_4th_gen_specs?hl=en-US",
+      "value": "Mains"
+    }
+  ]
+}

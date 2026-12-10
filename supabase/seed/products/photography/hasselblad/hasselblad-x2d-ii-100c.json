@@ -1,0 +1,166 @@
+{
+  "brand": {
+    "country_of_origin": "SE",
+    "description": "Swedish manufacturer of medium format cameras, lenses and imaging equipment.",
+    "name": "Hasselblad",
+    "slug": "hasselblad",
+    "website_url": "https://www.hasselblad.com"
+  },
+  "media": {
+    "alt_text": "Hasselblad X2D II 100C medium format mirrorless camera body, front view",
+    "attribution_required": false,
+    "attribution_text": null,
+    "caption": null,
+    "commercial_use_allowed": true,
+    "filename": "hasselblad-x2d-ii-100c.png",
+    "licence": "Manufacturer media use",
+    "licence_evidence_url": "https://store-eu.hasselblad.com/policies/terms-of-service",
+    "original_url": "https://store-na.hasselblad.com/cdn/shop/files/4x_330x330.png?v=1755945272",
+    "source_name": "Hasselblad US store product page",
+    "permission_reference": "Owner decision 2026-12-10: editorial / nominative fair use — manufacturer product photo used to identify the product on a comparison page, with source and licence evidence recorded; remove immediately if the brand objects."
+  },
+  "price": {
+    "collected_at": "2026-12-10T00:00:00Z",
+    "currency": "USD",
+    "merchant_name": "Hasselblad",
+    "merchant_url": "https://store-na.hasselblad.com/products/x2d-ii-100c",
+    "permission_reference": "Manufacturer price as published on store-na.hasselblad.com (current price $7,799; launch price was $7,399)",
+    "price": 7799,
+    "source_type": "manual_entry"
+  },
+  "product": {
+    "category_slug": "photography",
+    "description": "Hasselblad's second-generation 100-megapixel medium format flagship, adding continuous autofocus with LiDAR, 10-stop in-body stabilisation and end-to-end HDR to a stills-only body with 1 TB of internal storage.",
+    "model": "X2D II 100C",
+    "name": "X2D II 100C",
+    "price_position": null,
+    "product_type_slug": "mirrorless-camera",
+    "slug": "hasselblad-x2d-ii-100c",
+    "tagline": "Hasselblad's 100-megapixel medium format flagship with true end-to-end HDR and 10-stop stabilisation."
+  },
+  "sources": [
+    {
+      "accessed_at": "2026-12-10",
+      "notes": "100 MP BSI CMOS 43.8 x 32.9 mm; ISO 50-25600; 425 PDAF zones; up to 3 fps in AF-C continuous drive; 5-axis 10-stop IBIS; 327 shots CIPA (466 with preview Hold and HDR off); 730 g body only; CFexpress Type B + built-in 1 TB SSD; 5.76-million-dot EVF; no video recording in the datasheet.",
+      "publisher": "Hasselblad",
+      "source_type": "manufacturer_spec_sheet",
+      "title": "X2D II 100C Datasheet",
+      "url": "https://cdn.hasselblad.com/f/77891/84af8a3484/x2d_ii_100c_datasheet_multi_202610.pdf"
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "notes": "Current price $7,799 USD (was $7,399), In stock.",
+      "publisher": "Hasselblad",
+      "source_type": "manufacturer_website",
+      "title": "X2D II 100C — Hasselblad US",
+      "url": "https://store-na.hasselblad.com/products/x2d-ii-100c"
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "notes": "Compare table: X2D II 100C vs X2D 100C vs 907X & CFV 100C; X2D 100C Out of stock.",
+      "publisher": "Hasselblad",
+      "source_type": "manufacturer_website",
+      "title": "Medium Format Cameras — Hasselblad US",
+      "url": "https://store-na.hasselblad.com/collections/cameras"
+    }
+  ],
+  "specs": [
+    {
+      "accessed_at": "2026-12-10",
+      "key": "sensor_size",
+      "source_title": "X2D II 100C Datasheet",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://cdn.hasselblad.com/f/77891/84af8a3484/x2d_ii_100c_datasheet_multi_202610.pdf",
+      "value": "Medium format"
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "display": "100 MP",
+      "key": "sensor_resolution_mp",
+      "source_title": "X2D II 100C Datasheet",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://cdn.hasselblad.com/f/77891/84af8a3484/x2d_ii_100c_datasheet_multi_202610.pdf",
+      "value": 100
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "iso_min",
+      "source_title": "X2D II 100C Datasheet",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://cdn.hasselblad.com/f/77891/84af8a3484/x2d_ii_100c_datasheet_multi_202610.pdf",
+      "value": 50
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "iso_max",
+      "source_title": "X2D II 100C Datasheet",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://cdn.hasselblad.com/f/77891/84af8a3484/x2d_ii_100c_datasheet_multi_202610.pdf",
+      "value": 25600
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "has_ibis",
+      "source_title": "X2D II 100C Datasheet",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://cdn.hasselblad.com/f/77891/84af8a3484/x2d_ii_100c_datasheet_multi_202610.pdf",
+      "value": true
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "display": "425 PDAF zones",
+      "key": "autofocus_points",
+      "source_title": "X2D II 100C Datasheet",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://cdn.hasselblad.com/f/77891/84af8a3484/x2d_ii_100c_datasheet_multi_202610.pdf",
+      "value": 425
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "display": "3 fps (AF-C, continuous drive)",
+      "key": "continuous_fps",
+      "source_title": "X2D II 100C Datasheet",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://cdn.hasselblad.com/f/77891/84af8a3484/x2d_ii_100c_datasheet_multi_202610.pdf",
+      "value": 3
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "display": "327 shots (CIPA; 466 with preview Hold and HDR off)",
+      "key": "battery_life_shots",
+      "source_title": "X2D II 100C Datasheet",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://cdn.hasselblad.com/f/77891/84af8a3484/x2d_ii_100c_datasheet_multi_202610.pdf",
+      "value": 327
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "display": "730 g (body only)",
+      "key": "weight_g",
+      "source_title": "X2D II 100C Datasheet",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://cdn.hasselblad.com/f/77891/84af8a3484/x2d_ii_100c_datasheet_multi_202610.pdf",
+      "value": 730
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "display": "CFexpress Type B + built-in 1 TB SSD",
+      "key": "memory_card_slots",
+      "source_title": "X2D II 100C Datasheet",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://cdn.hasselblad.com/f/77891/84af8a3484/x2d_ii_100c_datasheet_multi_202610.pdf",
+      "value": [
+        "CFexpress Type B"
+      ]
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "display": "5.76 million dots",
+      "key": "evf_resolution",
+      "source_title": "X2D II 100C Datasheet",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://cdn.hasselblad.com/f/77891/84af8a3484/x2d_ii_100c_datasheet_multi_202610.pdf",
+      "value": 5760000
+    }
+  ]
+}

@@ -1,5 +1,6 @@
 import Card from "@/components/ui/Card";
 import Badge from "@/components/ui/Badge";
+import { productCardImage } from "@/lib/products/media";
 
 export const PRICE_POSITION_LABELS = {
   cheaper: "Cheaper than similar products",
@@ -9,11 +10,13 @@ export const PRICE_POSITION_LABELS = {
 };
 
 /**
- * ProductCard — one product in a listing grid. Shows the brand, name,
- * model, tagline and the relative price position only — never an exact
- * price (PROJECT_REQUIREMENTS.md §10). The whole card links to the
- * product detail page (`/products/[slug]`, built in a later Phase 3
- * slice); with no published products yet, no card is rendered.
+ * ProductCard — one product in a listing grid. Shows the primary
+ * product photo (or the neutral "Product image not yet available"
+ * placeholder when there is none), the brand, name, model, tagline
+ * and the relative price position only — never an exact price
+ * (PROJECT_REQUIREMENTS.md §10). The whole card links to the product
+ * detail page (`/products/[slug]`, built in a later Phase 3 slice);
+ * with no published products yet, no card is rendered.
  * @param {object} props
  * @param {import("@/lib/products/queries").Product} props.product
  * @returns {import("react").ReactElement}
@@ -23,9 +26,25 @@ export default function ProductCard({ product }) {
   const priceLabel = product.price_position
     ? PRICE_POSITION_LABELS[product.price_position]
     : null;
+  const image = productCardImage(product);
 
   return (
     <Card href={`/products/${product.slug}`}>
+      {image ? (
+        <div className="mb-4 overflow-hidden rounded-lg border border-line bg-surface">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={image.src}
+            alt={image.alt}
+            className="aspect-[4/3] w-full object-contain"
+            loading="lazy"
+          />
+        </div>
+      ) : (
+        <div className="mb-4 flex aspect-[4/3] w-full items-center justify-center rounded-lg border border-dashed border-line bg-surface px-4 text-center text-sm text-muted">
+          Product image not yet available
+        </div>
+      )}
       <div className="flex flex-wrap items-center gap-2">
         {brandName ? (
           <span className="text-sm font-medium text-brand">{brandName}</span>

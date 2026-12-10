@@ -1,0 +1,125 @@
+{
+  "brand": {
+    "country_of_origin": "CN",
+    "description": "Smart home brand from Lumi United Technology, maker of Zigbee, Thread and Matter sensors, hubs and controllers.",
+    "name": "Aqara",
+    "slug": "aqara",
+    "website_url": "https://www.aqara.com"
+  },
+  "media": {
+    "alt_text": "Aqara Door and Window Sensor P2, white sensor unit and magnet, front view",
+    "attribution_required": false,
+    "attribution_text": null,
+    "caption": null,
+    "commercial_use_allowed": true,
+    "filename": "aqara-door-window-sensor-p2.png",
+    "licence": "Manufacturer media use",
+    "licence_evidence_url": "https://us.aqara.com/policies/terms-of-service",
+    "original_url": "https://us.aqara.com/cdn/shop/files/Aqara_Door_and_Window_Sensor_P2.webp?v=1728699374&width=800",
+    "source_name": "Aqara US store (Shopify CDN)",
+    "permission_reference": "Owner decision 2026-12-10: editorial / nominative fair use — manufacturer product photo used to identify the product on a comparison page, with source and licence evidence recorded; remove immediately if the brand objects."
+  },
+  "price": {
+    "collected_at": "2026-12-10T00:00:00Z",
+    "currency": "USD",
+    "merchant_name": "Aqara",
+    "merchant_url": "https://us.aqara.com/products/door-and-window-sensor-p2",
+    "permission_reference": "Manufacturer list price as published on us.aqara.com",
+    "price": 29.99,
+    "source_type": "manual_entry"
+  },
+  "product": {
+    "category_slug": "smart-home",
+    "description": "A battery-powered contact sensor that reports open and closed status over Matter and Thread, with a high-precision Hall sensor and adjustable detection sensitivity.",
+    "model": "DW-S02E/DW-S02D",
+    "name": "Door and Window Sensor P2",
+    "price_position": null,
+    "product_type_slug": "smart-sensor",
+    "slug": "aqara-door-window-sensor-p2",
+    "tagline": "Matter over Thread contact sensor for doors, windows and drawers."
+  },
+  "sources": [
+    {
+      "accessed_at": "2026-12-10",
+      "notes": "In stock at $29.99 USD on 2026-12-10; page states a Thread Border Router is required.",
+      "publisher": "Aqara",
+      "source_type": "manufacturer_website",
+      "title": "Door and Window Sensor P2 product page",
+      "url": "https://us.aqara.com/products/door-and-window-sensor-p2"
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "notes": "Model DW-S02E/DW-S02D; CR123A battery; Thread and BLE; operating temperature -10 °C to 50 °C.",
+      "publisher": "Aqara",
+      "source_type": "manufacturer_spec_sheet",
+      "title": "Door and Window Sensor P2 Specs",
+      "url": "https://www.aqara.com/us/product/door-and-window-sensor-p2/specs/"
+    },
+    {
+      "source_type": "manufacturer_website",
+      "title": "Door and Window Sensor P2",
+      "url": "https://eu.aqara.com/en-eu/products/aqara-door-and-window-sensor-p2",
+      "publisher": "Aqara",
+      "accessed_at": "2026-12-10",
+      "notes": ""
+    }
+  ],
+  "specs": [
+    {
+      "accessed_at": "2026-12-10",
+      "key": "protocols",
+      "source_title": "Door and Window Sensor P2 Specs",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://www.aqara.com/us/product/door-and-window-sensor-p2/specs/",
+      "value": [
+        "Thread",
+        "Bluetooth"
+      ]
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "display": "Yes — a Matter-compatible Thread Border Router is required",
+      "key": "hub_required",
+      "source_title": "Door and Window Sensor P2",
+      "source_type": "manufacturer_website",
+      "source_url": "https://www.aqara.com/us/product/door-and-window-sensor-p2/specs/",
+      "value": true
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "matter_support",
+      "source_title": "Door and Window Sensor P2",
+      "source_type": "manufacturer_website",
+      "source_url": "https://us.aqara.com/products/door-and-window-sensor-p2",
+      "value": true
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "voice_assistants",
+      "source_title": "Door and Window Sensor P2",
+      "source_type": "manufacturer_website",
+      "source_url": "https://eu.aqara.com/en-eu/products/aqara-door-and-window-sensor-p2",
+      "value": [
+        "Amazon Alexa",
+        "Google Assistant",
+        "Apple HomeKit"
+      ]
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "power_source",
+      "source_title": "Door and Window Sensor P2 Specs",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://www.aqara.com/us/product/door-and-window-sensor-p2/specs/",
+      "value": "Battery"
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "operating_temperature_range",
+      "source_title": "Door and Window Sensor P2 Specs",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://www.aqara.com/us/product/door-and-window-sensor-p2/specs/",
+      "value": "-10 °C ~ 50 °C (14 °F ~ 122 °F)"
+    }
+  ]
+}

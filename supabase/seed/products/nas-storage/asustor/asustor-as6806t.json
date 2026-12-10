@@ -1,0 +1,187 @@
+{
+  "brand": {
+    "country_of_origin": "TW",
+    "description": "Taiwanese manufacturer of network-attached storage devices, a subsidiary of ASUS.",
+    "name": "ASUSTOR",
+    "slug": "asustor",
+    "website_url": "https://www.asustor.com"
+  },
+  "media": {
+    "alt_text": "ASUSTOR Lockerstor 6 Gen3 six-bay NAS, front three-quarter view",
+    "attribution_required": false,
+    "attribution_text": null,
+    "caption": null,
+    "commercial_use_allowed": true,
+    "filename": "asustor-as6806t.png",
+    "licence": "ASUSTOR Terms of Use — all site content protected by copyright",
+    "licence_evidence_url": "https://www.asustor.com/terms_of_use",
+    "original_url": "https://www.asustor.com/images/feature/content_img/AS6806T/banner_model.png",
+    "source_name": "ASUSTOR product page",
+    "permission_reference": "Owner decision 2026-12-10: editorial / nominative fair use — manufacturer product photo used to identify the product on a comparison page, with source and licence evidence recorded; remove immediately if the brand objects."
+  },
+  "price": {
+    "collected_at": "2026-12-10T00:00:00Z",
+    "currency": "USD",
+    "merchant_name": "ASUSTOR",
+    "merchant_url": "https://www.asustor.com/news/news_detail?id=33026",
+    "permission_reference": "Manufacturer MSRP as published in ASUSTOR's official launch press release",
+    "price": 1499,
+    "source_type": "manual_entry"
+  },
+  "product": {
+    "category_slug": "nas-storage",
+    "description": "A six-bay desktop NAS powered by an AMD Ryzen V3C14 processor with 16GB of ECC DDR5 memory, dual 10-Gigabit and dual 5-Gigabit Ethernet, four M.2 NVMe slots and two USB4 ports.",
+    "model": "AS6806T",
+    "name": "Lockerstor 6 Gen3 (AS6806T)",
+    "price_position": null,
+    "product_type_slug": "nas-device",
+    "release_date": "2024-10-08",
+    "slug": "asustor-as6806t",
+    "tagline": "Six-bay NAS with AMD Ryzen, dual 10GbE and USB4."
+  },
+  "sources": [
+    {
+      "accessed_at": "2026-12-10",
+      "notes": "",
+      "publisher": "ASUSTOR",
+      "source_type": "manufacturer_website",
+      "title": "LOCKERSTOR 6 Gen3 (AS6806T) product page",
+      "url": "https://www.asustor.com/en/product/AS6806T"
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "notes": "",
+      "publisher": "ASUSTOR",
+      "source_type": "manufacturer_spec_sheet",
+      "title": "AS6806T hardware specification",
+      "url": "https://www.asustor.com/product/spec?p_id=87"
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "notes": "Launch date and MSRP source.",
+      "publisher": "ASUSTOR",
+      "source_type": "press_release",
+      "title": "The Lockerstor Gen3 is Ryzen Up to the Challenge!",
+      "url": "https://www.asustor.com/news/news_detail?id=33026"
+    }
+  ],
+  "specs": [
+    {
+      "accessed_at": "2026-12-10",
+      "key": "drive_bays",
+      "source_title": "AS6806T hardware specification",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://www.asustor.com/product/spec?p_id=87",
+      "value": 6
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "supported_drive_types",
+      "source_title": "AS6806T hardware specification",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://www.asustor.com/product/spec?p_id=87",
+      "value": [
+        "3.5-inch SATA HDD",
+        "2.5-inch SATA HDD",
+        "2.5-inch SATA SSD",
+        "M.2 2280 NVMe SSD"
+      ]
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "drive_interface",
+      "source_title": "AS6806T hardware specification",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://www.asustor.com/product/spec?p_id=87",
+      "value": "SATA + NVMe"
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "max_memory_gb",
+      "source_title": "AS6806T hardware specification",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://www.asustor.com/product/spec?p_id=87",
+      "value": 64
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "cpu_model",
+      "source_title": "AS6806T hardware specification",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://www.asustor.com/product/spec?p_id=87",
+      "value": "AMD Ryzen V3C14"
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "network_ports",
+      "source_title": "AS6806T hardware specification",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://www.asustor.com/product/spec?p_id=87",
+      "value": [
+        "2 x 10GbE RJ-45",
+        "2 x 5GbE RJ-45"
+      ]
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "max_network_speed_gbps",
+      "source_title": "AS6806T hardware specification",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://www.asustor.com/product/spec?p_id=87",
+      "value": 10
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "supported_raid",
+      "source_title": "AS6806T hardware specification",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://www.asustor.com/product/spec?p_id=87",
+      "value": [
+        "Single",
+        "JBOD",
+        "RAID 0",
+        "RAID 1",
+        "RAID 5",
+        "RAID 6",
+        "RAID 10"
+      ]
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "display": "108 TB",
+      "key": "max_raw_capacity_tb",
+      "source_title": "AS6806T hardware specification",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://www.asustor.com/product/spec?p_id=87",
+      "value": 108
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "usb_ports",
+      "source_title": "AS6806T hardware specification",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://www.asustor.com/product/spec?p_id=87",
+      "value": [
+        "3 x USB-A 3.2 Gen 2 (10 Gbps)",
+        "2 x USB-C USB4 (40 Gbps)"
+      ]
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "pcie_slots",
+      "source_title": "AS6806T hardware specification",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://www.asustor.com/product/spec?p_id=87",
+      "value": 1
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "display": "18.1 dB (HDD idle)",
+      "key": "noise_level_db",
+      "source_title": "AS6806T hardware specification",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://www.asustor.com/product/spec?p_id=87",
+      "value": 18.1
+    }
+  ]
+}

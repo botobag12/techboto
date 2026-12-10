@@ -1,0 +1,116 @@
+{
+  "brand": {
+    "country_of_origin": "US",
+    "description": "American technology company; maker of the Microsoft Adaptive Accessories range for people with limited mobility.",
+    "name": "Microsoft",
+    "slug": "microsoft",
+    "website_url": "https://www.microsoft.com"
+  },
+  "media": {
+    "alt_text": "Microsoft Adaptive Hub, slim black bar with five 3.5 mm switch ports",
+    "attribution_required": false,
+    "attribution_text": null,
+    "caption": null,
+    "commercial_use_allowed": true,
+    "filename": "microsoft-adaptive-hub.jpg",
+    "licence": "Manufacturer media use",
+    "licence_evidence_url": "https://www.microsoft.com/en-us/legal/terms-of-use",
+    "original_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/BuyBox-A8P-B00",
+    "source_name": "Microsoft Store",
+    "permission_reference": "Owner decision 2026-12-10: editorial / nominative fair use — manufacturer product photo used to identify the product on a comparison page, with source and licence evidence recorded; remove immediately if the brand objects."
+  },
+  "price": {
+    "collected_at": "2026-12-10T00:00:00Z",
+    "currency": "USD",
+    "merchant_name": "Microsoft",
+    "merchant_url": "https://www.microsoft.com/en-us/d/microsoft-adaptive-hub-for-business/8ML5J0ZG1HKZ/2Z8N",
+    "permission_reference": "Manufacturer list price as published on microsoft.com",
+    "price": 99.99,
+    "source_type": "manual_entry"
+  },
+  "product": {
+    "category_slug": "assistive-technology",
+    "description": "A slim hub that connects up to four wireless adaptive buttons and five wired switches, letting people build their own custom keyboard-free input setup for a PC or phone.",
+    "model": "Microsoft Adaptive Hub",
+    "name": "Microsoft Adaptive Hub",
+    "price_position": null,
+    "product_type_slug": "specialist-input-device",
+    "slug": "microsoft-adaptive-hub",
+    "tagline": "Central hub that pairs wireless buttons and wired switches into custom inputs."
+  },
+  "sources": [
+    {
+      "accessed_at": "2026-12-10",
+      "notes": "Pairs up to 3 devices wirelessly and up to 4 wireless buttons; rechargeable 579 mAh battery; no battery-life hours published",
+      "publisher": "Microsoft",
+      "source_type": "manufacturer_website",
+      "title": "Microsoft Adaptive Hub for Business",
+      "url": "https://www.microsoft.com/en-us/d/microsoft-adaptive-hub-for-business/8ML5J0ZG1HKZ/2Z8N"
+    }
+  ],
+  "specs": [
+    {
+      "accessed_at": "2026-12-10",
+      "display": "Bluetooth 5.1; USB-C (USB 2.0 full speed)",
+      "key": "connection_type",
+      "source_title": "Microsoft Adaptive Hub for Business",
+      "source_type": "manufacturer_website",
+      "source_url": "https://www.microsoft.com/en-us/d/microsoft-adaptive-hub-for-business/8ML5J0ZG1HKZ/2Z8N",
+      "value": "Bluetooth"
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "display": "Windows 10/11; macOS, iOS, Chrome and Android via Microsoft Accessory Center on a Windows PC",
+      "key": "os_support",
+      "source_title": "Microsoft Adaptive Hub for Business",
+      "source_type": "manufacturer_website",
+      "source_url": "https://www.microsoft.com/en-us/d/microsoft-adaptive-hub-for-business/8ML5J0ZG1HKZ/2Z8N",
+      "value": [
+        "Windows 10",
+        "Windows 11",
+        "macOS",
+        "iOS",
+        "ChromeOS",
+        "Android"
+      ]
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "display": "Wired switches via five 3.5 mm ports; wireless adaptive buttons",
+      "key": "input_methods",
+      "source_title": "Microsoft Adaptive Hub for Business",
+      "source_type": "manufacturer_website",
+      "source_url": "https://www.microsoft.com/en-us/d/microsoft-adaptive-hub-for-business/8ML5J0ZG1HKZ/2Z8N",
+      "value": [
+        "Switch press",
+        "Wireless button press"
+      ]
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "display": "Five 3.5 mm ports for wired switches",
+      "key": "switch_access",
+      "source_title": "Microsoft Adaptive Hub for Business",
+      "source_type": "manufacturer_website",
+      "source_url": "https://www.microsoft.com/en-us/d/microsoft-adaptive-hub-for-business/8ML5J0ZG1HKZ/2Z8N",
+      "value": true
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "eye_tracking",
+      "source_title": "Microsoft Adaptive Hub for Business",
+      "source_type": "manufacturer_website",
+      "source_url": "https://www.microsoft.com/en-us/d/microsoft-adaptive-hub-for-business/8ML5J0ZG1HKZ/2Z8N",
+      "value": false
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "display": "0.11 pounds (0.048 kg)",
+      "key": "weight_g",
+      "source_title": "Microsoft Adaptive Hub for Business",
+      "source_type": "manufacturer_website",
+      "source_url": "https://www.microsoft.com/en-us/d/microsoft-adaptive-hub-for-business/8ML5J0ZG1HKZ/2Z8N",
+      "value": 48
+    }
+  ]
+}

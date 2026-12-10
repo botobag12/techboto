@@ -1,0 +1,179 @@
+{
+  "brand": {
+    "country_of_origin": "TW",
+    "description": "Taiwanese manufacturer of network-attached storage devices and data management software.",
+    "name": "Synology",
+    "slug": "synology",
+    "website_url": "https://www.synology.com"
+  },
+  "media": {
+    "alt_text": "Synology DiskStation DS925+ four-bay NAS, front three-quarter view",
+    "attribution_required": false,
+    "attribution_text": null,
+    "caption": null,
+    "commercial_use_allowed": true,
+    "filename": "synology-ds925-plus.png",
+    "licence": "Synology Website Terms of Use — personal, non-commercial use only; no commercial reuse permitted without prior written permission",
+    "licence_evidence_url": "https://www.synology.com/en-ph/company/legal/terms_conditions",
+    "original_url": "https://www.synology.com/img/products/detail/DS925plus/heading.png",
+    "source_name": "Synology product page",
+    "permission_reference": "Owner decision 2026-12-10: editorial / nominative fair use — manufacturer product photo used to identify the product on a comparison page, with source and licence evidence recorded; remove immediately if the brand objects."
+  },
+  "price": null,
+  "product": {
+    "category_slug": "nas-storage",
+    "description": "A four-bay desktop NAS built around an AMD Ryzen processor, with dual 2.5GbE networking and two M.2 NVMe slots for caching or all-flash storage pools.",
+    "model": "DS925+",
+    "name": "DiskStation DS925+",
+    "price_position": null,
+    "product_type_slug": "nas-device",
+    "release_date": "2025-04-23",
+    "slug": "synology-ds925-plus",
+    "tagline": "Four-bay NAS with dual 2.5GbE and NVMe cache slots."
+  },
+  "sources": [
+    {
+      "accessed_at": "2026-12-10",
+      "notes": "",
+      "publisher": "Synology",
+      "source_type": "manufacturer_website",
+      "title": "DiskStation DS925+ product page",
+      "url": "https://www.synology.com/en-us/products/DS925+"
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "notes": "",
+      "publisher": "Synology",
+      "source_type": "manufacturer_spec_sheet",
+      "title": "Compare DS1525+ / DS1825+ / DS925+ hardware specifications",
+      "url": "https://www.synology.com/en-us/products/compare/DS1525+/DS1825+/DS925+"
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "notes": "Launch date 23 April 2025 (Taipei); US availability 4 June 2025.",
+      "publisher": "Synology",
+      "source_type": "press_release",
+      "title": "Synology Announces DiskStation DS925+ and DX525 Expansion Unit",
+      "url": "https://www.synology.com/en-us/company/news/article/DS925p_DX525"
+    }
+  ],
+  "specs": [
+    {
+      "accessed_at": "2026-12-10",
+      "key": "drive_bays",
+      "source_title": "DS925+ hardware specifications (compare DS1525+ / DS1825+ / DS925+)",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://www.synology.com/en-us/products/compare/DS1525+/DS1825+/DS925+",
+      "value": 4
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "supported_drive_types",
+      "source_title": "DS925+ hardware specifications (compare DS1525+ / DS1825+ / DS925+)",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://www.synology.com/en-us/products/compare/DS1525+/DS1825+/DS925+",
+      "value": [
+        "3.5-inch SATA HDD",
+        "2.5-inch SATA SSD",
+        "M.2 2280 NVMe SSD"
+      ]
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "drive_interface",
+      "source_title": "DS925+ hardware specifications (compare DS1525+ / DS1825+ / DS925+)",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://www.synology.com/en-us/products/compare/DS1525+/DS1825+/DS925+",
+      "value": "SATA + NVMe"
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "max_memory_gb",
+      "source_title": "DS925+ hardware specifications (compare DS1525+ / DS1825+ / DS925+)",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://www.synology.com/en-us/products/compare/DS1525+/DS1825+/DS925+",
+      "value": 32
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "cpu_model",
+      "source_title": "DS925+ hardware specifications (compare DS1525+ / DS1825+ / DS925+)",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://www.synology.com/en-us/products/compare/DS1525+/DS1825+/DS925+",
+      "value": "AMD Ryzen V1500B"
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "network_ports",
+      "source_title": "DS925+ hardware specifications (compare DS1525+ / DS1825+ / DS925+)",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://www.synology.com/en-us/products/compare/DS1525+/DS1825+/DS925+",
+      "value": [
+        "2 x 2.5GbE RJ-45"
+      ]
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "max_network_speed_gbps",
+      "source_title": "DS925+ hardware specifications (compare DS1525+ / DS1825+ / DS925+)",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://www.synology.com/en-us/products/compare/DS1525+/DS1825+/DS925+",
+      "value": 2.5
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "supported_raid",
+      "source_title": "DS925+ DSM specifications",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://www.synology.com/en-us/products/DS925+",
+      "value": [
+        "Synology Hybrid RAID",
+        "Basic",
+        "JBOD",
+        "RAID 0",
+        "RAID 1",
+        "RAID 5",
+        "RAID 6",
+        "RAID 10"
+      ]
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "display": "96 TB",
+      "key": "max_raw_capacity_tb",
+      "source_title": "DiskStation DS925+ product page",
+      "source_type": "manufacturer_website",
+      "source_url": "https://www.synology.com/en-us/products/DS925+",
+      "value": 96
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "usb_ports",
+      "source_title": "DS925+ hardware specifications (compare DS1525+ / DS1825+ / DS925+)",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://www.synology.com/en-us/products/compare/DS1525+/DS1825+/DS925+",
+      "value": [
+        "2 x USB-A 3.2 Gen 1",
+        "1 x USB-C expansion port"
+      ]
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "display": "None",
+      "key": "pcie_slots",
+      "source_title": "DS925+ hardware specifications (compare DS1525+ / DS1825+ / DS925+)",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://www.synology.com/en-us/products/compare/DS1525+/DS1825+/DS925+",
+      "value": 0
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "display": "20.5 dB(A)",
+      "key": "noise_level_db",
+      "source_title": "DS925+ hardware specifications (compare DS1525+ / DS1825+ / DS925+)",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://www.synology.com/en-us/products/compare/DS1525+/DS1825+/DS925+",
+      "value": 20.5
+    }
+  ]
+}

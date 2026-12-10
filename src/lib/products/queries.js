@@ -1,4 +1,5 @@
 import { getSupabaseServerClient } from "@/lib/supabase/server";
+import { fetchPrimaryMedia } from "./media";
 
 /**
  * Server-side product catalogue reads (Supabase).
@@ -90,6 +91,20 @@ import { getSupabaseServerClient } from "@/lib/supabase/server";
  */
 
 /**
+ * @typedef {object} ProductMedia
+ * @property {string} id
+ * @property {string|null} product_id
+ * @property {string|null} storage_path
+ * @property {string|null} original_url
+ * @property {string} alt_text
+ * @property {string|null} caption
+ * @property {boolean} attribution_required
+ * @property {string|null} attribution_text
+ * @property {boolean|null} commercial_use_allowed
+ * @property {boolean} is_primary
+ */
+
+/**
  * @typedef {object} Product
  * @property {string} id
  * @property {string} category_id
@@ -106,6 +121,10 @@ import { getSupabaseServerClient } from "@/lib/supabase/server";
  * @property {string|null} price_position
  * @property {{ name: string, slug: string } | null} brands Embedded brand
  *   (name and slug only) — resolved through the brand_id foreign key.
+ * @property {ProductMedia|null} [primary_media] Embedded primary image
+ *   (lightweight fields only) — resolved through the
+ *   products_primary_media_id_fk foreign key; null when the product
+ *   has no primary image.
  */
 
 const CATEGORY_COLUMNS =
@@ -126,8 +145,9 @@ const SPEC_DEFINITION_COLUMNS =
 const PRODUCT_COLUMNS =
   "id, category_id, product_type_id, brand_id, name, model, slug, tagline, " +
   "description, release_date, status, verification_status, price_position, " +
-  "brands ( name, slug )";
-
+  "brands ( name, slug ), " +
+  "primary_media:product_media!products_primary_media_id_fk " +
+  "( storage_path, alt_text, caption, attribution_required, attribution_text )";
 /**
  * All active categories, in display order.
  * @returns {Promise<Category[]>}
@@ -363,6 +383,25 @@ export async function getProductSpecs(productId) {
     .eq("product_id", productId);
   if (error) throw error;
   return /** @type {ProductSpecification[]} */ (data ?? []);
+}
+
+/**
+ * The primary image of one product, or null. A primary image exists
+ * only where the seed/admin set one — and only a primary image whose
+ * commercial_use_allowed is true is ever published with the product
+ * (the publish gate enforces that); anything else shows the neutral
+ * placeholder. Public reads see media of published products only, by
+ * policy. The optional client parameter exists for tests, which pass
+ * the in-memory fake client; production callers omit it. The query
+ * itself lives in ./media.js (fetchPrimaryMedia) so it is testable
+ * without the Next.js server client.
+ * @param {string} productId
+ * @param {object} [supabaseClient]
+ * @returns {Promise<import("./media").ProductMedia|null>}
+ */
+export async function getPrimaryMedia(productId, supabaseClient = null) {
+  const supabase = supabaseClient ?? (await getSupabaseServerClient());
+  return fetchPrimaryMedia(supabase, productId);
 }
 
 /**

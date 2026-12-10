@@ -1,0 +1,100 @@
+{
+  "brand": {
+    "country_of_origin": "US",
+    "description": "Amazon-owned smart home security brand, maker of video doorbells, cameras, chimes and alarm systems.",
+    "name": "Ring",
+    "slug": "ring",
+    "website_url": "https://ring.com"
+  },
+  "media": {
+    "alt_text": "Ring Chime Plus plug-in chime, white with grey fabric grille, front view",
+    "attribution_required": false,
+    "attribution_text": null,
+    "caption": null,
+    "commercial_use_allowed": true,
+    "filename": "ring-chime-plus.jpg",
+    "licence": "Manufacturer media use",
+    "licence_evidence_url": "https://ring.com/terms",
+    "original_url": "https://images.ctfassets.net/a3peezndovsu/2J3Oj1KFyf0FSKmOhXDvki/4b05445202bb6f4f835a681643104ff5/ring_chime_plus_1500x1500_01.jpg",
+    "source_name": "Ring product page (Contentful CDN)",
+    "permission_reference": "Owner decision 2026-12-10: editorial / nominative fair use — manufacturer product photo used to identify the product on a comparison page, with source and licence evidence recorded; remove immediately if the brand objects."
+  },
+  "price": {
+    "collected_at": "2026-12-10T00:00:00Z",
+    "currency": "USD",
+    "merchant_name": "Ring",
+    "merchant_url": "https://ring.com/products/chime-plus",
+    "permission_reference": "Manufacturer list price as published on ring.com (holiday sale, $12 off the $59.99 list price, ends 2026-12-24)",
+    "price": 47.99,
+    "source_type": "manual_entry"
+  },
+  "product": {
+    "category_slug": "smart-home",
+    "description": "A plug-in chime that plays custom tones for Ring doorbells, cameras and Sidewalk sensors, with an upgraded speaker, a schedulable built-in night-light and Wi-Fi and Bluetooth setup.",
+    "model": "Chime Plus",
+    "name": "Chime Plus",
+    "price_position": null,
+    "product_type_slug": "smart-controller",
+    "slug": "ring-chime-plus",
+    "tagline": "Plug-in chime with custom tones, a night-light and Amazon Sidewalk sensor alerts."
+  },
+  "sources": [
+    {
+      "accessed_at": "2026-12-10",
+      "notes": "In stock at $47.99 on holiday sale (list $59.99, offer ends 2026-12-24). Ring's most advanced chime; the Chime Pro (2nd Gen) page now redirects to Chime Plus, so Chime Plus replaces it as the current model.",
+      "publisher": "Ring",
+      "source_type": "manufacturer_website",
+      "title": "Chime Plus",
+      "url": "https://ring.com/products/chime-plus"
+    }
+  ],
+  "specs": [
+    {
+      "accessed_at": "2026-12-10",
+      "display": "Wi-Fi 6 (2.4 GHz) and Bluetooth Low Energy",
+      "key": "protocols",
+      "source_title": "Chime Plus tech specs",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://ring.com/products/chime-plus",
+      "value": [
+        "Wi-Fi",
+        "Bluetooth"
+      ]
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "display": "No — plugs in and connects to Wi-Fi",
+      "key": "hub_required",
+      "source_title": "Chime Plus",
+      "source_type": "manufacturer_website",
+      "source_url": "https://ring.com/products/chime-plus",
+      "value": false
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "voice_assistants",
+      "source_title": "Chime Plus",
+      "source_type": "manufacturer_website",
+      "source_url": "https://ring.com/products/chime-plus",
+      "value": [
+        "Amazon Alexa"
+      ]
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "power_source",
+      "source_title": "Chime Plus tech specs",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://ring.com/products/chime-plus",
+      "value": "Mains"
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "operating_temperature_range",
+      "source_title": "Chime Plus tech specs",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://ring.com/products/chime-plus",
+      "value": "-5°F to 120°F (-20.5°C to 48.5°C)"
+    }
+  ]
+}

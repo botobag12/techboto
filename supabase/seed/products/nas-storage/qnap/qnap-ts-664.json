@@ -1,0 +1,160 @@
+{
+  "brand": {
+    "country_of_origin": "TW",
+    "description": "Taiwanese manufacturer of network-attached storage, networking and surveillance products.",
+    "name": "QNAP",
+    "slug": "qnap",
+    "website_url": "https://www.qnap.com"
+  },
+  "media": {
+    "alt_text": "QNAP TS-664 six-bay NAS, front view",
+    "attribution_required": false,
+    "attribution_text": null,
+    "caption": null,
+    "commercial_use_allowed": true,
+    "filename": "qnap-ts-664.png",
+    "licence": "QNAP Website Terms of Use — commercial reproduction, publication or distribution of site content requires QNAP's prior licence",
+    "licence_evidence_url": "https://qnap.com/en-us/legal/qnap-website-terms-of-use",
+    "original_url": "https://www.qnap.com/i/_attach_file/product/photo/1000_625@2x/637_1641438961_photo_TS-664_front.png",
+    "source_name": "QNAP product page",
+    "permission_reference": "Owner decision 2026-12-10: editorial / nominative fair use — manufacturer product photo used to identify the product on a comparison page, with source and licence evidence recorded; remove immediately if the brand objects."
+  },
+  "price": null,
+  "product": {
+    "category_slug": "nas-storage",
+    "description": "A six-bay desktop NAS powered by an Intel Celeron quad-core processor, with dual 2.5GbE ports, two M.2 NVMe slots and a PCIe slot for 10GbE or 5GbE expansion cards.",
+    "model": "TS-664-8G",
+    "name": "TS-664",
+    "price_position": null,
+    "product_type_slug": "nas-device",
+    "release_date": "2022-09-20",
+    "slug": "qnap-ts-664",
+    "tagline": "Six-bay NAS with dual 2.5GbE, M.2 slots and PCIe expansion."
+  },
+  "sources": [
+    {
+      "accessed_at": "2026-12-10",
+      "notes": "",
+      "publisher": "QNAP",
+      "source_type": "manufacturer_website",
+      "title": "TS-664 product page",
+      "url": "https://www.qnap.com/en-us/product/ts-664"
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "notes": "Current 8 GB variant in force since January 2024; legacy 4 GB variant also listed.",
+      "publisher": "QNAP",
+      "source_type": "manufacturer_spec_sheet",
+      "title": "TS-664 hardware specifications (TS-664-8G)",
+      "url": "https://www.qnap.com/en-us/product/ts-664/specs/hardware"
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "notes": "Launch date 20 September 2022.",
+      "publisher": "QNAP",
+      "source_type": "press_release",
+      "title": "QNAP Introduces the New TS-x64 2.5GbE NAS",
+      "url": "https://www.qnap.com/en-us/news/2022/qnap-introduces-the-new-ts-x64-2-5gbe-nas-integrated-with-intel-celeron-quad-core-processors"
+    }
+  ],
+  "specs": [
+    {
+      "accessed_at": "2026-12-10",
+      "key": "drive_bays",
+      "source_title": "TS-664 hardware specifications",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://www.qnap.com/en-us/product/ts-664/specs/hardware",
+      "value": 6
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "supported_drive_types",
+      "source_title": "TS-664 hardware specifications",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://www.qnap.com/en-us/product/ts-664/specs/hardware",
+      "value": [
+        "3.5-inch SATA HDD",
+        "2.5-inch SATA SSD",
+        "M.2 2280 NVMe SSD"
+      ]
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "drive_interface",
+      "source_title": "TS-664 hardware specifications",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://www.qnap.com/en-us/product/ts-664/specs/hardware",
+      "value": "SATA + NVMe"
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "max_memory_gb",
+      "source_title": "TS-664 hardware specifications",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://www.qnap.com/en-us/product/ts-664/specs/hardware",
+      "value": 16
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "cpu_model",
+      "source_title": "TS-664 hardware specifications",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://www.qnap.com/en-us/product/ts-664/specs/hardware",
+      "value": "Intel Celeron N5095"
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "network_ports",
+      "source_title": "TS-664 hardware specifications",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://www.qnap.com/en-us/product/ts-664/specs/hardware",
+      "value": [
+        "2 x 2.5GbE RJ-45"
+      ]
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "max_network_speed_gbps",
+      "source_title": "TS-664 hardware specifications",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://www.qnap.com/en-us/product/ts-664/specs/hardware",
+      "value": 2.5
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "supported_raid",
+      "source_title": "TS-664 software specifications (RAID Type, 6-bay)",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://www.qnap.com/en-us/product/ts-664/specs/hardware",
+      "value": [
+        "JBOD",
+        "Single",
+        "RAID 0",
+        "RAID 1",
+        "RAID 5",
+        "RAID 6",
+        "RAID 10",
+        "RAID 50"
+      ]
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "usb_ports",
+      "source_title": "TS-664 hardware specifications",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://www.qnap.com/en-us/product/ts-664/specs/hardware",
+      "value": [
+        "2 x USB-A 3.2 Gen 2 (10 Gbps)",
+        "2 x USB-A 2.0"
+      ]
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "pcie_slots",
+      "source_title": "TS-664 hardware specifications",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://www.qnap.com/en-us/product/ts-664/specs/hardware",
+      "value": 1
+    }
+  ]
+}

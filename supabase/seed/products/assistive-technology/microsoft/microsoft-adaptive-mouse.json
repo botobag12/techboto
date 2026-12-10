@@ -1,0 +1,107 @@
+{
+  "brand": {
+    "country_of_origin": "US",
+    "description": "American technology company; maker of the Microsoft Adaptive Accessories range for people with limited mobility.",
+    "name": "Microsoft",
+    "slug": "microsoft",
+    "website_url": "https://www.microsoft.com"
+  },
+  "media": {
+    "alt_text": "Microsoft Adaptive Mouse, black square mouse with scroll wheel",
+    "attribution_required": false,
+    "attribution_text": null,
+    "caption": null,
+    "commercial_use_allowed": true,
+    "filename": "microsoft-adaptive-mouse.jpg",
+    "licence": "Manufacturer media use",
+    "licence_evidence_url": "https://www.microsoft.com/en-us/legal/terms-of-use",
+    "original_url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/BuyBox-A9P-B00",
+    "source_name": "Microsoft Store",
+    "permission_reference": "Owner decision 2026-12-10: editorial / nominative fair use — manufacturer product photo used to identify the product on a comparison page, with source and licence evidence recorded; remove immediately if the brand objects."
+  },
+  "price": {
+    "collected_at": "2026-12-10T00:00:00Z",
+    "currency": "USD",
+    "merchant_name": "Microsoft",
+    "merchant_url": "https://www.microsoft.com/en-us/d/microsoft-adaptive-mouse-for-business/9498RP7PGZ31/9JT2",
+    "permission_reference": "Manufacturer list price as published on microsoft.com",
+    "price": 69.99,
+    "source_type": "manual_entry"
+  },
+  "product": {
+    "category_slug": "assistive-technology",
+    "description": "A small, light square mouse that can be used on its own or with snap-on tails and thumb supports, letting people with limited mobility build a mouse shape that fits their hand.",
+    "model": "Microsoft Adaptive Mouse",
+    "name": "Microsoft Adaptive Mouse",
+    "price_position": null,
+    "product_type_slug": "specialist-input-device",
+    "slug": "microsoft-adaptive-mouse",
+    "tagline": "Customizable square mouse for people with limited mobility."
+  },
+  "sources": [
+    {
+      "accessed_at": "2026-12-10",
+      "notes": "Bluetooth 5.1, USB-C, rechargeable 579 mAh battery; no battery-life hours published",
+      "publisher": "Microsoft",
+      "source_type": "manufacturer_website",
+      "title": "Microsoft Adaptive Mouse for Business",
+      "url": "https://www.microsoft.com/en-us/d/microsoft-adaptive-mouse-for-business/9498RP7PGZ31/9JT2"
+    }
+  ],
+  "specs": [
+    {
+      "accessed_at": "2026-12-10",
+      "display": "Bluetooth 5.1; USB-C (USB 2.0 full speed)",
+      "key": "connection_type",
+      "source_title": "Microsoft Adaptive Mouse for Business",
+      "source_type": "manufacturer_website",
+      "source_url": "https://www.microsoft.com/en-us/d/microsoft-adaptive-mouse-for-business/9498RP7PGZ31/9JT2",
+      "value": "Bluetooth"
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "display": "Windows 10/11; macOS, iOS, Chrome and Android via Microsoft Accessory Center on a Windows PC",
+      "key": "os_support",
+      "source_title": "Microsoft Adaptive Mouse for Business",
+      "source_type": "manufacturer_website",
+      "source_url": "https://www.microsoft.com/en-us/d/microsoft-adaptive-mouse-for-business/9498RP7PGZ31/9JT2",
+      "value": [
+        "Windows 10",
+        "Windows 11",
+        "macOS",
+        "iOS",
+        "ChromeOS",
+        "Android"
+      ]
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "input_methods",
+      "source_title": "Microsoft Adaptive Mouse for Business",
+      "source_type": "manufacturer_website",
+      "source_url": "https://www.microsoft.com/en-us/d/microsoft-adaptive-mouse-for-business/9498RP7PGZ31/9JT2",
+      "value": [
+        "Pointer movement",
+        "Scroll wheel",
+        "Programmable buttons"
+      ]
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "eye_tracking",
+      "source_title": "Microsoft Adaptive Mouse for Business",
+      "source_type": "manufacturer_website",
+      "source_url": "https://www.microsoft.com/en-us/d/microsoft-adaptive-mouse-for-business/9498RP7PGZ31/9JT2",
+      "value": false
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "display": "0.10 pounds (0.0443 kg)",
+      "key": "weight_g",
+      "source_title": "Microsoft Adaptive Mouse for Business",
+      "source_type": "manufacturer_website",
+      "source_url": "https://www.microsoft.com/en-us/d/microsoft-adaptive-mouse-for-business/9498RP7PGZ31/9JT2",
+      "value": 44.3
+    }
+  ]
+}

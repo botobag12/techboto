@@ -1,0 +1,99 @@
+{
+  "brand": {
+    "country_of_origin": "US",
+    "description": "Amazon-owned smart home security brand, maker of video doorbells, cameras, chimes and alarm systems.",
+    "name": "Ring",
+    "slug": "ring",
+    "website_url": "https://ring.com"
+  },
+  "media": {
+    "alt_text": "Ring Battery Doorbell 2K Plus in Nickel Silver, front view",
+    "attribution_required": false,
+    "attribution_text": null,
+    "caption": null,
+    "commercial_use_allowed": true,
+    "filename": "ring-battery-doorbell-2k-plus.jpg",
+    "licence": "Manufacturer media use",
+    "licence_evidence_url": "https://ring.com/terms",
+    "original_url": "https://images.ctfassets.net/a3peezndovsu/6kniyNLANJtj2JUWDrpg0c/ce19376bc4a41ef1e21129d37e54bbb2/ring_battery_doorbell_plus_gen2_product_nickel_silver_1500x1500.jpg",
+    "source_name": "Ring product page (Contentful CDN)",
+    "permission_reference": "Owner decision 2026-12-10: editorial / nominative fair use — manufacturer product photo used to identify the product on a comparison page, with source and licence evidence recorded; remove immediately if the brand objects."
+  },
+  "price": {
+    "collected_at": "2026-12-10T00:00:00Z",
+    "currency": "USD",
+    "merchant_name": "Ring",
+    "merchant_url": "https://ring.com/products/battery-doorbell-plus-2nd-gen",
+    "permission_reference": "Manufacturer list price as published on ring.com (holiday sale, $90 off the $179.99 list price, ends 2026-12-24)",
+    "price": 89.99,
+    "source_type": "manual_entry"
+  },
+  "product": {
+    "category_slug": "smart-home",
+    "description": "A battery-powered video doorbell with Retinal 2K resolution, head-to-toe field of view and up to 6x enhanced zoom, running on a removable quick-release battery pack with optional wired charging.",
+    "model": "Battery Doorbell 2K Plus (2nd Gen)",
+    "name": "Battery Doorbell 2K Plus",
+    "price_position": null,
+    "product_type_slug": "smart-security-accessory",
+    "slug": "ring-battery-doorbell-2k-plus",
+    "tagline": "Battery video doorbell with Retinal 2K head-to-toe video and a quick-release battery."
+  },
+  "sources": [
+    {
+      "accessed_at": "2026-12-10",
+      "notes": "Newest model, 2026 release. Listed at $89.99 on holiday sale (list $179.99, offer ends 2026-12-24). IP rating omitted: Ring states IP55, which is not in the TechBoto ip_rating enum (None/IP20/IP44/IP54/IP65/IP67).",
+      "publisher": "Ring",
+      "source_type": "manufacturer_website",
+      "title": "Battery Doorbell 2K Plus – Doorbell Camera",
+      "url": "https://ring.com/products/battery-doorbell-plus-2nd-gen"
+    }
+  ],
+  "specs": [
+    {
+      "accessed_at": "2026-12-10",
+      "display": "Wi-Fi 6, dual-band 2.4/5 GHz",
+      "key": "protocols",
+      "source_title": "Battery Doorbell 2K Plus tech specs",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://ring.com/products/battery-doorbell-plus-2nd-gen",
+      "value": [
+        "Wi-Fi"
+      ]
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "display": "No — connects directly to Wi-Fi",
+      "key": "hub_required",
+      "source_title": "Battery Doorbell 2K Plus",
+      "source_type": "manufacturer_website",
+      "source_url": "https://ring.com/products/battery-doorbell-plus-2nd-gen",
+      "value": false
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "voice_assistants",
+      "source_title": "Battery Doorbell 2K Plus",
+      "source_type": "manufacturer_website",
+      "source_url": "https://ring.com/products/battery-doorbell-plus-2nd-gen",
+      "value": [
+        "Amazon Alexa"
+      ]
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "power_source",
+      "source_title": "Battery Doorbell 2K Plus tech specs",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://ring.com/products/battery-doorbell-plus-2nd-gen",
+      "value": "Battery"
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "operating_temperature_range",
+      "source_title": "Battery Doorbell 2K Plus tech specs",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://ring.com/products/battery-doorbell-plus-2nd-gen",
+      "value": "-4°F to 122°F (-20°C to 50°C)"
+    }
+  ]
+}

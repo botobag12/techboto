@@ -1,0 +1,134 @@
+{
+  "brand": {
+    "country_of_origin": "DE",
+    "description": "German smart home brand from Eve Systems, maker of Matter and Thread sensors, plugs and switches with a privacy-first, no-cloud approach.",
+    "name": "Eve Systems",
+    "slug": "eve",
+    "website_url": "https://www.evehome.com"
+  },
+  "media": {
+    "alt_text": "Eve Energy smart plug, North America model, white with green status LED, front view",
+    "attribution_required": false,
+    "attribution_text": null,
+    "caption": null,
+    "commercial_use_allowed": true,
+    "filename": "eve-energy.png",
+    "licence": "Manufacturer media use",
+    "licence_evidence_url": "https://www.evehome.com/en-us/terms-use-privacy-statement",
+    "original_url": "https://www.evehome.com/sites/default/files/2022-06/Eve_Energy_NA_Device_shadow4%20%281%29.png",
+    "source_name": "Eve product page (evehome.com CDN)",
+    "permission_reference": "Owner decision 2026-12-10: editorial / nominative fair use — manufacturer product photo used to identify the product on a comparison page, with source and licence evidence recorded; remove immediately if the brand objects."
+  },
+  "price": {
+    "collected_at": "2026-12-10T00:00:00Z",
+    "currency": "USD",
+    "merchant_name": "Eve Systems",
+    "merchant_url": "https://www.evehome.com/en-us/store",
+    "permission_reference": "Manufacturer list price as published in the Eve Store on evehome.com (a 20% holiday code HOLIDAY20 was also advertised on the store page)",
+    "price": 43.95,
+    "source_type": "manual_entry"
+  },
+  "product": {
+    "category_slug": "smart-home",
+    "description": "A compact smart plug and power meter that switches appliances on and off by app, voice or schedule, measures energy consumption, and joins a Matter over Thread network as a router node with no cloud account.",
+    "model": "Eve Energy (Matter)",
+    "name": "Eve Energy",
+    "price_position": null,
+    "product_type_slug": "smart-switch",
+    "slug": "eve-energy",
+    "tagline": "Matter over Thread smart plug and power meter with autonomous schedules and a child lock."
+  },
+  "sources": [
+    {
+      "accessed_at": "2026-12-10",
+      "notes": "US list price $43.95 (Eve US store; corroborated by the store's Black Friday coverage listing 'Reg. $44'). The Eve Store page footer states its store images were generated using AI, so the store listing images were NOT used; the primary image is the 2022 manufacturer device render from the product page. The IP20 rating is stated in Eve's UK quick start guide.",
+      "publisher": "Eve Systems",
+      "source_type": "manufacturer_website",
+      "title": "Eve Energy",
+      "url": "https://www.evehome.com/en-us/eve-energy"
+    },
+    {
+      "source_type": "manufacturer_website",
+      "title": "All features of Eve Energy",
+      "url": "https://www.evehome.com/en-us/blog/all-features-eve-energy",
+      "publisher": "Eve Systems",
+      "accessed_at": "2026-12-10",
+      "notes": ""
+    },
+    {
+      "source_type": "manual",
+      "title": "Eve Energy UK quick start guide — specifications",
+      "url": "https://www.evehome.com/sites/default/files/2026-11/EVE_Energy_UK_QSG_261022.pdf",
+      "publisher": "Eve Systems",
+      "accessed_at": "2026-12-10",
+      "notes": ""
+    }
+  ],
+  "specs": [
+    {
+      "accessed_at": "2026-12-10",
+      "display": "Thread and Bluetooth",
+      "key": "protocols",
+      "source_title": "All features of Eve Energy",
+      "source_type": "manufacturer_website",
+      "source_url": "https://www.evehome.com/en-us/blog/all-features-eve-energy",
+      "value": [
+        "Thread",
+        "Bluetooth"
+      ]
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "display": "Yes — a hub with Matter Controller and Thread Border Router functionality is required",
+      "key": "hub_required",
+      "source_title": "Eve Energy technical details",
+      "source_type": "manufacturer_website",
+      "source_url": "https://www.evehome.com/en-us/eve-energy",
+      "value": true
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "matter_support",
+      "source_title": "Eve Energy",
+      "source_type": "manufacturer_website",
+      "source_url": "https://www.evehome.com/en-us/eve-energy",
+      "value": true
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "voice_assistants",
+      "source_title": "Eve Energy",
+      "source_type": "manufacturer_website",
+      "source_url": "https://www.evehome.com/en-us/eve-energy",
+      "value": [
+        "Amazon Alexa",
+        "Google Assistant",
+        "Apple HomeKit"
+      ]
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "power_source",
+      "source_title": "Eve Energy technical details",
+      "source_type": "manufacturer_website",
+      "source_url": "https://www.evehome.com/en-us/eve-energy",
+      "value": "Mains"
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "ip_rating",
+      "source_title": "Eve Energy UK quick start guide — specifications",
+      "source_type": "manual",
+      "source_url": "https://www.evehome.com/sites/default/files/2026-11/EVE_Energy_UK_QSG_261022.pdf",
+      "value": "IP20"
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "operating_temperature_range",
+      "source_title": "Eve Energy technical details",
+      "source_type": "manufacturer_website",
+      "source_url": "https://www.evehome.com/en-us/eve-energy",
+      "value": "0°C - 35°C"
+    }
+  ]
+}

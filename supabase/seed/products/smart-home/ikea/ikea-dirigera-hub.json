@@ -1,0 +1,128 @@
+{
+  "brand": {
+    "country_of_origin": "SE",
+    "description": "Swedish home furnishings company whose IKEA Home smart range covers lighting, sensors, blinds and the DIRIGERA hub.",
+    "name": "IKEA",
+    "slug": "ikea",
+    "website_url": "https://www.ikea.com"
+  },
+  "media": {
+    "alt_text": "IKEA DIRIGERA hub, white round puck, front view",
+    "attribution_required": false,
+    "attribution_text": null,
+    "caption": null,
+    "commercial_use_allowed": true,
+    "filename": "ikea-dirigera-hub.jpg",
+    "licence": "Manufacturer media use",
+    "licence_evidence_url": "https://www.ikea.com/us/en/customer-service/terms-conditions/",
+    "original_url": "https://www.ikea.com/us/en/images/products/dirigera-hub-for-smart-products-white-smart__1032017_pe836737_s5.jpg?f=l",
+    "source_name": "IKEA US product page",
+    "permission_reference": "Owner decision 2026-12-10: editorial / nominative fair use — manufacturer product photo used to identify the product on a comparison page, with source and licence evidence recorded; remove immediately if the brand objects."
+  },
+  "price": {
+    "collected_at": "2026-12-10T00:00:00Z",
+    "currency": "USD",
+    "merchant_name": "IKEA",
+    "merchant_url": "https://www.ikea.com/us/en/p/dirigera-hub-for-smart-products-white-smart-50503414/",
+    "permission_reference": "Manufacturer list price as published on ikea.com/us",
+    "price": 139.99,
+    "source_type": "manual_entry"
+  },
+  "product": {
+    "category_slug": "smart-home",
+    "description": "A smart home hub that connects IKEA smart products over Zigbee, acts as a Matter bridge and controller, and lets the IKEA Home smart app control lights, blinds, sensors and plugs from anywhere.",
+    "model": "DIRIGERA hub for smart products",
+    "name": "DIRIGERA Hub",
+    "price_position": null,
+    "product_type_slug": "smart-hub",
+    "slug": "ikea-dirigera-hub",
+    "tagline": "The Matter bridge hub for the IKEA Home smart system."
+  },
+  "sources": [
+    {
+      "accessed_at": "2026-12-10",
+      "notes": "In stock at $139.99 USD on 2026-12-10. Requires a Wi-Fi network and connects to the router with the provided cable; powered by USB.",
+      "publisher": "IKEA",
+      "source_type": "manufacturer_website",
+      "title": "DIRIGERA hub for smart products, white smart",
+      "url": "https://www.ikea.com/us/en/p/dirigera-hub-for-smart-products-white-smart-50503414/"
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "notes": "DIRIGERA updated to become a Matter Bridge; Zigbee is the protocol powering IKEA smart products.",
+      "publisher": "IKEA",
+      "source_type": "press_release",
+      "title": "IKEA Introduces Matter support for the DIRIGERA Hub",
+      "url": "https://www.ikea.com/global/en/newsroom/innovation/ikea-dirigera-matter-bridge-240911/"
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "notes": "DIRIGERA is both a Matter bridge and a Matter controller. Note: some US reviewers report the in-app Alexa/Google integrations were removed and voice control now runs via Matter.",
+      "publisher": "IKEA",
+      "source_type": "manufacturer_website",
+      "title": "Can I connect smart products from other brands to the IKEA DIRIGERA hub",
+      "url": "https://www.ikea.com/se/en/customer-service/knowledge/articles/eedg4f80-4032-4g32-9220-3f6gd9304gc2.html"
+    },
+    {
+      "source_type": "manufacturer_website",
+      "title": "DIRIGERA hub for smart products, white smart",
+      "url": "https://www.ikea.com/ca/en/p/dirigera-hub-for-smart-products-white-smart-50503414/",
+      "publisher": "IKEA",
+      "accessed_at": "2026-12-10",
+      "notes": ""
+    }
+  ],
+  "specs": [
+    {
+      "accessed_at": "2026-12-10",
+      "key": "protocols",
+      "source_title": "Can I connect smart products from other brands to the IKEA DIRIGERA hub",
+      "source_type": "manufacturer_website",
+      "source_url": "https://www.ikea.com/se/en/customer-service/knowledge/articles/eedg4f80-4032-4g32-9220-3f6gd9304gc2.html",
+      "value": [
+        "Zigbee",
+        "Matter",
+        "Thread",
+        "Ethernet"
+      ]
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "display": "No — this is the hub",
+      "key": "hub_required",
+      "source_title": "DIRIGERA hub for smart products, white smart",
+      "source_type": "manufacturer_website",
+      "source_url": "https://www.ikea.com/us/en/p/dirigera-hub-for-smart-products-white-smart-50503414/",
+      "value": false
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "matter_support",
+      "source_title": "IKEA Introduces Matter support for the DIRIGERA Hub",
+      "source_type": "press_release",
+      "source_url": "https://www.ikea.com/global/en/newsroom/innovation/ikea-dirigera-matter-bridge-240911/",
+      "value": true
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "voice_assistants",
+      "source_title": "DIRIGERA hub for smart products, white smart",
+      "source_type": "manufacturer_website",
+      "source_url": "https://www.ikea.com/ca/en/p/dirigera-hub-for-smart-products-white-smart-50503414/",
+      "value": [
+        "Amazon Alexa",
+        "Google Assistant",
+        "Apple HomeKit"
+      ]
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "display": "USB-C (mains adapter included)",
+      "key": "power_source",
+      "source_title": "DIRIGERA hub for smart products, white smart",
+      "source_type": "manufacturer_website",
+      "source_url": "https://www.ikea.com/us/en/p/dirigera-hub-for-smart-products-white-smart-50503414/",
+      "value": "USB"
+    }
+  ]
+}
