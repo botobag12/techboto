@@ -1,0 +1,1692 @@
+# TECHBOTO — Complete Product Vision, Development Requirements & Implementation Direction
+
+## 1. Project Overview
+
+You are working on **TechBoto**, a product intelligence, research, comparison, and compatibility platform.
+
+TechBoto is not an e-commerce store, a general technology blog, or simply a product listing website.
+
+Its primary purpose is to help people make informed technology purchasing decisions by allowing them to:
+
+1. Discover technology products.
+2. Explore accurate and detailed technical specifications.
+3. Compare multiple products side by side.
+4. Understand whether a product is compatible with their existing devices, equipment, and requirements.
+5. Identify technical limitations before purchasing.
+6. Access reliable product information, buying guides, educational articles, and research resources.
+
+The platform should eventually become a trusted destination for people researching technology products, understanding technical specifications, and evaluating compatibility.
+
+**Core principle: TechBoto should help people understand what a product can do, what it cannot do, and whether it is suitable for their particular requirements.**
+
+The experience should be professional, modern, visually appealing, technically accurate, easy to navigate, and genuinely useful.
+
+Tagline:
+
+**Discover. Compare. Check Compatibility.**
+
+---
+
+# 2. Important Development Instructions
+
+The project already has foundational work completed, including database development, frontend implementation, backend functionality, and initial product data.
+
+Do not treat this as a new project.
+
+Before making changes:
+
+1. Thoroughly inspect the existing repository.
+2. Understand the existing application architecture.
+3. Review the Supabase database schema, migrations, relationships, policies, functions, and existing data.
+4. Review the existing frontend pages, reusable components, APIs, backend logic, and integrations.
+5. Review the existing Sanity schemas, datasets, queries, and content connections.
+6. Identify which features are already working, partially implemented, or incomplete.
+7. Prepare an implementation checklist based on the actual state of the project.
+
+Do not unnecessarily rebuild working functionality.
+
+Do not replace the database architecture with a different approach simply because another implementation might be easier.
+
+Do not change the five approved product categories, the platform's business model, or the original roadmap.
+
+You may introduce additional components, database improvements, validations, indexes, functions, or supporting features when they are genuinely necessary for a production-oriented platform.
+
+However, explain significant architectural changes before implementing them.
+
+**The objective is to complete and polish the existing TechBoto implementation, not to create a different product.**
+
+---
+
+# 3. Approved Technology Stack and Architecture
+
+Maintain the existing approved technology direction.
+
+### Frontend and application
+
+- Next.js App Router.
+- JavaScript rather than TypeScript.
+- React.
+- Tailwind CSS.
+- Responsive, reusable components.
+- SEO-friendly server-rendered pages wherever appropriate.
+
+### Backend and database
+
+- Supabase.
+- PostgreSQL.
+- Supabase Authentication.
+- Row Level Security.
+- Supabase Storage where required.
+- PostgreSQL full-text search and trigram-based search where appropriate.
+- Secure server-side API routes and backend operations.
+
+### Editorial content
+
+- Sanity CMS.
+
+Sanity and Supabase have different responsibilities and must not become competing sources of truth.
+
+### Deployment and source control
+
+- GitHub for version control.
+- Vercel for deployment, where appropriate.
+
+Maintain the existing environment-variable structure and integrations. Do not expose private credentials or service-role keys in browser code.
+
+---
+
+# 4. Product Categories
+
+TechBoto has five main product categories. These categories are fundamental to the platform and must remain intact.
+
+## Category 1: Photography & Camera Equipment
+
+Products include:
+
+- Digital cameras.
+- Mirrorless cameras.
+- DSLR cameras.
+- Camera lenses.
+- Camera batteries.
+- Memory cards.
+- Camera accessories.
+- External monitors.
+- Camera-related connectivity accessories.
+
+Important specifications include sensor size, resolution, lens mount, autofocus capabilities, video recording capabilities, memory card compatibility, battery compatibility, ports, and supported accessories.
+
+## Category 2: Computer Accessories & Connectivity
+
+Products include:
+
+- USB-C hubs.
+- USB-C docking stations.
+- Thunderbolt docks.
+- USB-C chargers.
+- Power banks.
+- USB-C cables.
+- Thunderbolt cables.
+- HDMI adapters.
+- DisplayPort adapters.
+- KVM switches.
+- Networking adapters.
+- USB adapters.
+- Multi-monitor adapters.
+- Other computer connectivity accessories.
+
+Important specifications include USB standards, Thunderbolt versions, power delivery, supported wattage, data transfer speeds, display output, resolution, refresh rate, supported monitors, operating system support, and host-device compatibility.
+
+This category is an important initial focus for TechBoto's content and search strategy.
+
+## Category 3: NAS, Storage & Home Servers
+
+Products include:
+
+- NAS devices.
+- NAS hard drives.
+- Internal HDDs.
+- External HDDs.
+- SATA SSDs.
+- NVMe SSDs.
+- Storage expansion units.
+- Network cards.
+- Home servers.
+- Backup systems.
+- Storage accessories.
+
+Important specifications include storage capacity, interface, form factor, drive compatibility, supported RAID configurations, NAS compatibility, transfer speeds, endurance, supported expansion options, and device limitations.
+
+NAS and storage compatibility should become another major content and product-research focus.
+
+## Category 4: Assistive Technology
+
+Products include:
+
+- Assistive communication devices.
+- Accessibility equipment.
+- Specialist input devices.
+- Accessibility accessories.
+- Communication tools.
+- Assistive software and technology products.
+
+Important information includes supported platforms, accessibility features, device compatibility, connection methods, supported interfaces, and relevant technical limitations.
+
+Content in this category must be informative, respectful, accurate, and accessible.
+
+## Category 5: Smart Home Technology
+
+Products include:
+
+- Smart sensors.
+- Smart switches.
+- Smart hubs.
+- Smart controllers.
+- Smart lighting.
+- Home automation accessories.
+- Smart security accessories.
+- Communication and connectivity devices.
+
+Important specifications include Wi-Fi, Zigbee, Z-Wave, Matter, Thread, Bluetooth, supported ecosystems, hub requirements, automation capabilities, and device interoperability.
+
+### Category architecture
+
+Build the category system so that new product types and subcategories can be introduced without restructuring the entire application.
+
+Use the existing database-driven category and product-type architecture.
+
+Do not hardcode every product type into separate disconnected systems.
+
+---
+
+# 5. Core Product Experience
+
+The product experience is the heart of TechBoto.
+
+Every product should have a complete, attractive, informative, and technically accurate product page.
+
+## Product detail pages
+
+A product page should include:
+
+1. Product name.
+2. Brand.
+3. Product category and product type.
+4. Product image or approved media.
+5. Short product introduction.
+6. Product overview.
+7. Detailed specifications.
+8. Important features.
+9. Supported technologies and standards.
+10. Compatibility information.
+11. Known limitations.
+12. Related products.
+13. Comparison functionality.
+14. Relevant buying guides.
+15. Manufacturer's official product page.
+16. Data source and verification information where appropriate.
+
+Specifications must be displayed in a clean and understandable structure.
+
+Do not display meaningless empty specification fields.
+
+Do not invent technical information.
+
+Distinguish between:
+
+- Verified specifications.
+- Manufacturer-reported specifications.
+- Community-reported information, if introduced and properly labelled.
+- Unknown or unverified information.
+
+The interface should make technical details easy to understand without oversimplifying them.
+
+## Product discovery
+
+Users should be able to discover products through:
+
+- Homepage recommendations.
+- Category pages.
+- Subcategory pages.
+- Brand pages.
+- Search.
+- Filters.
+- Related products.
+- Editorial content.
+- Comparison pages.
+
+Search and filtering must operate against actual database data, not static demonstration arrays.
+
+---
+
+# 6. Product Comparison System
+
+The comparison feature is one of TechBoto's most important functionalities.
+
+Users should be able to select multiple products and compare them in a meaningful way.
+
+### Requirements
+
+- Allow users to add and remove products from comparison.
+- Support comparison across appropriate product types.
+- Prevent irrelevant cross-category comparisons where they do not make technical sense.
+- Display products in a structured comparison table.
+- Organize specifications into meaningful groups.
+- Highlight differences between products.
+- Highlight important advantages and limitations.
+- Handle missing specifications clearly.
+- Provide links to full product pages.
+- Allow users to remove individual products.
+- Provide a clear comparison reset option.
+- Support shareable comparison URLs where practical.
+
+### Comparison logic
+
+Comparison must be based on structured product data.
+
+For example, comparing two USB-C docking stations should emphasize:
+
+- Host connection.
+- Thunderbolt support.
+- USB ports.
+- Display outputs.
+- Maximum supported resolution.
+- Refresh rates.
+- Power delivery.
+- Ethernet.
+- Operating system support.
+
+Comparing two NAS devices should emphasize:
+
+- Drive bays.
+- Supported drive types.
+- Maximum capacity.
+- Processor.
+- RAM.
+- Network interfaces.
+- Expansion capabilities.
+- RAID support.
+
+Do not use a universal specification table that displays unrelated technical fields for every product.
+
+Build comparison layouts that adapt to the relevant product type and its specification definitions.
+
+Comparison must be functional, not merely a visually attractive static page.
+
+---
+
+# 7. Compatibility Checker
+
+Compatibility checking is another defining feature of TechBoto.
+
+The objective is to help users understand whether a product will work with their existing equipment or requirements.
+
+Examples:
+
+- Will this docking station work with my laptop?
+- Can this dock support two external monitors on my computer?
+- Will this charger provide sufficient power for my laptop?
+- Is this NVMe SSD supported by my NAS?
+- Is this camera lens compatible with my camera body?
+- Will this smart-home sensor work with my existing hub?
+- Does this USB-C cable support the required data transfer or display standard?
+
+### Compatibility outcomes
+
+Use the existing approved compatibility model:
+
+1. Compatible.
+2. Conditional.
+3. Incompatible.
+4. Unknown.
+
+An unknown result must never be represented as compatible.
+
+### Compatibility engine requirements
+
+- Use deterministic, database-driven rules.
+- Do not let AI independently decide whether a combination is technically compatible.
+- Support mandatory incompatibility conditions.
+- Support conditional requirements.
+- Explain the reasons behind every result.
+- Identify missing information.
+- Display important technical limitations.
+- Identify the sources supporting compatibility conclusions.
+- Maintain rule versions.
+- Allow administrators to review and update rules.
+- Preserve compatibility-check history where appropriate.
+
+### Example
+
+A user selects a laptop and a docking station.
+
+The system should evaluate:
+
+- Whether the laptop has the required host interface.
+- Whether the interface supports the necessary features.
+- Whether the dock supports the laptop's requirements.
+- Whether the required display configuration is possible.
+- Whether sufficient power can be delivered.
+- Whether operating system limitations apply.
+
+The result should explain what works, what does not work, and what conditions must be met.
+
+Do not show a generic green compatibility badge without an explanation.
+
+### Compatibility interface
+
+Build a dedicated, polished compatibility-checking experience.
+
+The interface should guide users through selecting their existing device and the product they want to evaluate.
+
+It should provide useful device search, selection, result explanations, and relevant product links.
+
+If the information is insufficient, show an honest Unknown result and explain what additional information is needed.
+
+---
+
+# 8. Homepage Design
+
+The homepage must immediately communicate what TechBoto does.
+
+It should feel like a professional technology research platform rather than a generic template website.
+
+### Suggested homepage structure
+
+1. Professional header and navigation.
+2. Hero section with a clear value proposition.
+3. Prominent product search.
+4. Clear entry points to Compare Products and Check Compatibility.
+5. Featured product categories.
+6. Popular product comparisons.
+7. Compatibility-checking introduction.
+8. Featured products.
+9. Recently added products.
+10. Useful buying guides and educational content.
+11. Featured technical topics.
+12. Trust, verification, and methodology section.
+13. Newsletter or other approved engagement feature, if implemented.
+14. Comprehensive footer.
+
+### Hero message direction
+
+**Find the Right Technology. Understand Every Detail.**
+
+Supporting message:
+
+Explore technical specifications, compare products, and check compatibility before making your next technology decision.
+
+Primary actions:
+
+- Explore Products.
+- Compare Products.
+- Check Compatibility.
+
+The homepage should have a strong visual hierarchy, attractive imagery, well-designed cards, useful content sections, and a clear navigation system.
+
+Avoid overcrowding the homepage.
+
+---
+
+# 9. Category and Subcategory Pages
+
+Each category page must be genuinely useful.
+
+It should include:
+
+- Category introduction.
+- Relevant subcategories.
+- Product listings.
+- Search and filters.
+- Sorting.
+- Product counts.
+- Relevant specifications.
+- Related guides.
+- Useful internal links.
+
+Filters must be dynamically generated or configured using the product type's actual specification definitions.
+
+For example:
+
+A docking station category may provide filters for:
+
+- Connection standard.
+- Thunderbolt version.
+- Number of display outputs.
+- Maximum resolution.
+- Power delivery.
+- Ethernet.
+- Supported operating systems.
+
+A NAS category may provide filters for:
+
+- Number of bays.
+- Drive compatibility.
+- Network speed.
+- Maximum capacity.
+- Expansion support.
+
+Filters must be functional and must reflect actual product data.
+
+Avoid displaying filters that return no meaningful results or are unrelated to the current product type.
+
+---
+
+# 10. Search Experience
+
+Search should be a central part of TechBoto.
+
+Implement a professional search experience that supports:
+
+- Product names.
+- Brand names.
+- Model numbers.
+- Product categories.
+- Product types.
+- Technical standards.
+- Relevant specifications, where practical.
+
+Requirements:
+
+- Search suggestions.
+- Useful result ranking.
+- Search result pagination or progressive loading.
+- Clear empty states.
+- Search filters.
+- Loading states.
+- Error handling.
+- Mobile-friendly search.
+- Relevant product links.
+
+Use the existing PostgreSQL search architecture where appropriate.
+
+Do not replace it with an external search service unless there is a demonstrated technical need.
+
+Search must query actual product records.
+
+---
+
+# 11. Brand Pages
+
+Create professional brand pages.
+
+Each brand page should contain:
+
+- Brand name.
+- Brand logo or approved image.
+- Introduction.
+- Official website.
+- Relevant product categories.
+- Products from that brand.
+- Useful brand-related guides.
+- Search and filtering where appropriate.
+
+Brand information must be database-driven.
+
+Avoid creating disconnected, manually hardcoded brand pages.
+
+---
+
+# 12. Blog, Guides and Editorial Content
+
+Sanity should power TechBoto's editorial content.
+
+The editorial section should include:
+
+- Blog articles.
+- Buying guides.
+- Technical explainers.
+- Product comparisons.
+- Compatibility guides.
+- Educational resources.
+- Technology standards and terminology.
+- Troubleshooting and informational content.
+
+### Example editorial topics
+
+- USB-C vs Thunderbolt: Understanding the Differences.
+- How to Choose a USB-C Docking Station.
+- What to Check Before Buying a NAS Drive.
+- Understanding USB Power Delivery.
+- How to Check Laptop Dock Compatibility.
+- Understanding HDMI and DisplayPort Versions.
+- What Is RAID and When Is It Useful?
+- How to Choose Compatible Camera Lenses.
+
+### Blog listing page
+
+Include:
+
+- Featured article.
+- Latest articles.
+- Categories.
+- Search.
+- Topic navigation.
+- Attractive article cards.
+- Pagination or progressive loading.
+
+### Individual article page
+
+Include:
+
+- Title.
+- Author.
+- Publication date.
+- Updated date.
+- Featured image.
+- Table of contents for longer articles.
+- Proper heading structure.
+- Main article content.
+- Related articles.
+- Relevant product links.
+- Relevant category links.
+- Useful calls to action.
+
+### Sanity integration
+
+Sanity must be the editorial content management system.
+
+Ensure that:
+
+- Published Sanity content appears correctly on the website.
+- Draft content is not accidentally published publicly.
+- Updates are reflected correctly.
+- Missing content is handled gracefully.
+- Images and image metadata are retrieved correctly.
+- Slugs and SEO metadata are correct.
+- Internal links resolve properly.
+- Content queries are efficient.
+- Preview functionality is appropriately protected.
+- Errors do not break the entire page.
+
+Do not duplicate the same editorial content in Supabase without a genuine architectural reason.
+
+Supabase remains the source of truth for structured product, specification, compatibility, and application data.
+
+Sanity remains the source of truth for editorial content.
+
+---
+
+# 13. About Page
+
+Create a professional About TechBoto page.
+
+It should explain:
+
+- What TechBoto is.
+- Why the platform exists.
+- The problem it aims to solve.
+- How users can discover and compare products.
+- How compatibility checking works.
+- Our approach to technical accuracy.
+- Our commitment to transparent information.
+- How product information is researched and maintained.
+- What users can expect from the platform.
+
+The tone should be professional, clear, trustworthy, and informative.
+
+Do not invent company history, certifications, partnerships, team members, awards, or achievements.
+
+Only publish factual information.
+
+---
+
+# 14. Contact Page
+
+Build a functional contact page.
+
+Include:
+
+- Contact form.
+- Name.
+- Email.
+- Subject.
+- Message.
+- Appropriate validation.
+- Submission feedback.
+- Spam protection.
+- Secure backend processing.
+- Clear success and error messages.
+
+The form must actually work.
+
+If email delivery is implemented through a third-party provider, configure and test the integration properly.
+
+Do not display a fake success message when the message has not been successfully submitted.
+
+Include an appropriate contact email only if one has actually been configured and verified.
+
+---
+
+# 15. Policies and Legal Pages
+
+Create professionally designed, accessible policy pages.
+
+Required pages:
+
+1. Privacy Policy.
+2. Terms of Service.
+3. Cookie Policy, where applicable.
+4. Affiliate Disclosure.
+5. Disclaimer.
+6. Product Information and Data Accuracy Policy.
+7. Compatibility Methodology.
+8. Content and Editorial Policy.
+
+### Privacy Policy
+
+Explain the actual data collected, how it is used, storage, third-party services, cookies, analytics, user rights, retention, and contact procedures.
+
+The policy must match the actual implementation.
+
+Do not claim that the platform does not collect information if it does.
+
+### Terms of Service
+
+Cover:
+
+- Platform usage.
+- User responsibilities.
+- Intellectual property.
+- Product information limitations.
+- Compatibility information limitations.
+- External links.
+- Third-party services.
+- Limitation of liability.
+- Changes to the terms.
+- Contact information.
+
+### Affiliate Disclosure
+
+Explain transparently that TechBoto may participate in affiliate programs and may receive commissions from qualifying purchases where applicable.
+
+Do not imply that affiliate relationships influence technical compatibility conclusions or product specifications.
+
+### Disclaimer
+
+Clearly explain that product specifications, manufacturer information, compatibility results, and external information may change.
+
+Encourage users to verify critical requirements with the manufacturer before purchasing.
+
+### Product Information and Data Accuracy Policy
+
+Explain:
+
+- How product information is collected.
+- Which sources are used.
+- How information is verified.
+- How updates are handled.
+- How corrections are requested.
+- How uncertain or unavailable specifications are represented.
+
+### Compatibility Methodology
+
+Explain the platform's compatibility statuses, rule-based evaluation approach, evidence requirements, limitations, and Unknown results.
+
+### Editorial Policy
+
+Explain how buying guides and editorial content are researched, written, reviewed, updated, and corrected.
+
+**Important:** These pages must contain meaningful, accurate content reflecting TechBoto's real practices. Do not publish generic legal templates with invented company details, imaginary policies, or unsupported legal claims. Flag anything requiring owner confirmation or legal review.
+
+---
+
+# 16. Admin Dashboard and Management System
+
+The admin system is essential.
+
+It must allow the platform owner to manage TechBoto without manually editing the database for routine operations.
+
+Build on the existing admin architecture and permissions.
+
+### Admin dashboard
+
+Display useful operational information:
+
+- Total products.
+- Products by category.
+- Published products.
+- Draft products.
+- Products requiring review.
+- Incomplete product records.
+- Unverified products.
+- Product media issues.
+- Compatibility rules.
+- Compatibility rule review status.
+- Editorial content status.
+- Recent administrative activity.
+
+Use actual database information.
+
+Do not populate the dashboard with invented statistics.
+
+### Product management
+
+Administrators should be able to:
+
+- Add products.
+- Edit products.
+- Review products.
+- Publish or unpublish products.
+- Manage product brands.
+- Manage product categories and types.
+- Manage specification values.
+- Review incomplete records.
+- Verify product information.
+- Manage product media.
+- View data sources.
+- Review product history.
+
+### Specification management
+
+Allow authorized administrators to manage:
+
+- Specification definitions.
+- Specification groups.
+- Data types.
+- Units.
+- Allowed values.
+- Product-type relationships.
+- Filter configurations.
+- Display order.
+
+Changes must not corrupt existing product records.
+
+### Compatibility management
+
+Administrators should be able to:
+
+- Create compatibility rules.
+- Edit rules.
+- Review rules.
+- Publish approved rules.
+- Retire outdated rules.
+- Manage rule versions.
+- Review compatibility issues.
+- Inspect rule evidence.
+- Understand which products and checks are affected by a change.
+
+Maintain version history and auditability.
+
+### Media and licensing management
+
+Provide tools to review:
+
+- Product images.
+- Media source.
+- License or permission evidence.
+- Commercial-use status.
+- Attribution requirements.
+- Expiry or review dates.
+- Media verification status.
+
+### User and system management
+
+Implement appropriate role-based access.
+
+Provide:
+
+- User management.
+- Role management.
+- Administrative audit logs.
+- System configuration.
+- Integration health information.
+- Error monitoring information.
+
+Do not expose sensitive credentials or unrestricted database access through the admin interface.
+
+### Admin security
+
+- Enforce permissions on the server.
+- Enforce Supabase RLS.
+- Never rely only on hiding buttons in the frontend.
+- Protect all administrative APIs.
+- Record important administrative changes.
+- Prevent unauthorized role escalation.
+- Protect owner-only functions.
+
+The admin dashboard should look as polished as the public website.
+
+---
+
+# 17. Supabase — Database and Backend Must Work Properly
+
+Supabase is the source of truth for structured application data.
+
+The existing database should be carefully reviewed and completed.
+
+### Requirements
+
+1. All frontend product data should come from the appropriate Supabase queries or secure APIs.
+2. Product specifications must use the existing structured specification model.
+3. Categories and product types must maintain correct relationships.
+4. Product and brand relationships must be accurate.
+5. Product media references must be valid.
+6. Compatibility rules must be stored and evaluated correctly.
+7. User-related operations must respect authentication and authorization.
+8. Administrative actions must be protected.
+9. All database functions must be tested.
+10. RLS policies must be reviewed and tested.
+11. Foreign keys and constraints must protect data integrity.
+12. Database indexes should support the actual queries.
+13. Errors must be handled consistently.
+14. No private key should be exposed in client-side code.
+
+### Database integrity
+
+Pay particular attention to:
+
+- Category and product-type consistency.
+- Specification definitions belonging to the correct product type.
+- Correct typed specification values.
+- Valid enum values.
+- Required specification validation.
+- Product media licensing information.
+- Compatibility rule version history.
+- Administrative audit logs.
+- Saved comparison relationships.
+- Correct product verification history.
+
+Implement missing constraints and supporting tables only where they fit the approved schema.
+
+Do not casually change existing column names, relationships, or migration history.
+
+### Supabase testing
+
+Test:
+
+- Public product reads.
+- Product search.
+- Category filtering.
+- Product detail retrieval.
+- Brand retrieval.
+- Comparison data.
+- Compatibility queries.
+- Authentication.
+- User-specific data.
+- Admin operations.
+- Unauthorized access attempts.
+- Storage permissions.
+- Database function permissions.
+
+A feature is not complete simply because its page renders.
+
+It must successfully retrieve, process, and display the correct data.
+
+---
+
+# 18. Sanity — Editorial CMS Must Work Properly
+
+Review the entire Sanity connection.
+
+Confirm:
+
+- Correct project ID.
+- Correct dataset.
+- Correct API configuration.
+- Correct published-content queries.
+- Correct image handling.
+- Correct slug handling.
+- Correct SEO fields.
+- Correct preview configuration.
+- Correct content visibility.
+- Correct error handling.
+
+Create or improve schemas where necessary for:
+
+- Blog posts.
+- Buying guides.
+- Categories or editorial topics.
+- Authors, if actually supported.
+- SEO metadata.
+- Featured images.
+- Related products.
+- Related categories.
+- Internal links.
+
+Keep the editorial architecture scalable.
+
+Do not hardcode articles into React components.
+
+Do not use fake blog posts to fill empty sections.
+
+If content does not exist, show a clean and intentional empty state or hide the section appropriately.
+
+---
+
+# 19. Third-Party Integrations
+
+Every integration must work correctly and be configured securely.
+
+Review all existing third-party integrations before adding anything new.
+
+For each integration:
+
+1. Identify its purpose.
+2. Confirm whether it is already configured.
+3. Verify environment variables.
+4. Verify API credentials.
+5. Test connectivity.
+6. Test successful responses.
+7. Test error responses.
+8. Handle rate limits.
+9. Handle timeouts.
+10. Implement retry behavior only where appropriate.
+11. Log failures safely.
+12. Document required configuration.
+
+Do not introduce unnecessary external services.
+
+### Important integration principles
+
+- Supabase must work as the structured database and backend.
+- Sanity must work as the editorial CMS.
+- GitHub must remain the source-control repository.
+- Vercel deployment must work with the production environment.
+- Any email, analytics, monitoring, or affiliate integrations must use actual configured providers.
+
+If an integration requires credentials or owner authorization that you do not have, identify the exact requirement.
+
+Do not create fake integrations or simulate successful responses.
+
+Do not claim an integration is working until it has been tested.
+
+---
+
+# 20. Placeholder and Incomplete Data Policy
+
+This requirement is particularly important.
+
+I do not want a website that looks complete but contains placeholder content, fake products, nonfunctional buttons, static demonstration data, or misleading success messages.
+
+Audit the entire application for:
+
+- Lorem ipsum.
+- Fake products.
+- Fake brands.
+- Fake product statistics.
+- Fake reviews.
+- Dummy comparison results.
+- Hardcoded product cards.
+- Static compatibility results.
+- Fake blog articles.
+- Demo dashboard statistics.
+- Placeholder links.
+- Nonfunctional buttons.
+- Forms without backend connections.
+- Temporary API responses.
+- Unused demonstration components.
+- TODO comments that represent unfinished user-facing functionality.
+- Hardcoded fallback content that can contradict real database data.
+
+### How missing data should be handled
+
+Do not simply replace every missing value with invented information.
+
+Instead, implement intelligent data-driven fallbacks.
+
+Examples:
+
+**Product image**
+
+If a valid, approved product image is available, display it.
+
+If the image is unavailable, display a professionally designed neutral product-image fallback.
+
+When an approved image is later added, the actual image should automatically appear without requiring a frontend code change.
+
+**Product specifications**
+
+If a specification is unknown, display an appropriate label such as "Not confirmed" or omit it according to the page design.
+
+When the verified specification is added to Supabase, it should automatically appear.
+
+**Product categories**
+
+Category pages should retrieve their products from the database. If there are no published products, show a useful empty state rather than fabricated product cards.
+
+**Blog content**
+
+Only display published Sanity content. When a new article is published, it should automatically appear in the relevant listing.
+
+**Homepage sections**
+
+Featured products, latest products, and guides should use actual configured data and queries.
+
+If a section has no content, hide it or display a deliberate empty state.
+
+**Comparison and compatibility**
+
+Never fabricate comparison values or compatibility conclusions.
+
+**Admin dashboard**
+
+All statistics must come from actual database queries.
+
+### General rule
+
+A placeholder must never be mistaken for real information.
+
+Where a fallback is necessary, make it visually intentional, honest, and replaceable through the normal database or CMS workflow.
+
+When real data becomes available, the website should retrieve and display it automatically.
+
+Avoid hardcoding temporary content that would require developers to revisit the page manually.
+
+---
+
+# 21. Visual Design and User Experience
+
+I want TechBoto to be visually impressive and professionally designed.
+
+The website should feel like a modern technology intelligence platform.
+
+Do not settle for a generic Next.js starter template or ordinary dashboard-style website.
+
+### Design direction
+
+Use a coherent design system with:
+
+- Modern typography.
+- Strong visual hierarchy.
+- Consistent spacing.
+- Professional color palette.
+- Clean backgrounds.
+- Carefully designed cards.
+- Attractive product imagery.
+- Clear technical specification layouts.
+- Consistent icons.
+- Subtle transitions.
+- Useful hover states.
+- Clear active navigation states.
+- Consistent buttons and form controls.
+- Thoughtful empty states.
+- Consistent loading skeletons.
+
+The design should be clean and modern rather than excessively decorative.
+
+Avoid:
+
+- Excessive gradients.
+- Unnecessary animations.
+- Oversized empty sections.
+- Inconsistent card designs.
+- Random colors.
+- Unnecessary borders.
+- Overcrowded navigation.
+- Generic placeholder illustrations.
+- Excessive use of glassmorphism.
+- Designs that look attractive on desktop but break on mobile.
+
+### Responsive design
+
+Every page must work properly on:
+
+- Desktop.
+- Laptop.
+- Tablet.
+- Mobile.
+
+Pay particular attention to:
+
+- Navigation.
+- Product grids.
+- Specification tables.
+- Comparison tables.
+- Compatibility forms.
+- Admin sidebars.
+- Search.
+- Filters.
+- Blog layouts.
+
+Comparison tables should remain usable on smaller screens through appropriate horizontal scrolling or responsive layouts.
+
+### Accessibility
+
+Implement:
+
+- Semantic HTML.
+- Keyboard navigation.
+- Visible focus states.
+- Accessible labels.
+- Appropriate contrast.
+- Useful alternative text.
+- Screen-reader-friendly controls.
+- Accessible validation messages.
+
+Visual quality must not come at the expense of usability.
+
+---
+
+# 22. Navigation and Site Structure
+
+Create a consistent navigation system.
+
+Suggested primary navigation:
+
+- Home.
+- Products.
+- Categories.
+- Compare.
+- Compatibility.
+- Guides.
+- About.
+
+Include search as a prominent feature.
+
+The footer should provide access to:
+
+- About.
+- Contact.
+- Blog and Guides.
+- Privacy Policy.
+- Terms of Service.
+- Cookie Policy, where applicable.
+- Affiliate Disclosure.
+- Disclaimer.
+- Compatibility Methodology.
+- Editorial Policy.
+
+All links must resolve correctly.
+
+Use a consistent header and footer across the public website.
+
+The admin area should have a separate, professional management layout.
+
+---
+
+# 23. SEO and Discoverability
+
+TechBoto must be built with long-term organic search visibility in mind.
+
+Implement proper technical SEO throughout the application.
+
+### Requirements
+
+- Unique page titles.
+- Unique meta descriptions.
+- Canonical URLs.
+- Open Graph metadata.
+- Appropriate social sharing metadata.
+- XML sitemap.
+- Robots.txt.
+- Correct indexing controls.
+- Clean URL structures.
+- Breadcrumbs.
+- Internal linking.
+- Structured data where appropriate.
+- Image alt text.
+- Optimized images.
+- Fast page loading.
+
+### Structured data
+
+Use relevant schema types where accurate:
+
+- Product.
+- BreadcrumbList.
+- Article.
+- Organization, where appropriate.
+- WebSite.
+- Other appropriate structured data.
+
+Do not generate misleading Product offers, prices, ratings, or reviews.
+
+Do not invent review information or availability.
+
+### Content strategy
+
+The initial content strategy should prioritize:
+
+1. USB-C and Thunderbolt connectivity.
+2. Docking stations and hubs.
+3. Chargers, power delivery, and cables.
+4. Laptop and docking station compatibility.
+5. NAS and storage devices.
+6. NAS drive compatibility.
+7. Storage capacity and expansion.
+8. RAID and backup concepts.
+
+The other three categories must remain supported by the platform architecture and can be populated progressively.
+
+Do not narrow the platform permanently to USB-C or NAS.
+
+---
+
+# 24. Product Data Quality and Sources
+
+Technical accuracy is more important than simply having a large product database.
+
+Use reliable product information sources, preferably official manufacturer documentation and product pages.
+
+Maintain source references and verification information wherever appropriate.
+
+### Requirements
+
+- Do not invent specifications.
+- Do not assume two similarly named products have identical specifications.
+- Do not merge specifications from different model variants.
+- Maintain manufacturer model identifiers.
+- Distinguish product revisions where necessary.
+- Record source URLs.
+- Record verification dates.
+- Track data quality.
+- Identify incomplete product records.
+- Support future verification workflows.
+
+### Product images and media
+
+Respect licensing and commercial-use permissions.
+
+An image being publicly accessible does not automatically mean it can be reused commercially.
+
+For every product image, maintain appropriate information about:
+
+- Source.
+- Permission or license evidence.
+- Commercial-use status.
+- Attribution requirements.
+- Relevant restrictions.
+- Expiry or review date, if applicable.
+
+Do not use an image merely because it is available on a manufacturer's website.
+
+If permission is uncertain, use an appropriate neutral fallback.
+
+---
+
+# 25. Performance, Reliability and Error Handling
+
+The website must be optimized for real users.
+
+Implement:
+
+- Efficient database queries.
+- Appropriate indexes.
+- Pagination.
+- Caching where safe.
+- Image optimization.
+- Lazy loading.
+- Loading skeletons.
+- Error boundaries.
+- Useful error messages.
+- Graceful empty states.
+- Server-side validation.
+- Secure API responses.
+
+Do not load the entire product database into the browser.
+
+Avoid unnecessary repeated database requests.
+
+Do not expose raw database errors or sensitive internal information to users.
+
+A temporary failure in one feature should not crash unrelated parts of the website.
+
+---
+
+# 26. Security Requirements
+
+Security must be treated as a core part of development.
+
+Review:
+
+- Authentication.
+- Authorization.
+- RLS.
+- API protection.
+- Input validation.
+- Output sanitization.
+- File upload validation.
+- Storage access.
+- Rate limiting where needed.
+- Administrative permissions.
+- Secret management.
+- Error logging.
+
+Never expose:
+
+- Supabase service-role or secret keys.
+- Private API tokens.
+- Sanity write tokens.
+- Database credentials.
+- Sensitive environment variables.
+
+Use the minimum required permissions for each integration.
+
+Do not trust frontend-supplied user roles or administrative permissions.
+
+Verify authorization on the server and through appropriate database policies.
+
+---
+
+# 27. Testing and Quality Assurance
+
+Do not consider the project complete merely because all pages have been created.
+
+Every major feature must be tested.
+
+### Public website tests
+
+- Homepage loads.
+- Navigation works.
+- Category pages load real data.
+- Product pages retrieve correct records.
+- Search returns relevant products.
+- Filters work.
+- Brand pages work.
+- Comparison works.
+- Compatibility checks produce correct outcomes.
+- Blog content loads from Sanity.
+- Policy pages load.
+- Contact form submits correctly.
+- Mobile layouts work.
+
+### Admin tests
+
+- Unauthorized users cannot access admin routes.
+- Authorized administrators can access permitted sections.
+- Product creation and editing work.
+- Product publishing works.
+- Product verification works.
+- Specification management works.
+- Compatibility rules can be managed.
+- Audit records are generated.
+- Dashboard statistics are accurate.
+
+### Integration tests
+
+- Supabase connection.
+- Sanity connection.
+- Storage access.
+- API authentication.
+- Error responses.
+- Missing environment variables.
+- Production build.
+
+### Automated tests
+
+Add or improve:
+
+- Unit tests.
+- Integration tests.
+- Compatibility engine tests.
+- API tests.
+- Database-related tests where practical.
+- Critical user-flow tests.
+
+Test both successful and unsuccessful scenarios.
+
+For compatibility, explicitly test:
+
+- Compatible.
+- Conditional.
+- Incompatible.
+- Unknown.
+- Missing specification data.
+- Conflicting rules.
+- Mandatory incompatibility conditions.
+
+---
+
+# 28. Required Development Workflow
+
+Do not try to make random visual changes across the project without understanding the existing implementation.
+
+Follow this workflow.
+
+## Phase 1 — Full application audit
+
+Inspect the existing repository and document:
+
+- Existing routes.
+- Existing components.
+- Database tables.
+- Relationships.
+- Database functions.
+- RLS policies.
+- Existing APIs.
+- Sanity schemas.
+- Existing integrations.
+- Current product data.
+- Existing test coverage.
+- Incomplete functionality.
+- Visual design inconsistencies.
+
+Prepare a feature-completion checklist.
+
+## Phase 2 — Architecture and integration corrections
+
+Resolve critical issues in:
+
+- Supabase queries.
+- Database relationships.
+- API connections.
+- Sanity queries.
+- Authentication.
+- Authorization.
+- Environment configuration.
+- Data validation.
+- Error handling.
+
+Preserve working code.
+
+## Phase 3 — Public website design and implementation
+
+Polish and complete:
+
+1. Homepage.
+2. Product discovery.
+3. Category pages.
+4. Subcategory pages.
+5. Product detail pages.
+6. Brand pages.
+7. Search.
+8. Comparison.
+9. Compatibility.
+10. Blog and guides.
+11. About.
+12. Contact.
+13. Legal and policy pages.
+
+All pages should share a consistent design system.
+
+## Phase 4 — Admin implementation
+
+Complete and polish:
+
+- Dashboard.
+- Product management.
+- Brand management.
+- Category management.
+- Product-type management.
+- Specification management.
+- Verification workflows.
+- Media management.
+- Compatibility management.
+- User and role management.
+- Audit logs.
+- Integration health.
+
+## Phase 5 — Functional verification
+
+Test every important workflow from the user interface through the backend and database.
+
+Fix broken functionality.
+
+Remove demo logic and fake content.
+
+## Phase 6 — SEO, performance and launch readiness
+
+Review:
+
+- SEO.
+- Structured data.
+- Responsive design.
+- Accessibility.
+- Performance.
+- Security.
+- Error handling.
+- Production environment configuration.
+- Deployment.
+
+Provide a final completion report.
+
+---
+
+# 29. Additional Features Worth Considering
+
+These features support the original TechBoto vision without changing its roadmap.
+
+Implement them where appropriate within the existing architecture.
+
+### Saved products
+
+Allow users to save interesting products for later.
+
+### Saved comparisons
+
+Allow authenticated users to save and revisit comparisons.
+
+### Recently viewed products
+
+Provide a convenient way to return to previously explored products.
+
+### Product correction requests
+
+Allow users to report incorrect or outdated product information.
+
+### Compatibility feedback
+
+Allow users to report a compatibility issue for administrative review.
+
+Do not allow unverified user feedback to directly alter official compatibility results.
+
+### Product verification history
+
+Keep a record of when product information was verified and what sources supported the verification.
+
+### Related products and guides
+
+Connect relevant products, categories, comparison pages, and guides to improve discovery and internal linking.
+
+### Better empty states
+
+Whenever a feature has no data, provide a helpful message and an appropriate next action.
+
+These should be integrated without creating unnecessary complexity.
+
+---
+
+# 30. Definition of Completion
+
+The project should not be marked complete until the following conditions are met.
+
+## Frontend
+
+- Every required public page exists.
+- Every page has a consistent professional design.
+- All navigation works.
+- All important buttons work.
+- All forms work.
+- Responsive layouts are tested.
+- No unfinished visual sections remain.
+
+## Backend
+
+- Product data is retrieved from Supabase.
+- Comparison uses real product specifications.
+- Compatibility uses real, versioned rules.
+- Authentication and authorization work.
+- Admin operations work.
+- Validation and error handling are implemented.
+
+## Sanity
+
+- Published editorial content displays correctly.
+- New articles automatically appear in the relevant listings.
+- Images and metadata work.
+- Draft content remains private.
+- No hardcoded demonstration articles remain.
+
+## Integrations
+
+- Every configured integration has been tested.
+- Missing credentials are documented.
+- Failures are handled safely.
+- No fake integration responses remain.
+
+## Data
+
+- No invented product specifications.
+- No fabricated compatibility results.
+- No fake statistics.
+- No misleading product images.
+- No demo products presented as real products.
+- Missing information is clearly identified.
+
+## Security
+
+- RLS policies are reviewed.
+- Admin routes and APIs are protected.
+- Secrets are not exposed.
+- Unauthorized operations are rejected.
+
+## Quality
+
+- Production build succeeds.
+- Important automated tests pass.
+- Critical user flows are tested.
+- No known critical errors remain.
+
+---
+
+# 31. Final Direction
+
+I want you to approach TechBoto as a serious, scalable product intelligence platform.
+
+The goal is not to make a collection of attractive pages that merely look finished.
+
+The goal is to deliver a complete, interconnected, functional product.
+
+Visual design and working logic are equally important.
+
+A beautiful comparison page that does not compare actual product specifications is not complete.
+
+A compatibility page that displays generic results is not complete.
+
+An admin dashboard with fabricated statistics is not complete.
+
+A blog page disconnected from Sanity is not complete.
+
+A product page filled with empty or invented specifications is not complete.
+
+Every feature must be connected to the correct data source and must perform its intended function.
+
+I want the entire website to feel like one coherent product, with consistent design, reliable information, intuitive navigation, and strong technical foundations.
+
+**Most importantly, preserve the original TechBoto vision and approved roadmap. Improve what already exists, complete what is missing, and introduce additional requirements only when they genuinely strengthen the platform.**
+
+## What I expect from you before finalizing
+
+1. Audit the existing implementation.
+2. Identify completed, incomplete, and broken features.
+3. Prepare a clear implementation checklist.
+4. Execute the work systematically.
+5. Keep existing working functionality intact.
+6. Test every important connection and user workflow.
+7. Report anything that still requires my credentials, permission, business decision, or manual approval.
+8. Do not claim something is complete unless it has actually been implemented and tested.
+
+At the end, provide a clear report containing:
+
+- Pages completed.
+- Features completed.
+- Database changes made.
+- Supabase functionality verified.
+- Sanity functionality verified.
+- Third-party integrations tested.
+- Tests executed and their results.
+- Remaining issues.
+- Credentials or permissions still required from me.
+- Any recommendations for the next development stage.
+
+**The final result should be a polished, production-oriented TechBoto platform—not a demo, not a static prototype, and not a collection of disconnected pages.**
