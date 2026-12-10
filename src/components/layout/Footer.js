@@ -1,4 +1,5 @@
 import Link from "next/link";
+import LogoMark from "@/components/LogoMark";
 
 const COLUMNS = [
   {
@@ -59,9 +60,7 @@ export default function Footer() {
         <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-5">
           <div>
             <p className="flex items-center gap-2.5 text-lg font-bold">
-              <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-white text-sm font-bold text-brand">
-                TB
-              </span>
+              <LogoMark className="h-8 w-8" />
               TechBoto
             </p>
             <p className="mt-3 text-sm leading-relaxed text-white/70">

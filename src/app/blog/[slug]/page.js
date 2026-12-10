@@ -4,7 +4,7 @@ import JsonLd from "@/components/seo/JsonLd";
 import PortableText from "@/components/sanity/PortableText";
 import EditorialCard from "@/components/sanity/EditorialCard";
 import SourcesSection from "@/components/sanity/SourcesSection";
-import { SITE_URL } from "@/lib/site";
+import { SITE_URL, DEFAULT_OG_IMAGE } from "@/lib/site";
 import { sanityImageUrl } from "@/lib/sanity/images";
 import {
   formatPublishedDate,
@@ -67,7 +67,9 @@ export async function generateMetadata({ params }) {
         url: `/blog/${slug}`,
         type: "article",
         ...(post.publishedAt ? { publishedTime: post.publishedAt } : {}),
-        ...(imageUrl ? { images: [{ url: imageUrl }] } : {}),
+        ...(imageUrl
+          ? { images: [{ url: imageUrl }] }
+          : { images: [DEFAULT_OG_IMAGE] }),
       },
     };
   } catch {

@@ -1,6 +1,7 @@
 import { resolvePostLoginRedirect } from "@/lib/auth/redirects";
 import { signInAction } from "./actions";
 import LoginForm from "@/components/auth/LoginForm";
+import LogoMark from "@/components/LogoMark";
 
 /**
  * Sign-in page (Phase 4, slice 3 — admin access).
@@ -44,7 +45,10 @@ export default async function LoginPage({ searchParams }) {
 
   return (
     <div className="mx-auto max-w-6xl px-4 py-12">
-      <h1 className="text-2xl font-bold text-ink">Sign in to TechBoto</h1>
+      <h1 className="flex items-center gap-2.5 text-2xl font-bold text-ink">
+        <LogoMark className="h-8 w-8" />
+        Sign in to TechBoto
+      </h1>
       <p className="mt-2 max-w-2xl text-sm text-muted">
         Admin access only. Sign in with the admin account created in
         the Supabase dashboard — the same account that manages

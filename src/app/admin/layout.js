@@ -2,6 +2,7 @@ import Link from "next/link";
 import { requireAdmin } from "@/lib/auth/guards.js";
 import { signOutAction } from "@/lib/auth/actions";
 import AdminNav from "@/components/admin/AdminNav";
+import LogoMark from "@/components/LogoMark";
 
 // The admin area is never static: every page reads the session.
 export const dynamic = "force-dynamic";
@@ -31,7 +32,10 @@ export default async function AdminLayout({ children }) {
     <div className="mx-auto max-w-6xl px-4 py-8">
       <header className="mb-6 border-b border-line pb-4">
         <div className="flex flex-wrap items-baseline justify-between gap-4">
-          <h1 className="text-2xl font-bold text-ink">TechBoto Admin</h1>
+          <h1 className="flex items-center gap-2.5 text-2xl font-bold text-ink">
+            <LogoMark className="h-8 w-8" />
+            TechBoto Admin
+          </h1>
           <div className="flex items-baseline gap-4">
             <Link href="/" className="text-sm text-brand hover:underline">
               Back to site

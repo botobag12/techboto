@@ -6,6 +6,7 @@ import Pagination from "@/components/ui/Pagination";
 import EditorialCard from "@/components/sanity/EditorialCard";
 import PageBanner from "@/components/PageBanner";
 import Reveal from "@/components/Reveal";
+import { DEFAULT_OG_IMAGE } from "@/lib/site";
 import {
   POST_CATEGORIES,
   blogCategoryUrl,
@@ -33,6 +34,7 @@ export const metadata = {
       "Buying guides, explainers and compatibility notes from TechBoto — independent technology writing, traced to official sources.",
     url: "/blog",
     type: "website",
+    images: [DEFAULT_OG_IMAGE],
   },
 };
 

@@ -2,7 +2,7 @@ import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import { CompareProvider } from "@/components/compare/CompareContext";
 import CompareTray from "@/components/compare/CompareTray";
-import { SITE_URL } from "@/lib/site";
+import { SITE_URL, DEFAULT_OG_IMAGE } from "@/lib/site";
 import "./globals.css";
 
 export const metadata = {
@@ -20,6 +20,7 @@ export const metadata = {
     title: "TechBoto — Independent technology product discovery",
     description:
       "Discover technology products, compare specifications side by side, and check whether a product is compatible with the devices you already own. Independent — not a store.",
+    images: [DEFAULT_OG_IMAGE],
   },
   robots: {
     index: true,
