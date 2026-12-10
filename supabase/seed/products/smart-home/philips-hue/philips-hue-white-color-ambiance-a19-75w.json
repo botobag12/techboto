@@ -1,0 +1,133 @@
+{
+  "brand": {
+    "country_of_origin": "NL",
+    "description": "Smart lighting brand from Signify, maker of connected bulbs, luminaires and the Hue Bridge hub.",
+    "name": "Philips Hue",
+    "slug": "philips-hue",
+    "website_url": "https://www.philips-hue.com"
+  },
+  "media": {
+    "alt_text": "Philips Hue White and Color Ambiance A19 smart bulb glowing pink, front view",
+    "attribution_required": false,
+    "attribution_text": null,
+    "caption": null,
+    "commercial_use_allowed": null,
+    "filename": "philips-hue-white-color-ambiance-a19-75w.jpg",
+    "licence": "Manufacturer media use",
+    "licence_evidence_url": "https://www.philips-hue.com/en-ca/support/legal/product-terms",
+    "original_url": "https://www.assets.signify.com/is/image/Signify/046677591168-929003853802-Hue-WCA-1100-A19-E26-1P-NAM-RTP?wid=1024&hei=768&qlt=82",
+    "source_name": "Philips Hue product page (Signify CDN)"
+  },
+  "price": {
+    "collected_at": "2026-12-10T00:00:00Z",
+    "currency": "USD",
+    "merchant_name": "Philips Hue",
+    "merchant_url": "https://www.philips-hue.com/en-us/p/hue-white-and-color-ambiance-75w-a19-e26-smart-bulb/046677591168",
+    "permission_reference": "Manufacturer list price as published on philips-hue.com",
+    "price": 59.99,
+    "source_type": "manual_entry"
+  },
+  "product": {
+    "category_slug": "smart-home",
+    "description": "A 75 W-equivalent A19 smart LED bulb that produces white and colour light up to 1100 lumens, controllable by app or voice and dimmable to 0.2% brightness.",
+    "model": "Hue White and color ambiance 75W A19- E26 smart bulb",
+    "name": "Hue White and Color Ambiance A19 75W",
+    "price_position": null,
+    "product_type_slug": "smart-lighting",
+    "slug": "philips-hue-white-color-ambiance-a19-75w",
+    "tagline": "Colour and full-spectrum white smart bulb with Bluetooth and Zigbee."
+  },
+  "sources": [
+    {
+      "accessed_at": "2026-12-10",
+      "notes": "In stock at $59.99 USD on 2026-12-10.",
+      "publisher": "Philips Hue",
+      "source_type": "manufacturer_website",
+      "title": "Hue White and color ambiance 75W A19- E26 smart bulb product page",
+      "url": "https://www.philips-hue.com/en-us/p/hue-white-and-color-ambiance-75w-a19-e26-smart-bulb/046677591168"
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "notes": "States Hue lights use Zigbee or Bluetooth; Bridge creates a Zigbee network.",
+      "publisher": "Philips Hue",
+      "source_type": "manufacturer_website",
+      "title": "How does Philips Hue work?",
+      "url": "https://www.philips-hue.com/en-us/explore-hue/how-it-works"
+    },
+    {
+      "source_type": "manufacturer_website",
+      "title": "Hue White and color ambiance 75W A19- E26 smart bulb",
+      "url": "https://dev.philips-hue.com/en-us/p/hue-white-and-color-ambiance-75w-a19-e26-smart-bulb/046677591168",
+      "publisher": "Philips Hue",
+      "accessed_at": "2026-12-10",
+      "notes": ""
+    },
+    {
+      "source_type": "manufacturer_spec_sheet",
+      "title": "3 A19 LED Bulbs E26 + Smart Button + Bridge Pro specifications",
+      "url": "https://dev.philips-hue.com/en-us/p/hue-white-and-color-ambiance-starter-kit-3-e26-bulbs-smart-button-bridge-pro/046677591953",
+      "publisher": "Philips Hue",
+      "accessed_at": "2026-12-10",
+      "notes": ""
+    }
+  ],
+  "specs": [
+    {
+      "accessed_at": "2026-12-10",
+      "key": "protocols",
+      "source_title": "How does Philips Hue work?",
+      "source_type": "manufacturer_website",
+      "source_url": "https://www.philips-hue.com/en-us/explore-hue/how-it-works",
+      "value": [
+        "Zigbee",
+        "Bluetooth"
+      ]
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "display": "No — works over Bluetooth without a bridge",
+      "key": "hub_required",
+      "source_title": "Hue White and color ambiance 75W A19- E26 smart bulb",
+      "source_type": "manufacturer_website",
+      "source_url": "https://www.philips-hue.com/en-us/p/hue-white-and-color-ambiance-75w-a19-e26-smart-bulb/046677591168",
+      "value": false
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "voice_assistants",
+      "source_title": "Hue White and color ambiance 75W A19- E26 smart bulb",
+      "source_type": "manufacturer_website",
+      "source_url": "https://dev.philips-hue.com/en-us/p/hue-white-and-color-ambiance-75w-a19-e26-smart-bulb/046677591168",
+      "value": [
+        "Amazon Alexa",
+        "Google Assistant",
+        "Apple HomeKit"
+      ]
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "power_source",
+      "source_title": "Hue White and color ambiance 75W A19- E26 smart bulb",
+      "source_type": "manufacturer_website",
+      "source_url": "https://www.philips-hue.com/en-us/p/hue-white-and-color-ambiance-75w-a19-e26-smart-bulb/046677591168",
+      "value": "Mains"
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "ip_rating",
+      "source_title": "3 A19 LED Bulbs E26 + Smart Button + Bridge Pro specifications",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://dev.philips-hue.com/en-us/p/hue-white-and-color-ambiance-starter-kit-3-e26-bulbs-smart-button-bridge-pro/046677591953",
+      "value": "IP20"
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "display": "-4 to +113 °F (-20 to +45 °C)",
+      "key": "operating_temperature_range",
+      "source_title": "Hue White and color ambiance 75W A19- E26 smart bulb specifications",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://dev.philips-hue.com/en-us/p/hue-white-and-color-ambiance-75w-a19-e26-smart-bulb/046677591168",
+      "value": "-4 to +113 °F"
+    }
+  ]
+}

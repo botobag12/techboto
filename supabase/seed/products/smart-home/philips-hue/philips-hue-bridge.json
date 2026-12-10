@@ -1,0 +1,116 @@
+{
+  "brand": {
+    "country_of_origin": "NL",
+    "description": "Smart lighting brand from Signify, maker of connected bulbs, luminaires and the Hue Bridge hub.",
+    "name": "Philips Hue",
+    "slug": "philips-hue",
+    "website_url": "https://www.philips-hue.com"
+  },
+  "media": {
+    "alt_text": "Philips Hue Bridge smart home hub, white square with illuminated blue ring, front view",
+    "attribution_required": false,
+    "attribution_text": null,
+    "caption": null,
+    "commercial_use_allowed": null,
+    "filename": "philips-hue-bridge.jpg",
+    "licence": "Manufacturer media use",
+    "licence_evidence_url": "https://www.philips-hue.com/en-ca/support/legal/product-terms",
+    "original_url": "https://www.assets.signify.com/is/image/Signify/046677458478-929001180603-Carousel-AlternativeProduct-APP-02?wid=1024&hei=768&qlt=82",
+    "source_name": "Philips Hue product page (Signify CDN)"
+  },
+  "price": {
+    "collected_at": "2026-12-10T00:00:00Z",
+    "currency": "USD",
+    "merchant_name": "Philips Hue",
+    "merchant_url": "https://www.philips-hue.com/en-us/p/hue-bridge/046677458478",
+    "permission_reference": "Manufacturer list price as published on philips-hue.com",
+    "price": 79.99,
+    "source_type": "manual_entry"
+  },
+  "product": {
+    "category_slug": "smart-home",
+    "description": "A smart home hub that links up to 50 Hue lights and 12 accessories over Zigbee, unlocking remote control, automations, voice control and Matter support through the Hue app.",
+    "model": "Hue Bridge",
+    "name": "Hue Bridge",
+    "price_position": null,
+    "product_type_slug": "smart-hub",
+    "slug": "philips-hue-bridge",
+    "tagline": "The hub that connects and controls up to 50 Hue lights and accessories."
+  },
+  "sources": [
+    {
+      "accessed_at": "2026-12-10",
+      "notes": "In stock at $79.99 USD on 2026-12-10.",
+      "publisher": "Philips Hue",
+      "source_type": "manufacturer_website",
+      "title": "Bridge product page",
+      "url": "https://www.philips-hue.com/en-us/p/hue-bridge/046677458478"
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "notes": "Confirms Zigbee operation, Ethernet connection to the router and Matter support.",
+      "publisher": "Philips Hue",
+      "source_type": "manufacturer_website",
+      "title": "What is the Hue Bridge?",
+      "url": "https://www.philips-hue.com/en-us/explore-hue/faq/controls/what-is-the-hue-bridge"
+    },
+    {
+      "source_type": "manufacturer_spec_sheet",
+      "title": "3 A19 LED Bulbs E26 + Smart Button + Bridge Pro specifications",
+      "url": "https://dev.philips-hue.com/en-us/p/hue-white-and-color-ambiance-starter-kit-3-e26-bulbs-smart-button-bridge-pro/046677591953",
+      "publisher": "Philips Hue",
+      "accessed_at": "2026-12-10",
+      "notes": ""
+    }
+  ],
+  "specs": [
+    {
+      "accessed_at": "2026-12-10",
+      "key": "protocols",
+      "source_title": "What is the Hue Bridge?",
+      "source_type": "manufacturer_website",
+      "source_url": "https://www.philips-hue.com/en-us/explore-hue/faq/controls/what-is-the-hue-bridge",
+      "value": [
+        "Zigbee",
+        "Ethernet"
+      ]
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "display": "No — this is the hub",
+      "key": "hub_required",
+      "source_title": "Bridge product page",
+      "source_type": "manufacturer_website",
+      "source_url": "https://www.philips-hue.com/en-us/p/hue-bridge/046677458478",
+      "value": false
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "matter_support",
+      "source_title": "What is the Hue Bridge?",
+      "source_type": "manufacturer_website",
+      "source_url": "https://www.philips-hue.com/en-us/explore-hue/faq/controls/what-is-the-hue-bridge",
+      "value": true
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "voice_assistants",
+      "source_title": "Bridge product page",
+      "source_type": "manufacturer_website",
+      "source_url": "https://www.philips-hue.com/en-us/p/hue-bridge/046677458478",
+      "value": [
+        "Amazon Alexa",
+        "Google Assistant",
+        "Apple HomeKit"
+      ]
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "power_source",
+      "source_title": "3 A19 LED Bulbs E26 + Smart Button + Bridge Pro specifications",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://dev.philips-hue.com/en-us/p/hue-white-and-color-ambiance-starter-kit-3-e26-bulbs-smart-button-bridge-pro/046677591953",
+      "value": "Mains"
+    }
+  ]
+}

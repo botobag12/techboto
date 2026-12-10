@@ -10,6 +10,7 @@ import SpecTable from "@/components/products/SpecTable";
 import { formatSpecValues } from "@/lib/products/spec-values";
 import {
   getCategoryById,
+  getPrimaryMedia,
   getProductSources,
   getProductSpecs,
   getPublishedProductBySlug,
@@ -17,6 +18,7 @@ import {
   getRelatedProducts,
   getSpecDefinitions,
 } from "@/lib/products/queries";
+import { productImageSrc } from "@/lib/products/media";
 
 // Public pages are static with revalidation (ARCHITECTURE.md §4);
 // on-demand revalidation on admin publish arrives in Phase 4.
@@ -74,6 +76,9 @@ export async function generateMetadata({ params }) {
       product.tagline ||
       (product.description ? product.description.slice(0, 160) : null) ||
       `Specifications, sources and related products for ${product.name} on TechBoto.`;
+    const primaryMedia = await getPrimaryMedia(product.id).catch(() => null);
+    const imageSrc = productImageSrc(primaryMedia);
+    const imageUrl = imageSrc ? `${SITE_URL}${imageSrc}` : null;
     return {
       title,
       description,
@@ -85,6 +90,7 @@ export async function generateMetadata({ params }) {
         description,
         url: `/products/${slug}`,
         type: "website",
+        ...(imageUrl ? { images: [{ url: imageUrl }] } : {}),
       },
     };
   } catch {
@@ -134,15 +140,22 @@ export default async function ProductPage({ params }) {
   }
   if (!product) notFound();
 
-  const [category, definitions, specRows, sources, related] = await Promise.all([
-    getCategoryById(product.category_id).catch(() => null),
-    getSpecDefinitions(product.product_type_id).catch(() => []),
-    getProductSpecs(product.id).catch(() => []),
-    getProductSources(product.id).catch(() => []),
-    getRelatedProducts(product.id).catch(() => []),
-  ]);
+  const [category, definitions, specRows, sources, related, primaryMedia] =
+    await Promise.all([
+      getCategoryById(product.category_id).catch(() => null),
+      getSpecDefinitions(product.product_type_id).catch(() => []),
+      getProductSpecs(product.id).catch(() => []),
+      getProductSources(product.id).catch(() => []),
+      getRelatedProducts(product.id).catch(() => []),
+      getPrimaryMedia(product.id).catch(() => null),
+    ]);
 
   const values = formatSpecValues(definitions, specRows);
+  const imageSrc = productImageSrc(primaryMedia);
+  const imageAlt =
+    primaryMedia && primaryMedia.alt_text
+      ? primaryMedia.alt_text
+      : `${product.name} product photo`;
   const brandName = product.brands ? product.brands.name : null;
   const priceLabel = product.price_position
     ? PRICE_POSITION_LABELS[product.price_position]
@@ -181,6 +194,7 @@ export default async function ProductPage({ params }) {
     ...(brandName ? { brand: { "@type": "Brand", name: brandName } } : {}),
     ...(product.description ? { description: product.description } : {}),
     ...(category ? { category: category.name } : {}),
+    ...(imageSrc ? { image: `${SITE_URL}${imageSrc}` } : {}),
     url: `${SITE_URL}/products/${product.slug}`,
   };
 
@@ -217,6 +231,30 @@ export default async function ProductPage({ params }) {
       {product.description ? (
         <p className="mt-4 max-w-2xl text-muted">{product.description}</p>
       ) : null}
+
+      <figure className="mt-8 max-w-2xl">
+        {imageSrc && primaryMedia ? (
+          <>
+            <div className="overflow-hidden rounded-lg border border-line bg-surface">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src={imageSrc}
+                alt={imageAlt}
+                className="aspect-[4/3] w-full object-contain"
+              />
+            </div>
+            {primaryMedia.attribution_required && primaryMedia.attribution_text ? (
+              <figcaption className="mt-2 text-sm text-muted">
+                {primaryMedia.attribution_text}
+              </figcaption>
+            ) : null}
+          </>
+        ) : (
+          <div className="flex aspect-[4/3] w-full items-center justify-center rounded-lg border border-dashed border-line bg-surface px-4 text-center text-muted">
+            Product image not yet available
+          </div>
+        )}
+      </figure>
 
       <section className="mt-10" aria-labelledby="specifications-heading">
         <h2 id="specifications-heading" className="text-2xl font-bold">

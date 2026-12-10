@@ -1,0 +1,116 @@
+{
+  "brand": {
+    "country_of_origin": "US",
+    "description": "US lighting control company, maker of the Caséta smart lighting system, Diva smart dimmers and the Caséta Smart Hub.",
+    "name": "Lutron",
+    "slug": "lutron",
+    "website_url": "https://www.lutron.com"
+  },
+  "media": {
+    "alt_text": "Lutron Diva Smart Dimmer in white with wallplate, paddle and light bar, front view",
+    "attribution_required": false,
+    "attribution_text": null,
+    "caption": null,
+    "commercial_use_allowed": null,
+    "filename": "lutron-diva-smart-dimmer.png",
+    "licence": "Manufacturer media use",
+    "licence_evidence_url": "https://www.lutron.com/en-US/Pages/ResidentialSystemslegal.aspx",
+    "original_url": "https://www.lutron.com/us/sites/hub_americas/files/styles/product_card_featured_default_mobile/public/2026-07/diva-dimmer-with-light-bar-wh-with-wallplate-leds-50-product-feature-carousel.png?itok=6tTh3lq5",
+    "source_name": "Lutron residential site (lutron.com CDN)"
+  },
+  "price": {
+    "collected_at": "2026-12-10T00:00:00Z",
+    "currency": "USD",
+    "merchant_name": "Lutron",
+    "merchant_url": "https://assets.qa2.lutron.com/a/documents/lutron_minimum_advertised_price_policy_for_us_and_canada.pdf",
+    "permission_reference": "Manufacturer list price from Lutron's Minimum Advertised Price schedule (effective May 27, 2025, US section); MAP $69.95",
+    "price": 92.4,
+    "source_type": "manual_entry"
+  },
+  "product": {
+    "category_slug": "smart-home",
+    "description": "An in-wall paddle dimmer that brings Lutron's most popular Diva design to the Caséta system, dimming up to 150 W of LED or 600 W of incandescent and halogen lighting with preset recall and a soft-glow light bar.",
+    "model": "DVRF-6L-WH",
+    "name": "Diva Smart Dimmer",
+    "price_position": null,
+    "product_type_slug": "smart-switch",
+    "slug": "lutron-diva-smart-dimmer",
+    "tagline": "Paddle-style smart dimmer for Caséta, with a soft-glow light bar and no neutral wire required."
+  },
+  "sources": [
+    {
+      "accessed_at": "2026-12-10",
+      "notes": "DVRF-6L: 120 V, 150 W LED / 600 W incandescent-halogen, Clear Connect RF. Lutron does not state Matter support for Caséta, so matter_support is left out. No IP rating is stated (indoor use only).",
+      "publisher": "Lutron",
+      "source_type": "manufacturer_spec_sheet",
+      "title": "Caséta Load Controls — specification submittal 369987",
+      "url": "https://assets.qa2.lutron.com/a/documents/369987_eng.pdf"
+    },
+    {
+      "source_type": "manufacturer_website",
+      "title": "Lutron Diva smart dimmer enhanced product content",
+      "url": "https://assets.qa2.lutron.com/a/documents/3686234_phase2_enhanced_digital_assets_sellsheet.pdf",
+      "publisher": "Lutron",
+      "accessed_at": "2026-12-10",
+      "notes": ""
+    },
+    {
+      "source_type": "manual",
+      "title": "Caséta dimmer kit installation guide",
+      "url": "https://assets.lutron.com/a/documents/0302052.pdf",
+      "publisher": "Lutron",
+      "accessed_at": "2026-12-10",
+      "notes": ""
+    }
+  ],
+  "specs": [
+    {
+      "accessed_at": "2026-12-10",
+      "display": "Lutron Clear Connect RF",
+      "key": "protocols",
+      "source_title": "Caséta Load Controls specification submittal",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://assets.qa2.lutron.com/a/documents/369987_eng.pdf",
+      "value": [
+        "Clear Connect RF"
+      ]
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "display": "Yes — Lutron Smart Hub required for app and voice control",
+      "key": "hub_required",
+      "source_title": "Lutron Diva smart dimmer enhanced product content",
+      "source_type": "manufacturer_website",
+      "source_url": "https://assets.qa2.lutron.com/a/documents/3686234_phase2_enhanced_digital_assets_sellsheet.pdf",
+      "value": true
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "voice_assistants",
+      "source_title": "Lutron Diva smart dimmer enhanced product content",
+      "source_type": "manufacturer_website",
+      "source_url": "https://assets.qa2.lutron.com/a/documents/3686234_phase2_enhanced_digital_assets_sellsheet.pdf",
+      "value": [
+        "Amazon Alexa",
+        "Google Assistant",
+        "Apple HomeKit"
+      ]
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "power_source",
+      "source_title": "Caséta Load Controls specification submittal",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://assets.qa2.lutron.com/a/documents/369987_eng.pdf",
+      "value": "Mains"
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "operating_temperature_range",
+      "source_title": "Caséta dimmer kit installation guide",
+      "source_type": "manual",
+      "source_url": "https://assets.lutron.com/a/documents/0302052.pdf",
+      "value": "32°F to 104°F (0°C to 40°C)"
+    }
+  ]
+}

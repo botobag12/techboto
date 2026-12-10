@@ -1,0 +1,117 @@
+{
+  "brand": {
+    "country_of_origin": "DE",
+    "description": "German smart home brand from Eve Systems, maker of Matter and Thread sensors, plugs and switches with a privacy-first, no-cloud approach.",
+    "name": "Eve Systems",
+    "slug": "eve",
+    "website_url": "https://www.evehome.com"
+  },
+  "media": {
+    "alt_text": "Eve Motion wireless motion sensor, white square device with round lens, front view",
+    "attribution_required": false,
+    "attribution_text": null,
+    "caption": null,
+    "commercial_use_allowed": null,
+    "filename": "eve-motion.png",
+    "licence": "Manufacturer media use",
+    "licence_evidence_url": "https://www.evehome.com/en-us/terms-use-privacy-statement",
+    "original_url": "https://www.evehome.com/sites/default/files/2022-07/220627_Eve_Motion_Device_shadow%20%281%29.png",
+    "source_name": "Eve product page (evehome.com CDN)"
+  },
+  "price": {
+    "collected_at": "2026-12-10T00:00:00Z",
+    "currency": "USD",
+    "merchant_name": "Eve Systems",
+    "merchant_url": "https://www.evehome.com/en-us/store",
+    "permission_reference": "Manufacturer list price as published in the Eve Store on evehome.com (a 20% holiday code HOLIDAY20 was also advertised on the store page)",
+    "price": 54.95,
+    "source_type": "manual_entry"
+  },
+  "product": {
+    "category_slug": "smart-home",
+    "description": "A battery-powered wireless motion sensor with an integrated light sensor, a 120-degree field of view and 9 metres of range, running on Matter over Thread with no cloud account or subscription.",
+    "model": "Eve Motion (2nd generation, Matter)",
+    "name": "Eve Motion",
+    "price_position": null,
+    "product_type_slug": "smart-sensor",
+    "slug": "eve-motion",
+    "tagline": "Wireless motion and light sensor with Matter over Thread and IPX3 water resistance."
+  },
+  "sources": [
+    {
+      "accessed_at": "2026-12-10",
+      "notes": "Listed in the Eve Store at $54.95. IP rating is IPX3, which is not in the TechBoto ip_rating enum (None/IP20/IP44/IP54/IP65/IP67), so ip_rating is left out.",
+      "publisher": "Eve Systems",
+      "source_type": "manufacturer_website",
+      "title": "Eve Motion",
+      "url": "https://www.evehome.com/en-us/eve-motion"
+    },
+    {
+      "source_type": "press_release",
+      "title": "New Eve Motion Adds Light Sensor and Thread",
+      "url": "https://www.evehome.com/en/news/eve-motion-thread-support",
+      "publisher": "Eve Systems",
+      "accessed_at": "2026-12-10",
+      "notes": ""
+    }
+  ],
+  "specs": [
+    {
+      "accessed_at": "2026-12-10",
+      "display": "Thread and Bluetooth Low Energy",
+      "key": "protocols",
+      "source_title": "New Eve Motion Adds Light Sensor and Thread",
+      "source_type": "press_release",
+      "source_url": "https://www.evehome.com/en/news/eve-motion-thread-support",
+      "value": [
+        "Thread",
+        "Bluetooth"
+      ]
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "display": "Yes — a hub with Matter Controller and Thread Border Router functionality is required",
+      "key": "hub_required",
+      "source_title": "Eve Motion technical details",
+      "source_type": "manufacturer_website",
+      "source_url": "https://www.evehome.com/en-us/eve-motion",
+      "value": true
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "matter_support",
+      "source_title": "Eve Motion",
+      "source_type": "manufacturer_website",
+      "source_url": "https://www.evehome.com/en-us/eve-motion",
+      "value": true
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "voice_assistants",
+      "source_title": "New Eve Motion Adds Light Sensor and Thread",
+      "source_type": "press_release",
+      "source_url": "https://www.evehome.com/en/news/eve-motion-thread-support",
+      "value": [
+        "Amazon Alexa",
+        "Google Assistant",
+        "Apple HomeKit"
+      ]
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "power_source",
+      "source_title": "Eve Motion technical details",
+      "source_type": "manufacturer_website",
+      "source_url": "https://www.evehome.com/en-us/eve-motion",
+      "value": "Battery"
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "operating_temperature_range",
+      "source_title": "Eve Motion technical details",
+      "source_type": "manufacturer_website",
+      "source_url": "https://www.evehome.com/en-us/eve-motion",
+      "value": "-18°C to +55°C (0°F - 130°F)"
+    }
+  ]
+}

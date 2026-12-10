@@ -1,0 +1,118 @@
+{
+  "brand": {
+    "country_of_origin": "US",
+    "description": "US lighting control company, maker of the Caséta smart lighting system, Diva smart dimmers and the Caséta Smart Hub.",
+    "name": "Lutron",
+    "slug": "lutron",
+    "website_url": "https://www.lutron.com"
+  },
+  "media": {
+    "alt_text": "Lutron Caséta Smart Hub, white rectangular hub on a blue background",
+    "attribution_required": false,
+    "attribution_text": null,
+    "caption": null,
+    "commercial_use_allowed": null,
+    "filename": "lutron-caseta-smart-hub.jpg",
+    "licence": "Manufacturer media use",
+    "licence_evidence_url": "https://www.lutron.com/en-US/Pages/ResidentialSystemslegal.aspx",
+    "original_url": "https://www.casetawireless.com/sites/caseta/files/images/Meta%20Images/smart-hub-formerly-smart-bridge.jpg",
+    "source_name": "Caséta by Lutron product page (casetawireless.com CDN)"
+  },
+  "price": {
+    "collected_at": "2026-12-10T00:00:00Z",
+    "currency": "USD",
+    "merchant_name": "Lutron",
+    "merchant_url": "https://assets.qa2.lutron.com/a/documents/lutron_minimum_advertised_price_policy_for_us_and_canada.pdf",
+    "permission_reference": "Manufacturer list price from Lutron's Minimum Advertised Price schedule (effective May 27, 2025, US section); MAP $89.95",
+    "price": 121.0,
+    "source_type": "manual_entry"
+  },
+  "product": {
+    "category_slug": "smart-home",
+    "description": "The hub at the centre of a Caséta system, connecting dimmers, switches, Pico remotes and Serena shades to the Lutron app and to Alexa, Apple Home and Google Assistant, with schedules and Smart Away that work without Wi-Fi on the hub itself.",
+    "model": "L-BDG2-WH",
+    "name": "Caséta Smart Hub",
+    "price_position": null,
+    "product_type_slug": "smart-hub",
+    "slug": "lutron-caseta-smart-hub",
+    "tagline": "Hub for Caséta dimmers, switches and Serena shades, with app, voice and schedule control for up to 75 devices."
+  },
+  "sources": [
+    {
+      "accessed_at": "2026-12-10",
+      "notes": "The hub connects to the router by Ethernet and does not connect to Wi-Fi (Lutron support article 'Adding a Device to the Lutron App'). Lutron does not state Matter support for Caséta, so matter_support is left out. No IP rating is stated (indoor use only). The Lutron legal page linked as licence evidence could not be text-fetched on 2026-12-10, so its media-use terms are unconfirmed.",
+      "publisher": "Lutron",
+      "source_type": "manufacturer_website",
+      "title": "Smart Hub (formerly Smart Bridge)",
+      "url": "https://www.casetawireless.com/us/en/products/expansion-kits-and-smart-bridge/smart-hub-formerly-smart-bridge"
+    },
+    {
+      "source_type": "manufacturer_website",
+      "title": "Lutron Diva smart dimmer enhanced product content",
+      "url": "https://assets.qa2.lutron.com/a/documents/3686234_phase2_enhanced_digital_assets_sellsheet.pdf",
+      "publisher": "Lutron",
+      "accessed_at": "2026-12-10",
+      "notes": ""
+    },
+    {
+      "source_type": "manual",
+      "title": "Caséta dimmer kit installation guide",
+      "url": "https://assets.lutron.com/a/documents/0302052.pdf",
+      "publisher": "Lutron",
+      "accessed_at": "2026-12-10",
+      "notes": ""
+    }
+  ],
+  "specs": [
+    {
+      "accessed_at": "2026-12-10",
+      "display": "Clear Connect RF (431–437 MHz) to devices; Ethernet to the router",
+      "key": "protocols",
+      "source_title": "Caséta Smart Hub product page",
+      "source_type": "manufacturer_website",
+      "source_url": "https://www.casetawireless.com/us/en/products/expansion-kits-and-smart-bridge/smart-hub-formerly-smart-bridge",
+      "value": [
+        "Clear Connect RF",
+        "Ethernet"
+      ]
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "display": "No — this is the hub",
+      "key": "hub_required",
+      "source_title": "Caséta Smart Hub product page",
+      "source_type": "manufacturer_website",
+      "source_url": "https://www.casetawireless.com/us/en/products/expansion-kits-and-smart-bridge/smart-hub-formerly-smart-bridge",
+      "value": false
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "voice_assistants",
+      "source_title": "Lutron Diva smart dimmer enhanced product content",
+      "source_type": "manufacturer_website",
+      "source_url": "https://assets.qa2.lutron.com/a/documents/3686234_phase2_enhanced_digital_assets_sellsheet.pdf",
+      "value": [
+        "Amazon Alexa",
+        "Google Assistant",
+        "Apple HomeKit"
+      ]
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "display": "USB power supply, 5 V 300 mA",
+      "key": "power_source",
+      "source_title": "Caséta dimmer kit installation guide",
+      "source_type": "manual",
+      "source_url": "https://assets.lutron.com/a/documents/0302052.pdf",
+      "value": "USB"
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "operating_temperature_range",
+      "source_title": "Caséta dimmer kit installation guide",
+      "source_type": "manual",
+      "source_url": "https://assets.lutron.com/a/documents/0302052.pdf",
+      "value": "32°F to 104°F (0°C to 40°C)"
+    }
+  ]
+}

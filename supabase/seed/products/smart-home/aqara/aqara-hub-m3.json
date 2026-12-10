@@ -1,0 +1,127 @@
+{
+  "brand": {
+    "country_of_origin": "CN",
+    "description": "Smart home brand from Lumi United Technology, maker of Zigbee, Thread and Matter sensors, hubs and controllers.",
+    "name": "Aqara",
+    "slug": "aqara",
+    "website_url": "https://www.aqara.com"
+  },
+  "media": {
+    "alt_text": "Aqara Hub M3 smart home hub, dark grey square hub, front view",
+    "attribution_required": false,
+    "attribution_text": null,
+    "caption": null,
+    "commercial_use_allowed": null,
+    "filename": "aqara-hub-m3.png",
+    "licence": "Manufacturer media use",
+    "licence_evidence_url": "https://us.aqara.com/policies/terms-of-service",
+    "original_url": "https://us.aqara.com/cdn/shop/files/0000_M3.webp?v=1738916653&width=800",
+    "source_name": "Aqara US store (Shopify CDN)"
+  },
+  "price": {
+    "collected_at": "2026-12-10T00:00:00Z",
+    "currency": "USD",
+    "merchant_name": "Aqara",
+    "merchant_url": "https://us.aqara.com/products/hub-m3",
+    "permission_reference": "Manufacturer list price as published on us.aqara.com",
+    "price": 159.99,
+    "source_type": "manual_entry"
+  },
+  "product": {
+    "category_slug": "smart-home",
+    "description": "A smart home hub that connects Zigbee and Thread devices, acts as a Matter bridge and Thread border router, and runs automations locally with dual-band Wi-Fi, PoE and a 360-degree IR blaster.",
+    "model": "HM-G01E",
+    "name": "Hub M3",
+    "price_position": null,
+    "product_type_slug": "smart-hub",
+    "slug": "aqara-hub-m3",
+    "tagline": "Multi-protocol Matter bridge hub with local automations."
+  },
+  "sources": [
+    {
+      "accessed_at": "2026-12-10",
+      "notes": "In stock at $159.99 USD on 2026-12-10. PoE is an alternative power option; the primary input is USB-C.",
+      "publisher": "Aqara",
+      "source_type": "manufacturer_website",
+      "title": "Aqara Hub M3: Matter-Enabled Smart Home Hub (Zigbee, Thread, Wi-Fi)",
+      "url": "https://us.aqara.com/products/hub-m3"
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "notes": "Confirms Matter bridge role and compatibility with Aqara, Apple Home, Alexa, Google Home and SmartThings.",
+      "publisher": "Aqara",
+      "source_type": "manufacturer_website",
+      "title": "Hub M3",
+      "url": "https://partnerships.aqara.com/products/hub-m3"
+    },
+    {
+      "source_type": "manufacturer_website",
+      "title": "Aqara Edge Hub M300 vs. Aqara Hub M3",
+      "url": "https://forum.aqara.com/t/aqara-edge-hub-m300-vs-aqara-hub-m3/140970",
+      "publisher": "Aqara",
+      "accessed_at": "2026-12-10",
+      "notes": ""
+    }
+  ],
+  "specs": [
+    {
+      "accessed_at": "2026-12-10",
+      "key": "protocols",
+      "source_title": "Aqara Hub M3: Matter-Enabled Smart Home Hub",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://us.aqara.com/products/hub-m3",
+      "value": [
+        "Zigbee",
+        "Thread",
+        "Wi-Fi",
+        "Bluetooth"
+      ]
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "display": "No — this is the hub",
+      "key": "hub_required",
+      "source_title": "Aqara Hub M3: Matter-Enabled Smart Home Hub",
+      "source_type": "manufacturer_website",
+      "source_url": "https://us.aqara.com/products/hub-m3",
+      "value": false
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "matter_support",
+      "source_title": "Aqara Hub M3: Matter-Enabled Smart Home Hub",
+      "source_type": "manufacturer_website",
+      "source_url": "https://us.aqara.com/products/hub-m3",
+      "value": true
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "voice_assistants",
+      "source_title": "Hub M3",
+      "source_type": "manufacturer_website",
+      "source_url": "https://partnerships.aqara.com/products/hub-m3",
+      "value": [
+        "Amazon Alexa",
+        "Google Assistant",
+        "Apple HomeKit"
+      ]
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "display": "USB-C (5V 2A) or PoE",
+      "key": "power_source",
+      "source_title": "Aqara Edge Hub M300 vs. Aqara Hub M3",
+      "source_type": "manufacturer_website",
+      "source_url": "https://forum.aqara.com/t/aqara-edge-hub-m300-vs-aqara-hub-m3/140970",
+      "value": "USB"
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "operating_temperature_range",
+      "source_title": "Aqara Hub M3: Matter-Enabled Smart Home Hub",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://us.aqara.com/products/hub-m3",
+      "value": "-10°C ~ 50°C"
+    }
+  ]
+}
