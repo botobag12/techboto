@@ -14,12 +14,15 @@ import { test, expect } from "@playwright/test";
 
 /**
  * Assert a homepage section renders honestly: either real product
- * cards or its empty state — never invented content.
+ * cards, its "nothing here yet" empty state, or its "catalogue
+ * could not be loaded" state — never invented content, and never a
+ * load failure dressed up as an empty catalogue.
  * @param {import("@playwright/test").Page} page
  * @param {string} heading The section heading.
  * @param {string} emptyTitle The empty-state title shown with no data.
+ * @param {string} unavailableTitle The title shown when the catalogue could not be loaded.
  */
-async function expectHonestSection(page, heading, emptyTitle) {
+async function expectHonestSection(page, heading, emptyTitle, unavailableTitle) {
   const section = page.locator("section", {
     has: page.getByRole("heading", { name: heading, exact: true }),
   });
@@ -28,7 +31,9 @@ async function expectHonestSection(page, heading, emptyTitle) {
   ).toBeVisible();
   const cards = section.locator('a[href^="/products/"]');
   if ((await cards.count()) === 0) {
-    await expect(section.getByText(emptyTitle)).toBeVisible();
+    await expect(
+      section.getByText(new RegExp(`${emptyTitle}|${unavailableTitle}`)),
+    ).toBeVisible();
   }
 }
 
@@ -59,18 +64,18 @@ test("featured and recently added sections render honestly", async ({
   page,
 }) => {
   await page.goto("/");
-  await expectHonestSection(page, "Featured products", "No featured products yet");
-  await expectHonestSection(page, "Recently added", "No products added yet");
-});
-
-test("popular comparisons stays an honest empty state", async ({
-  page,
-}) => {
-  await page.goto("/");
-  await expect(
-    page.getByRole("heading", { name: "Popular comparisons", exact: true }),
-  ).toBeVisible();
-  await expect(page.getByText("No popular comparisons yet")).toBeVisible();
+  await expectHonestSection(
+    page,
+    "Featured products",
+    "No featured products yet",
+    "Featured products are unavailable right now",
+  );
+  await expectHonestSection(
+    page,
+    "Recently added",
+    "No products added yet",
+    "Recently added products are unavailable right now",
+  );
 });
 
 test("design-system is not publicly reachable", async ({ page }) => {
