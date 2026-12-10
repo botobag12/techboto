@@ -7,9 +7,15 @@ import JsonLd from "@/components/seo/JsonLd";
 import { SITE_URL } from "@/lib/site";
 import ProductCard, { PRICE_POSITION_LABELS } from "@/components/products/ProductCard";
 import CompareToggle from "@/components/compare/CompareToggle";
+import CompatibilityModal from "@/components/compatibility/CompatibilityModal";
 import SpecTable from "@/components/products/SpecTable";
 import { formatSpecValues } from "@/lib/products/spec-values";
 import { getKeyFeatures } from "@/lib/products/key-features";
+import {
+  getActiveCompatibilityRules,
+  getPublicDeviceProfiles,
+} from "@/lib/compatibility/queries";
+import { getWorkflowForCategory } from "@/lib/compatibility/workflows";
 import {
   getCategoryById,
   getPrimaryMedia,
@@ -144,7 +150,7 @@ export default async function ProductPage({ params }) {
   }
   if (!product) notFound();
 
-  const [category, productType, definitions, specRows, sources, related, primaryMedia, sameType] =
+  const [category, productType, definitions, specRows, sources, related, primaryMedia, sameType, activeRules] =
     await Promise.all([
       getCategoryById(product.category_id).catch(() => null),
       getProductTypeById(product.product_type_id).catch(() => null),
@@ -158,7 +164,23 @@ export default async function ProductPage({ params }) {
         limit: 5,
         sort: "newest",
       }).catch(() => []),
+      getActiveCompatibilityRules().catch(() => []),
     ]);
+
+  // Saved devices for the modal's picker, and the workflow for
+  // this product's category. Both are best-effort: the modal falls
+  // back to manual entry with no profiles, and says plainly when
+  // no rules exist yet. The admin client throws synchronously when
+  // the service role is not configured, so the profiles load is
+  // wrapped in try/catch rather than a promise .catch.
+  let deviceProfiles = [];
+  try {
+    deviceProfiles = await getPublicDeviceProfiles();
+  } catch {
+    deviceProfiles = [];
+  }
+  const rulesExist = activeRules.length > 0;
+  const workflow = category ? getWorkflowForCategory(category.slug) : null;
 
   const values = formatSpecValues(definitions, specRows);
   // Key features — the "at a glance" summary: only the product type's
@@ -280,12 +302,20 @@ export default async function ProductPage({ params }) {
 
           <div className="mt-6 flex flex-wrap items-center gap-3">
             <CompareToggle product={product} size="md" />
-            <Link
-              href={`/compatibility?product=${product.slug}`}
-              className="btn-secondary"
-            >
-              Check compatibility
-            </Link>
+            <CompatibilityModal
+              product={{
+                slug: product.slug,
+                name: product.name,
+                image:
+                  imageSrc && primaryMedia
+                    ? { src: imageSrc, alt: imageAlt }
+                    : null,
+              }}
+              categoryId={product.category_id}
+              workflow={workflow}
+              deviceProfiles={deviceProfiles}
+              rulesExist={rulesExist}
+            />
             {category ? (
               <Link
                 href={`/categories/${category.slug}`}
