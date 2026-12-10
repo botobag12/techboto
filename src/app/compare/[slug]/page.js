@@ -5,6 +5,7 @@ import EmptyState from "@/components/ui/EmptyState";
 import Badge from "@/components/ui/Badge";
 import DifferenceSummary from "@/components/compare/DifferenceSummary";
 import CompareTable from "@/components/compare/CompareTable";
+import ProductThumb from "@/components/products/ProductThumb";
 import { decodeCompareSlug } from "@/lib/compare/slug";
 import { checkComparable, compareProducts } from "@/lib/compare/engine";
 import { scoreComparison } from "@/lib/compare/scoring";
@@ -104,7 +105,7 @@ function CompareHeader({ products }) {
                 <img
                   src={image.src}
                   alt={image.alt}
-                  className="aspect-[4/3] w-full object-contain"
+                  className="aspect-[4/3] w-full object-cover"
                 />
               </div>
             ) : (
@@ -163,6 +164,7 @@ function CompareStickyBar({ products }) {
     <div className="sticky top-[118px] z-30 -mx-4 border-y border-line bg-white/95 px-4 py-2 shadow-sm backdrop-blur lg:top-[60px]">
       <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-x-6 gap-y-1">
         {products.map((product) => {
+          const image = productCardImage(product);
           const priceLabel = product.price_position
             ? PRICE_POSITION_LABELS[product.price_position]
             : null;
@@ -171,6 +173,11 @@ function CompareStickyBar({ products }) {
               key={product.id}
               className="flex items-center gap-2 text-sm"
             >
+              <ProductThumb
+                image={image ? { src: image.src, alt: "" } : null}
+                name={product.name}
+                size="sm"
+              />
               <span className="font-semibold text-ink">{product.name}</span>
               {priceLabel ? (
                 <span className="hidden text-xs text-muted sm:inline">

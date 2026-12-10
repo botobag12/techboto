@@ -1,6 +1,7 @@
 "use client";
 
 import Button from "@/components/ui/Button";
+import ProductThumb from "@/components/products/ProductThumb";
 import {
   MAX_COMPARE_PRODUCTS,
   MIN_COMPARE_PRODUCTS,
@@ -39,18 +40,15 @@ export default function CompareTray() {
                 key={item.slug}
                 className="flex shrink-0 items-center gap-2 rounded-md border border-line bg-surface py-1 pl-1 pr-2"
               >
-                {item.imageSrc ? (
-                  // eslint-disable-next-line @next/next/no-img-element
-                  <img
-                    src={item.imageSrc}
-                    alt=""
-                    className="h-8 w-8 rounded-sm object-contain"
-                  />
-                ) : (
-                  <span className="flex h-8 w-8 items-center justify-center rounded-sm bg-white text-[10px] text-muted">
-                    No image
-                  </span>
-                )}
+                <ProductThumb
+                  image={
+                    item.imageSrc
+                      ? { src: item.imageSrc, alt: item.imageAlt ?? "" }
+                      : null
+                  }
+                  name={item.name}
+                  size="sm"
+                />
                 <span className="max-w-32 truncate text-sm text-ink">
                   {item.brandName ? `${item.brandName} ` : ""}
                   {item.name}

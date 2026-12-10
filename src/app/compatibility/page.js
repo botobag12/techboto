@@ -11,6 +11,7 @@ import {
   getCategories,
   getProductTypes,
 } from "@/lib/products/queries";
+import { compatibilityProductView } from "@/lib/compatibility/picker";
 
 // The compatibility checker is a tool, not content: the check
 // depends on what the visitor enters, so like /search it is
@@ -122,15 +123,9 @@ export default async function CompatibilityPage({ searchParams }) {
       </p>
       <div className="mt-8">
         <CompatibilityChecker
-          products={products.map((product) => ({
-            id: product.id,
-            name: product.name,
-            slug: product.slug,
-            model: product.model,
-            category_id: product.category_id,
-            product_type_id: product.product_type_id,
-            brandName: product.brands?.name ?? null,
-          }))}
+          products={products.map((product) =>
+            compatibilityProductView(product),
+          )}
           categories={categories.map((category) => ({
             id: category.id,
             name: category.name,

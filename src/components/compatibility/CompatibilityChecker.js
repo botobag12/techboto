@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import StatusBadge from "@/components/compatibility/StatusBadge";
+import ProductThumb from "@/components/products/ProductThumb";
 import Card from "@/components/ui/Card";
 import EmptyState from "@/components/ui/EmptyState";
 import { getWorkflowForCategory } from "@/lib/compatibility/workflows";
@@ -24,7 +25,7 @@ import { buildCompatibilityHref } from "@/lib/compatibility/share";
  * and in the share link only. A question left blank (or answered
  * "I don't know") leaves that feature Unknown — never guessed.
  * @param {object} props
- * @param {Array<{ id: string, name: string, slug: string, model: string|null, category_id: string, product_type_id: string, brandName: string|null }>} props.products
+ * @param {Array<{ id: string, name: string, slug: string, model: string|null, category_id: string, product_type_id: string, brandName: string|null, image: { src: string, alt: string } | null }>} props.products
  * @param {Array<{ id: string, name: string, slug: string }>} props.categories
  * @param {Record<string, string>} props.typeNames Product type id → name.
  * @param {boolean} props.rulesExist Whether any active rules exist.
@@ -253,22 +254,25 @@ export default function CompatibilityChecker({
                     type="button"
                     onClick={() => selectProduct(product)}
                     aria-pressed={isSelected}
-                    className={`w-full rounded-lg border bg-white p-4 text-left shadow-sm ${
+                    className={`flex w-full items-start gap-3 rounded-lg border bg-white p-4 text-left shadow-sm ${
                       isSelected
                         ? "border-brand ring-2 ring-brand"
                         : "border-line"
                     }`}
                   >
-                    <span className="block font-semibold text-ink">
-                      {product.name}
-                    </span>
-                    <span className="mt-1 block text-sm text-muted">
-                      {[product.brandName, typeNames[product.product_type_id]]
-                        .filter(Boolean)
-                        .join(" · ")}
-                    </span>
-                    <span className="mt-2 block text-sm font-medium text-brand">
-                      {isSelected ? "Selected" : "Check compatibility"}
+                    <ProductThumb image={product.image} name={product.name} />
+                    <span className="min-w-0 flex-1">
+                      <span className="block font-semibold text-ink">
+                        {product.name}
+                      </span>
+                      <span className="mt-1 block text-sm text-muted">
+                        {[product.brandName, typeNames[product.product_type_id]]
+                          .filter(Boolean)
+                          .join(" · ")}
+                      </span>
+                      <span className="mt-2 block text-sm font-medium text-brand">
+                        {isSelected ? "Selected" : "Check compatibility"}
+                      </span>
                     </span>
                   </button>
                 </li>
@@ -286,11 +290,17 @@ export default function CompatibilityChecker({
               2. Tell us about your machine
             </h2>
             <p className="mt-1 text-sm text-muted">{workflow.intro}</p>
-            <p className="mt-1 text-sm text-muted">
-              Checking{" "}
-              <strong className="text-ink">{selectedProduct.name}</strong>.
-              Questions marked * complete the check — anything left
-              blank comes back as Unknown, never guessed.
+            <p className="mt-3 flex items-center gap-3 text-sm text-muted">
+              <ProductThumb
+                image={selectedProduct.image}
+                name={selectedProduct.name}
+              />
+              <span>
+                Checking{" "}
+                <strong className="text-ink">{selectedProduct.name}</strong>.
+                Questions marked * complete the check — anything left
+                blank comes back as Unknown, never guessed.
+              </span>
             </p>
             <div className="mt-4 grid gap-4 sm:grid-cols-2">
               {workflow.fields.map((field) => (
@@ -472,8 +482,15 @@ export default function CompatibilityChecker({
               aria-live="polite"
               className="mt-10"
             >
-              <h2 id="check-result" className="text-xl font-semibold text-ink">
-                3. Result for {selectedProduct.name}
+              <h2
+                id="check-result"
+                className="flex items-center gap-3 text-xl font-semibold text-ink"
+              >
+                <ProductThumb
+                  image={selectedProduct.image}
+                  name={selectedProduct.name}
+                />
+                <span>3. Result for {selectedProduct.name}</span>
               </h2>
               <div className="mt-4">
                 <Card>
@@ -558,17 +575,23 @@ export default function CompatibilityChecker({
                 </div>
               ) : null}
 
-              <p className="mt-4 text-sm text-muted">
-                <Link
-                  href={`/products/${selectedProduct.slug}`}
-                  className="text-brand hover:underline"
-                >
-                  View {selectedProduct.name}
-                </Link>{" "}
-                ·{" "}
-                <Link href="/methodology" className="text-brand hover:underline">
-                  How compatibility is checked
-                </Link>
+              <p className="mt-4 flex items-center gap-3 text-sm text-muted">
+                <ProductThumb
+                  image={selectedProduct.image}
+                  name={selectedProduct.name}
+                />
+                <span>
+                  <Link
+                    href={`/products/${selectedProduct.slug}`}
+                    className="text-brand hover:underline"
+                  >
+                    View {selectedProduct.name}
+                  </Link>{" "}
+                  ·{" "}
+                  <Link href="/methodology" className="text-brand hover:underline">
+                    How compatibility is checked
+                  </Link>
+                </span>
               </p>
             </section>
           ) : null}
