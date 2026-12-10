@@ -67,6 +67,11 @@ export default function Footer() {
           data is verified against manufacturer specifications; compatibility
           results are computed from explicit rules, never guessed.
         </p>
+        <p className="mt-3 text-xs text-white/40">
+          <Link href="/admin" className="hover:text-white/70 hover:underline">
+            Admin
+          </Link>
+        </p>
       </div>
     </footer>
   );

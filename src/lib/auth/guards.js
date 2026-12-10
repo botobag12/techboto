@@ -16,9 +16,9 @@ export { decideAdminAccess } from "./access.js";
  * Admin writes themselves always go through the service-role client
  * after this check; the service-role key never reaches the browser.
  *
- * The sign-in page (/auth/login) lands in Phase 8; until then the
- * unauthenticated redirect has no destination yet, and the admin
- * area is not linked from the public site.
+ * The sign-in page lives at /auth/login (Phase 4, slice 3); the
+ * session-refresh proxy (src/proxy.js) keeps the session cookie
+ * fresh so a signed-in admin is not bounced after a refresh.
  */
 
 /**

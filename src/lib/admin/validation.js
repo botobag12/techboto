@@ -653,3 +653,75 @@ export const adminSourceListSchema = z.object({
   source_type: z.enum(SOURCE_TYPES).optional(),
   page: z.coerce.number().int().min(1).default(1),
 });
+
+// ---------------------------------------------------------------------------
+// Slice 3: categories, product types, brands (DATABASE_SCHEMA.md
+// §2.1–§2.3). Slugs are public URL keys and are set once, at
+// creation — the update schemas do not accept them.
+// ---------------------------------------------------------------------------
+
+const optionalUrl = z.preprocess(
+  (value) => (value === "" || value === undefined ? null : value),
+  z.string().trim().url().max(500).nullable(),
+);
+
+const sortOrderField = z.coerce.number().int().min(0).max(10000).default(0);
+
+const taxonomyBaseFields = {
+  name: z.string().trim().min(1).max(200),
+  description: optionalText(2000),
+  sort_order: sortOrderField,
+  is_active: checkbox,
+};
+
+export const adminCategoryCreateSchema = z.object({
+  ...taxonomyBaseFields,
+  slug: slugField,
+  short_name: optionalText(100),
+  icon_key: optionalText(100),
+});
+
+export const adminCategoryUpdateSchema = z.object(taxonomyBaseFields);
+
+export const adminProductTypeCreateSchema = z.object({
+  ...taxonomyBaseFields,
+  category_id: uuidSchema,
+  slug: slugField,
+  segment: optionalText(200),
+});
+
+export const adminProductTypeUpdateSchema = z.object(taxonomyBaseFields);
+
+export const adminBrandCreateSchema = z.object({
+  name: z.string().trim().min(1).max(200),
+  slug: slugField,
+  description: optionalText(2000),
+  website_url: optionalUrl,
+  country_of_origin: optionalText(2),
+  is_active: checkbox,
+});
+
+export const adminBrandUpdateSchema = z.object({
+  name: z.string().trim().min(1).max(200),
+  description: optionalText(2000),
+  website_url: optionalUrl,
+  country_of_origin: optionalText(2),
+  is_active: checkbox,
+});
+
+/** List filters for the slice 3 admin pages (GET forms). */
+export const adminCategoryListSchema = z.object({
+  q: z.string().trim().max(200).optional().default(""),
+  page: z.coerce.number().int().min(1).default(1),
+});
+
+export const adminProductTypeListSchema = z.object({
+  q: z.string().trim().max(200).optional().default(""),
+  category_id: uuidSchema.optional(),
+  page: z.coerce.number().int().min(1).default(1),
+});
+
+export const adminBrandListSchema = z.object({
+  q: z.string().trim().max(200).optional().default(""),
+  page: z.coerce.number().int().min(1).default(1),
+});

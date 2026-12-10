@@ -206,10 +206,16 @@ export async function getAdminProductById(client, id) {
 
 /**
  * Dashboard counts: products by status and by verification status,
- * open reported issues, and the ten most recent audit rows.
+ * open reported issues, the ten most recent audit rows, active
+ * catalogue counts (categories, product types, brands), media and
+ * source totals, and the verification queue (products still
+ * waiting for a verdict, newest first, at most eight).
  * @param {import("@supabase/supabase-js").SupabaseClient} client
  * @returns {Promise<{ byStatus: object, byVerification: object,
- *   openIssues: number, recentAudit: object[] }>}
+ *   openIssues: number, recentAudit: object[],
+ *   catalogue: { categories: number, productTypes: number,
+ *     brands: number }, mediaCount: number, sourceCount: number,
+ *   verificationQueue: object[] }>}
  */
 export async function getAdminDashboardStats(client) {
   const countWhere = async (table, column, value) => {
@@ -217,6 +223,14 @@ export async function getAdminDashboardStats(client) {
       .from(table)
       .select("id", { count: "exact", head: true })
       .eq(column, value);
+    if (error) throw error;
+    return count ?? 0;
+  };
+
+  const countAll = async (table) => {
+    const { count, error } = await client
+      .from(table)
+      .select("id", { count: "exact", head: true });
     if (error) throw error;
     return count ?? 0;
   };
@@ -242,11 +256,35 @@ export async function getAdminDashboardStats(client) {
     .limit(10);
   if (auditError) throw auditError;
 
+  const [categories, productTypes, brands, mediaCount, sourceCount] =
+    await Promise.all([
+      countWhere("categories", "is_active", true),
+      countWhere("product_types", "is_active", true),
+      countWhere("brands", "is_active", true),
+      countAll("product_media"),
+      countAll("product_sources"),
+    ]);
+
+  // Verification queue: products still waiting for a verdict,
+  // newest first. Pending is the live queue; unverified is
+  // everything never reviewed.
+  const { data: verificationQueue, error: queueError } = await client
+    .from("products")
+    .select("id, name, slug, status, verification_status, created_at")
+    .in("verification_status", ["pending", "unverified"])
+    .order("created_at", { ascending: false })
+    .limit(8);
+  if (queueError) throw queueError;
+
   return {
     byStatus: { draft, published, archived },
     byVerification: { unverified, pending, verified, disputed },
     openIssues,
     recentAudit: recentAudit ?? [],
+    catalogue: { categories, productTypes, brands },
+    mediaCount,
+    sourceCount,
+    verificationQueue: verificationQueue ?? [],
   };
 }
 
