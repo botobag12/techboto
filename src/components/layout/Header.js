@@ -9,7 +9,6 @@ const NAV_LINKS = [
   { label: "Categories", href: "/categories" },
   { label: "Compare", href: "/compare" },
   { label: "Compatibility", href: "/compatibility" },
-  { label: "Guides", href: "/guides" },
   { label: "About", href: "/about" },
 ];
 

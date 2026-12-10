@@ -9,13 +9,16 @@ import ProductCard, { PRICE_POSITION_LABELS } from "@/components/products/Produc
 import CompareToggle from "@/components/compare/CompareToggle";
 import SpecTable from "@/components/products/SpecTable";
 import { formatSpecValues } from "@/lib/products/spec-values";
+import { getKeyFeatures } from "@/lib/products/key-features";
 import {
   getCategoryById,
   getPrimaryMedia,
   getProductSources,
   getProductSpecs,
+  getProductTypeById,
   getPublishedProductBySlug,
   getPublishedProductSlugs,
+  getPublishedProducts,
   getRelatedProducts,
   getSpecDefinitions,
 } from "@/lib/products/queries";
@@ -141,17 +144,33 @@ export default async function ProductPage({ params }) {
   }
   if (!product) notFound();
 
-  const [category, definitions, specRows, sources, related, primaryMedia] =
+  const [category, productType, definitions, specRows, sources, related, primaryMedia, sameType] =
     await Promise.all([
       getCategoryById(product.category_id).catch(() => null),
+      getProductTypeById(product.product_type_id).catch(() => null),
       getSpecDefinitions(product.product_type_id).catch(() => []),
       getProductSpecs(product.id).catch(() => []),
       getProductSources(product.id).catch(() => []),
       getRelatedProducts(product.id).catch(() => []),
       getPrimaryMedia(product.id).catch(() => null),
+      getPublishedProducts({
+        productTypeId: product.product_type_id,
+        limit: 5,
+        sort: "newest",
+      }).catch(() => []),
     ]);
 
   const values = formatSpecValues(definitions, specRows);
+  // Key features — the "at a glance" summary: only the product type's
+  // key specifications that have a recorded value. Nothing is
+  // invented, and a missing value is never presented as a limitation,
+  // so there is no "known limitations" section on this page.
+  const keyFeatures = getKeyFeatures(definitions, values);
+  // Same-type products to compare with — the newest published
+  // products of this product type, excluding this one.
+  const compareWith = sameType
+    .filter((other) => other.id !== product.id)
+    .slice(0, 4);
   const imageSrc = productImageSrc(primaryMedia);
   const imageAlt =
     primaryMedia && primaryMedia.alt_text
@@ -279,6 +298,26 @@ export default async function ProductPage({ params }) {
         </div>
       </div>
 
+      {keyFeatures.length > 0 ? (
+        <section
+          className="mt-12 rounded-xl border border-line bg-surface px-6 py-6"
+          aria-labelledby="key-features-heading"
+        >
+          <p className="eyebrow">At a glance</p>
+          <h2 id="key-features-heading" className="mt-2 text-2xl font-bold">
+            Key features
+          </h2>
+          <dl className="mt-6 grid gap-x-8 gap-y-4 sm:grid-cols-2 lg:grid-cols-3">
+            {keyFeatures.map((feature) => (
+              <div key={feature.key}>
+                <dt className="text-sm font-medium text-muted">{feature.label}</dt>
+                <dd className="tnum mt-0.5 font-semibold text-ink">{feature.value}</dd>
+              </div>
+            ))}
+          </dl>
+        </section>
+      ) : null}
+
       <section className="mt-12 border-t border-line pt-10" aria-labelledby="specifications-heading">
         <h2 id="specifications-heading" className="text-2xl font-bold">
           Specifications
@@ -293,6 +332,25 @@ export default async function ProductPage({ params }) {
           </p>
         )}
       </section>
+
+      {compareWith.length > 0 ? (
+        <section className="mt-12 border-t border-line pt-10" aria-labelledby="compare-with-heading">
+          <p className="eyebrow">Compare</p>
+          <h2 id="compare-with-heading" className="mt-2 text-2xl font-bold">
+            Compare with
+          </h2>
+          <p className="mt-2 max-w-2xl text-muted">
+            Other {productType ? productType.name : "products of this type"}{" "}
+            in the catalogue. Add any of them to a comparison — every card
+            has the same add-to-compare action.
+          </p>
+          <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {compareWith.map((other) => (
+              <ProductCard key={other.id} product={other} />
+            ))}
+          </div>
+        </section>
+      ) : null}
 
       <section className="mt-12 border-t border-line pt-10" aria-labelledby="sources-heading">
         <h2 id="sources-heading" className="text-2xl font-bold">

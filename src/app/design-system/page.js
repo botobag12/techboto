@@ -94,7 +94,10 @@ const SAMPLE_CATEGORIES = [
 /**
  * Design-system showcase (development reference only).
  * Renders every Phase 1 component so the system can be checked at
- * desktop, tablet and mobile widths. Not linked from the public site.
+ * desktop, tablet and mobile widths. Admin-only: the layout gates
+ * this page behind the same admin guard as /admin, so it is never
+ * publicly reachable — it contains fake sample products. Not linked
+ * from the public site, and noindex/robots-disallowed.
  * @returns {import("react").ReactElement}
  */
 export default function DesignSystemPage() {
@@ -273,7 +276,7 @@ export default function DesignSystemPage() {
         <h2 className="text-xl font-bold">Specification table</h2>
         <p className="mt-2 text-sm text-muted">
           Sample data — design reference only. A missing value renders as
-          “No data”.
+          “Not specified”.
         </p>
         <div className="mt-4">
           <SpecTable

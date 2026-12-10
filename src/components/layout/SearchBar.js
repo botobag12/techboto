@@ -15,7 +15,7 @@ import { useRouter } from "next/navigation";
  * @returns {import("react").ReactElement}
  */
 export default function SearchBar({
-  placeholder = "Search products, brands and guides…",
+  placeholder = "Search products and brands…",
   defaultValue = "",
   autoFocus = false,
   id = "site-search",

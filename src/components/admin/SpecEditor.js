@@ -166,7 +166,7 @@ export default function SpecEditor({
                       {row?.is_verified ? " · verified" : ""}
                     </p>
                     <p className="mt-1 text-xs text-muted">
-                      Stored: {stored ?? "No data"}
+                      Stored: {stored ?? "Not specified"}
                     </p>
                   </div>
                   <div className="min-w-48 flex-1">

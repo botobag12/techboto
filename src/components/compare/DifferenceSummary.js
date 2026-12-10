@@ -50,7 +50,8 @@ export default function DifferenceSummary({ comparison, score }) {
 
   return (
     <section aria-labelledby="verdict-heading">
-      <h2 id="verdict-heading" className="text-2xl font-bold">
+      <p className="eyebrow">Verdict</p>
+      <h2 id="verdict-heading" className="mt-2 text-2xl font-bold">
         The short version
       </h2>
       <p className="mt-3 max-w-3xl text-muted">{score.summary}</p>

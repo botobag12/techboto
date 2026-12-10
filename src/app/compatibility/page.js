@@ -74,7 +74,8 @@ export default async function CompatibilityPage({ searchParams }) {
         <Breadcrumbs
           items={[{ label: "Home", href: "/" }, { label: "Compatibility" }]}
         />
-        <h1 className="mt-4 text-3xl font-bold">Check compatibility</h1>
+        <p className="eyebrow mt-6">Compatibility</p>
+        <h1 className="mt-2 text-3xl font-bold">Check compatibility</h1>
         <div className="mt-8">
           <EmptyState
             title="Compatibility checking is unavailable right now"
@@ -109,7 +110,8 @@ export default async function CompatibilityPage({ searchParams }) {
       <Breadcrumbs
         items={[{ label: "Home", href: "/" }, { label: "Compatibility" }]}
       />
-      <h1 className="mt-4 text-3xl font-bold">Check compatibility</h1>
+      <p className="eyebrow mt-6">Compatibility</p>
+      <h1 className="mt-2 text-3xl font-bold">Check compatibility</h1>
       <p className="mt-2 max-w-2xl text-muted">
         Will this product work with your laptop or machine? Pick a
         product, answer a few questions about your setup, and we

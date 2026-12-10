@@ -9,9 +9,9 @@
  *
  * `value_display` is an explicit display override (e.g. "24.2 MP" vs
  * stored 24.2) and wins whenever it is set. A missing value returns
- * null, which SpecTable renders as "No data" — never guessed. An
+ * null, which SpecTable renders as "Not specified" — never guessed. An
  * empty list is a real answer ("none of these"), so it renders as
- * "None", not "No data".
+ * "None", not "Not specified".
  * @param {import("./queries").SpecificationDefinition} definition
  * @param {import("./queries").ProductSpecification|null|undefined} row
  * @returns {string|null}
@@ -49,7 +49,7 @@ export function formatSpecValue(definition, row) {
 /**
  * Format every specification for one product into the
  * `{ definitionKey: displayString | null }` map SpecTable expects.
- * Definitions with no stored row map to null ("No data").
+ * Definitions with no stored row map to null ("Not specified").
  * @param {import("./queries").SpecificationDefinition[]} definitions
  * @param {import("./queries").ProductSpecification[]} rows
  * @returns {{[key: string]: string|null}}
