@@ -37,7 +37,7 @@ export const KEY_SPEC_POINT = 2;
  * @property {number} maxPoints Total weighted points available.
  * @property {number} countedSpecs Specifications with a sole leader.
  * @property {number} comparableSpecs Specifications with a value
- *   for every product (the rest are "No data" for somebody).
+ *   for every product (the rest are "Not specified" for somebody).
  * @property {ScoreBreakdownRow[]} breakdown One row per comparable
  *   specification, in definition order.
  * @property {string[]} leaders Product ids with the most points

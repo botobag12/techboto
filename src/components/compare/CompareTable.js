@@ -19,7 +19,7 @@ export default function CompareTable({ comparison }) {
       <p className="mt-2 max-w-3xl text-sm text-muted">
         Every specification for this product type, grouped by area.
         Tinted rows are the specifications where the products differ;
-        “No data” means the value has not been recorded for that
+        “Not specified” means the value has not been recorded for that
         product — it is never guessed, and it never counts for or
         against the product.
       </p>

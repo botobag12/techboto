@@ -5,7 +5,7 @@ import Badge from "@/components/ui/Badge";
  * Power). A collapsible section (native details/summary, so it works
  * without JavaScript); rows where the products differ are tinted so
  * the differences stand out at a glance. A missing value renders as
- * "No data" and never counts for or against a product. The sole
+ * "Not specified" and never counts for or against a product. The sole
  * leader of a specification is marked "Best"; tied leaders are
  * marked "Joint best". Specifications that are not comparable
  * (is_comparable is false) are shown for reference and marked
@@ -115,7 +115,7 @@ export default function AreaSection({ areaComparison, products }) {
                             ) : null}
                           </>
                         ) : (
-                          <span className="text-muted">No data</span>
+                          <span className="text-muted">Not specified</span>
                         )}
                       </td>
                     );

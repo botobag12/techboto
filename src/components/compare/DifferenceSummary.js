@@ -112,7 +112,7 @@ export default function DifferenceSummary({ comparison, score }) {
                   ? `${row.definition.label} (${row.definition.unit})`
                   : row.definition.label,
                 ...row.values.map((value) =>
-                  value.present ? value.display : "No data",
+                  value.present ? value.display : "Not specified",
                 ),
                 formatMargin(row),
                 row.leaderProductIds.length > 0
