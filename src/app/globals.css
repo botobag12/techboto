@@ -99,3 +99,49 @@ html.js-reveal .reveal:not(.reveal-visible) {
     transform: none !important;
   }
 }
+
+/*
+ * Compatibility result entrance
+ * (src/components/compatibility/CompatibilityResult.js): the
+ * verdict card fades in with a slight rise when a result
+ * appears, and the per-feature rows fade in one after another
+ * (staggered with an inline animation-delay). The final state is
+ * the default — the animations only enhance it — so content is
+ * never hidden without JavaScript, and with reduced motion there
+ * is no animation at all. Rows fade only (no translate):
+ * transforms do not apply to table rows.
+ */
+@keyframes result-enter {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.result-enter {
+  animation: result-enter 450ms ease-out both;
+}
+
+@keyframes result-row-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.result-row {
+  animation: result-row-in 350ms ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .result-enter,
+  .result-row {
+    animation: none !important;
+  }
+}

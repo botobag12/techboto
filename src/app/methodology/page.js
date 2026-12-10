@@ -69,8 +69,10 @@ export default function MethodologyPage() {
         requirement that fails makes the overall result Incompatible,
         however well everything else scores, and missing information is
         never treated as proof that something works. A fit score, where
-        shown, is a weighted summary of the features that could be
-        checked — never a probability that the product will work.
+        shown, is a weighted summary of the features assessed —
+        features we could not verify count as 0, so a score is never
+        100 while anything is unverified — never a probability that
+        the product will work.
       </p>
 
       <h2 className="mt-10 border-t border-line pt-8 text-2xl font-bold">Images</h2>

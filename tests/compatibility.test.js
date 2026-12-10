@@ -13,6 +13,7 @@ import {
   computeFitScore,
   evaluateCompatibility,
   evaluateRule,
+  fitScoreBreakdown,
   overallStatus,
   rulesForProduct,
 } from "../src/lib/compatibility/engine.js";
@@ -527,7 +528,10 @@ test("overall: a mandatory failure forces Incompatible regardless of the rest", 
   assert.equal(result.overallStatus, "incompatible");
   assert.match(result.summary, /Power delivery/);
   assert.match(result.recommendation, /Not recommended/);
-  assert.equal(result.fitScore, null);
+  // The verdict is Incompatible, but the score is still shown: the
+  // failed mandatory feature scores 0 and the passing OS feature
+  // scores 1, so (0 + 1) / 2 = 50 — not hidden.
+  assert.equal(result.fitScore, 50);
 });
 
 test("overall: a non-mandatory failure is Conditional, not Incompatible", () => {
@@ -611,7 +615,9 @@ test("overall: every feature Unknown is Unknown", () => {
     rules: [rule({ id: "r-power" })],
   });
   assert.equal(result.overallStatus, "unknown");
-  assert.equal(result.fitScore, null);
+  // One feature was assessed and came back Unknown: it scores 0,
+  // so the fit score is 0 — not null, and not 100.
+  assert.equal(result.fitScore, 0);
 });
 
 test("overallStatus: precedence across every combination", () => {
@@ -655,7 +661,7 @@ test("overallStatus: precedence across every combination", () => {
 
 // --- fit score --------------------------------------------------------------
 
-test("fit score: weights applied, Unknown excluded", () => {
+test("fit score: weights applied, Unknown counts as 0", () => {
   const features = [
     { status: "compatible", weight: 2 },
     { status: "conditional", weight: 1 },
@@ -670,12 +676,86 @@ test("fit score: weights applied, Unknown excluded", () => {
     ruleVersion: null,
     ...entry,
   }));
-  // (2*1 + 1*0.5) / 3 = 0.833… -> 83. The Unknown feature (weight 5)
-  // counts for nothing.
-  assert.equal(computeFitScore(features), 83);
+  // (2*1 + 1*0.5 + 5*0) / (2 + 1 + 5) = 2.5 / 8 = 0.3125 -> 31.
+  // The Unknown feature (weight 5) counts as 0 and drags the
+  // score down — unproven is not compatible.
+  assert.equal(computeFitScore(features), 31);
 });
 
-test("fit score: nothing scored is null", () => {
+test("fit score: one Compatible and nine Unknown scores 10, not 100", () => {
+  const features = Array.from({ length: 10 }, (_, index) => ({
+    featureKey: `f${index}`,
+    featureLabel: "F",
+    status: index === 0 ? "compatible" : "unknown",
+    isMandatory: false,
+    weight: 1,
+    explanation: "",
+    detail: "",
+    ruleId: null,
+    ruleVersion: null,
+  }));
+  // (1*1 + 9*0) / 10 = 0.1 -> 10. This is the case that used to
+  // read 100: Unknown was excluded from the denominator.
+  assert.equal(computeFitScore(features), 10);
+});
+
+test("fit score: mixed statuses match the formula exactly", () => {
+  const features = [
+    { status: "compatible", weight: 3 },
+    { status: "conditional", weight: 2 },
+    { status: "incompatible", weight: 1 },
+    { status: "unknown", weight: 4 },
+  ].map((entry) => ({
+    featureKey: "f",
+    featureLabel: "F",
+    isMandatory: false,
+    explanation: "",
+    detail: "",
+    ruleId: null,
+    ruleVersion: null,
+    ...entry,
+  }));
+  // (3*1 + 2*0.5 + 1*0 + 4*0) / (3 + 2 + 1 + 4) = 4 / 10 = 40.
+  assert.equal(computeFitScore(features), 40);
+});
+
+test("fit score: a heavy feature moves the score more than a light one", () => {
+  const feature = (status, weight) => ({
+    featureKey: "f",
+    featureLabel: "F",
+    status,
+    isMandatory: false,
+    weight,
+    explanation: "",
+    detail: "",
+    ruleId: null,
+    ruleVersion: null,
+  });
+  // A heavy Incompatible (weight 4) against one light Compatible:
+  // (1*1 + 4*0) / 5 = 20.
+  assert.equal(
+    computeFitScore([feature("compatible", 1), feature("incompatible", 4)]),
+    20,
+  );
+  // The same pair with the weights swapped: (4*1 + 1*0) / 5 = 80.
+  assert.equal(
+    computeFitScore([feature("compatible", 4), feature("incompatible", 1)]),
+    80,
+  );
+});
+
+test("fit score: an incompatible verdict still returns a score", () => {
+  const result = check({
+    productSpecs: specs({ power_delivery_w: 45 }),
+    deviceSpecs: { power_delivery_w: 65 },
+    rules: [rule({ id: "r-power" })],
+  });
+  assert.equal(result.overallStatus, "incompatible");
+  // A single mandatory failure: 0 / 1 = 0 — shown, not hidden.
+  assert.equal(result.fitScore, 0);
+});
+
+test("fit score: empty is null, Unknown alone scores 0", () => {
   assert.equal(computeFitScore([]), null);
   assert.equal(
     computeFitScore([
@@ -691,8 +771,47 @@ test("fit score: nothing scored is null", () => {
         ruleVersion: null,
       },
     ]),
-    null,
+    0,
   );
+});
+
+test("fit score breakdown: counts every assessed feature by status", () => {
+  const feature = (status) => ({
+    featureKey: "f",
+    featureLabel: "F",
+    status,
+    isMandatory: false,
+    weight: 1,
+    explanation: "",
+    detail: "",
+    ruleId: null,
+    ruleVersion: null,
+  });
+  assert.deepEqual(
+    fitScoreBreakdown([
+      feature("compatible"),
+      feature("compatible"),
+      feature("conditional"),
+      feature("incompatible"),
+      feature("unknown"),
+      feature("unknown"),
+      feature("unknown"),
+    ]),
+    {
+      compatible: 2,
+      conditional: 1,
+      incompatible: 1,
+      unknown: 3,
+      assessed: 7,
+    },
+  );
+  assert.deepEqual(fitScoreBreakdown([]), {
+    compatible: 0,
+    conditional: 0,
+    incompatible: 0,
+    unknown: 0,
+    assessed: 0,
+  });
 });
 
 // --- engine edges -----------------------------------------------------------

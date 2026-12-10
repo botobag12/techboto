@@ -111,10 +111,9 @@ Where a category benefits from it, a weighted fit score is computed:
 score = round( 100 × Σ(weight × featurePoints) / Σ(weight) )
 ```
 
-- Only features that evaluated to Compatible/Conditional/Incompatible count. Unknown features are excluded from both numerator and denominator (they are not treated as zero).
-- Feature points: Compatible = 1, Conditional = 0.5, Incompatible = 0.
+- Feature points: Compatible = 1, Conditional = 0.5, Incompatible = 0, Unknown = 0 — and Unknown features count in the denominator. An unverified feature is not compatible, so a check with one Compatible and nine Unknown features scores 10, not 100. Skipped rules (the user does not need the feature) produce no feature result and stay out of the score entirely.
 - Weights come from `compatibility_rules.weight` (default 1.00) and are published on the methodology page.
-- The score is displayed as "Fit score: 82 / 100" with the text "A fit score is a weighted summary of the features we could check. It is not a probability that the product will work." The score is never shown without the overall status, and never shown when the overall status is Incompatible (a failing mandatory requirement is not a score).
+- The score is displayed as "Fit score: 82 / 100" with the breakdown of what was assessed (e.g. "6 compatible · 1 conditional · 0 incompatible · 5 unknown, of 12 assessed") and the text "A fit score is a weighted summary of the features assessed. Features we could not verify count as 0, so unproven is never compatible. It is not a probability that the product will work." The score is never shown without the overall status. It is shown whenever at least one feature was assessed, including when the overall status is Incompatible — the failed feature scores 0 and pulls the score down honestly — and is null only when nothing was assessed.
 
 ## 7. Category workflows
 
@@ -171,7 +170,7 @@ The engine must have unit tests for:
 - Missing input on either side → Unknown.
 - Mandatory failure → overall Incompatible, regardless of other features.
 - Mandatory Unknown → overall never Compatible.
-- Fit score: Unknown features excluded; weights applied; score hidden when overall is Incompatible.
+- Fit score: Unknown features count as 0 and are included in the denominator; weights applied; score shown whenever at least one feature was assessed, including when overall is Incompatible; null only when nothing was assessed.
 - Edge cases: empty rule set (overall Unknown, with an explanation that no rules exist for this product type yet — never a default Compatible), rules referencing specs the product does not have, device profiles with extra specs the rules ignore.
 
 Test data uses invented fixtures inside the test files only — never real product names, and never committed as product data.

@@ -135,8 +135,10 @@ export const COMPATIBILITY_STATUSES = [
  * @property {FeatureResult[]} featureResults One per evaluated
  *   rule, in the order the rules were given.
  * @property {number|null} fitScore Weighted 0–100 score, or null
- *   when nothing could be scored. Never shown when the overall
- *   status is Incompatible, and never a probability.
+ *   only when nothing was assessed. Shown whenever at least one
+ *   feature was assessed, including when the overall status is
+ *   Incompatible — a failed feature scores 0 and pulls the score
+ *   down honestly. Never a probability.
  * @property {string[]} unknownQuestions "What to check before
  *   buying" — one item per Unknown feature.
  * @property {string[]} evaluatedRuleIds The rule version ids
@@ -484,9 +486,14 @@ export function overallStatus(featureResults) {
 
 /**
  * Weighted fit score (COMPATIBILITY_ENGINE.md §6): Compatible = 1,
- * Conditional = 0.5, Incompatible = 0, Unknown excluded from both
- * numerator and denominator. Returns null when nothing could be
- * scored. A fit score is a weighted summary, never a probability.
+ * Conditional = 0.5, Incompatible = 0, Unknown = 0 — and Unknown
+ * counts in the denominator. An unverified feature is not
+ * compatible, so a check with one Compatible and nine Unknown
+ * features scores 10, not 100. Skipped rules produce no feature
+ * result and stay excluded: a feature the user does not need must
+ * not penalise the score. Returns null only when nothing was
+ * assessed (no feature results at all). A fit score is a weighted
+ * summary, never a probability.
  * @param {FeatureResult[]} featureResults
  * @returns {number|null}
  */
@@ -494,7 +501,6 @@ export function computeFitScore(featureResults) {
   let weighted = 0;
   let total = 0;
   for (const result of featureResults) {
-    if (result.status === "unknown") continue;
     const points =
       result.status === "compatible"
         ? 1
@@ -506,6 +512,32 @@ export function computeFitScore(featureResults) {
   }
   if (total === 0) return null;
   return Math.round((100 * weighted) / total);
+}
+
+/**
+ * The counts behind a fit score, for the transparent breakdown
+ * shown next to it in the result ("6 compatible · 1 conditional ·
+ * 0 incompatible · 5 unknown, of 12 assessed"). `assessed` is the
+ * number of feature results — every assessed feature, including
+ * Unknown ones.
+ * @param {FeatureResult[]} featureResults
+ * @returns {{ compatible: number, conditional: number, incompatible: number, unknown: number, assessed: number }}
+ */
+export function fitScoreBreakdown(featureResults) {
+  const breakdown = {
+    compatible: 0,
+    conditional: 0,
+    incompatible: 0,
+    unknown: 0,
+    assessed: featureResults.length,
+  };
+  for (const result of featureResults) {
+    if (result.status === "compatible") breakdown.compatible += 1;
+    else if (result.status === "conditional") breakdown.conditional += 1;
+    else if (result.status === "incompatible") breakdown.incompatible += 1;
+    else breakdown.unknown += 1;
+  }
+  return breakdown;
 }
 
 /**
@@ -589,7 +621,11 @@ export function evaluateCompatibility({
       "Recommended — this product meets every requirement we could check.";
   }
 
-  const fitScore = status === "incompatible" ? null : computeFitScore(featureResults);
+  // The score is shown whenever anything was assessed, including
+  // an Incompatible verdict: the failed feature scores 0 and
+  // pulls the score down honestly. Null only when nothing was
+  // assessed at all.
+  const fitScore = computeFitScore(featureResults);
 
   return {
     overallStatus: status,
