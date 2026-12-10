@@ -5,10 +5,14 @@ import EmptyState from "@/components/ui/EmptyState";
 import Badge from "@/components/ui/Badge";
 import DifferenceSummary from "@/components/compare/DifferenceSummary";
 import CompareTable from "@/components/compare/CompareTable";
+import PriceComparison from "@/components/compare/PriceComparison";
+import FinalRecommendation from "@/components/compare/FinalRecommendation";
 import ProductThumb from "@/components/products/ProductThumb";
 import { decodeCompareSlug } from "@/lib/compare/slug";
 import { checkComparable, compareProducts } from "@/lib/compare/engine";
-import { scoreComparison } from "@/lib/compare/scoring";
+import { scoreComparison, selectComparisonWinner } from "@/lib/compare/scoring";
+import { rankProductPrices } from "@/lib/compare/pricing";
+import { getLatestProductPrices } from "@/lib/products/prices";
 import {
   getCategoryById,
   getProductSpecs,
@@ -68,8 +72,9 @@ export async function generateMetadata({ params }) {
     return {
       title: `Compare ${names}`,
       description:
-        `Side-by-side comparison of ${names} — specifications, biggest ` +
-        `differences and per-area leaders on TechBoto.`,
+        `Side-by-side comparison of ${names} — specifications, price ` +
+        `comparison, biggest differences, per-area leaders and a final ` +
+        `recommendation on TechBoto.`,
       robots: COMPARE_ROBOTS,
     };
   } catch {
@@ -300,11 +305,18 @@ export default async function CompareDetailPage({ params }) {
   }
 
   // Comparable: load the shared type's definitions and every
-  // product's stored specification rows, then run the engine.
-  const [definitions, specRows] = await Promise.all([
+  // product's stored specification rows, then run the engine. The
+  // price records are read at the same time (service-role only —
+  // see src/lib/products/prices.js); a failed price fetch never
+  // breaks the comparison, it only shows an honest note in the
+  // price section.
+  const [definitions, specRows, priceRows] = await Promise.all([
     getSpecDefinitions(loadedProducts[0].product_type_id).catch(() => []),
     Promise.all(
       loadedProducts.map((product) => getProductSpecs(product.id).catch(() => [])),
+    ),
+    getLatestProductPrices(loadedProducts.map((product) => product.id)).catch(
+      () => null,
     ),
   ]);
   const specsByProduct = new Map(
@@ -318,6 +330,10 @@ export default async function CompareDetailPage({ params }) {
     specsByProduct,
   });
   const score = scoreComparison(comparison);
+  const winner = selectComparisonWinner(comparison);
+  // Amounts never reach the render: rankProductPrices() reduces
+  // them to relative positions and bar widths only.
+  const priceRanking = priceRows ? rankProductPrices(priceRows) : null;
 
   return (
     <div className="mx-auto max-w-6xl px-4 py-10">
@@ -333,6 +349,22 @@ export default async function CompareDetailPage({ params }) {
 
       <div className="mt-10">
         <CompareTable comparison={comparison} />
+      </div>
+
+      <div className="mt-10">
+        <PriceComparison
+          products={loadedProducts}
+          ranking={priceRanking}
+          loadError={priceRows === null}
+        />
+      </div>
+
+      <div className="mt-10">
+        <FinalRecommendation
+          products={loadedProducts}
+          winner={winner}
+          ranking={priceRanking}
+        />
       </div>
 
       <p className="mt-10 text-sm text-muted">

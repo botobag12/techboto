@@ -65,8 +65,8 @@ export default function DifferenceSummary({ comparison, score }) {
           points — 1 point, or 2 when the specification is a key
           specification. Specifications that are tied, equal, have no
           clear direction, or are missing a value give nobody points.
-          Price is not scored: only the relative price badge on each
-          product is shown.
+          Price is not part of the score: the price comparison below
+          ranks these products relatively, without showing exact prices.
         </p>
         {score.breakdown.length > 0 ? (
           <ul className="mt-3 space-y-1 text-sm">

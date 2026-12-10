@@ -11,7 +11,7 @@ import {
   classifySpecDifference,
   compareProducts,
 } from "../src/lib/compare/engine.js";
-import { scoreComparison } from "../src/lib/compare/scoring.js";
+import { scoreComparison, selectComparisonWinner } from "../src/lib/compare/scoring.js";
 import {
   comparePageHref,
   decodeCompareSlug,
@@ -610,4 +610,120 @@ test("removeTrayItem removes by slug", () => {
   const items = [trayItemFromProduct(camA), trayItemFromProduct(camB)];
   assert.deepEqual(removeTrayItem(items, "camera-a"), [trayItemFromProduct(camB)]);
   assert.deepEqual(removeTrayItem(items, "camera-z"), items);
+});
+
+// --- Final recommendation (winner selection) ----------------------------------
+
+test("selectComparisonWinner picks the product that leads the most areas outright", () => {
+  // The camera fixture: Imaging is tied (one win each), Design is led
+  // by Camera B, Hardware has no leader. One area with a leader, won
+  // by Camera B.
+  const comparison = compareProducts({
+    products: [camA, camB],
+    productTypes: typesMap,
+    categories: categoriesMap,
+    definitions: cameraDefs,
+    specsByProduct: cameraSpecs,
+  });
+  const winner = selectComparisonWinner(comparison);
+  assert.deepEqual(winner.winnerIds, ["p-b"]);
+  assert.deepEqual(winner.areaWins, { "p-a": 0, "p-b": 1 });
+  assert.deepEqual(winner.areasLed, { "p-a": [], "p-b": ["Design"] });
+  assert.equal(winner.areasWithLeader, 1);
+  assert.equal(winner.totalAreas, 3);
+});
+
+test("selectComparisonWinner declares a two-way tie honestly", () => {
+  const tieDefs = [
+    def({
+      id: "d-res",
+      key: "sensor_resolution_mp",
+      label: "Sensor resolution",
+      area: "Imaging",
+      data_type: "number",
+      unit: "MP",
+      is_key_spec: true,
+      higher_is_better: true,
+    }),
+    def({
+      id: "d-weight",
+      key: "weight_g",
+      label: "Weight",
+      area: "Design",
+      data_type: "number",
+      unit: "g",
+      higher_is_better: false,
+    }),
+  ];
+  const tieSpecs = new Map([
+    [
+      "p-a",
+      [
+        row("d-res", { value_number: 24.2 }),
+        row("d-weight", { value_number: 400 }),
+      ],
+    ],
+    [
+      "p-b",
+      [
+        row("d-res", { value_number: 45.7 }),
+        row("d-weight", { value_number: 500 }),
+      ],
+    ],
+  ]);
+  const comparison = compareProducts({
+    products: [camA, camB],
+    productTypes: typesMap,
+    categories: categoriesMap,
+    definitions: tieDefs,
+    specsByProduct: tieSpecs,
+  });
+  // Camera B leads Imaging, Camera A leads Design — one area each.
+  const winner = selectComparisonWinner(comparison);
+  assert.deepEqual(winner.winnerIds, ["p-a", "p-b"]);
+  assert.deepEqual(winner.areaWins, { "p-a": 1, "p-b": 1 });
+  assert.equal(winner.areasWithLeader, 2);
+});
+
+test("selectComparisonWinner returns no winner when no area has a leader", () => {
+  const winner = selectComparisonWinner({
+    products: [camA, camB],
+    areas: [
+      { area: "Imaging", leaderProductIds: null, wins: { "p-a": 1, "p-b": 1 } },
+      { area: "Design", leaderProductIds: null, wins: { "p-a": 0, "p-b": 0 } },
+    ],
+  });
+  assert.deepEqual(winner.winnerIds, []);
+  assert.deepEqual(winner.areaWins, { "p-a": 0, "p-b": 0 });
+  assert.equal(winner.areasWithLeader, 0);
+  assert.equal(winner.totalAreas, 2);
+});
+
+test("selectComparisonWinner works for three and four products", () => {
+  const camC = product({ id: "p-c", name: "Camera C", slug: "camera-c" });
+  const three = selectComparisonWinner({
+    products: [camA, camB, camC],
+    areas: [
+      { area: "Imaging", leaderProductIds: ["p-a"] },
+      { area: "Design", leaderProductIds: ["p-a"] },
+      { area: "Power", leaderProductIds: ["p-b"] },
+      { area: "Build", leaderProductIds: null },
+    ],
+  });
+  assert.deepEqual(three.winnerIds, ["p-a"]);
+  assert.deepEqual(three.areaWins, { "p-a": 2, "p-b": 1, "p-c": 0 });
+  assert.deepEqual(three.areasLed["p-a"], ["Imaging", "Design"]);
+
+  const camD = product({ id: "p-d", name: "Camera D", slug: "camera-d" });
+  const fourTied = selectComparisonWinner({
+    products: [camA, camB, camC, camD],
+    areas: [
+      { area: "Imaging", leaderProductIds: ["p-a"] },
+      { area: "Design", leaderProductIds: ["p-b"] },
+      { area: "Power", leaderProductIds: null },
+    ],
+  });
+  assert.deepEqual(fourTied.winnerIds, ["p-a", "p-b"]);
+  assert.equal(fourTied.areasWithLeader, 2);
+  assert.equal(fourTied.totalAreas, 3);
 });

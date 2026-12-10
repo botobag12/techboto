@@ -56,7 +56,15 @@ export default function MethodologyPage() {
         Products are compared only within the same category and product
         type, so unrelated specifications are never forced side by side.
         The biggest differences are highlighted, specifications are
-        grouped by area, and the basis of any ranking is shown.
+        grouped by area, and the basis of any ranking is shown. The
+        price comparison ranks the compared products by their recorded
+        manufacturer list prices, cheapest to most expensive, with bars
+        proportional to price; exact prices are never shown, and prices
+        in different currencies are never ranked against each other. The
+        final recommendation names the product that leads the most areas
+        outright — or says honestly when there is a tie or no clear
+        winner. It reflects only the specifications on the page, not
+        what you personally need.
       </p>
 
       <h2 className="mt-10 border-t border-line pt-8 text-2xl font-bold">How compatibility is checked</h2>

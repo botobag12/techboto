@@ -46,6 +46,64 @@ export const KEY_SPEC_POINT = 2;
  */
 
 /**
+ * @typedef {object} ComparisonWinner
+ * @property {string[]} winnerIds The sole winner, or every tied
+ *   product, or empty when no area has a single leader.
+ * @property {{[productId: string]: number}} areaWins Sole
+ *   area-leader wins per product (areas led outright).
+ * @property {{[productId: string]: string[]}} areasLed Area names
+ *   led outright, per product.
+ * @property {number} areasWithLeader Areas with a single leader.
+ * @property {number} totalAreas All areas in the comparison.
+ */
+
+/**
+ * The final recommendation: the product that leads the most areas
+ * outright. Only areas with a single leader count — a tied area
+ * counts for nobody, and an area with no leader counts for nobody.
+ * This is deliberately not the weighted spec-points score above:
+ * the recommendation is about breadth (most areas won), stated in
+ * plain terms on the page, and price never decides it.
+ * @param {import("./engine").ComparisonResult} comparison
+ * @returns {ComparisonWinner}
+ */
+export function selectComparisonWinner(comparison) {
+  const areaWins = {};
+  const areasLed = {};
+  for (const product of comparison.products ?? []) {
+    areaWins[product.id] = 0;
+    areasLed[product.id] = [];
+  }
+  let areasWithLeader = 0;
+  for (const area of comparison.areas ?? []) {
+    if (
+      Array.isArray(area.leaderProductIds) &&
+      area.leaderProductIds.length === 1
+    ) {
+      areasWithLeader += 1;
+      const leaderId = area.leaderProductIds[0];
+      areaWins[leaderId] = (areaWins[leaderId] ?? 0) + 1;
+      areasLed[leaderId] = areasLed[leaderId] ?? [];
+      areasLed[leaderId].push(area.area);
+    }
+  }
+  const maxWins = Math.max(0, ...Object.values(areaWins));
+  const winnerIds =
+    maxWins > 0
+      ? Object.entries(areaWins)
+          .filter(([, count]) => count === maxWins)
+          .map(([productId]) => productId)
+      : [];
+  return {
+    winnerIds,
+    areaWins,
+    areasLed,
+    areasWithLeader,
+    totalAreas: comparison.areas?.length ?? 0,
+  };
+}
+
+/**
  * Score one comparison result from the engine.
  * @param {import("./engine").ComparisonResult} comparison
  * @returns {ComparisonScore}
