@@ -27,3 +27,38 @@ export function compatibilityProductView(product) {
     image: image ? { src: image.src, alt: image.alt } : null,
   };
 }
+
+/**
+ * The checker's pick state: which product is selected, and
+ * whether the compatibility modal is open for it. One product at
+ * a time — there is no multi-product checking anywhere in this
+ * flow.
+ * @typedef {object} PickerState
+ * @property {string|null} selectedSlug The selected product's slug.
+ * @property {boolean} modalOpen Whether the modal is open.
+ */
+
+/**
+ * The next picker state when a product is clicked: the product is
+ * selected AND the compatibility modal opens for it right away,
+ * so the user never has to scroll to find the device questions.
+ * The button never just flips to "Selected" and leaves the user
+ * wondering what to do next.
+ * @param {PickerState} state
+ * @param {{ slug: string }} product
+ * @returns {PickerState}
+ */
+export function pickProductState(state, product) {
+  return { selectedSlug: product.slug, modalOpen: true };
+}
+
+/**
+ * The next picker state when the modal closes: the selection
+ * stays exactly as it was — only the modal flag changes — so the
+ * inline questions below still work for the same product.
+ * @param {PickerState} state
+ * @returns {PickerState}
+ */
+export function closeModalState(state) {
+  return { ...state, modalOpen: false };
+}
