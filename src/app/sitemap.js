@@ -10,7 +10,8 @@ import { getGuides, getPosts } from "@/lib/sanity/queries";
 // product URLs come from the live catalogue; if Supabase is not
 // configured, only the static routes are listed. Grows as more public
 // pages are built. /search is deliberately excluded: result pages are
-// noindex, so they do not belong in the sitemap.
+// noindex, so they do not belong in the sitemap. /studio is likewise
+// excluded: the embedded Sanity Studio is noindex and editor-only.
 export const revalidate = 3600;
 
 /**

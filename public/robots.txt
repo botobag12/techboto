@@ -1,9 +1,11 @@
 # TechBoto robots rules. Public pages are crawlable; the admin area
 # is not linked from the public site and requires authentication, and
-# the design-system page is a development reference.
+# the design-system page is a development reference. The embedded
+# Sanity Studio is noindex and editor-only.
 User-agent: *
 Allow: /
 Disallow: /admin
 Disallow: /design-system
+Disallow: /studio
 
 Sitemap: https://www.techboto.com/sitemap.xml
