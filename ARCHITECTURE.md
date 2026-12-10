@@ -278,7 +278,7 @@ Studied 2026-12-09: a live Versus comparison page and the Versus methodology pag
 3. **Biggest differences** — a short table of the facts that differ meaningfully, with a margin column (absolute and percentage difference). Small or irrelevant differences are not promoted.
 4. **Full record grouped by area** — all specifications, grouped by area (e.g. Design, Imaging, Power, Connectivity), each area collapsible, with a per-area leader where one exists.
 5. **Missing data is explicit** — unconfirmed values are shown as "No data", never guessed, and never count for or against a product.
-6. **Same-class rule** — comparisons are only offered between products in the same category and product type (and, where relevant, a comparable segment). Cross-class comparison is refused with an explanation, not silently allowed.
+6. **Same-category rule** — comparisons are only offered between products in the same category, whatever their product type. Cross-category comparison is refused with an explanation, not silently allowed. Within a category, specifications shared by the compared products compare directly; a specification belonging to only one product type shows as "No data" for products that do not have it.
 7. **Transparent scoring** — any weighted score shows its basis (which facts, which weights) and links to the methodology page.
 8. **Price position, not price** — a relative indicator (Cheaper / More expensive / Similar / Unavailable) until permitted price data exists.
 

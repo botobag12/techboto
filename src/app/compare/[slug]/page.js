@@ -150,8 +150,8 @@ function CompareHeader({ products }) {
  * Compare page — /compare/[slug], where the slug is 2–4 product
  * slugs joined with "+" in alphabetical order (see
  * src/lib/compare/slug.js). An unknown or malformed slug 404s.
- * Products of different categories, types or segments are refused
- * with a plain-language explanation instead of a meaningless table.
+ * Products of different categories are refused with a
+ * plain-language explanation instead of a meaningless table.
  * @param {object} props
  * @param {Promise<{ slug: string }>} props.params
  * @returns {Promise<import("react").ReactElement>}
@@ -196,11 +196,11 @@ export default async function CompareDetailPage({ params }) {
   );
   const title = loadedProducts.map((product) => product.name).join(" vs ");
 
-  // The same-class check needs the product types and categories.
+  // The same-category check needs the product types and categories.
+  const typeIds = [...new Set(loadedProducts.map((p) => p.product_type_id))];
   let productTypes = [];
   let categories = [];
   try {
-    const typeIds = [...new Set(loadedProducts.map((p) => p.product_type_id))];
     const categoryIds = [...new Set(loadedProducts.map((p) => p.category_id))];
     [productTypes, categories] = await Promise.all([
       Promise.all(typeIds.map((id) => getProductTypeById(id))),
@@ -253,14 +253,27 @@ export default async function CompareDetailPage({ params }) {
     );
   }
 
-  // Comparable: load the shared type's definitions and every
-  // product's stored specification rows, then run the engine.
-  const [definitions, specRows] = await Promise.all([
-    getSpecDefinitions(loadedProducts[0].product_type_id).catch(() => []),
+  // Comparable: load the union of the compared types' definitions
+  // (first type's definitions first, then each further type's new
+  // ones) and every product's stored specification rows, then run
+  // the engine. A definition belonging to only one type shows as
+  // "No data" for the other products.
+  const [definitionLists, specRows] = await Promise.all([
+    Promise.all(typeIds.map((id) => getSpecDefinitions(id).catch(() => []))),
     Promise.all(
       loadedProducts.map((product) => getProductSpecs(product.id).catch(() => [])),
     ),
   ]);
+  const definitions = [];
+  const seenDefinitionIds = new Set();
+  for (const list of definitionLists) {
+    for (const definition of list) {
+      if (!seenDefinitionIds.has(definition.id)) {
+        seenDefinitionIds.add(definition.id);
+        definitions.push(definition);
+      }
+    }
+  }
   const specsByProduct = new Map(
     loadedProducts.map((product, i) => [product.id, specRows[i]]),
   );

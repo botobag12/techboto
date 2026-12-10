@@ -26,9 +26,9 @@ export default function ComparePage() {
       <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "Compare" }]} />
       <h1 className="mt-4 text-3xl font-bold">Compare products</h1>
       <p className="mt-2 max-w-2xl text-muted">
-        Add up to four products of the same type to the tray, then
-        compare them side by side. The comparison link is shareable —
-        anyone opening it sees the same comparison.
+        Add up to four products from the same category to the tray,
+        then compare them side by side. The comparison link is
+        shareable — anyone opening it sees the same comparison.
       </p>
       <div className="mt-8">
         <CompareIndex />
