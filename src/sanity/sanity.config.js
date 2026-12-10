@@ -1,25 +1,34 @@
+"use client";
+
+/**
+ * Sanity Studio configuration, mounted on the `/studio` route
+ * (src/app/studio/[[...tool]]/page.js). Same setup as
+ * TrackAllInOne: the Studio is embedded in the Next.js site and
+ * connects to the Sanity project named in the env module
+ * (./env.js) — project k9hdnqf8, dataset production. Signing in
+ * is done in the Studio itself, with the Sanity account that owns
+ * the project.
+ *
+ * Note: TrackAllInOne also loads the Vision plugin, but the
+ * installed `sanity` version here (5.14.1, after the owner's
+ * npm audit fix) does not export `sanity/vision`, so Vision is
+ * not available until Sanity is upgraded. Everything else matches.
+ */
 import { defineConfig } from "sanity";
 import { structureTool } from "sanity/structure";
+import { dataset, projectId } from "./env";
 import guide from "./schemas/guide";
 import post from "./schemas/post";
 import categoryIntro from "./schemas/categoryIntro";
 import methodologyPage from "./schemas/methodologyPage";
 import helpPage from "./schemas/helpPage";
 
-/**
- * Sanity Studio configuration.
- *
- * The Studio is embedded in the public site at /studio (as well as
- * runnable locally with `npm run sanity`). It requires a Sanity
- * project: set NEXT_PUBLIC_SANITY_PROJECT_ID in .env.local first —
- * the project exists (k9hdnqf8, dataset production).
- */
 export default defineConfig({
   name: "techboto-studio",
   title: "TechBoto Studio",
-  projectId: process.env.NEXT_PUBLIC_SANITY_PROJECT_ID || "",
-  dataset: process.env.NEXT_PUBLIC_SANITY_DATASET || "production",
   basePath: "/studio",
+  projectId,
+  dataset,
   plugins: [structureTool()],
   schema: {
     types: [guide, post, categoryIntro, methodologyPage, helpPage],
