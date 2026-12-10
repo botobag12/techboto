@@ -2,10 +2,15 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
-import StatusBadge from "@/components/compatibility/StatusBadge";
 import ProductThumb from "@/components/products/ProductThumb";
-import Card from "@/components/ui/Card";
+import CompatibilityResult from "@/components/compatibility/CompatibilityResult";
+import DeviceSpecFields from "@/components/compatibility/DeviceSpecFields";
 import EmptyState from "@/components/ui/EmptyState";
+import {
+  profileSpecsToDeviceSpecs,
+  profileSummary,
+  profilesForCategory,
+} from "@/lib/compatibility/device-profiles";
 import { getWorkflowForCategory } from "@/lib/compatibility/workflows";
 import { buildCompatibilityHref } from "@/lib/compatibility/share";
 
@@ -31,6 +36,9 @@ import { buildCompatibilityHref } from "@/lib/compatibility/share";
  * @param {boolean} props.rulesExist Whether any active rules exist.
  * @param {string|null} props.initialProductSlug Product slug from ?product=.
  * @param {Record<string, unknown>} props.initialDeviceSpecs Device specs from the share link.
+ * @param {Array<import("@/lib/compatibility/device-profiles").DeviceProfile>} [props.deviceProfiles]
+ *   Saved devices offered in step 2, filtered to the selected
+ *   product's category.
  * @returns {import("react").ReactElement}
  */
 export default function CompatibilityChecker({
@@ -40,6 +48,7 @@ export default function CompatibilityChecker({
   rulesExist,
   initialProductSlug,
   initialDeviceSpecs,
+  deviceProfiles = [],
 }) {
   const [categoryFilter, setCategoryFilter] = useState("all");
   const [selectedSlug, setSelectedSlug] = useState(initialProductSlug);
@@ -48,6 +57,7 @@ export default function CompatibilityChecker({
   const [checking, setChecking] = useState(false);
   const [error, setError] = useState(null);
   const [copied, setCopied] = useState(false);
+  const [selectedProfileId, setSelectedProfileId] = useState(null);
   const autoRan = useRef(false);
 
   const selectedProduct = useMemo(
@@ -67,6 +77,21 @@ export default function CompatibilityChecker({
         ? getWorkflowForCategory(selectedCategory.slug)
         : null,
     [selectedCategory],
+  );
+  // Saved devices that can host this product: laptops only make
+  // sense for computer-accessories products. For every other
+  // category the picker falls back to manual entry.
+  const matchingProfiles = useMemo(
+    () =>
+      selectedCategory
+        ? profilesForCategory(deviceProfiles, selectedCategory.id)
+        : [],
+    [deviceProfiles, selectedCategory],
+  );
+  const selectedProfile = useMemo(
+    () =>
+      matchingProfiles.find((item) => item.id === selectedProfileId) ?? null,
+    [matchingProfiles, selectedProfileId],
   );
 
   const visibleProducts = useMemo(() => {
@@ -134,6 +159,7 @@ export default function CompatibilityChecker({
     setSelectedSlug(product.slug);
     setResult(null);
     setError(null);
+    setSelectedProfileId(null);
     // Keep answers that the new product's category also asks
     // for; drop the rest.
     const nextWorkflow = getWorkflowForCategory(
@@ -168,6 +194,31 @@ export default function CompatibilityChecker({
       }
       return next;
     });
+  }
+
+  /**
+   * Use a saved device: fill the answers from its specs. The user
+   * can still change any value before running the check.
+   * @param {import("@/lib/compatibility/device-profiles").DeviceProfile} profile
+   * @returns {void}
+   */
+  function chooseProfile(profile) {
+    setSelectedProfileId(profile.id);
+    setDeviceSpecs(profileSpecsToDeviceSpecs(profile, workflow));
+    setResult(null);
+    setError(null);
+  }
+
+  /**
+   * Enter the device details by hand, clearing any profile's
+   * answers.
+   * @returns {void}
+   */
+  function chooseManual() {
+    setSelectedProfileId(null);
+    setDeviceSpecs({});
+    setResult(null);
+    setError(null);
   }
 
   /**
@@ -302,148 +353,55 @@ export default function CompatibilityChecker({
                 blank comes back as Unknown, never guessed.
               </span>
             </p>
-            <div className="mt-4 grid gap-4 sm:grid-cols-2">
-              {workflow.fields.map((field) => (
-                <div
-                  key={field.key}
-                  className="rounded-lg border border-line bg-white p-4 shadow-sm"
-                >
-                  <label
-                    htmlFor={`field-${field.key}`}
-                    className="block text-sm font-semibold text-ink"
+            {matchingProfiles.length > 0 ? (
+              <div className="mt-4">
+                <p className="text-sm font-semibold text-ink">Saved devices</p>
+                <div className="mt-2 flex flex-wrap gap-2" role="group" aria-label="Use a saved device">
+                  {matchingProfiles.map((profile) => (
+                    <button
+                      key={profile.id}
+                      type="button"
+                      onClick={() => chooseProfile(profile)}
+                      aria-pressed={selectedProfileId === profile.id}
+                      title={profileSummary(profile) || undefined}
+                      className={`rounded-full border px-3 py-1 text-sm ${
+                        selectedProfileId === profile.id
+                          ? "border-brand bg-brand text-white"
+                          : "border-line bg-white text-ink"
+                      }`}
+                    >
+                      {profile.name}
+                    </button>
+                  ))}
+                  <button
+                    type="button"
+                    onClick={chooseManual}
+                    aria-pressed={selectedProfileId === null}
+                    className={`rounded-full border px-3 py-1 text-sm ${
+                      selectedProfileId === null
+                        ? "border-brand bg-brand text-white"
+                        : "border-line bg-white text-ink"
+                    }`}
                   >
-                    {field.label}
-                    {field.required ? " *" : ""}
-                  </label>
-                  {field.help ? (
-                    <p className="mt-1 text-xs text-muted">{field.help}</p>
-                  ) : null}
-                  <div className="mt-2">
-                    {field.type === "select" ? (
-                      <select
-                        id={`field-${field.key}`}
-                        value={deviceSpecs[field.key] ?? ""}
-                        onChange={(event) =>
-                          setFieldValue(field.key, event.target.value || undefined)
-                        }
-                        className="w-full rounded-md border border-line bg-white px-3 py-2 text-sm text-ink"
-                      >
-                        <option value="">I don&apos;t know</option>
-                        {field.options?.map((option) => (
-                          <option key={option} value={option}>
-                            {option}
-                          </option>
-                        ))}
-                      </select>
-                    ) : null}
-                    {field.type === "multiselect" ? (
-                      <fieldset>
-                        <legend className="sr-only">{field.label}</legend>
-                        <div className="flex flex-wrap gap-2">
-                          {field.options?.map((option) => {
-                            const checked = (
-                              deviceSpecs[field.key] ?? []
-                            ).includes(option);
-                            return (
-                              <label
-                                key={option}
-                                className={`cursor-pointer rounded-full border px-3 py-1 text-sm ${
-                                  checked
-                                    ? "border-brand bg-brand-soft text-brand"
-                                    : "border-line bg-white text-ink"
-                                }`}
-                              >
-                                <input
-                                  type="checkbox"
-                                  className="sr-only"
-                                  checked={checked}
-                                  onChange={(event) => {
-                                    const current =
-                                      deviceSpecs[field.key] ?? [];
-                                    const next = event.target.checked
-                                      ? [...current, option]
-                                      : current.filter(
-                                          (item) => item !== option,
-                                        );
-                                    setFieldValue(
-                                      field.key,
-                                      next.length > 0 ? next : undefined,
-                                    );
-                                  }}
-                                />
-                                {option}
-                              </label>
-                            );
-                          })}
-                        </div>
-                      </fieldset>
-                    ) : null}
-                    {field.type === "number" ? (
-                      <div className="flex items-center gap-2">
-                        <input
-                          id={`field-${field.key}`}
-                          type="number"
-                          min={field.min}
-                          max={field.max}
-                          value={deviceSpecs[field.key] ?? ""}
-                          onChange={(event) =>
-                            setFieldValue(
-                              field.key,
-                              event.target.value === ""
-                                ? undefined
-                                : Number(event.target.value),
-                            )
-                          }
-                          className="w-full rounded-md border border-line bg-white px-3 py-2 text-sm text-ink"
-                        />
-                        {field.unit ? (
-                          <span className="text-sm text-muted">
-                            {field.unit}
-                          </span>
-                        ) : null}
-                      </div>
-                    ) : null}
-                    {field.type === "boolean" ? (
-                      <fieldset>
-                        <legend className="sr-only">{field.label}</legend>
-                        <div className="flex gap-2">
-                          {[
-                            { value: true, label: "Yes" },
-                            { value: false, label: "No" },
-                            { value: undefined, label: "I don't know" },
-                          ].map((choice) => {
-                            const active =
-                              deviceSpecs[field.key] === choice.value ||
-                              (choice.value === undefined &&
-                                deviceSpecs[field.key] === undefined);
-                            return (
-                              <label
-                                key={choice.label}
-                                className={`cursor-pointer rounded-full border px-3 py-1 text-sm ${
-                                  active
-                                    ? "border-brand bg-brand-soft text-brand"
-                                    : "border-line bg-white text-ink"
-                                }`}
-                              >
-                                <input
-                                  type="radio"
-                                  name={`field-${field.key}`}
-                                  className="sr-only"
-                                  checked={active}
-                                  onChange={() =>
-                                    setFieldValue(field.key, choice.value)
-                                  }
-                                />
-                                {choice.label}
-                              </label>
-                            );
-                          })}
-                        </div>
-                      </fieldset>
-                    ) : null}
-                  </div>
+                    Enter manually
+                  </button>
                 </div>
-              ))}
+                {selectedProfile && profileSummary(selectedProfile) ? (
+                  <p className="mt-2 text-sm text-muted">
+                    Answers filled in from {selectedProfile.name}
+                    {` (${profileSummary(selectedProfile)})`} — change any
+                    value to match your setup.
+                  </p>
+                ) : null}
+              </div>
+            ) : null}
+            <div className="mt-4">
+              <DeviceSpecFields
+                workflow={workflow}
+                deviceSpecs={deviceSpecs}
+                onChange={setFieldValue}
+                idPrefix="checker-field-"
+              />
             </div>
             <div className="mt-4 flex flex-wrap items-center gap-3">
               <button
@@ -493,106 +451,23 @@ export default function CompatibilityChecker({
                 <span>3. Result for {selectedProduct.name}</span>
               </h2>
               <div className="mt-4">
-                <Card>
-                  <div className="flex flex-wrap items-center gap-3">
-                    <StatusBadge status={result.overallStatus} />
-                    <p className="font-semibold text-ink">{result.summary}</p>
-                  </div>
-                  <p className="mt-2 text-sm text-muted">
-                    {result.recommendation}
-                  </p>
-                  {result.fitScore !== null &&
-                  result.overallStatus !== "incompatible" ? (
-                    <p className="mt-3 text-sm text-ink">
-                      <strong>Fit score: {result.fitScore} / 100.</strong>{" "}
-                      <span className="text-muted">
-                        A fit score is a weighted summary of the features
-                        we could check. It is not a probability that the
-                        product will work.
-                      </span>
-                    </p>
-                  ) : null}
-                </Card>
-              </div>
-
-              <div className="mt-4 overflow-x-auto rounded-lg border border-line bg-white shadow-sm">
-                <table className="w-full min-w-[560px] text-left text-sm">
-                  <thead>
-                    <tr className="border-b border-line bg-surface">
-                      <th scope="col" className="px-4 py-3 font-semibold text-ink">
-                        Feature
-                      </th>
-                      <th scope="col" className="px-4 py-3 font-semibold text-ink">
-                        Result
-                      </th>
-                      <th scope="col" className="px-4 py-3 font-semibold text-ink">
-                        What it means
-                      </th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    {result.featureResults.map((feature) => (
-                      <tr
-                        key={feature.featureKey}
-                        className="border-b border-line last:border-b-0"
-                      >
-                        <td className="px-4 py-3 align-top">
-                          <span className="font-medium text-ink">
-                            {feature.featureLabel}
-                          </span>
-                          {feature.isMandatory ? (
-                            <span className="ml-2 rounded-full bg-surface px-2 py-0.5 text-xs font-medium text-muted">
-                              Mandatory
-                            </span>
-                          ) : null}
-                          {feature.detail ? (
-                            <span className="mt-1 block text-xs text-muted">
-                              {feature.detail}
-                            </span>
-                          ) : null}
-                        </td>
-                        <td className="px-4 py-3 align-top">
-                          <StatusBadge status={feature.status} />
-                        </td>
-                        <td className="px-4 py-3 align-top text-muted">
-                          {feature.explanation}
-                        </td>
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-              </div>
-
-              {result.unknownQuestions.length > 0 ? (
-                <div className="mt-4">
-                  <Card title="What to check before buying">
-                    <ul className="mt-2 list-disc space-y-1 pl-5 text-sm text-muted">
-                      {result.unknownQuestions.map((question, index) => (
-                        <li key={index}>{question}</li>
-                      ))}
-                    </ul>
-                  </Card>
-                </div>
-              ) : null}
-
-              <p className="mt-4 flex items-center gap-3 text-sm text-muted">
-                <ProductThumb
-                  image={selectedProduct.image}
-                  name={selectedProduct.name}
-                />
-                <span>
+                <CompatibilityResult
+                  result={result}
+                  productName={selectedProduct.name}
+                  productImage={selectedProduct.image}
+                >
                   <Link
                     href={`/products/${selectedProduct.slug}`}
-                    className="text-brand hover:underline"
+                    className="font-medium text-brand hover:underline"
                   >
                     View {selectedProduct.name}
-                  </Link>{" "}
-                  ·{" "}
-                  <Link href="/methodology" className="text-brand hover:underline">
+                  </Link>
+                  <span aria-hidden="true">·</span>
+                  <Link href="/methodology" className="font-medium text-brand hover:underline">
                     How compatibility is checked
                   </Link>
-                </span>
-              </p>
+                </CompatibilityResult>
+              </div>
             </section>
           ) : null}
         </>

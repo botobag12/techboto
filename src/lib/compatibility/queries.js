@@ -1,4 +1,6 @@
+import { getSupabaseAdminClient } from "@/lib/supabase/admin";
 import { getSupabaseServerClient } from "@/lib/supabase/server";
+import { fetchPublicDeviceProfiles } from "./device-profile-queries.js";
 import {
   getProductSpecs,
   getPublishedProductBySlug,
@@ -127,4 +129,46 @@ export async function getCompatibilityProduct(slug) {
  */
 export async function getCompatibilityProducts() {
   return getPublishedProducts({ limit: 500, sort: "name-asc" });
+}
+
+/**
+ * Device profiles the public picker may offer (Phase 6/8).
+ *
+ * How profiles are read — the RLS decision. device_profiles has
+ * no public SELECT policy: it is owner-only by design
+ * (device_profiles_owner_all, migrations/0009), so the anon key
+ * cannot see any row. The public device list is therefore read
+ * server-side with the admin (service-role) client, which bypasses
+ * RLS — the same client already used for audit writes. Two
+ * safeguards keep that safe:
+ *
+ * 1. Only profiles owned by an admin account are returned. The
+ *    starter laptops in supabase/seed/device-profiles.sql belong
+ *    to the owner's admin account; a future visitor's own saved
+ *    devices (Phase 8) belong to them and must never appear in
+ *    someone else's picker.
+ * 2. `user_id` is never returned. The rows sent to the client
+ *    carry id, name, category_id and specs only — the owner's
+ *    auth UUID never reaches the browser.
+ *
+ * Profiles hold laptop specifications only, no personal data, so
+ * serving the admin's starter set publicly is the intended use.
+ * The alternative — a public read policy for profiles flagged
+ * public — is prepared for owner review in
+ * supabase/migrations/0016_device_profiles_public_read.sql and
+ * deliberately NOT applied: it would need a schema change and a
+ * decision about which profiles are public, and this read needs
+ * neither.
+ *
+ * The optional client parameter exists for tests, which pass the
+ * in-memory fake client; production callers omit it. Throws on a
+ * database error or when the service role is not configured —
+ * callers treat that as "no saved devices" and fall back to
+ * manual entry. The query itself lives in
+ * ./device-profile-queries.js (fetchPublicDeviceProfiles) so it is
+ * testable without the Next.js server client.
+ * @returns {Promise<Array<import("./device-profiles").DeviceProfile>>}
+ */
+export async function getPublicDeviceProfiles() {
+  return fetchPublicDeviceProfiles(getSupabaseAdminClient());
 }

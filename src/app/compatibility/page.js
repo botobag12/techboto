@@ -4,6 +4,7 @@ import EmptyState from "@/components/ui/EmptyState";
 import {
   getActiveCompatibilityRules,
   getCompatibilityProducts,
+  getPublicDeviceProfiles,
 } from "@/lib/compatibility/queries";
 import { parseCompatibilitySearchParams } from "@/lib/compatibility/share";
 import { getWorkflowForCategory } from "@/lib/compatibility/workflows";
@@ -44,6 +45,7 @@ export default async function CompatibilityPage({ searchParams }) {
   let products = [];
   let typeNames = {};
   let rulesExist = false;
+  let deviceProfiles = [];
   let unavailable = false;
 
   try {
@@ -56,6 +58,15 @@ export default async function CompatibilityPage({ searchParams }) {
     categories = loadedCategories;
     products = loadedProducts;
     rulesExist = activeRules.length > 0;
+
+    // Saved devices for the step-2 picker. Best-effort on
+    // purpose: a profiles failure must not mark the whole page
+    // unavailable — the checker falls back to manual entry.
+    try {
+      deviceProfiles = await getPublicDeviceProfiles();
+    } catch {
+      deviceProfiles = [];
+    }
 
     // Product type names for the picker (one query per category).
     const typesByCategory = await Promise.all(
@@ -135,6 +146,7 @@ export default async function CompatibilityPage({ searchParams }) {
           rulesExist={rulesExist}
           initialProductSlug={initialProduct?.slug ?? null}
           initialDeviceSpecs={initialDeviceSpecs}
+          deviceProfiles={deviceProfiles}
         />
       </div>
     </div>

@@ -10,7 +10,8 @@
     "lint": "eslint",
     "test": "node --test tests/*.test.js",
     "test:e2e": "playwright test",
-    "sanity": "sanity dev"
+    "sanity": "sanity dev",
+    "test:e2e:mock": "playwright test --config=playwright.mock.config.mjs"
   },
   "dependencies": {
     "@supabase/ssr": "^0.12.7",
