@@ -3,7 +3,7 @@ import EmptyState from "@/components/ui/EmptyState";
 import JsonLd from "@/components/seo/JsonLd";
 import PageBanner from "@/components/PageBanner";
 import CategoryCard from "@/components/products/CategoryCard";
-import { SITE_URL } from "@/lib/site";
+import { SITE_URL, DEFAULT_OG_IMAGE } from "@/lib/site";
 import { getCategories, getProductTypes } from "@/lib/products/queries";
 
 // Public pages are static with revalidation (ARCHITECTURE.md §4).
@@ -22,6 +22,7 @@ export const metadata = {
       "Browse technology products by category: photography, computer accessories, NAS and storage, assistive technology and smart home.",
     url: "/categories",
     type: "website",
+    images: [DEFAULT_OG_IMAGE],
   },
 };
 

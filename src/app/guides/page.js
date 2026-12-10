@@ -4,6 +4,7 @@ import EmptyState from "@/components/ui/EmptyState";
 import EditorialCard from "@/components/sanity/EditorialCard";
 import PageBanner from "@/components/PageBanner";
 import Reveal from "@/components/Reveal";
+import { DEFAULT_OG_IMAGE } from "@/lib/site";
 import { guideUrl } from "@/lib/sanity/urls";
 import { getGuides } from "@/lib/sanity/queries";
 import { getCategories } from "@/lib/products/queries";
@@ -25,6 +26,7 @@ export const metadata = {
       "TechBoto buying guides — how to choose and how to check compatibility, written from official sources, grouped by category.",
     url: "/guides",
     type: "website",
+    images: [DEFAULT_OG_IMAGE],
   },
 };
 

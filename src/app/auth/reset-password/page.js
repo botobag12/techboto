@@ -2,6 +2,7 @@ import { redirect } from "next/navigation";
 import { getSupabaseServerClient } from "@/lib/supabase/server";
 import { resetPasswordAction } from "./actions";
 import ResetPasswordForm from "@/components/auth/ResetPasswordForm";
+import LogoMark from "@/components/LogoMark";
 
 /**
  * Reset-password page.
@@ -46,7 +47,10 @@ export default async function ResetPasswordPage() {
 
   return (
     <div className="mx-auto max-w-6xl px-4 py-12">
-      <h1 className="text-2xl font-bold text-ink">Set a new password</h1>
+      <h1 className="flex items-center gap-2.5 text-2xl font-bold text-ink">
+        <LogoMark className="h-8 w-8" />
+        Set a new password
+      </h1>
       <p className="mt-2 max-w-2xl text-sm text-muted">
         Choose a new password for {user.email}. Use at least 8
         characters.

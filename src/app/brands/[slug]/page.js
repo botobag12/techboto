@@ -4,7 +4,7 @@ import Breadcrumbs from "@/components/layout/Breadcrumbs";
 import EmptyState from "@/components/ui/EmptyState";
 import Pagination from "@/components/ui/Pagination";
 import JsonLd from "@/components/seo/JsonLd";
-import { SITE_URL } from "@/lib/site";
+import { SITE_URL, DEFAULT_OG_IMAGE } from "@/lib/site";
 import ProductCard from "@/components/products/ProductCard";
 import NoProductsYet from "@/components/products/NoProductsYet";
 import {
@@ -61,6 +61,7 @@ export async function generateMetadata({ params }) {
         description,
         url: `/brands/${slug}`,
         type: "website",
+        images: [DEFAULT_OG_IMAGE],
       },
     };
   } catch {

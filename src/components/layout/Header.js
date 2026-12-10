@@ -4,6 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import SearchBar from "./SearchBar";
+import LogoMark from "@/components/LogoMark";
 
 const NAV_LINKS = [
   { label: "Categories", href: "/categories" },
@@ -32,9 +33,7 @@ export default function Header() {
       <div className="mx-auto max-w-6xl px-4">
         <div className="flex items-center justify-between gap-4 py-3">
           <Link href="/" className="flex items-center gap-2.5" aria-label="TechBoto home">
-            <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-white text-base font-bold text-brand shadow-sm">
-              TB
-            </span>
+            <LogoMark className="h-9 w-9" />
             <span className="text-xl font-bold tracking-tight">TechBoto</span>
           </Link>
 

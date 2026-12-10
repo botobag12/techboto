@@ -4,7 +4,7 @@ import Breadcrumbs from "@/components/layout/Breadcrumbs";
 import EmptyState from "@/components/ui/EmptyState";
 import Badge from "@/components/ui/Badge";
 import JsonLd from "@/components/seo/JsonLd";
-import { SITE_URL } from "@/lib/site";
+import { SITE_URL, DEFAULT_OG_IMAGE } from "@/lib/site";
 import ProductCard, { PRICE_POSITION_LABELS } from "@/components/products/ProductCard";
 import CompareToggle from "@/components/compare/CompareToggle";
 import CompatibilityModal from "@/components/compatibility/CompatibilityModal";
@@ -101,7 +101,9 @@ export async function generateMetadata({ params }) {
         description,
         url: `/products/${slug}`,
         type: "website",
-        ...(imageUrl ? { images: [{ url: imageUrl }] } : {}),
+        ...(imageUrl
+          ? { images: [{ url: imageUrl }] }
+          : { images: [DEFAULT_OG_IMAGE] }),
       },
     };
   } catch {

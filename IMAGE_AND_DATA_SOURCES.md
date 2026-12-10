@@ -233,3 +233,44 @@ documents) carries a decorative image — readability first.
 
 Alt text: as written in the page markup — each describes the
 illustration. All three are served locally; nothing is hotlinked.
+
+## 13. TechBoto logo and favicon set (added 2026-12-11)
+
+One consistent mark everywhere, chosen by the owner: a bold white
+"T" on a navy tile, whose crossbar sweeps down at the right end
+into a green check tick (the Compatible status colour). The mark
+is **hand-drawn SVG paths** — no text elements, no AI-generated
+raster image, no external asset. Colours only: navy `#0F2D5C`,
+white `#FFFFFF`, Compatible green `#15803D` (from
+`tailwind.config.mjs`). The single source is
+`src/app/icon.svg` (64×64 viewBox, navy rounded square rx=12);
+the reusable React component is `src/components/LogoMark.js`.
+
+- Header (`src/components/layout/Header.js`): mark + "TechBoto"
+  wordmark. Footer brand block: same. Admin header
+  (`src/app/admin/layout.js`): mark + "TechBoto Admin". Auth
+  pages (`/auth/login`, `/auth/forgot-password`,
+  `/auth/reset-password`): mark beside the heading. The old
+  white "TB" badge and the plain-T favicon are gone — no
+  "TB" badge remains anywhere in the UI.
+- Favicon: `src/app/favicon.ico`, multi-size (16/32/48),
+  regenerated from the new SVG. `src/app/icon.svg` is the
+  favicon source (served at `/icon.svg`).
+- Apple touch icon: `src/app/apple-icon.png`, 180×180, solid
+  navy background (no transparency).
+- Manifest: `src/app/manifest.js` (first manifest — none existed
+  before), icons `public/icons/icon-192.png` and
+  `public/icons/icon-512.png`.
+- OG link-preview image: `public/images/og-default.png`
+  (1200×630), mark + "TechBoto" wordmark + tagline "Discover.
+  Compare. Check Compatibility." on navy. Wired as the default
+  `openGraph.images` in `src/app/layout.js`; pages with their own
+  OG image (homepage hero banner, article/product images) keep
+  theirs — the default is inherited only where a page sets no
+  image.
+- Raster assets are rendered from the SVG by
+  `scripts/render-logo-assets.mjs` (Playwright/Chromium); the
+  favicon ICO is built from the 16/32/48 PNGs. Re-run the script
+  after any change to `icon.svg`.
+- The check tick was verified legible at 16 px (zoomed screenshot
+  in `~/workspace/techboto/design-check/logo-favicon-2026-12-11/`).

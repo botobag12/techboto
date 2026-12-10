@@ -1,5 +1,6 @@
 import { requestPasswordResetAction } from "./actions";
 import ForgotPasswordForm from "@/components/auth/ForgotPasswordForm";
+import LogoMark from "@/components/LogoMark";
 
 /**
  * Forgot-password page.
@@ -21,7 +22,10 @@ export const metadata = {
 export default function ForgotPasswordPage() {
   return (
     <div className="mx-auto max-w-6xl px-4 py-12">
-      <h1 className="text-2xl font-bold text-ink">Forgot your password?</h1>
+      <h1 className="flex items-center gap-2.5 text-2xl font-bold text-ink">
+        <LogoMark className="h-8 w-8" />
+        Forgot your password?
+      </h1>
       <p className="mt-2 max-w-2xl text-sm text-muted">
         Enter the email address of your admin account and we will send
         you a link to set a new password. The link works once and
