@@ -3,6 +3,7 @@
 import Link from "next/link";
 import Button from "@/components/ui/Button";
 import EmptyState from "@/components/ui/EmptyState";
+import ProductThumb from "@/components/products/ProductThumb";
 import { useCompare } from "./CompareContext";
 
 /**
@@ -40,18 +41,15 @@ export default function CompareIndex() {
             key={item.slug}
             className="flex items-center gap-3 rounded-lg border border-line bg-white px-4 py-3"
           >
-            {item.imageSrc ? (
-              // eslint-disable-next-line @next/next/no-img-element
-              <img
-                src={item.imageSrc}
-                alt=""
-                className="h-12 w-12 shrink-0 rounded-md border border-line object-contain"
-              />
-            ) : (
-              <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-md border border-dashed border-line bg-surface text-xs text-muted">
-                No image
-              </span>
-            )}
+            <ProductThumb
+              image={
+                item.imageSrc
+                  ? { src: item.imageSrc, alt: item.imageAlt ?? "" }
+                  : null
+              }
+              name={item.name}
+              size="lg"
+            />
             <div className="min-w-0 flex-1">
               <p className="truncate font-medium text-ink">
                 {item.brandName ? `${item.brandName} ` : ""}

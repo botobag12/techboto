@@ -233,7 +233,7 @@ export default async function ProductPage({ params }) {
                 <img
                   src={imageSrc}
                   alt={imageAlt}
-                  className="aspect-[4/3] w-full object-contain"
+                  className="aspect-[4/3] w-full object-cover"
                 />
               </div>
               {primaryMedia.attribution_required && primaryMedia.attribution_text ? (

@@ -1,4 +1,6 @@
 import Badge from "@/components/ui/Badge";
+import ProductThumb from "@/components/products/ProductThumb";
+import { productCardImage } from "@/lib/products/media";
 
 /**
  * AreaSection — one area of the full comparison table (e.g. Imaging,
@@ -84,15 +86,25 @@ export default function AreaSection({ areaComparison, products, open, onToggle }
                   >
                     Specification
                   </th>
-                  {products.map((product) => (
-                    <th
-                      key={product.id}
-                      scope="col"
-                      className="px-4 py-3 font-semibold text-ink"
-                    >
-                      {product.name}
-                    </th>
-                  ))}
+                  {products.map((product) => {
+                    const image = productCardImage(product);
+                    return (
+                      <th
+                        key={product.id}
+                        scope="col"
+                        className="px-4 py-3 font-semibold text-ink"
+                      >
+                        <span className="flex flex-col items-start gap-2">
+                          <ProductThumb
+                            image={image ? { src: image.src, alt: "" } : null}
+                            name={product.name}
+                            size="sm"
+                          />
+                          {product.name}
+                        </span>
+                      </th>
+                    );
+                  })}
                 </tr>
               </thead>
               <tbody>

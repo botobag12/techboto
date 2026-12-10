@@ -44,7 +44,7 @@ export default function ProductCard({ product }) {
           <img
             src={image.src}
             alt={image.alt}
-            className="aspect-[4/3] w-full object-contain transition-transform duration-300 group-hover:scale-[1.02]"
+            className="aspect-[4/3] w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
             loading="lazy"
           />
         </div>
