@@ -4,6 +4,7 @@ import Breadcrumbs from "@/components/layout/Breadcrumbs";
 import EmptyState from "@/components/ui/EmptyState";
 import Pagination from "@/components/ui/Pagination";
 import EditorialCard from "@/components/sanity/EditorialCard";
+import PageBanner from "@/components/PageBanner";
 import {
   POST_CATEGORIES,
   blogCategoryUrl,
@@ -165,29 +166,29 @@ async function BlogList({ searchParams }) {
  */
 export default async function BlogPage({ searchParams }) {
   return (
-    <div className="mx-auto max-w-6xl px-4 py-12 md:py-16">
-      <Breadcrumbs
-        items={[{ label: "Home", href: "/" }, { label: "Blog" }]}
+    <div>
+      <PageBanner
+        title="Blog"
+        subtitle="Buying guides, explainers and compatibility notes — independent technology writing, traced to official sources."
+        image="/images/banners/blog.webp"
+        imageWidth={2352}
+        imageHeight={1008}
       />
+      <div className="mx-auto max-w-6xl px-4 py-12 md:py-16">
+        <Breadcrumbs
+          items={[{ label: "Home", href: "/" }, { label: "Blog" }]}
+        />
 
-      <div className="mt-6">
-        <p className="eyebrow">TechBoto blog</p>
-        <h1 className="mt-2 text-3xl font-bold md:text-4xl">Blog</h1>
-        <p className="mt-3 max-w-2xl leading-relaxed text-muted">
-          Buying guides, explainers and compatibility notes — independent
-          technology writing, traced to official sources.
-        </p>
+        <Suspense
+          fallback={
+            <div className="mt-8 rounded-xl border border-dashed border-line bg-surface px-6 py-10 text-center">
+              <p className="text-sm text-muted">Loading articles…</p>
+            </div>
+          }
+        >
+          <BlogList searchParams={searchParams} />
+        </Suspense>
       </div>
-
-      <Suspense
-        fallback={
-          <div className="mt-8 rounded-xl border border-dashed border-line bg-surface px-6 py-10 text-center">
-            <p className="text-sm text-muted">Loading articles…</p>
-          </div>
-        }
-      >
-        <BlogList searchParams={searchParams} />
-      </Suspense>
     </div>
   );
 }

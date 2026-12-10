@@ -136,3 +136,33 @@ Open Graph image.
   missing product photos (§2.3) is unchanged.
 - Alt text: "Camera, laptop, headphones, smart speaker and storage
   device on a bright desk".
+
+## 10. Slim page banners (added 2026-12-10)
+
+One photographic-style banner per landing page, in the same style
+as the homepage hero (§9) but much shorter: a slim full-width
+band (224px on mobile, 256px on desktop) with the page heading and
+intro overlaid, dimmed by the same white gradient wash so the dark
+text stays readable. Each image reflects what its page does, so a
+visitor understands the page at a glance. All five are rendered by
+the shared `src/components/PageBanner.js` component.
+
+- Files (all 2352×1008 WebP in `public/images/banners/`,
+  served locally; nothing is hotlinked):
+  categories (flat lay of many different tech products together —
+  camera, headphones, NAS box, smart speaker — on a bright desk);
+  compare (two cameras side by side); compatibility (a laptop
+  cabled to a USB-C dock, with camera, smart speaker and
+  headphones nearby); guides (open notebook with sketches, camera
+  and laptop — a learning feel); blog (laptop, notebook, coffee
+  and glasses — a reading feel).
+- Source: **AI-generated** (Muse image generation, 2026-12-10),
+  from the owner's brief: one banner per page, each reflecting
+  the page's purpose, full width but much shorter than the
+  homepage hero. Same status as §9, recorded here per §2.3: they
+  are decorative header images only — they are **not** product
+  photographs, they do not depict any real product, and they are
+  never presented as such. They carry an empty alt and are hidden
+  from assistive technology. No product page uses AI imagery.
+- Pages: `/categories`, `/compare` (index only), `/compatibility`,
+  `/guides`, `/blog` (listing only).

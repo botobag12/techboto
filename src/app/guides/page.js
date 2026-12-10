@@ -2,6 +2,7 @@ import Link from "next/link";
 import Breadcrumbs from "@/components/layout/Breadcrumbs";
 import EmptyState from "@/components/ui/EmptyState";
 import EditorialCard from "@/components/sanity/EditorialCard";
+import PageBanner from "@/components/PageBanner";
 import { guideUrl } from "@/lib/sanity/urls";
 import { getGuides } from "@/lib/sanity/queries";
 import { getCategories } from "@/lib/products/queries";
@@ -71,22 +72,20 @@ export default async function GuidesPage() {
   }
 
   return (
-    <div className="mx-auto max-w-6xl px-4 py-12 md:py-16">
-      <Breadcrumbs
-        items={[{ label: "Home", href: "/" }, { label: "Guides" }]}
+    <div>
+      <PageBanner
+        title="Guides"
+        subtitle="Buying guides that explain how to choose and how to check compatibility — written from official sources, grouped by category."
+        image="/images/banners/guides.webp"
+        imageWidth={2352}
+        imageHeight={1008}
       />
+      <div className="mx-auto max-w-6xl px-4 py-12 md:py-16">
+        <Breadcrumbs
+          items={[{ label: "Home", href: "/" }, { label: "Guides" }]}
+        />
 
-      <div className="mt-6">
-        <p className="eyebrow">Learn before you buy</p>
-        <h1 className="mt-2 text-3xl font-bold md:text-4xl">Guides</h1>
-        <p className="mt-3 max-w-2xl leading-relaxed text-muted">
-          Buying guides that explain how to choose and how to check
-          compatibility — written from official sources, grouped by
-          category.
-        </p>
-      </div>
-
-      {guidesError ? (
+        {guidesError ? (
         <div className="mt-8">
           <EmptyState
             title="Guides are unavailable right now"
@@ -152,6 +151,7 @@ export default async function GuidesPage() {
           ))}
         </>
       )}
+      </div>
     </div>
   );
 }

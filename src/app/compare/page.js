@@ -1,5 +1,6 @@
 import Breadcrumbs from "@/components/layout/Breadcrumbs";
 import CompareIndex from "@/components/compare/CompareIndex";
+import PageBanner from "@/components/PageBanner";
 
 // The compare landing page is user state, not content: it shows
 // whatever is in the visitor's tray. Like /search, it is noindex
@@ -22,17 +23,19 @@ export const metadata = {
  */
 export default function ComparePage() {
   return (
-    <div className="mx-auto max-w-6xl px-4 py-10">
-      <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "Compare" }]} />
-      <p className="eyebrow mt-6">Side by side</p>
-      <h1 className="mt-2 text-3xl font-bold">Compare products</h1>
-      <p className="mt-2 max-w-2xl text-muted">
-        Add up to four products of the same type to the tray, then
-        compare them side by side. The comparison link is shareable —
-        anyone opening it sees the same comparison.
-      </p>
-      <div className="mt-8">
-        <CompareIndex />
+    <div>
+      <PageBanner
+        title="Compare products"
+        subtitle="Add up to four products of the same type to the tray, then compare them side by side. The comparison link is shareable — anyone opening it sees the same comparison."
+        image="/images/banners/compare.webp"
+        imageWidth={2352}
+        imageHeight={1008}
+      />
+      <div className="mx-auto max-w-6xl px-4 py-10">
+        <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "Compare" }]} />
+        <div className="mt-8">
+          <CompareIndex />
+        </div>
       </div>
     </div>
   );

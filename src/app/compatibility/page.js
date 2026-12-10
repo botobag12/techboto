@@ -1,6 +1,7 @@
 import Breadcrumbs from "@/components/layout/Breadcrumbs";
 import CompatibilityChecker from "@/components/compatibility/CompatibilityChecker";
 import EmptyState from "@/components/ui/EmptyState";
+import PageBanner from "@/components/PageBanner";
 import {
   getActiveCompatibilityRules,
   getCompatibilityProducts,
@@ -82,17 +83,24 @@ export default async function CompatibilityPage({ searchParams }) {
 
   if (unavailable) {
     return (
-      <div className="mx-auto max-w-6xl px-4 py-10">
-        <Breadcrumbs
-          items={[{ label: "Home", href: "/" }, { label: "Compatibility" }]}
+      <div>
+        <PageBanner
+          title="Check compatibility"
+          subtitle="Will this product work with your laptop or machine? Pick a product, answer a few questions about your setup, and we check it against verified specifications and published rules — feature by feature. No AI decides the result, and anything we cannot verify is shown as Unknown, never as compatible."
+          image="/images/banners/compatibility.webp"
+          imageWidth={2352}
+          imageHeight={1008}
         />
-        <p className="eyebrow mt-6">Compatibility</p>
-        <h1 className="mt-2 text-3xl font-bold">Check compatibility</h1>
-        <div className="mt-8">
-          <EmptyState
-            title="Compatibility checking is unavailable right now"
-            description="We could not load the product catalogue. Please try again later."
+        <div className="mx-auto max-w-6xl px-4 py-10">
+          <Breadcrumbs
+            items={[{ label: "Home", href: "/" }, { label: "Compatibility" }]}
           />
+          <div className="mt-8">
+            <EmptyState
+              title="Compatibility checking is unavailable right now"
+              description="We could not load the product catalogue. Please try again later."
+            />
+          </div>
         </div>
       </div>
     );
@@ -118,21 +126,19 @@ export default async function CompatibilityPage({ searchParams }) {
     parseCompatibilitySearchParams(params, initialWorkflow);
 
   return (
-    <div className="mx-auto max-w-6xl px-4 py-10">
-      <Breadcrumbs
-        items={[{ label: "Home", href: "/" }, { label: "Compatibility" }]}
+    <div>
+      <PageBanner
+        title="Check compatibility"
+        subtitle="Will this product work with your laptop or machine? Pick a product, answer a few questions about your setup, and we check it against verified specifications and published rules — feature by feature. No AI decides the result, and anything we cannot verify is shown as Unknown, never as compatible."
+        image="/images/banners/compatibility.webp"
+        imageWidth={2352}
+        imageHeight={1008}
       />
-      <p className="eyebrow mt-6">Compatibility</p>
-      <h1 className="mt-2 text-3xl font-bold">Check compatibility</h1>
-      <p className="mt-2 max-w-2xl text-muted">
-        Will this product work with your laptop or machine? Pick a
-        product, answer a few questions about your setup, and we
-        check it against verified specifications and published
-        rules — feature by feature. No AI decides the result, and
-        anything we cannot verify is shown as Unknown, never as
-        compatible.
-      </p>
-      <div className="mt-8">
+      <div className="mx-auto max-w-6xl px-4 py-10">
+        <Breadcrumbs
+          items={[{ label: "Home", href: "/" }, { label: "Compatibility" }]}
+        />
+        <div className="mt-8">
         <CompatibilityChecker
           products={products.map((product) =>
             compatibilityProductView(product),
@@ -148,6 +154,7 @@ export default async function CompatibilityPage({ searchParams }) {
           initialDeviceSpecs={initialDeviceSpecs}
           deviceProfiles={deviceProfiles}
         />
+        </div>
       </div>
     </div>
   );
