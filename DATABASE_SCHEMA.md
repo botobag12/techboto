@@ -94,7 +94,7 @@ Product types within a category (e.g. "Mirrorless camera" under Photography). Th
 | `name` | text | NOT NULL. e.g. "Mirrorless camera" |
 | `slug` | text | NOT NULL, unique within category (`UNIQUE(category_id, slug)`) |
 | `description` | text | |
-| `segment` | text | Optional segment label, e.g. "Entry-level", "Professional" (informational; it no longer gates comparisons since the 2026-12-10 category-level rule) |
+| `segment` | text | Optional segment label used by the comparison same-class rule, e.g. "Entry-level", "Professional" |
 | `sort_order` | int | NOT NULL, default 0 |
 | `is_active` | boolean | NOT NULL, default true |
 | `created_at` / `updated_at` | timestamptz | |

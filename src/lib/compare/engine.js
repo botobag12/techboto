@@ -4,21 +4,19 @@ import { formatSpecValue } from "../products/spec-values.js";
  * Comparison engine (Phase 5) — deterministic, transparent, pure.
  *
  * The engine takes published products, their product types, the
- * specification definitions across the compared products' types
- * and the stored specification rows, and returns the side-by-side
- * comparison: a per-spec difference classification with margins
- * and leaders, the biggest differences, and per-area leaders. It
- * never touches the database and never invents a value: a missing
- * specification is "No data" and counts for nobody. Weighted
- * scoring lives in ./scoring.js; this file only classifies.
+ * shared product type's specification definitions and the stored
+ * specification rows, and returns the side-by-side comparison: a
+ * per-spec difference classification with margins and leaders, the
+ * biggest differences, and per-area leaders. It never touches the
+ * database and never invents a value: a missing specification is
+ * "Not specified" and counts for nobody. Weighted scoring lives in
+ * ./scoring.js; this file only classifies.
  *
- * Same-category rule (owner decision 2026-12-10): products must
- * share a category. Products of different types in that category
- * can be compared — shared specifications compare directly, and a
- * specification belonging to only one type shows as "No data" for
- * products that do not have it. Products from different categories
- * are refused with a plain-language reason — the page shows the
- * explanation, never a meaningless table.
+ * Same-class rule (ARCHITECTURE.md §6, DATABASE_SCHEMA.md §2.2):
+ * products must share a category and a product type. Where both
+ * products' types carry a segment label, the segments must match
+ * too. Anything else is refused with a plain-language reason — the
+ * page shows the explanation, never a meaningless table.
  */
 
 /**
@@ -33,7 +31,7 @@ export const DEFAULT_DIFFERENCE_THRESHOLD_PCT = 5;
  * @property {string} productId
  * @property {string|null} display Formatted value, or null when missing.
  * @property {boolean} present False when the product has no value
- *   for this spec — rendered as "No data", never guessed.
+ *   for this spec — rendered as "Not specified", never guessed.
  */
 
 /**
@@ -254,7 +252,7 @@ export function classifySpecDifference(definition, entries) {
 }
 
 /**
- * The same-category rule: can these products be compared at all?
+ * The same-class rule: can these products be compared at all?
  * Exported for unit tests and for the compare page, which checks
  * this before loading definitions and specification rows.
  * @param {Array<import("../products/queries").Product>} products
@@ -267,10 +265,11 @@ export function checkComparable(products, productTypes, categories) {
     return {
       comparable: false,
       reason:
-        "A comparison needs at least two products. Add another product from the same category to compare.",
+        "A comparison needs at least two products. Add another product of the same type to compare.",
     };
   }
   const first = products[0];
+  const firstType = productTypes.get(first.product_type_id);
   const firstCategory = categories.get(first.category_id);
 
   const otherCategory = products.find(
@@ -289,18 +288,38 @@ export function checkComparable(products, productTypes, categories) {
     };
   }
 
+  const otherType = products.find(
+    (product) => product.product_type_id !== first.product_type_id,
+  );
+  if (otherType) {
+    const otherTypeName =
+      productTypes.get(otherType.product_type_id)?.name || "a different type";
+    return {
+      comparable: false,
+      reason:
+        `${first.name} is a ${firstType?.name || "one type"} and ` +
+        `${otherType.name} is a ${otherTypeName}. They measure different ` +
+        `things, so a side-by-side comparison would not be meaningful. ` +
+        `Compare products of the same type instead.`,
+    };
+  }
+
+  // The segment lock follows from the product type: every product
+  // of one type shares that type's segment, so the type check above
+  // already enforces it (DATABASE_SCHEMA.md §2.2). If segments ever
+  // become per-product, a cross-segment refusal belongs here.
+
   return { comparable: true, reason: null };
 }
 
 /**
- * Compare a set of products of the same category.
+ * Compare a set of products of the same class.
  * @param {object} input
  * @param {Array<import("../products/queries").Product>} input.products
  * @param {Map<string, import("../products/queries").ProductType>} input.productTypes
  * @param {Map<string, import("../products/queries").Category>} input.categories
  * @param {Array<import("../products/queries").SpecificationDefinition>} input.definitions
- *   Definitions across the compared products' types (the union),
- *   in display order.
+ *   Definitions for the shared product type, in display order.
  * @param {Map<string, Array<import("../products/queries").ProductSpecification>>} input.specsByProduct
  *   Stored specification rows per product id.
  * @returns {ComparisonResult}

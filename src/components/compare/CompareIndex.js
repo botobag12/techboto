@@ -19,7 +19,7 @@ export default function CompareIndex() {
     return (
       <EmptyState
         title="Nothing to compare yet"
-        description="Add products to the comparison tray from any product card or product page — up to four products from the same category — then come back here. The comparison link is shareable, so anyone opening it sees the same comparison."
+        description="Add products to the comparison tray from any product card or product page — up to four products of the same type — then come back here. The comparison link is shareable, so anyone opening it sees the same comparison."
         action={
           <Link
             href="/categories"
@@ -84,7 +84,7 @@ export default function CompareIndex() {
           <Button href={compareHref}>Compare now</Button>
         ) : (
           <p className="text-sm text-muted">
-            Add one more product from the same category to compare.
+            Add one more product of the same type to compare.
           </p>
         )}
         <Button variant="ghost" onClick={clear}>
@@ -92,10 +92,10 @@ export default function CompareIndex() {
         </Button>
       </div>
       <p className="mt-4 text-sm text-muted">
-        Products are compared within one category — a camera against
-        a lens, a dock against a hub. If the products are from
-        different categories, the comparison page will explain why
-        instead of showing a meaningless table.
+        Only products of the same type can be compared — a camera
+        against a camera, a dock against a dock. If the products do
+        not match, the comparison page will explain why instead of
+        showing a meaningless table.
       </p>
     </div>
   );

@@ -164,9 +164,9 @@ test("comparePageHref builds the compare URL or null", () => {
   assert.equal(comparePageHref(["camera-a"]), null);
 });
 
-// --- Same-category rule --------------------------------------------------------
+// --- Same-class rule --------------------------------------------------------
 
-test("checkComparable passes for two products of the same category", () => {
+test("checkComparable passes for two products of the same type", () => {
   assert.deepEqual(checkComparable([camA, camB], typesMap, categoriesMap), {
     comparable: true,
     reason: null,
@@ -181,7 +181,7 @@ test("checkComparable refuses different categories with an explanation", () => {
   assert.match(result.reason, /same category/);
 });
 
-test("checkComparable passes for different product types in the same category", () => {
+test("checkComparable refuses different product types with an explanation", () => {
   const otherCam = product({
     id: "p-c",
     product_type_id: "type-dock",
@@ -189,13 +189,13 @@ test("checkComparable passes for different product types in the same category", 
     name: "Camera C",
     slug: "camera-c",
   });
-  assert.deepEqual(checkComparable([camA, otherCam], typesMap, categoriesMap), {
-    comparable: true,
-    reason: null,
-  });
+  const result = checkComparable([camA, otherCam], typesMap, categoriesMap);
+  assert.equal(result.comparable, false);
+  assert.match(result.reason, /Mirrorless camera/);
+  assert.match(result.reason, /USB-C dock/);
 });
 
-test("two products of the same category are comparable even when the type has a segment", () => {
+test("two products of the same type are comparable even when the type has a segment", () => {
   const entry = product({ id: "p-e", product_type_id: "type-cam-entry", name: "Camera E", slug: "camera-e" });
   const entryTwo = product({ id: "p-f", product_type_id: "type-cam-entry", name: "Camera F", slug: "camera-f" });
   assert.deepEqual(checkComparable([entry, entryTwo], typesMap, categoriesMap), {
@@ -456,7 +456,7 @@ test("compareProducts classifies every spec and picks the biggest differences", 
   assert.deepEqual(design.leaderProductIds, ["p-b"]);
 });
 
-test("compareProducts refuses a cross-category comparison with a reason", () => {
+test("compareProducts refuses a cross-type comparison with a reason", () => {
   const result = compareProducts({
     products: [camA, dock],
     productTypes: typesMap,
@@ -467,45 +467,6 @@ test("compareProducts refuses a cross-category comparison with a reason", () => 
   assert.equal(result.comparable, false);
   assert.match(result.reason, /same category/);
   assert.deepEqual(result.rows, []);
-});
-
-test("compareProducts compares different types in the same category, with type-only specs as No data", () => {
-  const otherCam = product({
-    id: "p-c",
-    product_type_id: "type-dock",
-    category_id: "cat-photo",
-    name: "Camera C",
-    slug: "camera-c",
-  });
-  const dockOnlyDef = def({
-    id: "d-ports",
-    product_type_id: "type-dock",
-    key: "port_count",
-    label: "Port count",
-    area: "Connectivity",
-    data_type: "number",
-    higher_is_better: true,
-  });
-  const specs = new Map([
-    ["p-a", [row("d-res", { value_number: 24.2 })]],
-    ["p-c", [row("d-ports", { value_number: 8 })]],
-  ]);
-  const result = compareProducts({
-    products: [camA, otherCam],
-    productTypes: typesMap,
-    categories: categoriesMap,
-    definitions: [...cameraDefs, dockOnlyDef],
-    specsByProduct: specs,
-  });
-  assert.equal(result.comparable, true);
-  // Each product lacks the other's type-only specification, so both
-  // rows are missing — shown as "No data", never guessed.
-  const ports = result.rows.find((item) => item.definition.id === "d-ports");
-  assert.equal(ports.status, "missing");
-  const resolution = result.rows.find(
-    (item) => item.definition.id === "d-res",
-  );
-  assert.equal(resolution.status, "missing");
 });
 
 test("an area with tied wins has no single leader", () => {
