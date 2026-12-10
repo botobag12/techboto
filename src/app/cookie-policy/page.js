@@ -18,20 +18,21 @@ export const metadata = {
  */
 export default function CookiePolicyPage() {
   return (
-    <div className="mx-auto max-w-3xl px-4 py-10">
+    <div className="mx-auto max-w-3xl px-4 py-12 md:py-16">
       <Breadcrumbs
         items={[{ label: "Home", href: "/" }, { label: "Cookie policy" }]}
       />
-      <h1 className="mt-4 text-3xl font-bold">Cookie policy</h1>
+      <p className="eyebrow mt-6">Legal</p>
+      <h1 className="mt-2 text-3xl font-bold md:text-4xl">Cookie policy</h1>
       <p className="mt-2 text-sm text-muted">Last updated: December 2026.</p>
 
-      <p className="mt-4 text-muted">
+      <p className="mt-4 leading-relaxed text-muted">
         TechBoto uses as few cookies as possible. This policy lists
         them all.
       </p>
 
-      <h2 className="mt-8 text-2xl font-bold">Session cookies</h2>
-      <p className="mt-4 text-muted">
+      <h2 className="mt-10 border-t border-line pt-8 text-2xl font-bold">Session cookies</h2>
+      <p className="mt-4 leading-relaxed text-muted">
         When user accounts launch, sign-in sessions will be kept in
         cookies so the site can remember that you are signed in while
         you browse. These cookies are strictly necessary for the site to
@@ -40,15 +41,15 @@ export default function CookiePolicyPage() {
         cookie is set today.
       </p>
 
-      <h2 className="mt-8 text-2xl font-bold">What we do not use</h2>
-      <p className="mt-4 text-muted">
+      <h2 className="mt-10 border-t border-line pt-8 text-2xl font-bold">What we do not use</h2>
+      <p className="mt-4 leading-relaxed text-muted">
         There are no advertising cookies and no third-party tracking
         cookies on the site. Rate limiting does not use cookies: it
         stores only a hashed identifier, never a raw IP address.
       </p>
 
-      <h2 className="mt-8 text-2xl font-bold">If analytics are added</h2>
-      <p className="mt-4 text-muted">
+      <h2 className="mt-10 border-t border-line pt-8 text-2xl font-bold">If analytics are added</h2>
+      <p className="mt-4 leading-relaxed text-muted">
         If anonymous, aggregated analytics are ever added, they will
         require a privacy review first, and this policy — and the{" "}
         <a href="/privacy-policy" className="text-brand hover:underline">

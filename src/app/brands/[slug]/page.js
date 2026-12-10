@@ -125,7 +125,7 @@ async function BrandProducts({ brand, searchParams }) {
   return (
     <>
       {itemListJsonLd ? <JsonLd data={itemListJsonLd} /> : null}
-      <p className="mt-6 text-sm text-muted" aria-live="polite">
+      <p className="mt-8 border-t border-line pt-5 text-sm text-muted" aria-live="polite">
         {total === 0
           ? `No products from ${brand.name} listed yet.`
           : `${total} product${total === 1 ? "" : "s"} from ${brand.name}.`}
@@ -133,7 +133,7 @@ async function BrandProducts({ brand, searchParams }) {
 
       <div className="mt-4">
         {products.length > 0 ? (
-          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {products.map((product) => (
               <ProductCard key={product.id} product={product} />
             ))}
@@ -201,7 +201,7 @@ export default async function BrandPage({ params, searchParams }) {
   };
 
   return (
-    <div className="mx-auto max-w-6xl px-4 py-10">
+    <div className="mx-auto max-w-6xl px-4 py-12 md:py-16">
       <JsonLd data={breadcrumbJsonLd} />
       <Breadcrumbs
         items={[
@@ -210,26 +210,38 @@ export default async function BrandPage({ params, searchParams }) {
         ]}
       />
 
-      <h1 className="mt-4 text-3xl font-bold">{brand.name}</h1>
-      {brand.description ? (
-        <p className="mt-2 max-w-2xl text-muted">{brand.description}</p>
-      ) : null}
-      <p className="mt-2 text-sm text-muted">
-        {brand.country_of_origin ? `Country of origin: ${brand.country_of_origin}. ` : ""}
-        {brand.website_url ? (
-          <>
-            Official website:{" "}
-            <a
-              href={brand.website_url}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-brand hover:underline"
-            >
-              {brand.website_url}
-            </a>
-          </>
-        ) : null}
-      </p>
+      <div className="mt-6 flex items-start gap-5">
+        <span
+          aria-hidden="true"
+          className="flex h-16 w-16 shrink-0 items-center justify-center rounded-xl bg-brand-soft text-2xl font-bold text-brand shadow-sm"
+        >
+          {brand.name.charAt(0).toUpperCase()}
+        </span>
+        <div>
+          <p className="eyebrow">Brand</p>
+          <h1 className="mt-2 text-3xl font-bold md:text-4xl">{brand.name}</h1>
+          {brand.description ? (
+            <p className="mt-3 max-w-2xl leading-relaxed text-muted">{brand.description}</p>
+          ) : null}
+          <div className="mt-4 flex flex-wrap items-center gap-3 text-sm">
+            {brand.country_of_origin ? (
+              <span className="inline-flex items-center rounded-full border border-line bg-surface px-2.5 py-0.5 text-xs font-medium text-ink">
+                {brand.country_of_origin}
+              </span>
+            ) : null}
+            {brand.website_url ? (
+              <a
+                href={brand.website_url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-secondary"
+              >
+                Official website ↗
+              </a>
+            ) : null}
+          </div>
+        </div>
+      </div>
 
       <Suspense
         fallback={

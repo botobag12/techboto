@@ -1,6 +1,6 @@
 const TONES = {
-  neutral: "bg-surface text-ink",
-  navy: "bg-brand-soft text-brand",
+  neutral: "border border-line bg-surface text-ink",
+  navy: "border border-brand/20 bg-brand-soft text-brand",
   green: "bg-status-compatibleSoft text-status-compatible",
   red: "bg-status-incompatibleSoft text-status-incompatible",
   amber: "bg-status-conditionalSoft text-status-conditional",

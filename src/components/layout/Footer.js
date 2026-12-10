@@ -6,9 +6,19 @@ const COLUMNS = [
     links: [
       { label: "All categories", href: "/categories" },
       { label: "Compare products", href: "/compare" },
-      { label: "Check compatibility", href: "/compatibility/check" },
+      { label: "Check compatibility", href: "/compatibility" },
       { label: "Guides", href: "/guides" },
       { label: "Search", href: "/search" },
+    ],
+  },
+  {
+    title: "Categories",
+    links: [
+      { label: "Photography", href: "/categories/photography" },
+      { label: "Computer accessories", href: "/categories/computer-accessories" },
+      { label: "NAS & storage", href: "/categories/nas-storage" },
+      { label: "Assistive technology", href: "/categories/assistive-technology" },
+      { label: "Smart home", href: "/categories/smart-home" },
     ],
   },
   {
@@ -35,12 +45,17 @@ const COLUMNS = [
  */
 export default function Footer() {
   return (
-    <footer className="bg-brand-dark text-white">
-      <div className="mx-auto max-w-6xl px-4 py-10">
-        <div className="grid gap-8 md:grid-cols-4">
+    <footer className="border-t-4 border-brand bg-brand-dark text-white">
+      <div className="mx-auto max-w-6xl px-4 py-12">
+        <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-5">
           <div>
-            <p className="text-lg font-bold">TechBoto</p>
-            <p className="mt-2 text-sm text-white/70">
+            <p className="flex items-center gap-2.5 text-lg font-bold">
+              <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-white text-sm font-bold text-brand">
+                TB
+              </span>
+              TechBoto
+            </p>
+            <p className="mt-3 text-sm leading-relaxed text-white/70">
               Independent technology product discovery, comparison and
               compatibility. Not a store.
             </p>
@@ -53,7 +68,7 @@ export default function Footer() {
               <ul className="mt-3 space-y-2">
                 {column.links.map((link) => (
                   <li key={link.href}>
-                    <Link href={link.href} className="text-sm hover:underline">
+                    <Link href={link.href} className="text-sm text-white/85 transition-colors hover:text-white hover:underline">
                       {link.label}
                     </Link>
                   </li>
@@ -62,11 +77,19 @@ export default function Footer() {
             </nav>
           ))}
         </div>
-        <p className="mt-10 border-t border-white/20 pt-4 text-xs text-white/60">
-          TechBoto is an independent product intelligence platform. Product
-          data is verified against manufacturer specifications; compatibility
-          results are computed from explicit rules, never guessed.
-        </p>
+        <div className="mt-10 flex flex-col gap-2 border-t border-white/20 pt-5 text-xs text-white/60 md:flex-row md:items-center md:justify-between">
+          <p>
+            TechBoto is an independent product intelligence platform. Product
+            data is verified against manufacturer specifications; compatibility
+            results are computed from explicit rules, never guessed.
+          </p>
+          <p className="shrink-0">
+            © 2026 TechBoto ·{" "}
+            <Link href="/admin" className="hover:text-white/70 hover:underline">
+              Admin
+            </Link>
+          </p>
+        </div>
       </div>
     </footer>
   );

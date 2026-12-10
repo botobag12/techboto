@@ -1,0 +1,130 @@
+import { getSupabaseServerClient } from "@/lib/supabase/server";
+import {
+  getProductSpecs,
+  getPublishedProductBySlug,
+  getPublishedProducts,
+  getSpecDefinitions,
+} from "@/lib/products/queries";
+
+/**
+ * Server-side compatibility reads (Supabase).
+ *
+ * Rules are public data: RLS allows public SELECT where
+ * `status = 'active'`, so the anon key through the server client
+ * sees exactly the rules the engine may evaluate. Product specs
+ * come through the same product queries as the product pages, so
+ * the checker and the product page never disagree about a product.
+ */
+
+const RULE_COLUMNS =
+  "id, category_id, product_type_id, feature_key, feature_label, " +
+  "rule_type, expected_value, is_mandatory, weight, pass_text, " +
+  "fail_text, unknown_text, conditional_text, version, status";
+
+/**
+ * All active compatibility rules, in a stable order (category,
+ * then feature). Draft, superseded and retired versions are never
+ * returned — the engine only ever evaluates active versions.
+ * @returns {Promise<Array<import("./engine").CompatibilityRule>>}
+ */
+export async function getActiveCompatibilityRules() {
+  const supabase = await getSupabaseServerClient();
+  const { data, error } = await supabase
+    .from("compatibility_rules")
+    .select(RULE_COLUMNS)
+    .eq("status", "active")
+    .order("category_id", { ascending: true })
+    .order("feature_key", { ascending: true });
+  if (error) throw error;
+  return /** @type {Array<import("./engine").CompatibilityRule>} */ (
+    data ?? []
+  );
+}
+
+/**
+ * The typed raw value of one stored specification row, or null when
+ * the row carries no usable value for its data type. Mirrors the
+ * comparison engine's extraction so both engines read specs the
+ * same way; kept local because the compare engine lives in its own
+ * module.
+ * @param {import("../products/queries").SpecificationDefinition} definition
+ * @param {import("../products/queries").ProductSpecification} row
+ * @returns {number|boolean|string|string[]|number[]|null}
+ */
+function rawSpecValue(definition, row) {
+  switch (definition.data_type) {
+    case "number": {
+      const value = Number(row.value_number);
+      return Number.isFinite(value) ? value : null;
+    }
+    case "boolean":
+      return row.value_boolean ?? null;
+    case "text":
+    case "enum":
+    case "date":
+      return row.value_text ?? null;
+    case "list":
+      return Array.isArray(row.value_json) ? row.value_json : null;
+    default:
+      return null;
+  }
+}
+
+/**
+ * A product's specifications as the engine needs them: a Map from
+ * spec key to `{ value, is_verified }`. Unverified rows are kept
+ * in the map with `is_verified: false` — the engine treats them
+ * as missing, so an unverified claim is never presented as
+ * compatible. Specs with no stored value are absent from the map.
+ * @param {string} productId
+ * @param {string} productTypeId
+ * @returns {Promise<Map<string, { value: unknown, is_verified: boolean }>>}
+ */
+export async function getVerifiedProductSpecMap(productId, productTypeId) {
+  const [definitions, rows] = await Promise.all([
+    getSpecDefinitions(productTypeId),
+    getProductSpecs(productId),
+  ]);
+  const definitionsById = new Map(
+    definitions.map((definition) => [definition.id, definition]),
+  );
+  const specMap = new Map();
+  for (const row of rows) {
+    const definition = definitionsById.get(row.spec_definition_id);
+    if (!definition) continue;
+    const value = rawSpecValue(definition, row);
+    if (value === null) continue;
+    specMap.set(definition.key, {
+      value,
+      is_verified: row.is_verified === true,
+    });
+  }
+  return specMap;
+}
+
+/**
+ * Everything the compatibility page needs for one product: the
+ * product itself and its verified spec map. Returns null when the
+ * product does not exist or is not published.
+ * @param {string} slug
+ * @returns {Promise<{ product: import("../products/queries").Product, productSpecs: Map<string, { value: unknown, is_verified: boolean }> }|null>}
+ */
+export async function getCompatibilityProduct(slug) {
+  const product = await getPublishedProductBySlug(slug);
+  if (!product) return null;
+  const productSpecs = await getVerifiedProductSpecMap(
+    product.id,
+    product.product_type_id,
+  );
+  return { product, productSpecs };
+}
+
+/**
+ * Published products for the compatibility picker, in name order.
+ * Capped at 500 — the catalogue is curated manually and far below
+ * that; raise the cap if curation ever approaches it.
+ * @returns {Promise<Array<import("../products/queries").Product>>}
+ */
+export async function getCompatibilityProducts() {
+  return getPublishedProducts({ limit: 500, sort: "name-asc" });
+}

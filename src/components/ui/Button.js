@@ -2,12 +2,12 @@ import Link from "next/link";
 
 const VARIANTS = {
   primary:
-    "bg-brand text-white hover:bg-brand-dark focus-visible:outline-brand-dark",
+    "bg-brand text-white shadow-sm hover:bg-brand-dark focus-visible:outline-brand-dark",
   secondary:
-    "border border-line bg-white text-ink hover:border-brand hover:text-brand",
+    "border border-line bg-white text-ink shadow-sm hover:border-brand hover:text-brand",
   ghost: "text-brand hover:bg-brand-soft",
   danger:
-    "bg-status-incompatible text-white hover:opacity-90 focus-visible:outline-status-incompatible",
+    "bg-status-incompatible text-white shadow-sm hover:opacity-90 focus-visible:outline-status-incompatible",
 };
 
 const SIZES = {

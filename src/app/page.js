@@ -3,8 +3,13 @@ import Card from "@/components/ui/Card";
 import EmptyState from "@/components/ui/EmptyState";
 import SearchBar from "@/components/layout/SearchBar";
 import JsonLd from "@/components/seo/JsonLd";
+import CategoryCard from "@/components/products/CategoryCard";
 import { SITE_URL } from "@/lib/site";
-import { getCategories } from "@/lib/products/queries";
+import {
+  getBrands,
+  getCategories,
+  getPublishedProductCount,
+} from "@/lib/products/queries";
 import { getGuides } from "@/lib/sanity/queries";
 
 // Public pages are static with revalidation (ARCHITECTURE.md §4);
@@ -26,6 +31,27 @@ const websiteJsonLd = {
     "Independent technology product discovery, comparison and compatibility — not a store.",
 };
 
+const HOW_IT_WORKS = [
+  {
+    step: "01",
+    title: "Discover",
+    description:
+      "Search and browse verified products across five categories. Every specification is traced to its source.",
+  },
+  {
+    step: "02",
+    title: "Compare",
+    description:
+      "Compare products side by side in the same class. The biggest real differences come first; missing data is shown as no data, never guessed.",
+  },
+  {
+    step: "03",
+    title: "Check compatibility",
+    description:
+      "Test a product against the devices you already own. Explicit rules give a clear Compatible, Conditional, Incompatible or Unknown result — with the reason for each feature.",
+  },
+];
+
 /**
  * Homepage — the full version per PROJECT_REQUIREMENTS.md §6: hero,
  * the five categories (read live from Supabase), featured and popular
@@ -38,7 +64,8 @@ const websiteJsonLd = {
  * guides. The sections exist structurally and fill in as data does.
  *
  * If Supabase is not configured, the categories section renders an
- * honest empty state; the rest of the page still works.
+ * honest empty state; the rest of the page still works. The catalogue
+ * stats strip renders only when the live counts load.
  * @returns {Promise<import("react").ReactElement>}
  */
 export default async function Home() {
@@ -48,6 +75,23 @@ export default async function Home() {
     categories = await getCategories();
   } catch {
     categoriesError = true;
+  }
+
+  // Catalogue stats (live counts only — never hardcoded). Any failure
+  // hides the strip; the page still works.
+  let stats = null;
+  try {
+    const [productCount, brands] = await Promise.all([
+      getPublishedProductCount(),
+      getBrands(),
+    ]);
+    stats = {
+      products: productCount,
+      brands: brands.length,
+      categories: categories ? categories.length : 0,
+    };
+  } catch {
+    stats = null;
   }
 
   // Buying guides (Sanity, Phase 7 editorial). Unconfigured or no
@@ -65,11 +109,13 @@ export default async function Home() {
 
       {/* Hero */}
       <section className="border-b border-line bg-brand-soft">
-        <div className="mx-auto max-w-6xl px-4 py-16">
-          <h1 className="max-w-2xl text-4xl font-bold leading-tight text-ink md:text-5xl">
-            Find the right tech. Check it fits your kit.
+        <div className="mx-auto max-w-6xl px-4 py-16 md:py-20">
+          <p className="eyebrow">Independent tech intelligence — not a store</p>
+          <h1 className="mt-3 max-w-3xl text-4xl font-bold leading-tight text-ink md:text-6xl md:leading-[1.05]">
+            Find the right tech.{" "}
+            <span className="text-brand">Check it fits your kit.</span>
           </h1>
-          <p className="mt-4 max-w-2xl text-lg text-muted">
+          <p className="mt-5 max-w-2xl text-lg leading-relaxed text-muted">
             Independent product discovery, side-by-side comparisons and
             deterministic compatibility checks — across photography, computer
             accessories, NAS and storage, assistive technology and smart home.
@@ -77,33 +123,57 @@ export default async function Home() {
           <div className="mt-8 max-w-xl">
             <SearchBar />
           </div>
+          <p className="mt-4 text-sm text-muted">
+            Every specification traced to its source. Relative prices only —
+            never exact prices.
+          </p>
         </div>
       </section>
 
+      {/* Catalogue stats — live counts only. */}
+      {stats ? (
+        <section className="border-b border-line bg-white" aria-label="Catalogue at a glance">
+          <div className="mx-auto grid max-w-6xl grid-cols-3 divide-x divide-line px-4">
+            {[
+              { value: stats.products, label: "Verified products" },
+              { value: stats.brands, label: "Brands" },
+              { value: stats.categories, label: "Categories" },
+            ].map((stat) => (
+              <div key={stat.label} className="px-2 py-6 text-center md:py-8">
+                <p className="tnum text-3xl font-bold text-brand md:text-4xl">
+                  {stat.value}
+                </p>
+                <p className="mt-1 text-xs font-medium uppercase tracking-wide text-muted md:text-sm">
+                  {stat.label}
+                </p>
+              </div>
+            ))}
+          </div>
+        </section>
+      ) : null}
+
       {/* Categories */}
-      <section className="mx-auto max-w-6xl px-4 py-12">
-        <div className="flex items-baseline justify-between gap-4">
-          <h2 className="text-2xl font-bold">Browse by category</h2>
+      <section className="mx-auto max-w-6xl px-4 py-14 md:py-16">
+        <div className="flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <p className="eyebrow">Browse the catalogue</p>
+            <h2 className="mt-2 text-2xl font-bold md:text-3xl">Browse by category</h2>
+          </div>
           <Link href="/categories" className="text-sm font-medium text-brand hover:underline">
             All categories →
           </Link>
         </div>
 
-        <div className="mt-6">
+        <div className="mt-8">
           {categoriesError ? (
             <EmptyState
               title="Categories are unavailable right now"
               description="The product catalogue could not be loaded. Check the Supabase connection and try again."
             />
           ) : categories && categories.length > 0 ? (
-            <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
               {categories.map((category) => (
-                <Card
-                  key={category.id}
-                  title={category.name}
-                  description={category.description}
-                  href={`/categories/${category.slug}`}
-                />
+                <CategoryCard key={category.id} category={category} />
               ))}
             </div>
           ) : (
@@ -118,21 +188,19 @@ export default async function Home() {
       {/* Featured comparisons — populated by the comparison engine
           (Phase 5) once products are published. */}
       <section className="border-t border-line bg-surface">
-        <div className="mx-auto max-w-6xl px-4 py-12">
-          <h2 className="text-2xl font-bold">Featured comparisons</h2>
+        <div className="mx-auto max-w-6xl px-4 py-14 md:py-16">
+          <p className="eyebrow">Head to head</p>
+          <h2 className="mt-2 text-2xl font-bold md:text-3xl">Featured comparisons</h2>
           <p className="mt-2 max-w-2xl text-muted">
             Comparisons worth a look first — the biggest real differences,
             side by side.
           </p>
-          <div className="mt-6">
+          <div className="mt-8">
             <EmptyState
               title="No featured comparisons yet"
               description="Featured comparisons appear here once products are published and compared. Every comparison shows the biggest real differences first — and “no data” where a value is unconfirmed, never a guess."
               action={
-                <Link
-                  href="/categories"
-                  className="inline-flex items-center justify-center rounded-md bg-brand px-4 py-2 font-medium text-white hover:bg-brand-dark"
-                >
+                <Link href="/categories" className="btn-primary">
                   Browse categories
                 </Link>
               }
@@ -143,20 +211,18 @@ export default async function Home() {
 
       {/* Popular comparisons — ranked by what readers actually
           compare (Phase 5), once products are published. */}
-      <section className="mx-auto max-w-6xl px-4 py-12">
-        <h2 className="text-2xl font-bold">Popular comparisons</h2>
+      <section className="mx-auto max-w-6xl px-4 py-14 md:py-16">
+        <p className="eyebrow">Most compared</p>
+        <h2 className="mt-2 text-2xl font-bold md:text-3xl">Popular comparisons</h2>
         <p className="mt-2 max-w-2xl text-muted">
           The comparisons readers come back to most.
         </p>
-        <div className="mt-6">
+        <div className="mt-8">
           <EmptyState
             title="No popular comparisons yet"
             description="Popular comparisons are ranked by what readers actually compare. Once products are published, the most-compared pairs will appear here."
             action={
-              <Link
-                href="/categories"
-                className="inline-flex items-center justify-center rounded-md bg-brand px-4 py-2 font-medium text-white hover:bg-brand-dark"
-              >
+              <Link href="/categories" className="btn-primary">
                 Browse categories
               </Link>
             }
@@ -166,34 +232,45 @@ export default async function Home() {
 
       {/* Compatibility entry point */}
       <section className="border-t border-line bg-surface">
-        <div className="mx-auto max-w-6xl px-4 py-12">
-          <Card
-            title="Will it work with what you already own?"
-            description="Run a compatibility check before you buy. The engine tests the product against your device, feature by feature, and explains every result."
-          >
-            <div className="mt-4">
+        <div className="mx-auto max-w-6xl px-4 py-14 md:py-16">
+          <div className="overflow-hidden rounded-2xl bg-brand px-6 py-10 text-white shadow-md md:px-10 md:py-12">
+            <p className="text-xs font-semibold uppercase tracking-[0.14em] text-white/70">
+              Compatibility check
+            </p>
+            <h2 className="mt-2 max-w-xl text-2xl font-bold text-white md:text-3xl">
+              Will it work with what you already own?
+            </h2>
+            <p className="mt-3 max-w-2xl leading-relaxed text-white/85">
+              Run a compatibility check before you buy. The engine tests the
+              product against your device, feature by feature, and explains
+              every result.
+            </p>
+            <div className="mt-6">
               <Link
                 href="/compatibility/check"
-                className="inline-flex items-center justify-center rounded-md bg-brand px-4 py-2 font-medium text-white hover:bg-brand-dark"
+                className="inline-flex items-center justify-center rounded-md bg-white px-5 py-2.5 font-medium text-brand shadow-sm transition-colors hover:bg-brand-soft"
               >
-                Check compatibility
+                Check compatibility →
               </Link>
             </div>
-          </Card>
+          </div>
         </div>
       </section>
 
       {/* Buying guides — editorial content (Sanity, Phase 7). */}
-      <section className="mx-auto max-w-6xl px-4 py-12">
-        <div className="flex items-baseline justify-between gap-4">
-          <h2 className="text-2xl font-bold">Buying guides</h2>
+      <section className="mx-auto max-w-6xl px-4 py-14 md:py-16">
+        <div className="flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <p className="eyebrow">Learn before you buy</p>
+            <h2 className="mt-2 text-2xl font-bold md:text-3xl">Buying guides</h2>
+          </div>
           <Link href="/guides" className="text-sm font-medium text-brand hover:underline">
             All guides →
           </Link>
         </div>
-        <div className="mt-6">
+        <div className="mt-8">
           {guides.length > 0 ? (
-            <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
               {guides.map((guide) => (
                 <Card
                   key={guide._id}
@@ -214,21 +291,21 @@ export default async function Home() {
 
       {/* How it works */}
       <section className="border-t border-line bg-surface">
-        <div className="mx-auto max-w-6xl px-4 py-12">
-          <h2 className="text-2xl font-bold">How TechBoto works</h2>
-          <div className="mt-6 grid gap-4 md:grid-cols-3">
-            <Card
-              title="1. Discover"
-              description="Search and browse verified products across five categories. Every specification is traced to its source."
-            />
-            <Card
-              title="2. Compare"
-              description="Compare products side by side in the same class. The biggest real differences come first; missing data is shown as no data, never guessed."
-            />
-            <Card
-              title="3. Check compatibility"
-              description="Test a product against the devices you already own. Explicit rules give a clear Compatible, Conditional, Incompatible or Unknown result — with the reason for each feature."
-            />
+        <div className="mx-auto max-w-6xl px-4 py-14 md:py-16">
+          <p className="eyebrow">How it works</p>
+          <h2 className="mt-2 text-2xl font-bold md:text-3xl">How TechBoto works</h2>
+          <div className="mt-8 grid gap-6 md:grid-cols-3">
+            {HOW_IT_WORKS.map((item) => (
+              <Card key={item.step}>
+                <p className="tnum text-3xl font-bold text-brand/25" aria-hidden="true">
+                  {item.step}
+                </p>
+                <h3 className="mt-2 text-lg font-semibold text-ink">{item.title}</h3>
+                <p className="mt-1 text-sm leading-relaxed text-muted">
+                  {item.description}
+                </p>
+              </Card>
+            ))}
           </div>
         </div>
       </section>

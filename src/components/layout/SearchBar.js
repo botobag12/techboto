@@ -41,11 +41,11 @@ export default function SearchBar({
         onChange={(event) => setQuery(event.target.value)}
         placeholder={placeholder}
         autoFocus={autoFocus}
-        className="w-full rounded-md border border-line bg-white px-4 py-2 text-base text-ink placeholder:text-muted"
+        className="w-full rounded-md border border-line bg-white px-4 py-2.5 text-base text-ink shadow-sm placeholder:text-muted focus:border-brand focus:outline-none focus:ring-2 focus:ring-brand/20"
       />
       <button
         type="submit"
-        className="shrink-0 rounded-md bg-brand px-4 py-2 font-medium text-white hover:bg-brand-dark"
+        className="shrink-0 rounded-md bg-brand px-4 py-2.5 font-medium text-white shadow-sm hover:bg-brand-dark"
       >
         Search
       </button>

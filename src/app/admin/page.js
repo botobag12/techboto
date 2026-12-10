@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { getSupabaseAdminClient } from "@/lib/supabase/admin";
 import { getAdminDashboardStats } from "@/lib/admin/products";
 import Card from "@/components/ui/Card";
@@ -6,11 +7,12 @@ import Table from "@/components/ui/Table";
 import EmptyState from "@/components/ui/EmptyState";
 
 /**
- * Admin dashboard overview (Phase 4, slice 1).
+ * Admin dashboard overview (Phase 4, slices 1 and 3).
  *
  * Counts from the live database via the service-role client:
- * products by status and by verification status, open reported
- * issues, and the ten most recent audit rows. With zero products
+ * products by status and by verification status, the verification
+ * queue, open reported issues, catalogue counts, media and source
+ * totals, and the ten most recent audit rows. With zero products
  * the counts read 0 and the lists are honest empty states — nothing
  * is invented to fill the gap.
  * @returns {Promise<import("react").JSX.Element>}
@@ -79,13 +81,80 @@ export default async function AdminDashboardPage() {
           {countRow("Verified", stats.byVerification.verified)}
           {countRow("Disputed", stats.byVerification.disputed)}
         </Card>
-        <Card title="Reported issues">
-          {countRow("Open", stats.openIssues)}
-          <p className="mt-2 text-sm text-muted">
-            The reported-issues review queue arrives in a later Phase 4
-            slice.
+        <Card title="Catalogue">
+          {countRow("Categories", stats.catalogue.categories)}
+          {countRow("Product types", stats.catalogue.productTypes)}
+          {countRow("Brands", stats.catalogue.brands)}
+          {countRow("Media files", stats.mediaCount)}
+          {countRow("Sources", stats.sourceCount)}
+          <p className="mt-2 text-sm">
+            <Link
+              href="/admin/categories"
+              className="text-brand hover:underline"
+            >
+              Manage categories
+            </Link>
+            {" · "}
+            <Link
+              href="/admin/product-types"
+              className="text-brand hover:underline"
+            >
+              Types
+            </Link>
+            {" · "}
+            <Link
+              href="/admin/brands"
+              className="text-brand hover:underline"
+            >
+              Brands
+            </Link>
           </p>
         </Card>
+      </div>
+
+      <div className="mt-8 grid gap-4 md:grid-cols-3">
+        <Card title="Reported issues">
+          {countRow("Open", stats.openIssues)}
+          <p className="mt-2 text-sm">
+            <Link href="/admin/issues" className="text-brand hover:underline">
+              Open the review queue
+            </Link>
+          </p>
+        </Card>
+        <div className="md:col-span-2">
+          <h3 className="text-lg font-semibold text-ink">
+            Verification queue
+          </h3>
+          {stats.verificationQueue.length === 0 ? (
+            <div className="mt-3">
+              <EmptyState
+                title="Nothing waiting for verification"
+                description="Products with a pending or unverified status appear here, newest first."
+              />
+            </div>
+          ) : (
+            <div className="mt-3">
+              <Table
+                caption="Products waiting for verification"
+                headers={["Product", "Status", "Verification", ""]}
+                rows={stats.verificationQueue.map((product) => [
+                  <span key="name" className="font-medium text-ink">
+                    {product.name}
+                  </span>,
+                  product.status,
+                  product.verification_status,
+                  <Link
+                    key="edit"
+                    href={`/admin/products/${product.id}`}
+                    className="text-sm text-brand hover:underline"
+                  >
+                    Review
+                  </Link>,
+                ])}
+              />
+            </div>
+          )}
+        </div>
       </div>
 
       <div className="mt-8">

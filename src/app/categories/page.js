@@ -1,8 +1,7 @@
-import Link from "next/link";
 import Breadcrumbs from "@/components/layout/Breadcrumbs";
-import Card from "@/components/ui/Card";
 import EmptyState from "@/components/ui/EmptyState";
 import JsonLd from "@/components/seo/JsonLd";
+import CategoryCard from "@/components/products/CategoryCard";
 import { SITE_URL } from "@/lib/site";
 import { getCategories, getProductTypes } from "@/lib/products/queries";
 
@@ -65,64 +64,33 @@ export default async function CategoriesPage() {
   }
 
   return (
-    <div className="mx-auto max-w-6xl px-4 py-10">
+    <div className="mx-auto max-w-6xl px-4 py-12 md:py-16">
       <JsonLd data={breadcrumbJsonLd} />
       <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "Categories" }]} />
-      <h1 className="mt-4 text-3xl font-bold">Categories</h1>
-      <p className="mt-2 max-w-2xl text-muted">
+      <p className="eyebrow mt-6">Browse the catalogue</p>
+      <h1 className="mt-2 text-3xl font-bold md:text-4xl">Categories</h1>
+      <p className="mt-3 max-w-2xl leading-relaxed text-muted">
         Five categories of technology, each with its own specification
         structure — so a camera is never compared like a NAS, and a
         USB-C dock is never compared like a smart switch.
       </p>
 
-      <div className="mt-8">
+      <div className="mt-10">
         {categoriesError ? (
           <EmptyState
             title="Categories are unavailable right now"
             description="The product catalogue could not be loaded. Check the Supabase connection and try again."
           />
         ) : categories && categories.length > 0 ? (
-          <div className="grid gap-4 md:grid-cols-2">
+          <div className="grid gap-6 md:grid-cols-2">
             {categories.map((category) => {
               const types = typesByCategory[category.id] || [];
               return (
-                <Card key={category.id}>
-                  <h2 className="text-lg font-semibold text-ink">
-                    <Link
-                      href={`/categories/${category.slug}`}
-                      className="hover:text-brand hover:underline"
-                    >
-                      {category.name}
-                    </Link>
-                  </h2>
-                  {category.description ? (
-                    <p className="mt-1 text-sm text-muted">
-                      {category.description}
-                    </p>
-                  ) : null}
-                  {types.length > 0 ? (
-                    <ul className="mt-3 flex flex-wrap gap-2">
-                      {types.map((type) => (
-                        <li key={type.id}>
-                          <Link
-                            href={`/categories/${category.slug}?type=${type.slug}`}
-                            className="inline-flex rounded-full border border-line bg-surface px-2.5 py-0.5 text-xs font-medium text-ink hover:border-brand hover:text-brand"
-                          >
-                            {type.name}
-                          </Link>
-                        </li>
-                      ))}
-                    </ul>
-                  ) : null}
-                  <p className="mt-4">
-                    <Link
-                      href={`/categories/${category.slug}`}
-                      className="text-sm font-medium text-brand hover:underline"
-                    >
-                      Browse {category.short_name || category.name} →
-                    </Link>
-                  </p>
-                </Card>
+                <CategoryCard
+                  key={category.id}
+                  category={category}
+                  types={types}
+                />
               );
             })}
           </div>

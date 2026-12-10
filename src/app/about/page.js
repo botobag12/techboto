@@ -17,19 +17,20 @@ export const metadata = {
  */
 export default function AboutPage() {
   return (
-    <div className="mx-auto max-w-3xl px-4 py-10">
+    <div className="mx-auto max-w-3xl px-4 py-12 md:py-16">
       <Breadcrumbs
         items={[{ label: "Home", href: "/" }, { label: "About TechBoto" }]}
       />
-      <h1 className="mt-4 text-3xl font-bold">About TechBoto</h1>
+      <p className="eyebrow mt-6">About TechBoto</p>
+      <h1 className="mt-2 text-3xl font-bold md:text-4xl">About TechBoto</h1>
 
-      <p className="mt-4 text-muted">
+      <p className="mt-4 leading-relaxed text-muted">
         TechBoto is an independent technology product discovery,
         comparison and compatibility platform. It helps you find the
         right product, compare specifications side by side, and check
         whether a product will work with the devices you already own.
       </p>
-      <p className="mt-4 text-muted">
+      <p className="mt-4 leading-relaxed text-muted">
         TechBoto is not a store. It does not sell products, and it does
         not show exact prices. When a price position is shown, it is
         only relative — cheaper, similarly priced, or more expensive
@@ -37,8 +38,8 @@ export default function AboutPage() {
         background data, never displayed.
       </p>
 
-      <h2 className="mt-8 text-2xl font-bold">What you can do here</h2>
-      <ul className="mt-4 list-disc space-y-2 pl-6 text-muted">
+      <h2 className="mt-10 border-t border-line pt-8 text-2xl font-bold">What you can do here</h2>
+      <ul className="mt-4 list-disc space-y-2 pl-6 leading-relaxed text-muted">
         <li>
           Discover products across five categories: photography and
           camera equipment, computer accessories and connectivity, NAS,
@@ -56,8 +57,8 @@ export default function AboutPage() {
         </li>
       </ul>
 
-      <h2 className="mt-8 text-2xl font-bold">How the data is gathered</h2>
-      <p className="mt-4 text-muted">
+      <h2 className="mt-10 border-t border-line pt-8 text-2xl font-bold">How the data is gathered</h2>
+      <p className="mt-4 leading-relaxed text-muted">
         Product data comes from the official manufacturer websites —
         publicly available information, used only where it is allowable
         — and every specification traces to a recorded source. Products
