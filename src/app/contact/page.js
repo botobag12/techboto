@@ -1,10 +1,11 @@
+import Image from "next/image";
 import Link from "next/link";
 import Breadcrumbs from "@/components/layout/Breadcrumbs";
 
 export const metadata = {
-  title: "Contact",
+  title: "Contact TechBoto — Get in Touch",
   description:
-    "Contact TechBoto by email, phone or WhatsApp — to report incorrect product information, ask about compatibility, or suggest a product to cover.",
+    "Contact TechBoto by email, phone or WhatsApp — for questions, corrections, compatibility feedback or business inquiries.",
   alternates: {
     canonical: "/contact",
   },
@@ -13,10 +14,12 @@ export const metadata = {
 const linkClass = "text-brand hover:underline";
 
 /**
- * Contact page — three ways to reach TechBoto: email, phone and
- * WhatsApp. The address and number are reachable through the icon
- * links only; they are not printed as text on the page. A contact
- * form arrives later with the Resend integration.
+ * Contact page — the owner's contact options as icon links only,
+ * the six contact categories, and guidance on what to write about.
+ * The email address and phone number are reachable through the icon
+ * links only; they are not printed as text on the page. No business
+ * address, hours or company details are invented. There is no
+ * contact form on this page (owner decision, 2026-12-11).
  * @returns {import("react").ReactElement}
  */
 export default function ContactPage() {
@@ -26,12 +29,14 @@ export default function ContactPage() {
         items={[{ label: "Home", href: "/" }, { label: "Contact" }]}
       />
       <p className="eyebrow mt-6">Contact</p>
-      <h1 className="mt-2 text-3xl font-bold md:text-4xl">Contact</h1>
-
+      <h1 className="mt-2 text-3xl font-bold md:text-4xl">
+        We&apos;re Here to Help.
+      </h1>
       <p className="mt-4 leading-relaxed text-muted">
-        You can reach TechBoto by email, phone or WhatsApp — pick
-        whichever suits you. We read every message and reply as soon as
-        we can.
+        Have a question about a product, need help understanding
+        compatibility information, noticed an incorrect specification
+        or want to discuss a potential collaboration? Get in touch
+        with the TechBoto team.
       </p>
 
       <div className="mt-8 grid gap-4 sm:grid-cols-3">
@@ -96,68 +101,85 @@ export default function ContactPage() {
         </a>
       </div>
 
+      <figure className="mt-8">
+        <Image
+          src="/images/contact/contact-illustration.webp"
+          alt="Minimal illustration of getting in touch: an envelope and chat bubbles in the TechBoto navy and white palette"
+          width={2048}
+          height={1152}
+          className="w-full rounded-lg border border-line"
+        />
+      </figure>
+
       <h2 className="mt-10 border-t border-line pt-8 text-2xl font-bold">
         What to write about
       </h2>
-      <ul className="mt-4 list-disc space-y-2 pl-6 leading-relaxed text-muted">
+      <ul className="mt-4 list-disc space-y-3 pl-6 leading-relaxed text-muted">
         <li>
-          <strong className="text-ink">Incorrect product information.</strong>{" "}
-          Tell us the product, what is wrong, and a source if you have
-          one — the manufacturer&apos;s own page is ideal. Corrections
-          are checked against the source before anything changes.
+          <strong className="text-ink">General questions.</strong>{" "}
+          Questions about TechBoto and its features.
         </li>
         <li>
-          <strong className="text-ink">Compatibility questions.</strong>{" "}
-          Tell us the product and the device you own, and what happened
-          when you tried them together.
+          <strong className="text-ink">Product information.</strong>{" "}
+          Questions about product specifications or product listings.
         </li>
         <li>
-          <strong className="text-ink">Products to cover.</strong>{" "}
-          Suggest a product or a brand you would like to see on
-          TechBoto, and why it matters.
+          <strong className="text-ink">Compatibility feedback.</strong>{" "}
+          Reporting compatibility concerns, or asking about
+          information displayed by the compatibility checker.
         </li>
         <li>
-          <strong className="text-ink">Anything else.</strong>{" "}
-          Questions about how the site works, the{" "}
-          <Link href="/guides" className={linkClass}>
-            guides
+          <strong className="text-ink">Corrections and suggestions.</strong>{" "}
+          Incorrect, incomplete or outdated website information.
+          Corrections are checked against the manufacturer&apos;s own
+          information before anything changes.
+        </li>
+        <li>
+          <strong className="text-ink">
+            Business and partnership inquiries.
+          </strong>{" "}
+          Relevant commercial, affiliate and collaboration inquiries.
+          TechBoto has no affiliate relationships today — see the{" "}
+          <Link href="/affiliate-disclosure" className={linkClass}>
+            affiliate disclosure
           </Link>
-          , or the{" "}
-          <Link href="/compatibility" className={linkClass}>
-            compatibility checker
-          </Link>{" "}
-          are all welcome.
+          .
+        </li>
+        <li>
+          <strong className="text-ink">Technical support.</strong>{" "}
+          Issues using the website, comparing products or navigating
+          its features.
         </li>
       </ul>
 
       <h2 className="mt-10 border-t border-line pt-8 text-2xl font-bold">
-        What happens after you write
+        More about TechBoto
       </h2>
-      <p className="mt-4 leading-relaxed text-muted">
-        We read every message and reply as soon as we can. Reports
-        about product data are checked against the manufacturer&apos;s
-        own information, and genuine corrections are fixed. A contact
-        form on this page will be added later; for now, the three
-        options above are the way to reach us.
-      </p>
       <p className="mt-4 leading-relaxed text-muted">
         Before writing, you may find your answer on the{" "}
         <Link href="/about" className={linkClass}>
           about page
         </Link>
-        , which explains what TechBoto covers and how to use it, or on
+        , which explains what TechBoto covers and how to use it, or in
         the{" "}
-        <Link href="/methodology" className={linkClass}>
-          methodology page
+        <Link href="/guides" className={linkClass}>
+          buying guides
         </Link>
-        , which explains how the product data is gathered and checked.
-        How your message is handled is covered by the{" "}
+        . How your message is handled is covered by the{" "}
         <Link href="/privacy-policy" className={linkClass}>
           privacy policy
         </Link>
         , and the rules for using the site are in the{" "}
         <Link href="/terms" className={linkClass}>
-          terms
+          terms &amp; conditions
+        </Link>
+        . How we keep product information accurate is in the{" "}
+        <Link href="/data-accuracy" className={linkClass}>
+          data accuracy policy
+        </Link>
+        , and how articles are written is in the{" "}
+        <Link href="/editorial-policy" className={linkClass}>
+          editorial policy
         </Link>
         .
       </p>

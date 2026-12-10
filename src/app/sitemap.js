@@ -29,6 +29,11 @@ export default async function sitemap() {
     "/privacy-policy",
     "/terms",
     "/cookie-policy",
+    "/affiliate-disclosure",
+    "/disclaimer",
+    "/data-accuracy",
+    "/compatibility-methodology",
+    "/editorial-policy",
   ];
   let categorySlugs = [];
   let brandSlugs = [];

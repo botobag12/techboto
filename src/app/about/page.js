@@ -1,10 +1,11 @@
+import Image from "next/image";
 import Link from "next/link";
 import Breadcrumbs from "@/components/layout/Breadcrumbs";
 
 export const metadata = {
-  title: "About TechBoto",
+  title: "About TechBoto — Discover, Understand and Compare Technology",
   description:
-    "TechBoto is an independent technology product discovery, comparison and compatibility platform. Not a store. Find out what we cover, how the site works, and how to use it.",
+    "TechBoto is an independent technology discovery, research, comparison and compatibility platform. Learn what it is, why it exists, and how to use it to make more informed technology decisions.",
   alternates: {
     canonical: "/about",
   },
@@ -13,11 +14,10 @@ export const metadata = {
 const linkClass = "text-brand hover:underline";
 
 /**
- * About page — what TechBoto is, the five areas it covers, how to
- * use the site, how compatibility works, and where the information
- * comes from. Every claim here comes from PROJECT_REQUIREMENTS.md:
- * independent, not a store, five categories, relative prices only,
- * deterministic compatibility rules.
+ * About page — per the implementation brief §1: the story (no
+ * invented founding history), mission, what we offer, approach to
+ * information, editorial principles, commitment to accuracy, who
+ * we serve, and explore links. All routes linked here exist.
  * @returns {import("react").ReactElement}
  */
 export default function AboutPage() {
@@ -27,163 +27,200 @@ export default function AboutPage() {
         items={[{ label: "Home", href: "/" }, { label: "About TechBoto" }]}
       />
       <p className="eyebrow mt-6">About TechBoto</p>
-      <h1 className="mt-2 text-3xl font-bold md:text-4xl">About TechBoto</h1>
-
+      <h1 className="mt-2 text-3xl font-bold md:text-4xl">
+        Technology Decisions Should Be Easier.
+      </h1>
       <p className="mt-4 leading-relaxed text-muted">
-        TechBoto is an independent technology product discovery,
-        comparison and compatibility platform. It helps you find the
-        right product, compare specifications side by side, and check
-        whether a product will work with the devices you already own.
+        Technology is constantly evolving, and choosing the right
+        product is not always straightforward. Specifications can be
+        confusing, compatibility information can be scattered, and
+        comparing different products can take considerable research.
       </p>
       <p className="mt-4 leading-relaxed text-muted">
-        TechBoto is not a store. It does not sell products, take orders
-        or handle payments, and it does not show exact prices. When a
-        price position is shown, it is only relative — cheaper,
-        similarly priced, or more expensive than similar products —
-        with the exact price kept in the background data, never
-        displayed. There are no affiliate links on the site today. The
-        point is simple: clear, honest information that helps you
-        decide, without anyone paying to steer the answer.
+        TechBoto brings useful technology information together so you
+        can understand your options, compare products and make more
+        informed decisions.
+      </p>
+
+      <figure className="mt-8">
+        <Image
+          src="/images/about/discovery-research.webp"
+          alt="Illustration of researching technology: a laptop showing product comparisons beside a camera, headphones and a storage device"
+          width={2048}
+          height={1152}
+          className="w-full rounded-lg border border-line"
+        />
+      </figure>
+
+      <h2 className="mt-10 border-t border-line pt-8 text-2xl font-bold">
+        Our Story
+      </h2>
+      <p className="mt-4 leading-relaxed text-muted">
+        TechBoto exists because researching technology is harder than
+        it should be. People trying to choose a product run into the
+        same questions again and again:
+      </p>
+      <ul className="mt-4 list-disc space-y-2 pl-6 leading-relaxed text-muted">
+        <li>Which product should I choose?</li>
+        <li>What do these technical specifications actually mean?</li>
+        <li>Will this product work with my existing device?</li>
+        <li>What is the difference between two similar products?</li>
+        <li>Which features genuinely matter?</li>
+        <li>What should I check before buying?</li>
+      </ul>
+      <p className="mt-4 leading-relaxed text-muted">
+        The answers are usually scattered — across manufacturer
+        websites, technical documentation, reviews and different
+        product listings — and putting them together takes
+        considerable research. TechBoto aims to make that process
+        easier by bringing the relevant information into one
+        accessible platform: what a product is, what its
+        specifications mean, how it compares with similar products,
+        and whether it will work with what you already own.
       </p>
 
       <h2 className="mt-10 border-t border-line pt-8 text-2xl font-bold">
-        The five areas we cover
+        Our Mission
       </h2>
       <p className="mt-4 leading-relaxed text-muted">
-        TechBoto covers five areas of technology. The catalogue grows
-        as products are verified, so each area starts with real,
-        checked products rather than placeholder entries.
-      </p>
-
-      <h3 className="mt-8 text-xl font-bold">
-        Photography and camera equipment
-      </h3>
-      <p className="mt-2 leading-relaxed text-muted">
-        Cameras and the equipment around them — mirrorless cameras and
-        the gear photographers use every day.{" "}
-        <Link href="/categories/photography" className={linkClass}>
-          Browse photography
-        </Link>
-        .
-      </p>
-
-      <h3 className="mt-8 text-xl font-bold">
-        Computer accessories and connectivity
-      </h3>
-      <p className="mt-2 leading-relaxed text-muted">
-        Docking stations, hubs, adapters and the gear that connects a
-        setup together — including USB-C and Thunderbolt equipment and
-        multi-monitor setups.{" "}
-        <Link
-          href="/categories/computer-accessories"
-          className={linkClass}
-        >
-          Browse computer accessories
-        </Link>
-        .
-      </p>
-
-      <h3 className="mt-8 text-xl font-bold">NAS, storage and home servers</h3>
-      <p className="mt-2 leading-relaxed text-muted">
-        Network storage, hard drives and home servers — the equipment
-        that holds your files, photos and backups at home.{" "}
-        <Link href="/categories/nas-storage" className={linkClass}>
-          Browse NAS and storage
-        </Link>
-        .
-      </p>
-
-      <h3 className="mt-8 text-xl font-bold">Assistive technology</h3>
-      <p className="mt-2 leading-relaxed text-muted">
-        Screen readers, braille displays, adaptive mice and keyboards,
-        and other tools that make technology usable for everyone.{" "}
-        <Link
-          href="/categories/assistive-technology"
-          className={linkClass}
-        >
-          Browse assistive technology
-        </Link>
-        .
-      </p>
-
-      <h3 className="mt-8 text-xl font-bold">Smart home</h3>
-      <p className="mt-2 leading-relaxed text-muted">
-        Hubs, lighting, plugs, cameras and the devices that run a
-        connected home — including what works with Matter and the major
-        voice assistants.{" "}
-        <Link href="/categories/smart-home" className={linkClass}>
-          Browse smart home
-        </Link>
-        .
+        Our mission is to make technology easier to understand and
+        product research more accessible. We want to help people move
+        beyond confusing specifications and make decisions based on
+        relevant information, practical considerations and
+        compatibility — not on marketing claims or guesswork.
       </p>
 
       <h2 className="mt-10 border-t border-line pt-8 text-2xl font-bold">
-        How to use TechBoto
+        What We Offer
       </h2>
-      <ol className="mt-4 list-decimal space-y-3 pl-6 leading-relaxed text-muted">
-        <li>
-          <strong className="text-ink">Find a product.</strong>{" "}
-          <Link href="/categories" className={linkClass}>
-            Browse a category
-          </Link>{" "}
-          or{" "}
-          <Link href="/search" className={linkClass}>
-            search for a product
-          </Link>{" "}
-          by name. Every product page lists its specifications, its
-          sources, and whether its details have been verified.
-        </li>
-        <li>
-          <strong className="text-ink">Compare products.</strong>{" "}
-          Add up to four products of the same type to a comparison and
-          see their specifications side by side, with the biggest
-          differences highlighted and a final recommendation based on
-          the specifications on the page. Missing information is shown
-          as “Not specified”, never guessed.{" "}
-          <Link href="/compare" className={linkClass}>
-            Open the comparison page
-          </Link>
-          .
-        </li>
-        <li>
-          <strong className="text-ink">Check compatibility.</strong>{" "}
-          Tell the checker what device you already own — a laptop, for
-          example — and it checks the product against it, feature by
-          feature, and explains each result.{" "}
-          <Link href="/compatibility" className={linkClass}>
-            Open the compatibility checker
-          </Link>
-          .
-        </li>
-        <li>
-          <strong className="text-ink">Read before you decide.</strong>{" "}
-          The{" "}
-          <Link href="/guides" className={linkClass}>
-            guides
-          </Link>{" "}
-          walk you through buying decisions — how to choose a dock, a
-          NAS, a first smart-home device — and the{" "}
-          <Link href="/blog" className={linkClass}>
-            blog
-          </Link>{" "}
-          explains the technology behind them, from USB-C and
-          Thunderbolt to how compatibility is checked.
-        </li>
-      </ol>
+      <div className="mt-6 grid gap-4 sm:grid-cols-2">
+        <div className="rounded-lg border border-line bg-white p-5">
+          <h3 className="text-lg font-bold">Technology Discovery</h3>
+          <p className="mt-2 text-sm leading-relaxed text-muted">
+            Explore products across our five main technology
+            categories:{" "}
+            <Link href="/categories/photography" className={linkClass}>
+              photography and camera equipment
+            </Link>
+            ,{" "}
+            <Link
+              href="/categories/computer-accessories"
+              className={linkClass}
+            >
+              computer accessories and connectivity
+            </Link>
+            ,{" "}
+            <Link href="/categories/nas-storage" className={linkClass}>
+              NAS, storage and home servers
+            </Link>
+            ,{" "}
+            <Link
+              href="/categories/assistive-technology"
+              className={linkClass}
+            >
+              assistive technology
+            </Link>
+            , and{" "}
+            <Link href="/categories/smart-home" className={linkClass}>
+              smart home
+            </Link>
+            .
+          </p>
+        </div>
+        <div className="rounded-lg border border-line bg-white p-5">
+          <h3 className="text-lg font-bold">Detailed Specifications</h3>
+          <p className="mt-2 text-sm leading-relaxed text-muted">
+            Understand product features, technical specifications and
+            the differences that matter. Every specification traces
+            to a recorded manufacturer source, and anything
+            unconfirmed is shown as “Not specified”, never guessed.
+          </p>
+        </div>
+        <div className="rounded-lg border border-line bg-white p-5">
+          <h3 className="text-lg font-bold">Product Comparisons</h3>
+          <p className="mt-2 text-sm leading-relaxed text-muted">
+            Compare products of the same type side by side, with the
+            biggest differences highlighted and a final recommendation
+            based on the specifications on the page.{" "}
+            <Link href="/compare" className={linkClass}>
+              Compare products
+            </Link>
+            .
+          </p>
+        </div>
+        <div className="rounded-lg border border-line bg-white p-5">
+          <h3 className="text-lg font-bold">Compatibility Checking</h3>
+          <p className="mt-2 text-sm leading-relaxed text-muted">
+            Explore whether a product works with the devices you
+            already own, checked by explicit rules against verified
+            specifications. Results depend on the accuracy and
+            completeness of the available data — where information is
+            missing, the answer is Unknown, never a guess.{" "}
+            <Link href="/compatibility" className={linkClass}>
+              Check compatibility
+            </Link>
+            .
+          </p>
+        </div>
+        <div className="rounded-lg border border-line bg-white p-5">
+          <h3 className="text-lg font-bold">Buying Guides</h3>
+          <p className="mt-2 text-sm leading-relaxed text-muted">
+            Read practical guides that explain what to consider before
+            choosing a product — how to choose a dock, a NAS, or a
+            first smart-home device.{" "}
+            <Link href="/guides" className={linkClass}>
+              Read buying guides
+            </Link>
+            .
+          </p>
+        </div>
+        <div className="rounded-lg border border-line bg-white p-5">
+          <h3 className="text-lg font-bold">Technology Blogs</h3>
+          <p className="mt-2 text-sm leading-relaxed text-muted">
+            Understand technologies, standards, specifications and
+            related concepts through educational articles — from USB-C
+            and Thunderbolt to how compatibility is checked.{" "}
+            <Link href="/blog" className={linkClass}>
+              Explore technology blogs
+            </Link>
+            .
+          </p>
+        </div>
+      </div>
+
+      <figure className="mt-8">
+        <Image
+          src="/images/about/compatibility-concept.webp"
+          alt="Illustration of compatibility checking: a laptop connected to a docking station with checkmarks showing the connection works"
+          width={2048}
+          height={1152}
+          className="w-full rounded-lg border border-line"
+        />
+      </figure>
 
       <h2 className="mt-10 border-t border-line pt-8 text-2xl font-bold">
-        How compatibility works
+        Our Approach to Information
       </h2>
       <p className="mt-4 leading-relaxed text-muted">
-        Compatibility is checked by explicit, published rules applied
-        to verified specifications — not by guesswork. Each feature
-        gets one of four results: Compatible, Conditional, Incompatible
-        or Unknown. If the information needed to decide is missing, the
-        result is Unknown, never Compatible, and a result that cannot
-        be established is explained rather than hidden. A fit score, where
-        shown, is a weighted summary of the features that could be
-        checked — not a promise that the product will work. Read the
-        full approach on the{" "}
+        We are committed to:
+      </p>
+      <ul className="mt-4 list-disc space-y-2 pl-6 leading-relaxed text-muted">
+        <li>Clear explanations, in plain language.</li>
+        <li>Relevant specifications — the ones that affect a decision.</li>
+        <li>Useful comparisons, within a single product type.</li>
+        <li>
+          Responsible compatibility information — explained
+          feature by feature, with its limits stated.
+        </li>
+        <li>Transparent limitations, shown rather than hidden.</li>
+        <li>Updating information when it changes.</li>
+        <li>Avoiding unsupported product claims.</li>
+      </ul>
+      <p className="mt-4 leading-relaxed text-muted">
+        We do not claim that every product is independently tested,
+        and we do not claim that every specification has been
+        independently verified. Our checking is source verification
+        against manufacturer documentation, as described on the{" "}
         <Link href="/methodology" className={linkClass}>
           methodology page
         </Link>
@@ -191,35 +228,115 @@ export default function AboutPage() {
       </p>
 
       <h2 className="mt-10 border-t border-line pt-8 text-2xl font-bold">
-        Where the information comes from
+        Editorial Principles
       </h2>
       <p className="mt-4 leading-relaxed text-muted">
-        Product data comes from official manufacturer websites —
-        publicly available information, used only where it is allowable
-        — and every specification traces to a recorded source. Each
-        product carries a verification status, and products are added
-        as they are verified, so the catalogue grows over time rather
-        than starting with invented entries. If you spot something
-        wrong, you can report it through the{" "}
-        <Link href="/contact" className={linkClass}>
-          contact page
+        TechBoto aims to produce informative and original content
+        supported by reliable sources, manufacturer documentation and
+        relevant technical references. Articles are drafted first and
+        reviewed before publishing — nothing is published
+        automatically. The full approach is in the{" "}
+        <Link href="/editorial-policy" className={linkClass}>
+          editorial policy
         </Link>
         .
       </p>
 
       <h2 className="mt-10 border-t border-line pt-8 text-2xl font-bold">
-        Who TechBoto is for
+        Our Commitment to Accuracy
       </h2>
       <p className="mt-4 leading-relaxed text-muted">
-        TechBoto is for anyone choosing technology — whether you are
-        buying your first camera, setting up a home office, building
-        home storage, or finding assistive tools that work for you. The
-        site is built mainly for readers in the United States and the
-        United Kingdom, and anyone can use it from anywhere. If you
-        have a question, a correction, or a product you would like to
-        see covered,{" "}
+        Technology specifications and compatibility information can
+        change. We aim to maintain useful and accurate information —
+        every specification traces to a recorded source, and products
+        are added as they are verified — but you should also consult
+        official manufacturer documentation before making important
+        purchasing decisions. How data is gathered, verified and
+        corrected is explained in the{" "}
+        <Link href="/data-accuracy" className={linkClass}>
+          data accuracy policy
+        </Link>
+        .
+      </p>
+
+      <h2 className="mt-10 border-t border-line pt-8 text-2xl font-bold">
+        Who We Serve
+      </h2>
+      <p className="mt-4 leading-relaxed text-muted">
+        TechBoto is primarily designed for people researching
+        technology products in the United States and the United
+        Kingdom, and anyone can use it from anywhere. Where local
+        purchasing considerations, terminology or product availability
+        differ between the two markets, our content addresses both —
+        rather than writing one generic page and swapping the country
+        name.
+      </p>
+      <p className="mt-4 leading-relaxed text-muted">
+        TechBoto is not a store. It does not sell products, and it
+        does not show exact prices: when a price position is shown it
+        is only relative — cheaper, similarly priced, or more
+        expensive than similar products. There are no affiliate links
+        on the site today. The point is clear, honest information
+        that helps you decide, without anyone paying to steer the
+        answer.
+      </p>
+
+      <h2 className="mt-10 border-t border-line pt-8 text-2xl font-bold">
+        Explore TechBoto
+      </h2>
+      <div className="mt-6 grid gap-4 sm:grid-cols-2">
+        <Link
+          href="/categories"
+          className="rounded-lg border border-line bg-white p-5 transition-colors hover:border-brand"
+        >
+          <span className="font-bold text-ink">Explore Products</span>
+          <span className="mt-1 block text-sm text-muted">
+            Browse all five technology categories.
+          </span>
+        </Link>
+        <Link
+          href="/compare"
+          className="rounded-lg border border-line bg-white p-5 transition-colors hover:border-brand"
+        >
+          <span className="font-bold text-ink">Compare Products</span>
+          <span className="mt-1 block text-sm text-muted">
+            Compare specifications side by side.
+          </span>
+        </Link>
+        <Link
+          href="/compatibility"
+          className="rounded-lg border border-line bg-white p-5 transition-colors hover:border-brand"
+        >
+          <span className="font-bold text-ink">Check Compatibility</span>
+          <span className="mt-1 block text-sm text-muted">
+            See if a product works with your devices.
+          </span>
+        </Link>
+        <Link
+          href="/guides"
+          className="rounded-lg border border-line bg-white p-5 transition-colors hover:border-brand"
+        >
+          <span className="font-bold text-ink">Read Buying Guides</span>
+          <span className="mt-1 block text-sm text-muted">
+            Practical help before you choose.
+          </span>
+        </Link>
+        <Link
+          href="/blog"
+          className="rounded-lg border border-line bg-white p-5 transition-colors hover:border-brand"
+        >
+          <span className="font-bold text-ink">
+            Explore Technology Blogs
+          </span>
+          <span className="mt-1 block text-sm text-muted">
+            Understand the technology behind the products.
+          </span>
+        </Link>
+      </div>
+      <p className="mt-8 leading-relaxed text-muted">
+        Questions, corrections or suggestions?{" "}
         <Link href="/contact" className={linkClass}>
-          get in touch
+          Get in touch
         </Link>
         .
       </p>
