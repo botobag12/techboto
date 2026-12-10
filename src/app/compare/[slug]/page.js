@@ -147,6 +147,45 @@ function CompareHeader({ products }) {
 }
 
 /**
+ * CompareStickyBar — a compact row of the compared product names
+ * that sticks under the site header while the reader scrolls the
+ * long specification table, so the columns stay identified. It sits
+ * in the normal flow just before the full table and sticks once it
+ * reaches the header: the header is 60px tall on desktop and about
+ * 118px on mobile (the search row shows below the main row there).
+ * Pure CSS sticky positioning — no JavaScript.
+ * @param {object} props
+ * @param {Array<import("@/lib/products/queries").Product>} props.products
+ * @returns {import("react").ReactElement}
+ */
+function CompareStickyBar({ products }) {
+  return (
+    <div className="sticky top-[118px] z-30 -mx-4 border-y border-line bg-white/95 px-4 py-2 shadow-sm backdrop-blur lg:top-[60px]">
+      <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-x-6 gap-y-1">
+        {products.map((product) => {
+          const priceLabel = product.price_position
+            ? PRICE_POSITION_LABELS[product.price_position]
+            : null;
+          return (
+            <span
+              key={product.id}
+              className="flex items-center gap-2 text-sm"
+            >
+              <span className="font-semibold text-ink">{product.name}</span>
+              {priceLabel ? (
+                <span className="hidden text-xs text-muted sm:inline">
+                  {priceLabel}
+                </span>
+              ) : null}
+            </span>
+          );
+        })}
+      </div>
+    </div>
+  );
+}
+
+/**
  * Compare page — /compare/[slug], where the slug is 2–4 product
  * slugs joined with "+" in alphabetical order (see
  * src/lib/compare/slug.js). An unknown or malformed slug 404s.
@@ -282,6 +321,8 @@ export default async function CompareDetailPage({ params }) {
       <div className="mt-10">
         <DifferenceSummary comparison={comparison} score={score} />
       </div>
+
+      <CompareStickyBar products={loadedProducts} />
 
       <div className="mt-10">
         <CompareTable comparison={comparison} />

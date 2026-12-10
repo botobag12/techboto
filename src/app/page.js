@@ -4,11 +4,13 @@ import EmptyState from "@/components/ui/EmptyState";
 import SearchBar from "@/components/layout/SearchBar";
 import JsonLd from "@/components/seo/JsonLd";
 import CategoryCard from "@/components/products/CategoryCard";
+import ProductCard from "@/components/products/ProductCard";
 import { SITE_URL } from "@/lib/site";
 import {
   getBrands,
   getCategories,
   getPublishedProductCount,
+  getPublishedProducts,
 } from "@/lib/products/queries";
 import { getGuides } from "@/lib/sanity/queries";
 
@@ -42,7 +44,7 @@ const HOW_IT_WORKS = [
     step: "02",
     title: "Compare",
     description:
-      "Compare products side by side in the same class. The biggest real differences come first; missing data is shown as no data, never guessed.",
+      "Compare products side by side in the same class. The biggest real differences come first; missing data is shown as “Not specified”, never guessed.",
   },
   {
     step: "03",
@@ -54,17 +56,18 @@ const HOW_IT_WORKS = [
 
 /**
  * Homepage — the full version per PROJECT_REQUIREMENTS.md §6: hero,
- * the five categories (read live from Supabase), featured and popular
- * comparisons, the compatibility entry point, buying guides (Sanity)
- * and how TechBoto works.
+ * the five categories (read live from Supabase), featured and recently
+ * added products, popular comparisons, the compatibility entry point,
+ * buying guides (Sanity) and how TechBoto works.
  *
  * Sections that have no data yet render an honest empty state instead
- * of invented content: there are no published products, so there are
- * no comparisons; there is no editorial content yet, so there are no
- * guides. The sections exist structurally and fill in as data does.
+ * of invented content: there is no usage data yet, so there are no
+ * popular comparisons; there is no editorial content yet, so there
+ * are no guides. The product sections fill in from the live
+ * catalogue as products are published.
  *
- * If Supabase is not configured, the categories section renders an
- * honest empty state; the rest of the page still works. The catalogue
+ * If Supabase is not configured, the catalogue sections render honest
+ * empty states; the rest of the page still works. The catalogue
  * stats strip renders only when the live counts load.
  * @returns {Promise<import("react").ReactElement>}
  */
@@ -94,6 +97,43 @@ export default async function Home() {
     stats = null;
   }
 
+  // Featured products — a deterministic pick, one per category: the
+  // newest verified product in each category. Any failure (or a
+  // category with no verified product yet) leaves that category out;
+  // the section renders an honest empty state instead of invented
+  // content.
+  let featuredProducts = [];
+  try {
+    if (categories && categories.length > 0) {
+      const perCategory = await Promise.all(
+        categories.map((category) =>
+          getPublishedProducts({
+            categoryId: category.id,
+            limit: 6,
+            sort: "newest",
+          }).catch(() => []),
+        ),
+      );
+      featuredProducts = perCategory
+        .map((products) =>
+          products.find((product) => product.verification_status === "verified"),
+        )
+        .filter(Boolean);
+    }
+  } catch {
+    featuredProducts = [];
+  }
+
+  // Recently added — the newest published products in the catalogue,
+  // whatever their category or verification state. Any failure
+  // renders an honest empty state.
+  let recentlyAdded = [];
+  try {
+    recentlyAdded = await getPublishedProducts({ limit: 6, sort: "newest" });
+  } catch {
+    recentlyAdded = [];
+  }
+
   // Buying guides (Sanity, Phase 7 editorial). Unconfigured or no
   // published guides: the section renders an empty state.
   let guides = [];
@@ -112,9 +152,12 @@ export default async function Home() {
         <div className="mx-auto max-w-6xl px-4 py-16 md:py-20">
           <p className="eyebrow">Independent tech intelligence — not a store</p>
           <h1 className="mt-3 max-w-3xl text-4xl font-bold leading-tight text-ink md:text-6xl md:leading-[1.05]">
-            Find the right tech.{" "}
-            <span className="text-brand">Check it fits your kit.</span>
+            Find the Right Technology.{" "}
+            <span className="text-brand">Understand Every Detail.</span>
           </h1>
+          <p className="mt-4 text-xl font-semibold text-brand">
+            Discover. Compare. Check Compatibility.
+          </p>
           <p className="mt-5 max-w-2xl text-lg leading-relaxed text-muted">
             Independent product discovery, side-by-side comparisons and
             deterministic compatibility checks — across photography, computer
@@ -185,32 +228,72 @@ export default async function Home() {
         </div>
       </section>
 
-      {/* Featured comparisons — populated by the comparison engine
-          (Phase 5) once products are published. */}
+      {/* Featured products — one per category, the newest verified
+          product in each. Real live data; an honest empty state
+          while the catalogue has none. */}
       <section className="border-t border-line bg-surface">
         <div className="mx-auto max-w-6xl px-4 py-14 md:py-16">
-          <p className="eyebrow">Head to head</p>
-          <h2 className="mt-2 text-2xl font-bold md:text-3xl">Featured comparisons</h2>
+          <p className="eyebrow">Featured</p>
+          <h2 className="mt-2 text-2xl font-bold md:text-3xl">Featured products</h2>
           <p className="mt-2 max-w-2xl text-muted">
-            Comparisons worth a look first — the biggest real differences,
-            side by side.
+            One standout from each category — the newest verified product
+            in each.
           </p>
           <div className="mt-8">
+            {featuredProducts.length > 0 ? (
+              <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+                {featuredProducts.map((product) => (
+                  <ProductCard key={product.id} product={product} />
+                ))}
+              </div>
+            ) : (
+              <EmptyState
+                title="No featured products yet"
+                description="Featured products appear here once products are verified and published — one standout from each category."
+                action={
+                  <Link href="/categories" className="btn-primary">
+                    Browse categories
+                  </Link>
+                }
+              />
+            )}
+          </div>
+        </div>
+      </section>
+
+      {/* Recently added — the newest published products in the
+          catalogue, across all categories. */}
+      <section className="mx-auto max-w-6xl px-4 py-14 md:py-16">
+        <p className="eyebrow">New in the catalogue</p>
+        <h2 className="mt-2 text-2xl font-bold md:text-3xl">Recently added</h2>
+        <p className="mt-2 max-w-2xl text-muted">
+          The newest products added to the catalogue.
+        </p>
+        <div className="mt-8">
+          {recentlyAdded.length > 0 ? (
+            <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+              {recentlyAdded.map((product) => (
+                <ProductCard key={product.id} product={product} />
+              ))}
+            </div>
+          ) : (
             <EmptyState
-              title="No featured comparisons yet"
-              description="Featured comparisons appear here once products are published and compared. Every comparison shows the biggest real differences first — and “no data” where a value is unconfirmed, never a guess."
+              title="No products added yet"
+              description="Recently added products will appear here as the catalogue grows."
               action={
                 <Link href="/categories" className="btn-primary">
                   Browse categories
                 </Link>
               }
             />
-          </div>
+          )}
         </div>
       </section>
 
       {/* Popular comparisons — ranked by what readers actually
-          compare (Phase 5), once products are published. */}
+          compare (Phase 5). There is no usage data yet, so nothing
+          is ranked; the empty state says so instead of inventing
+          popularity. */}
       <section className="mx-auto max-w-6xl px-4 py-14 md:py-16">
         <p className="eyebrow">Most compared</p>
         <h2 className="mt-2 text-2xl font-bold md:text-3xl">Popular comparisons</h2>
@@ -220,7 +303,7 @@ export default async function Home() {
         <div className="mt-8">
           <EmptyState
             title="No popular comparisons yet"
-            description="Popular comparisons are ranked by what readers actually compare. Once products are published, the most-compared pairs will appear here."
+            description="Popular comparisons are ranked by what readers actually compare. There is no usage data yet, so nothing is ranked — the most-compared pairs will appear here once readers start comparing."
             action={
               <Link href="/categories" className="btn-primary">
                 Browse categories
@@ -257,16 +340,13 @@ export default async function Home() {
         </div>
       </section>
 
-      {/* Buying guides — editorial content (Sanity, Phase 7). */}
+      {/* Buying guides — editorial content (Sanity, Phase 7). The
+          Guides navigation link stays hidden until the /guides route
+          exists, so this section has no link out for now. */}
       <section className="mx-auto max-w-6xl px-4 py-14 md:py-16">
-        <div className="flex flex-wrap items-end justify-between gap-4">
-          <div>
-            <p className="eyebrow">Learn before you buy</p>
-            <h2 className="mt-2 text-2xl font-bold md:text-3xl">Buying guides</h2>
-          </div>
-          <Link href="/guides" className="text-sm font-medium text-brand hover:underline">
-            All guides →
-          </Link>
+        <div>
+          <p className="eyebrow">Learn before you buy</p>
+          <h2 className="mt-2 text-2xl font-bold md:text-3xl">Buying guides</h2>
         </div>
         <div className="mt-8">
           {guides.length > 0 ? (

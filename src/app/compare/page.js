@@ -24,7 +24,8 @@ export default function ComparePage() {
   return (
     <div className="mx-auto max-w-6xl px-4 py-10">
       <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "Compare" }]} />
-      <h1 className="mt-4 text-3xl font-bold">Compare products</h1>
+      <p className="eyebrow mt-6">Side by side</p>
+      <h1 className="mt-2 text-3xl font-bold">Compare products</h1>
       <p className="mt-2 max-w-2xl text-muted">
         Add up to four products of the same type to the tray, then
         compare them side by side. The comparison link is shareable —

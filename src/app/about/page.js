@@ -48,7 +48,7 @@ export default function AboutPage() {
         </li>
         <li>
           Compare products within the same category, with the biggest
-          differences highlighted and missing data shown as “No data”
+          differences highlighted and missing data shown as “Not specified”
           rather than guessed.
         </li>
         <li>

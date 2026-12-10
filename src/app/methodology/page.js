@@ -47,7 +47,7 @@ export default function MethodologyPage() {
         Each product carries a verification status: verified against
         manufacturer specifications, verification pending, not yet
         verified, or disputed. A disputed product says so on its page.
-        Specifications that are not confirmed are shown as “No data” —
+        Specifications that are not confirmed are shown as “Not specified” —
         never filled in with a guess.
       </p>
 

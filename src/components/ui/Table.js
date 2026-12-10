@@ -6,11 +6,18 @@
  * @param {string[]} props.headers Column headings.
  * @param {import("react").ReactNode[][]} props.rows Rows of cells, one array per row.
  * @param {string} [props.caption] Accessible table caption.
+ * @param {boolean} [props.bare] When true, render without the bordered
+ *   card wrapper — for callers (e.g. SpecTable) that already provide
+ *   the surrounding border.
  * @returns {import("react").ReactElement}
  */
-export default function Table({ headers, rows, caption }) {
+export default function Table({ headers, rows, caption, bare = false }) {
   return (
-    <div className="overflow-x-auto rounded-xl border border-line shadow-sm">
+    <div
+      className={
+        bare ? "overflow-x-auto" : "overflow-x-auto rounded-xl border border-line shadow-sm"
+      }
+    >
       <table className="w-full border-collapse bg-white text-left text-sm">
         {caption ? <caption className="sr-only">{caption}</caption> : null}
         <thead>

@@ -41,7 +41,7 @@ export default function TermsPage() {
         specifications change, manufacturers revise their data, and
         mistakes happen. Always confirm a specification that matters to
         you with the manufacturer before buying. Specifications that are
-        not confirmed are shown as “No data”, and exact prices are
+        not confirmed are shown as “Not specified”, and exact prices are
         never displayed — only a relative position against similar
         products.
       </p>

@@ -45,7 +45,7 @@ test("boolean values render as Yes / No", () => {
   assert.equal(formatSpecValue(def("boolean"), row({ value_boolean: false })), "No");
 });
 
-test("list values join with commas; an empty list is None, not No data", () => {
+test("list values join with commas; an empty list is None, not Not specified", () => {
   assert.equal(
     formatSpecValue(def("list"), row({ value_json: ["RAID 0", "RAID 1"] })),
     "RAID 0, RAID 1",
@@ -64,7 +64,7 @@ test("value_display overrides the stored value", () => {
   );
 });
 
-test("missing values return null so the page shows No data", () => {
+test("missing values return null so the page shows Not specified", () => {
   assert.equal(formatSpecValue(def("text"), null), null);
   assert.equal(formatSpecValue(def("text"), undefined), null);
   assert.equal(formatSpecValue(def("number"), row({})), null);
