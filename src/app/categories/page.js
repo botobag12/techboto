@@ -81,7 +81,7 @@ export default async function CategoriesPage() {
         {categoriesError ? (
           <EmptyState
             title="Categories are unavailable right now"
-            description="The product catalogue could not be loaded. Check the Supabase connection and try again."
+            description="The product catalogue could not be loaded. Please try again in a moment."
           />
         ) : categories && categories.length > 0 ? (
           <div className="grid gap-6 md:grid-cols-2">
