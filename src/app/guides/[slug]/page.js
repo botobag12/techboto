@@ -3,10 +3,16 @@ import Breadcrumbs from "@/components/layout/Breadcrumbs";
 import JsonLd from "@/components/seo/JsonLd";
 import PortableText from "@/components/sanity/PortableText";
 import EditorialCard from "@/components/sanity/EditorialCard";
+import SourcesSection from "@/components/sanity/SourcesSection";
 import ProductCard from "@/components/products/ProductCard";
 import { SITE_URL } from "@/lib/site";
 import { sanityImageUrl } from "@/lib/sanity/images";
-import { formatPublishedDate, guideUrl } from "@/lib/sanity/urls";
+import {
+  formatPublishedDate,
+  guideUrl,
+  postCategoryLabel,
+  postUrl,
+} from "@/lib/sanity/urls";
 import {
   getGuideBySlug,
   getGuides,
@@ -147,8 +153,21 @@ export default async function GuidePage({ params }) {
   }
 
   const date = formatPublishedDate(guide.publishedAt);
+  const verifiedDate = formatPublishedDate(guide.lastVerifiedAt);
   const imageSrc = sanityImageUrl(guide.featuredImage, { width: 1200 });
   const steps = Array.isArray(guide.steps) ? guide.steps : [];
+
+  // Editor-picked related blogs (expanded references). A reference
+  // to an unpublished post dereferences to null — drop those.
+  const relatedBlogs = Array.isArray(guide.relatedBlogs)
+    ? guide.relatedBlogs.filter(Boolean)
+    : [];
+
+  // Byline parts, joined with " · " — any missing part is dropped
+  // rather than leaving a dangling separator.
+  const bylineParts = [];
+  if (date) bylineParts.push(`Published ${date}`);
+  if (verifiedDate) bylineParts.push(`Last verified ${verifiedDate}`);
 
   const breadcrumbJsonLd = {
     "@context": "https://schema.org",
@@ -220,8 +239,10 @@ export default async function GuidePage({ params }) {
         <h1 className="mt-2 text-3xl font-bold leading-tight md:text-4xl">
           {guide.title}
         </h1>
-        {date ? (
-          <p className="mt-3 text-sm text-muted">Published {date}</p>
+        {bylineParts.length > 0 ? (
+          <p className="mt-3 text-sm text-muted">
+            {bylineParts.join(" · ")}
+          </p>
         ) : null}
 
         {imageSrc ? (
@@ -272,6 +293,8 @@ export default async function GuidePage({ params }) {
         <div className="mt-2">
           <PortableText value={guide.body} />
         </div>
+
+        <SourcesSection sources={guide.sources} />
       </article>
 
       {relatedProducts.length > 0 ? (
@@ -297,6 +320,26 @@ export default async function GuidePage({ params }) {
                 item={relatedGuide}
                 href={guideUrl(relatedGuide.slug)}
                 categoryLabel={categoryName}
+              />
+            ))}
+          </div>
+        </section>
+      ) : null}
+      {relatedBlogs.length > 0 ? (
+        <section className="mt-16 border-t border-line pt-10">
+          <p className="eyebrow">Learn more</p>
+          <h2 className="mt-2 text-2xl font-bold">Related blogs</h2>
+          <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {relatedBlogs.map((relatedBlog) => (
+              <EditorialCard
+                key={relatedBlog._id}
+                item={relatedBlog}
+                href={postUrl(relatedBlog.slug)}
+                categoryLabel={
+                  relatedBlog.category
+                    ? postCategoryLabel(relatedBlog.category)
+                    : null
+                }
               />
             ))}
           </div>

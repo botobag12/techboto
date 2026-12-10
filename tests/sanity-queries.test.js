@@ -79,6 +79,34 @@ test("buildPostBySlugQuery: one post by slug, with body", () => {
   assert.equal(params.slug, "my-article");
 });
 
+const POST_DETAIL_FIELDS = [
+  "updatedAt",
+  "countryTargeting",
+  "primaryKeyword",
+  "secondaryKeywords",
+  "searchIntent",
+  "sources",
+  '"relatedBlogs": relatedBlogs[]->',
+  '"relatedGuides": relatedGuides[]->',
+];
+
+test("buildPostBySlugQuery: detail projection carries the §10 editorial fields", () => {
+  const { query } = buildPostBySlugQuery("my-article");
+  for (const field of POST_DETAIL_FIELDS) {
+    assert.ok(query.includes(field), `detail projection missing ${field}`);
+  }
+  // Expanded related blogs carry what EditorialCard needs.
+  assert.match(query, /relatedBlogs\[\]->\{\s*_id, title, "slug": slug\.current, excerpt, category\s*\}/s);
+  assert.match(query, /relatedGuides\[\]->\{\s*_id, title, "slug": slug\.current, excerpt, categorySlug\s*\}/s);
+});
+
+test("buildPostsQuery: listing projection never fetches the detail-only fields", () => {
+  const { query } = buildPostsQuery({});
+  for (const field of POST_DETAIL_FIELDS) {
+    assert.ok(!query.includes(field), `listing projection must not fetch ${field}`);
+  }
+});
+
 test("buildRelatedPostsQuery: same category, excludes self, newest first", () => {
   const { query, params } = buildRelatedPostsQuery({
     slug: "this-article",
@@ -118,6 +146,36 @@ test("buildGuideBySlugQuery: one guide by slug, with body and steps", () => {
   assert.ok(query.includes("body"));
   assert.ok(query.includes("steps"));
   assert.equal(params.slug, "choosing-a-camera");
+});
+
+const GUIDE_DETAIL_FIELDS = [
+  "lastVerifiedAt",
+  "targetAudience",
+  "buyingConsiderations",
+  "countryTargeting",
+  "primaryKeyword",
+  "secondaryKeywords",
+  "searchIntent",
+  "sources",
+  '"relatedBlogs": relatedBlogs[]->',
+  '"relatedGuides": relatedGuides[]->',
+];
+
+test("buildGuideBySlugQuery: detail projection carries the §10 editorial fields", () => {
+  const { query } = buildGuideBySlugQuery("choosing-a-camera");
+  for (const field of GUIDE_DETAIL_FIELDS) {
+    assert.ok(query.includes(field), `detail projection missing ${field}`);
+  }
+  // Expanded related blogs/guides carry what EditorialCard needs.
+  assert.match(query, /relatedBlogs\[\]->\{\s*_id, title, "slug": slug\.current, excerpt, category\s*\}/s);
+  assert.match(query, /relatedGuides\[\]->\{\s*_id, title, "slug": slug\.current, excerpt, categorySlug\s*\}/s);
+});
+
+test("buildGuidesQuery: listing projection never fetches the detail-only fields", () => {
+  const { query } = buildGuidesQuery({});
+  for (const field of GUIDE_DETAIL_FIELDS) {
+    assert.ok(!query.includes(field), `listing projection must not fetch ${field}`);
+  }
 });
 
 test("buildRelatedGuidesQuery: same categorySlug, excludes self", () => {

@@ -166,3 +166,47 @@ the shared `src/components/PageBanner.js` component.
   from assistive technology. No product page uses AI imagery.
 - Pages: `/categories`, `/compare` (index only), `/compatibility`,
   `/guides`, `/blog` (listing only).
+
+## 11. Phase 1 editorial visuals — AI-generated illustrations and diagrams (added 2026-12-10)
+
+Ten original visuals for the seven new Phase 1 drafts (content strategy §5):
+seven featured images and three in-article diagrams. All are clean,
+professional, flat vector-style technology illustrations in the TechBoto
+navy (#0F2D5C), white and light grey palette. All ten are **AI-generated
+editorial illustrations/diagrams** (Muse image generation, 2026-12-10),
+created from each article's own verified facts — ports, cables and
+relationships were checked against the article text before use, and every
+image was visually inspected. They are decorative and educational only:
+they are **not product photographs, do not depict any real product, and
+are never presented as real products**. No product page uses AI imagery;
+the neutral placeholder rule for missing product photos (§2.3) is
+unchanged. Local copies are kept at
+`~/workspace/techboto/editorial-drafts/visuals/` (not in the repo); the
+files were uploaded as Sanity image assets and attached to the drafts
+(still drafts — nothing was published).
+
+| File | Article (draft) | What it shows |
+|---|---|---|
+| `usb-c-docking-station-complete-guide-featured.webp` | USB-C Docking Station Complete Guide (`usb-c-docking-station-complete-guide`) | Laptop connected by one cable to a docking station with two monitors, keyboard and external drive |
+| `how-to-choose-a-usb-c-docking-station-featured.webp` | How to Choose a USB-C Docking Station (`how-to-choose-a-usb-c-docking-station`) | Desk setup with a dock and a checklist motif; no readable text |
+| `what-is-a-usb-c-docking-station-featured.webp` | What Is a USB-C Docking Station? (`what-is-a-usb-c-docking-station`) | Docking station with labelled ports: HDMI, DisplayPort, USB-A, USB-C, Ethernet, card reader |
+| `what-is-a-usb-c-docking-station-diagram.webp` | Same post (diagram, last block of the body) | Connection diagram: laptop → one USB-C cable → dock → two monitors, external drive, wired network, charger (video via DisplayPort Alt Mode, power via USB Power Delivery, as the article states) |
+| `nas-storage-complete-guide-featured.webp` | NAS Storage Complete Guide (`nas-storage-complete-guide`) | NAS box on a home network with laptop, phone and TV connected |
+| `how-to-choose-a-nas-hard-drive-featured.webp` | How to Choose a NAS Hard Drive (`how-to-choose-a-nas-hard-drive`) | NAS-rated hard drives and drive bays, with a checklist motif |
+| `what-is-nas-featured.webp` | What Is NAS? (`what-is-nas`) | NAS device connected to a laptop, phone and TV over a home network |
+| `what-is-nas-diagram.webp` | Same post (diagram, last block of the body) | Architecture diagram: home router → NAS box with drive bays → laptop, phone, TV (NAS sits on the home network, devices reach it over the network, as the article states) |
+| `hdd-vs-ssd-for-nas-featured.webp` | HDD vs SSD for NAS (`hdd-vs-ssd-for-nas`) | A hard disk drive and a solid-state drive side by side |
+| `hdd-vs-ssd-for-nas-diagram.webp` | Same post (diagram, last block of the body) | HDD cut open showing spinning platters and a read/write head vs SSD showing flash chips and no moving parts (the real differences from the article: moving parts, speed, capacity per cost, noise, endurance — no invented figures) |
+
+- All images are 2048×1152 WebP (16:9). Each featured image is set as the
+  draft's `featuredImage` with descriptive alt text; each diagram is an
+  inline image block at the end of the draft's body, with alt text that the
+  frontend renders as the figure caption and that states it is an
+  illustration.
+- Sanity asset IDs (short form): `26e4154b…` (dock complete guide),
+  `99921078…` (how to choose a dock), `c1b4c99e…` / `6bb6ffc9…`
+  (what is a dock, featured / diagram), `6d30178f…` (NAS complete guide),
+  `daf8f160…` (NAS hard drive guide), `e988db4a…` / `f7569309…` (what is
+  NAS, featured / diagram), `a67042b4…` / `bb41ee35…` (HDD vs SSD,
+  featured / diagram). Full IDs are in `/tmp/visual-assets.json` and
+  `/tmp/visual-attach.json`.

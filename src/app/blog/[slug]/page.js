@@ -3,10 +3,12 @@ import Breadcrumbs from "@/components/layout/Breadcrumbs";
 import JsonLd from "@/components/seo/JsonLd";
 import PortableText from "@/components/sanity/PortableText";
 import EditorialCard from "@/components/sanity/EditorialCard";
+import SourcesSection from "@/components/sanity/SourcesSection";
 import { SITE_URL } from "@/lib/site";
 import { sanityImageUrl } from "@/lib/sanity/images";
 import {
   formatPublishedDate,
+  guideUrl,
   postCategoryLabel,
   postUrl,
 } from "@/lib/sanity/urls";
@@ -104,10 +106,24 @@ export default async function BlogArticlePage({ params }) {
   }
 
   const date = formatPublishedDate(post.publishedAt);
+  const updatedDate = formatPublishedDate(post.updatedAt);
   const categoryLabel = post.category
     ? postCategoryLabel(post.category)
     : null;
   const imageSrc = sanityImageUrl(post.featuredImage, { width: 1200 });
+
+  // Editor-picked related guides (expanded references). A reference
+  // to an unpublished guide dereferences to null — drop those.
+  const relatedGuides = Array.isArray(post.relatedGuides)
+    ? post.relatedGuides.filter(Boolean)
+    : [];
+
+  // Byline parts, joined with " · " — any missing part is dropped
+  // rather than leaving a dangling separator.
+  const bylineParts = [];
+  if (post.author) bylineParts.push(`By ${post.author}`);
+  if (date) bylineParts.push(date);
+  if (updatedDate) bylineParts.push(`Updated ${updatedDate}`);
 
   const breadcrumbJsonLd = {
     "@context": "https://schema.org",
@@ -164,11 +180,11 @@ export default async function BlogArticlePage({ params }) {
         <h1 className="mt-2 text-3xl font-bold leading-tight md:text-4xl">
           {post.title}
         </h1>
-        <p className="mt-3 text-sm text-muted">
-          {post.author ? <>By {post.author}</> : null}
-          {post.author && date ? " · " : null}
-          {date}
-        </p>
+        {bylineParts.length > 0 ? (
+          <p className="mt-3 text-sm text-muted">
+            {bylineParts.join(" · ")}
+          </p>
+        ) : null}
 
         {imageSrc ? (
           <figure className="mt-6 overflow-hidden rounded-xl border border-line bg-surface shadow-sm">
@@ -190,6 +206,8 @@ export default async function BlogArticlePage({ params }) {
         <div className="mt-2">
           <PortableText value={post.body} />
         </div>
+
+        <SourcesSection sources={post.sources} />
       </article>
 
       {related.length > 0 ? (
@@ -207,6 +225,22 @@ export default async function BlogArticlePage({ params }) {
                     ? postCategoryLabel(relatedPost.category)
                     : null
                 }
+              />
+            ))}
+          </div>
+        </section>
+      ) : null}
+
+      {relatedGuides.length > 0 ? (
+        <section className="mt-16 border-t border-line pt-10">
+          <p className="eyebrow">Buying guides</p>
+          <h2 className="mt-2 text-2xl font-bold">Related guides</h2>
+          <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {relatedGuides.map((relatedGuide) => (
+              <EditorialCard
+                key={relatedGuide._id}
+                item={relatedGuide}
+                href={guideUrl(relatedGuide.slug)}
               />
             ))}
           </div>

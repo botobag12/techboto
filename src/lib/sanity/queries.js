@@ -19,13 +19,30 @@ const POST_LISTING_PROJECTION = `_id, title, "slug": slug.current, excerpt,
   category, author, publishedAt, seoTitle, seoDescription,
   featuredImage, relatedProductSlugs`;
 
-const POST_DETAIL_PROJECTION = `${POST_LISTING_PROJECTION}, body`;
+const POST_DETAIL_PROJECTION = `${POST_LISTING_PROJECTION}, body,
+  updatedAt, countryTargeting, primaryKeyword, secondaryKeywords,
+  searchIntent, sources,
+  "relatedBlogs": relatedBlogs[]->{
+    _id, title, "slug": slug.current, excerpt, category
+  },
+  "relatedGuides": relatedGuides[]->{
+    _id, title, "slug": slug.current, excerpt, categorySlug
+  }`;
 
 const GUIDE_LISTING_PROJECTION = `_id, title, "slug": slug.current, excerpt,
   categorySlug, publishedAt, seoTitle, seoDescription,
   featuredImage, steps, relatedProductSlugs`;
 
-const GUIDE_DETAIL_PROJECTION = `${GUIDE_LISTING_PROJECTION}, body`;
+const GUIDE_DETAIL_PROJECTION = `${GUIDE_LISTING_PROJECTION}, body,
+  lastVerifiedAt, targetAudience, buyingConsiderations,
+  countryTargeting, primaryKeyword, secondaryKeywords,
+  searchIntent, sources,
+  "relatedBlogs": relatedBlogs[]->{
+    _id, title, "slug": slug.current, excerpt, category
+  },
+  "relatedGuides": relatedGuides[]->{
+    _id, title, "slug": slug.current, excerpt, categorySlug
+  }`;
 
 /**
  * Published posts, newest first, optionally filtered by editorial
