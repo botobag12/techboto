@@ -78,3 +78,24 @@
     font-variant-numeric: tabular-nums;
   }
 }
+
+/*
+ * Scroll-reveal (src/components/Reveal.js): below-the-fold content
+ * is hidden only once JavaScript has mounted — the `js-reveal`
+ * class is added to <html> by the Reveal ref callback when the
+ * first Reveal mounts in the browser. Without JavaScript the class
+ * never appears and everything stays visible. With reduced motion,
+ * revealed content is shown immediately with no animation.
+ */
+html.js-reveal .reveal:not(.reveal-visible) {
+  opacity: 0;
+  transform: translateY(1rem);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    transition: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}

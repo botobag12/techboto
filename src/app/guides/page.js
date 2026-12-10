@@ -3,6 +3,7 @@ import Breadcrumbs from "@/components/layout/Breadcrumbs";
 import EmptyState from "@/components/ui/EmptyState";
 import EditorialCard from "@/components/sanity/EditorialCard";
 import PageBanner from "@/components/PageBanner";
+import Reveal from "@/components/Reveal";
 import { guideUrl } from "@/lib/sanity/urls";
 import { getGuides } from "@/lib/sanity/queries";
 import { getCategories } from "@/lib/products/queries";
@@ -102,6 +103,7 @@ export default async function GuidesPage() {
       ) : (
         <>
           {featured ? (
+            <Reveal>
             <section className="mt-10" aria-label="Featured guide">
               <p className="eyebrow">Featured guide</p>
               <div className="mt-4">
@@ -115,13 +117,12 @@ export default async function GuidesPage() {
                 />
               </div>
             </section>
+            </Reveal>
           ) : null}
 
           {[...groups.entries()].map(([categorySlug, groupGuides]) => (
-            <section
-              key={categorySlug}
-              className="mt-12 border-t border-line pt-10"
-            >
+            <Reveal key={categorySlug}>
+            <section className="mt-12 border-t border-line pt-10">
               <div className="flex flex-wrap items-end justify-between gap-4">
                 <h2 className="text-2xl font-bold">
                   {categoryNames[categorySlug] || categorySlug}
@@ -148,6 +149,7 @@ export default async function GuidesPage() {
                 ))}
               </div>
             </section>
+            </Reveal>
           ))}
         </>
       )}

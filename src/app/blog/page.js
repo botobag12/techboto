@@ -5,6 +5,7 @@ import EmptyState from "@/components/ui/EmptyState";
 import Pagination from "@/components/ui/Pagination";
 import EditorialCard from "@/components/sanity/EditorialCard";
 import PageBanner from "@/components/PageBanner";
+import Reveal from "@/components/Reveal";
 import {
   POST_CATEGORIES,
   blogCategoryUrl,
@@ -132,6 +133,7 @@ async function BlogList({ searchParams }) {
         {category ? ` in ${postCategoryLabel(category)}` : ""}.
       </p>
 
+      <Reveal>
       <div className="mt-4 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {posts.map((post) => (
           <EditorialCard
@@ -142,6 +144,7 @@ async function BlogList({ searchParams }) {
           />
         ))}
       </div>
+      </Reveal>
 
       <div className="mt-8">
         <Pagination

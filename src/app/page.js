@@ -6,6 +6,7 @@ import JsonLd from "@/components/seo/JsonLd";
 import CategoryCard from "@/components/products/CategoryCard";
 import ProductCard from "@/components/products/ProductCard";
 import FeaturedComparisonCard from "@/components/compare/FeaturedComparisonCard";
+import Reveal from "@/components/Reveal";
 import { pickFeaturedComparisons } from "@/lib/compare/featured";
 import { SITE_URL } from "@/lib/site";
 import {
@@ -277,6 +278,7 @@ export default async function Home() {
       ) : null}
 
       {/* Categories */}
+      <Reveal>
       <section className="mx-auto max-w-6xl px-4 py-14 md:py-16">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
@@ -308,6 +310,7 @@ export default async function Home() {
           )}
         </div>
       </section>
+      </Reveal>
 
       {/* Featured products — one per category, the newest verified
           product in each. Real live data; an honest empty state
@@ -328,8 +331,14 @@ export default async function Home() {
               />
             ) : featuredProducts.length > 0 ? (
               <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-                {featuredProducts.map((product) => (
-                  <ProductCard key={product.id} product={product} />
+                {featuredProducts.map((product, index) => (
+                  <Reveal
+                    key={product.id}
+                    delay={Math.min(index * 70, 350)}
+                    className="h-full"
+                  >
+                    <ProductCard product={product} />
+                  </Reveal>
                 ))}
               </div>
             ) : (
@@ -363,8 +372,14 @@ export default async function Home() {
             />
           ) : recentlyAdded.length > 0 ? (
             <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-              {recentlyAdded.map((product) => (
-                <ProductCard key={product.id} product={product} />
+              {recentlyAdded.map((product, index) => (
+                <Reveal
+                  key={product.id}
+                  delay={Math.min(index * 70, 350)}
+                  className="h-full"
+                >
+                  <ProductCard product={product} />
+                </Reveal>
               ))}
             </div>
           ) : (
@@ -406,6 +421,7 @@ export default async function Home() {
               }
             />
           ) : featuredComparisons.length > 0 ? (
+            <Reveal>
             <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
               {featuredComparisons.map((pair) => (
                 <FeaturedComparisonCard
@@ -415,6 +431,7 @@ export default async function Home() {
                 />
               ))}
             </div>
+            </Reveal>
           ) : (
             <EmptyState
               title="No featured comparisons yet"
@@ -430,6 +447,7 @@ export default async function Home() {
       </section>
 
       {/* Compatibility entry point */}
+      <Reveal>
       <section className="border-t border-line bg-surface">
         <div className="mx-auto max-w-6xl px-4 py-14 md:py-16">
           <div className="overflow-hidden rounded-2xl bg-brand px-6 py-10 text-white shadow-md md:px-10 md:py-12">
@@ -455,6 +473,7 @@ export default async function Home() {
           </div>
         </div>
       </section>
+      </Reveal>
 
       {/* Buying guides — editorial content (Sanity, Phase 7). */}
       <section className="mx-auto max-w-6xl px-4 py-14 md:py-16">
@@ -470,13 +489,19 @@ export default async function Home() {
         <div className="mt-8">
           {guides.length > 0 ? (
             <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-              {guides.map((guide) => (
-                <Card
+              {guides.map((guide, index) => (
+                <Reveal
                   key={guide._id}
-                  title={guide.title}
-                  description={guide.excerpt}
-                  href={`/guides/${guide.slug}`}
-                />
+                  delay={Math.min(index * 70, 350)}
+                  className="h-full"
+                >
+                  <Card
+                    className="h-full"
+                    title={guide.title}
+                    description={guide.excerpt}
+                    href={`/guides/${guide.slug}`}
+                  />
+                </Reveal>
               ))}
             </div>
           ) : (
@@ -489,6 +514,7 @@ export default async function Home() {
       </section>
 
       {/* How it works */}
+      <Reveal>
       <section className="border-t border-line bg-surface">
         <div className="mx-auto max-w-6xl px-4 py-14 md:py-16">
           <p className="eyebrow">How it works</p>
@@ -508,6 +534,7 @@ export default async function Home() {
           </div>
         </div>
       </section>
+      </Reveal>
     </div>
   );
 }

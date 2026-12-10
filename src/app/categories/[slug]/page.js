@@ -8,6 +8,7 @@ import { SITE_URL } from "@/lib/site";
 import ProductCard from "@/components/products/ProductCard";
 import NoProductsYet from "@/components/products/NoProductsYet";
 import CategoryFilters from "@/components/products/CategoryFilters";
+import Reveal from "@/components/Reveal";
 import {
   getCategories,
   getCategoryBySlug,
@@ -204,8 +205,14 @@ async function CategoryProducts({ category, searchParams }) {
       <div className="mt-4">
         {products.length > 0 ? (
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {products.map((product) => (
-              <ProductCard key={product.id} product={product} />
+            {products.map((product, index) => (
+              <Reveal
+                key={product.id}
+                delay={Math.min(index * 70, 350)}
+                className="h-full"
+              >
+                <ProductCard product={product} />
+              </Reveal>
             ))}
           </div>
         ) : (

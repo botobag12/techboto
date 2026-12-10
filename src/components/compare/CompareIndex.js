@@ -3,6 +3,7 @@
 import Link from "next/link";
 import Button from "@/components/ui/Button";
 import EmptyState from "@/components/ui/EmptyState";
+import Reveal from "@/components/Reveal";
 import ProductThumb from "@/components/products/ProductThumb";
 import { useCompare } from "./CompareContext";
 
@@ -35,6 +36,7 @@ export default function CompareIndex() {
 
   return (
     <div>
+      <Reveal>
       <ul className="space-y-3">
         {items.map((item) => (
           <li
@@ -76,6 +78,7 @@ export default function CompareIndex() {
           </li>
         ))}
       </ul>
+      </Reveal>
 
       <div className="mt-6 flex flex-wrap items-center gap-3">
         {compareHref ? (

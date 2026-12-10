@@ -9,6 +9,7 @@ import ProductCard, { PRICE_POSITION_LABELS } from "@/components/products/Produc
 import CompareToggle from "@/components/compare/CompareToggle";
 import CompatibilityModal from "@/components/compatibility/CompatibilityModal";
 import SpecTable from "@/components/products/SpecTable";
+import Reveal from "@/components/Reveal";
 import { formatSpecValues } from "@/lib/products/spec-values";
 import { getKeyFeatures } from "@/lib/products/key-features";
 import {
@@ -329,6 +330,7 @@ export default async function ProductPage({ params }) {
       </div>
 
       {keyFeatures.length > 0 ? (
+        <Reveal>
         <section
           className="mt-12 rounded-xl border border-line bg-surface px-6 py-6"
           aria-labelledby="key-features-heading"
@@ -346,8 +348,10 @@ export default async function ProductPage({ params }) {
             ))}
           </dl>
         </section>
+        </Reveal>
       ) : null}
 
+      <Reveal>
       <section className="mt-12 border-t border-line pt-10" aria-labelledby="specifications-heading">
         <h2 id="specifications-heading" className="text-2xl font-bold">
           Specifications
@@ -362,8 +366,10 @@ export default async function ProductPage({ params }) {
           </p>
         )}
       </section>
+      </Reveal>
 
       {compareWith.length > 0 ? (
+        <Reveal>
         <section className="mt-12 border-t border-line pt-10" aria-labelledby="compare-with-heading">
           <p className="eyebrow">Compare</p>
           <h2 id="compare-with-heading" className="mt-2 text-2xl font-bold">
@@ -380,8 +386,10 @@ export default async function ProductPage({ params }) {
             ))}
           </div>
         </section>
+        </Reveal>
       ) : null}
 
+      <Reveal>
       <section className="mt-12 border-t border-line pt-10" aria-labelledby="sources-heading">
         <h2 id="sources-heading" className="text-2xl font-bold">
           Sources
@@ -422,8 +430,10 @@ export default async function ProductPage({ params }) {
           </p>
         )}
       </section>
+      </Reveal>
 
       {related.length > 0 ? (
+        <Reveal>
         <section className="mt-12 border-t border-line pt-10" aria-labelledby="related-heading">
           <h2 id="related-heading" className="text-2xl font-bold">
             Related products
@@ -434,6 +444,7 @@ export default async function ProductPage({ params }) {
             ))}
           </div>
         </section>
+        </Reveal>
       ) : null}
     </div>
   );

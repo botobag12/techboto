@@ -5,6 +5,8 @@ import Link from "next/link";
 import ProductThumb from "@/components/products/ProductThumb";
 import CompatibilityModal from "@/components/compatibility/CompatibilityModal";
 import CompatibilityResult from "@/components/compatibility/CompatibilityResult";
+import Reveal from "@/components/Reveal";
+import SelectedProductShowcase from "@/components/compatibility/SelectedProductShowcase";
 import DeviceSpecFields from "@/components/compatibility/DeviceSpecFields";
 import EmptyState from "@/components/ui/EmptyState";
 import {
@@ -79,11 +81,27 @@ export default function CompatibilityChecker({
   const [error, setError] = useState(null);
   const [copied, setCopied] = useState(false);
   const [selectedProfileId, setSelectedProfileId] = useState(null);
+  // Specifications for the selected-product panel, loaded from
+  // /api/products/[slug]/specifications when the selection
+  // changes. The photo needs no fetch — the picker product view
+  // already carries the full primary-image URL. The slug is stored
+  // with the data so the render below can tell stale specs (for
+  // the previous product) from current ones without setting state
+  // inside the fetch effect.
+  const [specsState, setSpecsState] = useState({
+    slug: null,
+    status: "idle",
+    definitions: [],
+    values: {},
+  });
   const autoRan = useRef(false);
-  // Step 2 (the inline questions) and step 3 (the inline result):
+  // The selected-product panel and step 3 (the inline result):
   // the view travels to them on its own, so the user never has to
-  // drag or scroll anywhere in this flow.
-  const step2Ref = useRef(null);
+  // drag or scroll anywhere in this flow. Closing the device modal
+  // scrolls to the panel, which sits directly above the inline
+  // questions, so the photo and specifications are what the user
+  // sees first.
+  const showcaseRef = useRef(null);
   const resultRef = useRef(null);
 
   const selectedProduct = useMemo(
@@ -184,6 +202,51 @@ export default function CompatibilityChecker({
     }
   }, [result]);
 
+  // Load the selected product's specifications for the panel above
+  // the questions. A slow or failed load never blocks the check —
+  // the panel shows a loading line, then the honest "unavailable"
+  // copy. The cancelled flag drops a late response when the user
+  // has already picked another product. State is only set in the
+  // fetch callbacks, never synchronously in the effect body; the
+  // render below treats data for another slug as still loading.
+  useEffect(() => {
+    if (!selectedProduct) return;
+    const slug = selectedProduct.slug;
+    let cancelled = false;
+    fetch(`/api/products/${encodeURIComponent(slug)}/specifications`)
+      .then((response) => response.json())
+      .then((payload) => {
+        if (cancelled) return;
+        if (payload.ok) {
+          setSpecsState({
+            slug,
+            status: "ready",
+            definitions: payload.definitions ?? [],
+            values: payload.values ?? {},
+          });
+        } else {
+          setSpecsState({
+            slug,
+            status: "error",
+            definitions: [],
+            values: {},
+          });
+        }
+      })
+      .catch(() => {
+        if (cancelled) return;
+        setSpecsState({
+          slug,
+          status: "error",
+          definitions: [],
+          values: {},
+        });
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [selectedProduct]);
+
   /**
    * Select a product to check AND open the modal for it right
    * away, keeping the answers the new product's category also
@@ -216,16 +279,18 @@ export default function CompatibilityChecker({
 
   /**
    * Close the modal. The selection stays, and the view travels
-   * quickly to the inline questions below, so the user can carry
-   * on there without scrolling — the fallback when the pop-up is
-   * not what they want. Stable on purpose: the modal's dialog
-   * effect depends on this callback.
+   * quickly to the selected-product panel above the inline
+   * questions, so the user sees the product and its
+   * specifications first and can carry on below without
+   * scrolling — the fallback when the pop-up is not what they
+   * want. Stable on purpose: the modal's dialog effect depends
+   * on this callback.
    * @returns {void}
    */
   const closeModal = useCallback(() => {
     setPicker((current) => closeModalState(current));
-    if (step2Ref.current) {
-      step2Ref.current.scrollIntoView({ behavior: "smooth", block: "start" });
+    if (showcaseRef.current) {
+      showcaseRef.current.scrollIntoView({ behavior: "smooth", block: "start" });
     }
   }, []);
 
@@ -348,6 +413,7 @@ export default function CompatibilityChecker({
             />
           </div>
         ) : (
+          <Reveal>
           <ul className="mt-4 grid grid-cols-2 gap-3 lg:grid-cols-3">
             {visibleProducts.map((product) => {
               const isSelected = product.slug === selectedSlug;
@@ -387,13 +453,40 @@ export default function CompatibilityChecker({
               );
             })}
           </ul>
+          </Reveal>
         )}
       </section>
 
       {selectedProduct && workflow ? (
         <>
+          {/* The selected product, big: full-width photo with its
+              specifications grouped by area, like the compare
+              table. Closing the modal scrolls to this panel.
+              Specs for a previous product read as still loading
+              until the new product's fetch lands — never stale. */}
+          <div ref={showcaseRef}>
+            <SelectedProductShowcase
+              product={selectedProduct}
+              specsStatus={
+                specsState.slug === selectedProduct.slug
+                  ? specsState.status
+                  : "loading"
+              }
+              definitions={
+                specsState.slug === selectedProduct.slug
+                  ? specsState.definitions
+                  : []
+              }
+              values={
+                specsState.slug === selectedProduct.slug
+                  ? specsState.values
+                  : {}
+              }
+            />
+          </div>
+
           {/* Step 2 — your machine */}
-          <section aria-labelledby="your-machine" className="mt-10" ref={step2Ref}>
+          <section aria-labelledby="your-machine" className="mt-10">
             <h2 id="your-machine" className="text-xl font-semibold text-ink">
               2. Tell us about your machine
             </h2>
