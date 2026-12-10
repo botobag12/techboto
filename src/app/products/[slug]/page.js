@@ -6,6 +6,7 @@ import Badge from "@/components/ui/Badge";
 import JsonLd from "@/components/seo/JsonLd";
 import { SITE_URL } from "@/lib/site";
 import ProductCard, { PRICE_POSITION_LABELS } from "@/components/products/ProductCard";
+import CompareToggle from "@/components/compare/CompareToggle";
 import SpecTable from "@/components/products/SpecTable";
 import { formatSpecValues } from "@/lib/products/spec-values";
 import {
@@ -217,6 +218,10 @@ export default async function ProductPage({ params }) {
           {verificationLabel}
         </Badge>
         {priceLabel ? <Badge tone="neutral">{priceLabel}</Badge> : null}
+      </div>
+
+      <div className="mt-4">
+        <CompareToggle product={product} size="md" />
       </div>
 
       <h1 className="mt-2 text-3xl font-bold">

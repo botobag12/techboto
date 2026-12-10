@@ -30,6 +30,51 @@ export const searchQuerySchema = z.object({
   perPage: z.coerce.number().int().min(1).max(100).default(24),
 });
 
+// --- Comparison (Phase 5) -------------------------------------------------
+// A product slug is lowercase letters and digits, hyphen-separated.
+// The compare-page URL joins 2–4 unique slugs with "+" — "+" is not a
+// valid slug character, so the join is unambiguous, and the slugs are
+// sorted alphabetically for a canonical, shareable order (see
+// src/lib/compare/slug.js). The tray is client-side state only (no
+// database rows), so its item id is a plain string, not a UUID — the
+// design-system sample products use non-UUID ids and must round-trip
+// through the tray too.
+
+export const productSlugSchema = z
+  .string()
+  .regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/, {
+    message: "must be a lowercase, hyphen-separated product slug",
+  });
+
+export const compareSlugSchema = z
+  .string()
+  .min(1)
+  .max(1000)
+  .refine(
+    (value) => {
+      const parts = value.split("+");
+      if (parts.length < 2 || parts.length > 4) return false;
+      if (new Set(parts).size !== parts.length) return false;
+      return parts.every((part) => productSlugSchema.safeParse(part).success);
+    },
+    {
+      message:
+        "a comparison URL lists 2 to 4 unique product slugs separated by +",
+    },
+  );
+
+export const compareTrayItemSchema = z.object({
+  id: z.string().min(1).max(100),
+  slug: productSlugSchema,
+  name: z.string().min(1).max(200),
+  model: z.string().max(200).nullable(),
+  brandName: z.string().max(200).nullable(),
+  imageSrc: z.string().max(500).nullable(),
+  imageAlt: z.string().max(500).nullable(),
+});
+
+export const compareTraySchema = z.array(compareTrayItemSchema).max(4);
+
 // --- Reported data issues (public submit; see reported_data_issues) --------
 // Mirrors the CHECKs in migration 0007: issue_type and status enums,
 // description required. The reporter email is required for anonymous

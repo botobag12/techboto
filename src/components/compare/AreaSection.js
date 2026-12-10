@@ -1,0 +1,137 @@
+import Badge from "@/components/ui/Badge";
+
+/**
+ * AreaSection — one area of the full comparison table (e.g. Imaging,
+ * Power). A collapsible section (native details/summary, so it works
+ * without JavaScript); rows where the products differ are tinted so
+ * the differences stand out at a glance. A missing value renders as
+ * "No data" and never counts for or against a product. The sole
+ * leader of a specification is marked "Best"; tied leaders are
+ * marked "Joint best". Specifications that are not comparable
+ * (is_comparable is false) are shown for reference and marked
+ * "Not compared".
+ * @param {object} props
+ * @param {import("@/lib/compare/engine").AreaComparison} props.areaComparison
+ * @param {Array<import("@/lib/products/queries").Product>} props.products
+ * @returns {import("react").ReactElement}
+ */
+export default function AreaSection({ areaComparison, products }) {
+  const { area, rows, leaderProductIds, wins } = areaComparison;
+  const leaderName = leaderProductIds
+    ? products.find((product) => product.id === leaderProductIds[0])?.name
+    : null;
+  const leaderWins = leaderProductIds ? wins[leaderProductIds[0]] : 0;
+  const comparableRows = rows.filter(
+    (row) => row.status !== "not-compared",
+  ).length;
+  const hasNotCompared = rows.some((row) => row.status === "not-compared");
+
+  const leaderLine = leaderName
+    ? `Leads this area: ${leaderName} (${leaderWins} of ${comparableRows} specifications)`
+    : comparableRows === 0
+      ? "Nothing in this area is compared."
+      : "No single leader in this area.";
+
+  return (
+    <details open className="rounded-lg border border-line">
+      <summary className="cursor-pointer rounded-lg bg-surface px-4 py-3">
+        <span className="font-semibold text-ink">{area}</span>
+        <span className="ml-2 text-sm font-normal text-muted">
+          {leaderLine}
+        </span>
+      </summary>
+      <div className="overflow-x-auto border-t border-line">
+        <table className="w-full border-collapse bg-white text-left text-sm">
+          <caption className="sr-only">{`${area} specifications compared`}</caption>
+          <thead>
+            <tr className="border-b border-line bg-surface">
+              <th
+                scope="col"
+                className="sticky left-0 bg-surface px-4 py-3 font-semibold text-ink"
+              >
+                Specification
+              </th>
+              {products.map((product) => (
+                <th
+                  key={product.id}
+                  scope="col"
+                  className="px-4 py-3 font-semibold text-ink"
+                >
+                  {product.name}
+                </th>
+              ))}
+            </tr>
+          </thead>
+          <tbody>
+            {rows.map((row) => {
+              const differs = row.status === "different";
+              const rowClass = differs
+                ? "border-b border-line bg-brand-soft last:border-b-0"
+                : "border-b border-line last:border-b-0";
+              const firstCellClass = differs
+                ? "sticky left-0 bg-brand-soft px-4 py-3 font-medium text-ink"
+                : "sticky left-0 bg-white px-4 py-3 font-medium text-ink";
+              const label = row.definition.unit
+                ? `${row.definition.label} (${row.definition.unit})`
+                : row.definition.label;
+              return (
+                <tr key={row.definition.key} className={rowClass}>
+                  <th scope="row" className={firstCellClass}>
+                    {label}
+                    {row.status === "not-compared" ? (
+                      <span className="mt-1 block">
+                        <Badge tone="neutral">Not compared</Badge>
+                      </span>
+                    ) : null}
+                  </th>
+                  {row.values.map((value) => {
+                    const isSoleLeader =
+                      row.leaderProductIds.length === 1 &&
+                      row.leaderProductIds[0] === value.productId;
+                    const isJointLeader =
+                      row.leaderProductIds.length > 1 &&
+                      row.leaderProductIds.includes(value.productId);
+                    return (
+                      <td
+                        key={value.productId}
+                        className="tnum px-4 py-3 align-top"
+                      >
+                        {value.present ? (
+                          <>
+                            <span
+                              className={isSoleLeader ? "font-semibold" : ""}
+                            >
+                              {value.display}
+                            </span>
+                            {isSoleLeader ? (
+                              <span className="mt-1 block">
+                                <Badge tone="navy">Best</Badge>
+                              </span>
+                            ) : null}
+                            {isJointLeader ? (
+                              <span className="mt-1 block">
+                                <Badge tone="neutral">Joint best</Badge>
+                              </span>
+                            ) : null}
+                          </>
+                        ) : (
+                          <span className="text-muted">No data</span>
+                        )}
+                      </td>
+                    );
+                  })}
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+      </div>
+      {hasNotCompared ? (
+        <p className="border-t border-line px-4 py-3 text-sm text-muted">
+          Specifications marked “Not compared” are shown for reference;
+          they are not part of the difference calculation.
+        </p>
+      ) : null}
+    </details>
+  );
+}

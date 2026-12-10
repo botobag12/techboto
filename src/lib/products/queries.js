@@ -247,6 +247,23 @@ export async function getProductTypes(categoryId) {
 }
 
 /**
+ * One active product type by id, or null.
+ * @param {string} id
+ * @returns {Promise<ProductType|null>}
+ */
+export async function getProductTypeById(id) {
+  const supabase = await getSupabaseServerClient();
+  const { data, error } = await supabase
+    .from("product_types")
+    .select(PRODUCT_TYPE_COLUMNS)
+    .eq("id", id)
+    .eq("is_active", true)
+    .maybeSingle();
+  if (error) throw error;
+  return /** @type {ProductType|null} */ (data);
+}
+
+/**
  * Specification definitions for a product type, in display order.
  * @param {string} productTypeId
  * @returns {Promise<SpecificationDefinition[]>}

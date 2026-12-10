@@ -1,5 +1,6 @@
 import Card from "@/components/ui/Card";
 import Badge from "@/components/ui/Badge";
+import CompareToggle from "@/components/compare/CompareToggle";
 import { productCardImage } from "@/lib/products/media";
 
 export const PRICE_POSITION_LABELS = {
@@ -16,7 +17,10 @@ export const PRICE_POSITION_LABELS = {
  * and the relative price position only — never an exact price
  * (PROJECT_REQUIREMENTS.md §10). The whole card links to the product
  * detail page (`/products/[slug]`, built in a later Phase 3 slice);
- * with no published products yet, no card is rendered.
+ * with no published products yet, no card is rendered. The compare
+ * toggle (Phase 5) sits outside the card link, over the top-right
+ * corner, so adding a product to the comparison tray never
+ * navigates away.
  * @param {object} props
  * @param {import("@/lib/products/queries").Product} props.product
  * @returns {import("react").ReactElement}
@@ -29,7 +33,11 @@ export default function ProductCard({ product }) {
   const image = productCardImage(product);
 
   return (
-    <Card href={`/products/${product.slug}`}>
+    // The compare toggle sits outside the card link (a button inside
+    // a link is invalid HTML) and is positioned over the card's
+    // top-right corner; it never navigates to the product page.
+    <div className="relative">
+      <Card href={`/products/${product.slug}`}>
       {image ? (
         <div className="mb-4 overflow-hidden rounded-lg border border-line bg-surface">
           {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -67,6 +75,10 @@ export default function ProductCard({ product }) {
           <Badge tone="neutral">{priceLabel}</Badge>
         </p>
       ) : null}
-    </Card>
+      </Card>
+      <div className="absolute right-3 top-3">
+        <CompareToggle product={product} />
+      </div>
+    </div>
   );
 }

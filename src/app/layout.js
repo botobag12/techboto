@@ -1,5 +1,7 @@
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
+import { CompareProvider } from "@/components/compare/CompareContext";
+import CompareTray from "@/components/compare/CompareTray";
 import { SITE_URL } from "@/lib/site";
 import "./globals.css";
 
@@ -35,9 +37,12 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <body className="flex min-h-screen flex-col">
-        <Header />
-        <main className="flex-1">{children}</main>
-        <Footer />
+        <CompareProvider>
+          <Header />
+          <main className="flex-1">{children}</main>
+          <CompareTray />
+          <Footer />
+        </CompareProvider>
       </body>
     </html>
   );
