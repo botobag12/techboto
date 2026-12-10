@@ -1,10 +1,13 @@
 import Link from "next/link";
-import Breadcrumbs from "@/components/layout/Breadcrumbs";
+import PolicyPage, {
+  PolicyParagraph,
+  PolicySection,
+} from "@/components/legal/PolicyPage";
 
 export const metadata = {
-  title: "Privacy policy",
+  title: "TechBoto Privacy Policy — How We Handle Your Information",
   description:
-    "What personal data TechBoto collects, what it never collects, how your comparison tray and compatibility checks are handled, and how to ask us to delete your data.",
+    "How TechBoto collects, uses, stores and shares information: what we collect, the services that help run the site, cookies, retention, and your privacy rights in the United States and United Kingdom.",
   alternates: {
     canonical: "/privacy-policy",
   },
@@ -13,177 +16,360 @@ export const metadata = {
 const linkClass = "text-brand hover:underline";
 
 /**
- * Privacy policy — grounded in SECURITY.md: minimum personal data
- * (email, display name, optional country code), no browsing-behaviour
- * tracking beyond anonymous aggregated analytics (only if added later,
- * with a privacy review), hashed rate-limit keys with raw IPs never
- * stored, and no personal data in server logs. Accounts do not exist
- * yet, so the account-data paragraphs describe what happens when
- * they launch, not what happens today. The comparison tray lives in
- * the visitor's own browser (localStorage), not on our servers.
+ * Privacy Policy — written specifically for TechBoto's actual
+ * implementation. Only services that are genuinely connected are
+ * named (Supabase, Sanity, Vercel).
+ * Google Analytics, Search Console, advertising and affiliate
+ * networks are NOT connected and are stated as not used. User
+ * accounts, saved products and recently-viewed features do not
+ * exist yet and are described as planned, never as live. No
+ * company name, DPO or registration number is invented.
  * @returns {import("react").ReactElement}
  */
 export default function PrivacyPolicyPage() {
   return (
-    <div className="mx-auto max-w-3xl px-4 py-12 md:py-16">
-      <Breadcrumbs
-        items={[{ label: "Home", href: "/" }, { label: "Privacy policy" }]}
-      />
-      <p className="eyebrow mt-6">Legal</p>
-      <h1 className="mt-2 text-3xl font-bold md:text-4xl">Privacy policy</h1>
-      <p className="mt-2 text-sm text-muted">Last updated: December 2026.</p>
+    <PolicyPage
+      eyebrow="Legal"
+      title="Privacy Policy"
+      intro="At TechBoto, we respect your privacy and aim to be transparent about how information is collected, used, stored and shared when you visit or interact with our website. This policy explains what information may be collected, why it is needed, how it is handled and what choices may be available to you."
+      effective="December 2026"
+      updated="December 2026"
+      toc={[
+        { id: "introduction", label: "1. Introduction" },
+        { id: "information-we-collect", label: "2. Information We Collect" },
+        { id: "how-we-use-information", label: "3. How We Use Information" },
+        { id: "cookies", label: "4. Cookies and Similar Technologies" },
+        { id: "third-party-services", label: "5. Third-Party Services" },
+        { id: "data-sharing", label: "6. Data Sharing" },
+        { id: "data-retention", label: "7. Data Retention" },
+        { id: "data-security", label: "8. Data Security" },
+        {
+          id: "international-transfers",
+          label: "9. International Data Transfers",
+        },
+        { id: "us-rights", label: "10. United States Privacy Rights" },
+        { id: "uk-rights", label: "11. United Kingdom Privacy Rights" },
+        { id: "childrens-privacy", label: "12. Children’s Privacy" },
+        { id: "third-party-websites", label: "13. Third-Party Websites" },
+        { id: "changes", label: "14. Changes to This Policy" },
+        { id: "contact", label: "15. Contact Regarding Privacy" },
+      ]}
+    >
+      <PolicySection id="introduction">1. Introduction</PolicySection>
+      <PolicyParagraph>
+        This policy covers the TechBoto website — an independent
+        technology product discovery, comparison and compatibility
+        platform. It applies to everyone who visits or interacts with
+        the site, whether or not they have an account. TechBoto is
+        the name of the website; no registered legal company name is
+        stated here, because none has been established for publication
+        yet. Where this policy says “we” or “us”, it means the people
+        who operate TechBoto.
+      </PolicyParagraph>
 
-      <p className="mt-4 leading-relaxed text-muted">
-        TechBoto collects the minimum personal data needed to run the
-        platform, and nothing more. We do not sell personal data, share
-        it for advertising, or track you around the web. This policy
-        explains what we collect, why, and what you can do about it.
-        If anything here is unclear,{" "}
-        <Link href="/contact" className={linkClass}>
-          contact us
-        </Link>{" "}
-        and we will explain it.
-      </p>
+      <PolicySection id="information-we-collect">
+        2. Information We Collect
+      </PolicySection>
+      <PolicyParagraph>
+        We collect the minimum information needed to run the site, and
+        only in the ways described here:
+      </PolicyParagraph>
+      <ul className="mt-4 list-disc space-y-2 pl-6 leading-relaxed text-muted">
+        <li>
+          <strong className="text-ink">Contact information you send us.</strong>{" "}
+          If you write to us through the{" "}
+          <Link href="/contact" className={linkClass}>
+            contact page
+          </Link>{" "}
+          — by email, phone or WhatsApp — we receive the contact
+          details you use and the contents of your message.
+        </li>
+        <li>
+          <strong className="text-ink">Account information, when accounts exist.</strong>{" "}
+          Signing in is currently only for site administrators, whose
+          accounts hold an email address and a display name. User
+          accounts do not exist yet; when they launch, the only
+          personal data collected will be an email address, a display
+          name, and an optional country code.
+        </li>
+        <li>
+          <strong className="text-ink">Compatibility check details.</strong>{" "}
+          A compatibility check uses the device details you enter to
+          run that check. Those details are not connected to your
+          identity, and a stored check contains specification values
+          only — no names, emails, IP addresses or free-text
+          identifiers.
+        </li>
+        <li>
+          <strong className="text-ink">Comparison tray.</strong>{" "}
+          The products you add to a comparison are stored in your own
+          browser, not on our servers.
+        </li>
+        <li>
+          <strong className="text-ink">Technical and rate-limit information.</strong>{" "}
+          Public write endpoints (such as compatibility checks and
+          issue reports) are rate-limited to prevent abuse.
+          The limiter stores only a hashed identifier — a raw IP
+          address is never stored. Server logs contain request
+          identifiers and outcomes only; they contain no personal
+          data and no credentials.
+        </li>
+      </ul>
+      <PolicyParagraph>
+        We do not collect sensitive personal information, and we do
+        not track your browsing behaviour. We do not run analytics
+        that identify individual visitors, and there is no advertising
+        or affiliate tracking on the site.
+      </PolicyParagraph>
 
-      <h2 className="mt-10 border-t border-line pt-8 text-2xl font-bold">Browsing without an account</h2>
-      <p className="mt-4 leading-relaxed text-muted">
-        You can{" "}
-        <Link href="/categories" className={linkClass}>
-          browse categories
-        </Link>
-        , products,{" "}
-        <Link href="/compare" className={linkClass}>
-          comparisons
-        </Link>{" "}
-        and{" "}
-        <Link href="/guides" className={linkClass}>
-          guides
-        </Link>{" "}
-        without signing in and without giving us any personal
-        information. We do not track your browsing behaviour. If
-        anonymous, aggregated analytics are ever added, they will
-        require a privacy review first and this policy will be updated
-        before they go live.
-      </p>
+      <PolicySection id="how-we-use-information">
+        3. How We Use Information
+      </PolicySection>
+      <PolicyParagraph>
+        Information is used only for the purposes described here:
+      </PolicyParagraph>
+      <ul className="mt-4 list-disc space-y-2 pl-6 leading-relaxed text-muted">
+        <li>Operating and maintaining the website.</li>
+        <li>
+          Responding to your inquiries and acting on corrections you
+          report.
+        </li>
+        <li>
+          Providing account functionality, where applicable — today
+          that means administrator sign-in only.
+        </li>
+        <li>Running compatibility checks you ask for.</li>
+        <li>
+          Preventing spam, abuse and security incidents, including
+          rate limiting and spam protection on public write endpoints.
+        </li>
+        <li>Maintaining website reliability.</li>
+        <li>Meeting applicable legal obligations.</li>
+      </ul>
+      <PolicyParagraph>
+        We do not use your information to show you advertising, and we
+        do not sell personal information.
+      </PolicyParagraph>
 
-      <h2 className="mt-10 border-t border-line pt-8 text-2xl font-bold">
-        When you contact us
-      </h2>
-      <p className="mt-4 leading-relaxed text-muted">
-        If you write to us by email, phone or WhatsApp, we receive the
-        contact details you use and the contents of your message. We
-        use them only to reply to you and to act on what you report —
-        for example, to correct a product specification or answer a
-        question about compatibility. We do not share your messages
-        with anyone else, and we keep them only as long as needed to
-        deal with them.
-      </p>
-
-      <h2 className="mt-10 border-t border-line pt-8 text-2xl font-bold">Compatibility checks</h2>
-      <p className="mt-4 leading-relaxed text-muted">
-        A{" "}
-        <Link href="/compatibility" className={linkClass}>
-          compatibility check
-        </Link>{" "}
-        uses the device details you enter to run that check. Those
-        details are not connected to your identity. If you are signed
-        in and choose to save a device or a check, it is stored under
-        your account and visible only to you.
-      </p>
-
-      <h2 className="mt-10 border-t border-line pt-8 text-2xl font-bold">Your comparison tray</h2>
-      <p className="mt-4 leading-relaxed text-muted">
-        The products you add to a comparison are stored in your own
-        browser, not on our servers. Clearing your browser data removes
-        them, and they are never sent to us unless you share a
-        comparison link with someone yourself.
-      </p>
-
-      <h2 className="mt-10 border-t border-line pt-8 text-2xl font-bold">Accounts (coming later)</h2>
-      <p className="mt-4 leading-relaxed text-muted">
-        User accounts do not exist yet. When they launch, the only
-        personal data collected will be an email address, a display
-        name, and an optional country code — the minimum needed for
-        saved comparisons, saved device profiles and saved
-        compatibility checks. Your saved items will be visible only to
-        you, and you will be able to delete your account and its data.
-      </p>
-
-      <h2 className="mt-10 border-t border-line pt-8 text-2xl font-bold">Rate limiting and logs</h2>
-      <p className="mt-4 leading-relaxed text-muted">
-        Public write endpoints (such as reporting incorrect information
-        and running compatibility checks) are rate-limited to prevent
-        abuse. The limiter stores only a hashed identifier — a raw IP
-        address is never stored — and rate-limit records are pruned
-        after 24 hours. Server logs contain request identifiers and
-        outcomes only; they contain no personal data and no credentials.
-      </p>
-
-      <h2 className="mt-10 border-t border-line pt-8 text-2xl font-bold">Cookies</h2>
-      <p className="mt-4 leading-relaxed text-muted">
-        The site uses session cookies for sign-in once accounts exist.
-        There are no advertising or tracking cookies. See the{" "}
+      <PolicySection id="cookies">
+        4. Cookies and Similar Technologies
+      </PolicySection>
+      <PolicyParagraph>
+        Cookies are small files stored in your browser. This is how
+        TechBoto uses them:
+      </PolicyParagraph>
+      <ul className="mt-4 list-disc space-y-2 pl-6 leading-relaxed text-muted">
+        <li>
+          <strong className="text-ink">Essential cookies.</strong>{" "}
+          Session cookies for sign-in, once accounts exist. The site
+          needs these to keep you signed in.
+        </li>
+        <li>
+          <strong className="text-ink">Functional storage.</strong>{" "}
+          Your comparison tray is kept in your browser&apos;s local
+          storage so it survives between visits on the same device.
+          Clearing your browser data removes it.
+        </li>
+        <li>
+          <strong className="text-ink">Analytics cookies.</strong>{" "}
+          None. We do not use analytics cookies.
+        </li>
+        <li>
+          <strong className="text-ink">Advertising cookies and affiliate tracking.</strong>{" "}
+          None. We do not use advertising cookies or affiliate
+          tracking technologies.
+        </li>
+      </ul>
+      <PolicyParagraph>
+        You can control cookies through your browser settings —
+        including blocking or deleting them — though blocking essential
+        cookies may stop sign-in from working. See the{" "}
         <Link href="/cookie-policy" className={linkClass}>
           cookie policy
         </Link>{" "}
-        for the full list.
-      </p>
+        for the full list. We do not operate a consent banner, because
+        the site sets no non-essential cookies that would require one.
+      </PolicyParagraph>
 
-      <h2 className="mt-10 border-t border-line pt-8 text-2xl font-bold">
-        Who helps run the site
-      </h2>
-      <p className="mt-4 leading-relaxed text-muted">
-        A small number of services help run TechBoto: Supabase hosts
-        the product database and sign-in, Sanity hosts the guides and
-        blog articles, and Vercel hosts the website itself. They
-        process data only as needed to run the site, and only under
-        their own privacy commitments. We do not give your data to
-        advertisers or data brokers.
-      </p>
+      <PolicySection id="third-party-services">
+        5. Third-Party Services
+      </PolicySection>
+      <PolicyParagraph>
+        A small number of services help run TechBoto. Only the
+        services below are connected; each processes data only as
+        needed to run the site:
+      </PolicyParagraph>
+      <ul className="mt-4 list-disc space-y-2 pl-6 leading-relaxed text-muted">
+        <li>
+          <strong className="text-ink">Supabase</strong> — hosts the
+          product database and sign-in.
+        </li>
+        <li>
+          <strong className="text-ink">Sanity</strong> — hosts the
+          guides and blog articles.
+        </li>
+        <li>
+          <strong className="text-ink">Vercel</strong> — hosts the
+          website itself.
+        </li>
+      </ul>
+      <PolicyParagraph>
+        We do not use Google Analytics, advertising networks or
+        affiliate networks. Google Search Console is a website
+        management and search performance service we may use to see
+        how the site appears in search results; it does not collect
+        visitor-level personal information through the website.
+      </PolicyParagraph>
 
-      <h2 className="mt-10 border-t border-line pt-8 text-2xl font-bold">How long we keep data</h2>
-      <p className="mt-4 leading-relaxed text-muted">
-        Rate-limit records are deleted after 24 hours. Messages you
-        send us are kept only as long as needed to deal with them.
-        Account data, once accounts exist, is kept while your account
-        is active and deleted when you delete your account.
-      </p>
+      <PolicySection id="data-sharing">6. Data Sharing</PolicySection>
+      <PolicyParagraph>
+        Information may be shared only in these situations:
+      </PolicyParagraph>
+      <ul className="mt-4 list-disc space-y-2 pl-6 leading-relaxed text-muted">
+        <li>
+          With the service providers listed above, only as needed to
+          run the site.
+        </li>
+        <li>
+          With infrastructure providers that host those services, under
+          their own privacy commitments.
+        </li>
+        <li>
+          With legal authorities, where legally required to do so.
+        </li>
+      </ul>
+      <PolicyParagraph>
+        We do not sell personal information, and we do not share it
+        with advertisers or affiliate partners — there are none. We
+        do not promise that data can never be disclosed in any
+        circumstance; the situations above are the ones that apply to
+        how the site actually works.
+      </PolicyParagraph>
 
-      <h2 className="mt-10 border-t border-line pt-8 text-2xl font-bold">Your choices and rights</h2>
-      <p className="mt-4 leading-relaxed text-muted">
-        You can ask us what personal data we hold about you, ask us to
-        correct it, or ask us to delete it. To do any of these,{" "}
-        <Link href="/contact" className={linkClass}>
-          contact us
-        </Link>{" "}
-        and tell us what you would like. You can also browse the site
-        without an account and without giving us any personal
-        information at all.
-      </p>
+      <PolicySection id="data-retention">7. Data Retention</PolicySection>
+      <PolicyParagraph>
+        Information is kept only as long as reasonably necessary for
+        the purposes described in this policy, subject to applicable
+        legal requirements and legitimate operational needs. The one
+        specific period established today is that rate-limit records
+        are deleted after 24 hours. Messages you send us are kept
+        only as long as needed to deal with them. Account data, once
+        user accounts exist, is kept while the account is active and
+        deleted when you delete your account.
+      </PolicyParagraph>
 
-      <h2 className="mt-10 border-t border-line pt-8 text-2xl font-bold">Children</h2>
-      <p className="mt-4 leading-relaxed text-muted">
+      <PolicySection id="data-security">8. Data Security</PolicySection>
+      <PolicyParagraph>
+        We use reasonable technical and organisational measures to
+        protect information: access to the database and administration
+        is restricted to authorised administrators, credentials are
+        kept out of the public code, public write endpoints are
+        rate-limited, and raw IP addresses are never stored. No
+        system can be promised to be completely secure, and we do not
+        claim that ours is — but the measures above reflect how the
+        site is actually run.
+      </PolicyParagraph>
+
+      <PolicySection id="international-transfers">
+        9. International Data Transfers
+      </PolicySection>
+      <PolicyParagraph>
+        TechBoto primarily serves readers in the United States and
+        the United Kingdom, and uses international service providers
+        to run the site, so information may be processed in more than
+        one country. Those providers process data under their own
+        privacy commitments and the safeguards they provide for
+        cross-border processing. We do not state specific data hosting
+        locations, because they depend on the providers&apos;
+        infrastructure and can change.
+      </PolicyParagraph>
+
+      <PolicySection id="us-rights">
+        10. United States Privacy Rights
+      </PolicySection>
+      <PolicyParagraph>
+        United States privacy law is state-by-state, and not every
+        state privacy statute applies to every website — whether one
+        applies depends on the business, where it operates, and
+        thresholds such as how many residents&apos; data it handles.
+        TechBoto does not claim to be subject to every state privacy
+        law. Where an applicable US state law gives you rights, those
+        may include access to the personal information held about
+        you, correction of inaccurate information, deletion, data
+        portability, opting out of certain processing such as the sale
+        of personal information (which TechBoto does not do), and
+        non-discrimination for exercising your rights. Some laws also
+        allow requests through an authorised agent. To make a request,
+        use the contact method in section 15 and say which right you
+        are exercising and which state you are in, so we can check
+        what applies.
+      </PolicyParagraph>
+
+      <PolicySection id="uk-rights">
+        11. United Kingdom Privacy Rights
+      </PolicySection>
+      <PolicyParagraph>
+        For readers in the United Kingdom, relevant requirements
+        include the UK GDPR and the Data Protection Act 2018. Your
+        rights may include access to the personal data held about you,
+        rectification of inaccurate data, erasure, restriction of
+        processing, data portability, and objection to processing —
+        including objection to any automated decision-making, which
+        TechBoto does not use to make decisions about individuals.
+        To raise a privacy request, use the contact method in section
+        15. No Data Protection Officer has been appointed and no ICO
+        registration number is claimed, because neither has been
+        established.
+      </PolicyParagraph>
+
+      <PolicySection id="childrens-privacy">
+        12. Children’s Privacy
+      </PolicySection>
+      <PolicyParagraph>
         TechBoto is a general product-information service and is not
-        directed at children. We do not knowingly collect personal data
-        from children. If you believe a child has shared personal data
-        with us, please{" "}
+        directed at children. We do not knowingly collect personal
+        information from children where that is prohibited by
+        applicable law, and we operate no age-verification system. If
+        you believe a child has shared personal information with us,
+        please contact us using the method in section 15 and we will
+        delete it.
+      </PolicyParagraph>
+
+      <PolicySection id="third-party-websites">
+        13. Third-Party Websites
+      </PolicySection>
+      <PolicyParagraph>
+        TechBoto links to manufacturer websites, retailers and other
+        external resources. Those websites have their own privacy
+        practices, and you should review their policies before giving
+        them your information. This policy covers only the TechBoto
+        website.
+      </PolicyParagraph>
+
+      <PolicySection id="changes">14. Changes to This Policy</PolicySection>
+      <PolicyParagraph>
+        This policy may be updated — for example, when user accounts
+        or analytics launch. When it changes, the “Last updated” date
+        at the top of this page will change and the new version will
+        apply from that date.
+      </PolicyParagraph>
+
+      <PolicySection id="contact">
+        15. Contact Regarding Privacy
+      </PolicySection>
+      <PolicyParagraph>
+        To ask about this policy, ask what personal data we hold about
+        you, or ask us to correct or delete it, please{" "}
         <Link href="/contact" className={linkClass}>
           contact us
-        </Link>{" "}
-        and we will delete it.
-      </p>
-
-      <h2 className="mt-10 border-t border-line pt-8 text-2xl font-bold">Changes to this policy</h2>
-      <p className="mt-4 leading-relaxed text-muted">
-        If this policy changes — for example, when accounts or analytics
-        launch — the “Last updated” date above will change and the new
-        version will apply from that date. The{" "}
+        </Link>
+        . The contact page lists the current ways to reach us. How
+        the site is used is governed by the{" "}
         <Link href="/terms" className={linkClass}>
-          terms of use
-        </Link>{" "}
-        sit alongside this policy and explain the rules for using the
-        site.
-      </p>
-    </div>
+          terms
+        </Link>
+        .
+      </PolicyParagraph>
+    </PolicyPage>
   );
 }

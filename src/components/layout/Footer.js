@@ -36,6 +36,14 @@ const COLUMNS = [
       { label: "Privacy policy", href: "/privacy-policy" },
       { label: "Terms", href: "/terms" },
       { label: "Cookie policy", href: "/cookie-policy" },
+      { label: "Affiliate disclosure", href: "/affiliate-disclosure" },
+      { label: "Disclaimer", href: "/disclaimer" },
+      { label: "Data accuracy", href: "/data-accuracy" },
+      {
+        label: "Compatibility methodology",
+        href: "/compatibility-methodology",
+      },
+      { label: "Editorial policy", href: "/editorial-policy" },
     ],
   },
 ];

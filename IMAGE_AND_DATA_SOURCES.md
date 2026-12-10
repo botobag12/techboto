@@ -210,3 +210,26 @@ files were uploaded as Sanity image assets and attached to the drafts
   NAS, featured / diagram), `a67042b4…` / `bb41ee35…` (HDD vs SSD,
   featured / diagram). Full IDs are in `/tmp/visual-assets.json` and
   `/tmp/visual-attach.json`.
+
+## 12. About and Contact page illustrations (added 2026-12-11)
+
+Three original AI-generated illustrations for the About and Contact
+pages, in the same flat vector style and navy (#0F2D5C), white and
+light grey palette as the Phase 1 editorial visuals (§11). All are
+**AI-generated** (Muse image generation, 2026-12-11) and were
+visually inspected: no readable text, no real product depicted, no
+logos. They are decorative supporting illustrations only — they are
+**not product photographs, do not depict any real product, and are
+never presented as real products**. No product page uses AI imagery;
+the neutral placeholder rule for missing product photos (§2.3) is
+unchanged. No policy page (Privacy, Terms, or the five policy
+documents) carries a decorative image — readability first.
+
+| File | Page | What it shows |
+|---|---|---|
+| `public/images/about/discovery-research.webp` (2048×1152, 288 KB) | `/about` | Laptop showing a product comparison table with a magnifying glass, beside a camera, headphones and a storage device |
+| `public/images/about/compatibility-concept.webp` (2048×1152, 231 KB) | `/about` | Laptop cabled to a docking station with two monitors and a green checkmark showing the connection works |
+| `public/images/contact/contact-illustration.webp` (2048×1152, 97 KB) | `/contact` | Open envelope with a letter, chat bubbles and a telephone handset |
+
+Alt text: as written in the page markup — each describes the
+illustration. All three are served locally; nothing is hotlinked.
