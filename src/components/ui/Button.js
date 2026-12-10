@@ -6,6 +6,8 @@ const VARIANTS = {
   secondary:
     "border border-line bg-white text-ink hover:border-brand hover:text-brand",
   ghost: "text-brand hover:bg-brand-soft",
+  danger:
+    "bg-status-incompatible text-white hover:opacity-90 focus-visible:outline-status-incompatible",
 };
 
 const SIZES = {
@@ -15,10 +17,11 @@ const SIZES = {
 };
 
 /**
- * Button — primary navy, secondary outline, or ghost.
- * Renders a Next.js Link when `href` is given, otherwise a <button>.
+ * Button — primary navy, secondary outline, ghost, or danger (red,
+ * for destructive actions). Renders a Next.js Link when `href` is
+ * given, otherwise a <button>.
  * @param {object} props
- * @param {"primary"|"secondary"|"ghost"} [props.variant]
+ * @param {"primary"|"secondary"|"ghost"|"danger"} [props.variant]
  * @param {"sm"|"md"|"lg"} [props.size]
  * @param {string} [props.href] Renders a link instead of a button.
  * @param {string} [props.type]

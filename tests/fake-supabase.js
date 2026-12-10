@@ -2,11 +2,11 @@
 // admin library without a live database.
 //
 // It implements only the chain methods the admin library uses:
-// select/insert/update/delete/upsert, eq/neq/in/ilike/or, order,
-// range, limit, single/maybeSingle, and head counts. Awaiting a
-// builder resolves { data, error, count } like the real client.
-// Tests assert against `fake.tables` (the stored rows) and
-// `fake.calls` (the operations performed).
+// select/insert/update/delete/upsert, eq/neq/is/in/ilike/or,
+// lte/gte/lt/gt, order, range, limit, single/maybeSingle, and head
+// counts. Awaiting a builder resolves { data, error, count } like
+// the real client. Tests assert against `fake.tables` (the stored
+// rows) and `fake.calls` (the operations performed).
 //
 // Run with: npm test
 
@@ -67,6 +67,33 @@ class FakeQuery {
     return this;
   }
 
+  is(column, value) {
+    this.filters.push((row) =>
+      value === null ? row[column] === null || row[column] === undefined : row[column] === value,
+    );
+    return this;
+  }
+
+  lte(column, value) {
+    this.filters.push((row) => row[column] !== null && row[column] !== undefined && row[column] <= value);
+    return this;
+  }
+
+  gte(column, value) {
+    this.filters.push((row) => row[column] !== null && row[column] !== undefined && row[column] >= value);
+    return this;
+  }
+
+  lt(column, value) {
+    this.filters.push((row) => row[column] !== null && row[column] !== undefined && row[column] < value);
+    return this;
+  }
+
+  gt(column, value) {
+    this.filters.push((row) => row[column] !== null && row[column] !== undefined && row[column] > value);
+    return this;
+  }
+
   in(column, values) {
     this.filters.push((row) => values.includes(row[column]));
     return this;
@@ -83,11 +110,13 @@ class FakeQuery {
   }
 
   or(expression) {
+    const parseValue = (raw) =>
+      raw === "null" ? null : raw === "true" ? true : raw === "false" ? false : raw;
     const predicates = expression.split(",").map((segment) => {
       const [column, operator, ...rest] = segment.split(".");
-      const pattern = rest.join(".");
+      const raw = rest.join(".");
       if (operator === "ilike") {
-        const needle = unescapeIlike(pattern)
+        const needle = unescapeIlike(raw)
           .replace(/^%|%$/g, "")
           .toLowerCase();
         return (row) =>
@@ -95,7 +124,31 @@ class FakeQuery {
             .toLowerCase()
             .includes(needle);
       }
-      return (row) => String(row[column]) === pattern;
+      const value = parseValue(raw);
+      if (operator === "eq" || operator === "is") {
+        return (row) =>
+          value === null
+            ? row[column] === null || row[column] === undefined
+            : row[column] === value;
+      }
+      if (operator === "neq") return (row) => row[column] !== value;
+      if (operator === "lte") {
+        return (row) =>
+          row[column] !== null && row[column] !== undefined && row[column] <= value;
+      }
+      if (operator === "gte") {
+        return (row) =>
+          row[column] !== null && row[column] !== undefined && row[column] >= value;
+      }
+      if (operator === "lt") {
+        return (row) =>
+          row[column] !== null && row[column] !== undefined && row[column] < value;
+      }
+      if (operator === "gt") {
+        return (row) =>
+          row[column] !== null && row[column] !== undefined && row[column] > value;
+      }
+      return (row) => String(row[column]) === raw;
     });
     this.filters.push((row) => predicates.some((test) => test(row)));
     return this;
