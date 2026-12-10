@@ -125,11 +125,11 @@ data work outside this task):
 
 ## Load instructions (owner, Supabase dashboard SQL editor)
 
-**Before anything else:** create your auth account if you have not
-already (Auth → Users → Add user, tick Auto Confirm User), then copy
-its UUID. The device-profiles file cannot load without it — see
-step 2. The admin-account SQL in `IMPLEMENTATION_PROGRESS.md`
-Phase 4 slice 3 uses the same UUID.
+**Before anything else:** the device-profiles file is already
+filled in with your admin account UUID (see step 2) — no account
+step is needed before loading. (If you ever create a different
+admin account, the profiles stay with the account they were loaded
+under; that is fine, they are the owner's starter set.)
 
 **Step 1 — rules.** Open `supabase/seed/compatibility-rules.sql`,
 paste the whole file into the SQL editor, run it. One transaction:
@@ -137,20 +137,22 @@ if it errors, nothing is inserted — fix the reported error and
 re-run the whole file. Re-running is safe (`ON CONFLICT DO NOTHING`).
 
 **Step 2 — device profiles.** Open
-`supabase/seed/device-profiles.sql`. Replace **every** occurrence of
-`<owner-auth-user-uuid>` (10 times, one per row) with your Auth user
-UUID, then paste the whole file into the SQL editor and run it. One
-transaction; re-running is safe (`ON CONFLICT DO UPDATE` refreshes
-the rows). If it fails with a foreign-key violation on `user_id`,
-the placeholder was not replaced or the auth account does not exist
-yet — create the account first, then re-run.
+`supabase/seed/device-profiles.sql` and paste the whole file into
+the SQL editor and run it — no replacement needed. The `user_id`
+in the file is already your admin account UUID
+(`01698815-80c2-4aba-b396-633bfec6bde3`, verified against the
+`user_accounts` row on 2026-12-10). One transaction; re-running
+is safe (`ON CONFLICT DO UPDATE` refreshes the rows). If it fails
+with a foreign-key violation on `user_id`, the admin account does
+not exist in Auth — create it first (Auth → Users → Add user,
+tick Auto Confirm User), then re-run.
 
 **Step 3 — verify.** Run these in the SQL editor:
 
 ```sql
 select count(*) from public.compatibility_rules where status = 'active';
 -- expect 24
-select count(*) from public.device_profiles where user_id = '<your-auth-user-uuid>';
+select count(*) from public.device_profiles where user_id = '01698815-80c2-4aba-b396-633bfec6bde3';
 -- expect 10
 select feature_key, count(*) from public.compatibility_rules
   where status = 'active' group by feature_key order by feature_key;
