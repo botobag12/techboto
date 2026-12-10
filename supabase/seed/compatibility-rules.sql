@@ -28,6 +28,15 @@
 --     Conditional when conditional_text is set.
 --   accepts — map from product value to the device values it
 --     works with (e.g. a "USB-C / USB-A" host connection).
+--     The thunderbolt_version rule uses an accepts map, NOT an
+--     ordered list: Thunderbolt backward compatibility is not a
+--     total order (a USB-C hub works on a Thunderbolt laptop, but
+--     a Thunderbolt dock needs a Thunderbolt host), and the
+--     ordered form returned false Incompatibles for the most
+--     common pairing (Thunderbolt laptop + USB-C hub). The
+--     accepts form cannot express "works, but at the slower
+--     speed" for a faster dock on a slower host — that nuance is
+--     lost until the engine gains a mode for it.
 --   optional: true — the rule only applies when the user gives
 --     the input; otherwise it is skipped, not Unknown.
 --   fail_conditional: true — a failure is Conditional ("works,
@@ -42,8 +51,30 @@
 --     RAIDZ...). The RAID rule matches the standard names only;
 --     the fail text tells the user to check the product page.
 --   * Thunderbolt 5 has no enum value yet and no product in the
---     catalogue lists Thunderbolt 3; the ordered list covers
---     None / Thunderbolt 3 / Thunderbolt 4.
+--     catalogue lists Thunderbolt 3. The thunderbolt_version
+--     rule covers None / Thunderbolt 3 / Thunderbolt 4 only, so
+--     a Thunderbolt 5 laptop (e.g. MacBook Pro 14-inch M4 Pro)
+--     cannot be represented — use the Thunderbolt 4 model.
+--   * USB4 hosts are not distinguished from plain USB-C hosts:
+--     the checker offers only "USB-C" as a device port, so a
+--     USB4 laptop (e.g. Surface Laptop 7) is told a Thunderbolt
+--     dock will not work. That is the conservative answer — a
+--     plain USB-C host genuinely cannot drive a Thunderbolt
+--     dock — but USB4 hosts often can. A future "USB4" device
+--     option would refine this.
+--   * The host_connection accepts map follows USB-C /
+--     Thunderbolt backward compatibility: a Thunderbolt port
+--     accepts USB-C devices, so "USB-C" products accept
+--     Thunderbolt 3/4 hosts; a Thunderbolt dock accepts only
+--     Thunderbolt hosts. (Fixed 2026-12-10: the original map
+--     had this backwards and returned false Incompatibles for
+--     Thunderbolt laptops with USB-C hubs, and false
+--     Compatibles for plain USB-C laptops with Thunderbolt
+--     docks.)
+--   * The display-resolution list has no 6K value (Apple
+--     laptops support up to 6K over Thunderbolt). Device
+--     profiles round 6K down to 5K — the highest value the
+--     checker recognises that the laptop definitely supports.
 --   * lens_mount has no Hasselblad XCD value in the database
 --     enum; the checker offers it as a device option anyway and
 --     correctly reports no matching body.
@@ -51,8 +82,8 @@
 --     so those checks come back Unknown until the data is filled.
 BEGIN;
 
-INSERT INTO public.compatibility_rules (id, category_id, product_type_id, feature_key, feature_label, rule_type, expected_value, is_mandatory, weight, pass_text, fail_text, unknown_text, conditional_text, version, status, valid_from, valid_to, superseded_by) VALUES ('3e63debc-3a76-5540-b773-aa921edff77b', '8c722a1c-00e4-4824-a807-211040a47410', NULL, 'host_connection', $$Host connection$$, 'exact_match', '{"accepts":{"USB-C":["USB-C"],"USB-A":["USB-A"],"USB-C / USB-A":["USB-C","USB-A"],"USB-C (Thunderbolt 3)":["Thunderbolt 3","USB-C"],"USB-C (Thunderbolt 4)":["Thunderbolt 4","Thunderbolt 3","USB-C"]}}'::jsonb, true, 2.00, $$This product connects to your computer over {device}.$$, $$This product needs a {product} host connection, and your computer has {device}. It will not connect.$$, $$We could not check the host connection — either the product does not list one, or your computer's port was not given.$$, NULL, 1, 'active', '2026-12-10T00:00:00+00', NULL, NULL) ON CONFLICT (id) DO NOTHING;
-INSERT INTO public.compatibility_rules (id, category_id, product_type_id, feature_key, feature_label, rule_type, expected_value, is_mandatory, weight, pass_text, fail_text, unknown_text, conditional_text, version, status, valid_from, valid_to, superseded_by) VALUES ('7a4dba2e-6e94-5997-910f-ab89829678c7', '8c722a1c-00e4-4824-a807-211040a47410', NULL, 'thunderbolt_version', $$Thunderbolt version$$, 'exact_match', '{"ordered_values":["None","Thunderbolt 3","Thunderbolt 4"]}'::jsonb, true, 2.00, $$Thunderbolt {device} is supported.$$, $$This product needs {device}, and your computer only supports {product}.$$, $$We could not check Thunderbolt support — the product or your computer does not list a Thunderbolt version.$$, $$This product supports {product}, which is faster than your computer's {device}. It will work, but only at {device} speeds.$$, 1, 'active', '2026-12-10T00:00:00+00', NULL, NULL) ON CONFLICT (id) DO NOTHING;
+INSERT INTO public.compatibility_rules (id, category_id, product_type_id, feature_key, feature_label, rule_type, expected_value, is_mandatory, weight, pass_text, fail_text, unknown_text, conditional_text, version, status, valid_from, valid_to, superseded_by) VALUES ('3e63debc-3a76-5540-b773-aa921edff77b', '8c722a1c-00e4-4824-a807-211040a47410', NULL, 'host_connection', $$Host connection$$, 'exact_match', '{"accepts":{"USB-C":["USB-C","Thunderbolt 3","Thunderbolt 4"],"USB-A":["USB-A"],"USB-C / USB-A":["USB-C","USB-A","Thunderbolt 3","Thunderbolt 4"],"USB-C (Thunderbolt 3)":["Thunderbolt 3","Thunderbolt 4"],"USB-C (Thunderbolt 4)":["Thunderbolt 4","Thunderbolt 3"]}}'::jsonb, true, 2.00, $$This product connects to your computer over {device}.$$, $$This product needs a {product} host connection, and your computer has {device}. It will not connect.$$, $$We could not check the host connection — either the product does not list one, or your computer's port was not given.$$, NULL, 1, 'active', '2026-12-10T00:00:00+00', NULL, NULL) ON CONFLICT (id) DO NOTHING;
+INSERT INTO public.compatibility_rules (id, category_id, product_type_id, feature_key, feature_label, rule_type, expected_value, is_mandatory, weight, pass_text, fail_text, unknown_text, conditional_text, version, status, valid_from, valid_to, superseded_by) VALUES ('7a4dba2e-6e94-5997-910f-ab89829678c7', '8c722a1c-00e4-4824-a807-211040a47410', NULL, 'thunderbolt_version', $$Thunderbolt version$$, 'exact_match', '{"accepts":{"None":["None","Thunderbolt 3","Thunderbolt 4"],"Thunderbolt 3":["Thunderbolt 3","Thunderbolt 4"],"Thunderbolt 4":["Thunderbolt 4","Thunderbolt 3"]}}'::jsonb, true, 2.00, $$This product's Thunderbolt support is compatible with your computer.$$, $$This product needs {product}, but your computer has no Thunderbolt support, so it will not connect.$$, $$We could not check Thunderbolt support — the product or your computer does not list a Thunderbolt version.$$, NULL, 1, 'active', '2026-12-10T00:00:00+00', NULL, NULL) ON CONFLICT (id) DO NOTHING;
 INSERT INTO public.compatibility_rules (id, category_id, product_type_id, feature_key, feature_label, rule_type, expected_value, is_mandatory, weight, pass_text, fail_text, unknown_text, conditional_text, version, status, valid_from, valid_to, superseded_by) VALUES ('b36d0716-8ecb-53c2-94de-1ce1a0274373', '8c722a1c-00e4-4824-a807-211040a47410', NULL, 'power_delivery_w', $$Power delivery$$, 'numeric_min', '{}'::jsonb, true, 2.00, $$This product delivers {product} W, which covers the {device} W your laptop needs.$$, $$This product delivers {product} W, but your laptop needs {device} W. It may charge slowly or not at all.$$, $$We could not check power delivery — the product does not list a wattage, or the power your laptop needs was not given.$$, NULL, 1, 'active', '2026-12-10T00:00:00+00', NULL, NULL) ON CONFLICT (id) DO NOTHING;
 INSERT INTO public.compatibility_rules (id, category_id, product_type_id, feature_key, feature_label, rule_type, expected_value, is_mandatory, weight, pass_text, fail_text, unknown_text, conditional_text, version, status, valid_from, valid_to, superseded_by) VALUES ('481ff891-2241-59a0-aa98-54eac97712f2', '8c722a1c-00e4-4824-a807-211040a47410', NULL, 'max_displays', $$External displays$$, 'numeric_min', '{}'::jsonb, true, 1.00, $$This product supports {product} external display(s); you need {device}.$$, $$This product supports {product} external display(s), but you need {device}.$$, $$We could not check display support — the product does not list a maximum, or the number of displays was not given.$$, NULL, 1, 'active', '2026-12-10T00:00:00+00', NULL, NULL) ON CONFLICT (id) DO NOTHING;
 INSERT INTO public.compatibility_rules (id, category_id, product_type_id, feature_key, feature_label, rule_type, expected_value, is_mandatory, weight, pass_text, fail_text, unknown_text, conditional_text, version, status, valid_from, valid_to, superseded_by) VALUES ('610dc05c-778c-57aa-a200-f2775e7fbc4c', '8c722a1c-00e4-4824-a807-211040a47410', NULL, 'max_display_resolution', $$Display resolution$$, 'exact_match', '{"ordered_values":["1080p","1440p","4K","5K","8K"]}'::jsonb, true, 1.00, $$This product supports up to {product}; you need {device}.$$, $$This product supports up to {product}, but you need {device}.$$, $$We could not check display resolution.$$, NULL, 1, 'active', '2026-12-10T00:00:00+00', NULL, NULL) ON CONFLICT (id) DO NOTHING;
