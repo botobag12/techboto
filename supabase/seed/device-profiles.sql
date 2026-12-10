@@ -1,0 +1,142 @@
+-- TechBoto device profiles — starter set of real laptops (v1).
+--
+-- 10 laptops, all in the computer-accessories category, with specs
+-- verified against official manufacturer sources (see the source
+-- table below). These are starter records for the owner's account:
+-- the compatibility checker itself is manual entry, and saved
+-- profiles are used by the Phase 8 saved-device feature. Until
+-- they are loaded, the checker still works — the user just types
+-- the same values in by hand.
+--
+-- BEFORE RUNNING: replace every occurrence of
+--   <owner-auth-user-uuid>
+-- (10 times, one per row) with the owner's Supabase Auth user UUID
+-- — the same UUID used for the admin account (Auth -> Users in the
+-- dashboard). device_profiles.user_id is NOT NULL and must
+-- reference a real auth.users row, so the file CANNOT be loaded
+-- until that account exists. If it is run with the placeholder
+-- still in place, the whole transaction fails with a foreign-key
+-- violation and nothing is inserted.
+--
+-- Run the whole file in the Supabase SQL editor (one transaction).
+-- It is idempotent: ON CONFLICT (id) DO UPDATE, so re-running it
+-- refreshes the rows. Profile ids are deterministic UUIDv5 in the
+-- repo namespace, derived from
+--   device-profile:<slug>
+-- so re-generating this file produces identical ids.
+--   namespace: c41f9a2e-7b3d-4e8f-a1c5-9d2e6b7a4f08
+-- product_id is NULL for every row: none of these laptops is a
+-- product in the TechBoto catalogue (the catalogue has no
+-- laptops). is_primary is false for every row: the owner picks
+-- their primary device in the app.
+--
+-- What each spec means (the profile records the laptop, not a
+-- wish list — the checker compares the product against these):
+--   host_connection / thunderbolt_version — the laptop's ports,
+--     exactly as the manufacturer lists them.
+--   power_delivery_w — the wattage of the charger that came in
+--     the box. The checker treats this as the power the laptop
+--     needs for full-speed charging; a dock delivering less is
+--     Incompatible (the laptop would still charge slowly, but
+--     the check is deliberately conservative).
+--   max_displays / max_display_resolution — the laptop's
+--     manufacturer-stated maximum external-display support, i.e.
+--     the most demanding setup the laptop can drive. A dock must
+--     meet or beat both. If your actual need is less, lower
+--     these values — the profile records the maximum, not your
+--     desk.
+--   os_support — the operating system the laptop ships with,
+--     written exactly as the catalogue lists it ("Windows" /
+--     "macOS"). Do not write "Windows 11" here: the dock specs
+--     list plain "Windows", and the check matches strings.
+--   ethernet_speed — "None" for every laptop here: none of
+--     them has a built-in RJ45 port. (The Zenbook ships a USB-A
+--     to RJ45 adapter in the box; that is an accessory, not a
+--     built-in port, so the laptop itself needs no Ethernet.)
+--
+-- Values that could NOT be verified are LEFT OUT, so the checker
+-- returns Unknown for that feature instead of guessing:
+--   * Display fields are omitted for the Zenbook, Galaxy Book4
+--     Pro and Framework Laptop 13 Pro — their makers publish
+--     the ports but no maximum-external-display figure. (The
+--     Book4 Pro's "HDMI supports 8K@60" is the HDMI port, not
+--     the dock path, so it is not used.)
+--   * The checker has no 6K resolution value (its list is
+--     1080p / 1440p / 4K / 5K / 8K). Apple laptops support up to
+--     6K over Thunderbolt, so their profiles record "5K" — the
+--     highest value the checker recognises that the laptop
+--     definitely supports. Consequence: a 4K-only hub is
+--     Incompatible for these Macs on resolution, which is
+--     correct for the recorded 5K need; lower the value to 4K
+--     if that is all you need.
+--   * Thunderbolt 5 laptops are deliberately NOT included: the
+--     checker has no Thunderbolt 5 value (e.g. MacBook Pro
+--     14-inch M4 Pro has Thunderbolt 5 ports). The base M4
+--     14-inch (Thunderbolt 4) is used instead.
+--   * The ThinkPad X1 Carbon can drive 3 external displays at
+--     up to 4K, or fewer at up to 8K over Thunderbolt. The
+--     profile records 3 displays / 4K — the maximum at the
+--     full display count — because the checker cannot express
+--     a trade-off between count and resolution.
+--
+-- Sources (official manufacturer pages, checked 2026-12-10):
+--   MacBook Air 13" (M4, 2025) ......... support.apple.com/en-us/122209
+--     2x Thunderbolt 4; 30W adapter (8-core GPU); up to 2
+--     external displays up to 6K @60Hz; macOS.
+--   MacBook Pro 14" (M4, 2024) ........ support.apple.com/en-lk/121552
+--     3x Thunderbolt 4; 70W adapter (base M4); up to 2 external
+--     displays up to 6K @60Hz; macOS.
+--   MacBook Pro 16" (M3 Pro, 2023) .... support.apple.com/en-us/117737
+--     3x Thunderbolt 4; 140W adapter; up to 2 external displays
+--     up to 6K @60Hz over Thunderbolt (8K is HDMI-only); macOS.
+--   Surface Laptop 7 13.8" (Snapdragon) learn.microsoft.com/en-us/surface/
+--     tech-specs/surface-laptop-snapdragon-tech-specs
+--     2x USB-C / USB4 (no Thunderbolt); 39W power supply;
+--     up to 2 external displays at 4K direct (Microsoft says up
+--     to 3x 4K with compatible docks; 2 is the conservative
+--     direct figure); Windows 11.
+--   Dell XPS 13 9350 (2024) ............ dell.com/support/manuals/en-td/
+--     xps-13-9350-intel-laptop/xps-13-9350-owners-manual/
+--     2x Thunderbolt 4 with DisplayPort 2.1 and Power Delivery;
+--     60W USB-C adapter; up to 2 external displays up to 4K
+--     @60Hz; Windows 11.
+--   ThinkPad X1 Carbon Gen 12 .......... psref.lenovo.com/syspool/Sys/PDF/
+--     ThinkPad/ThinkPad_X1_Carbon_Gen_12/ThinkPad_X1_Carbon_Gen_12_Spec.PDF
+--     2x Thunderbolt 4 / USB4 40Gbps; 65W USB-C adapter (45W
+--     also offered); up to 3 external displays (HDMI up to 4K,
+--     Thunderbolt up to 8K with fewer displays); Windows 11.
+--   HP Spectre x360 14 (2024) .......... pcb.inc.hp.com/dc/api/spec-sheet/
+--     us-en/2102031157/pdf/979L2UA.pdf
+--     2x Thunderbolt 4 (40Gbps, USB PD, DisplayPort 2.1);
+--     65W USB-C adapter; "connect up to two 4K displays with a
+--     single cable"; Windows 11 Home.
+--   ASUS Zenbook 14 OLED UX3405 ....... asus.com/me-en/laptops/for-home/
+--     zenbook/asus-zenbook-14-oled-ux3405/techspec/
+--     2x Thunderbolt 4 (display / power delivery, 40Gbps);
+--     65W Type-C adapter; Windows 11. No max-external-display
+--     figure published — display fields omitted.
+--   Samsung Galaxy Book4 Pro 14" ....... news.samsung.com/global/
+--     introducing-galaxy-book4-series-the-most-intelligent-and-
+--     powerful-galaxy-book-yet
+--     2x Thunderbolt 4; 65W USB Type-C adapter; Windows 11
+--     Home; HDMI 2.1 (8K@60) — no max-external-display count
+--     published, so display fields are omitted.
+--   Framework Laptop 13 Pro ............ frame.work/laptop13pro?tab=specs
+--     (Intel Core Ultra Series 3, 2026; pre-built config)
+--     4x expansion slots, Thunderbolt 4 / DisplayPort 2.1 /
+--     USB-PD up to 140W; 100W GaN USB-C adapter included;
+--     Windows 11. No max-external-display figure published —
+--     display fields omitted.
+BEGIN;
+
+INSERT INTO public.device_profiles (id, user_id, name, category_id, product_id, specs, is_primary) VALUES ('670f8bd0-7cfe-51fd-b660-102bb10b821c', '<owner-auth-user-uuid>', $$MacBook Air 13-inch (M4, 2025)$$, '8c722a1c-00e4-4824-a807-211040a47410', NULL, '{"host_connection":"Thunderbolt 4","thunderbolt_version":"Thunderbolt 4","power_delivery_w":30,"max_displays":2,"max_display_resolution":"5K","os_support":"macOS","ethernet_speed":"None"}'::jsonb, false) ON CONFLICT (id) DO UPDATE SET name = EXCLUDED.name, category_id = EXCLUDED.category_id, product_id = EXCLUDED.product_id, specs = EXCLUDED.specs, is_primary = EXCLUDED.is_primary, updated_at = now();
+INSERT INTO public.device_profiles (id, user_id, name, category_id, product_id, specs, is_primary) VALUES ('59ded3ee-addf-59c2-a1ef-c8d58f8d0133', '<owner-auth-user-uuid>', $$MacBook Pro 14-inch (M4, 2024)$$, '8c722a1c-00e4-4824-a807-211040a47410', NULL, '{"host_connection":"Thunderbolt 4","thunderbolt_version":"Thunderbolt 4","power_delivery_w":70,"max_displays":2,"max_display_resolution":"5K","os_support":"macOS","ethernet_speed":"None"}'::jsonb, false) ON CONFLICT (id) DO UPDATE SET name = EXCLUDED.name, category_id = EXCLUDED.category_id, product_id = EXCLUDED.product_id, specs = EXCLUDED.specs, is_primary = EXCLUDED.is_primary, updated_at = now();
+INSERT INTO public.device_profiles (id, user_id, name, category_id, product_id, specs, is_primary) VALUES ('65d39c99-d9bc-57c1-8c49-19682421f12f', '<owner-auth-user-uuid>', $$MacBook Pro 16-inch (M3 Pro, 2023)$$, '8c722a1c-00e4-4824-a807-211040a47410', NULL, '{"host_connection":"Thunderbolt 4","thunderbolt_version":"Thunderbolt 4","power_delivery_w":140,"max_displays":2,"max_display_resolution":"5K","os_support":"macOS","ethernet_speed":"None"}'::jsonb, false) ON CONFLICT (id) DO UPDATE SET name = EXCLUDED.name, category_id = EXCLUDED.category_id, product_id = EXCLUDED.product_id, specs = EXCLUDED.specs, is_primary = EXCLUDED.is_primary, updated_at = now();
+INSERT INTO public.device_profiles (id, user_id, name, category_id, product_id, specs, is_primary) VALUES ('ab38a6de-6b13-57cc-a2c6-a1b448c3161b', '<owner-auth-user-uuid>', $$Surface Laptop 7 13.8-inch (Snapdragon X, 2024)$$, '8c722a1c-00e4-4824-a807-211040a47410', NULL, '{"host_connection":"USB-C","thunderbolt_version":"None","power_delivery_w":39,"max_displays":2,"max_display_resolution":"4K","os_support":"Windows","ethernet_speed":"None"}'::jsonb, false) ON CONFLICT (id) DO UPDATE SET name = EXCLUDED.name, category_id = EXCLUDED.category_id, product_id = EXCLUDED.product_id, specs = EXCLUDED.specs, is_primary = EXCLUDED.is_primary, updated_at = now();
+INSERT INTO public.device_profiles (id, user_id, name, category_id, product_id, specs, is_primary) VALUES ('4d95ec78-9884-55df-a31c-c7636b63e0ef', '<owner-auth-user-uuid>', $$Dell XPS 13 9350 (2024)$$, '8c722a1c-00e4-4824-a807-211040a47410', NULL, '{"host_connection":"Thunderbolt 4","thunderbolt_version":"Thunderbolt 4","power_delivery_w":60,"max_displays":2,"max_display_resolution":"4K","os_support":"Windows","ethernet_speed":"None"}'::jsonb, false) ON CONFLICT (id) DO UPDATE SET name = EXCLUDED.name, category_id = EXCLUDED.category_id, product_id = EXCLUDED.product_id, specs = EXCLUDED.specs, is_primary = EXCLUDED.is_primary, updated_at = now();
+INSERT INTO public.device_profiles (id, user_id, name, category_id, product_id, specs, is_primary) VALUES ('b77caf13-dfb4-5a05-b0a2-93e76abe673a', '<owner-auth-user-uuid>', $$Lenovo ThinkPad X1 Carbon Gen 12 (2024)$$, '8c722a1c-00e4-4824-a807-211040a47410', NULL, '{"host_connection":"Thunderbolt 4","thunderbolt_version":"Thunderbolt 4","power_delivery_w":65,"max_displays":3,"max_display_resolution":"4K","os_support":"Windows","ethernet_speed":"None"}'::jsonb, false) ON CONFLICT (id) DO UPDATE SET name = EXCLUDED.name, category_id = EXCLUDED.category_id, product_id = EXCLUDED.product_id, specs = EXCLUDED.specs, is_primary = EXCLUDED.is_primary, updated_at = now();
+INSERT INTO public.device_profiles (id, user_id, name, category_id, product_id, specs, is_primary) VALUES ('ce940dfd-f57e-51ce-a486-91609496b91a', '<owner-auth-user-uuid>', $$HP Spectre x360 14 (2024)$$, '8c722a1c-00e4-4824-a807-211040a47410', NULL, '{"host_connection":"Thunderbolt 4","thunderbolt_version":"Thunderbolt 4","power_delivery_w":65,"max_displays":2,"max_display_resolution":"4K","os_support":"Windows","ethernet_speed":"None"}'::jsonb, false) ON CONFLICT (id) DO UPDATE SET name = EXCLUDED.name, category_id = EXCLUDED.category_id, product_id = EXCLUDED.product_id, specs = EXCLUDED.specs, is_primary = EXCLUDED.is_primary, updated_at = now();
+INSERT INTO public.device_profiles (id, user_id, name, category_id, product_id, specs, is_primary) VALUES ('e95575b3-e22b-571d-a262-704590d9bfa5', '<owner-auth-user-uuid>', $$ASUS Zenbook 14 OLED UX3405$$, '8c722a1c-00e4-4824-a807-211040a47410', NULL, '{"host_connection":"Thunderbolt 4","thunderbolt_version":"Thunderbolt 4","power_delivery_w":65,"os_support":"Windows","ethernet_speed":"None"}'::jsonb, false) ON CONFLICT (id) DO UPDATE SET name = EXCLUDED.name, category_id = EXCLUDED.category_id, product_id = EXCLUDED.product_id, specs = EXCLUDED.specs, is_primary = EXCLUDED.is_primary, updated_at = now();
+INSERT INTO public.device_profiles (id, user_id, name, category_id, product_id, specs, is_primary) VALUES ('8963950f-012d-52f3-9926-a0682f8acb5b', '<owner-auth-user-uuid>', $$Samsung Galaxy Book4 Pro 14-inch (2024)$$, '8c722a1c-00e4-4824-a807-211040a47410', NULL, '{"host_connection":"Thunderbolt 4","thunderbolt_version":"Thunderbolt 4","power_delivery_w":65,"os_support":"Windows","ethernet_speed":"None"}'::jsonb, false) ON CONFLICT (id) DO UPDATE SET name = EXCLUDED.name, category_id = EXCLUDED.category_id, product_id = EXCLUDED.product_id, specs = EXCLUDED.specs, is_primary = EXCLUDED.is_primary, updated_at = now();
+INSERT INTO public.device_profiles (id, user_id, name, category_id, product_id, specs, is_primary) VALUES ('1e81d486-1605-59a3-856e-d684a8c2f253', '<owner-auth-user-uuid>', $$Framework Laptop 13 Pro (Intel Core Ultra Series 3, 2026)$$, '8c722a1c-00e4-4824-a807-211040a47410', NULL, '{"host_connection":"Thunderbolt 4","thunderbolt_version":"Thunderbolt 4","power_delivery_w":100,"os_support":"Windows","ethernet_speed":"None"}'::jsonb, false) ON CONFLICT (id) DO UPDATE SET name = EXCLUDED.name, category_id = EXCLUDED.category_id, product_id = EXCLUDED.product_id, specs = EXCLUDED.specs, is_primary = EXCLUDED.is_primary, updated_at = now();
+COMMIT;
