@@ -57,7 +57,7 @@ function definitionsFixture() {
   ];
 }
 
-test("Showcase: renders the full-width photo with correct src and alt", () => {
+test("Showcase: renders no product photo — the photo stays the small thumbnail in the checker headings", () => {
   const html = renderToStaticMarkup(
     createElement(SelectedProductShowcase, {
       product: productFixture(),
@@ -70,14 +70,15 @@ test("Showcase: renders the full-width photo with correct src and alt", () => {
       },
     }),
   );
-  assert.ok(
-    html.includes('src="/images/products/canon-eos-r6-mark-ii.webp"'),
-  );
-  assert.ok(html.includes('alt="Canon EOS R6 Mark II product photo"'));
-  // Big and full-width: the 16:9 hero treatment, not a thumbnail.
-  assert.ok(html.includes("aspect-[16/9]"));
-  assert.ok(html.includes("w-full object-cover"));
+  // The owner asked for the big full-width photo to be removed
+  // (2026-12-10): no image element and no wide photo treatment
+  // anywhere in this panel.
+  assert.equal(html.includes("<img"), false);
+  assert.equal(html.includes("aspect-[16/9]"), false);
+  assert.equal(html.includes("Product image not yet available"), false);
+  // The product name and specs still show.
   assert.ok(html.includes("Canon EOS R6 Mark II"));
+  assert.ok(html.includes("Sensor resolution (MP)"));
 });
 
 test("Showcase: renders spec rows grouped by area with Not specified for a missing value", () => {
@@ -112,8 +113,16 @@ test("Showcase: renders spec rows grouped by area with Not specified for a missi
   assert.ok(html.includes("Show all"));
 });
 
-test("Showcase: shows the neutral placeholder when the product has no image", () => {
-  const html = renderToStaticMarkup(
+test("Showcase: renders the same whether or not the product has a photo", () => {
+  const withPhoto = renderToStaticMarkup(
+    createElement(SelectedProductShowcase, {
+      product: productFixture(),
+      specsStatus: "ready",
+      definitions: definitionsFixture(),
+      values: { sensor_resolution: "24.2" },
+    }),
+  );
+  const withoutPhoto = renderToStaticMarkup(
     createElement(SelectedProductShowcase, {
       product: productFixture({ image: null }),
       specsStatus: "ready",
@@ -121,8 +130,10 @@ test("Showcase: shows the neutral placeholder when the product has no image", ()
       values: { sensor_resolution: "24.2" },
     }),
   );
-  assert.ok(html.includes("Product image not yet available"));
-  assert.equal(html.includes("<img"), false);
+  // The panel ignores the photo entirely — it is shown by the
+  // checker headings — so both renders are identical.
+  assert.equal(withPhoto, withoutPhoto);
+  assert.equal(withPhoto.includes("<img"), false);
 });
 
 test("Showcase: shows the honest error copy when specs fail to load", () => {
@@ -135,10 +146,6 @@ test("Showcase: shows the honest error copy when specs fail to load", () => {
     }),
   );
   assert.ok(html.includes("Specifications unavailable right now"));
-  // The photo still shows — only the specs failed.
-  assert.ok(
-    html.includes('src="/images/products/canon-eos-r6-mark-ii.webp"'),
-  );
 });
 
 test("Showcase: shows a loading line while specs are loading", () => {

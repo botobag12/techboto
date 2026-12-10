@@ -19,21 +19,25 @@ import { createElement, useState } from "react";
 // changes. The compare table's multi-product concepts (per-area
 // leaders, difference tinting, "Best" badges, scoring) do not
 // apply to one product and are deliberately absent.
+//
+// The product's photo is NOT shown here: the owner asked for the
+// big full-width photo to be removed (2026-12-10), so the photo
+// stays exactly as it was before — the small thumbnail next to
+// the product name in the checker headings (CompatibilityChecker).
+// This panel is the product name plus its specifications only.
 
 /**
- * SelectedProductShowcase — the big product panel on
+ * SelectedProductShowcase — the selected-product panel on
  * /compatibility (CompatibilityChecker). Once a product is picked,
- * it shows the product's photo big and full-width, with the
- * product's specifications underneath, grouped by area exactly
- * like the compare page's tables. The photo comes from the picker
- * product view (already the full primary-image URL); the specs
- * are fetched by the parent from
+ * it shows the product's name with its specifications underneath,
+ * grouped by area exactly like the compare page's tables. The
+ * specs are fetched by the parent from
  * /api/products/[slug]/specifications and passed in as props, so
  * this component stays pure and testable.
  * @param {object} props
- * @param {{ name: string, model: string|null,
- *   image: { src: string, alt: string } | null }} props.product
- *   The picked product (picker view shape).
+ * @param {{ name: string, model: string|null }} props.product
+ *   The picked product (name and model only; the photo is shown
+ *   by the checker headings, not here).
  * @param {"idle"|"loading"|"ready"|"error"} props.specsStatus Whether
  *   the specifications have loaded ("idle" is the first render
  *   before the fetch starts; it renders as loading).
@@ -79,29 +83,6 @@ export default function SelectedProductShowcase({
       return next;
     });
   }
-
-  const image = product.image;
-  const photo = image
-    ? createElement(
-        "div",
-        {
-          className:
-            "overflow-hidden rounded-xl border border-line bg-surface shadow-sm",
-        },
-        createElement("img", {
-          src: image.src,
-          alt: image.alt,
-          className: "aspect-[16/9] w-full object-cover",
-        }),
-      )
-    : createElement(
-        "div",
-        {
-          className:
-            "flex aspect-[16/9] w-full items-center justify-center rounded-xl border border-dashed border-line bg-surface px-4 text-center text-muted",
-        },
-        "Product image not yet available",
-      );
 
   let specsBlock;
   if (specsStatus === "loading" || specsStatus === "idle") {
@@ -333,7 +314,6 @@ export default function SelectedProductShowcase({
           )
         : null,
     ),
-    createElement("figure", { className: "mt-6" }, photo),
     createElement(
       "div",
       { className: "mt-8" },
