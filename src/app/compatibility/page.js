@@ -1,0 +1,145 @@
+import Breadcrumbs from "@/components/layout/Breadcrumbs";
+import CompatibilityChecker from "@/components/compatibility/CompatibilityChecker";
+import EmptyState from "@/components/ui/EmptyState";
+import {
+  getActiveCompatibilityRules,
+  getCompatibilityProducts,
+} from "@/lib/compatibility/queries";
+import { parseCompatibilitySearchParams } from "@/lib/compatibility/share";
+import { getWorkflowForCategory } from "@/lib/compatibility/workflows";
+import {
+  getCategories,
+  getProductTypes,
+} from "@/lib/products/queries";
+
+// The compatibility checker is a tool, not content: the check
+// depends on what the visitor enters, so like /search it is
+// noindex and excluded from the sitemap.
+export const metadata = {
+  title: "Check compatibility",
+  description:
+    "Check whether a product will work with your laptop or machine — connection, power, storage and operating system, checked against verified specifications and published rules.",
+  robots: {
+    index: false,
+    follow: true,
+  },
+};
+
+export const revalidate = 3600;
+
+/**
+ * /compatibility — pick a product, answer a few questions about
+ * your machine, and get a per-feature verdict from the
+ * deterministic rule engine. A share link (?product=…&…) carries
+ * the same inputs, so the same check can be opened again or sent
+ * to someone else.
+ * @param {object} props
+ * @param {Promise<Record<string, string|string[]|undefined>>} props.searchParams
+ * @returns {Promise<import("react").ReactElement>}
+ */
+export default async function CompatibilityPage({ searchParams }) {
+  const params = (await searchParams) ?? {};
+  let categories = [];
+  let products = [];
+  let typeNames = {};
+  let rulesExist = false;
+  let unavailable = false;
+
+  try {
+    const [loadedCategories, loadedProducts, activeRules] =
+      await Promise.all([
+        getCategories(),
+        getCompatibilityProducts(),
+        getActiveCompatibilityRules(),
+      ]);
+    categories = loadedCategories;
+    products = loadedProducts;
+    rulesExist = activeRules.length > 0;
+
+    // Product type names for the picker (one query per category).
+    const typesByCategory = await Promise.all(
+      categories.map((category) => getProductTypes(category.id)),
+    );
+    typeNames = {};
+    for (const types of typesByCategory) {
+      for (const type of types) typeNames[type.id] = type.name;
+    }
+  } catch {
+    unavailable = true;
+  }
+
+  if (unavailable) {
+    return (
+      <div className="mx-auto max-w-6xl px-4 py-10">
+        <Breadcrumbs
+          items={[{ label: "Home", href: "/" }, { label: "Compatibility" }]}
+        />
+        <h1 className="mt-4 text-3xl font-bold">Check compatibility</h1>
+        <div className="mt-8">
+          <EmptyState
+            title="Compatibility checking is unavailable right now"
+            description="We could not load the product catalogue. Please try again later."
+          />
+        </div>
+      </div>
+    );
+  }
+
+  // A share link pre-selects the product and its answers. The
+  // answers are parsed against the workflow for the product's
+  // category, so a stale or tampered link degrades to Unknown
+  // rather than a wrong verdict.
+  const rawProductSlug =
+    typeof params.product === "string" ? params.product : null;
+  const initialProduct =
+    products.find((product) => product.slug === rawProductSlug) ?? null;
+  const initialCategory = initialProduct
+    ? categories.find(
+        (category) => category.id === initialProduct.category_id,
+      ) ?? null
+    : null;
+  const initialWorkflow = initialCategory
+    ? getWorkflowForCategory(initialCategory.slug)
+    : null;
+  const { productSlug: initialProductSlug, deviceSpecs: initialDeviceSpecs } =
+    parseCompatibilitySearchParams(params, initialWorkflow);
+
+  return (
+    <div className="mx-auto max-w-6xl px-4 py-10">
+      <Breadcrumbs
+        items={[{ label: "Home", href: "/" }, { label: "Compatibility" }]}
+      />
+      <h1 className="mt-4 text-3xl font-bold">Check compatibility</h1>
+      <p className="mt-2 max-w-2xl text-muted">
+        Will this product work with your laptop or machine? Pick a
+        product, answer a few questions about your setup, and we
+        check it against verified specifications and published
+        rules — feature by feature. No AI decides the result, and
+        anything we cannot verify is shown as Unknown, never as
+        compatible.
+      </p>
+      <div className="mt-8">
+        <CompatibilityChecker
+          products={products.map((product) => ({
+            id: product.id,
+            name: product.name,
+            slug: product.slug,
+            model: product.model,
+            category_id: product.category_id,
+            product_type_id: product.product_type_id,
+            brandName: product.brands?.name ?? null,
+          }))}
+          categories={categories.map((category) => ({
+            id: category.id,
+            name: category.name,
+            slug: category.slug,
+          }))}
+          typeNames={typeNames}
+          rulesExist={rulesExist}
+          initialProductSlug={initialProduct?.slug ?? null}
+          initialDeviceSpecs={initialDeviceSpecs}
+        />
+      </div>
+    </div>
+  );
+}

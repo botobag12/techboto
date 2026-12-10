@@ -261,6 +261,12 @@ export default async function ProductPage({ params }) {
 
           <div className="mt-6 flex flex-wrap items-center gap-3">
             <CompareToggle product={product} size="md" />
+            <Link
+              href={`/compatibility?product=${product.slug}`}
+              className="btn-secondary"
+            >
+              Check compatibility
+            </Link>
             {category ? (
               <Link
                 href={`/categories/${category.slug}`}
