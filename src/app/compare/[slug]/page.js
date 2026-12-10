@@ -234,7 +234,7 @@ export default async function CompareDetailPage({ params }) {
         <div className="mt-8">
           <EmptyState
             title="This comparison is unavailable right now"
-            description="The product catalogue could not be loaded. Check the Supabase connection and try again."
+            description="The product catalogue could not be loaded. Please try again in a moment."
           />
         </div>
       </div>
@@ -264,7 +264,7 @@ export default async function CompareDetailPage({ params }) {
         <div className="mt-8">
           <EmptyState
             title="This comparison is unavailable right now"
-            description="The product catalogue could not be loaded. Check the Supabase connection and try again."
+            description="The product catalogue could not be loaded. Please try again in a moment."
           />
         </div>
       </div>
