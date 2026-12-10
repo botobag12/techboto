@@ -9,10 +9,10 @@ import helpPage from "./schemas/helpPage";
 /**
  * Sanity Studio configuration.
  *
- * The Studio is deployed separately from the public site (or run
- * locally with `npm run sanity`). It requires a Sanity project:
- * set NEXT_PUBLIC_SANITY_PROJECT_ID in .env.local first — the
- * project has not been created yet as of Phase 1.
+ * The Studio is embedded in the public site at /studio (as well as
+ * runnable locally with `npm run sanity`). It requires a Sanity
+ * project: set NEXT_PUBLIC_SANITY_PROJECT_ID in .env.local first —
+ * the project exists (k9hdnqf8, dataset production).
  */
 export default defineConfig({
   name: "techboto-studio",
