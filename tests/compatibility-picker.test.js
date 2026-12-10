@@ -13,7 +13,11 @@
 
 import test from "node:test";
 import assert from "node:assert/strict";
-import { compatibilityProductView } from "../src/lib/compatibility/picker.js";
+import {
+  closeModalState,
+  compatibilityProductView,
+  pickProductState,
+} from "../src/lib/compatibility/picker.js";
 
 /**
  * A published product fixture with a licensed primary image.
@@ -96,4 +100,64 @@ test("compatibilityProductView handles a product with no brand", () => {
     view.image.src,
     "/images/products/anker-565-usb-c-hub.webp",
   );
+});
+
+// --- Picker open/close state --------------------------------------------
+// Clicking a product selects it AND opens the modal for it right
+// away; closing the modal keeps the selection so the inline
+// questions below still work for the same product. One product at
+// a time — the state holds a single slug.
+
+test("pickProductState selects the product and opens the modal", () => {
+  const next = pickProductState(
+    { selectedSlug: null, modalOpen: false },
+    { slug: "anker-565-usb-c-hub" },
+  );
+  assert.deepEqual(next, {
+    selectedSlug: "anker-565-usb-c-hub",
+    modalOpen: true,
+  });
+});
+
+test("pickProductState replaces the previous selection and re-opens the modal", () => {
+  const next = pickProductState(
+    { selectedSlug: "anker-565-usb-c-hub", modalOpen: false },
+    { slug: "caldigit-ts4" },
+  );
+  assert.deepEqual(next, {
+    selectedSlug: "caldigit-ts4",
+    modalOpen: true,
+  });
+});
+
+test("pickProductState never holds two products at once", () => {
+  const next = pickProductState(
+    { selectedSlug: "anker-565-usb-c-hub", modalOpen: true },
+    { slug: "caldigit-ts4" },
+  );
+  assert.equal(typeof next.selectedSlug, "string");
+  assert.equal(next.selectedSlug, "caldigit-ts4");
+  assert.equal(next.modalOpen, true);
+});
+
+test("closeModalState keeps the selection and only closes the modal", () => {
+  const next = closeModalState({
+    selectedSlug: "anker-565-usb-c-hub",
+    modalOpen: true,
+  });
+  assert.deepEqual(next, {
+    selectedSlug: "anker-565-usb-c-hub",
+    modalOpen: false,
+  });
+});
+
+test("closeModalState on an already-closed modal changes nothing", () => {
+  const next = closeModalState({
+    selectedSlug: "anker-565-usb-c-hub",
+    modalOpen: false,
+  });
+  assert.deepEqual(next, {
+    selectedSlug: "anker-565-usb-c-hub",
+    modalOpen: false,
+  });
 });

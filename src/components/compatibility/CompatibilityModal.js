@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import Modal from "@/components/ui/Modal";
 import ProductThumb from "@/components/products/ProductThumb";
@@ -36,6 +36,14 @@ import { buildCompatibilityHref } from "@/lib/compatibility/share";
  * this modal is a shortcut, not a replacement. When there are no
  * saved devices yet, or the product's category has no workflow,
  * the modal says so plainly instead of pretending to check.
+ *
+ * Two modes. Uncontrolled (the product page): the modal renders
+ * its own "Check compatibility" trigger button and manages its
+ * own open state. Controlled (the /compatibility picker): the
+ * parent passes `open` and `onClose` and the modal renders no
+ * trigger button — the picker opens it for the product that was
+ * clicked. In both modes closing resets the modal, so opening it
+ * again starts from the device question with no stale result.
  * @param {object} props
  * @param {{ slug: string, name: string, image: { src: string, alt: string } | null }} props.product
  * @param {string|null} props.categoryId The product's category id
@@ -46,6 +54,12 @@ import { buildCompatibilityHref } from "@/lib/compatibility/share";
  * @param {boolean} [props.rulesExist] Whether any active rules
  *   exist. When false, checks come back Unknown — the modal says
  *   so up front rather than hiding it.
+ * @param {boolean} [props.open] Controlled mode: whether the modal
+ *   is open. When omitted the modal is uncontrolled and renders
+ *   its own trigger button.
+ * @param {() => void} [props.onClose] Controlled mode: called when
+ *   the modal closes (Escape, overlay click). Ignored when
+ *   uncontrolled.
  * @returns {import("react").ReactElement}
  */
 export default function CompatibilityModal({
@@ -54,8 +68,10 @@ export default function CompatibilityModal({
   workflow,
   deviceProfiles = [],
   rulesExist = true,
+  open: controlledOpen,
+  onClose,
 }) {
-  const [open, setOpen] = useState(false);
+  const [internalOpen, setInternalOpen] = useState(false);
   const [step, setStep] = useState("device");
   const [selectedProfileId, setSelectedProfileId] = useState(null);
   const [deviceSpecs, setDeviceSpecs] = useState({});
@@ -63,6 +79,11 @@ export default function CompatibilityModal({
   const [checking, setChecking] = useState(false);
   const [error, setError] = useState(null);
   const [copied, setCopied] = useState(false);
+
+  // Controlled when the parent passes `open`; otherwise the modal
+  // owns its open state and renders its own trigger button.
+  const isControlled = controlledOpen !== undefined;
+  const open = isControlled ? controlledOpen : internalOpen;
 
   const matchingProfiles = useMemo(
     () => profilesForCategory(deviceProfiles, categoryId),
@@ -76,11 +97,16 @@ export default function CompatibilityModal({
 
   /**
    * Close the modal and reset it, so opening it again starts from
-   * the device question with no stale result.
+   * the device question with no stale result. Stable across
+   * renders on purpose: the dialog's effect depends on this
+   * callback, and a fresh identity every render would yank focus
+   * out of the dialog's inputs on every keystroke.
+   * In controlled mode the parent is told, so it can close its
+   * side too; in uncontrolled mode there is no parent to tell.
    * @returns {void}
    */
-  function close() {
-    setOpen(false);
+  const close = useCallback(() => {
+    setInternalOpen(false);
     setStep("device");
     setSelectedProfileId(null);
     setDeviceSpecs({});
@@ -88,7 +114,20 @@ export default function CompatibilityModal({
     setChecking(false);
     setError(null);
     setCopied(false);
-  }
+    if (onClose) onClose();
+  }, [onClose]);
+
+  /**
+   * When the result lands, move focus to it so the verdict is in
+   * view inside the dialog without the user scrolling for it.
+   * @returns {void}
+   */
+  const resultRef = useRef(null);
+  useEffect(() => {
+    if (step === "result" && resultRef.current) {
+      resultRef.current.focus();
+    }
+  }, [step]);
 
   /**
    * Use a saved device: fill the answers from its specs, then
@@ -191,9 +230,11 @@ export default function CompatibilityModal({
 
   return (
     <>
-      <button type="button" onClick={() => setOpen(true)} className="btn-primary">
-        Check compatibility
-      </button>
+      {!isControlled ? (
+        <button type="button" onClick={() => setInternalOpen(true)} className="btn-primary">
+          Check compatibility
+        </button>
+      ) : null}
       <Modal
         open={open}
         onClose={close}
@@ -343,7 +384,12 @@ export default function CompatibilityModal({
             ) : null}
           </div>
         ) : result ? (
-          <div className="mt-4" aria-live="polite">
+          <div
+            className="mt-4"
+            aria-live="polite"
+            ref={resultRef}
+            tabIndex={-1}
+          >
             <h3 className="text-base font-semibold text-ink">
               Result for {product.name}
             </h3>

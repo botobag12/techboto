@@ -1,11 +1,16 @@
 "use client";
 
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import ProductThumb from "@/components/products/ProductThumb";
+import CompatibilityModal from "@/components/compatibility/CompatibilityModal";
 import CompatibilityResult from "@/components/compatibility/CompatibilityResult";
 import DeviceSpecFields from "@/components/compatibility/DeviceSpecFields";
 import EmptyState from "@/components/ui/EmptyState";
+import {
+  closeModalState,
+  pickProductState,
+} from "@/lib/compatibility/picker";
 import {
   profileSpecsToDeviceSpecs,
   profileSummary,
@@ -18,13 +23,21 @@ import { buildCompatibilityHref } from "@/lib/compatibility/share";
  * CompatibilityChecker — the /compatibility page (Phase 6).
  *
  * 1. Pick a product from the published catalogue (filterable by
- *    category). 2. Answer the questions for that product's
- *    category — the form is driven by the workflow, so the checker
- *    only asks for information the rules need. 3. Run the check:
- *    the Route Handler loads the product's verified specs and the
- *    active rules and evaluates them with the deterministic
+ *    category). Clicking a product opens the compatibility modal
+ *    for it right away — the device picker appears in a pop-up
+ *    where the user clicked, never just a "Selected" label that
+ *    leaves them to scroll. 2. Answer the questions for that
+ *    product's category — in the modal, or inline below if the
+ *    modal was closed (closing it scrolls the view to the inline
+ *    questions). The form is driven by the workflow, so the
+ *    checker only asks for information the rules need. 3. Run the
+ *    check: the Route Handler loads the product's verified specs
+ *    and the active rules and evaluates them with the deterministic
  *    engine. 4. Read the per-feature results and the overall
- *    verdict. A share link reproduces the same check for anyone.
+ *    verdict — the view moves to the result on its own, in the
+ *    modal and inline. A share link reproduces the same check for
+ *    anyone. One product at a time; there is no multi-product
+ *    checking anywhere in this flow.
  *
  * No personal data is stored: the answers live in the browser
  * and in the share link only. A question left blank (or answered
@@ -51,7 +64,15 @@ export default function CompatibilityChecker({
   deviceProfiles = [],
 }) {
   const [categoryFilter, setCategoryFilter] = useState("all");
-  const [selectedSlug, setSelectedSlug] = useState(initialProductSlug);
+  // One product at a time: which product is selected, and whether
+  // the modal is open for it. Clicking a product selects it AND
+  // opens the modal right away (see pickProduct) — the button never
+  // just flips to "Selected" and leaves the user to scroll.
+  const [picker, setPicker] = useState({
+    selectedSlug: initialProductSlug,
+    modalOpen: false,
+  });
+  const selectedSlug = picker.selectedSlug;
   const [deviceSpecs, setDeviceSpecs] = useState(initialDeviceSpecs ?? {});
   const [result, setResult] = useState(null);
   const [checking, setChecking] = useState(false);
@@ -59,6 +80,11 @@ export default function CompatibilityChecker({
   const [copied, setCopied] = useState(false);
   const [selectedProfileId, setSelectedProfileId] = useState(null);
   const autoRan = useRef(false);
+  // Step 2 (the inline questions) and step 3 (the inline result):
+  // the view travels to them on its own, so the user never has to
+  // drag or scroll anywhere in this flow.
+  const step2Ref = useRef(null);
+  const resultRef = useRef(null);
 
   const selectedProduct = useMemo(
     () => products.find((product) => product.slug === selectedSlug) ?? null,
@@ -149,14 +175,25 @@ export default function CompatibilityChecker({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
+  // When a check completes, the view moves to the result on its
+  // own — the user never scrolls to find it. This also runs for a
+  // share link that auto-ran a check on load.
+  useEffect(() => {
+    if (result && resultRef.current) {
+      resultRef.current.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+  }, [result]);
+
   /**
-   * Select a product to check, keeping the answers the new
-   * product's category also asks for.
+   * Select a product to check AND open the modal for it right
+   * away, keeping the answers the new product's category also
+   * asks for. The modal is the first thing the user sees — the
+   * device questions are in it, not somewhere down the page.
    * @param {{ slug: string, category_id: string }} product
    * @returns {void}
    */
-  function selectProduct(product) {
-    setSelectedSlug(product.slug);
+  function pickProduct(product) {
+    setPicker((current) => pickProductState(current, product));
     setResult(null);
     setError(null);
     setSelectedProfileId(null);
@@ -176,6 +213,21 @@ export default function CompatibilityChecker({
     }
     setDeviceSpecs(kept);
   }
+
+  /**
+   * Close the modal. The selection stays, and the view travels
+   * quickly to the inline questions below, so the user can carry
+   * on there without scrolling — the fallback when the pop-up is
+   * not what they want. Stable on purpose: the modal's dialog
+   * effect depends on this callback.
+   * @returns {void}
+   */
+  const closeModal = useCallback(() => {
+    setPicker((current) => closeModalState(current));
+    if (step2Ref.current) {
+      step2Ref.current.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+  }, []);
 
   /**
    * Set one device answer; an empty value removes the answer so
@@ -296,25 +348,30 @@ export default function CompatibilityChecker({
             />
           </div>
         ) : (
-          <ul className="mt-4 grid gap-3 sm:grid-cols-2">
+          <ul className="mt-4 grid grid-cols-2 gap-3 lg:grid-cols-3">
             {visibleProducts.map((product) => {
               const isSelected = product.slug === selectedSlug;
               return (
                 <li key={product.id}>
                   <button
                     type="button"
-                    onClick={() => selectProduct(product)}
+                    onClick={() => pickProduct(product)}
                     aria-pressed={isSelected}
-                    className={`flex w-full items-start gap-3 rounded-lg border bg-white p-4 text-left shadow-sm ${
+                    className={`flex w-full flex-col items-start gap-3 rounded-xl border p-4 text-left shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:border-brand/50 hover:shadow-md sm:flex-row ${
                       isSelected
-                        ? "border-brand ring-2 ring-brand"
-                        : "border-line"
+                        ? "border-brand bg-brand-soft ring-2 ring-brand"
+                        : "border-brand/20 bg-surface"
                     }`}
                   >
                     <ProductThumb image={product.image} name={product.name} />
                     <span className="min-w-0 flex-1">
                       <span className="block font-semibold text-ink">
                         {product.name}
+                        {isSelected ? (
+                          <span className="ml-2 rounded-full bg-brand-soft px-2 py-0.5 align-middle text-xs font-medium text-brand">
+                            Selected
+                          </span>
+                        ) : null}
                       </span>
                       <span className="mt-1 block text-sm text-muted">
                         {[product.brandName, typeNames[product.product_type_id]]
@@ -322,7 +379,7 @@ export default function CompatibilityChecker({
                           .join(" · ")}
                       </span>
                       <span className="mt-2 block text-sm font-medium text-brand">
-                        {isSelected ? "Selected" : "Check compatibility"}
+                        Check compatibility
                       </span>
                     </span>
                   </button>
@@ -336,7 +393,7 @@ export default function CompatibilityChecker({
       {selectedProduct && workflow ? (
         <>
           {/* Step 2 — your machine */}
-          <section aria-labelledby="your-machine" className="mt-10">
+          <section aria-labelledby="your-machine" className="mt-10" ref={step2Ref}>
             <h2 id="your-machine" className="text-xl font-semibold text-ink">
               2. Tell us about your machine
             </h2>
@@ -439,6 +496,7 @@ export default function CompatibilityChecker({
               aria-labelledby="check-result"
               aria-live="polite"
               className="mt-10"
+              ref={resultRef}
             >
               <h2
                 id="check-result"
@@ -471,6 +529,28 @@ export default function CompatibilityChecker({
             </section>
           ) : null}
         </>
+      ) : null}
+
+      {/* The pop-up: clicking a product in step 1 opens this for
+          that product, with the device picker first. Controlled
+          from here — it renders no trigger button of its own.
+          Closing it keeps the selection and scrolls to the inline
+          questions above, so the inline flow still works exactly
+          as before. */}
+      {selectedProduct ? (
+        <CompatibilityModal
+          product={{
+            slug: selectedProduct.slug,
+            name: selectedProduct.name,
+            image: selectedProduct.image,
+          }}
+          categoryId={selectedProduct.category_id}
+          workflow={workflow}
+          deviceProfiles={deviceProfiles}
+          rulesExist={rulesExist}
+          open={picker.modalOpen}
+          onClose={closeModal}
+        />
       ) : null}
     </div>
   );
