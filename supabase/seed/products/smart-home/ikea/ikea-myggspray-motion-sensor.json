@@ -1,1 +1,125 @@
-{"brand":{"country_of_origin":"SE","description":"Swedish home furnishings company whose IKEA Home smart range covers lighting, sensors, blinds and the DIRIGERA hub.","name":"IKEA","slug":"ikea","website_url":"https://www.ikea.com"},"media":{"alt_text":"IKEA MYGGSPRAY wireless motion sensor, white round sensor with domed lens, front view","attribution_required":false,"attribution_text":null,"caption":null,"commercial_use_allowed":null,"filename":"ikea-myggspray-motion-sensor.jpg","licence":"Manufacturer media use","licence_evidence_url":"https://www.ikea.com/us/en/customer-service/terms-conditions/","original_url":"https://www.ikea.com/us/en/images/products/myggspray-wireless-motion-sensor-smart__1420239_pe977223_s5.jpg?f=l","source_name":"IKEA US product page"},"price":{"collected_at":"2026-12-10T00:00:00Z","currency":"USD","merchant_name":"IKEA","merchant_url":"https://www.ikea.com/us/en/p/myggspray-wireless-motion-sensor-smart-80619451/","permission_reference":"Manufacturer list price as published on ikea.com/us","price":11.99,"source_type":"manual_entry"},"product":{"category_slug":"smart-home","description":"A battery-powered motion sensor that turns lights on when it detects movement, indoors or outdoors, and works with the IKEA Home smart system or any Matter system via a Thread border router.","model":"MYGGSPRAY wireless motion sensor","name":"MYGGSPRAY Wireless Motion Sensor","price_position":null,"product_type_slug":"smart-sensor","slug":"ikea-myggspray-motion-sensor","tagline":"Matter over Thread motion sensor for indoor and outdoor use."},"sources":[{"accessed_at":"2026-12-10","notes":"In stock at $11.99 USD on 2026-12-10; IP67, indoor and outdoor use. Replaces the discontinued VALLHORN sensor.","publisher":"IKEA","source_type":"manufacturer_website","title":"MYGGSPRAY wireless motion sensor, smart","url":"https://www.ikea.com/us/en/p/myggspray-wireless-motion-sensor-smart-80619451/"},{"accessed_at":"2026-12-10","notes":"Model E2494; Matter-certified; Thread; 2 x AAA batteries; IP67; operating temperature 0°C to 40°C.","publisher":"IKEA","source_type":"manual","title":"MYGGSPRAY wireless motion sensor manual","url":"https://www.ikea.com/de/en/manuals/myggspray-wireless-motion-sensor-smart__AA-2664594-3-100.pdf"}],"specs":[{"accessed_at":"2026-12-10","key":"protocols","source_title":"MYGGSPRAY wireless motion sensor manual","source_type":"manual","source_url":"https://www.ikea.com/de/en/manuals/myggspray-wireless-motion-sensor-smart__AA-2664594-3-100.pdf","value":["Thread","Matter"]},{"accessed_at":"2026-12-10","display":"No — pairs directly with IKEA smart products; a Thread border router is needed for Matter systems","key":"hub_required","source_title":"MYGGSPRAY wireless motion sensor manual","source_type":"manual","source_url":"https://www.ikea.com/de/en/manuals/myggspray-wireless-motion-sensor-smart__AA-2664594-3-100.pdf","value":false},{"accessed_at":"2026-12-10","key":"matter_support","source_title":"MYGGSPRAY wireless motion sensor manual","source_type":"manual","source_url":"https://www.ikea.com/de/en/manuals/myggspray-wireless-motion-sensor-smart__AA-2664594-3-100.pdf","value":true},{"accessed_at":"2026-12-10","key":"voice_assistants","source_title":"MYGGSPRAY wireless motion sensor, smart","source_type":"manufacturer_website","source_url":"https://www.ikea.com/us/en/p/myggspray-wireless-motion-sensor-smart-80619451/","value":["Amazon Alexa","Google Assistant","Apple HomeKit"]},{"accessed_at":"2026-12-10","key":"power_source","source_title":"MYGGSPRAY wireless motion sensor manual","source_type":"manual","source_url":"https://www.ikea.com/de/en/manuals/myggspray-wireless-motion-sensor-smart__AA-2664594-3-100.pdf","value":"Battery"},{"accessed_at":"2026-12-10","key":"ip_rating","source_title":"MYGGSPRAY wireless motion sensor manual","source_type":"manual","source_url":"https://www.ikea.com/de/en/manuals/myggspray-wireless-motion-sensor-smart__AA-2664594-3-100.pdf","value":"IP67"},{"accessed_at":"2026-12-10","key":"operating_temperature_range","source_title":"MYGGSPRAY wireless motion sensor manual","source_type":"manual","source_url":"https://www.ikea.com/de/en/manuals/myggspray-wireless-motion-sensor-smart__AA-2664594-3-100.pdf","value":"0° C to 40° C (32° F to 104° F)"}]}
+{
+  "brand": {
+    "country_of_origin": "SE",
+    "description": "Swedish home furnishings company whose IKEA Home smart range covers lighting, sensors, blinds and the DIRIGERA hub.",
+    "name": "IKEA",
+    "slug": "ikea",
+    "website_url": "https://www.ikea.com"
+  },
+  "media": {
+    "alt_text": "IKEA MYGGSPRAY wireless motion sensor, white round sensor with domed lens, front view",
+    "attribution_required": false,
+    "attribution_text": null,
+    "caption": null,
+    "commercial_use_allowed": true,
+    "filename": "ikea-myggspray-motion-sensor.jpg",
+    "licence": "Manufacturer media use",
+    "licence_evidence_url": "https://www.ikea.com/us/en/customer-service/terms-conditions/",
+    "original_url": "https://www.ikea.com/us/en/images/products/myggspray-wireless-motion-sensor-smart__1420239_pe977223_s5.jpg?f=l",
+    "source_name": "IKEA US product page",
+    "permission_reference": "Owner decision 2026-12-10: editorial / nominative fair use — manufacturer product photo used to identify the product on a comparison page, with source and licence evidence recorded; remove immediately if the brand objects."
+  },
+  "price": {
+    "collected_at": "2026-12-10T00:00:00Z",
+    "currency": "USD",
+    "merchant_name": "IKEA",
+    "merchant_url": "https://www.ikea.com/us/en/p/myggspray-wireless-motion-sensor-smart-80619451/",
+    "permission_reference": "Manufacturer list price as published on ikea.com/us",
+    "price": 11.99,
+    "source_type": "manual_entry"
+  },
+  "product": {
+    "category_slug": "smart-home",
+    "description": "A battery-powered motion sensor that turns lights on when it detects movement, indoors or outdoors, and works with the IKEA Home smart system or any Matter system via a Thread border router.",
+    "model": "MYGGSPRAY wireless motion sensor",
+    "name": "MYGGSPRAY Wireless Motion Sensor",
+    "price_position": null,
+    "product_type_slug": "smart-sensor",
+    "slug": "ikea-myggspray-motion-sensor",
+    "tagline": "Matter over Thread motion sensor for indoor and outdoor use."
+  },
+  "sources": [
+    {
+      "accessed_at": "2026-12-10",
+      "notes": "In stock at $11.99 USD on 2026-12-10; IP67, indoor and outdoor use. Replaces the discontinued VALLHORN sensor.",
+      "publisher": "IKEA",
+      "source_type": "manufacturer_website",
+      "title": "MYGGSPRAY wireless motion sensor, smart",
+      "url": "https://www.ikea.com/us/en/p/myggspray-wireless-motion-sensor-smart-80619451/"
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "notes": "Model E2494; Matter-certified; Thread; 2 x AAA batteries; IP67; operating temperature 0°C to 40°C.",
+      "publisher": "IKEA",
+      "source_type": "manual",
+      "title": "MYGGSPRAY wireless motion sensor manual",
+      "url": "https://www.ikea.com/de/en/manuals/myggspray-wireless-motion-sensor-smart__AA-2664594-3-100.pdf"
+    }
+  ],
+  "specs": [
+    {
+      "accessed_at": "2026-12-10",
+      "key": "protocols",
+      "source_title": "MYGGSPRAY wireless motion sensor manual",
+      "source_type": "manual",
+      "source_url": "https://www.ikea.com/de/en/manuals/myggspray-wireless-motion-sensor-smart__AA-2664594-3-100.pdf",
+      "value": [
+        "Thread",
+        "Matter"
+      ]
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "display": "No — pairs directly with IKEA smart products; a Thread border router is needed for Matter systems",
+      "key": "hub_required",
+      "source_title": "MYGGSPRAY wireless motion sensor manual",
+      "source_type": "manual",
+      "source_url": "https://www.ikea.com/de/en/manuals/myggspray-wireless-motion-sensor-smart__AA-2664594-3-100.pdf",
+      "value": false
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "matter_support",
+      "source_title": "MYGGSPRAY wireless motion sensor manual",
+      "source_type": "manual",
+      "source_url": "https://www.ikea.com/de/en/manuals/myggspray-wireless-motion-sensor-smart__AA-2664594-3-100.pdf",
+      "value": true
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "voice_assistants",
+      "source_title": "MYGGSPRAY wireless motion sensor, smart",
+      "source_type": "manufacturer_website",
+      "source_url": "https://www.ikea.com/us/en/p/myggspray-wireless-motion-sensor-smart-80619451/",
+      "value": [
+        "Amazon Alexa",
+        "Google Assistant",
+        "Apple HomeKit"
+      ]
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "power_source",
+      "source_title": "MYGGSPRAY wireless motion sensor manual",
+      "source_type": "manual",
+      "source_url": "https://www.ikea.com/de/en/manuals/myggspray-wireless-motion-sensor-smart__AA-2664594-3-100.pdf",
+      "value": "Battery"
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "ip_rating",
+      "source_title": "MYGGSPRAY wireless motion sensor manual",
+      "source_type": "manual",
+      "source_url": "https://www.ikea.com/de/en/manuals/myggspray-wireless-motion-sensor-smart__AA-2664594-3-100.pdf",
+      "value": "IP67"
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "operating_temperature_range",
+      "source_title": "MYGGSPRAY wireless motion sensor manual",
+      "source_type": "manual",
+      "source_url": "https://www.ikea.com/de/en/manuals/myggspray-wireless-motion-sensor-smart__AA-2664594-3-100.pdf",
+      "value": "0° C to 40° C (32° F to 104° F)"
+    }
+  ]
+}

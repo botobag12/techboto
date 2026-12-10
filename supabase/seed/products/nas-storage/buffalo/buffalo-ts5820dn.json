@@ -1,1 +1,166 @@
-{"brand":{"country_of_origin":"JP","description":"Japanese manufacturer of network-attached storage, external hard drives and networking products.","name":"Buffalo","slug":"buffalo","website_url":"https://www.buffalotech.com"},"media":{"alt_text":"Buffalo TeraStation 5820DN eight-bay desktop NAS, front view","attribution_required":false,"attribution_text":null,"caption":null,"commercial_use_allowed":null,"filename":"buffalo-ts5820dn.jpg","licence":"Buffalo Americas legal page — no content-reuse terms stated","licence_evidence_url":"https://buffaloamericas.com/about/legal","original_url":"https://buffaloamericas.com/images/product_images/TS5020_Datasheet_V9.pdf","source_name":"Buffalo TeraStation 5020 datasheet (product photo extracted from the official datasheet PDF)"},"price":null,"product":{"category_slug":"nas-storage","description":"An eight-bay desktop NAS for small businesses with NAS-grade hard drives included, an Annapurna Labs Alpine processor, 8GB of DDR4 memory and a native 10-Gigabit Ethernet port.","model":"TS5820DN","name":"TeraStation 5820DN","price_position":null,"product_type_slug":"nas-device","slug":"buffalo-ts5820dn","tagline":"Eight-bay business desktop NAS with native 10GbE."},"sources":[{"accessed_at":"2026-12-10","notes":"","publisher":"Buffalo Americas","source_type":"manufacturer_website","title":"TeraStation 5020 Series - Desktop product page","url":"https://buffaloamericas.com/products/terastation-5020-series-desktop"},{"accessed_at":"2026-12-10","notes":"An older revision of this datasheet hosted on 1worldsync still lists 4 GB DDR3 memory and 2x USB 3.0; the current V9 revision lists 8 GB DDR4 and 2x USB 3.2 + 2x USB 2.0, matching Buffalo's own product page and transition announcement.","publisher":"Buffalo Americas","source_type":"manufacturer_spec_sheet","title":"TeraStation 5020 Series datasheet V9","url":"https://buffaloamericas.com/images/product_images/TS5020_Datasheet_V9.pdf"},{"accessed_at":"2026-12-10","notes":"Confirms the TS5020 series CPU and RAM.","publisher":"Buffalo Americas","source_type":"press_release","title":"Product Transition Announcement - TS5010 and TS6000 NAS Families to TS5020 NAS Family","url":"https://buffaloamericas.com/news/product-transition-announcement-ts5010-and-ts6000-nas-families-to-ts5020-nas-family"}],"specs":[{"accessed_at":"2026-12-10","key":"drive_bays","source_title":"TeraStation 5020 Series datasheet","source_type":"manufacturer_spec_sheet","source_url":"https://buffaloamericas.com/images/product_images/TS5020_Datasheet_V9.pdf","value":8},{"accessed_at":"2026-12-10","key":"supported_drive_types","source_title":"TeraStation 5020 Series datasheet","source_type":"manufacturer_spec_sheet","source_url":"https://buffaloamericas.com/images/product_images/TS5020_Datasheet_V9.pdf","value":["3.5-inch SATA HDD"]},{"accessed_at":"2026-12-10","key":"drive_interface","source_title":"TeraStation 5020 Series datasheet","source_type":"manufacturer_spec_sheet","source_url":"https://buffaloamericas.com/images/product_images/TS5020_Datasheet_V9.pdf","value":"SATA"},{"accessed_at":"2026-12-10","key":"max_memory_gb","source_title":"TeraStation 5020 Series datasheet","source_type":"manufacturer_spec_sheet","source_url":"https://buffaloamericas.com/images/product_images/TS5020_Datasheet_V9.pdf","value":8},{"accessed_at":"2026-12-10","key":"cpu_model","source_title":"TeraStation 5020 Series datasheet","source_type":"manufacturer_spec_sheet","source_url":"https://buffaloamericas.com/images/product_images/TS5020_Datasheet_V9.pdf","value":"Annapurna Labs Alpine AL524"},{"accessed_at":"2026-12-10","key":"network_ports","source_title":"TeraStation 5020 Series datasheet","source_type":"manufacturer_spec_sheet","source_url":"https://buffaloamericas.com/images/product_images/TS5020_Datasheet_V9.pdf","value":["1 x 10GbE RJ-45","2 x 1GbE RJ-45"]},{"accessed_at":"2026-12-10","key":"max_network_speed_gbps","source_title":"TeraStation 5020 Series datasheet","source_type":"manufacturer_spec_sheet","source_url":"https://buffaloamericas.com/images/product_images/TS5020_Datasheet_V9.pdf","value":10},{"accessed_at":"2026-12-10","key":"supported_raid","source_title":"TeraStation 5020 Series datasheet","source_type":"manufacturer_spec_sheet","source_url":"https://buffaloamericas.com/images/product_images/TS5020_Datasheet_V9.pdf","value":["JBOD","RAID 0","RAID 1","RAID 5","RAID 6","RAID 10"]},{"accessed_at":"2026-12-10","display":"160 TB (8x 20 TB, largest sold configuration)","key":"max_raw_capacity_tb","source_title":"TeraStation 5020 Series datasheet","source_type":"manufacturer_spec_sheet","source_url":"https://buffaloamericas.com/images/product_images/TS5020_Datasheet_V9.pdf","value":160},{"accessed_at":"2026-12-10","key":"usb_ports","source_title":"TeraStation 5020 Series datasheet","source_type":"manufacturer_spec_sheet","source_url":"https://buffaloamericas.com/images/product_images/TS5020_Datasheet_V9.pdf","value":["2 x USB-A 3.2 Gen 1 (5 Gbps)","2 x USB-A 2.0"]},{"accessed_at":"2026-12-10","display":"None","key":"pcie_slots","source_title":"TeraStation 5020 Series datasheet","source_type":"manufacturer_spec_sheet","source_url":"https://buffaloamericas.com/images/product_images/TS5020_Datasheet_V9.pdf","value":0}]}
+{
+  "brand": {
+    "country_of_origin": "JP",
+    "description": "Japanese manufacturer of network-attached storage, external hard drives and networking products.",
+    "name": "Buffalo",
+    "slug": "buffalo",
+    "website_url": "https://www.buffalotech.com"
+  },
+  "media": {
+    "alt_text": "Buffalo TeraStation 5820DN eight-bay desktop NAS, front view",
+    "attribution_required": false,
+    "attribution_text": null,
+    "caption": null,
+    "commercial_use_allowed": true,
+    "filename": "buffalo-ts5820dn.jpg",
+    "licence": "Buffalo Americas legal page — no content-reuse terms stated",
+    "licence_evidence_url": "https://buffaloamericas.com/about/legal",
+    "original_url": "https://buffaloamericas.com/images/product_images/TS5020_Datasheet_V9.pdf",
+    "source_name": "Buffalo TeraStation 5020 datasheet (product photo extracted from the official datasheet PDF)",
+    "permission_reference": "Owner decision 2026-12-10: editorial / nominative fair use — manufacturer product photo used to identify the product on a comparison page, with source and licence evidence recorded; remove immediately if the brand objects."
+  },
+  "price": null,
+  "product": {
+    "category_slug": "nas-storage",
+    "description": "An eight-bay desktop NAS for small businesses with NAS-grade hard drives included, an Annapurna Labs Alpine processor, 8GB of DDR4 memory and a native 10-Gigabit Ethernet port.",
+    "model": "TS5820DN",
+    "name": "TeraStation 5820DN",
+    "price_position": null,
+    "product_type_slug": "nas-device",
+    "slug": "buffalo-ts5820dn",
+    "tagline": "Eight-bay business desktop NAS with native 10GbE."
+  },
+  "sources": [
+    {
+      "accessed_at": "2026-12-10",
+      "notes": "",
+      "publisher": "Buffalo Americas",
+      "source_type": "manufacturer_website",
+      "title": "TeraStation 5020 Series - Desktop product page",
+      "url": "https://buffaloamericas.com/products/terastation-5020-series-desktop"
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "notes": "An older revision of this datasheet hosted on 1worldsync still lists 4 GB DDR3 memory and 2x USB 3.0; the current V9 revision lists 8 GB DDR4 and 2x USB 3.2 + 2x USB 2.0, matching Buffalo's own product page and transition announcement.",
+      "publisher": "Buffalo Americas",
+      "source_type": "manufacturer_spec_sheet",
+      "title": "TeraStation 5020 Series datasheet V9",
+      "url": "https://buffaloamericas.com/images/product_images/TS5020_Datasheet_V9.pdf"
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "notes": "Confirms the TS5020 series CPU and RAM.",
+      "publisher": "Buffalo Americas",
+      "source_type": "press_release",
+      "title": "Product Transition Announcement - TS5010 and TS6000 NAS Families to TS5020 NAS Family",
+      "url": "https://buffaloamericas.com/news/product-transition-announcement-ts5010-and-ts6000-nas-families-to-ts5020-nas-family"
+    }
+  ],
+  "specs": [
+    {
+      "accessed_at": "2026-12-10",
+      "key": "drive_bays",
+      "source_title": "TeraStation 5020 Series datasheet",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://buffaloamericas.com/images/product_images/TS5020_Datasheet_V9.pdf",
+      "value": 8
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "supported_drive_types",
+      "source_title": "TeraStation 5020 Series datasheet",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://buffaloamericas.com/images/product_images/TS5020_Datasheet_V9.pdf",
+      "value": [
+        "3.5-inch SATA HDD"
+      ]
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "drive_interface",
+      "source_title": "TeraStation 5020 Series datasheet",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://buffaloamericas.com/images/product_images/TS5020_Datasheet_V9.pdf",
+      "value": "SATA"
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "max_memory_gb",
+      "source_title": "TeraStation 5020 Series datasheet",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://buffaloamericas.com/images/product_images/TS5020_Datasheet_V9.pdf",
+      "value": 8
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "cpu_model",
+      "source_title": "TeraStation 5020 Series datasheet",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://buffaloamericas.com/images/product_images/TS5020_Datasheet_V9.pdf",
+      "value": "Annapurna Labs Alpine AL524"
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "network_ports",
+      "source_title": "TeraStation 5020 Series datasheet",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://buffaloamericas.com/images/product_images/TS5020_Datasheet_V9.pdf",
+      "value": [
+        "1 x 10GbE RJ-45",
+        "2 x 1GbE RJ-45"
+      ]
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "max_network_speed_gbps",
+      "source_title": "TeraStation 5020 Series datasheet",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://buffaloamericas.com/images/product_images/TS5020_Datasheet_V9.pdf",
+      "value": 10
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "supported_raid",
+      "source_title": "TeraStation 5020 Series datasheet",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://buffaloamericas.com/images/product_images/TS5020_Datasheet_V9.pdf",
+      "value": [
+        "JBOD",
+        "RAID 0",
+        "RAID 1",
+        "RAID 5",
+        "RAID 6",
+        "RAID 10"
+      ]
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "display": "160 TB (8x 20 TB, largest sold configuration)",
+      "key": "max_raw_capacity_tb",
+      "source_title": "TeraStation 5020 Series datasheet",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://buffaloamericas.com/images/product_images/TS5020_Datasheet_V9.pdf",
+      "value": 160
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "usb_ports",
+      "source_title": "TeraStation 5020 Series datasheet",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://buffaloamericas.com/images/product_images/TS5020_Datasheet_V9.pdf",
+      "value": [
+        "2 x USB-A 3.2 Gen 1 (5 Gbps)",
+        "2 x USB-A 2.0"
+      ]
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "display": "None",
+      "key": "pcie_slots",
+      "source_title": "TeraStation 5020 Series datasheet",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://buffaloamericas.com/images/product_images/TS5020_Datasheet_V9.pdf",
+      "value": 0
+    }
+  ]
+}

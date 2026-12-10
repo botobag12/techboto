@@ -1,1 +1,111 @@
-{"brand":{"country_of_origin":"BG","description":"Bulgarian smart home brand from Shelly Group, maker of Wi-Fi and Bluetooth relays, sensors and plugs for DIY home automation.","name":"Shelly","slug":"shelly","website_url":"https://www.shelly.com"},"media":{"alt_text":"Shelly 1PM Gen3 smart relay, red module with black screw terminals","attribution_required":false,"attribution_text":null,"caption":null,"commercial_use_allowed":null,"filename":"shelly-1pm-gen3.png","licence":"Manufacturer media use","licence_evidence_url":"https://us.shelly.com/pages/return-policy","original_url":"https://www.shelly.com/cdn/shop/files/Shelly-1PM-Gen3-main-image.png?v=1727260149&width=1000","source_name":"Shelly product page (shelly.com CDN)"},"price":{"collected_at":"2026-12-10T00:00:00Z","currency":"EUR","merchant_name":"Shelly","merchant_url":"https://www.shelly.com/products/shelly-1pm-gen3","permission_reference":"Manufacturer list price as published on shelly.com (EU store, incl. VAT, in stock). The US store listed the same device on sale at $13.75 in November 2026; no current USD list price was verifiable from a fetched Shelly page.","price":14.9,"source_type":"manual_entry"},"product":{"category_slug":"smart-home","description":"A compact in-wall relay that switches up to 16 A while metering power in real time, connecting directly to Wi-Fi with no hub and adding Matter support after a firmware update, plus scripting, MQTT and a Bluetooth gateway for Shelly BLU devices.","model":"S3SW-001P16EU","name":"Shelly 1PM Gen3","price_position":null,"product_type_slug":"smart-switch","slug":"shelly-1pm-gen3","tagline":"Wi-Fi smart relay with precise power metering, Matter support and a Bluetooth gateway."},"sources":[{"accessed_at":"2026-12-10","notes":"In stock on shelly.com at €14.90 incl. VAT. Matter support requires firmware 1.6.0 or newer. Apple Home works via Matter. The older Shelly Plus 1PM was not used: it is out of stock on the Shelly US store (both single and 4-pack), and the Gen3 is the current generation. No IP rating is stated.","publisher":"Shelly","source_type":"manufacturer_website","title":"Shelly 1PM Gen3","url":"https://www.shelly.com/products/shelly-1pm-gen3"}],"specs":[{"accessed_at":"2026-12-10","display":"Wi-Fi 802.11 b/g/n and Bluetooth 4.2 with BLE","key":"protocols","source_title":"Shelly 1PM Gen3","source_type":"manufacturer_website","source_url":"https://www.shelly.com/products/shelly-1pm-gen3","value":["Wi-Fi","Bluetooth"]},{"accessed_at":"2026-12-10","display":"No — connects directly to Wi-Fi","key":"hub_required","source_title":"Shelly 1PM Gen3","source_type":"manufacturer_website","source_url":"https://www.shelly.com/products/shelly-1pm-gen3","value":false},{"accessed_at":"2026-12-10","display":"Yes — Matter certified, available after updating to firmware 1.6.0 or newer","key":"matter_support","source_title":"Shelly 1PM Gen3","source_type":"manufacturer_website","source_url":"https://www.shelly.com/products/shelly-1pm-gen3","value":true},{"accessed_at":"2026-12-10","key":"voice_assistants","source_title":"Shelly 1PM Gen3","source_type":"manufacturer_website","source_url":"https://www.shelly.com/products/shelly-1pm-gen3","value":["Amazon Alexa","Google Assistant","Apple HomeKit"]},{"accessed_at":"2026-12-10","key":"power_source","source_title":"Shelly 1PM Gen3","source_type":"manufacturer_website","source_url":"https://www.shelly.com/products/shelly-1pm-gen3","value":"Mains"},{"accessed_at":"2026-12-10","key":"operating_temperature_range","source_title":"Shelly 1PM Gen3","source_type":"manufacturer_website","source_url":"https://www.shelly.com/products/shelly-1pm-gen3","value":"-20 °C to 40 °C (-5 °F to 105 °F)"}]}
+{
+  "brand": {
+    "country_of_origin": "BG",
+    "description": "Bulgarian smart home brand from Shelly Group, maker of Wi-Fi and Bluetooth relays, sensors and plugs for DIY home automation.",
+    "name": "Shelly",
+    "slug": "shelly",
+    "website_url": "https://www.shelly.com"
+  },
+  "media": {
+    "alt_text": "Shelly 1PM Gen3 smart relay, red module with black screw terminals",
+    "attribution_required": false,
+    "attribution_text": null,
+    "caption": null,
+    "commercial_use_allowed": true,
+    "filename": "shelly-1pm-gen3.png",
+    "licence": "Manufacturer media use",
+    "licence_evidence_url": "https://us.shelly.com/pages/return-policy",
+    "original_url": "https://www.shelly.com/cdn/shop/files/Shelly-1PM-Gen3-main-image.png?v=1727260149&width=1000",
+    "source_name": "Shelly product page (shelly.com CDN)",
+    "permission_reference": "Owner decision 2026-12-10: editorial / nominative fair use — manufacturer product photo used to identify the product on a comparison page, with source and licence evidence recorded; remove immediately if the brand objects."
+  },
+  "price": {
+    "collected_at": "2026-12-10T00:00:00Z",
+    "currency": "EUR",
+    "merchant_name": "Shelly",
+    "merchant_url": "https://www.shelly.com/products/shelly-1pm-gen3",
+    "permission_reference": "Manufacturer list price as published on shelly.com (EU store, incl. VAT, in stock). The US store listed the same device on sale at $13.75 in November 2026; no current USD list price was verifiable from a fetched Shelly page.",
+    "price": 14.9,
+    "source_type": "manual_entry"
+  },
+  "product": {
+    "category_slug": "smart-home",
+    "description": "A compact in-wall relay that switches up to 16 A while metering power in real time, connecting directly to Wi-Fi with no hub and adding Matter support after a firmware update, plus scripting, MQTT and a Bluetooth gateway for Shelly BLU devices.",
+    "model": "S3SW-001P16EU",
+    "name": "Shelly 1PM Gen3",
+    "price_position": null,
+    "product_type_slug": "smart-switch",
+    "slug": "shelly-1pm-gen3",
+    "tagline": "Wi-Fi smart relay with precise power metering, Matter support and a Bluetooth gateway."
+  },
+  "sources": [
+    {
+      "accessed_at": "2026-12-10",
+      "notes": "In stock on shelly.com at €14.90 incl. VAT. Matter support requires firmware 1.6.0 or newer. Apple Home works via Matter. The older Shelly Plus 1PM was not used: it is out of stock on the Shelly US store (both single and 4-pack), and the Gen3 is the current generation. No IP rating is stated.",
+      "publisher": "Shelly",
+      "source_type": "manufacturer_website",
+      "title": "Shelly 1PM Gen3",
+      "url": "https://www.shelly.com/products/shelly-1pm-gen3"
+    }
+  ],
+  "specs": [
+    {
+      "accessed_at": "2026-12-10",
+      "display": "Wi-Fi 802.11 b/g/n and Bluetooth 4.2 with BLE",
+      "key": "protocols",
+      "source_title": "Shelly 1PM Gen3",
+      "source_type": "manufacturer_website",
+      "source_url": "https://www.shelly.com/products/shelly-1pm-gen3",
+      "value": [
+        "Wi-Fi",
+        "Bluetooth"
+      ]
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "display": "No — connects directly to Wi-Fi",
+      "key": "hub_required",
+      "source_title": "Shelly 1PM Gen3",
+      "source_type": "manufacturer_website",
+      "source_url": "https://www.shelly.com/products/shelly-1pm-gen3",
+      "value": false
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "display": "Yes — Matter certified, available after updating to firmware 1.6.0 or newer",
+      "key": "matter_support",
+      "source_title": "Shelly 1PM Gen3",
+      "source_type": "manufacturer_website",
+      "source_url": "https://www.shelly.com/products/shelly-1pm-gen3",
+      "value": true
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "voice_assistants",
+      "source_title": "Shelly 1PM Gen3",
+      "source_type": "manufacturer_website",
+      "source_url": "https://www.shelly.com/products/shelly-1pm-gen3",
+      "value": [
+        "Amazon Alexa",
+        "Google Assistant",
+        "Apple HomeKit"
+      ]
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "power_source",
+      "source_title": "Shelly 1PM Gen3",
+      "source_type": "manufacturer_website",
+      "source_url": "https://www.shelly.com/products/shelly-1pm-gen3",
+      "value": "Mains"
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "operating_temperature_range",
+      "source_title": "Shelly 1PM Gen3",
+      "source_type": "manufacturer_website",
+      "source_url": "https://www.shelly.com/products/shelly-1pm-gen3",
+      "value": "-20 °C to 40 °C (-5 °F to 105 °F)"
+    }
+  ]
+}

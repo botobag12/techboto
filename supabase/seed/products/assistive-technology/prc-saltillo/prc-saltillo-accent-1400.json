@@ -1,1 +1,113 @@
-{"brand":{"country_of_origin":"US","description":"American manufacturer of augmentative and alternative communication (AAC) devices and language software.","name":"PRC-Saltillo","slug":"prc-saltillo","website_url":"https://prc-saltillo.com"},"media":{"alt_text":"PRC-Saltillo Accent 1400 speech-generating device, front view with carry handle","attribution_required":false,"attribution_text":null,"caption":null,"commercial_use_allowed":null,"filename":"prc-saltillo-accent-1400.png","licence":"Manufacturer media use","licence_evidence_url":"https://prc-saltillo.com/terms-of-use","original_url":"https://cdn.document360.io/7e1d5036-9a43-443d-8ea7-a17280ea302d/Images/Documentation/WelcomeImg-ACN1400-30-all-langs.png?sv=2026-02-06&spr=https&st=2026-12-10T06%3A56%3A57Z&se=2026-12-10T07%3A56%3A57Z&sr=b&sp=r&sig=p9MEQJ7aLqXeAFYNi2celn34TMyECE6LLn3OeExrJYk%3D","source_name":"PRC-Saltillo documentation"},"product":{"category_slug":"assistive-technology","description":"A 14-inch Windows 11 Pro communication device in a rugged frame with a carry handle, designed for people who communicate using synthesized speech and symbol-based language.","model":"Accent 1400","name":"Accent 1400","price_position":null,"product_type_slug":"assistive-communication-device","slug":"prc-saltillo-accent-1400","tagline":"14-inch Windows-based speech-generating device with eye tracking."},"sources":[{"accessed_at":"2026-12-10","notes":"Official PRC-Saltillo documentation, updated 2026-08-12","publisher":"PRC-Saltillo","source_type":"manufacturer_spec_sheet","title":"Accent 1400 specifications","url":"https://documentation.prc-saltillo.com/docs/accent-1400-30-specifications.md"}],"specs":[{"accessed_at":"2026-12-10","key":"os_support","source_title":"Accent 1400 specifications","source_type":"manufacturer_spec_sheet","source_url":"https://documentation.prc-saltillo.com/docs/accent-1400-30-specifications.md","value":["Windows 11 Pro"]},{"accessed_at":"2026-12-10","key":"input_methods","source_title":"Accent 1400 specifications","source_type":"manufacturer_spec_sheet","source_url":"https://documentation.prc-saltillo.com/docs/accent-1400-30-specifications.md","value":["Touchscreen","Eye gaze","Head tracking","Switch access"]},{"accessed_at":"2026-12-10","key":"output_methods","source_title":"Accent 1400 specifications","source_type":"manufacturer_spec_sheet","source_url":"https://documentation.prc-saltillo.com/docs/accent-1400-30-specifications.md","value":["Synthesized speech","Visual display"]},{"accessed_at":"2026-12-10","key":"switch_access","source_title":"Accent 1400 specifications","source_type":"manufacturer_spec_sheet","source_url":"https://documentation.prc-saltillo.com/docs/accent-1400-30-specifications.md","value":true},{"accessed_at":"2026-12-10","display":"Look eye tracking (available module)","key":"eye_tracking","source_title":"Accent 1400 specifications","source_type":"manufacturer_spec_sheet","source_url":"https://documentation.prc-saltillo.com/docs/accent-1400-30-specifications.md","value":true},{"accessed_at":"2026-12-10","display":"13-15 hours; 10-12 hours with eye tracking","key":"battery_life_hours","source_title":"Accent 1400 specifications","source_type":"manufacturer_spec_sheet","source_url":"https://documentation.prc-saltillo.com/docs/accent-1400-30-specifications.md","value":13},{"accessed_at":"2026-12-10","display":"5.9 lbs with handle, stand and frame","key":"weight_g","source_title":"Accent 1400 specifications","source_type":"manufacturer_spec_sheet","source_url":"https://documentation.prc-saltillo.com/docs/accent-1400-30-specifications.md","value":2676}]}
+{
+  "brand": {
+    "country_of_origin": "US",
+    "description": "American manufacturer of augmentative and alternative communication (AAC) devices and language software.",
+    "name": "PRC-Saltillo",
+    "slug": "prc-saltillo",
+    "website_url": "https://prc-saltillo.com"
+  },
+  "media": {
+    "alt_text": "PRC-Saltillo Accent 1400 speech-generating device, front view with carry handle",
+    "attribution_required": false,
+    "attribution_text": null,
+    "caption": null,
+    "commercial_use_allowed": true,
+    "filename": "prc-saltillo-accent-1400.png",
+    "licence": "Manufacturer media use",
+    "licence_evidence_url": "https://prc-saltillo.com/terms-of-use",
+    "original_url": "https://cdn.document360.io/7e1d5036-9a43-443d-8ea7-a17280ea302d/Images/Documentation/WelcomeImg-ACN1400-30-all-langs.png?sv=2026-02-06&spr=https&st=2026-12-10T06%3A56%3A57Z&se=2026-12-10T07%3A56%3A57Z&sr=b&sp=r&sig=p9MEQJ7aLqXeAFYNi2celn34TMyECE6LLn3OeExrJYk%3D",
+    "source_name": "PRC-Saltillo documentation",
+    "permission_reference": "Owner decision 2026-12-10: editorial / nominative fair use — manufacturer product photo used to identify the product on a comparison page, with source and licence evidence recorded; remove immediately if the brand objects."
+  },
+  "product": {
+    "category_slug": "assistive-technology",
+    "description": "A 14-inch Windows 11 Pro communication device in a rugged frame with a carry handle, designed for people who communicate using synthesized speech and symbol-based language.",
+    "model": "Accent 1400",
+    "name": "Accent 1400",
+    "price_position": null,
+    "product_type_slug": "assistive-communication-device",
+    "slug": "prc-saltillo-accent-1400",
+    "tagline": "14-inch Windows-based speech-generating device with eye tracking."
+  },
+  "sources": [
+    {
+      "accessed_at": "2026-12-10",
+      "notes": "Official PRC-Saltillo documentation, updated 2026-08-12",
+      "publisher": "PRC-Saltillo",
+      "source_type": "manufacturer_spec_sheet",
+      "title": "Accent 1400 specifications",
+      "url": "https://documentation.prc-saltillo.com/docs/accent-1400-30-specifications.md"
+    }
+  ],
+  "specs": [
+    {
+      "accessed_at": "2026-12-10",
+      "key": "os_support",
+      "source_title": "Accent 1400 specifications",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://documentation.prc-saltillo.com/docs/accent-1400-30-specifications.md",
+      "value": [
+        "Windows 11 Pro"
+      ]
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "input_methods",
+      "source_title": "Accent 1400 specifications",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://documentation.prc-saltillo.com/docs/accent-1400-30-specifications.md",
+      "value": [
+        "Touchscreen",
+        "Eye gaze",
+        "Head tracking",
+        "Switch access"
+      ]
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "output_methods",
+      "source_title": "Accent 1400 specifications",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://documentation.prc-saltillo.com/docs/accent-1400-30-specifications.md",
+      "value": [
+        "Synthesized speech",
+        "Visual display"
+      ]
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "switch_access",
+      "source_title": "Accent 1400 specifications",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://documentation.prc-saltillo.com/docs/accent-1400-30-specifications.md",
+      "value": true
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "display": "Look eye tracking (available module)",
+      "key": "eye_tracking",
+      "source_title": "Accent 1400 specifications",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://documentation.prc-saltillo.com/docs/accent-1400-30-specifications.md",
+      "value": true
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "display": "13-15 hours; 10-12 hours with eye tracking",
+      "key": "battery_life_hours",
+      "source_title": "Accent 1400 specifications",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://documentation.prc-saltillo.com/docs/accent-1400-30-specifications.md",
+      "value": 13
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "display": "5.9 lbs with handle, stand and frame",
+      "key": "weight_g",
+      "source_title": "Accent 1400 specifications",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://documentation.prc-saltillo.com/docs/accent-1400-30-specifications.md",
+      "value": 2676
+    }
+  ]
+}

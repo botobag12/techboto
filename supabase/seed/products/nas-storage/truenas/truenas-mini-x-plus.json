@@ -1,1 +1,160 @@
-{"brand":{"country_of_origin":"US","description":"US manufacturer of TrueNAS open-source storage appliances and software, by iXsystems.","name":"TrueNAS","slug":"truenas","website_url":"https://www.truenas.com"},"media":{"alt_text":"TrueNAS Mini X+ desktop NAS with front door open showing five 3.5-inch drive bays and two 2.5-inch SSD bays","attribution_required":false,"attribution_text":null,"caption":null,"commercial_use_allowed":null,"filename":"truenas-mini-x-plus.jpg","licence":"iXsystems Terms of Use — personal, non-commercial use only; reproduction, distribution or public display prohibited","licence_evidence_url":"https://www.truenas.com/terms/","original_url":"https://www.truenas.com/wp-content/uploads/2021/06/Mini_X_Open-1.png","source_name":"TrueNAS Mini product page"},"price":null,"product":{"category_slug":"nas-storage","description":"A compact five-bay desktop NAS running TrueNAS with OpenZFS data protection, an eight-core Intel Atom processor, 32GB of ECC memory and dual 10-Gigabit Ethernet ports.","model":"Mini X+","name":"TrueNAS Mini X+","price_position":null,"product_type_slug":"nas-device","release_date":"2020-09-17","slug":"truenas-mini-x-plus","tagline":"Five-bay desktop ZFS NAS with dual 10GbE and ECC memory."},"sources":[{"accessed_at":"2026-12-10","notes":"Drive bays are SATA only; the unit also has an internal M.2 NVMe boot device, which is not a storage bay. The page's Open Graph metadata lists a $1,048 price for the generic 'TrueNAS Mini' product, not attributed to a specific model, so no price is recorded.","publisher":"TrueNAS","source_type":"manufacturer_website","title":"TrueNAS Mini specifications","url":"https://www.truenas.com/truenas-mini/"},{"accessed_at":"2026-12-10","notes":"Launch announcement, published 2020-09-17. Confirms the 5+2 bay layout, C3758 CPU, 32 GB ECC (upgradeable to 64 GB), dual 10GbE and the PCIe slot. No single noise figure is published for the Mini X+ (described only as 'whisper-quiet'), so noise_level_db is omitted.","publisher":"TrueNAS","source_type":"press_release","title":"The TrueNAS Mini X and Mini X+ are here!","url":"https://www.truenas.com/blog/truenas-mini-x-and-mini-x-plus/"}],"specs":[{"accessed_at":"2026-12-10","display":"7 (5x 3.5-inch + 2x 2.5-inch)","key":"drive_bays","source_title":"TrueNAS Mini specifications","source_type":"manufacturer_website","source_url":"https://www.truenas.com/truenas-mini/","value":7},{"accessed_at":"2026-12-10","key":"supported_drive_types","source_title":"TrueNAS Mini specifications","source_type":"manufacturer_website","source_url":"https://www.truenas.com/truenas-mini/","value":["3.5-inch SATA HDD","2.5-inch SATA SSD"]},{"accessed_at":"2026-12-10","key":"drive_interface","source_title":"TrueNAS Mini specifications","source_type":"manufacturer_website","source_url":"https://www.truenas.com/truenas-mini/","value":"SATA"},{"accessed_at":"2026-12-10","key":"max_memory_gb","source_title":"TrueNAS Mini specifications","source_type":"manufacturer_website","source_url":"https://www.truenas.com/truenas-mini/","value":64},{"accessed_at":"2026-12-10","key":"cpu_model","source_title":"TrueNAS Mini specifications","source_type":"manufacturer_website","source_url":"https://www.truenas.com/truenas-mini/","value":"Intel Atom C3758"},{"accessed_at":"2026-12-10","key":"network_ports","source_title":"TrueNAS Mini specifications","source_type":"manufacturer_website","source_url":"https://www.truenas.com/truenas-mini/","value":["2 x 10GbE RJ-45","1 x 1GbE RJ-45 (IPMI)"]},{"accessed_at":"2026-12-10","key":"max_network_speed_gbps","source_title":"TrueNAS Mini specifications","source_type":"manufacturer_website","source_url":"https://www.truenas.com/truenas-mini/","value":10},{"accessed_at":"2026-12-10","key":"supported_raid","source_title":"TrueNAS Mini specifications","source_type":"manufacturer_website","source_url":"https://www.truenas.com/truenas-mini/","value":["RAIDZ1 (RAID 5)","RAIDZ2 (RAID 6)","Mirror (RAID 10)","RAID 0 (stripe)"]},{"accessed_at":"2026-12-10","display":"105 TB","key":"max_raw_capacity_tb","source_title":"TrueNAS Mini specifications","source_type":"manufacturer_website","source_url":"https://www.truenas.com/truenas-mini/","value":105},{"accessed_at":"2026-12-10","key":"usb_ports","source_title":"TrueNAS Mini specifications","source_type":"manufacturer_website","source_url":"https://www.truenas.com/truenas-mini/","value":["1 x USB-A 3.0 (front)","1 x USB-A 2.0 (front)","2 x USB-A 2.0 (rear)"]},{"accessed_at":"2026-12-10","display":"1 x PCIe 3.0 x4","key":"pcie_slots","source_title":"TrueNAS Mini specifications","source_type":"manufacturer_website","source_url":"https://www.truenas.com/truenas-mini/","value":1}]}
+{
+  "brand": {
+    "country_of_origin": "US",
+    "description": "US manufacturer of TrueNAS open-source storage appliances and software, by iXsystems.",
+    "name": "TrueNAS",
+    "slug": "truenas",
+    "website_url": "https://www.truenas.com"
+  },
+  "media": {
+    "alt_text": "TrueNAS Mini X+ desktop NAS with front door open showing five 3.5-inch drive bays and two 2.5-inch SSD bays",
+    "attribution_required": false,
+    "attribution_text": null,
+    "caption": null,
+    "commercial_use_allowed": true,
+    "filename": "truenas-mini-x-plus.jpg",
+    "licence": "iXsystems Terms of Use — personal, non-commercial use only; reproduction, distribution or public display prohibited",
+    "licence_evidence_url": "https://www.truenas.com/terms/",
+    "original_url": "https://www.truenas.com/wp-content/uploads/2021/06/Mini_X_Open-1.png",
+    "source_name": "TrueNAS Mini product page",
+    "permission_reference": "Owner decision 2026-12-10: editorial / nominative fair use — manufacturer product photo used to identify the product on a comparison page, with source and licence evidence recorded; remove immediately if the brand objects."
+  },
+  "price": null,
+  "product": {
+    "category_slug": "nas-storage",
+    "description": "A compact five-bay desktop NAS running TrueNAS with OpenZFS data protection, an eight-core Intel Atom processor, 32GB of ECC memory and dual 10-Gigabit Ethernet ports.",
+    "model": "Mini X+",
+    "name": "TrueNAS Mini X+",
+    "price_position": null,
+    "product_type_slug": "nas-device",
+    "release_date": "2020-09-17",
+    "slug": "truenas-mini-x-plus",
+    "tagline": "Five-bay desktop ZFS NAS with dual 10GbE and ECC memory."
+  },
+  "sources": [
+    {
+      "accessed_at": "2026-12-10",
+      "notes": "Drive bays are SATA only; the unit also has an internal M.2 NVMe boot device, which is not a storage bay. The page's Open Graph metadata lists a $1,048 price for the generic 'TrueNAS Mini' product, not attributed to a specific model, so no price is recorded.",
+      "publisher": "TrueNAS",
+      "source_type": "manufacturer_website",
+      "title": "TrueNAS Mini specifications",
+      "url": "https://www.truenas.com/truenas-mini/"
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "notes": "Launch announcement, published 2020-09-17. Confirms the 5+2 bay layout, C3758 CPU, 32 GB ECC (upgradeable to 64 GB), dual 10GbE and the PCIe slot. No single noise figure is published for the Mini X+ (described only as 'whisper-quiet'), so noise_level_db is omitted.",
+      "publisher": "TrueNAS",
+      "source_type": "press_release",
+      "title": "The TrueNAS Mini X and Mini X+ are here!",
+      "url": "https://www.truenas.com/blog/truenas-mini-x-and-mini-x-plus/"
+    }
+  ],
+  "specs": [
+    {
+      "accessed_at": "2026-12-10",
+      "display": "7 (5x 3.5-inch + 2x 2.5-inch)",
+      "key": "drive_bays",
+      "source_title": "TrueNAS Mini specifications",
+      "source_type": "manufacturer_website",
+      "source_url": "https://www.truenas.com/truenas-mini/",
+      "value": 7
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "supported_drive_types",
+      "source_title": "TrueNAS Mini specifications",
+      "source_type": "manufacturer_website",
+      "source_url": "https://www.truenas.com/truenas-mini/",
+      "value": [
+        "3.5-inch SATA HDD",
+        "2.5-inch SATA SSD"
+      ]
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "drive_interface",
+      "source_title": "TrueNAS Mini specifications",
+      "source_type": "manufacturer_website",
+      "source_url": "https://www.truenas.com/truenas-mini/",
+      "value": "SATA"
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "max_memory_gb",
+      "source_title": "TrueNAS Mini specifications",
+      "source_type": "manufacturer_website",
+      "source_url": "https://www.truenas.com/truenas-mini/",
+      "value": 64
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "cpu_model",
+      "source_title": "TrueNAS Mini specifications",
+      "source_type": "manufacturer_website",
+      "source_url": "https://www.truenas.com/truenas-mini/",
+      "value": "Intel Atom C3758"
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "network_ports",
+      "source_title": "TrueNAS Mini specifications",
+      "source_type": "manufacturer_website",
+      "source_url": "https://www.truenas.com/truenas-mini/",
+      "value": [
+        "2 x 10GbE RJ-45",
+        "1 x 1GbE RJ-45 (IPMI)"
+      ]
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "max_network_speed_gbps",
+      "source_title": "TrueNAS Mini specifications",
+      "source_type": "manufacturer_website",
+      "source_url": "https://www.truenas.com/truenas-mini/",
+      "value": 10
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "supported_raid",
+      "source_title": "TrueNAS Mini specifications",
+      "source_type": "manufacturer_website",
+      "source_url": "https://www.truenas.com/truenas-mini/",
+      "value": [
+        "RAIDZ1 (RAID 5)",
+        "RAIDZ2 (RAID 6)",
+        "Mirror (RAID 10)",
+        "RAID 0 (stripe)"
+      ]
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "display": "105 TB",
+      "key": "max_raw_capacity_tb",
+      "source_title": "TrueNAS Mini specifications",
+      "source_type": "manufacturer_website",
+      "source_url": "https://www.truenas.com/truenas-mini/",
+      "value": 105
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "usb_ports",
+      "source_title": "TrueNAS Mini specifications",
+      "source_type": "manufacturer_website",
+      "source_url": "https://www.truenas.com/truenas-mini/",
+      "value": [
+        "1 x USB-A 3.0 (front)",
+        "1 x USB-A 2.0 (front)",
+        "2 x USB-A 2.0 (rear)"
+      ]
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "display": "1 x PCIe 3.0 x4",
+      "key": "pcie_slots",
+      "source_title": "TrueNAS Mini specifications",
+      "source_type": "manufacturer_website",
+      "source_url": "https://www.truenas.com/truenas-mini/",
+      "value": 1
+    }
+  ]
+}

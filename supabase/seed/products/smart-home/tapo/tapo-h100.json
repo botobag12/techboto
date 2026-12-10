@@ -1,1 +1,144 @@
-{"brand":{"country_of_origin":"CN","description":"TP-Link's smart home brand, maker of Matter-certified plugs, switches, sensors and hubs.","name":"Tapo","slug":"tapo","website_url":"https://www.tapo.com"},"media":{"alt_text":"Tapo H100 smart hub with chime, white, front view","attribution_required":false,"attribution_text":null,"caption":null,"commercial_use_allowed":null,"filename":"tapo-h100.jpg","licence":"Manufacturer media use","licence_evidence_url":"https://privacy.tp-link.com/web/official/terms-of-use?region=PT","original_url":"https://static.tp-link.com/upload/image-line/Overview_01_normal_20220720031630p.jpg","source_name":"Tapo product page (static.tp-link.com CDN)"},"price":{"collected_at":"2026-12-10T00:00:00Z","currency":"USD","merchant_name":"Tapo","merchant_url":"https://us.store.tapo.com/collections/smart-door-locks/products/tapo-smart-hub-h100-with-chime","permission_reference":"Manufacturer list price as published on us.store.tapo.com ($17.99, list $22.99).","price":17.99,"source_type":"manual_entry"},"product":{"category_slug":"smart-home","description":"A plug-in hub that links up to 64 Tapo switches, sensors and buttons over a low-power sub-GHz protocol, doubling as a smart chime, doorbell and alarm with 19 ringtones and Matter bridging for the devices behind it.","model":"Tapo H100","name":"Tapo H100","price_position":null,"product_type_slug":"smart-hub","slug":"tapo-h100","tagline":"Smart hub with chime connecting up to 64 Tapo sub-devices."},"sources":[{"accessed_at":"2026-12-10","notes":"Connects up to 64 devices; built-in siren up to 90 dB; 19 ringtones. No IP rating is stated (indoor use only).","publisher":"Tapo","source_type":"manufacturer_website","title":"Tapo H100 product page","url":"https://www.tapo.com/uk/product/tapo-h100-smart-hub"},{"accessed_at":"2026-12-10","notes":"","publisher":"Tapo","source_type":"manufacturer_spec_sheet","title":"Tapo H100 specifications","url":"https://tapo.com/en/product/tapo-h100-smart-hub/v1/specs"},{"accessed_at":"2026-12-10","notes":"The H100's own spec page lists no third-party platforms; Matter support and voice platforms are stated for the H100-based T31 kit (Matter-Certified, Alexa, Google Assistant) and Tapo's Matter guide states 'Tapo hubs, including the H100 ... support Matter bridging'.","publisher":"Tapo","source_type":"manufacturer_spec_sheet","title":"Tapo T31 Kit (H100 + T110) specifications","url":"https://tapo.com/en/product/tapo-t31-kit-smart-sensor/v1/1-pack/specs"},{"accessed_at":"2026-12-10","notes":"","publisher":"Tapo","source_type":"manufacturer_website","title":"What Is Matter? Smart Home Standard Explained","url":"https://www.tapo.com/us/blog/what-is-matter-smart-home-standard"},{"accessed_at":"2026-12-10","notes":"","publisher":"Tapo","source_type":"manufacturer_website","title":"Tapo H100, US Tapo Store","url":"https://us.store.tapo.com/collections/smart-door-locks/products/tapo-smart-hub-h100-with-chime"}],"specs":[{"accessed_at":"2026-12-10","display":"2.4 GHz Wi-Fi and Sub-1G (868/922 MHz)","key":"protocols","source_title":"Tapo H100 specifications","source_type":"manufacturer_spec_sheet","source_url":"https://tapo.com/en/product/tapo-h100-smart-hub/v1/specs","value":["Wi-Fi","Sub-1G"]},{"accessed_at":"2026-12-10","display":"No — this is the hub","key":"hub_required","source_title":"Tapo H100 product page","source_type":"manufacturer_website","source_url":"https://www.tapo.com/uk/product/tapo-h100-smart-hub","value":false},{"accessed_at":"2026-12-10","display":"Yes — Matter bridge for Tapo sub-devices","key":"matter_support","source_title":"Tapo T31 Kit (H100 + T110) specifications","source_type":"manufacturer_spec_sheet","source_url":"https://tapo.com/en/product/tapo-t31-kit-smart-sensor/v1/1-pack/specs","value":true},{"accessed_at":"2026-12-10","key":"voice_assistants","source_title":"Tapo T31 Kit (H100 + T110) specifications","source_type":"manufacturer_spec_sheet","source_url":"https://tapo.com/en/product/tapo-t31-kit-smart-sensor/v1/1-pack/specs","value":["Amazon Alexa","Google Assistant"]},{"accessed_at":"2026-12-10","display":"Mains (AC 100–240 V, 50/60 Hz, plugs into a wall outlet)","key":"power_source","source_title":"Tapo H100 specifications","source_type":"manufacturer_spec_sheet","source_url":"https://tapo.com/en/product/tapo-h100-smart-hub/v1/specs","value":"Mains"},{"accessed_at":"2026-12-10","display":"0–40 °C","key":"operating_temperature_range","source_title":"Tapo H100 specifications","source_type":"manufacturer_spec_sheet","source_url":"https://tapo.com/en/product/tapo-h100-smart-hub/v1/specs","value":"0–40 °C"}]}
+{
+  "brand": {
+    "country_of_origin": "CN",
+    "description": "TP-Link's smart home brand, maker of Matter-certified plugs, switches, sensors and hubs.",
+    "name": "Tapo",
+    "slug": "tapo",
+    "website_url": "https://www.tapo.com"
+  },
+  "media": {
+    "alt_text": "Tapo H100 smart hub with chime, white, front view",
+    "attribution_required": false,
+    "attribution_text": null,
+    "caption": null,
+    "commercial_use_allowed": true,
+    "filename": "tapo-h100.jpg",
+    "licence": "Manufacturer media use",
+    "licence_evidence_url": "https://privacy.tp-link.com/web/official/terms-of-use?region=PT",
+    "original_url": "https://static.tp-link.com/upload/image-line/Overview_01_normal_20220720031630p.jpg",
+    "source_name": "Tapo product page (static.tp-link.com CDN)",
+    "permission_reference": "Owner decision 2026-12-10: editorial / nominative fair use — manufacturer product photo used to identify the product on a comparison page, with source and licence evidence recorded; remove immediately if the brand objects."
+  },
+  "price": {
+    "collected_at": "2026-12-10T00:00:00Z",
+    "currency": "USD",
+    "merchant_name": "Tapo",
+    "merchant_url": "https://us.store.tapo.com/collections/smart-door-locks/products/tapo-smart-hub-h100-with-chime",
+    "permission_reference": "Manufacturer list price as published on us.store.tapo.com ($17.99, list $22.99).",
+    "price": 17.99,
+    "source_type": "manual_entry"
+  },
+  "product": {
+    "category_slug": "smart-home",
+    "description": "A plug-in hub that links up to 64 Tapo switches, sensors and buttons over a low-power sub-GHz protocol, doubling as a smart chime, doorbell and alarm with 19 ringtones and Matter bridging for the devices behind it.",
+    "model": "Tapo H100",
+    "name": "Tapo H100",
+    "price_position": null,
+    "product_type_slug": "smart-hub",
+    "slug": "tapo-h100",
+    "tagline": "Smart hub with chime connecting up to 64 Tapo sub-devices."
+  },
+  "sources": [
+    {
+      "accessed_at": "2026-12-10",
+      "notes": "Connects up to 64 devices; built-in siren up to 90 dB; 19 ringtones. No IP rating is stated (indoor use only).",
+      "publisher": "Tapo",
+      "source_type": "manufacturer_website",
+      "title": "Tapo H100 product page",
+      "url": "https://www.tapo.com/uk/product/tapo-h100-smart-hub"
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "notes": "",
+      "publisher": "Tapo",
+      "source_type": "manufacturer_spec_sheet",
+      "title": "Tapo H100 specifications",
+      "url": "https://tapo.com/en/product/tapo-h100-smart-hub/v1/specs"
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "notes": "The H100's own spec page lists no third-party platforms; Matter support and voice platforms are stated for the H100-based T31 kit (Matter-Certified, Alexa, Google Assistant) and Tapo's Matter guide states 'Tapo hubs, including the H100 ... support Matter bridging'.",
+      "publisher": "Tapo",
+      "source_type": "manufacturer_spec_sheet",
+      "title": "Tapo T31 Kit (H100 + T110) specifications",
+      "url": "https://tapo.com/en/product/tapo-t31-kit-smart-sensor/v1/1-pack/specs"
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "notes": "",
+      "publisher": "Tapo",
+      "source_type": "manufacturer_website",
+      "title": "What Is Matter? Smart Home Standard Explained",
+      "url": "https://www.tapo.com/us/blog/what-is-matter-smart-home-standard"
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "notes": "",
+      "publisher": "Tapo",
+      "source_type": "manufacturer_website",
+      "title": "Tapo H100, US Tapo Store",
+      "url": "https://us.store.tapo.com/collections/smart-door-locks/products/tapo-smart-hub-h100-with-chime"
+    }
+  ],
+  "specs": [
+    {
+      "accessed_at": "2026-12-10",
+      "display": "2.4 GHz Wi-Fi and Sub-1G (868/922 MHz)",
+      "key": "protocols",
+      "source_title": "Tapo H100 specifications",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://tapo.com/en/product/tapo-h100-smart-hub/v1/specs",
+      "value": [
+        "Wi-Fi",
+        "Sub-1G"
+      ]
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "display": "No — this is the hub",
+      "key": "hub_required",
+      "source_title": "Tapo H100 product page",
+      "source_type": "manufacturer_website",
+      "source_url": "https://www.tapo.com/uk/product/tapo-h100-smart-hub",
+      "value": false
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "display": "Yes — Matter bridge for Tapo sub-devices",
+      "key": "matter_support",
+      "source_title": "Tapo T31 Kit (H100 + T110) specifications",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://tapo.com/en/product/tapo-t31-kit-smart-sensor/v1/1-pack/specs",
+      "value": true
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "voice_assistants",
+      "source_title": "Tapo T31 Kit (H100 + T110) specifications",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://tapo.com/en/product/tapo-t31-kit-smart-sensor/v1/1-pack/specs",
+      "value": [
+        "Amazon Alexa",
+        "Google Assistant"
+      ]
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "display": "Mains (AC 100–240 V, 50/60 Hz, plugs into a wall outlet)",
+      "key": "power_source",
+      "source_title": "Tapo H100 specifications",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://tapo.com/en/product/tapo-h100-smart-hub/v1/specs",
+      "value": "Mains"
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "display": "0–40 °C",
+      "key": "operating_temperature_range",
+      "source_title": "Tapo H100 specifications",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://tapo.com/en/product/tapo-h100-smart-hub/v1/specs",
+      "value": "0–40 °C"
+    }
+  ]
+}

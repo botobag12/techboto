@@ -80,6 +80,6 @@ No Unsplash API key is required for this workflow (direct download + documentati
 
 ## 7. Open licensing questions (owner decisions)
 
-1. **Manufacturer media permission:** do we have, or will we seek, written permission from major manufacturers to use their press-kit photography? Until permission is confirmed per brand, product pages for that brand use a neutral placeholder.
+1. **Manufacturer media permission — DECIDED 2026-12-10 by the owner:** manufacturer product photos are used on an editorial / nominative fair use basis to identify the product on a comparison page, with source, licence and terms evidence recorded in `product_media` and a `permission_reference` on each row recording the owner's decision. Any brand's photo is removed immediately if the brand objects (the §5 removal rule applies). Written permission is still sought where practical. Applied 2026-12-10 to the first data pass (80 images, `commercial_use_allowed = true`).
 2. **Licensed data provider:** is there a provider we should evaluate for product data (specifications, images) under a commercial licence? This is the main alternative to slow manual curation — see ARCHITECTURE.md open question 6.
 3. **Unsplash API:** not needed at launch (see §6). Revisit if editorial volume grows.

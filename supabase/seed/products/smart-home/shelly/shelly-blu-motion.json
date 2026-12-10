@@ -1,1 +1,90 @@
-{"brand":{"country_of_origin":"BG","description":"Bulgarian smart home brand from Shelly Group, maker of Wi-Fi and Bluetooth relays, sensors and plugs for DIY home automation.","name":"Shelly","slug":"shelly","website_url":"https://www.shelly.com"},"media":{"alt_text":"Shelly BLU Motion sensor, small white rounded device","attribution_required":false,"attribution_text":null,"caption":null,"commercial_use_allowed":null,"filename":"shelly-blu-motion.png","licence":"Manufacturer media use","licence_evidence_url":"https://us.shelly.com/pages/return-policy","original_url":"https://us.shelly.com/cdn/shop/files/Shelly-BLU-Motion-main-image_107a2f20-4d77-4caa-893f-9a35a83db7d6.png?v=1762463553&width=1000","source_name":"Shelly product page (us.shelly.com CDN)"},"price":{"collected_at":"2026-12-10T00:00:00Z","currency":"USD","merchant_name":"Shelly","merchant_url":"https://us.shelly.com/products/shelly-blu-motion","permission_reference":"Manufacturer list price as published on us.shelly.com (in stock)","price":25.99,"source_type":"manual_entry"},"product":{"category_slug":"smart-home","description":"A compact battery-powered Bluetooth motion sensor with a built-in light meter, a 9-metre detection range and a 120-degree angle, reporting motion and brightness through a Shelly gateway with a coin-cell battery rated for up to five years.","model":"SBMO-003Z","name":"Shelly BLU Motion","price_position":null,"product_type_slug":"smart-sensor","slug":"shelly-blu-motion","tagline":"Bluetooth motion sensor with a lux meter and a battery rated for up to 5 years."},"sources":[{"accessed_at":"2026-12-10","notes":"In stock on us.shelly.com at $25.99. Replaces the planned Shelly Motion 2, which Shelly lists as discontinued ('no longer produced and sold by Shelly Group'). Matter support and voice-assistant integrations are not stated for this device on Shelly's page, so both are left out. No IP rating is stated.","publisher":"Shelly","source_type":"manufacturer_website","title":"Shelly BLU Motion","url":"https://us.shelly.com/products/shelly-blu-motion"}],"specs":[{"accessed_at":"2026-12-10","display":"Bluetooth 4.2","key":"protocols","source_title":"Shelly BLU Motion","source_type":"manufacturer_website","source_url":"https://us.shelly.com/products/shelly-blu-motion","value":["Bluetooth"]},{"accessed_at":"2026-12-10","display":"Yes — a gateway is necessary (Shelly BLU Gateway, or any Shelly Plus, Pro or Gen3 device)","key":"hub_required","source_title":"Shelly BLU Motion","source_type":"manufacturer_website","source_url":"https://us.shelly.com/products/shelly-blu-motion","value":true},{"accessed_at":"2026-12-10","display":"1x CR2477 3 V battery (included), up to 5 years","key":"power_source","source_title":"Shelly BLU Motion","source_type":"manufacturer_website","source_url":"https://us.shelly.com/products/shelly-blu-motion","value":"Battery"},{"accessed_at":"2026-12-10","key":"operating_temperature_range","source_title":"Shelly BLU Motion","source_type":"manufacturer_website","source_url":"https://us.shelly.com/products/shelly-blu-motion","value":"-20 °C to 40 °C (-5 °F to 105 °F)"}]}
+{
+  "brand": {
+    "country_of_origin": "BG",
+    "description": "Bulgarian smart home brand from Shelly Group, maker of Wi-Fi and Bluetooth relays, sensors and plugs for DIY home automation.",
+    "name": "Shelly",
+    "slug": "shelly",
+    "website_url": "https://www.shelly.com"
+  },
+  "media": {
+    "alt_text": "Shelly BLU Motion sensor, small white rounded device",
+    "attribution_required": false,
+    "attribution_text": null,
+    "caption": null,
+    "commercial_use_allowed": true,
+    "filename": "shelly-blu-motion.png",
+    "licence": "Manufacturer media use",
+    "licence_evidence_url": "https://us.shelly.com/pages/return-policy",
+    "original_url": "https://us.shelly.com/cdn/shop/files/Shelly-BLU-Motion-main-image_107a2f20-4d77-4caa-893f-9a35a83db7d6.png?v=1762463553&width=1000",
+    "source_name": "Shelly product page (us.shelly.com CDN)",
+    "permission_reference": "Owner decision 2026-12-10: editorial / nominative fair use — manufacturer product photo used to identify the product on a comparison page, with source and licence evidence recorded; remove immediately if the brand objects."
+  },
+  "price": {
+    "collected_at": "2026-12-10T00:00:00Z",
+    "currency": "USD",
+    "merchant_name": "Shelly",
+    "merchant_url": "https://us.shelly.com/products/shelly-blu-motion",
+    "permission_reference": "Manufacturer list price as published on us.shelly.com (in stock)",
+    "price": 25.99,
+    "source_type": "manual_entry"
+  },
+  "product": {
+    "category_slug": "smart-home",
+    "description": "A compact battery-powered Bluetooth motion sensor with a built-in light meter, a 9-metre detection range and a 120-degree angle, reporting motion and brightness through a Shelly gateway with a coin-cell battery rated for up to five years.",
+    "model": "SBMO-003Z",
+    "name": "Shelly BLU Motion",
+    "price_position": null,
+    "product_type_slug": "smart-sensor",
+    "slug": "shelly-blu-motion",
+    "tagline": "Bluetooth motion sensor with a lux meter and a battery rated for up to 5 years."
+  },
+  "sources": [
+    {
+      "accessed_at": "2026-12-10",
+      "notes": "In stock on us.shelly.com at $25.99. Replaces the planned Shelly Motion 2, which Shelly lists as discontinued ('no longer produced and sold by Shelly Group'). Matter support and voice-assistant integrations are not stated for this device on Shelly's page, so both are left out. No IP rating is stated.",
+      "publisher": "Shelly",
+      "source_type": "manufacturer_website",
+      "title": "Shelly BLU Motion",
+      "url": "https://us.shelly.com/products/shelly-blu-motion"
+    }
+  ],
+  "specs": [
+    {
+      "accessed_at": "2026-12-10",
+      "display": "Bluetooth 4.2",
+      "key": "protocols",
+      "source_title": "Shelly BLU Motion",
+      "source_type": "manufacturer_website",
+      "source_url": "https://us.shelly.com/products/shelly-blu-motion",
+      "value": [
+        "Bluetooth"
+      ]
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "display": "Yes — a gateway is necessary (Shelly BLU Gateway, or any Shelly Plus, Pro or Gen3 device)",
+      "key": "hub_required",
+      "source_title": "Shelly BLU Motion",
+      "source_type": "manufacturer_website",
+      "source_url": "https://us.shelly.com/products/shelly-blu-motion",
+      "value": true
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "display": "1x CR2477 3 V battery (included), up to 5 years",
+      "key": "power_source",
+      "source_title": "Shelly BLU Motion",
+      "source_type": "manufacturer_website",
+      "source_url": "https://us.shelly.com/products/shelly-blu-motion",
+      "value": "Battery"
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "operating_temperature_range",
+      "source_title": "Shelly BLU Motion",
+      "source_type": "manufacturer_website",
+      "source_url": "https://us.shelly.com/products/shelly-blu-motion",
+      "value": "-20 °C to 40 °C (-5 °F to 105 °F)"
+    }
+  ]
+}

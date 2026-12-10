@@ -1,1 +1,148 @@
-{"brand":{"country_of_origin":"SE","description":"Swedish manufacturer of eye-tracking and augmentative and alternative communication (AAC) devices.","name":"Tobii Dynavox","slug":"tobii-dynavox","website_url":"https://us.tobiidynavox.com"},"media":{"alt_text":"Tobii Dynavox TD I-13 and TD I-16 communication devices showing communication software on screen","attribution_required":false,"attribution_text":null,"caption":null,"commercial_use_allowed":null,"filename":"tobii-dynavox-td-i-16.jpg","licence":"Manufacturer media use","licence_evidence_url":"https://us.tobiidynavox.com/pages/terms-of-use","original_url":"https://i.shgcdn.com/6505fc84-2515-4fcb-a0a5-cf40a50c75dd/-/format/auto/-/preview/3000x3000/-/quality/lighter/","source_name":"Tobii Dynavox product page"},"product":{"category_slug":"assistive-technology","description":"A rugged 15.6-inch speech-generating device that can be controlled by eye gaze, touch or switch, built for people who need a dedicated communication aid with a larger screen.","model":"TD I-16","name":"TD I-16","price_position":null,"product_type_slug":"assistive-communication-device","slug":"tobii-dynavox-td-i-16","tagline":"15.6-inch eye-gaze communication device running Windows 10."},"sources":[{"accessed_at":"2026-12-10","notes":"","publisher":"Tobii Dynavox","source_type":"manufacturer_website","title":"TD I-Series product page","url":"https://us.tobiidynavox.com/pages/td-i-series"},{"accessed_at":"2026-12-10","notes":"","publisher":"Tobii Dynavox","source_type":"manufacturer_website","title":"TD I-Series product support page","url":"https://us.tobiidynavox.com/pages/td-i-series-product-support"},{"accessed_at":"2026-12-10","notes":"Version 1.5, dated 2026-02-26","publisher":"Tobii Dynavox","source_type":"manual","title":"TD I-Series I-13 / I-16 Safety & Compliance","url":"https://download.mytobiidynavox.com/I-Series/documents/I-Series_S&C/TD_I-Series_I-13_I-16_SafetyCompliance_MultiLanguage_1000354.pdf"}],"specs":[{"accessed_at":"2026-12-10","display":"2x USB 3.0, 1x USB-C, 3.5 mm headphone jack","key":"connection_type","source_title":"TD I-Series I-13 / I-16 Safety & Compliance","source_type":"manual","source_url":"https://download.mytobiidynavox.com/I-Series/documents/I-Series_S&C/TD_I-Series_I-13_I-16_SafetyCompliance_MultiLanguage_1000354.pdf","value":"USB-C"},{"accessed_at":"2026-12-10","key":"os_support","source_title":"TD I-Series I-13 / I-16 Safety & Compliance","source_type":"manual","source_url":"https://download.mytobiidynavox.com/I-Series/documents/I-Series_S&C/TD_I-Series_I-13_I-16_SafetyCompliance_MultiLanguage_1000354.pdf","value":["Windows 10"]},{"accessed_at":"2026-12-10","key":"input_methods","source_title":"TD I-Series product page","source_type":"manufacturer_website","source_url":"https://us.tobiidynavox.com/pages/td-i-series","value":["Eye gaze","Touch","Switch access"]},{"accessed_at":"2026-12-10","key":"output_methods","source_title":"TD I-Series product page","source_type":"manufacturer_website","source_url":"https://us.tobiidynavox.com/pages/td-i-series","value":["Synthesized speech","Visual display"]},{"accessed_at":"2026-12-10","key":"switch_access","source_title":"TD I-Series product page","source_type":"manufacturer_website","source_url":"https://us.tobiidynavox.com/pages/td-i-series","value":true},{"accessed_at":"2026-12-10","display":"Eye tracker available as an option","key":"eye_tracking","source_title":"TD I-Series product page","source_type":"manufacturer_website","source_url":"https://us.tobiidynavox.com/pages/td-i-series","value":true},{"accessed_at":"2026-12-10","display":"Up to 8 hours (6.5 hours average)","key":"battery_life_hours","source_title":"TD I-Series I-13 / I-16 Safety & Compliance","source_type":"manual","source_url":"https://download.mytobiidynavox.com/I-Series/documents/I-Series_S&C/TD_I-Series_I-13_I-16_SafetyCompliance_MultiLanguage_1000354.pdf","value":8},{"accessed_at":"2026-12-10","display":"2.7 kg","key":"weight_g","source_title":"TD I-Series I-13 / I-16 Safety & Compliance","source_type":"manual","source_url":"https://download.mytobiidynavox.com/I-Series/documents/I-Series_S&C/TD_I-Series_I-13_I-16_SafetyCompliance_MultiLanguage_1000354.pdf","value":2700},{"accessed_at":"2026-12-10","key":"mounting_options","source_title":"TD I-Series product page","source_type":"manufacturer_website","source_url":"https://us.tobiidynavox.com/pages/td-i-series","value":["ConnectIT mounting plate","Daessy adapter (via Change-Up Kit)"]}]}
+{
+  "brand": {
+    "country_of_origin": "SE",
+    "description": "Swedish manufacturer of eye-tracking and augmentative and alternative communication (AAC) devices.",
+    "name": "Tobii Dynavox",
+    "slug": "tobii-dynavox",
+    "website_url": "https://us.tobiidynavox.com"
+  },
+  "media": {
+    "alt_text": "Tobii Dynavox TD I-13 and TD I-16 communication devices showing communication software on screen",
+    "attribution_required": false,
+    "attribution_text": null,
+    "caption": null,
+    "commercial_use_allowed": true,
+    "filename": "tobii-dynavox-td-i-16.jpg",
+    "licence": "Manufacturer media use",
+    "licence_evidence_url": "https://us.tobiidynavox.com/pages/terms-of-use",
+    "original_url": "https://i.shgcdn.com/6505fc84-2515-4fcb-a0a5-cf40a50c75dd/-/format/auto/-/preview/3000x3000/-/quality/lighter/",
+    "source_name": "Tobii Dynavox product page",
+    "permission_reference": "Owner decision 2026-12-10: editorial / nominative fair use — manufacturer product photo used to identify the product on a comparison page, with source and licence evidence recorded; remove immediately if the brand objects."
+  },
+  "product": {
+    "category_slug": "assistive-technology",
+    "description": "A rugged 15.6-inch speech-generating device that can be controlled by eye gaze, touch or switch, built for people who need a dedicated communication aid with a larger screen.",
+    "model": "TD I-16",
+    "name": "TD I-16",
+    "price_position": null,
+    "product_type_slug": "assistive-communication-device",
+    "slug": "tobii-dynavox-td-i-16",
+    "tagline": "15.6-inch eye-gaze communication device running Windows 10."
+  },
+  "sources": [
+    {
+      "accessed_at": "2026-12-10",
+      "notes": "",
+      "publisher": "Tobii Dynavox",
+      "source_type": "manufacturer_website",
+      "title": "TD I-Series product page",
+      "url": "https://us.tobiidynavox.com/pages/td-i-series"
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "notes": "",
+      "publisher": "Tobii Dynavox",
+      "source_type": "manufacturer_website",
+      "title": "TD I-Series product support page",
+      "url": "https://us.tobiidynavox.com/pages/td-i-series-product-support"
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "notes": "Version 1.5, dated 2026-02-26",
+      "publisher": "Tobii Dynavox",
+      "source_type": "manual",
+      "title": "TD I-Series I-13 / I-16 Safety & Compliance",
+      "url": "https://download.mytobiidynavox.com/I-Series/documents/I-Series_S&C/TD_I-Series_I-13_I-16_SafetyCompliance_MultiLanguage_1000354.pdf"
+    }
+  ],
+  "specs": [
+    {
+      "accessed_at": "2026-12-10",
+      "display": "2x USB 3.0, 1x USB-C, 3.5 mm headphone jack",
+      "key": "connection_type",
+      "source_title": "TD I-Series I-13 / I-16 Safety & Compliance",
+      "source_type": "manual",
+      "source_url": "https://download.mytobiidynavox.com/I-Series/documents/I-Series_S&C/TD_I-Series_I-13_I-16_SafetyCompliance_MultiLanguage_1000354.pdf",
+      "value": "USB-C"
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "os_support",
+      "source_title": "TD I-Series I-13 / I-16 Safety & Compliance",
+      "source_type": "manual",
+      "source_url": "https://download.mytobiidynavox.com/I-Series/documents/I-Series_S&C/TD_I-Series_I-13_I-16_SafetyCompliance_MultiLanguage_1000354.pdf",
+      "value": [
+        "Windows 10"
+      ]
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "input_methods",
+      "source_title": "TD I-Series product page",
+      "source_type": "manufacturer_website",
+      "source_url": "https://us.tobiidynavox.com/pages/td-i-series",
+      "value": [
+        "Eye gaze",
+        "Touch",
+        "Switch access"
+      ]
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "output_methods",
+      "source_title": "TD I-Series product page",
+      "source_type": "manufacturer_website",
+      "source_url": "https://us.tobiidynavox.com/pages/td-i-series",
+      "value": [
+        "Synthesized speech",
+        "Visual display"
+      ]
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "switch_access",
+      "source_title": "TD I-Series product page",
+      "source_type": "manufacturer_website",
+      "source_url": "https://us.tobiidynavox.com/pages/td-i-series",
+      "value": true
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "display": "Eye tracker available as an option",
+      "key": "eye_tracking",
+      "source_title": "TD I-Series product page",
+      "source_type": "manufacturer_website",
+      "source_url": "https://us.tobiidynavox.com/pages/td-i-series",
+      "value": true
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "display": "Up to 8 hours (6.5 hours average)",
+      "key": "battery_life_hours",
+      "source_title": "TD I-Series I-13 / I-16 Safety & Compliance",
+      "source_type": "manual",
+      "source_url": "https://download.mytobiidynavox.com/I-Series/documents/I-Series_S&C/TD_I-Series_I-13_I-16_SafetyCompliance_MultiLanguage_1000354.pdf",
+      "value": 8
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "display": "2.7 kg",
+      "key": "weight_g",
+      "source_title": "TD I-Series I-13 / I-16 Safety & Compliance",
+      "source_type": "manual",
+      "source_url": "https://download.mytobiidynavox.com/I-Series/documents/I-Series_S&C/TD_I-Series_I-13_I-16_SafetyCompliance_MultiLanguage_1000354.pdf",
+      "value": 2700
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "mounting_options",
+      "source_title": "TD I-Series product page",
+      "source_type": "manufacturer_website",
+      "source_url": "https://us.tobiidynavox.com/pages/td-i-series",
+      "value": [
+        "ConnectIT mounting plate",
+        "Daessy adapter (via Change-Up Kit)"
+      ]
+    }
+  ]
+}

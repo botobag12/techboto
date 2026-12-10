@@ -1,1 +1,183 @@
-{"brand":{"country_of_origin":"JP","description":"Japanese manufacturer of cameras, lenses and imaging equipment.","name":"Fujifilm","slug":"fujifilm","website_url":"https://www.fujifilm-x.com"},"media":{"alt_text":"Fujifilm GFX100 II medium format mirrorless camera body, front view","attribution_required":false,"attribution_text":null,"caption":null,"commercial_use_allowed":null,"filename":"fujifilm-gfx100-ii.jpg","licence":"Manufacturer media use","licence_evidence_url":"https://www.fujifilm.com/us/en/terms","original_url":"https://shopusa.fujifilm-x.com/media/catalog/product/cache/4481eb16d53ff38bf2a4679ea03f8c69/6/0/600023590_MAIN00_Image_GFX100__front_CMOS.jpg","source_name":"Fujifilm US shop product page"},"price":{"collected_at":"2026-12-10T00:00:00Z","currency":"USD","merchant_name":"Fujifilm","merchant_url":"https://shopusa.fujifilm-x.com/gfx100-ii-body-600023590","permission_reference":"Manufacturer price as published on shopusa.fujifilm-x.com (current price $7,999.95; list price $8,499.95; launch price was $7,499)","price":7999.95,"source_type":"manual_entry"},"product":{"category_slug":"photography","description":"Fujifilm's flagship medium format mirrorless camera, built around a 102 megapixel sensor with 8K video, 8-stop in-body stabilization and a detachable 9.44 million-dot viewfinder for studio, landscape and commercial work.","model":"GFX100 II","name":"GFX100 II","price_position":null,"product_type_slug":"mirrorless-camera","slug":"fujifilm-gfx100-ii","tagline":"Fujifilm's 102 megapixel medium format flagship with 8K video."},"sources":[{"accessed_at":"2026-12-10","notes":"Full official spec table on Fujifilm's US shop page; price $7,999.95 (was $8,499.95).","publisher":"Fujifilm","source_type":"manufacturer_spec_sheet","title":"GFX100 II Body — Specifications","url":"https://shopusa.fujifilm-x.com/gfx100-ii-body-600023590"},{"accessed_at":"2026-12-10","notes":"Fujifilm's full specification page (linked from the shop page).","publisher":"Fujifilm","source_type":"manufacturer_spec_sheet","title":"GFX100 II — Specifications","url":"https://www.fujifilm-x.com/en-us/products/cameras/gfx100-ii/specifications/"}],"specs":[{"accessed_at":"2026-12-10","key":"sensor_size","source_title":"GFX100 II Body — Specifications","source_type":"manufacturer_spec_sheet","source_url":"https://shopusa.fujifilm-x.com/gfx100-ii-body-600023590","value":"Medium format"},{"accessed_at":"2026-12-10","display":"102 MP","key":"sensor_resolution_mp","source_title":"GFX100 II Body — Specifications","source_type":"manufacturer_spec_sheet","source_url":"https://shopusa.fujifilm-x.com/gfx100-ii-body-600023590","value":102},{"accessed_at":"2026-12-10","key":"lens_mount","source_title":"GFX100 II — Specifications","source_type":"manufacturer_spec_sheet","source_url":"https://www.fujifilm-x.com/en-us/products/cameras/gfx100-ii/specifications/","value":"Fujifilm G"},{"accessed_at":"2026-12-10","key":"iso_min","source_title":"GFX100 II Body — Specifications","source_type":"manufacturer_spec_sheet","source_url":"https://shopusa.fujifilm-x.com/gfx100-ii-body-600023590","value":80},{"accessed_at":"2026-12-10","key":"iso_max","source_title":"GFX100 II Body — Specifications","source_type":"manufacturer_spec_sheet","source_url":"https://shopusa.fujifilm-x.com/gfx100-ii-body-600023590","value":12800},{"accessed_at":"2026-12-10","key":"max_video_resolution","source_title":"GFX100 II Body — Specifications","source_type":"manufacturer_spec_sheet","source_url":"https://shopusa.fujifilm-x.com/gfx100-ii-body-600023590","value":"8K"},{"accessed_at":"2026-12-10","display":"59.94 fps (4K 60p)","key":"max_video_fps_4k","source_title":"GFX100 II Body — Specifications","source_type":"manufacturer_spec_sheet","source_url":"https://shopusa.fujifilm-x.com/gfx100-ii-body-600023590","value":59.94},{"accessed_at":"2026-12-10","key":"has_ibis","source_title":"GFX100 II Body — Specifications","source_type":"manufacturer_spec_sheet","source_url":"https://shopusa.fujifilm-x.com/gfx100-ii-body-600023590","value":true},{"accessed_at":"2026-12-10","display":"8 fps (mechanical shutter)","key":"continuous_fps","source_title":"GFX100 II Body — Specifications","source_type":"manufacturer_spec_sheet","source_url":"https://shopusa.fujifilm-x.com/gfx100-ii-body-600023590","value":8},{"accessed_at":"2026-12-10","display":"540 shots (Normal mode, CIPA)","key":"battery_life_shots","source_title":"GFX100 II Body — Specifications","source_type":"manufacturer_spec_sheet","source_url":"https://shopusa.fujifilm-x.com/gfx100-ii-body-600023590","value":540},{"accessed_at":"2026-12-10","display":"949 g (with EVF, excluding battery and memory card)","key":"weight_g","source_title":"GFX100 II Body — Specifications","source_type":"manufacturer_spec_sheet","source_url":"https://shopusa.fujifilm-x.com/gfx100-ii-body-600023590","value":949},{"accessed_at":"2026-12-10","key":"weather_sealed","source_title":"GFX100 II Body — Specifications","source_type":"manufacturer_spec_sheet","source_url":"https://shopusa.fujifilm-x.com/gfx100-ii-body-600023590","value":true},{"accessed_at":"2026-12-10","display":"CFexpress Type B + SD (UHS-II)","key":"memory_card_slots","source_title":"GFX100 II Body — Specifications","source_type":"manufacturer_spec_sheet","source_url":"https://shopusa.fujifilm-x.com/gfx100-ii-body-600023590","value":["CFexpress Type B","SD (UHS-II)"]},{"accessed_at":"2026-12-10","display":"9.44 million dots","key":"evf_resolution","source_title":"GFX100 II Body — Specifications","source_type":"manufacturer_spec_sheet","source_url":"https://shopusa.fujifilm-x.com/gfx100-ii-body-600023590","value":9440000}]}
+{
+  "brand": {
+    "country_of_origin": "JP",
+    "description": "Japanese manufacturer of cameras, lenses and imaging equipment.",
+    "name": "Fujifilm",
+    "slug": "fujifilm",
+    "website_url": "https://www.fujifilm-x.com"
+  },
+  "media": {
+    "alt_text": "Fujifilm GFX100 II medium format mirrorless camera body, front view",
+    "attribution_required": false,
+    "attribution_text": null,
+    "caption": null,
+    "commercial_use_allowed": true,
+    "filename": "fujifilm-gfx100-ii.jpg",
+    "licence": "Manufacturer media use",
+    "licence_evidence_url": "https://www.fujifilm.com/us/en/terms",
+    "original_url": "https://shopusa.fujifilm-x.com/media/catalog/product/cache/4481eb16d53ff38bf2a4679ea03f8c69/6/0/600023590_MAIN00_Image_GFX100__front_CMOS.jpg",
+    "source_name": "Fujifilm US shop product page",
+    "permission_reference": "Owner decision 2026-12-10: editorial / nominative fair use — manufacturer product photo used to identify the product on a comparison page, with source and licence evidence recorded; remove immediately if the brand objects."
+  },
+  "price": {
+    "collected_at": "2026-12-10T00:00:00Z",
+    "currency": "USD",
+    "merchant_name": "Fujifilm",
+    "merchant_url": "https://shopusa.fujifilm-x.com/gfx100-ii-body-600023590",
+    "permission_reference": "Manufacturer price as published on shopusa.fujifilm-x.com (current price $7,999.95; list price $8,499.95; launch price was $7,499)",
+    "price": 7999.95,
+    "source_type": "manual_entry"
+  },
+  "product": {
+    "category_slug": "photography",
+    "description": "Fujifilm's flagship medium format mirrorless camera, built around a 102 megapixel sensor with 8K video, 8-stop in-body stabilization and a detachable 9.44 million-dot viewfinder for studio, landscape and commercial work.",
+    "model": "GFX100 II",
+    "name": "GFX100 II",
+    "price_position": null,
+    "product_type_slug": "mirrorless-camera",
+    "slug": "fujifilm-gfx100-ii",
+    "tagline": "Fujifilm's 102 megapixel medium format flagship with 8K video."
+  },
+  "sources": [
+    {
+      "accessed_at": "2026-12-10",
+      "notes": "Full official spec table on Fujifilm's US shop page; price $7,999.95 (was $8,499.95).",
+      "publisher": "Fujifilm",
+      "source_type": "manufacturer_spec_sheet",
+      "title": "GFX100 II Body — Specifications",
+      "url": "https://shopusa.fujifilm-x.com/gfx100-ii-body-600023590"
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "notes": "Fujifilm's full specification page (linked from the shop page).",
+      "publisher": "Fujifilm",
+      "source_type": "manufacturer_spec_sheet",
+      "title": "GFX100 II — Specifications",
+      "url": "https://www.fujifilm-x.com/en-us/products/cameras/gfx100-ii/specifications/"
+    }
+  ],
+  "specs": [
+    {
+      "accessed_at": "2026-12-10",
+      "key": "sensor_size",
+      "source_title": "GFX100 II Body — Specifications",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://shopusa.fujifilm-x.com/gfx100-ii-body-600023590",
+      "value": "Medium format"
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "display": "102 MP",
+      "key": "sensor_resolution_mp",
+      "source_title": "GFX100 II Body — Specifications",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://shopusa.fujifilm-x.com/gfx100-ii-body-600023590",
+      "value": 102
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "lens_mount",
+      "source_title": "GFX100 II — Specifications",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://www.fujifilm-x.com/en-us/products/cameras/gfx100-ii/specifications/",
+      "value": "Fujifilm G"
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "iso_min",
+      "source_title": "GFX100 II Body — Specifications",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://shopusa.fujifilm-x.com/gfx100-ii-body-600023590",
+      "value": 80
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "iso_max",
+      "source_title": "GFX100 II Body — Specifications",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://shopusa.fujifilm-x.com/gfx100-ii-body-600023590",
+      "value": 12800
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "max_video_resolution",
+      "source_title": "GFX100 II Body — Specifications",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://shopusa.fujifilm-x.com/gfx100-ii-body-600023590",
+      "value": "8K"
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "display": "59.94 fps (4K 60p)",
+      "key": "max_video_fps_4k",
+      "source_title": "GFX100 II Body — Specifications",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://shopusa.fujifilm-x.com/gfx100-ii-body-600023590",
+      "value": 59.94
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "has_ibis",
+      "source_title": "GFX100 II Body — Specifications",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://shopusa.fujifilm-x.com/gfx100-ii-body-600023590",
+      "value": true
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "display": "8 fps (mechanical shutter)",
+      "key": "continuous_fps",
+      "source_title": "GFX100 II Body — Specifications",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://shopusa.fujifilm-x.com/gfx100-ii-body-600023590",
+      "value": 8
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "display": "540 shots (Normal mode, CIPA)",
+      "key": "battery_life_shots",
+      "source_title": "GFX100 II Body — Specifications",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://shopusa.fujifilm-x.com/gfx100-ii-body-600023590",
+      "value": 540
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "display": "949 g (with EVF, excluding battery and memory card)",
+      "key": "weight_g",
+      "source_title": "GFX100 II Body — Specifications",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://shopusa.fujifilm-x.com/gfx100-ii-body-600023590",
+      "value": 949
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "weather_sealed",
+      "source_title": "GFX100 II Body — Specifications",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://shopusa.fujifilm-x.com/gfx100-ii-body-600023590",
+      "value": true
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "display": "CFexpress Type B + SD (UHS-II)",
+      "key": "memory_card_slots",
+      "source_title": "GFX100 II Body — Specifications",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://shopusa.fujifilm-x.com/gfx100-ii-body-600023590",
+      "value": [
+        "CFexpress Type B",
+        "SD (UHS-II)"
+      ]
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "display": "9.44 million dots",
+      "key": "evf_resolution",
+      "source_title": "GFX100 II Body — Specifications",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://shopusa.fujifilm-x.com/gfx100-ii-body-600023590",
+      "value": 9440000
+    }
+  ]
+}

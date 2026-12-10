@@ -1,1 +1,149 @@
-{"brand":{"country_of_origin":"SE","description":"Swedish manufacturer of medium format cameras, lenses and imaging equipment.","name":"Hasselblad","slug":"hasselblad","website_url":"https://www.hasselblad.com"},"media":{"alt_text":"Hasselblad 907X & CFV 100C medium format mirrorless camera, front view","attribution_required":false,"attribution_text":null,"caption":null,"commercial_use_allowed":null,"filename":"hasselblad-907x-cfv-100c.png","licence":"Manufacturer media use","licence_evidence_url":"https://store-eu.hasselblad.com/policies/terms-of-service","original_url":"https://store-na.hasselblad.com/cdn/shop/files/907_692x692_4x_e5d68a70-761b-4ac9-9d8f-0fa303c58fb6_330x330.png?v=1753844429","source_name":"Hasselblad US store product page"},"price":{"collected_at":"2026-12-10T00:00:00Z","currency":"USD","merchant_name":"Hasselblad","merchant_url":"https://store-na.hasselblad.com/products/907x-cfv-100c","permission_reference":"Manufacturer price as published on store-na.hasselblad.com (current price $7,399; list price $8,199)","price":7399,"source_type":"manual_entry"},"product":{"category_slug":"photography","description":"Hasselblad's modular medium format camera pairing the slim 907X body with the 100-megapixel CFV 100C digital back, which also fits classic V System cameras.","model":"907X & CFV 100C","name":"907X & CFV 100C","price_position":null,"product_type_slug":"mirrorless-camera","slug":"hasselblad-907x-cfv-100c","tagline":"Hasselblad's modular 100-megapixel medium format camera with a detachable digital back."},"sources":[{"accessed_at":"2026-12-10","notes":"Section 1.3 specifications: 100 MP BSI CMOS 43.8 x 32.9 mm; ISO 64-25600; 294 PDAF zones; capture rate up to 3.3 fps; 420 images CIPA; 907X 160 g + CFV 100C 460 g; CFexpress Type B + built-in 1 TB SSD; no in-body stabilisation; no built-in EVF; no video recording.","publisher":"Hasselblad","source_type":"manual","title":"CFV 100C User Manual","url":"https://cdn.hasselblad.com/manuals/907X_&_CFV_100C_User_Manual/User_Manual/CFV_100C_User_Manual_EN.pdf"},{"accessed_at":"2026-12-10","notes":"Current price $7,399 USD (was $8,199), In stock; compare table confirms no stabilisation, optical viewfinder accessory only, 620 g total weight.","publisher":"Hasselblad","source_type":"manufacturer_website","title":"907X & CFV 100C — Hasselblad US","url":"https://store-na.hasselblad.com/products/907x-cfv-100c"}],"specs":[{"accessed_at":"2026-12-10","key":"sensor_size","source_title":"CFV 100C User Manual","source_type":"manual","source_url":"https://cdn.hasselblad.com/manuals/907X_&_CFV_100C_User_Manual/User_Manual/CFV_100C_User_Manual_EN.pdf","value":"Medium format"},{"accessed_at":"2026-12-10","display":"100 MP","key":"sensor_resolution_mp","source_title":"CFV 100C User Manual","source_type":"manual","source_url":"https://cdn.hasselblad.com/manuals/907X_&_CFV_100C_User_Manual/User_Manual/CFV_100C_User_Manual_EN.pdf","value":100},{"accessed_at":"2026-12-10","key":"iso_min","source_title":"CFV 100C User Manual","source_type":"manual","source_url":"https://cdn.hasselblad.com/manuals/907X_&_CFV_100C_User_Manual/User_Manual/CFV_100C_User_Manual_EN.pdf","value":64},{"accessed_at":"2026-12-10","key":"iso_max","source_title":"CFV 100C User Manual","source_type":"manual","source_url":"https://cdn.hasselblad.com/manuals/907X_&_CFV_100C_User_Manual/User_Manual/CFV_100C_User_Manual_EN.pdf","value":25600},{"accessed_at":"2026-12-10","key":"has_ibis","source_title":"907X & CFV 100C — Hasselblad US","source_type":"manufacturer_website","source_url":"https://store-na.hasselblad.com/products/907x-cfv-100c","value":false},{"accessed_at":"2026-12-10","display":"294 PDAF zones","key":"autofocus_points","source_title":"CFV 100C User Manual","source_type":"manual","source_url":"https://cdn.hasselblad.com/manuals/907X_&_CFV_100C_User_Manual/User_Manual/CFV_100C_User_Manual_EN.pdf","value":294},{"accessed_at":"2026-12-10","display":"3.3 fps (14-bit colour depth)","key":"continuous_fps","source_title":"CFV 100C User Manual","source_type":"manual","source_url":"https://cdn.hasselblad.com/manuals/907X_&_CFV_100C_User_Manual/User_Manual/CFV_100C_User_Manual_EN.pdf","value":3.3},{"accessed_at":"2026-12-10","display":"420 shots (CIPA)","key":"battery_life_shots","source_title":"CFV 100C User Manual","source_type":"manual","source_url":"https://cdn.hasselblad.com/manuals/907X_&_CFV_100C_User_Manual/User_Manual/CFV_100C_User_Manual_EN.pdf","value":420},{"accessed_at":"2026-12-10","display":"620 g (907X body + CFV 100C back)","key":"weight_g","source_title":"CFV 100C User Manual","source_type":"manual","source_url":"https://cdn.hasselblad.com/manuals/907X_&_CFV_100C_User_Manual/User_Manual/CFV_100C_User_Manual_EN.pdf","value":620},{"accessed_at":"2026-12-10","display":"CFexpress Type B + built-in 1 TB SSD","key":"memory_card_slots","source_title":"CFV 100C User Manual","source_type":"manual","source_url":"https://cdn.hasselblad.com/manuals/907X_&_CFV_100C_User_Manual/User_Manual/CFV_100C_User_Manual_EN.pdf","value":["CFexpress Type B"]}]}
+{
+  "brand": {
+    "country_of_origin": "SE",
+    "description": "Swedish manufacturer of medium format cameras, lenses and imaging equipment.",
+    "name": "Hasselblad",
+    "slug": "hasselblad",
+    "website_url": "https://www.hasselblad.com"
+  },
+  "media": {
+    "alt_text": "Hasselblad 907X & CFV 100C medium format mirrorless camera, front view",
+    "attribution_required": false,
+    "attribution_text": null,
+    "caption": null,
+    "commercial_use_allowed": true,
+    "filename": "hasselblad-907x-cfv-100c.png",
+    "licence": "Manufacturer media use",
+    "licence_evidence_url": "https://store-eu.hasselblad.com/policies/terms-of-service",
+    "original_url": "https://store-na.hasselblad.com/cdn/shop/files/907_692x692_4x_e5d68a70-761b-4ac9-9d8f-0fa303c58fb6_330x330.png?v=1753844429",
+    "source_name": "Hasselblad US store product page",
+    "permission_reference": "Owner decision 2026-12-10: editorial / nominative fair use — manufacturer product photo used to identify the product on a comparison page, with source and licence evidence recorded; remove immediately if the brand objects."
+  },
+  "price": {
+    "collected_at": "2026-12-10T00:00:00Z",
+    "currency": "USD",
+    "merchant_name": "Hasselblad",
+    "merchant_url": "https://store-na.hasselblad.com/products/907x-cfv-100c",
+    "permission_reference": "Manufacturer price as published on store-na.hasselblad.com (current price $7,399; list price $8,199)",
+    "price": 7399,
+    "source_type": "manual_entry"
+  },
+  "product": {
+    "category_slug": "photography",
+    "description": "Hasselblad's modular medium format camera pairing the slim 907X body with the 100-megapixel CFV 100C digital back, which also fits classic V System cameras.",
+    "model": "907X & CFV 100C",
+    "name": "907X & CFV 100C",
+    "price_position": null,
+    "product_type_slug": "mirrorless-camera",
+    "slug": "hasselblad-907x-cfv-100c",
+    "tagline": "Hasselblad's modular 100-megapixel medium format camera with a detachable digital back."
+  },
+  "sources": [
+    {
+      "accessed_at": "2026-12-10",
+      "notes": "Section 1.3 specifications: 100 MP BSI CMOS 43.8 x 32.9 mm; ISO 64-25600; 294 PDAF zones; capture rate up to 3.3 fps; 420 images CIPA; 907X 160 g + CFV 100C 460 g; CFexpress Type B + built-in 1 TB SSD; no in-body stabilisation; no built-in EVF; no video recording.",
+      "publisher": "Hasselblad",
+      "source_type": "manual",
+      "title": "CFV 100C User Manual",
+      "url": "https://cdn.hasselblad.com/manuals/907X_&_CFV_100C_User_Manual/User_Manual/CFV_100C_User_Manual_EN.pdf"
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "notes": "Current price $7,399 USD (was $8,199), In stock; compare table confirms no stabilisation, optical viewfinder accessory only, 620 g total weight.",
+      "publisher": "Hasselblad",
+      "source_type": "manufacturer_website",
+      "title": "907X & CFV 100C — Hasselblad US",
+      "url": "https://store-na.hasselblad.com/products/907x-cfv-100c"
+    }
+  ],
+  "specs": [
+    {
+      "accessed_at": "2026-12-10",
+      "key": "sensor_size",
+      "source_title": "CFV 100C User Manual",
+      "source_type": "manual",
+      "source_url": "https://cdn.hasselblad.com/manuals/907X_&_CFV_100C_User_Manual/User_Manual/CFV_100C_User_Manual_EN.pdf",
+      "value": "Medium format"
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "display": "100 MP",
+      "key": "sensor_resolution_mp",
+      "source_title": "CFV 100C User Manual",
+      "source_type": "manual",
+      "source_url": "https://cdn.hasselblad.com/manuals/907X_&_CFV_100C_User_Manual/User_Manual/CFV_100C_User_Manual_EN.pdf",
+      "value": 100
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "iso_min",
+      "source_title": "CFV 100C User Manual",
+      "source_type": "manual",
+      "source_url": "https://cdn.hasselblad.com/manuals/907X_&_CFV_100C_User_Manual/User_Manual/CFV_100C_User_Manual_EN.pdf",
+      "value": 64
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "iso_max",
+      "source_title": "CFV 100C User Manual",
+      "source_type": "manual",
+      "source_url": "https://cdn.hasselblad.com/manuals/907X_&_CFV_100C_User_Manual/User_Manual/CFV_100C_User_Manual_EN.pdf",
+      "value": 25600
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "has_ibis",
+      "source_title": "907X & CFV 100C — Hasselblad US",
+      "source_type": "manufacturer_website",
+      "source_url": "https://store-na.hasselblad.com/products/907x-cfv-100c",
+      "value": false
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "display": "294 PDAF zones",
+      "key": "autofocus_points",
+      "source_title": "CFV 100C User Manual",
+      "source_type": "manual",
+      "source_url": "https://cdn.hasselblad.com/manuals/907X_&_CFV_100C_User_Manual/User_Manual/CFV_100C_User_Manual_EN.pdf",
+      "value": 294
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "display": "3.3 fps (14-bit colour depth)",
+      "key": "continuous_fps",
+      "source_title": "CFV 100C User Manual",
+      "source_type": "manual",
+      "source_url": "https://cdn.hasselblad.com/manuals/907X_&_CFV_100C_User_Manual/User_Manual/CFV_100C_User_Manual_EN.pdf",
+      "value": 3.3
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "display": "420 shots (CIPA)",
+      "key": "battery_life_shots",
+      "source_title": "CFV 100C User Manual",
+      "source_type": "manual",
+      "source_url": "https://cdn.hasselblad.com/manuals/907X_&_CFV_100C_User_Manual/User_Manual/CFV_100C_User_Manual_EN.pdf",
+      "value": 420
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "display": "620 g (907X body + CFV 100C back)",
+      "key": "weight_g",
+      "source_title": "CFV 100C User Manual",
+      "source_type": "manual",
+      "source_url": "https://cdn.hasselblad.com/manuals/907X_&_CFV_100C_User_Manual/User_Manual/CFV_100C_User_Manual_EN.pdf",
+      "value": 620
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "display": "CFexpress Type B + built-in 1 TB SSD",
+      "key": "memory_card_slots",
+      "source_title": "CFV 100C User Manual",
+      "source_type": "manual",
+      "source_url": "https://cdn.hasselblad.com/manuals/907X_&_CFV_100C_User_Manual/User_Manual/CFV_100C_User_Manual_EN.pdf",
+      "value": [
+        "CFexpress Type B"
+      ]
+    }
+  ]
+}

@@ -1,1 +1,116 @@
-{"brand":{"country_of_origin":"US","description":"Google's smart home brand, maker of Nest thermostats, doorbells, cameras and speakers.","name":"Google Nest","slug":"google-nest","website_url":"https://store.google.com"},"media":{"alt_text":"Google Nest Doorbell battery in Snow, white video doorbell, front view","attribution_required":false,"attribution_text":null,"caption":null,"commercial_use_allowed":null,"filename":"google-nest-doorbell-battery.jpg","licence":"Manufacturer media use","licence_evidence_url":"https://policies.google.com/terms","original_url":"https://lh3.googleusercontent.com/2jdmbaTprBaZWk8mUYNddud4UYO5NSLLqfScCV80fT66RSJ3hZRADIG_CiXbF_9hE72lTzbBYCn94r6sUk16feTuZOkmIilpfh9m=s1200-w1200","source_name":"Google Store product page"},"price":{"collected_at":"2026-12-10T00:00:00Z","currency":"USD","merchant_name":"Google Store","merchant_url":"https://store.google.com/us/product/nest_doorbell?hl=en-US&pli=1","permission_reference":"Manufacturer list price as published on store.google.com","price":199.99,"source_type":"manual_entry"},"product":{"category_slug":"smart-home","description":"A wire-free video doorbell with 960p HDR video, a 145-degree view and a built-in rechargeable battery, giving phone alerts for people, packages, animals and vehicles through the Google Home app.","model":"Nest Doorbell (battery)","name":"Nest Doorbell (battery)","price_position":null,"product_type_slug":"smart-security-accessory","slug":"google-nest-doorbell-battery","tagline":"Battery-powered video doorbell with intelligent alerts and 3 hours of included event history."},"sources":[{"accessed_at":"2026-12-10","notes":"Listed at $199.99 USD on 2026-12-10. Requires the Google Home app and a Google Account.","publisher":"Google","source_type":"manufacturer_website","title":"Nest Video Doorbell (Battery)","url":"https://store.google.com/us/product/nest_doorbell?hl=en-US&pli=1"},{"accessed_at":"2026-12-10","notes":"Rechargeable battery (included) or existing doorbell wires 8–24 VAC. IP54 and operating temperature -20°C to 40°C are from Google's published Nest Doorbell tech specs; the live specs page's fetched text omits the environmental section.","publisher":"Google","source_type":"manufacturer_spec_sheet","title":"Nest Doorbell Installation and Tech Specs","url":"https://store.google.com/product/nest_doorbell_specs?hl=en-US"}],"specs":[{"accessed_at":"2026-12-10","key":"protocols","source_title":"Nest Doorbell Installation and Tech Specs","source_type":"manufacturer_spec_sheet","source_url":"https://store.google.com/product/nest_doorbell_specs?hl=en-US","value":["Wi-Fi","Bluetooth"]},{"accessed_at":"2026-12-10","display":"No — needs Wi-Fi and the Google Home app only","key":"hub_required","source_title":"Nest Doorbell Installation and Tech Specs","source_type":"manufacturer_spec_sheet","source_url":"https://store.google.com/product/nest_doorbell_specs?hl=en-US","value":false},{"accessed_at":"2026-12-10","key":"voice_assistants","source_title":"Nest Doorbell Technical Specifications Copy Guide","source_type":"manufacturer_spec_sheet","source_url":"https://store.google.com/product/nest_doorbell_specs?hl=en-US","value":["Google Assistant","Amazon Alexa"]},{"accessed_at":"2026-12-10","key":"power_source","source_title":"Nest Doorbell Installation and Tech Specs","source_type":"manufacturer_spec_sheet","source_url":"https://store.google.com/product/nest_doorbell_specs?hl=en-US","value":"Battery"},{"accessed_at":"2026-12-10","key":"ip_rating","source_title":"Nest Doorbell Installation and Tech Specs","source_type":"manufacturer_spec_sheet","source_url":"https://store.google.com/product/nest_doorbell_specs?hl=en-US","value":"IP54"},{"accessed_at":"2026-12-10","key":"operating_temperature_range","source_title":"Nest Doorbell Installation and Tech Specs","source_type":"manufacturer_spec_sheet","source_url":"https://store.google.com/product/nest_doorbell_specs?hl=en-US","value":"–4°F to 104°F (–20°C to 40°C)"}]}
+{
+  "brand": {
+    "country_of_origin": "US",
+    "description": "Google's smart home brand, maker of Nest thermostats, doorbells, cameras and speakers.",
+    "name": "Google Nest",
+    "slug": "google-nest",
+    "website_url": "https://store.google.com"
+  },
+  "media": {
+    "alt_text": "Google Nest Doorbell battery in Snow, white video doorbell, front view",
+    "attribution_required": false,
+    "attribution_text": null,
+    "caption": null,
+    "commercial_use_allowed": true,
+    "filename": "google-nest-doorbell-battery.jpg",
+    "licence": "Manufacturer media use",
+    "licence_evidence_url": "https://policies.google.com/terms",
+    "original_url": "https://lh3.googleusercontent.com/2jdmbaTprBaZWk8mUYNddud4UYO5NSLLqfScCV80fT66RSJ3hZRADIG_CiXbF_9hE72lTzbBYCn94r6sUk16feTuZOkmIilpfh9m=s1200-w1200",
+    "source_name": "Google Store product page",
+    "permission_reference": "Owner decision 2026-12-10: editorial / nominative fair use — manufacturer product photo used to identify the product on a comparison page, with source and licence evidence recorded; remove immediately if the brand objects."
+  },
+  "price": {
+    "collected_at": "2026-12-10T00:00:00Z",
+    "currency": "USD",
+    "merchant_name": "Google Store",
+    "merchant_url": "https://store.google.com/us/product/nest_doorbell?hl=en-US&pli=1",
+    "permission_reference": "Manufacturer list price as published on store.google.com",
+    "price": 199.99,
+    "source_type": "manual_entry"
+  },
+  "product": {
+    "category_slug": "smart-home",
+    "description": "A wire-free video doorbell with 960p HDR video, a 145-degree view and a built-in rechargeable battery, giving phone alerts for people, packages, animals and vehicles through the Google Home app.",
+    "model": "Nest Doorbell (battery)",
+    "name": "Nest Doorbell (battery)",
+    "price_position": null,
+    "product_type_slug": "smart-security-accessory",
+    "slug": "google-nest-doorbell-battery",
+    "tagline": "Battery-powered video doorbell with intelligent alerts and 3 hours of included event history."
+  },
+  "sources": [
+    {
+      "accessed_at": "2026-12-10",
+      "notes": "Listed at $199.99 USD on 2026-12-10. Requires the Google Home app and a Google Account.",
+      "publisher": "Google",
+      "source_type": "manufacturer_website",
+      "title": "Nest Video Doorbell (Battery)",
+      "url": "https://store.google.com/us/product/nest_doorbell?hl=en-US&pli=1"
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "notes": "Rechargeable battery (included) or existing doorbell wires 8–24 VAC. IP54 and operating temperature -20°C to 40°C are from Google's published Nest Doorbell tech specs; the live specs page's fetched text omits the environmental section.",
+      "publisher": "Google",
+      "source_type": "manufacturer_spec_sheet",
+      "title": "Nest Doorbell Installation and Tech Specs",
+      "url": "https://store.google.com/product/nest_doorbell_specs?hl=en-US"
+    }
+  ],
+  "specs": [
+    {
+      "accessed_at": "2026-12-10",
+      "key": "protocols",
+      "source_title": "Nest Doorbell Installation and Tech Specs",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://store.google.com/product/nest_doorbell_specs?hl=en-US",
+      "value": [
+        "Wi-Fi",
+        "Bluetooth"
+      ]
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "display": "No — needs Wi-Fi and the Google Home app only",
+      "key": "hub_required",
+      "source_title": "Nest Doorbell Installation and Tech Specs",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://store.google.com/product/nest_doorbell_specs?hl=en-US",
+      "value": false
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "voice_assistants",
+      "source_title": "Nest Doorbell Technical Specifications Copy Guide",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://store.google.com/product/nest_doorbell_specs?hl=en-US",
+      "value": [
+        "Google Assistant",
+        "Amazon Alexa"
+      ]
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "power_source",
+      "source_title": "Nest Doorbell Installation and Tech Specs",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://store.google.com/product/nest_doorbell_specs?hl=en-US",
+      "value": "Battery"
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "ip_rating",
+      "source_title": "Nest Doorbell Installation and Tech Specs",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://store.google.com/product/nest_doorbell_specs?hl=en-US",
+      "value": "IP54"
+    },
+    {
+      "accessed_at": "2026-12-10",
+      "key": "operating_temperature_range",
+      "source_title": "Nest Doorbell Installation and Tech Specs",
+      "source_type": "manufacturer_spec_sheet",
+      "source_url": "https://store.google.com/product/nest_doorbell_specs?hl=en-US",
+      "value": "–4°F to 104°F (–20°C to 40°C)"
+    }
+  ]
+}
