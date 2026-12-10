@@ -17,6 +17,10 @@ dist/
 *.log
 npm-debug.log*
 
+# Playwright smoke-test output
+test-results/
+playwright-report/
+
 # OS
 .DS_Store
 Thumbs.db
