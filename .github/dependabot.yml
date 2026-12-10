@@ -1,0 +1,17 @@
+# Dependabot — TechBoto (npm)
+# Weekly dependency update PRs: minor + patch grouped into one stream,
+# max 10 open PRs, labelled "dependencies". This tracks new updates
+# going forward; it does not itself fix existing audit findings —
+# those are fixed with `npm audit fix` on a developer machine.
+version: 2
+updates:
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 10
+    groups:
+      minor-patch:
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
+    labels: ["dependencies"]
