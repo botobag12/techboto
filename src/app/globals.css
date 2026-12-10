@@ -55,6 +55,23 @@
   }
 }
 
+@layer components {
+  /* Small uppercase section label, always in brand navy. */
+  .eyebrow {
+    @apply text-xs font-semibold uppercase tracking-[0.14em] text-brand;
+  }
+
+  /* Primary and secondary actions, shared by pages that build links
+     by hand instead of the Button component. */
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-md bg-brand px-4 py-2 font-medium text-white shadow-sm transition-colors hover:bg-brand-dark focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-dark;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-md border border-line bg-white px-4 py-2 font-medium text-ink shadow-sm transition-colors hover:border-brand hover:text-brand;
+  }
+}
+
 @layer utilities {
   /* Tabular numerals for spec tables and other comparable numbers. */
   .tnum {

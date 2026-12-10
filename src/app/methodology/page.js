@@ -18,21 +18,22 @@ export const metadata = {
  */
 export default function MethodologyPage() {
   return (
-    <div className="mx-auto max-w-3xl px-4 py-10">
+    <div className="mx-auto max-w-3xl px-4 py-12 md:py-16">
       <Breadcrumbs
         items={[{ label: "Home", href: "/" }, { label: "Methodology" }]}
       />
-      <h1 className="mt-4 text-3xl font-bold">Methodology</h1>
+      <p className="eyebrow mt-6">Methodology</p>
+      <h1 className="mt-2 text-3xl font-bold md:text-4xl">Methodology</h1>
 
-      <p className="mt-4 text-muted">
+      <p className="mt-4 leading-relaxed text-muted">
         TechBoto’s value is accurate, sourced information. This page
         explains how products get onto the platform, how they are
         compared, and how compatibility is checked — including what the
         platform refuses to guess.
       </p>
 
-      <h2 className="mt-8 text-2xl font-bold">Where product data comes from</h2>
-      <p className="mt-4 text-muted">
+      <h2 className="mt-10 border-t border-line pt-8 text-2xl font-bold">Where product data comes from</h2>
+      <p className="mt-4 leading-relaxed text-muted">
         Real product data comes from the official manufacturer websites
         — publicly available data, used only where it is allowable.
         Every specification on a product page traces to a recorded
@@ -41,8 +42,8 @@ export default function MethodologyPage() {
         similar, more expensive), never exact prices.
       </p>
 
-      <h2 className="mt-8 text-2xl font-bold">Verification</h2>
-      <p className="mt-4 text-muted">
+      <h2 className="mt-10 border-t border-line pt-8 text-2xl font-bold">Verification</h2>
+      <p className="mt-4 leading-relaxed text-muted">
         Each product carries a verification status: verified against
         manufacturer specifications, verification pending, not yet
         verified, or disputed. A disputed product says so on its page.
@@ -50,16 +51,16 @@ export default function MethodologyPage() {
         never filled in with a guess.
       </p>
 
-      <h2 className="mt-8 text-2xl font-bold">How comparisons work</h2>
-      <p className="mt-4 text-muted">
+      <h2 className="mt-10 border-t border-line pt-8 text-2xl font-bold">How comparisons work</h2>
+      <p className="mt-4 leading-relaxed text-muted">
         Products are compared only within the same category and product
         type, so unrelated specifications are never forced side by side.
         The biggest differences are highlighted, specifications are
         grouped by area, and the basis of any ranking is shown.
       </p>
 
-      <h2 className="mt-8 text-2xl font-bold">How compatibility is checked</h2>
-      <p className="mt-4 text-muted">
+      <h2 className="mt-10 border-t border-line pt-8 text-2xl font-bold">How compatibility is checked</h2>
+      <p className="mt-4 leading-relaxed text-muted">
         Compatibility is decided by a deterministic rules engine: the
         same product, the same device and the same rules always produce
         the same result. No AI model decides compatibility. Results use
@@ -72,8 +73,8 @@ export default function MethodologyPage() {
         checked — never a probability that the product will work.
       </p>
 
-      <h2 className="mt-8 text-2xl font-bold">Images</h2>
-      <p className="mt-4 text-muted">
+      <h2 className="mt-10 border-t border-line pt-8 text-2xl font-bold">Images</h2>
+      <p className="mt-4 leading-relaxed text-muted">
         Product photographs come from manufacturer press kits only
         where the manufacturer’s terms permit it, with the permission
         recorded. Until permission is confirmed for a brand, its product

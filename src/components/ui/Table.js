@@ -10,7 +10,7 @@
  */
 export default function Table({ headers, rows, caption }) {
   return (
-    <div className="overflow-x-auto rounded-lg border border-line">
+    <div className="overflow-x-auto rounded-xl border border-line shadow-sm">
       <table className="w-full border-collapse bg-white text-left text-sm">
         {caption ? <caption className="sr-only">{caption}</caption> : null}
         <thead>
@@ -28,8 +28,10 @@ export default function Table({ headers, rows, caption }) {
         </thead>
         <tbody>
           {rows.map((row, i) => (
-            <tr key={i} className="border-b border-line last:border-b-0">
-              {row.map((cell, j) => (
+            <tr
+              key={i}
+              className="border-b border-line last:border-b-0 odd:bg-white even:bg-surface/50"
+            >              {row.map((cell, j) => (
                 <td key={j} className="tnum px-4 py-3 align-top">
                   {cell}
                 </td>

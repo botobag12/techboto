@@ -83,3 +83,29 @@ No Unsplash API key is required for this workflow (direct download + documentati
 1. **Manufacturer media permission — DECIDED 2026-12-10 by the owner:** manufacturer product photos are used on an editorial / nominative fair use basis to identify the product on a comparison page, with source, licence and terms evidence recorded in `product_media` and a `permission_reference` on each row recording the owner's decision. Any brand's photo is removed immediately if the brand objects (the §5 removal rule applies). Written permission is still sought where practical. Applied 2026-12-10 to the first data pass (80 images, `commercial_use_allowed = true`).
 2. **Licensed data provider:** is there a provider we should evaluate for product data (specifications, images) under a commercial licence? This is the main alternative to slow manual curation — see ARCHITECTURE.md open question 6.
 3. **Unsplash API:** not needed at launch (see §6). Revisit if editorial volume grows.
+
+## 8. Category thumbnails (added 2026-12-10)
+
+One generic editorial photo per category, used as the thumbnail on the
+homepage category links, the categories index and the category page
+hero. These are not product photographs. Full provenance (file, Pexels
+photo ID, source URL, description) is in
+`public/images/categories/README.md`; the lookup lives in
+`src/lib/categories/images.js`.
+
+- Source: **Pexels** (pexels.com), Pexels License — free to use
+  including commercially, no attribution required. Verified 2026-12-10.
+  Pexels is an allowed generic editorial source under §2.2.
+- Files (all 1200 px wide JPEGs in `public/images/categories/`):
+  photography (Pexels 4211025, camera lens on a wooden desk);
+  computer-accessories (Pexels 15372902, desk setup with monitor,
+  keyboard, mouse and headphones); nas-storage (Pexels 4508751, server
+  room aisle); assistive-technology (Pexels 8127977, a man in a
+  wheelchair using a laptop); smart-home (Pexels 4790266, smart speaker
+  in a living room).
+- Files are stored in the repo and served locally; nothing is hotlinked.
+- Substitution note: the brief asked for Unsplash, but unsplash.com
+  could not be fetched from this environment (blocked by policy) and no
+  Unsplash photo page could be verified, so the documented equivalent
+  free-licence source (Pexels) was used. The owner can swap in Unsplash
+  images later by replacing the file and updating the README record here.

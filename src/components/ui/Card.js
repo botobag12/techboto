@@ -20,7 +20,7 @@ export default function Card({
   className = "",
 }) {
   const classes = [
-    "rounded-lg border border-line bg-white p-5 shadow-sm",
+    "rounded-xl border border-line bg-white p-5 shadow-sm transition-all duration-200",
     className,
   ]
     .filter(Boolean)
@@ -32,7 +32,7 @@ export default function Card({
         <h3 className="text-lg font-semibold text-ink">{title}</h3>
       ) : null}
       {description ? (
-        <p className="mt-1 text-sm text-muted">{description}</p>
+        <p className="mt-1 text-sm leading-relaxed text-muted">{description}</p>
       ) : null}
       {children}
     </>
@@ -42,7 +42,7 @@ export default function Card({
     return (
       <Link
         href={href}
-        className={`${classes} block transition-colors hover:border-brand`}
+        className={`${classes} group block h-full hover:-translate-y-0.5 hover:border-brand/50 hover:shadow-md`}
       >
         {content}
       </Link>

@@ -93,14 +93,14 @@ async function SearchResults({ searchParams }) {
 
   return (
     <div className="mt-8">
-      <p className="text-sm text-muted" aria-live="polite">
+      <p className="border-t border-line pt-5 text-sm text-muted" aria-live="polite">
         {total === 0
           ? `No products matched “${q}”.`
           : `${total} product${total === 1 ? "" : "s"} matched “${q}”.`}
       </p>
 
       {products.length > 0 ? (
-        <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-4 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {products.map((product) => (
             <ProductCard key={product.id} product={product} />
           ))}
@@ -142,11 +142,12 @@ export default async function SearchPage({ searchParams }) {
   const query = typeof search.q === "string" ? search.q : "";
 
   return (
-    <div className="mx-auto max-w-6xl px-4 py-10">
+    <div className="mx-auto max-w-6xl px-4 py-12 md:py-16">
       <Breadcrumbs
         items={[{ label: "Home", href: "/" }, { label: "Search" }]}
       />
-      <h1 className="mt-4 text-3xl font-bold">Search products</h1>
+      <p className="eyebrow mt-6">Search the catalogue</p>
+      <h1 className="mt-2 text-3xl font-bold md:text-4xl">Search products</h1>
       <div className="mt-6 max-w-2xl">
         <SearchBar
           placeholder="Search products, brands and models…"

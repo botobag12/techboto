@@ -22,7 +22,7 @@ export default function SpecTable({ definitions, values = {} }) {
     <div className="space-y-6">
       {[...groups.entries()].map(([area, defs]) => (
         <section key={area}>
-          <h3 className="mb-3 text-base font-semibold text-ink">{area}</h3>
+          <h3 className="mb-3 border-l-4 border-brand pl-3 text-base font-semibold text-ink">{area}</h3>
           <Table
             caption={`${area} specifications`}
             headers={["Specification", "Value"]}

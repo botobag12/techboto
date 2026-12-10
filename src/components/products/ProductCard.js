@@ -36,7 +36,7 @@ export default function ProductCard({ product }) {
     // The compare toggle sits outside the card link (a button inside
     // a link is invalid HTML) and is positioned over the card's
     // top-right corner; it never navigates to the product page.
-    <div className="relative">
+    <div className="relative h-full">
       <Card href={`/products/${product.slug}`}>
       {image ? (
         <div className="mb-4 overflow-hidden rounded-lg border border-line bg-surface">
@@ -44,7 +44,7 @@ export default function ProductCard({ product }) {
           <img
             src={image.src}
             alt={image.alt}
-            className="aspect-[4/3] w-full object-contain"
+            className="aspect-[4/3] w-full object-contain transition-transform duration-300 group-hover:scale-[1.02]"
             loading="lazy"
           />
         </div>
@@ -61,14 +61,14 @@ export default function ProductCard({ product }) {
           <Badge tone="navy">Verified</Badge>
         ) : null}
       </div>
-      <h3 className="mt-2 text-lg font-semibold text-ink">
+      <h3 className="mt-2 line-clamp-2 text-lg font-semibold text-ink">
         {product.name}
         {product.model ? (
           <span className="font-normal text-muted"> {product.model}</span>
         ) : null}
       </h3>
       {product.tagline ? (
-        <p className="mt-1 text-sm text-muted">{product.tagline}</p>
+        <p className="mt-1 line-clamp-2 text-sm text-muted">{product.tagline}</p>
       ) : null}
       {priceLabel ? (
         <p className="mt-3">

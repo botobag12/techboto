@@ -27,9 +27,9 @@ export default function Pagination({ page, totalPages, buildHref }) {
   }
 
   const linkClasses =
-    "rounded-md border border-line bg-white px-3 py-1.5 text-sm text-ink hover:border-brand hover:text-brand";
+    "rounded-md border border-line bg-white px-3 py-1.5 text-sm text-ink shadow-sm hover:border-brand hover:text-brand";
   const currentClasses =
-    "rounded-md border border-brand bg-brand px-3 py-1.5 text-sm font-medium text-white";
+    "rounded-md border border-brand bg-brand px-3 py-1.5 text-sm font-medium text-white shadow-sm";
 
   return (
     <nav aria-label="Pagination" className="flex flex-wrap items-center gap-2">

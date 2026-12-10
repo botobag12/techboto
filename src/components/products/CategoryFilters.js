@@ -29,7 +29,7 @@ export default function CategoryFilters({
   return (
     <form
       method="get"
-      className="flex flex-wrap items-end gap-3 rounded-lg border border-line bg-surface p-4"
+      className="flex flex-wrap items-end gap-3 rounded-xl border border-line bg-surface p-4 shadow-sm"
     >
       <div>
         <label

@@ -200,73 +200,85 @@ export default async function ProductPage({ params }) {
   };
 
   return (
-    <div className="mx-auto max-w-6xl px-4 py-10">
+    <div className="mx-auto max-w-6xl px-4 py-12 md:py-16">
       <JsonLd data={breadcrumbJsonLd} />
       <JsonLd data={productJsonLd} />
       <Breadcrumbs items={breadcrumbItems} />
 
-      <div className="mt-4 flex flex-wrap items-center gap-2">
-        {brandName && product.brands ? (
-          <Link
-            href={`/brands/${product.brands.slug}`}
-            className="text-sm font-medium text-brand hover:underline"
-          >
-            {brandName}
-          </Link>
-        ) : null}
-        <Badge tone={product.verification_status === "verified" ? "navy" : "neutral"}>
-          {verificationLabel}
-        </Badge>
-        {priceLabel ? <Badge tone="neutral">{priceLabel}</Badge> : null}
-      </div>
-
-      <div className="mt-4">
-        <CompareToggle product={product} size="md" />
-      </div>
-
-      <h1 className="mt-2 text-3xl font-bold">
-        {product.name}
-        {product.model ? (
-          <span className="font-normal text-muted"> {product.model}</span>
-        ) : null}
-      </h1>
-      {product.tagline ? (
-        <p className="mt-2 max-w-2xl text-lg text-muted">{product.tagline}</p>
-      ) : null}
-      {product.description ? (
-        <p className="mt-4 max-w-2xl text-muted">{product.description}</p>
-      ) : null}
-
-      <figure className="mt-8 max-w-2xl">
-        {imageSrc && primaryMedia ? (
-          <>
-            <div className="overflow-hidden rounded-lg border border-line bg-surface">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                src={imageSrc}
-                alt={imageAlt}
-                className="aspect-[4/3] w-full object-contain"
-              />
+      <div className="mt-6 grid gap-10 lg:grid-cols-2">
+        <figure>
+          {imageSrc && primaryMedia ? (
+            <>
+              <div className="overflow-hidden rounded-xl border border-line bg-surface shadow-sm">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src={imageSrc}
+                  alt={imageAlt}
+                  className="aspect-[4/3] w-full object-contain"
+                />
+              </div>
+              {primaryMedia.attribution_required && primaryMedia.attribution_text ? (
+                <figcaption className="mt-2 text-sm text-muted">
+                  {primaryMedia.attribution_text}
+                </figcaption>
+              ) : null}
+            </>
+          ) : (
+            <div className="flex aspect-[4/3] w-full items-center justify-center rounded-xl border border-dashed border-line bg-surface px-4 text-center text-muted">
+              Product image not yet available
             </div>
-            {primaryMedia.attribution_required && primaryMedia.attribution_text ? (
-              <figcaption className="mt-2 text-sm text-muted">
-                {primaryMedia.attribution_text}
-              </figcaption>
-            ) : null}
-          </>
-        ) : (
-          <div className="flex aspect-[4/3] w-full items-center justify-center rounded-lg border border-dashed border-line bg-surface px-4 text-center text-muted">
-            Product image not yet available
-          </div>
-        )}
-      </figure>
+          )}
+        </figure>
 
-      <section className="mt-10" aria-labelledby="specifications-heading">
+        <div>
+          <div className="flex flex-wrap items-center gap-2">
+            {brandName && product.brands ? (
+              <Link
+                href={`/brands/${product.brands.slug}`}
+                className="text-sm font-medium text-brand hover:underline"
+              >
+                {brandName}
+              </Link>
+            ) : null}
+            <Badge tone={product.verification_status === "verified" ? "navy" : "neutral"}>
+              {verificationLabel}
+            </Badge>
+            {priceLabel ? <Badge tone="neutral">{priceLabel}</Badge> : null}
+          </div>
+
+          <h1 className="mt-3 text-3xl font-bold md:text-4xl">
+            {product.name}
+            {product.model ? (
+              <span className="font-normal text-muted"> {product.model}</span>
+            ) : null}
+          </h1>
+          {product.tagline ? (
+            <p className="mt-3 text-lg leading-relaxed text-muted">{product.tagline}</p>
+          ) : null}
+          {product.description ? (
+            <p className="mt-4 leading-relaxed text-muted">{product.description}</p>
+          ) : null}
+
+          <div className="mt-6 flex flex-wrap items-center gap-3">
+            <CompareToggle product={product} size="md" />
+            {category ? (
+              <Link
+                href={`/categories/${category.slug}`}
+                className="btn-secondary"
+              >
+                More in {category.name}
+              </Link>
+            ) : null}
+          </div>
+        </div>
+      </div>
+
+      <section className="mt-12 border-t border-line pt-10" aria-labelledby="specifications-heading">
         <h2 id="specifications-heading" className="text-2xl font-bold">
           Specifications
         </h2>
         {definitions.length > 0 ? (
-          <div className="mt-4">
+          <div className="mt-6">
             <SpecTable definitions={definitions} values={values} />
           </div>
         ) : (
@@ -276,14 +288,14 @@ export default async function ProductPage({ params }) {
         )}
       </section>
 
-      <section className="mt-10" aria-labelledby="sources-heading">
+      <section className="mt-12 border-t border-line pt-10" aria-labelledby="sources-heading">
         <h2 id="sources-heading" className="text-2xl font-bold">
           Sources
         </h2>
         {sources.length > 0 ? (
-          <ul className="mt-4 space-y-3">
+          <ul className="mt-6 space-y-3">
             {sources.map((source) => (
-              <li key={source.id} className="rounded-lg border border-line bg-surface px-4 py-3">
+              <li key={source.id} className="rounded-xl border border-line bg-surface px-4 py-3 transition-colors hover:border-brand/40">
                 <p className="font-medium">
                   {source.url ? (
                     <a
@@ -318,11 +330,11 @@ export default async function ProductPage({ params }) {
       </section>
 
       {related.length > 0 ? (
-        <section className="mt-10" aria-labelledby="related-heading">
+        <section className="mt-12 border-t border-line pt-10" aria-labelledby="related-heading">
           <h2 id="related-heading" className="text-2xl font-bold">
             Related products
           </h2>
-          <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {related.map(({ product: relatedProduct }) => (
               <ProductCard key={relatedProduct.id} product={relatedProduct} />
             ))}

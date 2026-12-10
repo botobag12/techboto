@@ -13,6 +13,7 @@ import Breadcrumbs from "@/components/layout/Breadcrumbs";
 import SearchBar from "@/components/layout/SearchBar";
 import StatusBadge from "@/components/compatibility/StatusBadge";
 import ProductCard from "@/components/products/ProductCard";
+import CategoryCard from "@/components/products/CategoryCard";
 import SpecTable from "@/components/products/SpecTable";
 import NoProductsYet from "@/components/products/NoProductsYet";
 import CategoryFilters from "@/components/products/CategoryFilters";
@@ -43,6 +44,52 @@ const SAMPLE_SPEC_VALUES = {
   power: "100",
   weight: null,
 };
+
+// The five real categories (slugs, names, descriptions from the seed
+// data) — design reference only; the live pages read them from
+// Supabase. Thumbnails are the real category images.
+const SAMPLE_CATEGORIES = [
+  {
+    id: "sample-photography",
+    name: "Photography and Camera Equipment",
+    slug: "photography",
+    short_name: "Photography",
+    description:
+      "Cameras, lenses and photography equipment — compare specs and check compatibility with your existing kit.",
+  },
+  {
+    id: "sample-accessories",
+    name: "Computer Accessories and Connectivity",
+    slug: "computer-accessories",
+    short_name: "Computer Accessories",
+    description:
+      "USB-C hubs, Thunderbolt docks, chargers, cables, adapters and connectivity accessories.",
+  },
+  {
+    id: "sample-nas",
+    name: "NAS, Storage and Home Servers",
+    slug: "nas-storage",
+    short_name: "NAS & Storage",
+    description:
+      "NAS devices, drives, SSDs and home servers — compare bays, interfaces and RAID support.",
+  },
+  {
+    id: "sample-assistive",
+    name: "Assistive Technology",
+    slug: "assistive-technology",
+    short_name: "Assistive Tech",
+    description:
+      "Communication devices, specialist input devices and accessibility equipment.",
+  },
+  {
+    id: "sample-smart-home",
+    name: "Smart Home Technology",
+    slug: "smart-home",
+    short_name: "Smart Home",
+    description:
+      "Sensors, switches, hubs and lighting — check protocols, Matter support and ecosystem fit.",
+  },
+];
 
 /**
  * Design-system showcase (development reference only).
@@ -206,6 +253,19 @@ export default function DesignSystemPage() {
               verification_status: "pending",
             }}
           />
+        </div>
+      </section>
+
+      <section className="mt-10">
+        <h2 className="text-xl font-bold">Category cards</h2>
+        <p className="mt-2 text-sm text-muted">
+          Sample data — design reference only. Thumbnails are the real
+          category images from public/images/categories/.
+        </p>
+        <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {SAMPLE_CATEGORIES.map((category) => (
+            <CategoryCard key={category.id} category={category} />
+          ))}
         </div>
       </section>
 

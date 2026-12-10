@@ -17,6 +17,7 @@ import {
 } from "@/lib/products/queries";
 import { getCategoryIntro } from "@/lib/sanity/queries";
 import { portableTextToParagraphs } from "@/lib/sanity/portableText";
+import { categoryImage } from "@/lib/categories/images";
 
 // Public pages are static with revalidation (ARCHITECTURE.md §4);
 // on-demand revalidation on admin publish arrives in Phase 4.
@@ -166,7 +167,7 @@ async function CategoryProducts({ category, searchParams }) {
         />
       </div>
 
-      <p className="mt-6 text-sm text-muted" aria-live="polite">
+      <p className="mt-6 border-t border-line pt-5 text-sm text-muted" aria-live="polite">
         {total === 0
           ? "No products listed in this category yet."
           : `${total} product${total === 1 ? "" : "s"} in this category${
@@ -176,7 +177,7 @@ async function CategoryProducts({ category, searchParams }) {
 
       <div className="mt-4">
         {products.length > 0 ? (
-          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {products.map((product) => (
               <ProductCard key={product.id} product={product} />
             ))}
@@ -268,8 +269,10 @@ export default async function CategoryPage({ params, searchParams }) {
     ],
   };
 
+  const thumbnail = categoryImage(category.slug);
+
   return (
-    <div className="mx-auto max-w-6xl px-4 py-10">
+    <div className="mx-auto max-w-6xl px-4 py-12 md:py-16">
       <JsonLd data={breadcrumbJsonLd} />
       <Breadcrumbs
         items={[
@@ -279,19 +282,34 @@ export default async function CategoryPage({ params, searchParams }) {
         ]}
       />
 
-      <h1 className="mt-4 text-3xl font-bold">{category.name}</h1>
-      {category.description ? (
-        <p className="mt-2 max-w-2xl text-muted">{category.description}</p>
-      ) : null}
-      {introParagraphs.map((paragraph, i) => (
-        <p key={i} className="mt-2 max-w-2xl text-muted">
-          {paragraph}
-        </p>
-      ))}
+      <div className="mt-6 grid items-start gap-8 lg:grid-cols-[1fr_320px]">
+        <div>
+          <p className="eyebrow">Category</p>
+          <h1 className="mt-2 text-3xl font-bold md:text-4xl">{category.name}</h1>
+          {category.description ? (
+            <p className="mt-3 max-w-2xl leading-relaxed text-muted">{category.description}</p>
+          ) : null}
+          {introParagraphs.map((paragraph, i) => (
+            <p key={i} className="mt-3 max-w-2xl leading-relaxed text-muted">
+              {paragraph}
+            </p>
+          ))}
+        </div>
+        {thumbnail ? (
+          <div className="overflow-hidden rounded-xl border border-line shadow-sm">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src={thumbnail.src}
+              alt={thumbnail.alt}
+              className="aspect-[4/3] w-full object-cover"
+            />
+          </div>
+        ) : null}
+      </div>
 
       <Suspense
         fallback={
-          <div className="mt-8 rounded-lg border border-dashed border-line bg-surface px-6 py-10 text-center">
+          <div className="mt-8 rounded-xl border border-dashed border-line bg-surface px-6 py-10 text-center">
             <p className="text-sm text-muted">Loading products…</p>
           </div>
         }

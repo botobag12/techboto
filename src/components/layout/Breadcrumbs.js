@@ -19,7 +19,7 @@ export default function Breadcrumbs({ items }) {
             <li key={i} className="flex items-center gap-1">
               {i > 0 ? <span aria-hidden="true">/</span> : null}
               {isLast || !item.href ? (
-                <span aria-current={isLast ? "page" : undefined} className="text-ink">
+                <span aria-current={isLast ? "page" : undefined} className="font-medium text-ink">
                   {item.label}
                 </span>
               ) : (

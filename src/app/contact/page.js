@@ -20,19 +20,20 @@ export const metadata = {
  */
 export default function ContactPage() {
   return (
-    <div className="mx-auto max-w-3xl px-4 py-10">
+    <div className="mx-auto max-w-3xl px-4 py-12 md:py-16">
       <Breadcrumbs
         items={[{ label: "Home", href: "/" }, { label: "Contact" }]}
       />
-      <h1 className="mt-4 text-3xl font-bold">Contact</h1>
+      <p className="eyebrow mt-6">Contact</p>
+      <h1 className="mt-2 text-3xl font-bold md:text-4xl">Contact</h1>
 
-      <p className="mt-4 text-muted">
+      <p className="mt-4 leading-relaxed text-muted">
         TechBoto is still being built, and there is no contact form or
         published contact address yet. A contact form and a way to
         report incorrect product information will be added with user
         accounts, once the product catalogue is live.
       </p>
-      <p className="mt-4 text-muted">
+      <p className="mt-4 leading-relaxed text-muted">
         In the meantime, you can explore the catalogue:{" "}
         <Link href="/categories" className="text-brand hover:underline">
           browse all categories
