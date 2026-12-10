@@ -113,12 +113,16 @@ photo ID, source URL, description) is in
 
 ## 9. Homepage hero banner (added 2026-12-10)
 
-A photographic-style banner image on the homepage hero, below the
-search bar. It shows generic technology on a bright desk — a
-mirrorless camera, a laptop, wireless headphones, a smart speaker
-and a network storage box — in the site's navy/white palette, so it
-resembles the technology the site covers without showing any real
-product. It is also the homepage Open Graph image.
+A photographic-style banner image on the homepage hero. It shows
+generic technology on a bright desk — a mirrorless camera, a
+laptop, wireless headphones, a smart speaker and a network storage
+box — in the site's navy/white palette, so it resembles the
+technology the site covers without showing any real product. It
+is used as the **full-bleed hero background**, with the heading,
+tagline, subtext and search bar overlaid on top of it and a white
+wash (gradient, 90% on the left to 45% on the right) dimming the
+image so the dark text stays readable. It is also the homepage
+Open Graph image.
 
 - File: `public/images/hero/home-banner.webp` (2048×1152, 16:9,
   288 KB), served locally; nothing is hotlinked.

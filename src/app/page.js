@@ -214,8 +214,23 @@ export default async function Home() {
       <JsonLd data={websiteJsonLd} />
 
       {/* Hero */}
-      <section className="border-b border-line bg-brand-soft">
-        <div className="mx-auto max-w-6xl px-4 py-16 md:py-20">
+      {/* Hero — full-bleed photographic background with the text
+          overlaid. The image is dimmed by a white wash so the dark
+          text stays readable; see IMAGE_AND_DATA_SOURCES.md §9. */}
+      <section className="relative overflow-hidden border-b border-line">
+        <div className="absolute inset-0" aria-hidden="true">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src="/images/hero/home-banner.webp"
+            alt=""
+            className="h-full w-full object-cover"
+            width={2048}
+            height={1152}
+            fetchPriority="high"
+          />
+          <div className="absolute inset-0 bg-gradient-to-r from-white/90 via-white/70 to-white/45" />
+        </div>
+        <div className="relative mx-auto max-w-6xl px-4 py-16 md:py-24">
           <p className="eyebrow">Independent tech intelligence — not a store</p>
           <h1 className="mt-3 max-w-3xl text-4xl font-bold leading-tight text-ink md:text-6xl md:leading-[1.05]">
             Find the Right Technology.{" "}
@@ -236,20 +251,6 @@ export default async function Home() {
             Every specification traced to its source. Relative prices only —
             never exact prices.
           </p>
-          {/* Homepage banner — AI-generated photographic-style hero
-              image (see IMAGE_AND_DATA_SOURCES.md §9). Decorative:
-              it shows generic technology, not a real product. */}
-          <div className="mt-10 overflow-hidden rounded-xl border border-line shadow-sm">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src="/images/hero/home-banner.webp"
-              alt="Camera, laptop, headphones, smart speaker and storage device on a bright desk"
-              className="aspect-[16/9] w-full object-cover"
-              width={2048}
-              height={1152}
-              fetchPriority="high"
-            />
-          </div>
         </div>
       </section>
 
