@@ -5,8 +5,9 @@ import { usePathname } from "next/navigation";
 
 /**
  * Admin section navigation, with the current section highlighted.
- * Only links to pages that exist: Dashboard, Products, Specs,
- * Media, Rules, Issues, Sources (Phase 4, slices 1–2).
+ * Only links to pages that exist: Dashboard, Products, Categories,
+ * Types, Brands, Specs, Media, Rules, Issues, Sources (Phase 4,
+ * slices 1–3).
  * @returns {import("react").ReactElement}
  */
 export default function AdminNav() {
@@ -34,6 +35,9 @@ export default function AdminNav() {
     <nav className="mt-4 flex gap-6 text-sm" aria-label="Admin">
       {link("/admin", "Dashboard")}
       {link("/admin/products", "Products")}
+      {link("/admin/categories", "Categories")}
+      {link("/admin/product-types", "Types")}
+      {link("/admin/brands", "Brands")}
       {link("/admin/spec-definitions", "Specs")}
       {link("/admin/media", "Media")}
       {link("/admin/rules", "Rules")}

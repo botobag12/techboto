@@ -83,7 +83,12 @@ export default function Footer() {
             data is verified against manufacturer specifications; compatibility
             results are computed from explicit rules, never guessed.
           </p>
-          <p className="shrink-0">© 2026 TechBoto</p>
+          <p className="shrink-0">
+            © 2026 TechBoto ·{" "}
+            <Link href="/admin" className="hover:text-white/70 hover:underline">
+              Admin
+            </Link>
+          </p>
         </div>
       </div>
     </footer>
