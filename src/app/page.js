@@ -5,10 +5,13 @@ import SearchBar from "@/components/layout/SearchBar";
 import JsonLd from "@/components/seo/JsonLd";
 import CategoryCard from "@/components/products/CategoryCard";
 import ProductCard from "@/components/products/ProductCard";
+import FeaturedComparisonCard from "@/components/compare/FeaturedComparisonCard";
+import { pickFeaturedComparisons } from "@/lib/compare/featured";
 import { SITE_URL } from "@/lib/site";
 import {
   getBrands,
   getCategories,
+  getProductTypes,
   getPublishedProductCount,
   getPublishedProducts,
 } from "@/lib/products/queries";
@@ -57,18 +60,19 @@ const HOW_IT_WORKS = [
 /**
  * Homepage — the full version per PROJECT_REQUIREMENTS.md §6: hero,
  * the five categories (read live from Supabase), featured and recently
- * added products, popular comparisons, the compatibility entry point,
+ * added products, featured comparisons, the compatibility entry point,
  * buying guides (Sanity) and how TechBoto works.
  *
  * Sections that have no data yet render an honest empty state instead
- * of invented content: there is no usage data yet, so there are no
- * popular comparisons; there is no editorial content yet, so there
+ * of invented content: there is no editorial content yet, so there
  * are no guides. The product sections fill in from the live
  * catalogue as products are published.
  *
- * If Supabase is not configured, the catalogue sections render honest
- * empty states; the rest of the page still works. The catalogue
- * stats strip renders only when the live counts load.
+ * A failed catalogue load is never shown as an empty catalogue:
+ * every section that reads live data tracks whether its fetch failed
+ * and renders an "unavailable, try again" state instead of its
+ * "nothing here yet" state. The catalogue stats strip hides on
+ * failure; it carries no copy that could mislead.
  * @returns {Promise<import("react").ReactElement>}
  */
 export default async function Home() {
@@ -98,40 +102,87 @@ export default async function Home() {
   }
 
   // Featured products — a deterministic pick, one per category: the
-  // newest verified product in each category. Any failure (or a
-  // category with no verified product yet) leaves that category out;
-  // the section renders an honest empty state instead of invented
-  // content.
+  // newest verified product in each category. A failed fetch is
+  // tracked separately from "no products": the section must say the
+  // catalogue could not be loaded, not that there is nothing in it.
   let featuredProducts = [];
+  let featuredError = false;
   try {
     if (categories && categories.length > 0) {
-      const perCategory = await Promise.all(
+      const settled = await Promise.allSettled(
         categories.map((category) =>
           getPublishedProducts({
             categoryId: category.id,
             limit: 6,
             sort: "newest",
-          }).catch(() => []),
+          }),
         ),
       );
-      featuredProducts = perCategory
-        .map((products) =>
-          products.find((product) => product.verification_status === "verified"),
+      featuredError = settled.every(
+        (result) => result.status === "rejected",
+      );
+      featuredProducts = settled
+        .filter((result) => result.status === "fulfilled")
+        .map((result) =>
+          result.value.find(
+            (product) => product.verification_status === "verified",
+          ),
         )
         .filter(Boolean);
+    } else if (categoriesError) {
+      featuredError = true;
     }
   } catch {
     featuredProducts = [];
+    featuredError = true;
   }
 
   // Recently added — the newest published products in the catalogue,
-  // whatever their category or verification state. Any failure
-  // renders an honest empty state.
+  // whatever their category or verification state. A failed fetch
+  // renders the unavailable state, not the "nothing added" state.
   let recentlyAdded = [];
+  let recentlyAddedError = false;
   try {
     recentlyAdded = await getPublishedProducts({ limit: 6, sort: "newest" });
   } catch {
     recentlyAdded = [];
+    recentlyAddedError = true;
+  }
+
+  // Featured comparisons — deterministic same-type pairs from the
+  // live catalogue (see src/lib/compare/featured.js). A failed fetch
+  // renders the unavailable state; a catalogue with no pairable
+  // products renders the honest "none yet" state.
+  let featuredComparisons = [];
+  let featuredComparisonsError = false;
+  let comparisonTypeNames = {};
+  try {
+    const allProducts = await getPublishedProducts({
+      limit: 500,
+      sort: "name-asc",
+    });
+    featuredComparisons = pickFeaturedComparisons(allProducts, {
+      limit: 3,
+    });
+  } catch {
+    featuredComparisons = [];
+    featuredComparisonsError = true;
+  }
+  // Product type names for the comparison cards. A failure here
+  // only drops the label — the pairs themselves still render.
+  try {
+    if (categories && categories.length > 0) {
+      const typesByCategory = await Promise.all(
+        categories.map((category) =>
+          getProductTypes(category.id).catch(() => []),
+        ),
+      );
+      for (const types of typesByCategory) {
+        for (const type of types) comparisonTypeNames[type.id] = type.name;
+      }
+    }
+  } catch {
+    comparisonTypeNames = {};
   }
 
   // Buying guides (Sanity, Phase 7 editorial). Unconfigured or no
@@ -211,7 +262,7 @@ export default async function Home() {
           {categoriesError ? (
             <EmptyState
               title="Categories are unavailable right now"
-              description="The product catalogue could not be loaded. Check the Supabase connection and try again."
+              description="The product catalogue could not be loaded. Please try again in a moment."
             />
           ) : categories && categories.length > 0 ? (
             <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
@@ -240,7 +291,12 @@ export default async function Home() {
             in each.
           </p>
           <div className="mt-8">
-            {featuredProducts.length > 0 ? (
+            {featuredError ? (
+              <EmptyState
+                title="Featured products are unavailable right now"
+                description="The product catalogue could not be loaded. Please try again in a moment."
+              />
+            ) : featuredProducts.length > 0 ? (
               <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
                 {featuredProducts.map((product) => (
                   <ProductCard key={product.id} product={product} />
@@ -270,7 +326,12 @@ export default async function Home() {
           The newest products added to the catalogue.
         </p>
         <div className="mt-8">
-          {recentlyAdded.length > 0 ? (
+          {recentlyAddedError ? (
+            <EmptyState
+              title="Recently added products are unavailable right now"
+              description="The product catalogue could not be loaded. Please try again in a moment."
+            />
+          ) : recentlyAdded.length > 0 ? (
             <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
               {recentlyAdded.map((product) => (
                 <ProductCard key={product.id} product={product} />
@@ -290,26 +351,51 @@ export default async function Home() {
         </div>
       </section>
 
-      {/* Popular comparisons — ranked by what readers actually
-          compare (Phase 5). There is no usage data yet, so nothing
-          is ranked; the empty state says so instead of inventing
-          popularity. */}
+      {/* Featured comparisons — deterministic same-type pairs from
+          the live catalogue, picked by rule in
+          src/lib/compare/featured.js. These are a curated pick, not
+          a popularity ranking: there is no usage data, and none is
+          invented. */}
       <section className="mx-auto max-w-6xl px-4 py-14 md:py-16">
-        <p className="eyebrow">Most compared</p>
-        <h2 className="mt-2 text-2xl font-bold md:text-3xl">Popular comparisons</h2>
+        <p className="eyebrow">Head to head</p>
+        <h2 className="mt-2 text-2xl font-bold md:text-3xl">Featured comparisons</h2>
         <p className="mt-2 max-w-2xl text-muted">
-          The comparisons readers come back to most.
+          A few comparisons worth starting with — two products of the
+          same kind, side by side. A curated pick from the catalogue,
+          not a ranking of what readers compare most.
         </p>
         <div className="mt-8">
-          <EmptyState
-            title="No popular comparisons yet"
-            description="Popular comparisons are ranked by what readers actually compare. There is no usage data yet, so nothing is ranked — the most-compared pairs will appear here once readers start comparing."
-            action={
-              <Link href="/categories" className="btn-primary">
-                Browse categories
-              </Link>
-            }
-          />
+          {featuredComparisonsError ? (
+            <EmptyState
+              title="Featured comparisons are unavailable right now"
+              description="The product catalogue could not be loaded. Please try again in a moment."
+              action={
+                <Link href="/categories" className="btn-primary">
+                  Browse categories
+                </Link>
+              }
+            />
+          ) : featuredComparisons.length > 0 ? (
+            <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+              {featuredComparisons.map((pair) => (
+                <FeaturedComparisonCard
+                  key={pair.key}
+                  pair={pair}
+                  typeName={comparisonTypeNames[pair.productTypeId]}
+                />
+              ))}
+            </div>
+          ) : (
+            <EmptyState
+              title="No featured comparisons yet"
+              description="Featured comparisons appear here once the catalogue has two products of the same kind to compare."
+              action={
+                <Link href="/categories" className="btn-primary">
+                  Browse categories
+                </Link>
+              }
+            />
+          )}
         </div>
       </section>
 

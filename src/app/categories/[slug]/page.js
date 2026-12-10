@@ -110,6 +110,7 @@ async function CategoryProducts({ category, searchParams }) {
 
   let products = [];
   let total = 0;
+  let productsError = false;
   try {
     [products, total] = await Promise.all([
       getPublishedProducts({
@@ -127,6 +128,7 @@ async function CategoryProducts({ category, searchParams }) {
   } catch {
     products = [];
     total = 0;
+    productsError = true;
   }
   const totalPages = Math.max(1, Math.ceil(total / PAGE_SIZE));
 
@@ -154,6 +156,30 @@ async function CategoryProducts({ category, searchParams }) {
           })),
         }
       : null;
+
+  // A failed catalogue load is never shown as an empty category:
+  // the error state says the catalogue could not be loaded. Only a
+  // successful load with zero products shows NoProductsYet.
+  if (productsError) {
+    return (
+      <>
+        <div className="mt-8">
+          <CategoryFilters
+            productTypes={productTypes}
+            activeType={activeType ? activeType.slug : ""}
+            sort={sort}
+            basePath={basePath}
+          />
+        </div>
+        <div className="mt-8">
+          <EmptyState
+            title="Products in this category are unavailable right now"
+            description="The product catalogue could not be loaded. Please try again in a moment."
+          />
+        </div>
+      </>
+    );
+  }
 
   return (
     <>
@@ -231,7 +257,7 @@ export default async function CategoryPage({ params, searchParams }) {
         <div className="mt-8">
           <EmptyState
             title="This category is unavailable right now"
-            description="The product catalogue could not be loaded. Check the Supabase connection and try again."
+            description="The product catalogue could not be loaded. Please try again in a moment."
           />
         </div>
       </div>
