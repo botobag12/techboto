@@ -4,6 +4,7 @@ import {
   getCategories,
   getPublishedProductSlugs,
 } from "@/lib/products/queries";
+import { getGuides, getPosts } from "@/lib/sanity/queries";
 
 // Sitemap — only routes that exist and are public. Category, brand and
 // product URLs come from the live catalogue; if Supabase is not
@@ -19,6 +20,8 @@ export default async function sitemap() {
   const staticPaths = [
     "",
     "/categories",
+    "/blog",
+    "/guides",
     "/about",
     "/methodology",
     "/contact",
@@ -29,6 +32,8 @@ export default async function sitemap() {
   let categorySlugs = [];
   let brandSlugs = [];
   let productSlugs = [];
+  let postSlugs = [];
+  let guideSlugs = [];
   try {
     const [categories, brands, products] = await Promise.all([
       getCategories(),
@@ -42,6 +47,27 @@ export default async function sitemap() {
     categorySlugs = [];
     brandSlugs = [];
     productSlugs = [];
+  }
+
+  // Editorial URLs (Sanity). If Sanity is not configured, only the
+  // /blog and /guides landing pages are listed — the sitemap must
+  // never fail for that.
+  try {
+    const [posts, guides] = await Promise.all([
+      getPosts({ limit: 1000, offset: 0 }),
+      getGuides(),
+    ]);
+    postSlugs = posts.map((post) => ({
+      slug: post.slug,
+      lastModified: post.publishedAt ? new Date(post.publishedAt) : null,
+    }));
+    guideSlugs = guides.map((guide) => ({
+      slug: guide.slug,
+      lastModified: guide.publishedAt ? new Date(guide.publishedAt) : null,
+    }));
+  } catch {
+    postSlugs = [];
+    guideSlugs = [];
   }
 
   const now = new Date();
@@ -61,6 +87,14 @@ export default async function sitemap() {
     ...productSlugs.map((slug) => ({
       url: `${SITE_URL}/products/${slug}`,
       lastModified: now,
+    })),
+    ...postSlugs.map((post) => ({
+      url: `${SITE_URL}/blog/${post.slug}`,
+      lastModified: post.lastModified ?? now,
+    })),
+    ...guideSlugs.map((guide) => ({
+      url: `${SITE_URL}/guides/${guide.slug}`,
+      lastModified: guide.lastModified ?? now,
     })),
   ];
 }

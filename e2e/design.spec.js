@@ -51,13 +51,30 @@ test("hero uses the new H1 and tagline", async ({ page }) => {
   ).toBeVisible();
 });
 
-test("Guides link is absent from header, footer and homepage", async ({
+test("Guides and Blog links are present in header, footer and homepage", async ({
   page,
 }) => {
   await page.goto("/");
+  // Header nav ("Guides", "Blog") + footer Explore column ("Blog";
+  // the footer calls the guides link "Buying guides") + the
+  // homepage "All guides →" link.
   await expect(
     page.getByRole("link", { name: "Guides", exact: true }),
-  ).toHaveCount(0);
+  ).toHaveCount(1);
+  await expect(
+    page.getByRole("link", { name: "Blog", exact: true }),
+  ).toHaveCount(2);
+  await expect(
+    page.getByRole("link", { name: "Buying guides", exact: true }),
+  ).toHaveCount(1);
+  await expect(
+    page.getByRole("link", { name: "All guides →" }),
+  ).toBeVisible();
+  await page.getByRole("link", { name: "All guides →" }).click();
+  await expect(page).toHaveURL(/\/guides$/);
+  await expect(
+    page.getByRole("heading", { name: "Guides", exact: true }),
+  ).toBeVisible();
 });
 
 test("featured and recently added sections render honestly", async ({
