@@ -35,6 +35,42 @@ import { getSupabaseServerClient } from "@/lib/supabase/server";
  */
 
 /**
+ * @typedef {object} Brand
+ * @property {string} id
+ * @property {string} name
+ * @property {string} slug
+ * @property {string|null} description
+ * @property {string|null} website_url
+ * @property {string|null} country_of_origin
+ * @property {boolean} is_active
+ */
+
+/**
+ * @typedef {object} ProductSpecification
+ * @property {string} id
+ * @property {string} product_id
+ * @property {string} spec_definition_id
+ * @property {string|null} value_text
+ * @property {number|string|null} value_number
+ * @property {boolean|null} value_boolean
+ * @property {Array<string|number>|null} value_json
+ * @property {string|null} value_display
+ * @property {boolean} is_verified
+ */
+
+/**
+ * @typedef {object} ProductSource
+ * @property {string} id
+ * @property {string} product_id
+ * @property {string} source_type
+ * @property {string} title
+ * @property {string|null} url
+ * @property {string|null} publisher
+ * @property {string|null} accessed_at
+ * @property {string|null} notes
+ */
+
+/**
  * @typedef {object} SpecificationDefinition
  * @property {string} id
  * @property {string} product_type_id
@@ -74,6 +110,13 @@ import { getSupabaseServerClient } from "@/lib/supabase/server";
 
 const CATEGORY_COLUMNS =
   "id, name, slug, short_name, description, icon_key, sort_order, is_active";
+const BRAND_COLUMNS =
+  "id, name, slug, description, website_url, country_of_origin, is_active";
+const SPEC_COLUMNS =
+  "id, product_id, spec_definition_id, value_text, value_number, " +
+  "value_boolean, value_json, value_display, is_verified";
+const SOURCE_COLUMNS =
+  "id, product_id, source_type, title, url, publisher, accessed_at, notes";
 const PRODUCT_TYPE_COLUMNS =
   "id, category_id, name, slug, description, segment, sort_order, is_active";
 const SPEC_DEFINITION_COLUMNS =
@@ -118,6 +161,55 @@ export async function getCategoryBySlug(slug) {
 }
 
 /**
+ * One category by id, or null.
+ * @param {string} id
+ * @returns {Promise<Category|null>}
+ */
+export async function getCategoryById(id) {
+  const supabase = await getSupabaseServerClient();
+  const { data, error } = await supabase
+    .from("categories")
+    .select(CATEGORY_COLUMNS)
+    .eq("id", id)
+    .eq("is_active", true)
+    .maybeSingle();
+  if (error) throw error;
+  return /** @type {Category|null} */ (data);
+}
+
+/**
+ * All active brands, in name order.
+ * @returns {Promise<Brand[]>}
+ */
+export async function getBrands() {
+  const supabase = await getSupabaseServerClient();
+  const { data, error } = await supabase
+    .from("brands")
+    .select(BRAND_COLUMNS)
+    .eq("is_active", true)
+    .order("name", { ascending: true });
+  if (error) throw error;
+  return /** @type {Brand[]} */ (data ?? []);
+}
+
+/**
+ * One active brand by slug, or null.
+ * @param {string} slug
+ * @returns {Promise<Brand|null>}
+ */
+export async function getBrandBySlug(slug) {
+  const supabase = await getSupabaseServerClient();
+  const { data, error } = await supabase
+    .from("brands")
+    .select(BRAND_COLUMNS)
+    .eq("slug", slug)
+    .eq("is_active", true)
+    .maybeSingle();
+  if (error) throw error;
+  return /** @type {Brand|null} */ (data);
+}
+
+/**
  * Active product types for a category, in display order.
  * @param {string} categoryId
  * @returns {Promise<ProductType[]>}
@@ -157,6 +249,7 @@ export async function getSpecDefinitions(productTypeId) {
  * @param {object} [options]
  * @param {string} [options.categoryId]
  * @param {string} [options.productTypeId]
+ * @param {string} [options.brandId]
  * @param {number} [options.limit]
  * @param {number} [options.offset]
  * @param {"newest"|"name-asc"|"name-desc"} [options.sort]
@@ -165,6 +258,7 @@ export async function getSpecDefinitions(productTypeId) {
 export async function getPublishedProducts({
   categoryId,
   productTypeId,
+  brandId,
   limit = 24,
   offset = 0,
   sort = "newest",
@@ -176,6 +270,7 @@ export async function getPublishedProducts({
     .eq("status", "published");
   if (categoryId) query = query.eq("category_id", categoryId);
   if (productTypeId) query = query.eq("product_type_id", productTypeId);
+  if (brandId) query = query.eq("brand_id", brandId);
   if (sort === "name-asc") {
     query = query.order("name", { ascending: true });
   } else if (sort === "name-desc") {
@@ -195,11 +290,13 @@ export async function getPublishedProducts({
  * @param {object} [options]
  * @param {string} [options.categoryId]
  * @param {string} [options.productTypeId]
+ * @param {string} [options.brandId]
  * @returns {Promise<number>}
  */
 export async function getPublishedProductCount({
   categoryId,
   productTypeId,
+  brandId,
 } = {}) {
   const supabase = await getSupabaseServerClient();
   let query = supabase
@@ -208,6 +305,7 @@ export async function getPublishedProductCount({
     .eq("status", "published");
   if (categoryId) query = query.eq("category_id", categoryId);
   if (productTypeId) query = query.eq("product_type_id", productTypeId);
+  if (brandId) query = query.eq("brand_id", brandId);
   const { count, error } = await query;
   if (error) throw error;
   return count ?? 0;
@@ -228,4 +326,133 @@ export async function getPublishedProductBySlug(slug) {
     .maybeSingle();
   if (error) throw error;
   return /** @type {Product|null} */ (data);
+}
+
+/**
+ * Slugs of published products, for the sitemap and for pre-rendering
+ * product pages. Capped at 1,000 — the catalogue is expected to stay
+ * well below that while products are curated manually; raise the cap
+ * (or page through it) if curation ever approaches it.
+ * @returns {Promise<string[]>}
+ */
+export async function getPublishedProductSlugs() {
+  const supabase = await getSupabaseServerClient();
+  const { data, error } = await supabase
+    .from("products")
+    .select("slug")
+    .eq("status", "published")
+    .order("slug", { ascending: true })
+    .range(0, 999);
+  if (error) throw error;
+  return (data ?? []).map((row) => row.slug);
+}
+
+/**
+ * Stored specification values for one product. The definitions that
+ * give them meaning come from getSpecDefinitions(product.product_type_id);
+ * join the two with formatSpecValues() in spec-values.js. Only rows
+ * whose product is published are visible to the anon key, by policy.
+ * @param {string} productId
+ * @returns {Promise<ProductSpecification[]>}
+ */
+export async function getProductSpecs(productId) {
+  const supabase = await getSupabaseServerClient();
+  const { data, error } = await supabase
+    .from("product_specifications")
+    .select(SPEC_COLUMNS)
+    .eq("product_id", productId);
+  if (error) throw error;
+  return /** @type {ProductSpecification[]} */ (data ?? []);
+}
+
+/**
+ * Sources recorded for one product, oldest first. Every fact on a
+ * product page traces to one of these.
+ * @param {string} productId
+ * @returns {Promise<ProductSource[]>}
+ */
+export async function getProductSources(productId) {
+  const supabase = await getSupabaseServerClient();
+  const { data, error } = await supabase
+    .from("product_sources")
+    .select(SOURCE_COLUMNS)
+    .eq("product_id", productId)
+    .order("created_at", { ascending: true });
+  if (error) throw error;
+  return /** @type {ProductSource[]} */ (data ?? []);
+}
+
+/**
+ * Published products linked to this one (alternatives, accessories,
+ * successors and the rest), each with its relationship type. Only
+ * links where both ends are published are visible, by policy.
+ * @param {string} productId
+ * @returns {Promise<Array<{ product: Product, relationshipType: string }>>}
+ */
+export async function getRelatedProducts(productId) {
+  const supabase = await getSupabaseServerClient();
+  const { data: links, error: linksError } = await supabase
+    .from("product_relationships")
+    .select("related_product_id, relationship_type")
+    .eq("product_id", productId);
+  if (linksError) throw linksError;
+  if (!links || links.length === 0) return [];
+  const ids = [...new Set(links.map((link) => link.related_product_id))];
+  const { data: products, error: productsError } = await supabase
+    .from("products")
+    .select(PRODUCT_COLUMNS)
+    .in("id", ids)
+    .eq("status", "published");
+  if (productsError) throw productsError;
+  const byId = new Map((products ?? []).map((product) => [product.id, product]));
+  const seen = new Set();
+  const related = [];
+  for (const link of links) {
+    const product = byId.get(link.related_product_id);
+    if (!product || seen.has(product.id)) continue;
+    seen.add(product.id);
+    related.push({ product, relationshipType: link.relationship_type });
+  }
+  return related;
+}
+
+/**
+ * Published products matching a search query, using the full-text
+ * `search_vector` (name + model + brand name + description, migration
+ * 0010). `websearch` parsing never raises a syntax error on raw user
+ * input, so the query is passed through as typed.
+ * @param {object} options
+ * @param {string} options.q
+ * @param {number} [options.limit]
+ * @param {number} [options.offset]
+ * @returns {Promise<Product[]>}
+ */
+export async function searchPublishedProducts({ q, limit = 12, offset = 0 }) {
+  const supabase = await getSupabaseServerClient();
+  const { data, error } = await supabase
+    .from("products")
+    .select(PRODUCT_COLUMNS)
+    .eq("status", "published")
+    .textSearch("search_vector", q, { type: "websearch", config: "english" })
+    .order("created_at", { ascending: false })
+    .range(offset, offset + limit - 1);
+  if (error) throw error;
+  return /** @type {Product[]} */ (data ?? []);
+}
+
+/**
+ * Count of published products matching the same query as
+ * searchPublishedProducts. Used for pagination on the search page.
+ * @param {string} q
+ * @returns {Promise<number>}
+ */
+export async function searchPublishedProductCount(q) {
+  const supabase = await getSupabaseServerClient();
+  const { count, error } = await supabase
+    .from("products")
+    .select("id", { count: "exact", head: true })
+    .eq("status", "published")
+    .textSearch("search_vector", q, { type: "websearch", config: "english" });
+  if (error) throw error;
+  return count ?? 0;
 }

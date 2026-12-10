@@ -1,0 +1,61 @@
+import Breadcrumbs from "@/components/layout/Breadcrumbs";
+
+export const metadata = {
+  title: "Cookie policy",
+  description:
+    "Which cookies TechBoto uses: session cookies for sign-in only, no advertising or tracking cookies.",
+  alternates: {
+    canonical: "/cookie-policy",
+  },
+};
+
+/**
+ * Cookie policy — grounded in SECURITY.md: sessions are cookie-based
+ * (Supabase SSR) once accounts exist, there is no advertising or
+ * tracking cookie, and any future analytics requires a privacy review
+ * and a policy update first.
+ * @returns {import("react").ReactElement}
+ */
+export default function CookiePolicyPage() {
+  return (
+    <div className="mx-auto max-w-3xl px-4 py-10">
+      <Breadcrumbs
+        items={[{ label: "Home", href: "/" }, { label: "Cookie policy" }]}
+      />
+      <h1 className="mt-4 text-3xl font-bold">Cookie policy</h1>
+      <p className="mt-2 text-sm text-muted">Last updated: December 2026.</p>
+
+      <p className="mt-4 text-muted">
+        TechBoto uses as few cookies as possible. This policy lists
+        them all.
+      </p>
+
+      <h2 className="mt-8 text-2xl font-bold">Session cookies</h2>
+      <p className="mt-4 text-muted">
+        When user accounts launch, sign-in sessions will be kept in
+        cookies so the site can remember that you are signed in while
+        you browse. These cookies are strictly necessary for the site to
+        work for signed-in users, and they hold no advertising or
+        tracking information. Accounts do not exist yet, so no session
+        cookie is set today.
+      </p>
+
+      <h2 className="mt-8 text-2xl font-bold">What we do not use</h2>
+      <p className="mt-4 text-muted">
+        There are no advertising cookies and no third-party tracking
+        cookies on the site. Rate limiting does not use cookies: it
+        stores only a hashed identifier, never a raw IP address.
+      </p>
+
+      <h2 className="mt-8 text-2xl font-bold">If analytics are added</h2>
+      <p className="mt-4 text-muted">
+        If anonymous, aggregated analytics are ever added, they will
+        require a privacy review first, and this policy — and the{" "}
+        <a href="/privacy-policy" className="text-brand hover:underline">
+          privacy policy
+        </a>{" "}
+        — will be updated before they go live.
+      </p>
+    </div>
+  );
+}

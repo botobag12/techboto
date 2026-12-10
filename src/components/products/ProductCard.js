@@ -1,7 +1,7 @@
 import Card from "@/components/ui/Card";
 import Badge from "@/components/ui/Badge";
 
-const PRICE_POSITION_LABELS = {
+export const PRICE_POSITION_LABELS = {
   cheaper: "Cheaper than similar products",
   similar: "Similarly priced",
   more_expensive: "More expensive than similar products",

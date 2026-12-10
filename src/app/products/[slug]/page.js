@@ -1,0 +1,291 @@
+import { notFound } from "next/navigation";
+import Link from "next/link";
+import Breadcrumbs from "@/components/layout/Breadcrumbs";
+import EmptyState from "@/components/ui/EmptyState";
+import Badge from "@/components/ui/Badge";
+import JsonLd from "@/components/seo/JsonLd";
+import { SITE_URL } from "@/lib/site";
+import ProductCard, { PRICE_POSITION_LABELS } from "@/components/products/ProductCard";
+import SpecTable from "@/components/products/SpecTable";
+import { formatSpecValues } from "@/lib/products/spec-values";
+import {
+  getCategoryById,
+  getProductSources,
+  getProductSpecs,
+  getPublishedProductBySlug,
+  getPublishedProductSlugs,
+  getRelatedProducts,
+  getSpecDefinitions,
+} from "@/lib/products/queries";
+
+// Public pages are static with revalidation (ARCHITECTURE.md §4);
+// on-demand revalidation on admin publish arrives in Phase 4.
+export const revalidate = 3600;
+export const dynamicParams = true;
+
+const VERIFICATION_LABELS = {
+  verified: "Verified against manufacturer specifications",
+  pending: "Verification pending",
+  unverified: "Not yet verified",
+  disputed: "Disputed — check the sources below",
+};
+
+const SOURCE_TYPE_LABELS = {
+  manufacturer_spec_sheet: "Manufacturer spec sheet",
+  manufacturer_website: "Manufacturer website",
+  manual: "Manual",
+  press_release: "Press release",
+  licensed_provider: "Licensed provider",
+  own_measurement: "Own measurement",
+};
+
+/**
+ * Pre-render the known product pages at build time. If Supabase is
+ * not configured at build time, no params are returned and the pages
+ * render on demand instead — the build must never fail for that.
+ * @returns {Promise<Array<{ slug: string }>>}
+ */
+export async function generateStaticParams() {
+  try {
+    const slugs = await getPublishedProductSlugs();
+    return slugs.map((slug) => ({ slug }));
+  } catch {
+    return [];
+  }
+}
+
+/**
+ * Per-product metadata from the live product record, plus Product
+ * structured data (PROJECT_REQUIREMENTS.md §14).
+ * @param {object} props
+ * @param {Promise<{ slug: string }>} props.params
+ * @returns {Promise<import("next").Metadata>}
+ */
+export async function generateMetadata({ params }) {
+  const { slug } = await params;
+  try {
+    const product = await getPublishedProductBySlug(slug);
+    if (!product) return { title: "Product not found" };
+    const brandName = product.brands ? product.brands.name : null;
+    const title = [brandName, product.name, product.model]
+      .filter(Boolean)
+      .join(" ");
+    const description =
+      product.tagline ||
+      (product.description ? product.description.slice(0, 160) : null) ||
+      `Specifications, sources and related products for ${product.name} on TechBoto.`;
+    return {
+      title,
+      description,
+      alternates: {
+        canonical: `/products/${slug}`,
+      },
+      openGraph: {
+        title: `${title} | TechBoto`,
+        description,
+        url: `/products/${slug}`,
+        type: "website",
+      },
+    };
+  } catch {
+    return { title: "Products" };
+  }
+}
+
+/**
+ * Product detail page — brand, model, description, verification
+ * status, full specification table, the sources every fact traces
+ * to, and related products. Exact prices are never shown: only the
+ * relative price-position badge (PROJECT_REQUIREMENTS.md §10).
+ * With no published products yet every slug 404s honestly; the page
+ * only renders when a real published product exists.
+ * @param {object} props
+ * @param {Promise<{ slug: string }>} props.params
+ * @returns {Promise<import("react").ReactElement>}
+ */
+export default async function ProductPage({ params }) {
+  const { slug } = await params;
+
+  let product = null;
+  let loadError = false;
+  try {
+    product = await getPublishedProductBySlug(slug);
+  } catch {
+    loadError = true;
+  }
+
+  if (loadError) {
+    return (
+      <div className="mx-auto max-w-6xl px-4 py-10">
+        <Breadcrumbs
+          items={[
+            { label: "Home", href: "/" },
+            { label: "Categories", href: "/categories" },
+          ]}
+        />
+        <div className="mt-8">
+          <EmptyState
+            title="This product is unavailable right now"
+            description="The product catalogue could not be loaded. Check the Supabase connection and try again."
+          />
+        </div>
+      </div>
+    );
+  }
+  if (!product) notFound();
+
+  const [category, definitions, specRows, sources, related] = await Promise.all([
+    getCategoryById(product.category_id).catch(() => null),
+    getSpecDefinitions(product.product_type_id).catch(() => []),
+    getProductSpecs(product.id).catch(() => []),
+    getProductSources(product.id).catch(() => []),
+    getRelatedProducts(product.id).catch(() => []),
+  ]);
+
+  const values = formatSpecValues(definitions, specRows);
+  const brandName = product.brands ? product.brands.name : null;
+  const priceLabel = product.price_position
+    ? PRICE_POSITION_LABELS[product.price_position]
+    : null;
+  const verificationLabel =
+    VERIFICATION_LABELS[product.verification_status] || product.verification_status;
+
+  const breadcrumbItems = [
+    { label: "Home", href: "/" },
+    { label: "Categories", href: "/categories" },
+  ];
+  if (category) {
+    breadcrumbItems.push({
+      label: category.name,
+      href: `/categories/${category.slug}`,
+    });
+  }
+  breadcrumbItems.push({ label: product.name });
+
+  const breadcrumbJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: breadcrumbItems.map((item, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      name: item.label,
+      ...(item.href ? { item: `${SITE_URL}${item.href}` } : {}),
+    })),
+  };
+
+  const productJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    name: product.name,
+    ...(product.model ? { model: product.model } : {}),
+    ...(brandName ? { brand: { "@type": "Brand", name: brandName } } : {}),
+    ...(product.description ? { description: product.description } : {}),
+    ...(category ? { category: category.name } : {}),
+    url: `${SITE_URL}/products/${product.slug}`,
+  };
+
+  return (
+    <div className="mx-auto max-w-6xl px-4 py-10">
+      <JsonLd data={breadcrumbJsonLd} />
+      <JsonLd data={productJsonLd} />
+      <Breadcrumbs items={breadcrumbItems} />
+
+      <div className="mt-4 flex flex-wrap items-center gap-2">
+        {brandName && product.brands ? (
+          <Link
+            href={`/brands/${product.brands.slug}`}
+            className="text-sm font-medium text-brand hover:underline"
+          >
+            {brandName}
+          </Link>
+        ) : null}
+        <Badge tone={product.verification_status === "verified" ? "navy" : "neutral"}>
+          {verificationLabel}
+        </Badge>
+        {priceLabel ? <Badge tone="neutral">{priceLabel}</Badge> : null}
+      </div>
+
+      <h1 className="mt-2 text-3xl font-bold">
+        {product.name}
+        {product.model ? (
+          <span className="font-normal text-muted"> {product.model}</span>
+        ) : null}
+      </h1>
+      {product.tagline ? (
+        <p className="mt-2 max-w-2xl text-lg text-muted">{product.tagline}</p>
+      ) : null}
+      {product.description ? (
+        <p className="mt-4 max-w-2xl text-muted">{product.description}</p>
+      ) : null}
+
+      <section className="mt-10" aria-labelledby="specifications-heading">
+        <h2 id="specifications-heading" className="text-2xl font-bold">
+          Specifications
+        </h2>
+        {definitions.length > 0 ? (
+          <div className="mt-4">
+            <SpecTable definitions={definitions} values={values} />
+          </div>
+        ) : (
+          <p className="mt-4 text-sm text-muted">
+            No specification definitions exist for this product type yet.
+          </p>
+        )}
+      </section>
+
+      <section className="mt-10" aria-labelledby="sources-heading">
+        <h2 id="sources-heading" className="text-2xl font-bold">
+          Sources
+        </h2>
+        {sources.length > 0 ? (
+          <ul className="mt-4 space-y-3">
+            {sources.map((source) => (
+              <li key={source.id} className="rounded-lg border border-line bg-surface px-4 py-3">
+                <p className="font-medium">
+                  {source.url ? (
+                    <a
+                      href={source.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-brand hover:underline"
+                    >
+                      {source.title}
+                    </a>
+                  ) : (
+                    source.title
+                  )}
+                </p>
+                <p className="mt-1 text-sm text-muted">
+                  {SOURCE_TYPE_LABELS[source.source_type] || source.source_type}
+                  {source.publisher ? ` — ${source.publisher}` : ""}
+                  {source.accessed_at ? ` — checked ${source.accessed_at}` : ""}
+                </p>
+                {source.notes ? (
+                  <p className="mt-1 text-sm text-muted">{source.notes}</p>
+                ) : null}
+              </li>
+            ))}
+          </ul>
+        ) : (
+          <p className="mt-4 text-sm text-muted">
+            No sources recorded for this product yet. Sources are added as
+            each specification is verified against the manufacturer.
+          </p>
+        )}
+      </section>
+
+      {related.length > 0 ? (
+        <section className="mt-10" aria-labelledby="related-heading">
+          <h2 id="related-heading" className="text-2xl font-bold">
+            Related products
+          </h2>
+          <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {related.map(({ product: relatedProduct }) => (
+              <ProductCard key={relatedProduct.id} product={relatedProduct} />
+            ))}
+          </div>
+        </section>
+      ) : null}
+    </div>
+  );
+}

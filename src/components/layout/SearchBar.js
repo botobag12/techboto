@@ -10,12 +10,15 @@ import { useRouter } from "next/navigation";
  * @param {string} [props.placeholder]
  * @param {string} [props.defaultValue]
  * @param {boolean} [props.autoFocus]
+ * @param {string} [props.id] Input id — pass a distinct one when a page
+ *   renders a second search bar alongside the header's, so ids stay unique.
  * @returns {import("react").ReactElement}
  */
 export default function SearchBar({
   placeholder = "Search products, brands and guides…",
   defaultValue = "",
   autoFocus = false,
+  id = "site-search",
 }) {
   const router = useRouter();
   const [query, setQuery] = useState(defaultValue);
@@ -28,11 +31,11 @@ export default function SearchBar({
 
   return (
     <form role="search" onSubmit={onSubmit} className="flex w-full gap-2">
-      <label htmlFor="site-search" className="sr-only">
+      <label htmlFor={id} className="sr-only">
         Search TechBoto
       </label>
       <input
-        id="site-search"
+        id={id}
         type="search"
         value={query}
         onChange={(event) => setQuery(event.target.value)}

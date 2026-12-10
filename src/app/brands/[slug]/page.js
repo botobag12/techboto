@@ -1,0 +1,245 @@
+import { Suspense } from "react";
+import { notFound } from "next/navigation";
+import Breadcrumbs from "@/components/layout/Breadcrumbs";
+import EmptyState from "@/components/ui/EmptyState";
+import Pagination from "@/components/ui/Pagination";
+import JsonLd from "@/components/seo/JsonLd";
+import { SITE_URL } from "@/lib/site";
+import ProductCard from "@/components/products/ProductCard";
+import NoProductsYet from "@/components/products/NoProductsYet";
+import {
+  getBrandBySlug,
+  getBrands,
+  getPublishedProductCount,
+  getPublishedProducts,
+} from "@/lib/products/queries";
+
+// Public pages are static with revalidation (ARCHITECTURE.md §4);
+// on-demand revalidation on admin publish arrives in Phase 4.
+export const revalidate = 3600;
+export const dynamicParams = true;
+
+const PAGE_SIZE = 12;
+
+/**
+ * Pre-render the known brand pages at build time. If Supabase is not
+ * configured at build time, no params are returned and the pages
+ * render on demand instead — the build must never fail for that.
+ * @returns {Promise<Array<{ slug: string }>>}
+ */
+export async function generateStaticParams() {
+  try {
+    const brands = await getBrands();
+    return brands.map((brand) => ({ slug: brand.slug }));
+  } catch {
+    return [];
+  }
+}
+
+/**
+ * Per-brand metadata from the live brand record.
+ * @param {object} props
+ * @param {Promise<{ slug: string }>} props.params
+ * @returns {Promise<import("next").Metadata>}
+ */
+export async function generateMetadata({ params }) {
+  const { slug } = await params;
+  try {
+    const brand = await getBrandBySlug(slug);
+    if (!brand) return { title: "Brand not found" };
+    const description =
+      brand.description ||
+      `Browse ${brand.name} products on TechBoto — compare specifications side by side.`;
+    return {
+      title: brand.name,
+      description,
+      alternates: {
+        canonical: `/brands/${slug}`,
+      },
+      openGraph: {
+        title: `${brand.name} | TechBoto`,
+        description,
+        url: `/brands/${slug}`,
+        type: "website",
+      },
+    };
+  } catch {
+    return { title: "Brands" };
+  }
+}
+
+/**
+ * The brand's product listing — reads `searchParams`, so it must live
+ * behind a Suspense boundary (same pattern as the category page: the
+ * shell prerenders statically and this part streams in).
+ * @param {object} props
+ * @param {import("@/lib/products/queries").Brand} props.brand
+ * @param {Promise<{ page?: string }>} props.searchParams
+ * @returns {Promise<import("react").ReactElement>}
+ */
+async function BrandProducts({ brand, searchParams }) {
+  const search = await searchParams;
+  const pageRaw = parseInt(
+    typeof search.page === "string" ? search.page : "1",
+    10,
+  );
+  const page = Number.isFinite(pageRaw) && pageRaw > 0 ? pageRaw : 1;
+  const basePath = `/brands/${brand.slug}`;
+
+  let products = [];
+  let total = 0;
+  try {
+    [products, total] = await Promise.all([
+      getPublishedProducts({
+        brandId: brand.id,
+        sort: "name-asc",
+        limit: PAGE_SIZE,
+        offset: (page - 1) * PAGE_SIZE,
+      }),
+      getPublishedProductCount({ brandId: brand.id }),
+    ]);
+  } catch {
+    products = [];
+    total = 0;
+  }
+  const totalPages = Math.max(1, Math.ceil(total / PAGE_SIZE));
+
+  const buildPageHref = (targetPage) => {
+    return targetPage > 1 ? `${basePath}?page=${targetPage}` : basePath;
+  };
+
+  const itemListJsonLd =
+    products.length > 0
+      ? {
+          "@context": "https://schema.org",
+          "@type": "ItemList",
+          itemListElement: products.map((product, i) => ({
+            "@type": "ListItem",
+            position: (page - 1) * PAGE_SIZE + i + 1,
+            name: product.name,
+            url: `${SITE_URL}/products/${product.slug}`,
+          })),
+        }
+      : null;
+
+  return (
+    <>
+      {itemListJsonLd ? <JsonLd data={itemListJsonLd} /> : null}
+      <p className="mt-6 text-sm text-muted" aria-live="polite">
+        {total === 0
+          ? `No products from ${brand.name} listed yet.`
+          : `${total} product${total === 1 ? "" : "s"} from ${brand.name}.`}
+      </p>
+
+      <div className="mt-4">
+        {products.length > 0 ? (
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {products.map((product) => (
+              <ProductCard key={product.id} product={product} />
+            ))}
+          </div>
+        ) : (
+          <NoProductsYet />
+        )}
+      </div>
+
+      <div className="mt-8">
+        <Pagination page={page} totalPages={totalPages} buildHref={buildPageHref} />
+      </div>
+    </>
+  );
+}
+
+/**
+ * Brand page — the manufacturer's description and official website,
+ * plus its published products. Brands are added as their products are
+ * curated from official manufacturer sources; with none yet, the page
+ * is an honest empty state.
+ * @param {object} props
+ * @param {Promise<{ slug: string }>} props.params
+ * @param {Promise<{ page?: string }>} props.searchParams
+ * @returns {Promise<import("react").ReactElement>}
+ */
+export default async function BrandPage({ params, searchParams }) {
+  const { slug } = await params;
+
+  let brand = null;
+  let loadError = false;
+  try {
+    brand = await getBrandBySlug(slug);
+  } catch {
+    loadError = true;
+  }
+
+  if (loadError) {
+    return (
+      <div className="mx-auto max-w-6xl px-4 py-10">
+        <Breadcrumbs
+          items={[
+            { label: "Home", href: "/" },
+            { label: "Categories", href: "/categories" },
+          ]}
+        />
+        <div className="mt-8">
+          <EmptyState
+            title="This brand is unavailable right now"
+            description="The product catalogue could not be loaded. Check the Supabase connection and try again."
+          />
+        </div>
+      </div>
+    );
+  }
+  if (!brand) notFound();
+
+  const breadcrumbJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Home", item: `${SITE_URL}/` },
+      { "@type": "ListItem", position: 2, name: brand.name },
+    ],
+  };
+
+  return (
+    <div className="mx-auto max-w-6xl px-4 py-10">
+      <JsonLd data={breadcrumbJsonLd} />
+      <Breadcrumbs
+        items={[
+          { label: "Home", href: "/" },
+          { label: brand.name },
+        ]}
+      />
+
+      <h1 className="mt-4 text-3xl font-bold">{brand.name}</h1>
+      {brand.description ? (
+        <p className="mt-2 max-w-2xl text-muted">{brand.description}</p>
+      ) : null}
+      <p className="mt-2 text-sm text-muted">
+        {brand.country_of_origin ? `Country of origin: ${brand.country_of_origin}. ` : ""}
+        {brand.website_url ? (
+          <>
+            Official website:{" "}
+            <a
+              href={brand.website_url}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-brand hover:underline"
+            >
+              {brand.website_url}
+            </a>
+          </>
+        ) : null}
+      </p>
+
+      <Suspense
+        fallback={
+          <div className="mt-8 rounded-lg border border-dashed border-line bg-surface px-6 py-10 text-center">
+            <p className="text-sm text-muted">Loading products…</p>
+          </div>
+        }
+      >
+        <BrandProducts brand={brand} searchParams={searchParams} />
+      </Suspense>
+    </div>
+  );
+}
