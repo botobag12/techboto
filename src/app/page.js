@@ -25,6 +25,21 @@ export const metadata = {
   alternates: {
     canonical: "/",
   },
+  openGraph: {
+    title: "TechBoto — Find the Right Technology. Understand Every Detail.",
+    description:
+      "Independent technology product discovery, comparison and compatibility — not a store.",
+    url: SITE_URL,
+    type: "website",
+    images: [
+      {
+        url: `${SITE_URL}/images/hero/home-banner.webp`,
+        width: 2048,
+        height: 1152,
+        alt: "Camera, laptop, headphones, smart speaker and storage device on a bright desk",
+      },
+    ],
+  },
 };
 
 const websiteJsonLd = {
@@ -221,6 +236,20 @@ export default async function Home() {
             Every specification traced to its source. Relative prices only —
             never exact prices.
           </p>
+          {/* Homepage banner — AI-generated photographic-style hero
+              image (see IMAGE_AND_DATA_SOURCES.md §9). Decorative:
+              it shows generic technology, not a real product. */}
+          <div className="mt-10 overflow-hidden rounded-xl border border-line shadow-sm">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/images/hero/home-banner.webp"
+              alt="Camera, laptop, headphones, smart speaker and storage device on a bright desk"
+              className="aspect-[16/9] w-full object-cover"
+              width={2048}
+              height={1152}
+              fetchPriority="high"
+            />
+          </div>
         </div>
       </section>
 

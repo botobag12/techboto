@@ -110,3 +110,25 @@ photo ID, source URL, description) is in
   Unsplash photo page could be verified, so the documented equivalent
   free-licence source (Pexels) was used. The owner can swap in Unsplash
   images later by replacing the file and updating the README record here.
+
+## 9. Homepage hero banner (added 2026-12-10)
+
+A photographic-style banner image on the homepage hero, below the
+search bar. It shows generic technology on a bright desk — a
+mirrorless camera, a laptop, wireless headphones, a smart speaker
+and a network storage box — in the site's navy/white palette, so it
+resembles the technology the site covers without showing any real
+product. It is also the homepage Open Graph image.
+
+- File: `public/images/hero/home-banner.webp` (2048×1152, 16:9,
+  288 KB), served locally; nothing is hotlinked.
+- Source: **AI-generated** (Muse image generation, 2026-12-10),
+  from the owner's brief: a photographic-style banner for the
+  homepage, technology-related, an image rather than an
+  illustration. Recorded here per §2.3: it is a decorative hero
+  image only — it is **not** a product photograph, it does not
+  depict any real product, and it is never presented as one. No
+  product page uses AI imagery; the neutral placeholder rule for
+  missing product photos (§2.3) is unchanged.
+- Alt text: "Camera, laptop, headphones, smart speaker and storage
+  device on a bright desk".
