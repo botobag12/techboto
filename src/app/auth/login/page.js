@@ -32,7 +32,15 @@ export default async function LoginPage({ searchParams }) {
       ? "That sign-in link has expired or was already used. Sign in with your email and password instead."
       : errorCode === "callback"
         ? "Sign-in could not be completed. Sign in with your email and password instead."
-        : "";
+        : errorCode === "reset"
+          ? "That reset link is invalid or expired. Request a new one."
+          : "";
+  const messageCode =
+    typeof params?.message === "string" ? params.message : "";
+  const message =
+    messageCode === "reset"
+      ? "Your password has been reset. Sign in with your new password."
+      : "";
 
   return (
     <div className="mx-auto max-w-6xl px-4 py-12">
@@ -43,7 +51,12 @@ export default async function LoginPage({ searchParams }) {
         products, categories and compatibility rules.
       </p>
       <div className="mt-8">
-        <LoginForm action={signInAction} next={next} error={error} />
+        <LoginForm
+          action={signInAction}
+          next={next}
+          error={error}
+          message={message}
+        />
       </div>
     </div>
   );

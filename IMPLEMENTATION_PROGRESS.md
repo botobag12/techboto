@@ -197,6 +197,20 @@ Exit criteria: category workflows live for all five categories; deterministic ev
 
 **Known limits:** RAID names vary by maker (Synology Hybrid RAID, TRAID, RAIDZ) — the RAID rule matches standard names only and its fail text points at the product page. Thunderbolt 5 has no enum value and no catalogue product lists Thunderbolt 3. `lens_mount` has no Hasselblad XCD value in the database enum (the checker offers it as a device option anyway and correctly reports no matching body). `matter_support` is missing on 8 of 20 smart-home products, so those checks come back Unknown until the data is filled. `productSlugSchema` was defined locally in `src/lib/compatibility/validation.js` and is now imported from `src/lib/utils/validation.js` (consolidated at merge time, 2026-12-10).
 
+## Forgot-password / reset-password flow (2026-12-10, develop — not yet merged to main)
+
+Built urgently because the owner is locked out of the admin account: the reset email is the way back in. Auth work pulled forward from Phase 8.
+
+- [x] `/auth/forgot-password` — email form; on submit calls `supabase.auth.resetPasswordForEmail` with `redirectTo: <request origin>/auth/callback?next=/auth/reset-password`. The reply is always the same ("If an account with that email exists, we've sent a password reset link. Check your inbox.") whether or not the address is registered — no account probing. The redirect URL is built from the request origin (`src/lib/auth/origin.js`: `x-forwarded-host`/`host` + `x-forwarded-proto`, http on localhost, https otherwise), not the canonical SEO host, so the link works on localhost, Vercel previews and production alike.
+- [x] `/auth/reset-password` — requires a recovery session: with no signed-in user it bounces to `/auth/login?error=reset` ("That reset link is invalid or expired. Request a new one."). Form is new password + confirm, minimum 8 characters, must match. On submit calls `supabase.auth.updateUser({ password })`, signs the user out, and redirects to `/auth/login?message=reset` ("Your password has been reset. Sign in with your new password.").
+- [x] "Forgot password?" link on the login page; login page handles the new `error=reset` and `message=reset` query codes.
+- [x] `/auth/callback` extended: when `next=/auth/reset-password` and the code is missing, expired or fails to exchange, the user is sent to `/auth/login?error=reset` instead of the sign-in-link message. Login/confirmation behaviour is unchanged (the `callback` reason for a failed code exchange is kept for non-reset links). No change to the login action. No SMTP configured in code — Supabase sends the reset email with its built-in service.
+- [x] Tests: 13 new unit tests (`tests/auth-password-reset.test.js`: both new Zod schemas, `/auth/reset-password` as a valid redirect target, origin helper cases) and a Playwright smoke suite (`e2e/password-reset.spec.js`, `playwright.config.js`, `npm run test:e2e`; @playwright/test 1.65.2 added as a devDependency — the cached Chromium v1255 matches it, no browser download needed). `npm test` 244/244, `npm run lint` clean, production build passes, Playwright 3/3.
+
+**Manual test (owner, on their machine with .env.local):** 1) Open the site, go to Sign in, click "Forgot password?", enter the admin email, submit — the same message shows either way. 2) Open the reset email (from Supabase, at the registered address) and click the link — it must land on "Set a new password". 3) Set a new password (8+ characters, typed twice), submit — it must land back on sign-in with "Your password has been reset." 4) Sign in with the new password — the admin dashboard must open. 5) Reusing the same email link afterwards must fail with the reset-link-expired message. **Dashboard setting:** Supabase → Authentication → URL Configuration → Redirect URLs must include the site's URL — `http://localhost:3000/**` works by default for local testing; when Vercel is connected, add `https://www.techboto.com/**` (and preview URLs) there, or the reset link will be rejected. Optional later: point Supabase SMTP at Resend (Authentication → SMTP Settings) for branded mail — a dashboard setting, not code.
+
+**Known limits:** no audit row is written for a password reset — the `admin_audit_log` CHECK only allows `insert | update | delete | publish | unpublish | verify | role_change | login | logout | bulk_operation`, and adding a `password_reset` action needs a migration (owner approval). A reset-link failure in the callback keeps the generic sign-in message only for non-reset links.
+
 ## Phase 7 — Sanity and editorial integration (not started)
 
 Exit criteria: Sanity schemas live; guides render from Sanity; category introductions and methodology published; internal linking between guides, categories and products; revalidation webhook working.
@@ -213,7 +227,7 @@ Exit criteria: Sanity schemas live; guides render from Sanity; category introduc
 Exit criteria: registration/login working; profiles, saved comparisons, saved device profiles, shareable links; report-issue flow live; affiliate-link infrastructure present but inactive (no live affiliate links).
 
 - [ ] Auth pages + account area
-  - Sign-in (`/auth/login`), the auth callback and sign-out already exist (Phase 4, slice 3, built early so /admin is reachable); registration, profiles and the account area are still Phase 8.
+  - Sign-in (`/auth/login`), the auth callback and sign-out already exist (Phase 4, slice 3, built early so /admin is reachable); forgot-password / reset-password already exist too (2026-12-10, see the section above); registration, profiles and the account area are still Phase 8.
 - [ ] Saved comparisons / device profiles / saved checks
 - [ ] Report incorrect information flow
 - [ ] Affiliate-link infrastructure (tracking, disclosure components) — inactive until approval

@@ -19,9 +19,17 @@ export async function GET(request) {
   const next = resolvePostLoginRedirect(searchParams.get("next"));
   const loginUrl = (error) =>
     new URL(`/auth/login${error ? `?error=${error}` : ""}`, request.url);
+  // A failed recovery link is a reset problem, not a sign-in
+  // problem: the reset page's own message tells the user to
+  // request a new link. Every other link keeps the existing
+  // behaviour, including the separate "callback" reason when the
+  // code exchange itself fails.
+  const linkError = next === "/auth/reset-password" ? "reset" : "link";
+  const exchangeError =
+    next === "/auth/reset-password" ? "reset" : "callback";
 
   if (searchParams.get("error") || !code) {
-    return NextResponse.redirect(loginUrl("link"));
+    return NextResponse.redirect(loginUrl(linkError));
   }
 
   try {
@@ -29,7 +37,7 @@ export async function GET(request) {
     const { error } = await supabase.auth.exchangeCodeForSession(code);
     if (error) throw error;
   } catch {
-    return NextResponse.redirect(loginUrl("callback"));
+    return NextResponse.redirect(loginUrl(exchangeError));
   }
 
   return NextResponse.redirect(new URL(next, request.url));

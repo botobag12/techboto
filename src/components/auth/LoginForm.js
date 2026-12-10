@@ -1,6 +1,7 @@
 "use client";
 
 import { useActionState } from "react";
+import Link from "next/link";
 import Button from "@/components/ui/Button";
 
 /**
@@ -17,9 +18,12 @@ import Button from "@/components/ui/Button";
  *   validated by the page).
  * @param {string} [props.error] - An error message from the query
  *   string (e.g. an expired sign-in link), shown above the form.
+ * @param {string} [props.message] - A success message from the
+ *   query string (e.g. after a password reset), shown above the
+ *   form.
  * @returns {import("react").ReactElement}
  */
-export default function LoginForm({ action, next, error }) {
+export default function LoginForm({ action, next, error, message }) {
   const [state, formAction, isPending] = useActionState(action, {
     ok: false,
   });
@@ -27,6 +31,14 @@ export default function LoginForm({ action, next, error }) {
   return (
     <form action={formAction} className="max-w-md space-y-5">
       <input type="hidden" name="next" value={next} />
+      {message ? (
+        <p
+          role="status"
+          className="rounded-md border border-status-compatible bg-status-compatibleSoft px-3 py-2 text-sm text-status-compatible"
+        >
+          {message}
+        </p>
+      ) : null}
       {error || state?.error ? (
         <p
           role="alert"
@@ -70,6 +82,14 @@ export default function LoginForm({ action, next, error }) {
       <Button type="submit" disabled={isPending}>
         {isPending ? "Signing in…" : "Sign in"}
       </Button>
+      <p className="text-sm text-muted">
+        <Link
+          href="/auth/forgot-password"
+          className="font-medium text-brand hover:underline"
+        >
+          Forgot password?
+        </Link>
+      </p>
     </form>
   );
 }
