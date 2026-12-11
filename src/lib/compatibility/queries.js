@@ -1,5 +1,5 @@
 import { getSupabaseAdminClient } from "@/lib/supabase/admin";
-import { getSupabaseServerClient } from "@/lib/supabase/server";
+import { getSupabasePublicClient } from "@/lib/supabase/public";
 import { fetchPublicDeviceProfiles } from "./device-profile-queries.js";
 import {
   getProductSpecs,
@@ -12,10 +12,13 @@ import {
  * Server-side compatibility reads (Supabase).
  *
  * Rules are public data: RLS allows public SELECT where
- * `status = 'active'`, so the anon key through the server client
- * sees exactly the rules the engine may evaluate. Product specs
- * come through the same product queries as the product pages, so
- * the checker and the product page never disagree about a product.
+ * `status = 'active'`, so the anon key through the cookie-free
+ * public client (src/lib/supabase/public.js) sees exactly the
+ * rules the engine may evaluate — with no session and no
+ * `next/headers` access, so the compatibility page stays
+ * statically renderable. Product specs come through the same
+ * product queries as the product pages, so the checker and the
+ * product page never disagree about a product.
  */
 
 const RULE_COLUMNS =
@@ -30,7 +33,7 @@ const RULE_COLUMNS =
  * @returns {Promise<Array<import("./engine").CompatibilityRule>>}
  */
 export async function getActiveCompatibilityRules() {
-  const supabase = await getSupabaseServerClient();
+  const supabase = getSupabasePublicClient();
   const { data, error } = await supabase
     .from("compatibility_rules")
     .select(RULE_COLUMNS)

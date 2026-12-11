@@ -1,14 +1,19 @@
-import { getSupabaseServerClient } from "@/lib/supabase/server";
+import { getSupabasePublicClient } from "@/lib/supabase/public";
 import { fetchPrimaryMedia } from "./media";
 
 /**
  * Server-side product catalogue reads (Supabase).
  *
- * All reads use the anon key through the server client, so Row Level
- * Security applies exactly as it does in the browser: public reads
- * see active categories/types/brands and `status = 'published'`
- * products only. Column lists below were verified against the live
- * database (2026-12-09) — never select a column that does not exist.
+ * All reads use the anon key through the cookie-free public client
+ * (src/lib/supabase/public.js), so Row Level Security applies
+ * exactly as it does in the browser: public reads see active
+ * categories/types/brands and `status = 'published'` products only.
+ * The public client never touches `next/headers`, which is what
+ * keeps these reads statically renderable — the cookie-based server
+ * client used to be used here and made every public page throw
+ * `app-static-to-dynamic-error` at runtime (2026-12-11). Column
+ * lists below were verified against the live database (2026-12-09)
+ * — never select a column that does not exist.
  */
 
 /**
@@ -153,7 +158,7 @@ const PRODUCT_COLUMNS =
  * @returns {Promise<Category[]>}
  */
 export async function getCategories() {
-  const supabase = await getSupabaseServerClient();
+  const supabase = getSupabasePublicClient();
   const { data, error } = await supabase
     .from("categories")
     .select(CATEGORY_COLUMNS)
@@ -169,7 +174,7 @@ export async function getCategories() {
  * @returns {Promise<Category|null>}
  */
 export async function getCategoryBySlug(slug) {
-  const supabase = await getSupabaseServerClient();
+  const supabase = getSupabasePublicClient();
   const { data, error } = await supabase
     .from("categories")
     .select(CATEGORY_COLUMNS)
@@ -186,7 +191,7 @@ export async function getCategoryBySlug(slug) {
  * @returns {Promise<Category|null>}
  */
 export async function getCategoryById(id) {
-  const supabase = await getSupabaseServerClient();
+  const supabase = getSupabasePublicClient();
   const { data, error } = await supabase
     .from("categories")
     .select(CATEGORY_COLUMNS)
@@ -202,7 +207,7 @@ export async function getCategoryById(id) {
  * @returns {Promise<Brand[]>}
  */
 export async function getBrands() {
-  const supabase = await getSupabaseServerClient();
+  const supabase = getSupabasePublicClient();
   const { data, error } = await supabase
     .from("brands")
     .select(BRAND_COLUMNS)
@@ -218,7 +223,7 @@ export async function getBrands() {
  * @returns {Promise<Brand|null>}
  */
 export async function getBrandBySlug(slug) {
-  const supabase = await getSupabaseServerClient();
+  const supabase = getSupabasePublicClient();
   const { data, error } = await supabase
     .from("brands")
     .select(BRAND_COLUMNS)
@@ -235,7 +240,7 @@ export async function getBrandBySlug(slug) {
  * @returns {Promise<ProductType[]>}
  */
 export async function getProductTypes(categoryId) {
-  const supabase = await getSupabaseServerClient();
+  const supabase = getSupabasePublicClient();
   const { data, error } = await supabase
     .from("product_types")
     .select(PRODUCT_TYPE_COLUMNS)
@@ -252,7 +257,7 @@ export async function getProductTypes(categoryId) {
  * @returns {Promise<ProductType|null>}
  */
 export async function getProductTypeById(id) {
-  const supabase = await getSupabaseServerClient();
+  const supabase = getSupabasePublicClient();
   const { data, error } = await supabase
     .from("product_types")
     .select(PRODUCT_TYPE_COLUMNS)
@@ -269,7 +274,7 @@ export async function getProductTypeById(id) {
  * @returns {Promise<SpecificationDefinition[]>}
  */
 export async function getSpecDefinitions(productTypeId) {
-  const supabase = await getSupabaseServerClient();
+  const supabase = getSupabasePublicClient();
   const { data, error } = await supabase
     .from("specification_definitions")
     .select(SPEC_DEFINITION_COLUMNS)
@@ -300,7 +305,7 @@ export async function getPublishedProducts({
   offset = 0,
   sort = "newest",
 } = {}) {
-  const supabase = await getSupabaseServerClient();
+  const supabase = getSupabasePublicClient();
   let query = supabase
     .from("products")
     .select(PRODUCT_COLUMNS)
@@ -335,7 +340,7 @@ export async function getPublishedProductCount({
   productTypeId,
   brandId,
 } = {}) {
-  const supabase = await getSupabaseServerClient();
+  const supabase = getSupabasePublicClient();
   let query = supabase
     .from("products")
     .select("id", { count: "exact", head: true })
@@ -354,7 +359,7 @@ export async function getPublishedProductCount({
  * @returns {Promise<Product|null>}
  */
 export async function getPublishedProductBySlug(slug) {
-  const supabase = await getSupabaseServerClient();
+  const supabase = getSupabasePublicClient();
   const { data, error } = await supabase
     .from("products")
     .select(PRODUCT_COLUMNS)
@@ -373,7 +378,7 @@ export async function getPublishedProductBySlug(slug) {
  * @returns {Promise<string[]>}
  */
 export async function getPublishedProductSlugs() {
-  const supabase = await getSupabaseServerClient();
+  const supabase = getSupabasePublicClient();
   const { data, error } = await supabase
     .from("products")
     .select("slug")
@@ -393,7 +398,7 @@ export async function getPublishedProductSlugs() {
  * @returns {Promise<ProductSpecification[]>}
  */
 export async function getProductSpecs(productId) {
-  const supabase = await getSupabaseServerClient();
+  const supabase = getSupabasePublicClient();
   const { data, error } = await supabase
     .from("product_specifications")
     .select(SPEC_COLUMNS)
@@ -411,13 +416,13 @@ export async function getProductSpecs(productId) {
  * policy. The optional client parameter exists for tests, which pass
  * the in-memory fake client; production callers omit it. The query
  * itself lives in ./media.js (fetchPrimaryMedia) so it is testable
- * without the Next.js server client.
+ * without the public client.
  * @param {string} productId
  * @param {object} [supabaseClient]
  * @returns {Promise<import("./media").ProductMedia|null>}
  */
 export async function getPrimaryMedia(productId, supabaseClient = null) {
-  const supabase = supabaseClient ?? (await getSupabaseServerClient());
+  const supabase = supabaseClient ?? getSupabasePublicClient();
   return fetchPrimaryMedia(supabase, productId);
 }
 
@@ -428,7 +433,7 @@ export async function getPrimaryMedia(productId, supabaseClient = null) {
  * @returns {Promise<ProductSource[]>}
  */
 export async function getProductSources(productId) {
-  const supabase = await getSupabaseServerClient();
+  const supabase = getSupabasePublicClient();
   const { data, error } = await supabase
     .from("product_sources")
     .select(SOURCE_COLUMNS)
@@ -446,7 +451,7 @@ export async function getProductSources(productId) {
  * @returns {Promise<Array<{ product: Product, relationshipType: string }>>}
  */
 export async function getRelatedProducts(productId) {
-  const supabase = await getSupabaseServerClient();
+  const supabase = getSupabasePublicClient();
   const { data: links, error: linksError } = await supabase
     .from("product_relationships")
     .select("related_product_id, relationship_type")
@@ -484,7 +489,7 @@ export async function getRelatedProducts(productId) {
  * @returns {Promise<Product[]>}
  */
 export async function searchPublishedProducts({ q, limit = 12, offset = 0 }) {
-  const supabase = await getSupabaseServerClient();
+  const supabase = getSupabasePublicClient();
   const { data, error } = await supabase
     .from("products")
     .select(PRODUCT_COLUMNS)
@@ -503,7 +508,7 @@ export async function searchPublishedProducts({ q, limit = 12, offset = 0 }) {
  * @returns {Promise<number>}
  */
 export async function searchPublishedProductCount(q) {
-  const supabase = await getSupabaseServerClient();
+  const supabase = getSupabasePublicClient();
   const { count, error } = await supabase
     .from("products")
     .select("id", { count: "exact", head: true })
