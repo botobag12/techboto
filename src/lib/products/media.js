@@ -39,11 +39,11 @@ const MEDIA_COLUMNS =
  * The primary image row of one product, or null. Takes the Supabase
  * client as its first argument (the admin-lib pattern), so it is
  * testable against the in-memory fake client; the public query in
- * src/lib/products/queries.js wraps it with the server client. A
+ * src/lib/products/queries.js wraps it with the public client. A
  * primary image exists only where the seed/admin set one — and only
  * a primary image whose commercial_use_allowed is true is ever
  * published with the product (the publish gate enforces that).
- * @param {object} supabase Supabase client (server client in
+ * @param {object} supabase Supabase client (public client in
  *   production, fake client in tests).
  * @param {string} productId
  * @returns {Promise<ProductMedia|null>}

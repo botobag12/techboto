@@ -7,10 +7,10 @@
 // The query implementation lives in media.js with the client passed
 // in (the admin-lib pattern), so it runs against the in-memory fake
 // client (tests/fake-supabase.js). The queries.js wrapper only adds
-// the server client and cannot be imported under node:test (it uses
-// the `@/` alias and next/headers), like every other function in
-// that file. The helpers are pure functions over the media row, so
-// they are tested without a database.
+// the public client and cannot be imported under node:test (it uses
+// the `@/` alias), like every other function in that file. The
+// helpers are pure functions over the media row, so they are tested
+// without a database.
 //
 // Run with: npm test
 
