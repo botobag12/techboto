@@ -15,7 +15,7 @@ import LogoMark from "@/components/LogoMark";
  * @returns {Promise<import("react").JSX.Element>}
  */
 export const metadata = {
-  title: "Reset your password | TechBoto",
+  title: "Reset your password",
   description: "Set a new password for your TechBoto admin account.",
   robots: { index: false, follow: false },
 };

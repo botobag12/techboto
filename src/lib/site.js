@@ -17,3 +17,16 @@ export const DEFAULT_OG_IMAGE = {
   height: 630,
   alt: "TechBoto — Discover. Compare. Check Compatibility.",
 };
+
+/**
+ * Strip a trailing "| TechBoto" (or "— TechBoto" / "- TechBoto")
+ * suffix from a CMS SEO title. The root layout title template
+ * ("%s | TechBoto") adds the suffix, so a stored seoTitle that
+ * already carries it would render "… | TechBoto | TechBoto".
+ * @param {string} title
+ * @returns {string}
+ */
+export function stripTitleSuffix(title) {
+  if (typeof title !== "string") return title;
+  return title.replace(/\s*[|—–-]\s*TechBoto\s*$/i, "").trim();
+}

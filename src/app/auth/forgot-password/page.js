@@ -10,7 +10,7 @@ import LogoMark from "@/components/LogoMark";
  * @returns {import("react").ReactElement}
  */
 export const metadata = {
-  title: "Forgot password | TechBoto",
+  title: "Forgot password",
   description:
     "Request a password reset link for your TechBoto admin account.",
   robots: { index: false, follow: false },

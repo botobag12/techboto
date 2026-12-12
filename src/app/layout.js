@@ -12,14 +12,14 @@ export const metadata = {
     template: "%s | TechBoto",
   },
   description:
-    "Discover technology products, compare specifications side by side, and check whether a product is compatible with the devices you already own. Independent — not a store.",
+    "Discover technology products, compare specifications side by side, and check compatibility with the devices you already own. For shoppers in the US and UK.",
   openGraph: {
     type: "website",
     siteName: "TechBoto",
     url: SITE_URL,
     title: "TechBoto — Independent technology product discovery",
     description:
-      "Discover technology products, compare specifications side by side, and check whether a product is compatible with the devices you already own. Independent — not a store.",
+      "Discover technology products, compare specifications side by side, and check compatibility with the devices you already own. For shoppers in the US and UK.",
     images: [DEFAULT_OG_IMAGE],
   },
   robots: {
