@@ -231,22 +231,16 @@ export default async function ProductPage({ params }) {
     })),
   };
 
-  const productJsonLd = {
-    "@context": "https://schema.org",
-    "@type": "Product",
-    name: product.name,
-    ...(product.model ? { model: product.model } : {}),
-    ...(brandName ? { brand: { "@type": "Brand", name: brandName } } : {}),
-    ...(product.description ? { description: product.description } : {}),
-    ...(category ? { category: category.name } : {}),
-    ...(imageSrc ? { image: `${SITE_URL}${imageSrc}` } : {}),
-    url: `${SITE_URL}/products/${product.slug}`,
-  };
+  // No Product structured data: Google requires offers, review or
+  // aggregateRating for Product snippets, and TechBoto has none of
+  // those honestly — it does not sell products, shows no exact prices
+  // and holds no user reviews. Emitting a bare Product block only
+  // produced a critical Search Console error. Re-add Product markup
+  // if genuine offers or reviews ever exist.
 
   return (
     <div className="mx-auto max-w-6xl px-4 py-12 md:py-16">
       <JsonLd data={breadcrumbJsonLd} />
-      <JsonLd data={productJsonLd} />
       <Breadcrumbs items={breadcrumbItems} />
 
       <div className="mt-6 grid gap-10 lg:grid-cols-2">
