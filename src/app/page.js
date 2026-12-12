@@ -29,7 +29,7 @@ export const metadata = {
   openGraph: {
     title: "TechBoto — Find the Right Technology. Understand Every Detail.",
     description:
-      "Independent technology product discovery, comparison and compatibility — not a store.",
+      "Independent technology product discovery, comparison and compatibility for shoppers in the US and UK.",
     url: SITE_URL,
     type: "website",
     images: [
@@ -49,7 +49,7 @@ const websiteJsonLd = {
   name: "TechBoto",
   url: SITE_URL,
   description:
-    "Independent technology product discovery, comparison and compatibility — not a store.",
+    "Independent technology product discovery, comparison and compatibility for shoppers in the US and UK.",
 };
 
 const HOW_IT_WORKS = [

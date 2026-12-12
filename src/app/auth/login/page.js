@@ -14,7 +14,7 @@ import LogoMark from "@/components/LogoMark";
  * @returns {import("react").ReactElement}
  */
 export const metadata = {
-  title: "Sign in | TechBoto",
+  title: "Sign in",
   description: "Sign in to the TechBoto admin dashboard.",
   robots: { index: false, follow: false },
 };

@@ -5,7 +5,7 @@ import PortableText from "@/components/sanity/PortableText";
 import EditorialCard from "@/components/sanity/EditorialCard";
 import SourcesSection from "@/components/sanity/SourcesSection";
 import ProductCard from "@/components/products/ProductCard";
-import { SITE_URL, DEFAULT_OG_IMAGE } from "@/lib/site";
+import { SITE_URL, DEFAULT_OG_IMAGE, stripTitleSuffix } from "@/lib/site";
 import { sanityImageUrl } from "@/lib/sanity/images";
 import {
   formatPublishedDate,
@@ -56,7 +56,7 @@ export async function generateMetadata({ params }) {
   try {
     const guide = await getGuideBySlug(slug);
     if (!guide) return { title: "Guide not found" };
-    const title = guide.seoTitle || guide.title;
+    const title = stripTitleSuffix(guide.seoTitle || guide.title);
     const description =
       guide.seoDescription || guide.excerpt || "A TechBoto buying guide.";
     const imageUrl = sanityImageUrl(guide.featuredImage, { width: 1200 });

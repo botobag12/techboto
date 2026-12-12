@@ -4,7 +4,7 @@ import JsonLd from "@/components/seo/JsonLd";
 import PortableText from "@/components/sanity/PortableText";
 import EditorialCard from "@/components/sanity/EditorialCard";
 import SourcesSection from "@/components/sanity/SourcesSection";
-import { SITE_URL, DEFAULT_OG_IMAGE } from "@/lib/site";
+import { SITE_URL, DEFAULT_OG_IMAGE, stripTitleSuffix } from "@/lib/site";
 import { sanityImageUrl } from "@/lib/sanity/images";
 import {
   formatPublishedDate,
@@ -51,7 +51,7 @@ export async function generateMetadata({ params }) {
   try {
     const post = await getPostBySlug(slug);
     if (!post) return { title: "Article not found" };
-    const title = post.seoTitle || post.title;
+    const title = stripTitleSuffix(post.seoTitle || post.title);
     const description =
       post.seoDescription || post.excerpt || "An article from the TechBoto blog.";
     const imageUrl = sanityImageUrl(post.featuredImage, { width: 1200 });
