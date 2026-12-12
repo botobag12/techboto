@@ -26,6 +26,7 @@ import { fetchPrimaryMedia } from "./media";
  * @property {string|null} icon_key
  * @property {number} sort_order
  * @property {boolean} is_active
+ * @property {string} updated_at
  */
 
 /**
@@ -49,6 +50,7 @@ import { fetchPrimaryMedia } from "./media";
  * @property {string|null} website_url
  * @property {string|null} country_of_origin
  * @property {boolean} is_active
+ * @property {string} updated_at
  */
 
 /**
@@ -133,9 +135,9 @@ import { fetchPrimaryMedia } from "./media";
  */
 
 const CATEGORY_COLUMNS =
-  "id, name, slug, short_name, description, icon_key, sort_order, is_active";
+  "id, name, slug, short_name, description, icon_key, sort_order, is_active, updated_at";
 const BRAND_COLUMNS =
-  "id, name, slug, description, website_url, country_of_origin, is_active";
+  "id, name, slug, description, website_url, country_of_origin, is_active, updated_at";
 const SPEC_COLUMNS =
   "id, product_id, spec_definition_id, value_text, value_number, " +
   "value_boolean, value_json, value_display, is_verified";
@@ -387,6 +389,23 @@ export async function getPublishedProductSlugs() {
     .range(0, 999);
   if (error) throw error;
   return (data ?? []).map((row) => row.slug);
+}
+
+/**
+ * Published products with their real last-modified time, for the
+ * sitemap's `lastModified`. Same 1,000 cap as the slug list above.
+ * @returns {Promise<Array<{ slug: string, updated_at: string }>>}
+ */
+export async function getPublishedProductSitemapEntries() {
+  const supabase = getSupabasePublicClient();
+  const { data, error } = await supabase
+    .from("products")
+    .select("slug, updated_at")
+    .eq("status", "published")
+    .order("slug", { ascending: true })
+    .range(0, 999);
+  if (error) throw error;
+  return data ?? [];
 }
 
 /**

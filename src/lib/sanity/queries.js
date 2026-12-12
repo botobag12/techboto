@@ -165,6 +165,28 @@ export function buildRelatedGuidesQuery({ slug, categorySlug, limit = 3 }) {
 }
 
 /**
+ * Slugs and real change dates for every published post and guide,
+ * for the sitemap's `lastModified`. Posts carry `updatedAt` (set on
+ * a meaningful update); guides have no such field, so their
+ * `publishedAt` is the honest date. Kept separate from the listing
+ * projections, which deliberately never fetch detail-only fields.
+ * @returns {{ query: string, params: object }}
+ */
+export function buildSitemapEntriesQuery() {
+  return {
+    query: `{
+      "posts": *[_type == "post"] | order(publishedAt desc) {
+        "slug": slug.current, publishedAt, updatedAt
+      },
+      "guides": *[_type == "guide"] | order(publishedAt desc) {
+        "slug": slug.current, publishedAt
+      }
+    }`,
+    params: {},
+  };
+}
+
+/**
  * Published posts, newest first.
  * @param {object} [options]
  * @param {string} [options.category]
@@ -227,6 +249,17 @@ export async function getGuides(options = {}) {
   const client = getSanityClient();
   const { query, params } = buildGuidesQuery(options);
   return client.fetch(query, params);
+}
+
+/**
+ * Sitemap entries for published posts and guides (slug + dates).
+ * @returns {Promise<{ posts: Array<object>, guides: Array<object> }>}
+ */
+export async function getSitemapEntries() {
+  const client = getSanityClient();
+  const { query, params } = buildSitemapEntriesQuery();
+  const result = await client.fetch(query, params);
+  return { posts: result?.posts ?? [], guides: result?.guides ?? [] };
 }
 
 /**
