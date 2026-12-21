@@ -1,5 +1,7 @@
 import Link from "next/link";
 import Card from "@/components/ui/Card";
+import BasicListingCards from "@/components/directory/BasicListingCards";
+import { listBasicBrandListings, mergeBasicListings } from "@/lib/directory/service";
 import EmptyState from "@/components/ui/EmptyState";
 import SearchBar from "@/components/layout/SearchBar";
 import JsonLd from "@/components/seo/JsonLd";
@@ -127,6 +129,11 @@ export default async function Home() {
   } catch { featuredError = true; }
   let brands = [];
   try { brands = await getBrands(); } catch { brands = []; }
+  // Approved basic brand listings (labelled, noindex detail),
+  // de-duplicated against detailed brands; [] renders nothing.
+  const basicBrands = mergeBasicListings(brands, await listBasicBrandListings())
+    .slice(brands.length)
+    .slice(0, 8);
 
   // Recently added — the newest published products in the catalogue,
   // whatever their category or verification state. A failed fetch
@@ -436,6 +443,7 @@ export default async function Home() {
         <div className="mt-8 grid grid-cols-2 gap-4 lg:grid-cols-4">
           {brands.slice(0,8).map((brand)=>(<Link key={brand.id} href={`/brands/${brand.slug}`} className="rounded-xl border border-line bg-white p-5 shadow-sm transition hover:border-brand hover:shadow-md"><span aria-hidden="true" className="flex h-12 w-12 items-center justify-center rounded-xl bg-brand-soft text-xl font-bold text-brand">{brand.name.charAt(0).toUpperCase()}</span><h3 className="mt-3 text-lg font-bold">{brand.name}</h3><p className="mt-1 line-clamp-3 text-sm text-muted">{brand.description || "Smart home brand profile and verified products."}</p></Link>))}
         </div>
+        <BasicListingCards listings={basicBrands} heading="More brands, basic listings" description="Human-approved basic listings from each brand's official website while their detailed TechBoto profile is researched." />
         <Link href="/brands" className="mt-6 inline-block text-sm font-medium text-brand hover:underline">All smart home brands →</Link>
       </section>
 

@@ -89,3 +89,44 @@ test("basic page body: labelled, coming soon, official link new tab, sources", (
 test("basic listings stay out of the sitemap", () => {
   assert.doesNotMatch(sitemap, /\/basic\//);
 });
+
+test("listing UI: /brands, /products and homepage show approved basics", () => {
+  const brandsIndex = read("src/app/brands/page.js");
+  const productsIndex = read("src/app/products/page.js");
+  const homepage = read("src/app/page.js");
+  const cards = read("src/components/directory/BasicListingCards.js");
+  assert.match(brandsIndex, /listBasicBrandListings/);
+  assert.match(productsIndex, /listBasicProductListings/);
+  assert.match(homepage, /listBasicBrandListings/);
+  // De-duplicated against detailed/catalogue slugs on every surface.
+  for (const page of [brandsIndex, productsIndex, homepage]) {
+    assert.match(page, /mergeBasicListings/);
+    assert.match(page, /BasicListingCards/);
+  }
+  assert.match(cards, /Basic listing — detailed profile coming soon/);
+  assert.match(cards, /href=\{listing\.href\}/);
+  assert.match(cards, /grid-cols-2/);
+  assert.match(cards, /lg:grid-cols-4/);
+  // Empty basic list renders no section at all.
+  assert.match(cards, /if \(!listings\?\.length\) return null/);
+});
+
+test("seed batch 1: idempotent basics + coverage, no deletes", () => {
+  const seed = read(
+    "supabase/seed/smart-home-directory/01_basic_listings_batch1.sql",
+  );
+  assert.match(seed, /insert into public\.directory_staging_candidates/);
+  assert.match(seed, /insert into public\.directory_basic_listings/);
+  assert.match(seed, /insert into public\.brand_catalogue_coverage/);
+  assert.match(seed, /on conflict \(identity_key\)/);
+  assert.match(seed, /on conflict \(entity_type, slug\)/);
+  assert.match(seed, /on conflict \(brand_id\)/);
+  assert.match(seed, /'basic-approved','Rahat Hussain',now\(\)/);
+  assert.doesNotMatch(seed, /\bdelete\s+from\b/i);
+  for (const slug of [
+    "hive", "schlage", "august", "lifx", "wyze",
+    "blink", "honeywell-home", "homey", "xiaomi", "sonos",
+  ]) {
+    assert.match(seed, new RegExp(`'brand\\|${slug}'`));
+  }
+});
