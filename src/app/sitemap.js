@@ -5,6 +5,8 @@ import {
   getPublishedProductSitemapEntries,
 } from "@/lib/products/queries";
 import { sitemapEntry } from "@/lib/seo/sitemap";
+import { getSanityClient } from "@/lib/sanity/client";
+import { buildDirectorySitemapQuery } from "@/lib/directory/sanity-queries";
 
 // Sitemap — only routes that exist and are public. Category, brand and
 // product URLs come from the live catalogue; if Supabase is not
@@ -45,6 +47,7 @@ export default async function sitemap() {
   let categories = [];
   let brands = [];
   let products = [];
+  let sanityDirectory = { brands: [], products: [], categories: [] };
   try {
     [categories, brands, products] = await Promise.all([
       getCategories(),
@@ -56,6 +59,23 @@ export default async function sitemap() {
     brands = [];
     products = [];
   }
+  try {
+    const { query, params } = buildDirectorySitemapQuery();
+    sanityDirectory =
+      (await getSanityClient().fetch(query, params, { next: { revalidate: 3600 } })) ?? sanityDirectory;
+  } catch {
+    // Sanity unreachable: catalogue sitemap only, never invented URLs.
+  }
+  // Detailed Sanity profiles are indexable; approved basic listings
+  // are deliberately absent here (noindex by construction).
+  const brandSlugs = new Set(brands.map((b) => b.slug));
+  const productSlugs = new Set(products.map((p) => p.slug));
+  const sanityBrands = (sanityDirectory.brands ?? []).filter(
+    (b) => b.slug && !brandSlugs.has(b.slug),
+  );
+  const sanityProducts = (sanityDirectory.products ?? []).filter(
+    (p) => p.slug && !productSlugs.has(p.slug),
+  );
 
   return [
     ...staticPaths.map((path) =>
@@ -74,6 +94,18 @@ export default async function sitemap() {
       sitemapEntry(
         `${SITE_URL}/products/${product.slug}`,
         product.updated_at,
+      ),
+    ),
+    ...sanityBrands.map((brand) =>
+      sitemapEntry(
+        `${SITE_URL}/brands/${brand.slug}`,
+        brand.lastVerifiedAt || brand._updatedAt,
+      ),
+    ),
+    ...sanityProducts.map((product) =>
+      sitemapEntry(
+        `${SITE_URL}/products/${product.slug}`,
+        product.lastVerifiedAt || product._updatedAt,
       ),
     ),
   ];

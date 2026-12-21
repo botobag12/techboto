@@ -28,11 +28,12 @@ export default function DataAccuracyPage() {
     <PolicyPage
       eyebrow="Legal"
       title="Data Accuracy Policy"
-      intro="TechBoto's value is accurate information. This page explains where product data comes from, how it is checked, what the verification labels mean, and what happens when something is wrong."
+      intro="TechBoto Smart Home's value is accurate information. This page explains where directory data comes from, how the basic and detailed tiers are checked, what the verification labels mean, and what happens when something is wrong."
       effective="December 2026"
       updated="December 2026"
       toc={[
         { id: "how-we-gather-data", label: "How we gather data" },
+        { id: "directory-tiers", label: "Directory tiers and where data lives" },
         { id: "verification", label: "Verification" },
         { id: "not-specified", label: "What “Not specified” means" },
         { id: "prices", label: "Prices" },
@@ -46,24 +47,52 @@ export default function DataAccuracyPage() {
         How we gather data
       </PolicySection>
       <PolicyParagraph>
-        Product data comes from official manufacturer websites,
-        specification sheets and manuals — publicly available
-        information, used only where it is allowable. Every
-        specification value traces to a recorded source, so any fact
-        on a product page can be traced back to where it came from.
+        Detailed product data comes from official manufacturer
+        websites, specification sheets and manuals — publicly
+        available information, used only where it is allowable.
+        Every specification value traces to a recorded source, so
+        any fact on a detailed product page can be traced back to
+        where it came from. Directory discovery also stages
+        candidates from free, permitted sources (for example open
+        registries and standards-body listings) into private staging;
+        those candidates are quality-gated and human-reviewed before
+        anything becomes public, and their sources stay attached.
         We do not copy specification data from competing comparison
         sites, and we do not scrape sources whose terms prohibit it.
       </PolicyParagraph>
 
+      <PolicySection id="directory-tiers">
+        Directory tiers and where data lives
+      </PolicySection>
+      <PolicyParagraph>
+        A <strong className="text-ink">basic listing</strong> is a
+        human-approved, source-labelled entry that has not yet had
+        full detailed research. It is marked as basic, kept out of
+        search-engine indexes (noindex) and the sitemap, and carries
+        no compatibility verdict and no exact price. A{" "}
+        <strong className="text-ink">detailed profile</strong> pairs
+        researched editorial held in Sanity with verified structured
+        data — specifications, variants by region, sources and
+        compatibility rules — held in Supabase, joined by slug.
+        Graduation from basic to detailed is a human publish act in
+        both places; discovery never publishes anything by itself.
+        Brand logos follow the same provenance rule as product
+        photos: source and basis for use recorded, neutral initial
+        tile until cleared, removed promptly on legitimate
+        objection.
+      </PolicyParagraph>
+
       <PolicySection id="verification">Verification</PolicySection>
       <PolicyParagraph>
-        Every product carries a verification status: unverified,
-        pending, verified or disputed. A product is only published
-        once it is verified, has at least one recorded source, and —
-        where it has a primary image — that image is cleared for the
-        editorial use described on the page. Products are added as
-        they are verified, so the catalogue grows over time rather
-        than starting with unchecked entries.
+        Every detailed product carries a verification status:
+        unverified, pending, verified or disputed. A detailed product
+        is only published once it is verified, has at least one
+        recorded source, and — where it has a primary image — that
+        image is cleared for the editorial use described on the page.
+        Basic listings are the labelled exception: approved by a
+        human from sourced staging data, marked basic and noindex
+        until they graduate. The catalogue therefore grows over time
+        rather than starting with unchecked detailed entries.
       </PolicyParagraph>
 
       <PolicySection id="not-specified">

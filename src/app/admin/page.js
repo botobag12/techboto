@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { getSupabaseAdminClient } from "@/lib/supabase/admin";
 import { getAdminDashboardStats } from "@/lib/admin/products";
+import { getDirectoryOverview } from "@/lib/admin/directory";
 import Card from "@/components/ui/Card";
 import Button from "@/components/ui/Button";
 import Table from "@/components/ui/Table";
@@ -31,9 +32,16 @@ export const metadata = {
  */
 export default async function AdminDashboardPage() {
   let stats = null;
+  let directory = null;
   let loadError = null;
   try {
-    stats = await getAdminDashboardStats(getSupabaseAdminClient());
+    const client = getSupabaseAdminClient();
+    stats = await getAdminDashboardStats(client);
+    // Directory status degrades on its own: absent staging /
+    // completeness / analytics tables read as unavailable in the
+    // overview, and a hard failure here must not blank the whole
+    // dashboard.
+    directory = await getDirectoryOverview(client).catch(() => null);
   } catch (error) {
     loadError = error instanceof Error ? error.message : "Unknown error.";
   }
@@ -155,6 +163,71 @@ export default async function AdminDashboardPage() {
             </div>
           )}
         </div>
+      </div>
+
+      <div className="mt-8 grid gap-4 md:grid-cols-3">
+        <Card title="Smart Home directory">
+          {directory ? (
+            <>
+              {countRow("Staging (actionable)", directory.tiers.staging ?? "—")}
+              {countRow("Basic approved (noindex)", directory.tiers.basicApproved ?? "—")}
+              {countRow("Detailed published", directory.tiers.detailedPublished ?? "—")}
+              {countRow("Basic approvals waiting", directory.queues.basicApprovals ?? "—")}
+              {countRow("Graduation research", directory.queues.graduationResearch ?? "—")}
+              {!directory.stagingAvailable ? (
+                <p className="mt-2 text-sm text-muted">
+                  Staging tables not applied yet (migration 0019) —
+                  counts are unavailable, not zero.
+                </p>
+              ) : null}
+            </>
+          ) : (
+            <p className="text-sm text-muted">
+              Directory status unavailable right now.
+            </p>
+          )}
+          <p className="mt-2 text-sm">
+            <Link href="/admin/directory" className="text-brand hover:underline">
+              Open directory queues
+            </Link>
+          </p>
+        </Card>
+        <Card title="Catalogue completeness">
+          {directory?.completeness ? (
+            <>
+              {countRow("Brands tracked", directory.completeness.brands)}
+              {countRow("Brands audited", directory.completeness.audited)}
+              <p className="mt-2 text-sm text-muted">
+                Audited against each brand&apos;s official catalogue;
+                internal only, never shown publicly.
+              </p>
+            </>
+          ) : (
+            <p className="text-sm leading-relaxed text-muted">
+              Not available yet — migration 0021 coverage has not been
+              applied or no brand has been audited. No completeness
+              figure is guessed.
+            </p>
+          )}
+        </Card>
+        <Card title="Analytics">
+          {directory?.analytics.configured ? (
+            <>
+              {countRow("Aggregate views, 28 days", directory.analytics.last28Days)}
+              <p className="mt-2 text-sm text-muted">
+                Privacy-friendly daily aggregates only — no cookies,
+                no per-visitor tracking.
+              </p>
+            </>
+          ) : (
+            <p className="text-sm leading-relaxed text-muted">
+              Not configured. No analytics tracking runs today; the
+              daily-aggregate table is proposed in review-only
+              migration 0022 and nothing is counted until it is
+              approved and wired.
+            </p>
+          )}
+        </Card>
       </div>
 
       <div className="mt-8">

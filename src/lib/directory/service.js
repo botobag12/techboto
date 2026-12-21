@@ -51,38 +51,176 @@ async function fetchSanityProfile(builder, slug) {
   }
 }
 
+const BASIC_LISTING_COLUMNS =
+  "entity_type, slug, name, brand_name, brand_slug, model, summary, " +
+  "product_type_slug, ecosystems, countries, official_website_url, " +
+  "sources, status, approved_at";
+
+function safeHttpUrl(value) {
+  if (typeof value !== "string") return null;
+  try {
+    const url = new URL(value.trim());
+    return url.protocol === "https:" || url.protocol === "http:" ? url.href : null;
+  } catch {
+    return null;
+  }
+}
+
+function textList(value) {
+  return Array.isArray(value)
+    ? value.filter((item) => typeof item === "string" && item.trim()).map((item) => item.trim())
+    : [];
+}
+
+/**
+ * Public shape of one human-approved basic listing (Menu Atlas
+ * model): explicitly labelled, source-labelled, never indexable,
+ * never in the sitemap, and linked at its /basic/ URL so it can
+ * never be mistaken for — or compete with — a detailed profile.
+ * Returns null for a row that is not a usable approved listing.
+ * @param {object} row directory_basic_listings row (snake_case)
+ * @returns {object|null}
+ */
+export function basicListingSummary(row) {
+  const entityType = row?.entity_type;
+  if (entityType !== "brand" && entityType !== "product") return null;
+  if (row.status !== "basic-approved") return null;
+  if (!isValidSlug(row.slug) || typeof row.name !== "string" || !row.name.trim()) return null;
+  const sources = (Array.isArray(row.sources) ? row.sources : [])
+    .map((source) => {
+      const url = safeHttpUrl(source?.url ?? source?.sourceUrl);
+      if (!url) return null;
+      return {
+        title: typeof source.title === "string" && source.title.trim() ? source.title.trim() : null,
+        url,
+        official: source.official === true || source.source_type === "official",
+        accessedAt: source.accessedAt ?? source.accessed_at ?? null,
+      };
+    })
+    .filter(Boolean);
+  return {
+    entityType,
+    slug: row.slug,
+    name: row.name.trim(),
+    brandName: row.brand_name ?? null,
+    brandSlug: isValidSlug(row.brand_slug) ? row.brand_slug : null,
+    model: row.model ?? null,
+    summary: typeof row.summary === "string" && row.summary.trim() ? row.summary.trim() : null,
+    productTypeSlug: row.product_type_slug ?? null,
+    ecosystems: textList(row.ecosystems),
+    countries: textList(row.countries),
+    officialWebsiteUrl: safeHttpUrl(row.official_website_url),
+    sources,
+    status: row.status,
+    tier: "basic",
+    label: "Basic listing",
+    indexable: false,
+    inSitemap: false,
+    detailedProfileStatus: "coming-soon",
+    href: entityType === "brand" ? `/brands/basic/${row.slug}` : `/products/basic/${row.slug}`,
+  };
+}
+
+/**
+ * Merge approved basic listings into a detailed/catalogue list.
+ * A slug that already has a detailed or catalogue entry wins and
+ * the basic entry is dropped (graduation), so a list never shows
+ * the same brand/product twice at two tiers.
+ * @param {object[]} existing detailed/catalogue entries
+ * @param {object[]} basicListings basicListingSummary entries
+ * @returns {object[]} merged list, existing entries first
+ */
+export function mergeBasicListings(existing, basicListings) {
+  const seen = new Set((existing ?? []).map((entry) => entry?.slug).filter(Boolean));
+  const merged = [...(existing ?? [])];
+  for (const basic of basicListings ?? []) {
+    if (!basic?.slug || seen.has(basic.slug)) continue;
+    seen.add(basic.slug);
+    merged.push(basic);
+  }
+  return merged;
+}
+
 async function fetchBasicListing(entityType, slug) {
   try {
     const supabase = getSupabasePublicClient();
     const { data, error } = await supabase
       .from("directory_basic_listings")
-      .select(
-        "entity_type, slug, name, brand_name, brand_slug, model, summary, " +
-          "product_type_slug, ecosystems, countries, official_website_url, " +
-          "sources, status, approved_at",
-      )
+      .select(BASIC_LISTING_COLUMNS)
       .eq("entity_type", entityType)
       .eq("slug", slug)
       .eq("status", "basic-approved")
       .maybeSingle();
     if (error || !data) return null;
-    return {
-      slug: data.slug,
-      name: data.name,
-      brandName: data.brand_name,
-      brandSlug: data.brand_slug,
-      model: data.model,
-      summary: data.summary,
-      productTypeSlug: data.product_type_slug,
-      ecosystems: data.ecosystems ?? [],
-      countries: data.countries ?? [],
-      officialWebsiteUrl: data.official_website_url,
-      sources: data.sources ?? [],
-      status: data.status,
-    };
+    return basicListingSummary(data);
   } catch {
     return null;
   }
+}
+
+/**
+ * All approved basic listings of one entity type, name order.
+ * Degrades to [] when the table is absent (migration 0019 not yet
+ * applied), Supabase is unconfigured, or the read fails — basic
+ * listings are an enhancement, never a reason a list 503s.
+ * No totals are exposed to callers' public responses.
+ * @param {"brand"|"product"} entityType
+ * @param {object} [options]
+ * @param {number} [options.limit]
+ * @returns {Promise<object[]>} approved basic listings, or []
+ */
+export async function listBasicListings(entityType, { limit = 500 } = {}) {
+  if (entityType !== "brand" && entityType !== "product") return [];
+  try {
+    const supabase = getSupabasePublicClient();
+    const { data, error } = await supabase
+      .from("directory_basic_listings")
+      .select(BASIC_LISTING_COLUMNS)
+      .eq("entity_type", entityType)
+      .eq("status", "basic-approved")
+      .order("name", { ascending: true })
+      .limit(Math.min(1000, Math.max(1, limit)));
+    if (error || !Array.isArray(data)) return [];
+    return data.map(basicListingSummary).filter(Boolean);
+  } catch {
+    return [];
+  }
+}
+
+/**
+ * Approved basic brand listings; [] when unavailable.
+ * @param {object} [options]
+ * @returns {Promise<object[]>}
+ */
+export function listBasicBrandListings(options) {
+  return listBasicListings("brand", options);
+}
+
+/**
+ * Approved basic product listings; [] when unavailable.
+ * @param {object} [options]
+ * @returns {Promise<object[]>}
+ */
+export function listBasicProductListings(options) {
+  return listBasicListings("product", options);
+}
+
+/**
+ * One approved basic brand listing by slug, or null.
+ * @param {string} slug
+ * @returns {Promise<object|null>}
+ */
+export async function getBasicBrandListing(slug) {
+  return isValidSlug(slug) ? fetchBasicListing("brand", slug) : null;
+}
+
+/**
+ * One approved basic product listing by slug, or null.
+ * @param {string} slug
+ * @returns {Promise<object|null>}
+ */
+export async function getBasicProductListing(slug) {
+  return isValidSlug(slug) ? fetchBasicListing("product", slug) : null;
 }
 
 export async function getDirectoryBrand(slug) {

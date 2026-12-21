@@ -86,9 +86,11 @@ export default function Footer() {
         </div>
         <div className="mt-10 flex flex-col gap-2 border-t border-white/20 pt-5 text-xs text-white/60 md:flex-row md:items-center md:justify-between">
           <p>
-            TechBoto is an independent smart home information centre. Product
-            data is verified against manufacturer specifications; compatibility
-            results are computed from explicit rules, never guessed.
+            TechBoto is an independent smart home information centre.
+            Detailed profiles are verified against manufacturer
+            specifications; basic listings are source-labelled and marked
+            as basic. Compatibility results are computed from explicit
+            rules, never guessed, and exact prices are never shown.
           </p>
           <p className="shrink-0">
             © 2026 TechBoto ·{" "}

@@ -47,9 +47,14 @@ export default function CompatibilityMethodologyPage() {
         What the checker does
       </PolicySection>
       <PolicyParagraph>
-        The checker compares a product&apos;s verified specifications
-        against the details of your existing device, using explicit
-        rules written for that product&apos;s category and type. It is
+        The checker compares a detailed product&apos;s verified
+        specifications against your existing smart home — hub,
+        ecosystem (Alexa, Apple Home, Google Home, SmartThings) and
+        protocols (Matter, Thread, Zigbee, Z-Wave) — using explicit
+        rules written for that product&apos;s type. Basic listings
+        have no verified specifications, so they are never given a
+        compatibility verdict: the honest result for them is
+        Unknown until they graduate to a detailed profile. It is
         deterministic: the same product, the same device details and
         the same rules always produce the same result. No AI, chatbot
         or model decides compatibility, and no result is guessed.
@@ -123,13 +128,13 @@ export default function CompatibilityMethodologyPage() {
       <ul className="mt-4 list-disc space-y-2 pl-6 leading-relaxed text-muted">
         <li>
           <strong className="text-ink">Exact match</strong> — the
-          device value must equal the expected value, for example the
-          host connection must be USB-C.
+          value must equal the expected value, for example the lock
+          must support the door thickness and handing of your door.
         </li>
         <li>
           <strong className="text-ink">Set includes</strong> — the
-          device value must be one of a listed set, for example the
-          operating system must be one the product supports.
+          value must be one of a listed set, for example your
+          ecosystem must be one the product supports.
         </li>
         <li>
           <strong className="text-ink">Set intersects</strong> — the
@@ -138,13 +143,14 @@ export default function CompatibilityMethodologyPage() {
         </li>
         <li>
           <strong className="text-ink">Numeric minimum</strong> — the
-          device number must be at least the minimum, for example
-          power delivery of at least 65 W.
+          number must be at least the minimum, for example a
+          thermostat&apos;s supported heating load or a hub&apos;s
+          device limit.
         </li>
         <li>
           <strong className="text-ink">Numeric maximum</strong> — the
-          device number must be at most the maximum, for example no
-          more than two external displays.
+          number must be at most the maximum, for example a smart
+          plug&apos;s maximum load for the appliance you connect.
         </li>
       </ul>
       <PolicyParagraph>
@@ -192,12 +198,13 @@ export default function CompatibilityMethodologyPage() {
         rule has no answer — because the product has no rule for that
         type yet, or because a specification is missing — the result
         is Unknown, and the page lists the Unknown items as explicit
-        questions to confirm with the manufacturer. A few known rough
-        edges exist today: some newer standards cannot yet be
-        represented exactly in our data, so they are handled
-        conservatively rather than guessed, and a handful of naming
-        differences (for example, RAID mode names) can produce a
-        stricter result than the real world. Those limits are
+        questions to confirm with the manufacturer. Regional
+        variants matter: voltage, plug type, Z-Wave frequency region
+        and cloud server region are recorded per variant, so a model
+        verified in one country is never assumed to work worldwide.
+        A few known rough edges exist today: some newer standards
+        cannot yet be represented exactly in our data, so they are
+        handled conservatively rather than guessed. Those limits are
         documented here rather than hidden, and they improve as the
         rules and definitions grow.
       </PolicyParagraph>

@@ -8,10 +8,10 @@
  */
 export default function manifest() {
   return {
-    name: "TechBoto",
+    name: "TechBoto Smart Home",
     short_name: "TechBoto",
     description:
-      "Discover technology products, compare specifications side by side, and check whether a product is compatible with the devices you already own. Independent — not a store.",
+      "The smart home information centre: worldwide brand profiles and products, specification comparisons, and compatibility checks for the home you already have. Independent — not a store.",
     start_url: "/",
     display: "standalone",
     background_color: "#0F2D5C",

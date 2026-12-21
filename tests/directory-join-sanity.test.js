@@ -8,9 +8,14 @@ import {
   joinProductDirectory,
 } from "../src/lib/directory/join.js";
 import {
+  BACKEND_ONLY_PROFILE_FIELDS,
   buildBrandProfileQuery,
+  buildBrandProfilesQuery,
+  buildCategoriesQuery,
+  buildCategoryQuery,
   buildDirectorySitemapQuery,
   buildProductProfileQuery,
+  buildProductProfilesQuery,
 } from "../src/lib/directory/sanity-queries.js";
 
 test("sanity queries: detailed profiles joined by slug", () => {
@@ -165,4 +170,270 @@ test("categories: seed fallback when Sanity has none", () => {
     sanityCategories: [],
   });
   assert.equal(categories[0].source, "taxonomy-seed");
+});
+
+test("sanity queries: deep editorial fields projected, backend-only never", () => {
+  const queries = [
+    buildBrandProfileQuery("example").query,
+    buildBrandProfilesQuery().query,
+    buildProductProfileQuery("example-lock").query,
+    buildProductProfilesQuery().query,
+    buildCategoriesQuery().query,
+    buildCategoryQuery("smart-lock").query,
+    buildDirectorySitemapQuery().query,
+  ];
+  for (const query of queries) {
+    for (const field of BACKEND_ONLY_PROFILE_FIELDS) {
+      assert.doesNotMatch(query, new RegExp(`\\b${field}\\b`), field);
+    }
+  }
+  const [brand, , product, , categories] = queries;
+  for (const field of [
+    "verdict", "strengths", "considerations", "faqs", "supportAndWarranty",
+    "featuredImageProvenance", "verificationStatus", "listingTier",
+    "legalName", "aliases", "parentBrandSlug", "logo", "logoProvenance",
+    "relatedBrandSlugs", "relatedGuideSlugs",
+  ]) {
+    assert.match(brand, new RegExp(`\\b${field}\\b`), `brand ${field}`);
+  }
+  for (const field of [
+    "modelNumber", "manufacturerPartNumber", "gtin", "productLine",
+    "generation", "releaseYear", "setupRequirements",
+    "alternativeProductSlugs", "relatedProductSlugs",
+  ]) {
+    assert.match(product, new RegExp(`\\b${field}\\b`), `product ${field}`);
+  }
+  for (const field of ["aliases", "productTypeSlugs", "iconName", "relatedCategorySlugs"]) {
+    assert.match(categories, new RegExp(`\\b${field}\\b`), `category ${field}`);
+  }
+});
+
+test("join brand: deep editorial profile flows, backend fields never leak", () => {
+  const joined = joinBrandDirectory({
+    sanityProfile: {
+      slug: "example",
+      title: "Example",
+      summary: "Editorial summary",
+      legalName: "Example Ltd",
+      aliases: ["Example Home", "Example Home", " "],
+      parentBrandSlug: "parent-co",
+      brandType: "manufacturer-platform",
+      headquartersCountry: "GB",
+      productTypeSlugs: ["smart-lock", "smart-lock", "Not A Slug"],
+      verdict: {
+        stance: "recommended-with-conditions",
+        headline: "Our pick for Matter-first homes",
+        summary: "Evidence in brief",
+        recommendation: "We would choose Example where Matter matters.",
+        bestFor: ["Matter homes"],
+        notFor: ["Z-Wave-only homes"],
+      },
+      strengths: ["Official Matter support"],
+      considerations: ["Regional variants differ"],
+      faqs: [
+        { question: "Does it need a hub?", answer: "For Matter, yes." },
+        { question: "Incomplete row" },
+      ],
+      supportAndWarranty: {
+        supportSummary: "Official help centre",
+        supportChannels: ["help-centre", "carrier-pigeon"],
+        warrantyYears: 2,
+        warrantyRegions: ["gb", "US", "GB"],
+      },
+      logo: { asset: { _ref: "image-logo" }, alt: "Example logo" },
+      logoProvenance: {
+        sourceName: "Example press kit",
+        licence: "Press kit terms",
+        commercialUseAllowed: true,
+        isAiGenerated: false,
+      },
+      relatedBrandSlugs: ["rival", "example", "rival"],
+      relatedProductSlugs: ["example-lock"],
+      verificationStatus: "verified",
+      lastVerifiedAt: "2026-12-21",
+      // Backend-only planning data must never reach join output.
+      workflowStatus: "owner-review",
+      targetMarkets: ["uk"],
+      internalNotes: "Do not publish yet",
+      // Editorial intent cannot downgrade a published profile.
+      listingTier: "basic",
+    },
+  });
+  assert.equal(joined.tier, "detailed");
+  assert.equal(joined.listingTier, "detailed");
+  assert.equal(joined.editorialListingTier, "basic");
+  assert.equal(joined.indexable, true);
+  assert.equal(joined.identity.legalName, "Example Ltd");
+  assert.deepEqual(joined.aliases, ["Example Home"]);
+  assert.deepEqual(joined.productTypeSlugs, ["smart-lock"]);
+  assert.equal(joined.verdict.stance, "recommended-with-conditions");
+  assert.deepEqual(joined.strengths, ["Official Matter support"]);
+  assert.deepEqual(joined.considerations, ["Regional variants differ"]);
+  assert.deepEqual(joined.faqs, [
+    { question: "Does it need a hub?", answer: "For Matter, yes." },
+  ]);
+  assert.deepEqual(joined.supportAndWarranty.supportChannels, ["help-centre"]);
+  assert.deepEqual(joined.supportAndWarranty.warrantyRegions, ["GB", "US"]);
+  assert.equal(joined.logo.displayAllowed, true);
+  assert.equal(joined.logo.image.asset._ref, "image-logo");
+  assert.deepEqual(joined.relatedBrandSlugs, ["rival"]);
+  assert.deepEqual(joined.relatedProductSlugs, ["example-lock"]);
+  assert.equal(joined.verificationStatus, "verified");
+  assert.deepEqual(joined.editorialVerification, {
+    status: "verified",
+    lastVerifiedAt: "2026-12-21",
+  });
+  for (const field of BACKEND_ONLY_PROFILE_FIELDS) {
+    assert.equal(field in joined, false, field);
+  }
+  assert.doesNotMatch(JSON.stringify(joined), /targetMarkets|owner-review/);
+});
+
+test("join brand: unconfirmed or AI logo withheld, provenance still shown", () => {
+  for (const logoProvenance of [
+    { sourceName: "Discovery source", commercialUseAllowed: false },
+    { sourceName: "Generated", commercialUseAllowed: true, isAiGenerated: true },
+    null,
+  ]) {
+    const joined = joinBrandDirectory({
+      sanityProfile: {
+        slug: "example",
+        title: "Example",
+        summary: "Summary",
+        logo: { asset: { _ref: "image-logo" }, alt: "Example logo" },
+        logoProvenance,
+      },
+    });
+    assert.equal(joined.logo.displayAllowed, false);
+    assert.equal(joined.logo.image, null);
+  }
+});
+
+test("join: legacy profile without deep fields gets empty defaults", () => {
+  const joined = joinBrandDirectory({
+    sanityProfile: { slug: "example", title: "Example", summary: "Old summary" },
+  });
+  assert.equal(joined.verdict, null);
+  assert.deepEqual(joined.strengths, []);
+  assert.deepEqual(joined.faqs, []);
+  assert.equal(joined.supportAndWarranty, null);
+  assert.equal(joined.featuredImage, null);
+  assert.equal(joined.logo, null);
+  assert.deepEqual(joined.relatedBrandSlugs, []);
+  assert.equal(joined.editorialListingTier, null);
+  assert.deepEqual(joined.editorialVerification, {
+    status: null,
+    lastVerifiedAt: null,
+  });
+
+  // A legacy featured image (no provenance recorded yet) reports
+  // displayAllowed null — unknown, not silently unlicensed.
+  const legacy = joinBrandDirectory({
+    sanityProfile: {
+      slug: "example",
+      title: "Example",
+      summary: "Old summary",
+      featuredImage: { asset: { _ref: "image-hero" } },
+    },
+  });
+  assert.equal(legacy.featuredImage.displayAllowed, null);
+  assert.equal(legacy.featuredImage.asset._ref, "image-hero");
+
+  // Recorded provenance without confirmed commercial use blocks
+  // display, and an AI image is labelled illustrative.
+  const recorded = joinBrandDirectory({
+    sanityProfile: {
+      slug: "example",
+      title: "Example",
+      summary: "Summary",
+      featuredImage: { asset: { _ref: "image-hero" }, alt: "Illustrative hallway" },
+      featuredImageProvenance: { isAiGenerated: true, commercialUseAllowed: false },
+    },
+  });
+  assert.equal(recorded.featuredImage.displayAllowed, false);
+  assert.equal(recorded.featuredImage.isIllustrative, true);
+  assert.match(recorded.featuredImage.illustrativeLabel, /not a product photograph/);
+});
+
+test("join product: supabase model/verification win, editorial rides separately", () => {
+  const joined = joinProductDirectory({
+    supabaseProduct: {
+      slug: "example-lock",
+      name: "Example Lock",
+      model: "EX-L1",
+      status: "published",
+      verification_status: "verified",
+      brands: { name: "Example", slug: "example" },
+    },
+    sanityProfile: {
+      slug: "example-lock",
+      title: "Example Lock",
+      brandSlug: "example",
+      productTypeSlug: "smart-lock",
+      modelNumber: "STALE-MODEL",
+      manufacturerPartNumber: "EXL1-GB",
+      gtin: "5060000000000",
+      productLine: "Example Access",
+      generation: "2nd generation",
+      releaseYear: 2026,
+      summary: "Editorial summary",
+      verdict: { stance: "recommended", headline: "Our pick" },
+      setupRequirements: ["Matter hub"],
+      alternativeProductSlugs: ["rival-lock", "example-lock"],
+      verificationStatus: "disputed",
+      lastVerifiedAt: "2026-12-21",
+      targetMarkets: ["us"],
+    },
+  });
+  assert.equal(joined.model, "EX-L1");
+  assert.equal(joined.identity.modelNumber, "EX-L1");
+  assert.equal(joined.identity.manufacturerPartNumber, "EXL1-GB");
+  assert.equal(joined.identity.releaseYear, 2026);
+  assert.equal(joined.verificationStatus, "verified");
+  assert.deepEqual(joined.editorialVerification, {
+    status: "disputed",
+    lastVerifiedAt: "2026-12-21",
+  });
+  assert.equal(joined.verdict.stance, "recommended");
+  assert.deepEqual(joined.setupRequirements, ["Matter hub"]);
+  assert.deepEqual(joined.alternativeProductSlugs, ["rival-lock"]);
+  assert.equal("targetMarkets" in joined, false);
+});
+
+test("categories: deep sanity category and seed share one shape", () => {
+  const categories = joinCategories({
+    fallbackTypes: [["smart-hub", "Controllers & hubs", "Seed"]],
+    sanityCategories: [
+      {
+        slug: "smart-lock",
+        title: "Smart locks",
+        summary: "Sanity summary",
+        aliases: ["smart door locks"],
+        productTypeSlugs: ["smart-lock", "doorbell"],
+        iconName: "lock",
+        verdict: { stance: "neutral", headline: "Check the door first" },
+        faqs: [{ question: "Do I need a hub?", answer: "It depends on protocol." }],
+        supportAndWarranty: { warrantyChecks: ["Confirm regional warranty"] },
+        relatedCategorySlugs: ["smart-hub", "smart-lock"],
+        verificationStatus: "verified",
+        lastVerifiedAt: "2026-12-21",
+        targetMarkets: ["international"],
+        workflowStatus: "published-current",
+      },
+    ],
+  });
+  const sanity = categories.find((c) => c.slug === "smart-lock");
+  const seed = categories.find((c) => c.slug === "smart-hub");
+  assert.deepEqual(Object.keys(seed).sort(), Object.keys(sanity).sort());
+  assert.deepEqual(sanity.aliases, ["smart door locks"]);
+  assert.deepEqual(sanity.productTypeSlugs, ["doorbell"]);
+  assert.equal(sanity.verdict.headline, "Check the door first");
+  assert.deepEqual(sanity.supportAndWarranty.warrantyChecks, [
+    "Confirm regional warranty",
+  ]);
+  assert.deepEqual(sanity.relatedCategorySlugs, ["smart-hub"]);
+  assert.equal(sanity.verificationStatus, "verified");
+  assert.equal("targetMarkets" in sanity, false);
+  assert.equal(seed.verdict, null);
+  assert.deepEqual(seed.faqs, []);
 });

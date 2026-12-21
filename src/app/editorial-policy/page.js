@@ -27,7 +27,7 @@ export default function EditorialPolicyPage() {
     <PolicyPage
       eyebrow="Legal"
       title="Editorial Policy"
-      intro="TechBoto publishes buying guides and educational articles to help people understand technology and choose products. This page explains how that content is written, checked and corrected."
+      intro="TechBoto Smart Home publishes smart home buying guides and educational articles, alongside its brand and product directory. This page explains how that content is written, checked and corrected — and how directory tiers differ from editorial."
       effective="December 2026"
       updated="December 2026"
       toc={[
@@ -35,6 +35,7 @@ export default function EditorialPolicyPage() {
         { id: "how-articles-are-written", label: "How articles are written" },
         { id: "sources", label: "Sources" },
         { id: "product-information", label: "Product information vs editorial" },
+        { id: "directory-tiers", label: "Basic listings vs detailed profiles" },
         { id: "images", label: "Images" },
         { id: "corrections", label: "Corrections" },
         { id: "no-sponsored-content", label: "No sponsored content" },
@@ -44,12 +45,13 @@ export default function EditorialPolicyPage() {
       <PolicySection id="what-we-publish">What we publish</PolicySection>
       <PolicyParagraph>
         Two kinds of articles. The{" "}
-        <Link href="/products" className={linkClass}>
+        <Link href="/blog" className={linkClass}>
           blog
         </Link>{" "}
-        explains technology — what a standard is, how something works,
-        what a specification means. The{" "}
-        <Link href="/categories" className={linkClass}>
+        explains smart home technology — what Matter, Thread, Zigbee
+        or Z-Wave is, how something works, what a specification
+        means. The{" "}
+        <Link href="/guides" className={linkClass}>
           guides
         </Link>{" "}
         help with buying decisions — what to consider before choosing
@@ -96,11 +98,31 @@ export default function EditorialPolicyPage() {
         checked against the real catalogue — no invented products.
       </PolicyParagraph>
 
+      <PolicySection id="directory-tiers">
+        Basic listings vs detailed profiles
+      </PolicySection>
+      <PolicyParagraph>
+        Directory entries are not articles. A basic listing is a
+        human-approved, source-labelled entry from discovery staging:
+        marked as basic, noindex and out of the sitemap, with no
+        recommendation and no compatibility verdict attached. A
+        detailed profile is researched editorial held in Sanity —
+        brand history, foundation year, headquarters and products —
+        joined to verified specifications and compatibility data in
+        Supabase. Recommendations (“our pick”, “we recommend”) appear
+        only where the underlying detailed data supports them, never
+        on a basic listing, and never claim first-hand testing that
+        did not happen. Exact prices are not shown anywhere.
+      </PolicyParagraph>
+
       <PolicySection id="images">Images</PolicySection>
       <PolicyParagraph>
         Product photographs are manufacturer photos used editorially
         to identify products, with their source and licence recorded,
         and removed promptly if a brand raises a legitimate objection.
+        Brand logos are identification only, with provenance recorded
+        the same way; until a logo is cleared for use, a neutral
+        initial tile is shown instead.
         Diagrams and illustrations in articles are original
         AI-generated illustrations, used as supporting visuals — they
         are never presented as photographs of real products, and they
@@ -143,8 +165,10 @@ export default function EditorialPolicyPage() {
         Review before publishing
       </PolicySection>
       <PolicyParagraph>
-        Articles are drafted first and reviewed before they are
-        published — nothing is published automatically. That review
+        Articles and detailed profiles are drafted first and reviewed
+        before they are published — nothing is published
+        automatically, and directory discovery only stages candidates
+        for human approval. That review
         checks the facts against the cited sources, the links to
         products and other articles, and that the article keeps the
         blog and guide split: explanation in the blog, buying help in

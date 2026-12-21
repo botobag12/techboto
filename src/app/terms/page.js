@@ -7,7 +7,7 @@ import PolicyPage, {
 export const metadata = {
   title: "TechBoto Terms & Conditions — Website Usage and Terms",
   description:
-    "The terms governing use of TechBoto: an independent technology discovery, research, comparison and compatibility platform — not a store.",
+    "The terms governing use of TechBoto Smart Home: an independent smart home information centre and directory — brand profiles, products, comparisons and compatibility, not a store.",
   alternates: {
     canonical: "/terms",
   },
@@ -30,7 +30,7 @@ export default function TermsPage() {
     <PolicyPage
       eyebrow="Legal"
       title="Terms & Conditions"
-      intro="Welcome to TechBoto. These Terms & Conditions govern your access to and use of the TechBoto website, including its technology information, product discovery, comparison, compatibility tools, buying guides and other available features. By accessing or using the website, you agree to these terms to the extent permitted by applicable law."
+      intro="Welcome to TechBoto Smart Home. These Terms & Conditions govern your access to and use of the website, including its smart home brand and product directory, comparisons, compatibility tools, buying guides and other available features. By accessing or using the website, you agree to these terms to the extent permitted by applicable law."
       effective="December 2026"
       updated="December 2026"
       toc={[
@@ -58,11 +58,13 @@ export default function TermsPage() {
     >
       <PolicySection id="about-techboto">1. About TechBoto</PolicySection>
       <PolicyParagraph>
-        TechBoto provides technology information, product discovery,
-        product specifications, product comparisons, compatibility
-        information, educational blogs, buying guides and related
-        research resources. It is an independent platform: it does
-        not sell products, take orders or handle payments.
+        TechBoto Smart Home is an independent smart home information
+        centre: worldwide brand profiles, smart home products,
+        specifications, comparisons, compatibility information,
+        educational blogs, buying guides and related research
+        resources. It does not sell products, take orders or handle
+        payments, and exact prices are never displayed — at most a
+        relative price position against similar products.
       </PolicyParagraph>
 
       <PolicySection id="acceptance">2. Acceptance of Terms</PolicySection>
@@ -100,13 +102,21 @@ export default function TermsPage() {
 
       <PolicySection id="product-listings">5. Product Listings</PolicySection>
       <PolicyParagraph>
-        Product information is provided for research and comparison
-        purposes. Unless explicitly stated otherwise, TechBoto is not
-        the manufacturer, seller, distributor or warranty provider of
-        any listed product. Product names, trademarks, logos and
-        manufacturer information belong to their respective owners.
-        Each product carries a verification status, and products are
-        added as they are verified.
+        Brand and product information is provided for research and
+        comparison purposes. Unless explicitly stated otherwise,
+        TechBoto is not the manufacturer, seller, distributor or
+        warranty provider of any listed brand or product, and a
+        listing is not an endorsement by or of the brand. The
+        directory has two public tiers: detailed profiles (researched
+        editorial in Sanity joined to verified Supabase catalogue
+        data) and basic listings (human-approved, source-labelled,
+        marked as basic, kept out of search-engine indexes and the
+        sitemap, with no compatibility verdict). Discovery staging
+        is private and nothing is published automatically. Product
+        names, trademarks, logos and manufacturer information belong
+        to their respective owners; logos are shown only to identify
+        the brand, with provenance recorded. Each detailed product
+        carries a verification status.
       </PolicyParagraph>
 
       <PolicySection id="comparisons">6. Product Comparisons</PolicySection>
@@ -114,9 +124,10 @@ export default function TermsPage() {
         Comparisons are intended to help you understand the
         differences between products. They are based on available
         specifications and documented information, within a single
-        product type — a camera is compared with cameras, not with
-        lenses — because only products of the same kind can be
-        compared fairly. A comparison is not independent laboratory
+        product type — a smart lock is compared with smart locks, not
+        with cameras — because only products of the same kind can be
+        compared fairly. Basic listings are not compared or
+        recommended until they graduate to detailed profiles. A comparison is not independent laboratory
         testing, and the final recommendation on a comparison page
         reflects only the specifications shown on that page; it is not
         a judgement about which product is best for you.
@@ -208,12 +219,15 @@ export default function TermsPage() {
         non-commercial research. You may not copy, redistribute or
         exploit the site&apos;s content or materials without
         permission, beyond what the law allows for personal use.
-        Product trademarks and manufacturer-owned materials remain the
-        property of their respective owners. TechBoto claims no
-        ownership of third-party trademarks or product photographs.
-        Manufacturer product photos are used editorially to identify
-        products, with their source and licence recorded, and are
-        removed promptly if a brand raises a legitimate objection.
+        Product trademarks, brand logos and manufacturer-owned
+        materials remain the property of their respective owners.
+        TechBoto claims no ownership of third-party trademarks,
+        logos or product photographs. Manufacturer product photos
+        and brand logos are used editorially to identify products
+        and brands, with their source and basis for use recorded,
+        and are removed promptly if a brand raises a legitimate
+        objection; where no logo is cleared, a neutral initial tile
+        is shown instead.
       </PolicyParagraph>
 
       <PolicySection id="acceptable-use">11. Acceptable Use</PolicySection>

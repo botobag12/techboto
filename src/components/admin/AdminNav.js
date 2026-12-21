@@ -6,8 +6,9 @@ import { usePathname } from "next/navigation";
 /**
  * Admin section navigation, with the current section highlighted.
  * Only links to pages that exist: Dashboard, Products, Categories,
- * Types, Brands, Specs, Media, Rules, Issues, Sources (Phase 4,
- * slices 1–3).
+ * Types, Brands, Specs, Media, Rules, Issues, Sources, and the
+ * Smart Home Directory queues (staging, basic approvals,
+ * graduation research).
  * @returns {import("react").ReactElement}
  */
 export default function AdminNav() {
@@ -32,7 +33,7 @@ export default function AdminNav() {
   };
 
   return (
-    <nav className="mt-4 flex gap-6 text-sm" aria-label="Admin">
+    <nav className="mt-4 flex flex-wrap gap-x-6 gap-y-2 text-sm" aria-label="Admin">
       {link("/admin", "Dashboard")}
       {link("/admin/products", "Products")}
       {link("/admin/categories", "Categories")}
@@ -43,6 +44,7 @@ export default function AdminNav() {
       {link("/admin/rules", "Rules")}
       {link("/admin/issues", "Issues")}
       {link("/admin/sources", "Sources")}
+      {link("/admin/directory", "Directory")}
     </nav>
   );
 }

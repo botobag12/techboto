@@ -57,9 +57,10 @@ export default function PrivacyPolicyPage() {
     >
       <PolicySection id="introduction">1. Introduction</PolicySection>
       <PolicyParagraph>
-        This policy covers the TechBoto website — an independent
-        technology product discovery, comparison and compatibility
-        platform. It applies to everyone who visits or interacts with
+        This policy covers the TechBoto Smart Home website — an
+        independent smart home information centre and directory of
+        brands and products, with comparisons and compatibility
+        tools. It applies to everyone who visits or interacts with
         the site, whether or not they have an account. TechBoto is
         the name of the website; no registered legal company name is
         stated here, because none has been established for publication
@@ -118,8 +119,13 @@ export default function PrivacyPolicyPage() {
       <PolicyParagraph>
         We do not collect sensitive personal information, and we do
         not track your browsing behaviour. We do not run analytics
-        that identify individual visitors, and there is no advertising
-        or affiliate tracking on the site.
+        today — no analytics cookies, no per-visitor tracking — and
+        there is no advertising or affiliate tracking on the site.
+        Directory discovery data is about brands and products, not
+        about visitors. If privacy-friendly analytics are ever added,
+        they will be daily aggregates by site section only (no
+        cookies, IP addresses, user agents or visitor identifiers),
+        and this policy will be updated before they go live.
       </PolicyParagraph>
 
       <PolicySection id="how-we-use-information">
@@ -161,8 +167,9 @@ export default function PrivacyPolicyPage() {
       <ul className="mt-4 list-disc space-y-2 pl-6 leading-relaxed text-muted">
         <li>
           <strong className="text-ink">Essential cookies.</strong>{" "}
-          Session cookies for sign-in, once accounts exist. The site
-          needs these to keep you signed in.
+          Session cookies for administrator sign-in today, and for
+          user accounts if they launch. The site needs these to keep
+          a signed-in user signed in; ordinary browsing sets none.
         </li>
         <li>
           <strong className="text-ink">Functional storage.</strong>{" "}
@@ -202,10 +209,12 @@ export default function PrivacyPolicyPage() {
       <ul className="mt-4 list-disc space-y-2 pl-6 leading-relaxed text-muted">
         <li>
           <strong className="text-ink">Supabase</strong> — hosts the
-          product database and sign-in.
+          structured catalogue (brands, products, specifications,
+          compatibility rules, directory staging) and sign-in.
         </li>
         <li>
           <strong className="text-ink">Sanity</strong> — hosts the
+          editorial content: detailed brand and product profiles,
           guides and blog articles.
         </li>
         <li>

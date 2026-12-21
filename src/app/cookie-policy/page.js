@@ -33,12 +33,12 @@ export default function CookiePolicyPage() {
 
       <h2 className="mt-10 border-t border-line pt-8 text-2xl font-bold">Session cookies</h2>
       <p className="mt-4 leading-relaxed text-muted">
-        When user accounts launch, sign-in sessions will be kept in
-        cookies so the site can remember that you are signed in while
-        you browse. These cookies are strictly necessary for the site to
-        work for signed-in users, and they hold no advertising or
-        tracking information. Accounts do not exist yet, so no session
-        cookie is set today.
+        Administrator sign-in sessions are kept in cookies so the
+        site can remember that an admin is signed in; the same will
+        apply to user accounts if they launch. These cookies are
+        strictly necessary for signed-in use, hold no advertising or
+        tracking information, and ordinary browsing without signing
+        in sets no session cookie.
       </p>
 
       <h2 className="mt-10 border-t border-line pt-8 text-2xl font-bold">What we do not use</h2>
@@ -50,8 +50,11 @@ export default function CookiePolicyPage() {
 
       <h2 className="mt-10 border-t border-line pt-8 text-2xl font-bold">If analytics are added</h2>
       <p className="mt-4 leading-relaxed text-muted">
-        If anonymous, aggregated analytics are ever added, they will
-        require a privacy review first, and this policy — and the{" "}
+        No analytics run on the site today. If privacy-friendly
+        analytics are ever added, they will be daily aggregates by
+        site section only — no cookies, IP addresses, user agents or
+        visitor identifiers — they will require a privacy review
+        first, and this policy — and the{" "}
         <a href="/privacy-policy" className="text-brand hover:underline">
           privacy policy
         </a>{" "}

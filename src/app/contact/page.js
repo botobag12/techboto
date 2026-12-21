@@ -5,7 +5,7 @@ import Breadcrumbs from "@/components/layout/Breadcrumbs";
 export const metadata = {
   title: "Contact TechBoto — Get in Touch",
   description:
-    "Contact TechBoto by email, phone or WhatsApp — for questions, corrections, compatibility feedback or business inquiries.",
+    "Contact TechBoto Smart Home by email, phone or WhatsApp — for questions, directory corrections, compatibility feedback or business inquiries.",
   alternates: {
     canonical: "/contact",
   },
@@ -33,10 +33,13 @@ export default function ContactPage() {
         We&apos;re Here to Help.
       </h1>
       <p className="mt-4 leading-relaxed text-muted">
-        Have a question about a product, need help understanding
-        compatibility information, noticed an incorrect specification
-        or want to discuss a potential collaboration? Get in touch
-        with the TechBoto team.
+        Have a question about a smart home brand or product, need
+        help understanding compatibility information, noticed an
+        incorrect specification or a basic listing that should be
+        corrected or removed, or want to discuss a potential
+        collaboration? Get in touch with the TechBoto Smart Home
+        team. Brand owners may also write here about logo or image
+        use — legitimate objections are acted on promptly.
       </p>
 
       <div className="mt-8 grid gap-4 sm:grid-cols-3">
@@ -120,8 +123,9 @@ export default function ContactPage() {
           Questions about TechBoto and its features.
         </li>
         <li>
-          <strong className="text-ink">Product information.</strong>{" "}
-          Questions about product specifications or product listings.
+          <strong className="text-ink">Directory information.</strong>{" "}
+          Questions about brand profiles, basic listings, product
+          specifications, or logo and image provenance.
         </li>
         <li>
           <strong className="text-ink">Compatibility feedback.</strong>{" "}
@@ -162,7 +166,7 @@ export default function ContactPage() {
         </Link>
         , which explains what TechBoto covers and how to use it, or in
         the{" "}
-        <Link href="/categories" className={linkClass}>
+        <Link href="/guides" className={linkClass}>
           buying guides
         </Link>
         . How your message is handled is covered by the{" "}

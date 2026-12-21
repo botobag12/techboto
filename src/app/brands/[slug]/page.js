@@ -10,6 +10,8 @@ import BrandLogo from "@/components/products/BrandLogo";
 import ImageProvenance from "@/components/products/ImageProvenance";
 import { brandLogoImage } from "@/lib/products/media";
 import NoProductsYet from "@/components/products/NoProductsYet";
+import DirectoryProfileSections from "@/components/directory/DirectoryProfileSections";
+import { getSanityDirectoryProfile } from "@/lib/directory/profile";
 import {
   getBrandBySlug,
   getBrands,
@@ -20,7 +22,9 @@ import {
 
 // Public pages are static with revalidation (ARCHITECTURE.md §4);
 // on-demand revalidation on admin publish arrives in Phase 4.
-export const revalidate = 60;
+// Dynamic: Sanity-first brands may not exist in Supabase static
+// params yet, and the product list reads searchParams for paging.
+export const dynamic = "force-dynamic";
 export const dynamicParams = true;
 
 const PAGE_SIZE = 12;
@@ -49,19 +53,24 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }) {
   const { slug } = await params;
   try {
-    const brand = await getBrandBySlug(slug);
-    if (!brand) return { title: "Brand not found" };
+    const [brand, profile] = await Promise.all([
+      getBrandBySlug(slug),
+      getSanityDirectoryProfile("brand", slug),
+    ]);
+    if (!brand && !profile) return { title: "Brand not found", robots: { index: false, follow: true } };
+    const name = profile?.title || brand.name;
     const description =
-      brand.description ||
-      `${brand.name} smart home brand profile: history, headquarters and verified products on TechBoto Smart Home.`;
+      profile?.seoDescription || profile?.summary ||
+      brand?.description ||
+      `${name} smart home brand profile: history, headquarters and verified products on TechBoto Smart Home.`;
     return {
-      title: brand.name,
+      title: profile?.seoTitle || name,
       description,
       alternates: {
         canonical: `/brands/${slug}`,
       },
       openGraph: {
-        title: `${brand.name} | TechBoto`,
+        title: `${name} | TechBoto`,
         description,
         url: `/brands/${slug}`,
         type: "website",
@@ -93,6 +102,14 @@ async function BrandProducts({ brand, searchParams }) {
 
   let products = [];
   let total = 0;
+  if (!brand.id) {
+    return (
+      <p className="mt-8 border-t border-line pt-5 text-sm text-muted">
+        Detailed profile published. Verified products for {brand.name} will
+        appear here as they graduate from basic listings.
+      </p>
+    );
+  }
   try {
     [products, total] = await Promise.all([
       getPublishedProducts({
@@ -169,10 +186,42 @@ export default async function BrandPage({ params, searchParams }) {
   const { slug } = await params;
 
   let brand = null;
+  let profile = null;
   let loadError = false;
   try {
-    brand = await getBrandBySlug(slug);
-    brand = brand ? { ...brand, ...(await getBrandProfileExtras(slug)) } : brand;
+    [brand, profile] = await Promise.all([
+      getBrandBySlug(slug).catch(() => null),
+      getSanityDirectoryProfile("brand", slug),
+    ]);
+    brand = brand
+      ? { ...brand, ...(await getBrandProfileExtras(slug).catch(() => ({}))) }
+      : brand;
+    if (!brand && profile) {
+      // Sanity-first brand: verified in Studio, catalogue row may
+      // follow. Detailed profile renders; product list stays empty
+      // until Supabase products join by brand slug.
+      brand = {
+        id: null,
+        slug,
+        name: profile.title,
+        description: profile.summary,
+        foundation_year: profile.foundationYear ?? null,
+        headquarters: profile.headquarters ?? null,
+        history: profile.history ?? null,
+        country_of_origin: profile.countryOfOrigin ?? null,
+        website_url: profile.officialWebsiteUrl ?? null,
+      };
+    } else if (brand && profile) {
+      brand = {
+        ...brand,
+        description: profile.summary || brand.description,
+        foundation_year: profile.foundationYear ?? brand.foundation_year,
+        headquarters: profile.headquarters || brand.headquarters,
+        history: profile.history || brand.history,
+        country_of_origin: profile.countryOfOrigin || brand.country_of_origin,
+        website_url: profile.officialWebsiteUrl || brand.website_url,
+      };
+    }
   } catch {
     loadError = true;
   }
@@ -246,6 +295,8 @@ export default async function BrandPage({ params, searchParams }) {
           </div>
         </div>
       </div>
+
+      <DirectoryProfileSections profile={profile} name={brand.name} />
 
       <Suspense
         fallback={

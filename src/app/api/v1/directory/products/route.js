@@ -2,12 +2,18 @@ import { getCategoryBySlug, getProductTypes, getPublishedProducts } from "@/lib/
 import { productSummary, matchesSmartHome } from "@/lib/smart-home";
 import { getSanityClient } from "@/lib/sanity/client";
 import { buildProductProfilesQuery } from "@/lib/directory/sanity-queries";
+import { listBasicProductListings, mergeBasicListings } from "@/lib/directory/service";
 
 /**
- * GET /api/v1/directory/products?q=&type=&brand=&limit=&offset=
+ * GET /api/v1/directory/products?q=&type=&brand=&limit=&offset=&includeBasic=
  * Integrated product list: Supabase published products joined with
  * Sanity productProfile editorial by slug. Specs/compatibility
- * stay Supabase; Sanity explains. No exact prices, no totals.
+ * stay Supabase; Sanity explains. Human-approved basic listings
+ * are included by default under the same q/type/brand filters,
+ * labelled tier "basic" with indexable false and their
+ * /products/basic/<slug> href (pass includeBasic=false to opt
+ * out); a slug with a catalogue/detailed entry never also appears
+ * as basic. No exact prices, no totals.
  */
 export async function GET(req) {
   try {
@@ -17,17 +23,19 @@ export async function GET(req) {
     const brand = url.searchParams.get("brand") || "";
     const limit = Math.min(200, Math.max(1, Number(url.searchParams.get("limit")) || 48));
     const offset = Math.max(0, Number(url.searchParams.get("offset")) || 0);
+    const includeBasic = url.searchParams.get("includeBasic") !== "false";
     const category = await getCategoryBySlug("smart-home");
-    if (!category) return Response.json({ products: [], hasMore: false });
-    const types = await getProductTypes(category.id);
+    const types = category ? await getProductTypes(category.id) : [];
     const typeRow = types.find((t) => t.slug === type);
-    const [products, sanityProfiles] = await Promise.all([
-      getPublishedProducts({
-        categoryId: category.id,
-        productTypeId: typeRow?.id,
-        limit: 2000,
-        sort: "name-asc",
-      }),
+    const [products, sanityProfiles, basicListings] = await Promise.all([
+      category
+        ? getPublishedProducts({
+            categoryId: category.id,
+            productTypeId: typeRow?.id,
+            limit: 2000,
+            sort: "name-asc",
+          })
+        : [],
       (async () => {
         try {
           const { query, params } = buildProductProfilesQuery({
@@ -39,6 +47,7 @@ export async function GET(req) {
           return [];
         }
       })(),
+      includeBasic ? listBasicProductListings() : [],
     ]);
     const profileBySlug = new Map(sanityProfiles.map((p) => [p.slug, p]));
     let filtered = products;
@@ -49,15 +58,35 @@ export async function GET(req) {
       return {
         ...productSummary(p),
         tier: profile ? "detailed" : "catalogue",
+        indexable: true,
         summary: profile?.summary ?? p.description ?? p.tagline ?? null,
         ecosystems: profile?.ecosystems ?? [],
         countriesAvailable: profile?.countriesAvailable ?? [],
         lastVerifiedAt: profile?.lastVerifiedAt ?? null,
       };
     });
+    const needle = q.trim().toLowerCase();
+    const filteredBasic = basicListings.filter((basic) => {
+      if (brand && basic.brandSlug !== brand) return false;
+      if (type && basic.productTypeSlug !== type) return false;
+      if (
+        needle &&
+        ![basic.name, basic.brandName, basic.model, basic.summary]
+          .filter(Boolean)
+          .join(" ")
+          .toLowerCase()
+          .includes(needle)
+      ) {
+        return false;
+      }
+      return true;
+    });
+    const withBasic = mergeBasicListings(joined, filteredBasic).sort((a, b) =>
+      a.name.localeCompare(b.name),
+    );
     return Response.json({
-      products: joined.slice(offset, offset + limit),
-      hasMore: joined.length > offset + limit,
+      products: withBasic.slice(offset, offset + limit),
+      hasMore: withBasic.length > offset + limit,
     });
   } catch {
     return Response.json({ error: "Catalogue unavailable" }, { status: 503 });

@@ -3,7 +3,7 @@ import Breadcrumbs from "@/components/layout/Breadcrumbs";
 export const metadata = {
   title: "Methodology",
   description:
-    "How TechBoto sources product data, verifies specifications, compares products and checks compatibility — and what it never guesses.",
+    "How TechBoto Smart Home builds its directory: discovery staging, human-approved basic listings, detailed Sanity profiles with verified Supabase specs, comparisons and compatibility — and what it never guesses.",
   alternates: {
     canonical: "/methodology",
   },
@@ -26,10 +26,27 @@ export default function MethodologyPage() {
       <h1 className="mt-2 text-3xl font-bold md:text-4xl">Methodology</h1>
 
       <p className="mt-4 leading-relaxed text-muted">
-        TechBoto’s value is accurate, sourced information. This page
-        explains how products get onto the platform, how they are
-        compared, and how compatibility is checked — including what the
-        platform refuses to guess.
+        TechBoto Smart Home is a worldwide smart home information
+        centre. Its value is accurate, sourced information. This page
+        explains how brands and products get into the directory, how
+        they are compared, and how compatibility is checked —
+        including what the platform refuses to guess.
+      </p>
+
+      <h2 className="mt-10 border-t border-line pt-8 text-2xl font-bold">Directory tiers: staging, basic, detailed</h2>
+      <p className="mt-4 leading-relaxed text-muted">
+        Coverage is built in tiers. Discovery from free, permitted
+        sources stages candidates privately and a quality gate scores
+        them — staging is never public and nothing is auto-published.
+        A human may approve a good candidate as a basic listing:
+        source-labelled, marked as basic, kept out of search-engine
+        indexes (noindex) and the sitemap, with no compatibility
+        verdict. Graduation to a detailed profile is a separate human
+        act: researched editorial in Sanity (history, foundation year,
+        headquarters, products inside the brand profile) joined by
+        slug to verified specifications and compatibility rules in
+        Supabase. Only detailed profiles are indexable, and a basic
+        listing is replaced by its detailed profile when it graduates.
       </p>
 
       <h2 className="mt-10 border-t border-line pt-8 text-2xl font-bold">Where product data comes from</h2>
@@ -85,13 +102,16 @@ export default function MethodologyPage() {
 
       <h2 className="mt-10 border-t border-line pt-8 text-2xl font-bold">Images</h2>
       <p className="mt-4 leading-relaxed text-muted">
-        Product photographs come from manufacturer press kits only
-        where the manufacturer’s terms permit it, with the permission
-        recorded. Until permission is confirmed for a brand, its product
-        pages use a neutral placeholder. Generic editorial imagery may
-        come from Unsplash, for illustration only — never as product
-        photographs, and never compiled into a competing catalogue. AI
-        images are never used as product photos.
+        Product photographs come from manufacturer sources only
+        where the manufacturer’s terms permit editorial use, with the
+        source and licence basis recorded for every image. Brand
+        logos are shown only to identify the brand, with provenance
+        recorded the same way, and are removed promptly on a
+        legitimate objection; until a logo is cleared, a neutral
+        initial tile stands in. Generic editorial imagery may come
+        from Unsplash, for illustration only — never as product
+        photographs. AI images are never used as product photos or
+        brand logos.
       </p>
     </div>
   );

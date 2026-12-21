@@ -19,7 +19,9 @@ export const metadata = {
  * redirects otherwise). The nav lists the sections that exist:
  * Dashboard and Products in slice 1; specifications, sources/media,
  * compatibility rules and reported issues in slice 2; categories,
- * product types and brands in slice 3. Sign-in lives at
+ * product types and brands in slice 3; Directory (staging queue,
+ * basic approvals, graduation research — human approval only,
+ * nothing auto-publishes) for the Smart Home directory. Sign-in lives at
  * /auth/login (slice 3) and the header signs out from there.
  * @param {{children: import("react").ReactNode}} props - The admin
  *   page being rendered.

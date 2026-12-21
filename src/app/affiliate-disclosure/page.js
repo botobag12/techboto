@@ -56,10 +56,11 @@ export default function AffiliateDisclosurePage() {
         TechBoto has no affiliate relationships with any retailer,
         marketplace or affiliate network, and there are no affiliate
         links anywhere on the site. We earn no commissions from the
-        products listed, and no product is recommended because a
-        seller paid for the recommendation. Product pages link to the
-        manufacturer&apos;s own website as the source of the product
-        data — those are source links, not affiliate links. See the{" "}
+        brands or products listed, no listing — basic or detailed —
+        is placed or recommended because a seller paid for it, and
+        exact prices are never displayed. Brand and product pages
+        link to the manufacturer&apos;s own website as the source of
+        the data — those are source links, not affiliate links. See the{" "}
         <Link href="/terms" className={linkClass}>
           terms
         </Link>{" "}

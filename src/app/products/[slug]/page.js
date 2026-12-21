@@ -31,6 +31,8 @@ import {
 } from "@/lib/products/queries";
 import { mediaDisplay, productImageSrc } from "@/lib/products/media";
 import ImageProvenance from "@/components/products/ImageProvenance";
+import DirectoryProfileSections from "@/components/directory/DirectoryProfileSections";
+import { getSanityDirectoryProfile } from "@/lib/directory/profile";
 
 // Public pages are static with revalidation (ARCHITECTURE.md §4);
 // on-demand revalidation on admin publish arrives in Phase 4.
@@ -127,9 +129,13 @@ export default async function ProductPage({ params }) {
   const { slug } = await params;
 
   let product = null;
+  let profile = null;
   let loadError = false;
   try {
-    product = await getPublishedProductBySlug(slug);
+    [product, profile] = await Promise.all([
+      getPublishedProductBySlug(slug),
+      getSanityDirectoryProfile("product", slug),
+    ]);
   } catch {
     loadError = true;
   }
@@ -293,8 +299,8 @@ export default async function ProductPage({ params }) {
           {product.tagline ? (
             <p className="mt-3 text-lg leading-relaxed text-muted">{product.tagline}</p>
           ) : null}
-          {product.description ? (
-            <p className="mt-4 leading-relaxed text-muted">{product.description}</p>
+          {profile?.summary || product.description ? (
+            <p className="mt-4 leading-relaxed text-muted">{profile?.summary || product.description}</p>
           ) : null}
 
           <div className="mt-6 flex flex-wrap items-center gap-3">
@@ -324,6 +330,8 @@ export default async function ProductPage({ params }) {
           </div>
         </div>
       </div>
+
+      <DirectoryProfileSections profile={profile} name={product.name} />
 
       {keyFeatures.length > 0 ? (
         <Reveal>
