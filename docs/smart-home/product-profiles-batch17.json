@@ -1,0 +1,1527 @@
+[
+ {
+  "_id": "product-profile-gira-x1",
+  "_type": "productProfile",
+  "title": "Gira X1",
+  "slug": {
+   "_type": "slug",
+   "current": "gira-x1"
+  },
+  "brandSlug": "gira",
+  "productTypeSlug": "smart-hub",
+  "modelNumber": "X1",
+  "summary": "KNX server for single-family homes that visualises and automates a Gira KNX installation through the Gira Smart Home app.",
+  "body": [
+   {
+    "_key": "gira-x1-h0",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "gira-x1-h0s",
+      "_type": "span",
+      "text": "Our assessment",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "gira-x1-p0",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "gira-x1-p0s",
+      "_type": "span",
+      "text": "We recommend the Gira X1 as our pick for a KNX single-family home that wants app visualisation without stepping up to a HomeServer, because Gira positions it specifically for that job and it automates lighting, blinds and heating in one KNX network. Buy it as part of a designed KNX installation, not as a plug-and-play hub for unrelated gadgets.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "gira-x1-h1",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "gira-x1-h1s",
+      "_type": "span",
+      "text": "What to check before you buy",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "gira-x1-p1",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "gira-x1-p1s",
+      "_type": "span",
+      "text": "Confirm a wired KNX installation, Gira Project Assistant commissioning and, for remote access, the Gira S1 module Gira describes for the connection. Alexa voice control is documented via the X1/S1 route; Matter, HomeKit and other platforms are Unknown unless officially stated for your exact setup.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "ecosystems": [
+   "alexa"
+  ],
+  "protocols": [
+   "KNX",
+   "Ethernet"
+  ],
+  "compatibilityNotes": "Gira documents KNX automation/visualisation, the Gira Smart Home app, S1 remote access and Alexa voice control in combination with the X1. Matter, HomeKit, Google Home and third-party device support for a specific setup are Unknown unless officially stated for that setup. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+  "setupRequirements": [
+   "Wired KNX installation designed and commissioned (ETS/Gira Project Assistant)",
+   "Ethernet/network connection and Gira Smart Home app",
+   "Gira S1 module for secure remote access where required"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick for a KNX single-family home",
+   "recommendation": "We recommend the Gira X1 as our pick for a KNX single-family home that wants app visualisation without stepping up to a HomeServer, because Gira positions it specifically for that job and it automates lighting, blinds and heating in one KNX network.",
+   "bestFor": [
+    "Purpose-built KNX server for single-family homes",
+    "App visualisation and automation of lighting, blinds and heating",
+    "Documented Alexa route via X1/S1"
+   ],
+   "notFor": [
+    "Installer-led KNX system, not a consumer plug-and-play hub",
+    "Remote access needs the S1 module",
+    "Matter/HomeKit Unknown"
+   ]
+  },
+  "strengths": [
+   "Purpose-built KNX server for single-family homes",
+   "App visualisation and automation of lighting, blinds and heating",
+   "Documented Alexa route via X1/S1"
+  ],
+  "considerations": [
+   "Installer-led KNX system, not a consumer plug-and-play hub",
+   "Remote access needs the S1 module",
+   "Matter/HomeKit Unknown"
+  ],
+  "faqs": [
+   {
+    "_key": "gira-x1-faq0",
+    "question": "Is it a Matter hub?",
+    "answer": "Matter support is not verified in the official sources checked, so treat it as Unknown."
+   },
+   {
+    "_key": "gira-x1-faq1",
+    "question": "Do we need the Gira S1?",
+    "answer": "Gira describes the S1 as the module that connects mobile devices to the X1 for remote access; check your design before ordering."
+   },
+   {
+    "_key": "gira-x1-faq2",
+    "question": "Can it control non-KNX devices?",
+    "answer": "Only through officially documented interfaces/integrations for your exact setup; otherwise Unknown."
+   }
+  ],
+  "seoTitle": "Gira X1 Review: Our Recommendation and Compatibility Checks",
+  "seoDescription": "Our verdict on the Gira X1: key features, setup requirements, compatibility and the checks to make before buying.",
+  "verificationStatus": "verified",
+  "lastVerifiedAt": "2026-12-21",
+  "listingTier": "detailed",
+  "workflowStatus": "approved",
+  "targetMarkets": [
+   "UK",
+   "US",
+   "international"
+  ],
+  "sources": [
+   {
+    "_key": "gira-x1-src0",
+    "title": "Gira X1 official product page",
+    "url": "https://www.gira.com/en/en/products/smart-home/gira-x1",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   },
+   {
+    "_key": "gira-x1-src1",
+    "title": "Gira partner smart-home systems overview",
+    "url": "https://partner.gira.com/en/systeme/smart-home-vorteile.html",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "_id": "product-profile-gira-g1",
+  "_type": "productProfile",
+  "title": "Gira G1",
+  "slug": {
+   "_type": "slug",
+   "current": "gira-g1"
+  },
+  "brandSlug": "gira",
+  "productTypeSlug": "smart-controller",
+  "modelNumber": "G1",
+  "summary": "Wall-mounted multi-touch operating device for Gira One, Gira X1 and Gira HomeServer systems, including door communication.",
+  "body": [
+   {
+    "_key": "gira-g1-h0",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "gira-g1-h0s",
+      "_type": "span",
+      "text": "Our assessment",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "gira-g1-p0",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "gira-g1-p0s",
+      "_type": "span",
+      "text": "We recommend the Gira G1 as our pick for the hallway wall panel in a Gira system, because Gira describes the second-generation G1 as the central touch control for lights, shading, climate and door communication across its smart-home systems. It earns its place as the fixed control point, not as a standalone hub.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "gira-g1-h1",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "gira-g1-h1s",
+      "_type": "span",
+      "text": "What to check before you buy",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "gira-g1-p1",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "gira-g1-p1s",
+      "_type": "span",
+      "text": "Confirm which Gira system it will serve (Gira One, X1 or HomeServer), power/network provision in the wall box, and door-communication compatibility for your exact station. Voice-platform and Matter/HomeKit compatibility are Unknown unless officially stated for your setup.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "ecosystems": [],
+  "protocols": [
+   "Ethernet",
+   "Wi-Fi"
+  ],
+  "compatibilityNotes": "Gira documents the G1 as an operating device/client for Gira One, Gira X1 and Gira HomeServer, with Gira and SIP door communication. Compatibility with any specific third-party system, Matter or HomeKit is Unknown unless officially stated for that exact setup. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+  "setupRequirements": [
+   "Compatible Gira One, X1 or HomeServer system",
+   "Wall-box power/network provision as specified for the exact variant",
+   "Gira Project Assistant commissioning"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick for the Gira wall panel",
+   "recommendation": "We recommend the Gira G1 as our pick for the hallway wall panel in a Gira system, because Gira describes the second-generation G1 as the central touch control for lights, shading, climate and door communication across its smart-home systems.",
+   "bestFor": [
+    "Central touch control for light, shading, climate and scenes",
+    "Door communication on the same panel",
+    "Works across Gira One, X1 and HomeServer"
+   ],
+   "notFor": [
+    "Needs a Gira system behind it; not a standalone hub",
+    "Exact variant/power provision must be checked",
+    "Matter/HomeKit Unknown"
+   ]
+  },
+  "strengths": [
+   "Central touch control for light, shading, climate and scenes",
+   "Door communication on the same panel",
+   "Works across Gira One, X1 and HomeServer"
+  ],
+  "considerations": [
+   "Needs a Gira system behind it; not a standalone hub",
+   "Exact variant/power provision must be checked",
+   "Matter/HomeKit Unknown"
+  ],
+  "faqs": [
+   {
+    "_key": "gira-g1-faq0",
+    "question": "Does it replace the X1 or HomeServer?",
+    "answer": "No. Gira describes it as an operating device/client for those systems."
+   },
+   {
+    "_key": "gira-g1-faq1",
+    "question": "Can it answer the door?",
+    "answer": "Gira documents door-communication functions with Gira and SIP-based solutions; confirm your exact station."
+   },
+   {
+    "_key": "gira-g1-faq2",
+    "question": "Does it work with HomeKit or Matter?",
+    "answer": "Unknown unless officially stated for your exact setup; do not assume it."
+   }
+  ],
+  "seoTitle": "Gira G1 Review: Our Recommendation and Compatibility Checks",
+  "seoDescription": "Our verdict on the Gira G1: key features, setup requirements, compatibility and the checks to make before buying.",
+  "verificationStatus": "verified",
+  "lastVerifiedAt": "2026-12-21",
+  "listingTier": "detailed",
+  "workflowStatus": "approved",
+  "targetMarkets": [
+   "UK",
+   "US",
+   "international"
+  ],
+  "sources": [
+   {
+    "_key": "gira-g1-src0",
+    "title": "Gira G1 official product page",
+    "url": "https://www.gira.com/en/en/products/smart-home/gira-g1",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   },
+   {
+    "_key": "gira-g1-src1",
+    "title": "Gira X1 official product page",
+    "url": "https://www.gira.com/en/en/products/smart-home/gira-x1",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "_id": "product-profile-jung-smart-visu-server",
+  "_type": "productProfile",
+  "title": "JUNG Smart Visu Server",
+  "slug": {
+   "_type": "slug",
+   "current": "jung-smart-visu-server"
+  },
+  "brandSlug": "jung",
+  "productTypeSlug": "smart-hub",
+  "modelNumber": "Smart Visu Server",
+  "summary": "KNX visualisation server controlling lighting, blinds, heating, cameras and integrated systems such as Hue or Sonos from mobile devices.",
+  "body": [
+   {
+    "_key": "jung-smart-visu-server-h0",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "jung-smart-visu-server-h0s",
+      "_type": "span",
+      "text": "Our assessment",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "jung-smart-visu-server-p0",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "jung-smart-visu-server-p0s",
+      "_type": "span",
+      "text": "We recommend the Smart Visu Server as our pick for a JUNG KNX home that wants one visualisation for the whole installation, because JUNG positions it as the control centre for lighting, blinds, heating, sun protection, ventilation, music and IP cameras, with push-button, voice and app operation. It is a system component for a designed KNX project, not a starter hub.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "jung-smart-visu-server-h1",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "jung-smart-visu-server-h1s",
+      "_type": "span",
+      "text": "What to check before you buy",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "jung-smart-visu-server-p1",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "jung-smart-visu-server-p1s",
+      "_type": "span",
+      "text": "Confirm a KNX installation, which third-party systems you expect to integrate, and whether a JUNG HOME gateway is also needed to bridge JUNG HOME devices. Exact voice-platform, Matter and HomeKit support for your setup is Unknown unless officially stated.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "ecosystems": [],
+  "protocols": [
+   "KNX",
+   "Ethernet"
+  ],
+  "compatibilityNotes": "JUNG documents KNX control plus integration examples such as Philips Hue and Sonos, and linking JUNG HOME via its gateway. Support for any specific third-party device, Matter or HomeKit is Unknown unless officially stated for that exact setup. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+  "setupRequirements": [
+   "Designed KNX installation and commissioning",
+   "Network connection and JUNG visualisation app",
+   "JUNG HOME gateway if bridging JUNG HOME devices"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick for JUNG KNX visualisation",
+   "recommendation": "We recommend the Smart Visu Server as our pick for a JUNG KNX home that wants one visualisation for the whole installation, because JUNG positions it as the control centre for lighting, blinds, heating, sun protection, ventilation, music and IP cameras, with push-button, voice and app operation.",
+   "bestFor": [
+    "One visualisation for KNX lighting, blinds, heating and cameras",
+    "Documented Hue/Sonos integration examples",
+    "Can bridge JUNG HOME via its gateway"
+   ],
+   "notFor": [
+    "Installer-led KNX project component",
+    "Third-party integration is exact-model dependent",
+    "Matter/HomeKit Unknown"
+   ]
+  },
+  "strengths": [
+   "One visualisation for KNX lighting, blinds, heating and cameras",
+   "Documented Hue/Sonos integration examples",
+   "Can bridge JUNG HOME via its gateway"
+  ],
+  "considerations": [
+   "Installer-led KNX project component",
+   "Third-party integration is exact-model dependent",
+   "Matter/HomeKit Unknown"
+  ],
+  "faqs": [
+   {
+    "_key": "jung-smart-visu-server-faq0",
+    "question": "Can it control JUNG HOME devices?",
+    "answer": "JUNG documents linking JUNG HOME to the Smart Visu Server via the JUNG HOME gateway."
+   },
+   {
+    "_key": "jung-smart-visu-server-faq1",
+    "question": "Is it for a first smart device?",
+    "answer": "No. We would choose it for a designed KNX installation, not a single-device start."
+   },
+   {
+    "_key": "jung-smart-visu-server-faq2",
+    "question": "Does it support Matter or HomeKit?",
+    "answer": "Unknown unless officially stated for your exact setup."
+   }
+  ],
+  "seoTitle": "JUNG Smart Visu Server Review: Our Recommendation and Compatibility Checks",
+  "seoDescription": "Our verdict on the JUNG Smart Visu Server: key features, setup requirements, compatibility and the checks to make before buying.",
+  "verificationStatus": "verified",
+  "lastVerifiedAt": "2026-12-21",
+  "listingTier": "detailed",
+  "workflowStatus": "approved",
+  "targetMarkets": [
+   "UK",
+   "US",
+   "international"
+  ],
+  "sources": [
+   {
+    "_key": "jung-smart-visu-server-src0",
+    "title": "JUNG Smart Visu Server official page",
+    "url": "https://www.jung-group.com/en-DE/Products/Systems/KNX-building-technology/Smart-Visu-Server/",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   },
+   {
+    "_key": "jung-smart-visu-server-src1",
+    "title": "JUNG HOME official page",
+    "url": "https://www.jung-group.com/en-DE/Products/Systems/JUNG-HOME/",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "_id": "product-profile-jung-home-gateway",
+  "_type": "productProfile",
+  "title": "JUNG HOME Gateway",
+  "slug": {
+   "_type": "slug",
+   "current": "jung-home-gateway"
+  },
+  "brandSlug": "jung",
+  "productTypeSlug": "smart-hub",
+  "modelNumber": "JUNG HOME Gateway",
+  "summary": "Gateway connecting the Bluetooth Mesh JUNG HOME system to the internet for app remote access and Alexa/Google Home voice control.",
+  "body": [
+   {
+    "_key": "jung-home-gateway-h0",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "jung-home-gateway-h0s",
+      "_type": "span",
+      "text": "Our assessment",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "jung-home-gateway-p0",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "jung-home-gateway-p0s",
+      "_type": "span",
+      "text": "We recommend the JUNG HOME Gateway as our pick when a JUNG HOME retrofit needs remote access and voice control, because JUNG states it connects the Bluetooth Mesh system to the internet and enables Alexa and Google Home control of connected devices. Local JUNG HOME control does not depend on it in the same way, so buy it for the remote/voice layer.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "jung-home-gateway-h1",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "jung-home-gateway-h1s",
+      "_type": "span",
+      "text": "What to check before you buy",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "jung-home-gateway-p1",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "jung-home-gateway-p1s",
+      "_type": "span",
+      "text": "Confirm your devices are JUNG HOME (Bluetooth Mesh, 230 V installation) rather than KNX, and check system device limits JUNG states for one system. Matter, HomeKit and SmartThings support for this exact gateway is Unknown unless officially stated.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "ecosystems": [
+   "alexa",
+   "google-home"
+  ],
+  "protocols": [
+   "Bluetooth Mesh",
+   "Wi-Fi",
+   "Ethernet"
+  ],
+  "compatibilityNotes": "JUNG documents internet connection, remote access via Amazon Alexa or Google Home apps and voice control through this gateway. Matter, HomeKit and other platform support is Unknown unless officially stated for the exact model/firmware. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+  "setupRequirements": [
+   "JUNG HOME Bluetooth Mesh devices on a 230 V installation",
+   "Home network/internet connection",
+   "JUNG HOME app account for setup and updates"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick for JUNG HOME remote access",
+   "recommendation": "We recommend the JUNG HOME Gateway as our pick when a JUNG HOME retrofit needs remote access and voice control, because JUNG states it connects the Bluetooth Mesh system to the internet and enables Alexa and Google Home control of connected devices.",
+   "bestFor": [
+    "Adds remote access to a local Bluetooth Mesh system",
+    "Documented Alexa and Google Home voice control",
+    "Status LEDs for network, Bluetooth and cloud"
+   ],
+   "notFor": [
+    "Only for JUNG HOME, not a KNX gateway on its own",
+    "System size limits apply",
+    "Matter/HomeKit Unknown"
+   ]
+  },
+  "strengths": [
+   "Adds remote access to a local Bluetooth Mesh system",
+   "Documented Alexa and Google Home voice control",
+   "Status LEDs for network, Bluetooth and cloud"
+  ],
+  "considerations": [
+   "Only for JUNG HOME, not a KNX gateway on its own",
+   "System size limits apply",
+   "Matter/HomeKit Unknown"
+  ],
+  "faqs": [
+   {
+    "_key": "jung-home-gateway-faq0",
+    "question": "Do JUNG HOME devices need it to work locally?",
+    "answer": "JUNG describes local Bluetooth Mesh networking; the gateway adds internet, remote access and voice control."
+   },
+   {
+    "_key": "jung-home-gateway-faq1",
+    "question": "Does it work with Alexa and Google Home?",
+    "answer": "Yes, JUNG documents remote access and voice control via Alexa and Google Home through the gateway."
+   },
+   {
+    "_key": "jung-home-gateway-faq2",
+    "question": "Does it support Matter or HomeKit?",
+    "answer": "Unknown unless officially stated for the exact model and firmware."
+   }
+  ],
+  "seoTitle": "JUNG HOME Gateway Review: Our Recommendation and Compatibility Checks",
+  "seoDescription": "Our verdict on the JUNG HOME Gateway: key features, setup requirements, compatibility and the checks to make before buying.",
+  "verificationStatus": "verified",
+  "lastVerifiedAt": "2026-12-21",
+  "listingTier": "detailed",
+  "workflowStatus": "approved",
+  "targetMarkets": [
+   "UK",
+   "US",
+   "international"
+  ],
+  "sources": [
+   {
+    "_key": "jung-home-gateway-src0",
+    "title": "JUNG HOME official page",
+    "url": "https://www.jung-group.com/en-DE/Products/Systems/JUNG-HOME/",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   },
+   {
+    "_key": "jung-home-gateway-src1",
+    "title": "JUNG Smart Visu Server official page",
+    "url": "https://www.jung-group.com/en-DE/Products/Systems/KNX-building-technology/Smart-Visu-Server/",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "_id": "product-profile-busch-jaeger-freehome-system-access-point",
+  "_type": "productProfile",
+  "title": "Busch-Jaeger free@home System Access Point",
+  "slug": {
+   "_type": "slug",
+   "current": "busch-jaeger-freehome-system-access-point"
+  },
+  "brandSlug": "busch-jaeger",
+  "productTypeSlug": "smart-hub",
+  "modelNumber": "System Access Point",
+  "summary": "Central access point for Busch-free@home, communicating with wired and wireless system components and the home network.",
+  "body": [
+   {
+    "_key": "busch-jaeger-freehome-system-access-point-h0",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "busch-jaeger-freehome-system-access-point-h0s",
+      "_type": "span",
+      "text": "Our assessment",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "busch-jaeger-freehome-system-access-point-p0",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "busch-jaeger-freehome-system-access-point-p0s",
+      "_type": "span",
+      "text": "We recommend the System Access Point as our pick at the centre of a Busch-free@home installation, because Busch-Jaeger describes it as the heart of the system, communicating with wired or wireless components and interfacing to the home network for app and panel control. Plan it with an electrician as part of the whole system, not as a standalone gadget hub.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "busch-jaeger-freehome-system-access-point-h1",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "busch-jaeger-freehome-system-access-point-h1s",
+      "_type": "span",
+      "text": "What to check before you buy",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "busch-jaeger-freehome-system-access-point-p1",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "busch-jaeger-freehome-system-access-point-p1s",
+      "_type": "span",
+      "text": "Confirm whether your design is wired bus, wireless or mixed, the participant limit for the exact access-point version, and power-supply provision. Alexa integration is documented for free@home; Matter, HomeKit and Google Home support for a specific setup is Unknown unless officially stated.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "ecosystems": [
+   "alexa"
+  ],
+  "protocols": [
+   "Wi-Fi",
+   "Ethernet"
+  ],
+  "compatibilityNotes": "Busch-Jaeger documents free@home control by switch, panel and app, wired/wireless components and Alexa integration for the system. Matter, HomeKit, Google Home and third-party support for a specific setup is Unknown unless officially stated. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+  "setupRequirements": [
+   "Busch-free@home wired and/or wireless components",
+   "Power supply and home-network connection",
+   "Electrician-led installation and configuration"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick at the centre of free@home",
+   "recommendation": "We recommend the System Access Point as our pick at the centre of a Busch-free@home installation, because Busch-Jaeger describes it as the heart of the system, communicating with wired or wireless components and interfacing to the home network for app and panel control.",
+   "bestFor": [
+    "Heart of the free@home system for wired and wireless devices",
+    "App, panel and switch control in one system",
+    "Documented Alexa integration for free@home"
+   ],
+   "notFor": [
+    "Electrician-channel system design required",
+    "Participant limit depends on exact version",
+    "Matter/HomeKit Unknown"
+   ]
+  },
+  "strengths": [
+   "Heart of the free@home system for wired and wireless devices",
+   "App, panel and switch control in one system",
+   "Documented Alexa integration for free@home"
+  ],
+  "considerations": [
+   "Electrician-channel system design required",
+   "Participant limit depends on exact version",
+   "Matter/HomeKit Unknown"
+  ],
+  "faqs": [
+   {
+    "_key": "busch-jaeger-freehome-system-access-point-faq0",
+    "question": "How many devices can it handle?",
+    "answer": "Busch-Jaeger states up to 150 connections for the system; the exact limit depends on the access-point version, so check yours."
+   },
+   {
+    "_key": "busch-jaeger-freehome-system-access-point-faq1",
+    "question": "Wired or wireless?",
+    "answer": "Busch-Jaeger documents wired, wireless or mixed free@home systems."
+   },
+   {
+    "_key": "busch-jaeger-freehome-system-access-point-faq2",
+    "question": "Does it support Matter or HomeKit?",
+    "answer": "Unknown unless officially stated for your exact setup."
+   }
+  ],
+  "seoTitle": "Busch-Jaeger free@home System Access Point Review: Our Recommendation and Compatibility Checks",
+  "seoDescription": "Our verdict on the Busch-Jaeger free@home System Access Point: key features, setup requirements, compatibility and the checks to make before buying.",
+  "verificationStatus": "verified",
+  "lastVerifiedAt": "2026-12-21",
+  "listingTier": "detailed",
+  "workflowStatus": "approved",
+  "targetMarkets": [
+   "UK",
+   "US",
+   "international"
+  ],
+  "sources": [
+   {
+    "_key": "busch-jaeger-freehome-system-access-point-src0",
+    "title": "Busch-free@home official system page",
+    "url": "https://www.busch-jaeger.de/en/systems/busch-freehome",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   },
+   {
+    "_key": "busch-jaeger-freehome-system-access-point-src1",
+    "title": "Busch-free@home device versions official manual",
+    "url": "https://manuals.busch-jaeger.de/Systems/Freeathome/EN/ABB/SETT/page_7.html",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "_id": "product-profile-busch-jaeger-welcome-ip-mini-outdoor-station",
+  "_type": "productProfile",
+  "title": "Busch-Jaeger Welcome IP Mini Outdoor Station",
+  "slug": {
+   "_type": "slug",
+   "current": "busch-jaeger-welcome-ip-mini-outdoor-station"
+  },
+  "brandSlug": "busch-jaeger",
+  "productTypeSlug": "video-doorbell",
+  "modelNumber": "Welcome IP Mini Outdoor Station",
+  "summary": "Compact IP outdoor station with integrated camera for Busch-Welcome IP door communication and access control.",
+  "body": [
+   {
+    "_key": "busch-jaeger-welcome-ip-mini-outdoor-station-h0",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "busch-jaeger-welcome-ip-mini-outdoor-station-h0s",
+      "_type": "span",
+      "text": "Our assessment",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "busch-jaeger-welcome-ip-mini-outdoor-station-p0",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "busch-jaeger-welcome-ip-mini-outdoor-station-p0s",
+      "_type": "span",
+      "text": "We recommend the Welcome IP Mini Outdoor Station as our pick for a compact Busch-Welcome IP entrance, because Busch-Jaeger positions its format for floor stations and garage entrances while keeping integrated-camera communication, access control and a door-opener contact. Choose it as part of a Welcome IP design, not as a battery video doorbell.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "busch-jaeger-welcome-ip-mini-outdoor-station-h1",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "busch-jaeger-welcome-ip-mini-outdoor-station-h1s",
+      "_type": "span",
+      "text": "What to check before you buy",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "busch-jaeger-welcome-ip-mini-outdoor-station-p1",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "busch-jaeger-welcome-ip-mini-outdoor-station-p1s",
+      "_type": "span",
+      "text": "Confirm the rest of the Welcome IP system (Smart Access Point Pro and indoor station/panel), LAN/PoE or power provision, and door-opener wiring. Compatibility with non-Busch door systems, Matter and HomeKit is Unknown unless officially stated.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "ecosystems": [],
+  "protocols": [
+   "Ethernet"
+  ],
+  "compatibilityNotes": "Busch-Jaeger documents the mini outdoor station within Busch-Welcome IP, an IP-based HD video door-communication system with outdoor station, Smart Access Point Pro and indoor station. Compatibility outside that system is Unknown unless officially stated. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+  "setupRequirements": [
+   "Busch-Welcome IP system with Smart Access Point Pro and indoor station",
+   "LAN cabling and PoE or specified power provision",
+   "Door-opener wiring where access control is required"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick for a compact Welcome IP entrance",
+   "recommendation": "We recommend the Welcome IP Mini Outdoor Station as our pick for a compact Busch-Welcome IP entrance, because Busch-Jaeger positions its format for floor stations and garage entrances while keeping integrated-camera communication, access control and a door-opener contact.",
+   "bestFor": [
+    "Compact integrated-camera outdoor station",
+    "Door-opener contact and button connection",
+    "Part of an HD IP door-communication system"
+   ],
+   "notFor": [
+    "Needs the wider Welcome IP system",
+    "Cabling/power design required; not battery doorbell",
+    "Non-Busch compatibility Unknown"
+   ]
+  },
+  "strengths": [
+   "Compact integrated-camera outdoor station",
+   "Door-opener contact and button connection",
+   "Part of an HD IP door-communication system"
+  ],
+  "considerations": [
+   "Needs the wider Welcome IP system",
+   "Cabling/power design required; not battery doorbell",
+   "Non-Busch compatibility Unknown"
+  ],
+  "faqs": [
+   {
+    "_key": "busch-jaeger-welcome-ip-mini-outdoor-station-faq0",
+    "question": "Is it a standalone video doorbell?",
+    "answer": "No. Busch-Jaeger describes it as one component of Busch-Welcome IP with a Smart Access Point Pro and indoor station."
+   },
+   {
+    "_key": "busch-jaeger-welcome-ip-mini-outdoor-station-faq1",
+    "question": "Where does the mini format suit?",
+    "answer": "Busch-Jaeger suggests floor stations in office buildings and garage entrances."
+   },
+   {
+    "_key": "busch-jaeger-welcome-ip-mini-outdoor-station-faq2",
+    "question": "Does it work with HomeKit or Matter?",
+    "answer": "Unknown unless officially stated for your exact setup."
+   }
+  ],
+  "seoTitle": "Busch-Jaeger Welcome IP Mini Outdoor Station Review: Our Recommendation and Compatibility Checks",
+  "seoDescription": "Our verdict on the Busch-Jaeger Welcome IP Mini Outdoor Station: key features, setup requirements, compatibility and the checks to make before buying.",
+  "verificationStatus": "verified",
+  "lastVerifiedAt": "2026-12-21",
+  "listingTier": "detailed",
+  "workflowStatus": "approved",
+  "targetMarkets": [
+   "UK",
+   "US",
+   "international"
+  ],
+  "sources": [
+   {
+    "_key": "busch-jaeger-welcome-ip-mini-outdoor-station-src0",
+    "title": "Busch-Welcome IP official system page",
+    "url": "https://www.busch-jaeger.de/en/systeme/busch-welcomer-ip",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   },
+   {
+    "_key": "busch-jaeger-welcome-ip-mini-outdoor-station-src1",
+    "title": "Busch-Welcome IP official manual introduction",
+    "url": "https://manuals.busch-jaeger.de/Systems/Welcome_IP/EN/ABB/page_3.html",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "_id": "product-profile-legrand-arteor-netatmo-connected-wired-switch",
+  "_type": "productProfile",
+  "title": "Legrand Arteor with Netatmo Connected Wired Switch",
+  "slug": {
+   "_type": "slug",
+   "current": "legrand-arteor-netatmo-connected-wired-switch"
+  },
+  "brandSlug": "legrand",
+  "productTypeSlug": "smart-switch",
+  "modelNumber": "574201",
+  "summary": "Connected wired light switch with neutral for Arteor with Netatmo, controlled locally, in the Home + Control app or by voice.",
+  "body": [
+   {
+    "_key": "legrand-arteor-netatmo-connected-wired-switch-h0",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "legrand-arteor-netatmo-connected-wired-switch-h0s",
+      "_type": "span",
+      "text": "Our assessment",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "legrand-arteor-netatmo-connected-wired-switch-p0",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "legrand-arteor-netatmo-connected-wired-switch-p0s",
+      "_type": "span",
+      "text": "We recommend the Arteor with Netatmo connected wired switch as our pick for a wired lighting circuit that should stay a proper wall switch, because Legrand documents local, app and voice control over Zigbee with dimmer option activated in the app on the neutral version. It belongs in an Arteor with Netatmo installation with its gateway, not on its own.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "legrand-arteor-netatmo-connected-wired-switch-h1",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "legrand-arteor-netatmo-connected-wired-switch-h1s",
+      "_type": "span",
+      "text": "What to check before you buy",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "legrand-arteor-netatmo-connected-wired-switch-p1",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "legrand-arteor-netatmo-connected-wired-switch-p1s",
+      "_type": "span",
+      "text": "Confirm a neutral wire, back-box depth, load type/rating for the exact regional SKU and prior installation of the Arteor with Netatmo gateway/starter pack Legrand requires. Exact voice-platform and Matter support for your SKU/region is Unknown unless officially stated.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "ecosystems": [
+   "alexa",
+   "google-home",
+   "apple-home"
+  ],
+  "protocols": [
+   "Zigbee"
+  ],
+  "compatibilityNotes": "Legrand documents Arteor with Netatmo Zigbee control via Home + Control and voice assistants, with the gateway required to start a connected installation. Platform support varies by exact SKU and region; Matter support is Unknown unless officially stated for your SKU. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+  "setupRequirements": [
+   "Neutral wire and suitable flush-mounting box",
+   "Arteor with Netatmo gateway/starter pack installed first",
+   "Home + Control app and compatible dimmable loads where dimming is used"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick for a wired Arteor lighting circuit",
+   "recommendation": "We recommend the Arteor with Netatmo connected wired switch as our pick for a wired lighting circuit that should stay a proper wall switch, because Legrand documents local, app and voice control over Zigbee with dimmer option activated in the app on the neutral version.",
+   "bestFor": [
+    "Proper wired wall switch with app and voice control",
+    "Zigbee Arteor with Netatmo system device",
+    "Dimmer option on the documented neutral version"
+   ],
+   "notFor": [
+    "Neutral wire and gateway required",
+    "Exact SKU load/region checks are mandatory",
+    "Matter Unknown for exact SKU"
+   ]
+  },
+  "strengths": [
+   "Proper wired wall switch with app and voice control",
+   "Zigbee Arteor with Netatmo system device",
+   "Dimmer option on the documented neutral version"
+  ],
+  "considerations": [
+   "Neutral wire and gateway required",
+   "Exact SKU load/region checks are mandatory",
+   "Matter Unknown for exact SKU"
+  ],
+  "faqs": [
+   {
+    "_key": "legrand-arteor-netatmo-connected-wired-switch-faq0",
+    "question": "Does it need a gateway?",
+    "answer": "Yes. Legrand states a connected starter pack/gateway must be installed beforehand."
+   },
+   {
+    "_key": "legrand-arteor-netatmo-connected-wired-switch-faq1",
+    "question": "Does it need a neutral wire?",
+    "answer": "This wired version is the with-neutral model; confirm your switch box before ordering."
+   },
+   {
+    "_key": "legrand-arteor-netatmo-connected-wired-switch-faq2",
+    "question": "Does it support Matter?",
+    "answer": "Unknown for the exact SKU unless Legrand states it for your region."
+   }
+  ],
+  "seoTitle": "Legrand Arteor with Netatmo Connected Wired Switch Review: Our Recommendation and Compatibility Checks",
+  "seoDescription": "Our verdict on the Legrand Arteor with Netatmo Connected Wired Switch: key features, setup requirements, compatibility and the checks to make before buying.",
+  "verificationStatus": "verified",
+  "lastVerifiedAt": "2026-12-21",
+  "listingTier": "detailed",
+  "workflowStatus": "approved",
+  "targetMarkets": [
+   "UK",
+   "US",
+   "international"
+  ],
+  "sources": [
+   {
+    "_key": "legrand-arteor-netatmo-connected-wired-switch-src0",
+    "title": "Legrand Arteor with Netatmo official range page",
+    "url": "https://www.legrand.co.za/arteor-netatmo-connected-switches-sockets.html",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   },
+   {
+    "_key": "legrand-arteor-netatmo-connected-wired-switch-src1",
+    "title": "Legrand Arteor with Netatmo catalogue extract",
+    "url": "https://assets.legrand.com/pim/DOCUMENT/ex223001_0622.pdf",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "_id": "product-profile-legrand-arteor-netatmo-wireless-switch",
+  "_type": "productProfile",
+  "title": "Legrand Arteor with Netatmo Wireless Switch",
+  "slug": {
+   "_type": "slug",
+   "current": "legrand-arteor-netatmo-wireless-switch"
+  },
+  "brandSlug": "legrand",
+  "productTypeSlug": "smart-switch",
+  "modelNumber": "574664",
+  "summary": "Battery wireless light switch that pairs with Arteor with Netatmo wired products for multi-way and remote control.",
+  "body": [
+   {
+    "_key": "legrand-arteor-netatmo-wireless-switch-h0",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "legrand-arteor-netatmo-wireless-switch-h0s",
+      "_type": "span",
+      "text": "Our assessment",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "legrand-arteor-netatmo-wireless-switch-p0",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "legrand-arteor-netatmo-wireless-switch-p0s",
+      "_type": "span",
+      "text": "We recommend the Arteor with Netatmo wireless switch as our pick for adding a control point where wiring cannot go, because Legrand documents quick pairing with connected switches, sockets, micromodules and cable outlets, controlling them with a single press. It is a companion control, so there must be wired Arteor devices for it to command.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "legrand-arteor-netatmo-wireless-switch-h1",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "legrand-arteor-netatmo-wireless-switch-h1s",
+      "_type": "span",
+      "text": "What to check before you buy",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "legrand-arteor-netatmo-wireless-switch-p1",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "legrand-arteor-netatmo-wireless-switch-p1s",
+      "_type": "span",
+      "text": "Confirm an existing Arteor with Netatmo gateway and at least one wired connected product, battery replacement access, and regional SKU/finish. It does not switch a mains load by itself; Matter and direct voice-platform control are Unknown unless officially stated.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "ecosystems": [],
+  "protocols": [
+   "Zigbee"
+  ],
+  "compatibilityNotes": "Legrand documents the wireless switch pairing with Arteor with Netatmo wired products after a starter pack/gateway and connected devices are installed. Standalone load switching, Matter and direct platform support are Unknown/not applicable unless officially stated. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+  "setupRequirements": [
+   "Arteor with Netatmo gateway/starter pack",
+   "One or more wired Arteor connected products to control",
+   "Replaceable battery and suitable wall position"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick for an extra Arteor control point",
+   "recommendation": "We recommend the Arteor with Netatmo wireless switch as our pick for adding a control point where wiring cannot go, because Legrand documents quick pairing with connected switches, sockets, micromodules and cable outlets, controlling them with a single press.",
+   "bestFor": [
+    "Adds a switch point without new wiring",
+    "Pairs with switches, sockets and micromodules",
+    "Battery powered with low-battery indication documented"
+   ],
+   "notFor": [
+    "Companion control only; switches no load itself",
+    "Needs gateway plus wired Arteor devices",
+    "Matter Unknown"
+   ]
+  },
+  "strengths": [
+   "Adds a switch point without new wiring",
+   "Pairs with switches, sockets and micromodules",
+   "Battery powered with low-battery indication documented"
+  ],
+  "considerations": [
+   "Companion control only; switches no load itself",
+   "Needs gateway plus wired Arteor devices",
+   "Matter Unknown"
+  ],
+  "faqs": [
+   {
+    "_key": "legrand-arteor-netatmo-wireless-switch-faq0",
+    "question": "Can it replace a wired switch on its own?",
+    "answer": "No. Legrand describes it pairing with wired connected products; it is a wireless control."
+   },
+   {
+    "_key": "legrand-arteor-netatmo-wireless-switch-faq1",
+    "question": "What must already be installed?",
+    "answer": "An Arteor with Netatmo starter pack/gateway and wired connected products."
+   },
+   {
+    "_key": "legrand-arteor-netatmo-wireless-switch-faq2",
+    "question": "Does it support Matter?",
+    "answer": "Unknown for the exact SKU unless Legrand states it for your region."
+   }
+  ],
+  "seoTitle": "Legrand Arteor with Netatmo Wireless Switch Review: Our Recommendation and Compatibility Checks",
+  "seoDescription": "Our verdict on the Legrand Arteor with Netatmo Wireless Switch: key features, setup requirements, compatibility and the checks to make before buying.",
+  "verificationStatus": "verified",
+  "lastVerifiedAt": "2026-12-21",
+  "listingTier": "detailed",
+  "workflowStatus": "approved",
+  "targetMarkets": [
+   "UK",
+   "US",
+   "international"
+  ],
+  "sources": [
+   {
+    "_key": "legrand-arteor-netatmo-wireless-switch-src0",
+    "title": "Legrand Arteor wireless switch official datasheet",
+    "url": "https://www.legrand.com/ecatalogue/en/legrand-ecat/generatepdf/79151",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   },
+   {
+    "_key": "legrand-arteor-netatmo-wireless-switch-src1",
+    "title": "Legrand Arteor with Netatmo official range page",
+    "url": "https://www.legrand.co.za/arteor-netatmo-connected-switches-sockets.html",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "_id": "product-profile-schneider-electric-wiser-gateway",
+  "_type": "productProfile",
+  "title": "Schneider Electric Wiser Gateway",
+  "slug": {
+   "_type": "slug",
+   "current": "schneider-electric-wiser-gateway"
+  },
+  "brandSlug": "schneider-electric-wiser",
+  "productTypeSlug": "smart-hub",
+  "modelNumber": "Wiser Gateway",
+  "summary": "Central communication interface for the Wiser home energy management ecosystem, Matter-certified in its latest generation with native Zigbee retained.",
+  "body": [
+   {
+    "_key": "schneider-electric-wiser-gateway-h0",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "schneider-electric-wiser-gateway-h0s",
+      "_type": "span",
+      "text": "Our assessment",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "schneider-electric-wiser-gateway-p0",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "schneider-electric-wiser-gateway-p0s",
+      "_type": "span",
+      "text": "We recommend the Wiser Gateway as our pick at the centre of a Wiser energy-led home, because Schneider Electric describes it as the central communication interface for the Wiser ecosystem and among the first Matter-certified home-energy products, retaining native Zigbee. Confirm the exact generation/SKU for your country before treating Matter as included.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "schneider-electric-wiser-gateway-h1",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "schneider-electric-wiser-gateway-h1s",
+      "_type": "span",
+      "text": "What to check before you buy",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "schneider-electric-wiser-gateway-p1",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "schneider-electric-wiser-gateway-p1s",
+      "_type": "span",
+      "text": "Confirm exact model/generation, country Wiser range, firmware and which Wiser devices it must bridge. Matter certification applies to the documented latest generation; older or regional SKUs are Unknown until checked, as is support for any specific third-party Matter device.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "ecosystems": [
+   "matter"
+  ],
+  "protocols": [
+   "Matter",
+   "Zigbee",
+   "Wi-Fi",
+   "Ethernet"
+  ],
+  "compatibilityNotes": "Schneider Electric documents Matter certification for the Wiser Gateway (latest generation, retaining Zigbee) and its role as central interface for Wiser. Compatibility of an exact regional SKU/firmware or a specific third-party device is Unknown unless officially stated. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+  "setupRequirements": [
+   "Exact current-generation Wiser Gateway SKU for your country",
+   "Home network connection and Wiser app",
+   "Compatible Wiser Zigbee devices and/or Matter devices to bridge"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick at the centre of Wiser",
+   "recommendation": "We recommend the Wiser Gateway as our pick at the centre of a Wiser energy-led home, because Schneider Electric describes it as the central communication interface for the Wiser ecosystem and among the first Matter-certified home-energy products, retaining native Zigbee.",
+   "bestFor": [
+    "Central interface for the Wiser energy ecosystem",
+    "Matter-certified latest generation documented",
+    "Retains native Zigbee for Wiser devices"
+   ],
+   "notFor": [
+    "Exact generation/region SKU must be checked",
+    "Country Wiser ranges vary",
+    "Specific third-party Matter support Unknown"
+   ]
+  },
+  "strengths": [
+   "Central interface for the Wiser energy ecosystem",
+   "Matter-certified latest generation documented",
+   "Retains native Zigbee for Wiser devices"
+  ],
+  "considerations": [
+   "Exact generation/region SKU must be checked",
+   "Country Wiser ranges vary",
+   "Specific third-party Matter support Unknown"
+  ],
+  "faqs": [
+   {
+    "_key": "schneider-electric-wiser-gateway-faq0",
+    "question": "Is every Wiser Gateway Matter-certified?",
+    "answer": "Schneider Electric documents the latest generation; check your exact SKU and firmware rather than assuming."
+   },
+   {
+    "_key": "schneider-electric-wiser-gateway-faq1",
+    "question": "Does it still use Zigbee?",
+    "answer": "Yes, Schneider Electric states Matter compliance while retaining native Zigbee connectivity."
+   },
+   {
+    "_key": "schneider-electric-wiser-gateway-faq2",
+    "question": "Will it control any Matter device?",
+    "answer": "Unknown for a specific device unless officially stated; check exact model and firmware."
+   }
+  ],
+  "seoTitle": "Schneider Electric Wiser Gateway Review: Our Recommendation and Compatibility Checks",
+  "seoDescription": "Our verdict on the Schneider Electric Wiser Gateway: key features, setup requirements, compatibility and the checks to make before buying.",
+  "verificationStatus": "verified",
+  "lastVerifiedAt": "2026-12-21",
+  "listingTier": "detailed",
+  "workflowStatus": "approved",
+  "targetMarkets": [
+   "UK",
+   "US",
+   "international"
+  ],
+  "sources": [
+   {
+    "_key": "schneider-electric-wiser-gateway-src0",
+    "title": "Schneider Electric Matter-certified Wiser press release",
+    "url": "https://www.se.com/us/en/about-us/newsroom/news/press-releases/schneider-electric-launches-first-mattercertified-home-energy-products-6363c7214f3b9943250369f2/",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   },
+   {
+    "_key": "schneider-electric-wiser-gateway-src1",
+    "title": "Wiser Home official product information",
+    "url": "https://productinfo.se.com/wiser_home",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "_id": "product-profile-schneider-electric-wiser-smart-plug",
+  "_type": "productProfile",
+  "title": "Schneider Electric Wiser Smart Plug",
+  "slug": {
+   "_type": "slug",
+   "current": "schneider-electric-wiser-smart-plug"
+  },
+  "brandSlug": "schneider-electric-wiser",
+  "productTypeSlug": "smart-plug",
+  "modelNumber": "Wiser Smart Plug",
+  "summary": "Smart plug for the Wiser home energy management network, among Schneider Electric's first Matter-certified home-energy products.",
+  "body": [
+   {
+    "_key": "schneider-electric-wiser-smart-plug-h0",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "schneider-electric-wiser-smart-plug-h0s",
+      "_type": "span",
+      "text": "Our assessment",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "schneider-electric-wiser-smart-plug-p0",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "schneider-electric-wiser-smart-plug-p0s",
+      "_type": "span",
+      "text": "We recommend the Wiser Smart Plug as our pick for bringing one appliance into a Wiser energy system, because Schneider Electric positions it as the transmitter for the home energy management network and documents Matter certification alongside the Wiser Gateway. Plug format and rating are regional, so the exact SKU decides suitability.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "schneider-electric-wiser-smart-plug-h1",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "schneider-electric-wiser-smart-plug-h1s",
+      "_type": "span",
+      "text": "What to check before you buy",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "schneider-electric-wiser-smart-plug-p1",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "schneider-electric-wiser-smart-plug-p1s",
+      "_type": "span",
+      "text": "Confirm plug standard, voltage, load rating and Matter certification for the exact regional SKU, plus whether a Wiser Gateway is needed for the functions you want. Energy-monitoring detail and platform support for a specific SKU are Unknown unless officially stated.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "ecosystems": [
+   "matter"
+  ],
+  "protocols": [
+   "Matter",
+   "Zigbee"
+  ],
+  "compatibilityNotes": "Schneider Electric documents the Wiser Smart Plug as Matter-certified and part of its home energy management system with the Wiser Gateway. Exact regional plug format, rating, monitoring functions and platform support are Unknown unless stated for your SKU. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+  "setupRequirements": [
+   "Exact regional plug-format SKU with suitable load rating",
+   "Wiser Gateway/app where Wiser system functions are required",
+   "Matter controller where Matter control is required"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick for one appliance in Wiser",
+   "recommendation": "We recommend the Wiser Smart Plug as our pick for bringing one appliance into a Wiser energy system, because Schneider Electric positions it as the transmitter for the home energy management network and documents Matter certification alongside the Wiser Gateway.",
+   "bestFor": [
+    "Brings an appliance into Wiser energy management",
+    "Matter certification documented by Schneider Electric",
+    "Pairs with the Wiser Gateway ecosystem"
+   ],
+   "notFor": [
+    "Plug format/rating is regional and mandatory to check",
+    "Some functions may need the Wiser Gateway",
+    "Exact-SKU monitoring detail Unknown"
+   ]
+  },
+  "strengths": [
+   "Brings an appliance into Wiser energy management",
+   "Matter certification documented by Schneider Electric",
+   "Pairs with the Wiser Gateway ecosystem"
+  ],
+  "considerations": [
+   "Plug format/rating is regional and mandatory to check",
+   "Some functions may need the Wiser Gateway",
+   "Exact-SKU monitoring detail Unknown"
+  ],
+  "faqs": [
+   {
+    "_key": "schneider-electric-wiser-smart-plug-faq0",
+    "question": "Does it need the Wiser Gateway?",
+    "answer": "For Wiser system functions, plan on the gateway; exact standalone/Matter functions depend on your SKU."
+   },
+   {
+    "_key": "schneider-electric-wiser-smart-plug-faq1",
+    "question": "Is it Matter-certified?",
+    "answer": "Schneider Electric documents Matter certification for the Wiser Smart Plug; confirm your exact regional SKU."
+   },
+   {
+    "_key": "schneider-electric-wiser-smart-plug-faq2",
+    "question": "What load can it switch?",
+    "answer": "Check the rating on your exact regional SKU; do not assume a figure from another country."
+   }
+  ],
+  "seoTitle": "Schneider Electric Wiser Smart Plug Review: Our Recommendation and Compatibility Checks",
+  "seoDescription": "Our verdict on the Schneider Electric Wiser Smart Plug: key features, setup requirements, compatibility and the checks to make before buying.",
+  "verificationStatus": "verified",
+  "lastVerifiedAt": "2026-12-21",
+  "listingTier": "detailed",
+  "workflowStatus": "approved",
+  "targetMarkets": [
+   "UK",
+   "US",
+   "international"
+  ],
+  "sources": [
+   {
+    "_key": "schneider-electric-wiser-smart-plug-src0",
+    "title": "Schneider Electric Matter-certified Wiser press release",
+    "url": "https://www.se.com/us/en/about-us/newsroom/news/press-releases/schneider-electric-launches-first-mattercertified-home-energy-products-6363c7214f3b9943250369f2/",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   },
+   {
+    "_key": "schneider-electric-wiser-smart-plug-src1",
+    "title": "Wiser Home official product information",
+    "url": "https://productinfo.se.com/wiser_home",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ }
+]

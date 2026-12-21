@@ -1,0 +1,1760 @@
+[
+ {
+  "entity_type": "product",
+  "identity_key": "product|gira|gira-homeserver",
+  "name": "HomeServer",
+  "slug": "gira-homeserver",
+  "brand_name": "Gira",
+  "brand_slug": "gira",
+  "model": "HomeServer",
+  "summary": "KNX server for larger homes and villas with central visualisation and integration of door, camera, audio and third-party systems.",
+  "product_type_slug": "smart-hub",
+  "ecosystems": [],
+  "countries": [],
+  "official_website_url": "https://partner.gira.com/en/systeme/smart-home-vorteile.html",
+  "sources": [
+   {
+    "_key": "gira-homeserver-src0",
+    "title": "Gira partner smart-home systems overview",
+    "url": "https://partner.gira.com/en/systeme/smart-home-vorteile.html",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|gira|gira-one-server",
+  "name": "One Server",
+  "slug": "gira-one-server",
+  "brand_name": "Gira",
+  "brand_slug": "gira",
+  "model": "2039 00",
+  "summary": "Start-up and visualisation server for Gira One devices, based on KNX with Gira Smart Home app control.",
+  "product_type_slug": "smart-hub",
+  "ecosystems": [],
+  "countries": [],
+  "official_website_url": "https://api.katalog.gira.de/api/datasheet/getPDF/en_GB/203900",
+  "sources": [
+   {
+    "_key": "gira-one-server-src0",
+    "title": "Gira One server official datasheet",
+    "url": "https://api.katalog.gira.de/api/datasheet/getPDF/en_GB/203900",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|gira|gira-s1-remote-access-module",
+  "name": "S1 Remote Access Module",
+  "slug": "gira-s1-remote-access-module",
+  "brand_name": "Gira",
+  "brand_slug": "gira",
+  "model": "S1",
+  "summary": "Secure encrypted remote-access module for Gira KNX systems, X1 and HomeServer installations.",
+  "product_type_slug": "home-automation-device",
+  "ecosystems": [],
+  "countries": [],
+  "official_website_url": "https://partner.gira.com/en/systeme/smart-home-vorteile.html",
+  "sources": [
+   {
+    "_key": "gira-s1-remote-access-module-src0",
+    "title": "Gira partner smart-home systems overview",
+    "url": "https://partner.gira.com/en/systeme/smart-home-vorteile.html",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|gira|gira-l1-logic-module",
+  "name": "L1 Logic Module",
+  "slug": "gira-l1-logic-module",
+  "brand_name": "Gira",
+  "brand_slug": "gira",
+  "model": "2070 00",
+  "summary": "KNX logic module with node library, timers and scenes for Gira KNX projects.",
+  "product_type_slug": "home-automation-device",
+  "ecosystems": [],
+  "countries": [],
+  "official_website_url": "https://api.katalog.gira.de/api/datasheet/getPDF/en_INT/207000",
+  "sources": [
+   {
+    "_key": "gira-l1-logic-module-src0",
+    "title": "Gira L1 official datasheet",
+    "url": "https://api.katalog.gira.de/api/datasheet/getPDF/en_INT/207000",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|gira|gira-pushbutton-sensor-4-95",
+  "name": "Pushbutton Sensor 4.95",
+  "slug": "gira-pushbutton-sensor-4-95",
+  "brand_name": "Gira",
+  "brand_slug": "gira",
+  "model": "4.95",
+  "summary": "KNX pushbutton sensor with up to eight functions and integrated temperature, humidity and air-quality sensing.",
+  "product_type_slug": "smart-controller",
+  "ecosystems": [],
+  "countries": [],
+  "official_website_url": "https://www.gira.com/en/en/products/smart-home/gira-pushbutton-sensor-4",
+  "sources": [
+   {
+    "_key": "gira-pushbutton-sensor-4-95-src0",
+    "title": "Gira pushbutton sensor 4 official page",
+    "url": "https://www.gira.com/en/en/products/smart-home/gira-pushbutton-sensor-4",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|gira|gira-pushbutton-sensor-4-55-plus",
+  "name": "Pushbutton Sensor 4.55 Plus",
+  "slug": "gira-pushbutton-sensor-4-55-plus",
+  "brand_name": "Gira",
+  "brand_slug": "gira",
+  "model": "4.55 Plus",
+  "summary": "System 55 KNX pushbutton sensor with display and integrated temperature and humidity measurement.",
+  "product_type_slug": "smart-controller",
+  "ecosystems": [],
+  "countries": [],
+  "official_website_url": "https://www.gira.com/en/en/products/smart-home/gira-pushbutton-sensor-4-55-plus",
+  "sources": [
+   {
+    "_key": "gira-pushbutton-sensor-4-55-plus-src0",
+    "title": "Gira pushbutton sensor 4.55 Plus official page",
+    "url": "https://www.gira.com/en/en/products/smart-home/gira-pushbutton-sensor-4-55-plus",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|gira|gira-knx-button",
+  "name": "KNX Button",
+  "slug": "gira-knx-button",
+  "brand_name": "Gira",
+  "brand_slug": "gira",
+  "model": "KNX Button",
+  "summary": "System 55 KNX button for switching, dimming and colour control in a conventional switch format.",
+  "product_type_slug": "smart-switch",
+  "ecosystems": [],
+  "countries": [],
+  "official_website_url": "https://partner.gira.com/en/systeme/smart-home-vorteile.html",
+  "sources": [
+   {
+    "_key": "gira-knx-button-src0",
+    "title": "Gira partner smart-home systems overview",
+    "url": "https://partner.gira.com/en/systeme/smart-home-vorteile.html",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|gira|gira-weather-station-plus-knx",
+  "name": "Weather Station Plus KNX",
+  "slug": "gira-weather-station-plus-knx",
+  "brand_name": "Gira",
+  "brand_slug": "gira",
+  "model": "Weather Station Plus",
+  "summary": "KNX weather station measuring wind, outdoor temperature and brightness for shading and climate automation.",
+  "product_type_slug": "smart-sensor",
+  "ecosystems": [],
+  "countries": [],
+  "official_website_url": "https://partner.gira.com/en/systeme/smart-home-vorteile.html",
+  "sources": [
+   {
+    "_key": "gira-weather-station-plus-knx-src0",
+    "title": "Gira partner smart-home systems overview",
+    "url": "https://partner.gira.com/en/systeme/smart-home-vorteile.html",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|gira|gira-presence-detector",
+  "name": "Presence Detector",
+  "slug": "gira-presence-detector",
+  "brand_name": "Gira",
+  "brand_slug": "gira",
+  "model": "Presence Detector",
+  "summary": "Presence detector for automatic lighting and security functions in Gira smart-home installations.",
+  "product_type_slug": "smart-sensor",
+  "ecosystems": [],
+  "countries": [],
+  "official_website_url": "https://partner.gira.com/en/systeme/smart-home-vorteile.html",
+  "sources": [
+   {
+    "_key": "gira-presence-detector-src0",
+    "title": "Gira partner smart-home systems overview",
+    "url": "https://partner.gira.com/en/systeme/smart-home-vorteile.html",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|gira|gira-smoke-alarm-dual-q",
+  "name": "Smoke Alarm Dual Q",
+  "slug": "gira-smoke-alarm-dual-q",
+  "brand_name": "Gira",
+  "brand_slug": "gira",
+  "model": "Dual Q",
+  "summary": "Smoke alarm combining scattered-light and heat detection, networkable with optional modules.",
+  "product_type_slug": "smart-sensor",
+  "ecosystems": [],
+  "countries": [],
+  "official_website_url": "https://partner.gira.com/en/produkte/sicherheit/rauchmelder.html",
+  "sources": [
+   {
+    "_key": "gira-smoke-alarm-dual-q-src0",
+    "title": "Gira smoke alarm official partner page",
+    "url": "https://partner.gira.com/en/produkte/sicherheit/rauchmelder.html",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|gira|gira-system-106-door-station",
+  "name": "System 106 Door Station",
+  "slug": "gira-system-106-door-station",
+  "brand_name": "Gira",
+  "brand_slug": "gira",
+  "model": "System 106",
+  "summary": "Modular door intercom station for Gira door communication, integrable into KNX via the DCS-IP gateway.",
+  "product_type_slug": "video-doorbell",
+  "ecosystems": [],
+  "countries": [],
+  "official_website_url": "https://partner.gira.com/en/produkte/tuerkommunikation/aussen/system106/features.html",
+  "sources": [
+   {
+    "_key": "gira-system-106-door-station-src0",
+    "title": "Gira System 106 official partner page",
+    "url": "https://partner.gira.com/en/produkte/tuerkommunikation/aussen/system106/features.html",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|gira|gira-keyless-in-fingerprint",
+  "name": "Keyless In Fingerprint",
+  "slug": "gira-keyless-in-fingerprint",
+  "brand_name": "Gira",
+  "brand_slug": "gira",
+  "model": "Keyless In Fingerprint",
+  "summary": "Fingerprint access module for System 106 and other Gira ranges, managed via the Keyless In app in System 106.",
+  "product_type_slug": "smart-lock",
+  "ecosystems": [],
+  "countries": [],
+  "official_website_url": "https://www.gira.com/en/en/products/door-communication/gira-keyless-in-fingerprint",
+  "sources": [
+   {
+    "_key": "gira-keyless-in-fingerprint-src0",
+    "title": "Gira Keyless In Fingerprint official page",
+    "url": "https://www.gira.com/en/en/products/door-communication/gira-keyless-in-fingerprint",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|gira|gira-enet-server",
+  "name": "eNet Server",
+  "slug": "gira-enet-server",
+  "brand_name": "Gira",
+  "brand_slug": "gira",
+  "model": "eNet Server",
+  "summary": "Server for the Gira eNet SMART HOME wireless retrofit system with app control.",
+  "product_type_slug": "smart-hub",
+  "ecosystems": [],
+  "countries": [],
+  "official_website_url": "https://www.gira.com/en/en/products/systems/gira-enet-smart-home",
+  "sources": [
+   {
+    "_key": "gira-enet-server-src0",
+    "title": "Gira eNet SMART HOME official page",
+    "url": "https://www.gira.com/en/en/products/systems/gira-enet-smart-home",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|gira|gira-enet-wireless-wall-transmitter",
+  "name": "eNet Wireless Wall Transmitter",
+  "slug": "gira-enet-wireless-wall-transmitter",
+  "brand_name": "Gira",
+  "brand_slug": "gira",
+  "model": "eNet Wall Transmitter",
+  "summary": "Battery wireless wall transmitter for eNet SMART HOME switching, dimming and scenes.",
+  "product_type_slug": "smart-controller",
+  "ecosystems": [],
+  "countries": [],
+  "official_website_url": "https://www.gira.com/en/en/products/systems/gira-enet-smart-home",
+  "sources": [
+   {
+    "_key": "gira-enet-wireless-wall-transmitter-src0",
+    "title": "Gira eNet SMART HOME official page",
+    "url": "https://www.gira.com/en/en/products/systems/gira-enet-smart-home",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|gira|gira-ip-video-home-station",
+  "name": "IP Video Home Station",
+  "slug": "gira-ip-video-home-station",
+  "brand_name": "Gira",
+  "brand_slug": "gira",
+  "model": "IP Video Home Station",
+  "summary": "Indoor video home station for Gira IP door communication systems.",
+  "product_type_slug": "smart-controller",
+  "ecosystems": [],
+  "countries": [],
+  "official_website_url": "https://partner.gira.com/en/systeme/smart-home-vorteile.html",
+  "sources": [
+   {
+    "_key": "gira-ip-video-home-station-src0",
+    "title": "Gira partner smart-home systems overview",
+    "url": "https://partner.gira.com/en/systeme/smart-home-vorteile.html",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|jung|jung-home-push-button",
+  "name": "JUNG HOME Push-Button",
+  "slug": "jung-home-push-button",
+  "brand_name": "JUNG",
+  "brand_slug": "jung",
+  "model": "JUNG HOME Push-Button",
+  "summary": "Bluetooth Mesh push-button for JUNG HOME light, shade and temperature control on a 230 V installation.",
+  "product_type_slug": "smart-switch",
+  "ecosystems": [],
+  "countries": [],
+  "official_website_url": "https://www.jung-group.com/en-DE/Products/Systems/JUNG-HOME/",
+  "sources": [
+   {
+    "_key": "jung-home-push-button-src0",
+    "title": "JUNG HOME official page",
+    "url": "https://www.jung-group.com/en-DE/Products/Systems/JUNG-HOME/",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|jung|jung-home-battery-push-button",
+  "name": "JUNG HOME Battery Push-Button",
+  "slug": "jung-home-battery-push-button",
+  "brand_name": "JUNG",
+  "brand_slug": "jung",
+  "model": "JUNG HOME Battery Push-Button",
+  "summary": "Battery push-button that can be positioned independently of the 230 V installation in JUNG HOME.",
+  "product_type_slug": "smart-controller",
+  "ecosystems": [],
+  "countries": [],
+  "official_website_url": "https://www.jung-group.com/en-DE/Products/Systems/JUNG-HOME/",
+  "sources": [
+   {
+    "_key": "jung-home-battery-push-button-src0",
+    "title": "JUNG HOME official page",
+    "url": "https://www.jung-group.com/en-DE/Products/Systems/JUNG-HOME/",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|jung|jung-home-motion-detector",
+  "name": "JUNG HOME Motion Detector",
+  "slug": "jung-home-motion-detector",
+  "brand_name": "JUNG",
+  "brand_slug": "jung",
+  "model": "JUNG HOME Motion Detector",
+  "summary": "Motion detector for automatic JUNG HOME lighting and temperature functions.",
+  "product_type_slug": "smart-sensor",
+  "ecosystems": [],
+  "countries": [],
+  "official_website_url": "https://www.jung-group.com/en-DE/Products/Systems/JUNG-HOME/",
+  "sources": [
+   {
+    "_key": "jung-home-motion-detector-src0",
+    "title": "JUNG HOME official page",
+    "url": "https://www.jung-group.com/en-DE/Products/Systems/JUNG-HOME/",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|jung|jung-home-presence-detector",
+  "name": "JUNG HOME Presence Detector",
+  "slug": "jung-home-presence-detector",
+  "brand_name": "JUNG",
+  "brand_slug": "jung",
+  "model": "JUNG HOME Presence Detector",
+  "summary": "Presence detector in the JUNG HOME Bluetooth Mesh system.",
+  "product_type_slug": "smart-sensor",
+  "ecosystems": [],
+  "countries": [],
+  "official_website_url": "https://www.jung-group.com/en-DE/Products/Systems/JUNG-HOME/",
+  "sources": [
+   {
+    "_key": "jung-home-presence-detector-src0",
+    "title": "JUNG HOME official page",
+    "url": "https://www.jung-group.com/en-DE/Products/Systems/JUNG-HOME/",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|jung|jung-home-room-thermostat-display",
+  "name": "JUNG HOME Room Thermostat Display",
+  "slug": "jung-home-room-thermostat-display",
+  "brand_name": "JUNG",
+  "brand_slug": "jung",
+  "model": "JUNG HOME Room Thermostat",
+  "summary": "Room thermostat with display for JUNG HOME heating control with comfort, eco and frost modes.",
+  "product_type_slug": "smart-thermostat",
+  "ecosystems": [],
+  "countries": [],
+  "official_website_url": "https://www.jung-group.com/en-DE/Products/Systems/JUNG-HOME/",
+  "sources": [
+   {
+    "_key": "jung-home-room-thermostat-display-src0",
+    "title": "JUNG HOME official page",
+    "url": "https://www.jung-group.com/en-DE/Products/Systems/JUNG-HOME/",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|jung|jung-home-schuko-socket",
+  "name": "JUNG HOME SCHUKO Socket",
+  "slug": "jung-home-schuko-socket",
+  "brand_name": "JUNG",
+  "brand_slug": "jung",
+  "model": "JUNG HOME SCHUKO Socket",
+  "summary": "Switchable SCHUKO socket controlled by JUNG HOME push-buttons, app or at the socket.",
+  "product_type_slug": "smart-plug",
+  "ecosystems": [],
+  "countries": [],
+  "official_website_url": "https://www.jung-group.com/en-DE/Products/Systems/JUNG-HOME/",
+  "sources": [
+   {
+    "_key": "jung-home-schuko-socket-src0",
+    "title": "JUNG HOME official page",
+    "url": "https://www.jung-group.com/en-DE/Products/Systems/JUNG-HOME/",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|jung|jung-home-schuko-socket-energy",
+  "name": "JUNG HOME SCHUKO Socket Energy",
+  "slug": "jung-home-schuko-socket-energy",
+  "brand_name": "JUNG",
+  "brand_slug": "jung",
+  "model": "JUNG HOME SCHUKO Socket Energy",
+  "summary": "Switchable SCHUKO socket that also measures electricity consumption in JUNG HOME.",
+  "product_type_slug": "energy-monitor",
+  "ecosystems": [],
+  "countries": [],
+  "official_website_url": "https://www.jung-group.com/en-DE/Products/Systems/JUNG-HOME/",
+  "sources": [
+   {
+    "_key": "jung-home-schuko-socket-energy-src0",
+    "title": "JUNG HOME official page",
+    "url": "https://www.jung-group.com/en-DE/Products/Systems/JUNG-HOME/",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|jung|jung-home-switch-actuator-mini",
+  "name": "JUNG HOME Switch Actuator Mini",
+  "slug": "jung-home-switch-actuator-mini",
+  "brand_name": "JUNG",
+  "brand_slug": "jung",
+  "model": "Switch Actuator Mini",
+  "summary": "Flush-mounted JUNG HOME switch actuator mini with two binary inputs for existing installations.",
+  "product_type_slug": "home-automation-device",
+  "ecosystems": [],
+  "countries": [],
+  "official_website_url": "https://www.jung-group.com/en-DE/Products/Systems/JUNG-HOME/",
+  "sources": [
+   {
+    "_key": "jung-home-switch-actuator-mini-src0",
+    "title": "JUNG HOME official page",
+    "url": "https://www.jung-group.com/en-DE/Products/Systems/JUNG-HOME/",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|jung|jung-home-dimmer-actuator",
+  "name": "JUNG HOME Dimmer Actuator",
+  "slug": "jung-home-dimmer-actuator",
+  "brand_name": "JUNG",
+  "brand_slug": "jung",
+  "model": "JUNG HOME Dimmer",
+  "summary": "Flush-mounted JUNG HOME dimmer actuator with two binary inputs for lighting control.",
+  "product_type_slug": "smart-dimmer",
+  "ecosystems": [],
+  "countries": [],
+  "official_website_url": "https://www.jung-group.com/en-DE/Products/Systems/JUNG-HOME/",
+  "sources": [
+   {
+    "_key": "jung-home-dimmer-actuator-src0",
+    "title": "JUNG HOME official page",
+    "url": "https://www.jung-group.com/en-DE/Products/Systems/JUNG-HOME/",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|jung|jung-home-blinds-actuator",
+  "name": "JUNG HOME Blinds Actuator",
+  "slug": "jung-home-blinds-actuator",
+  "brand_name": "JUNG",
+  "brand_slug": "jung",
+  "model": "JUNG HOME Blinds Actuator",
+  "summary": "JUNG HOME blinds actuator with binary inputs for shading control.",
+  "product_type_slug": "home-automation-device",
+  "ecosystems": [],
+  "countries": [],
+  "official_website_url": "https://www.jung-group.com/en-DE/Products/Systems/JUNG-HOME/",
+  "sources": [
+   {
+    "_key": "jung-home-blinds-actuator-src0",
+    "title": "JUNG HOME official page",
+    "url": "https://www.jung-group.com/en-DE/Products/Systems/JUNG-HOME/",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|jung|jung-home-dali-2-control-device-tw",
+  "name": "JUNG HOME DALI-2 Control Device TW",
+  "slug": "jung-home-dali-2-control-device-tw",
+  "brand_name": "JUNG",
+  "brand_slug": "jung",
+  "model": "DALI-2 TW",
+  "summary": "Power DALI-2 tunable-white control device with binary inputs in JUNG HOME.",
+  "product_type_slug": "smart-lighting",
+  "ecosystems": [],
+  "countries": [],
+  "official_website_url": "https://www.jung-group.com/en-DE/Products/Systems/JUNG-HOME/",
+  "sources": [
+   {
+    "_key": "jung-home-dali-2-control-device-tw-src0",
+    "title": "JUNG HOME official page",
+    "url": "https://www.jung-group.com/en-DE/Products/Systems/JUNG-HOME/",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|jung|jung-knx-f-40-push-button",
+  "name": "KNX F 40 Push-Button",
+  "slug": "jung-knx-f-40-push-button",
+  "brand_name": "JUNG",
+  "brand_slug": "jung",
+  "model": "F 40",
+  "summary": "KNX push-button with large operating areas, temperature sensor and scene functions.",
+  "product_type_slug": "smart-controller",
+  "ecosystems": [],
+  "countries": [],
+  "official_website_url": "https://www.jung-group.com/en-UK/Products/Systems/KNX-building-technology/KNX-F-40-push-button/",
+  "sources": [
+   {
+    "_key": "jung-knx-f-40-push-button-src0",
+    "title": "JUNG KNX F 40 official page",
+    "url": "https://www.jung-group.com/en-UK/Products/Systems/KNX-building-technology/KNX-F-40-push-button/",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|jung|jung-knx-f-10-push-button",
+  "name": "KNX F 10 Push-Button",
+  "slug": "jung-knx-f-10-push-button",
+  "brand_name": "JUNG",
+  "brand_slug": "jung",
+  "model": "F 10",
+  "summary": "KNX push-button in classic light-switch form for smart-home control.",
+  "product_type_slug": "smart-switch",
+  "ecosystems": [],
+  "countries": [],
+  "official_website_url": "https://www.jung-group.com/en-DE/Products/Systems/JUNG-HOME/",
+  "sources": [
+   {
+    "_key": "jung-knx-f-10-push-button-src0",
+    "title": "JUNG HOME official page",
+    "url": "https://www.jung-group.com/en-DE/Products/Systems/JUNG-HOME/",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|jung|jung-smart-control-5",
+  "name": "Smart Control 5",
+  "slug": "jung-smart-control-5",
+  "brand_name": "JUNG",
+  "brand_slug": "jung",
+  "model": "Smart Control 5",
+  "summary": "Five-inch touch display for KNX visualisation via the Smart Visu Server.",
+  "product_type_slug": "smart-controller",
+  "ecosystems": [],
+  "countries": [],
+  "official_website_url": "https://www.jung-group.com/en-DE/Products/Systems/JUNG-HOME/",
+  "sources": [
+   {
+    "_key": "jung-smart-control-5-src0",
+    "title": "JUNG HOME official page",
+    "url": "https://www.jung-group.com/en-DE/Products/Systems/JUNG-HOME/",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|jung|jung-knx-led-dimming-actuator",
+  "name": "KNX LED Dimming Actuator",
+  "slug": "jung-knx-led-dimming-actuator",
+  "brand_name": "JUNG",
+  "brand_slug": "jung",
+  "model": "KNX LED Dimming Actuator",
+  "summary": "Four-channel KNX LED dimming actuator for cabinet lighting control.",
+  "product_type_slug": "smart-dimmer",
+  "ecosystems": [],
+  "countries": [],
+  "official_website_url": "https://www.jung-group.com/en-DE/Products/Systems/JUNG-HOME/",
+  "sources": [
+   {
+    "_key": "jung-knx-led-dimming-actuator-src0",
+    "title": "JUNG HOME official page",
+    "url": "https://www.jung-group.com/en-DE/Products/Systems/JUNG-HOME/",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|busch-jaeger|busch-jaeger-freehome-panel",
+  "name": "free@homePanel",
+  "slug": "busch-jaeger-freehome-panel",
+  "brand_name": "Busch-Jaeger",
+  "brand_slug": "busch-jaeger",
+  "model": "free@homePanel",
+  "summary": "Wall panel for Busch-free@home control and as a link to Busch-Welcome door communication.",
+  "product_type_slug": "smart-controller",
+  "ecosystems": [],
+  "countries": [],
+  "official_website_url": "https://www.busch-jaeger.de/en/systems/busch-freehome",
+  "sources": [
+   {
+    "_key": "busch-jaeger-freehome-panel-src0",
+    "title": "Busch-free@home official system page",
+    "url": "https://www.busch-jaeger.de/en/systems/busch-freehome",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|busch-jaeger|busch-jaeger-freehome-sensor-switch-actuator",
+  "name": "free@home Sensor/Switch Actuator",
+  "slug": "busch-jaeger-freehome-sensor-switch-actuator",
+  "brand_name": "Busch-Jaeger",
+  "brand_slug": "busch-jaeger",
+  "model": "SSA-F",
+  "summary": "Flush-mounted free@home sensor/switch actuator unit for switching loads from the control element.",
+  "product_type_slug": "smart-switch",
+  "ecosystems": [],
+  "countries": [],
+  "official_website_url": "https://www.busch-jaeger.de/en/systems/busch-freehome",
+  "sources": [
+   {
+    "_key": "busch-jaeger-freehome-sensor-switch-actuator-src0",
+    "title": "Busch-free@home official system page",
+    "url": "https://www.busch-jaeger.de/en/systems/busch-freehome",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|busch-jaeger|busch-jaeger-freehome-sensor-dimming-actuator",
+  "name": "free@home Sensor/Dimming Actuator",
+  "slug": "busch-jaeger-freehome-sensor-dimming-actuator",
+  "brand_name": "Busch-Jaeger",
+  "brand_slug": "busch-jaeger",
+  "model": "SDA-F",
+  "summary": "Flush-mounted free@home sensor/dimming actuator unit for dimmable lighting.",
+  "product_type_slug": "smart-dimmer",
+  "ecosystems": [],
+  "countries": [],
+  "official_website_url": "https://www.busch-jaeger.de/en/systems/busch-freehome",
+  "sources": [
+   {
+    "_key": "busch-jaeger-freehome-sensor-dimming-actuator-src0",
+    "title": "Busch-free@home official system page",
+    "url": "https://www.busch-jaeger.de/en/systems/busch-freehome",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|busch-jaeger|busch-jaeger-freehome-sensor-blind-actuator",
+  "name": "free@home Sensor/Blind Actuator",
+  "slug": "busch-jaeger-freehome-sensor-blind-actuator",
+  "brand_name": "Busch-Jaeger",
+  "brand_slug": "busch-jaeger",
+  "model": "SBA-F",
+  "summary": "Flush-mounted free@home sensor/blind actuator unit for blinds and shutters.",
+  "product_type_slug": "home-automation-device",
+  "ecosystems": [],
+  "countries": [],
+  "official_website_url": "https://www.busch-jaeger.de/en/systems/busch-freehome",
+  "sources": [
+   {
+    "_key": "busch-jaeger-freehome-sensor-blind-actuator-src0",
+    "title": "Busch-free@home official system page",
+    "url": "https://www.busch-jaeger.de/en/systems/busch-freehome",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|busch-jaeger|busch-jaeger-freehome-room-temperature-controller",
+  "name": "free@home Room Temperature Controller",
+  "slug": "busch-jaeger-freehome-room-temperature-controller",
+  "brand_name": "Busch-Jaeger",
+  "brand_slug": "busch-jaeger",
+  "model": "RTC",
+  "summary": "Room temperature controller with display for Busch-free@home heating and cooling.",
+  "product_type_slug": "smart-thermostat",
+  "ecosystems": [],
+  "countries": [],
+  "official_website_url": "https://www.busch-jaeger.de/en/systems/busch-freehome",
+  "sources": [
+   {
+    "_key": "busch-jaeger-freehome-room-temperature-controller-src0",
+    "title": "Busch-free@home official system page",
+    "url": "https://www.busch-jaeger.de/en/systems/busch-freehome",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|busch-jaeger|busch-jaeger-freehome-movement-detector-180-flex",
+  "name": "free@home Movement Detector 180 flex",
+  "slug": "busch-jaeger-freehome-movement-detector-180-flex",
+  "brand_name": "Busch-Jaeger",
+  "brand_slug": "busch-jaeger",
+  "model": "Busch-Wächter 180 flex",
+  "summary": "Flush-mounted movement detector for the Busch-free@home system.",
+  "product_type_slug": "smart-sensor",
+  "ecosystems": [],
+  "countries": [],
+  "official_website_url": "https://www.busch-jaeger.de/en/systems/busch-freehome",
+  "sources": [
+   {
+    "_key": "busch-jaeger-freehome-movement-detector-180-flex-src0",
+    "title": "Busch-free@home official system page",
+    "url": "https://www.busch-jaeger.de/en/systems/busch-freehome",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|busch-jaeger|busch-jaeger-freehome-weather-station",
+  "name": "free@home Weather Station",
+  "slug": "busch-jaeger-freehome-weather-station",
+  "brand_name": "Busch-Jaeger",
+  "brand_slug": "busch-jaeger",
+  "model": "Weather Station",
+  "summary": "Weather station recording brightness, temperature, wind and rain for free@home shading automation.",
+  "product_type_slug": "smart-sensor",
+  "ecosystems": [],
+  "countries": [],
+  "official_website_url": "https://www.busch-jaeger.de/en/systems/busch-freehome",
+  "sources": [
+   {
+    "_key": "busch-jaeger-freehome-weather-station-src0",
+    "title": "Busch-free@home official system page",
+    "url": "https://www.busch-jaeger.de/en/systems/busch-freehome",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|busch-jaeger|busch-jaeger-freehome-window-sensor",
+  "name": "free@home Window Sensor",
+  "slug": "busch-jaeger-freehome-window-sensor",
+  "brand_name": "Busch-Jaeger",
+  "brand_slug": "busch-jaeger",
+  "model": "Window Sensor",
+  "summary": "Window sensor for free@home window monitoring and heating shut-off when open.",
+  "product_type_slug": "smart-sensor",
+  "ecosystems": [],
+  "countries": [],
+  "official_website_url": "https://www.busch-jaeger.de/en/systems/busch-freehome",
+  "sources": [
+   {
+    "_key": "busch-jaeger-freehome-window-sensor-src0",
+    "title": "Busch-free@home official system page",
+    "url": "https://www.busch-jaeger.de/en/systems/busch-freehome",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|busch-jaeger|busch-jaeger-freehome-radiator-thermostat",
+  "name": "free@home Radiator Thermostat",
+  "slug": "busch-jaeger-freehome-radiator-thermostat",
+  "brand_name": "Busch-Jaeger",
+  "brand_slug": "busch-jaeger",
+  "model": "6256-WL",
+  "summary": "Wireless radiator thermostat with integrated temperature sensor and motorised valve drive for free@home.",
+  "product_type_slug": "smart-thermostat",
+  "ecosystems": [],
+  "countries": [],
+  "official_website_url": "https://www.busch-jaeger.de/en/systems/busch-freehome",
+  "sources": [
+   {
+    "_key": "busch-jaeger-freehome-radiator-thermostat-src0",
+    "title": "Busch-free@home official system page",
+    "url": "https://www.busch-jaeger.de/en/systems/busch-freehome",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|busch-jaeger|busch-jaeger-freehome-heating-actuator",
+  "name": "free@home Heating Actuator",
+  "slug": "busch-jaeger-freehome-heating-actuator",
+  "brand_name": "Busch-Jaeger",
+  "brand_slug": "busch-jaeger",
+  "model": "Heating Actuator",
+  "summary": "Rail-mounted heating actuator for Busch-free@home climate control.",
+  "product_type_slug": "home-automation-device",
+  "ecosystems": [],
+  "countries": [],
+  "official_website_url": "https://www.busch-jaeger.de/en/systems/busch-freehome",
+  "sources": [
+   {
+    "_key": "busch-jaeger-freehome-heating-actuator-src0",
+    "title": "Busch-free@home official system page",
+    "url": "https://www.busch-jaeger.de/en/systems/busch-freehome",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|busch-jaeger|busch-jaeger-freehome-fan-coil-actuator",
+  "name": "free@home Fan Coil Actuator",
+  "slug": "busch-jaeger-freehome-fan-coil-actuator",
+  "brand_name": "Busch-Jaeger",
+  "brand_slug": "busch-jaeger",
+  "model": "Fan Coil Actuator",
+  "summary": "Fan coil actuator for Busch-free@home heating and cooling systems.",
+  "product_type_slug": "home-automation-device",
+  "ecosystems": [],
+  "countries": [],
+  "official_website_url": "https://www.busch-jaeger.de/en/systems/busch-freehome",
+  "sources": [
+   {
+    "_key": "busch-jaeger-freehome-fan-coil-actuator-src0",
+    "title": "Busch-free@home official system page",
+    "url": "https://www.busch-jaeger.de/en/systems/busch-freehome",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|busch-jaeger|busch-jaeger-welcome-ip-touch-indoor-station",
+  "name": "Welcome IP Touch Indoor Station",
+  "slug": "busch-jaeger-welcome-ip-touch-indoor-station",
+  "brand_name": "Busch-Jaeger",
+  "brand_slug": "busch-jaeger",
+  "model": "Welcome IP Touch",
+  "summary": "Touch indoor station/panel for Busch-Welcome IP video door communication.",
+  "product_type_slug": "smart-controller",
+  "ecosystems": [],
+  "countries": [],
+  "official_website_url": "https://www.busch-jaeger.de/en/systeme/busch-welcomer-ip",
+  "sources": [
+   {
+    "_key": "busch-jaeger-welcome-ip-touch-indoor-station-src0",
+    "title": "Busch-Welcome IP official system page",
+    "url": "https://www.busch-jaeger.de/en/systeme/busch-welcomer-ip",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|busch-jaeger|busch-jaeger-welcome-ip-outdoor-video-station",
+  "name": "Welcome IP Outdoor Video Station",
+  "slug": "busch-jaeger-welcome-ip-outdoor-video-station",
+  "brand_name": "Busch-Jaeger",
+  "brand_slug": "busch-jaeger",
+  "model": "Welcome IP Outdoor Video Station",
+  "summary": "Outdoor video station with nameplate buttons for Busch-Welcome IP.",
+  "product_type_slug": "video-doorbell",
+  "ecosystems": [],
+  "countries": [],
+  "official_website_url": "https://www.busch-jaeger.de/en/systeme/busch-welcomer-ip",
+  "sources": [
+   {
+    "_key": "busch-jaeger-welcome-ip-outdoor-video-station-src0",
+    "title": "Busch-Welcome IP official system page",
+    "url": "https://www.busch-jaeger.de/en/systeme/busch-welcomer-ip",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|busch-jaeger|busch-jaeger-welcome-ip-smart-access-point-pro",
+  "name": "Welcome IP Smart Access Point Pro",
+  "slug": "busch-jaeger-welcome-ip-smart-access-point-pro",
+  "brand_name": "Busch-Jaeger",
+  "brand_slug": "busch-jaeger",
+  "model": "Smart Access Point Pro",
+  "summary": "System component at the centre of a Busch-Welcome IP door-communication installation.",
+  "product_type_slug": "smart-hub",
+  "ecosystems": [],
+  "countries": [],
+  "official_website_url": "https://www.busch-jaeger.de/en/systeme/busch-welcomer-ip",
+  "sources": [
+   {
+    "_key": "busch-jaeger-welcome-ip-smart-access-point-pro-src0",
+    "title": "Busch-Welcome IP official system page",
+    "url": "https://www.busch-jaeger.de/en/systeme/busch-welcomer-ip",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|busch-jaeger|busch-jaeger-busch-watchdog-280-wl",
+  "name": "Busch-Watchdog 280 WL",
+  "slug": "busch-jaeger-busch-watchdog-280-wl",
+  "brand_name": "Busch-Jaeger",
+  "brand_slug": "busch-jaeger",
+  "model": "6251/28-133-WL",
+  "summary": "Wireless outdoor movement detector with integrated switch actuator and temperature/brightness measurement.",
+  "product_type_slug": "smart-sensor",
+  "ecosystems": [],
+  "countries": [],
+  "official_website_url": "https://www.busch-jaeger.de/en/online-catalogue/detail/2CKA006200A0859",
+  "sources": [
+   {
+    "_key": "busch-jaeger-busch-watchdog-280-wl-src0",
+    "title": "Busch-Watchdog 280 WL official catalogue page",
+    "url": "https://www.busch-jaeger.de/en/online-catalogue/detail/2CKA006200A0859",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|legrand|legrand-arteor-netatmo-gateway",
+  "name": "Arteor with Netatmo Gateway",
+  "slug": "legrand-arteor-netatmo-gateway",
+  "brand_name": "Legrand",
+  "brand_slug": "legrand",
+  "model": "Arteor Gateway",
+  "summary": "Zigbee/Wi-Fi gateway that creates the Arteor with Netatmo radio network and connects it to Home + Control.",
+  "product_type_slug": "smart-hub",
+  "ecosystems": [
+   "alexa",
+   "google-home",
+   "apple-home"
+  ],
+  "countries": [],
+  "official_website_url": "https://www.legrand.co.za/arteor-netatmo-connected-switches-sockets.html",
+  "sources": [
+   {
+    "_key": "legrand-arteor-netatmo-gateway-src0",
+    "title": "Legrand Arteor with Netatmo official range page",
+    "url": "https://www.legrand.co.za/arteor-netatmo-connected-switches-sockets.html",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|legrand|legrand-arteor-netatmo-connected-socket-outlet",
+  "name": "Arteor with Netatmo Connected Socket Outlet",
+  "slug": "legrand-arteor-netatmo-connected-socket-outlet",
+  "brand_name": "Legrand",
+  "brand_slug": "legrand",
+  "model": "Arteor Connected Socket",
+  "summary": "Connected socket outlet for remote appliance control and consumption measurement.",
+  "product_type_slug": "smart-plug",
+  "ecosystems": [
+   "alexa",
+   "google-home",
+   "apple-home"
+  ],
+  "countries": [],
+  "official_website_url": "https://www.legrand.co.za/arteor-netatmo-connected-switches-sockets.html",
+  "sources": [
+   {
+    "_key": "legrand-arteor-netatmo-connected-socket-outlet-src0",
+    "title": "Legrand Arteor with Netatmo official range page",
+    "url": "https://www.legrand.co.za/arteor-netatmo-connected-switches-sockets.html",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|legrand|legrand-arteor-netatmo-connected-micromodule-switch",
+  "name": "Arteor with Netatmo Connected Micromodule Switch",
+  "slug": "legrand-arteor-netatmo-connected-micromodule-switch",
+  "brand_name": "Legrand",
+  "brand_slug": "legrand",
+  "model": "Arteor Micromodule",
+  "summary": "Micromodule switch that connects a conventional light circuit in a ceiling box.",
+  "product_type_slug": "smart-switch",
+  "ecosystems": [
+   "alexa",
+   "google-home",
+   "apple-home"
+  ],
+  "countries": [],
+  "official_website_url": "https://www.legrand.co.za/arteor-netatmo-connected-switches-sockets.html",
+  "sources": [
+   {
+    "_key": "legrand-arteor-netatmo-connected-micromodule-switch-src0",
+    "title": "Legrand Arteor with Netatmo official range page",
+    "url": "https://www.legrand.co.za/arteor-netatmo-connected-switches-sockets.html",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|legrand|legrand-arteor-netatmo-connected-shutter-switch",
+  "name": "Arteor with Netatmo Connected Shutter Switch",
+  "slug": "legrand-arteor-netatmo-connected-shutter-switch",
+  "brand_name": "Legrand",
+  "brand_slug": "legrand",
+  "model": "Arteor Shutter Switch",
+  "summary": "Wired connected switch for curtains and roller blinds with stop and level control.",
+  "product_type_slug": "home-automation-device",
+  "ecosystems": [
+   "alexa",
+   "google-home",
+   "apple-home"
+  ],
+  "countries": [],
+  "official_website_url": "https://www.legrand.co.za/arteor-netatmo-connected-switches-sockets.html",
+  "sources": [
+   {
+    "_key": "legrand-arteor-netatmo-connected-shutter-switch-src0",
+    "title": "Legrand Arteor with Netatmo official range page",
+    "url": "https://www.legrand.co.za/arteor-netatmo-connected-switches-sockets.html",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|legrand|legrand-arteor-netatmo-wireless-shutter-switch",
+  "name": "Arteor with Netatmo Wireless Shutter Switch",
+  "slug": "legrand-arteor-netatmo-wireless-shutter-switch",
+  "brand_name": "Legrand",
+  "brand_slug": "legrand",
+  "model": "Arteor Wireless Shutter Switch",
+  "summary": "Wireless control for Arteor connected shutter switches and group shading operation.",
+  "product_type_slug": "smart-controller",
+  "ecosystems": [],
+  "countries": [],
+  "official_website_url": "https://www.legrand.co.za/arteor-netatmo-connected-switches-sockets.html",
+  "sources": [
+   {
+    "_key": "legrand-arteor-netatmo-wireless-shutter-switch-src0",
+    "title": "Legrand Arteor with Netatmo official range page",
+    "url": "https://www.legrand.co.za/arteor-netatmo-connected-switches-sockets.html",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|legrand|legrand-arteor-netatmo-home-away-master-switch",
+  "name": "Arteor with Netatmo Home/Away Master Switch",
+  "slug": "legrand-arteor-netatmo-home-away-master-switch",
+  "brand_name": "Legrand",
+  "brand_slug": "legrand",
+  "model": "Home/Away Switch",
+  "summary": "Wireless master switch launching Leave Home and Back Home life scenes.",
+  "product_type_slug": "smart-controller",
+  "ecosystems": [],
+  "countries": [],
+  "official_website_url": "https://www.legrand.co.za/arteor-netatmo-connected-switches-sockets.html",
+  "sources": [
+   {
+    "_key": "legrand-arteor-netatmo-home-away-master-switch-src0",
+    "title": "Legrand Arteor with Netatmo official range page",
+    "url": "https://www.legrand.co.za/arteor-netatmo-connected-switches-sockets.html",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|legrand|legrand-arteor-netatmo-wake-up-sleep-switch",
+  "name": "Arteor with Netatmo Wake Up/Sleep Switch",
+  "slug": "legrand-arteor-netatmo-wake-up-sleep-switch",
+  "brand_name": "Legrand",
+  "brand_slug": "legrand",
+  "model": "Wake Up/Sleep Switch",
+  "summary": "Wireless scenario switch for pre-programmed Wake Up and Sleep scenes.",
+  "product_type_slug": "smart-controller",
+  "ecosystems": [],
+  "countries": [],
+  "official_website_url": "https://www.legrand.co.za/arteor-netatmo-connected-switches-sockets.html",
+  "sources": [
+   {
+    "_key": "legrand-arteor-netatmo-wake-up-sleep-switch-src0",
+    "title": "Legrand Arteor with Netatmo official range page",
+    "url": "https://www.legrand.co.za/arteor-netatmo-connected-switches-sockets.html",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|legrand|legrand-arteor-netatmo-4-scenes-switch",
+  "name": "Arteor with Netatmo 4 Scenes Switch",
+  "slug": "legrand-arteor-netatmo-4-scenes-switch",
+  "brand_name": "Legrand",
+  "brand_slug": "legrand",
+  "model": "4 Scenes Switch",
+  "summary": "Wireless switch for four personalised scenarios configured in Home + Control.",
+  "product_type_slug": "smart-controller",
+  "ecosystems": [],
+  "countries": [],
+  "official_website_url": "https://www.legrand.co.za/arteor-netatmo-connected-switches-sockets.html",
+  "sources": [
+   {
+    "_key": "legrand-arteor-netatmo-4-scenes-switch-src0",
+    "title": "Legrand Arteor with Netatmo official range page",
+    "url": "https://www.legrand.co.za/arteor-netatmo-connected-switches-sockets.html",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|legrand|legrand-cx3-netatmo-connected-contactor",
+  "name": "CX3 with Netatmo Connected Contactor",
+  "slug": "legrand-cx3-netatmo-connected-contactor",
+  "brand_name": "Legrand",
+  "brand_slug": "legrand",
+  "model": "CX3 Contactor",
+  "summary": "DIN-rail connected contactor for higher-power loads in a Netatmo connected installation.",
+  "product_type_slug": "home-automation-device",
+  "ecosystems": [
+   "alexa",
+   "google-home",
+   "apple-home"
+  ],
+  "countries": [],
+  "official_website_url": "https://www.legrand.co.za/arteor-netatmo-connected-switches-sockets.html",
+  "sources": [
+   {
+    "_key": "legrand-cx3-netatmo-connected-contactor-src0",
+    "title": "Legrand Arteor with Netatmo official range page",
+    "url": "https://www.legrand.co.za/arteor-netatmo-connected-switches-sockets.html",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|legrand|legrand-cx3-netatmo-connected-latching-relay",
+  "name": "CX3 with Netatmo Connected Latching Relay",
+  "slug": "legrand-cx3-netatmo-connected-latching-relay",
+  "brand_name": "Legrand",
+  "brand_slug": "legrand",
+  "model": "CX3 Latching Relay",
+  "summary": "DIN-rail connected latching relay for lighting control from the electrical enclosure.",
+  "product_type_slug": "home-automation-device",
+  "ecosystems": [
+   "alexa",
+   "google-home",
+   "apple-home"
+  ],
+  "countries": [],
+  "official_website_url": "https://www.legrand.co.za/arteor-netatmo-connected-switches-sockets.html",
+  "sources": [
+   {
+    "_key": "legrand-cx3-netatmo-connected-latching-relay-src0",
+    "title": "Legrand Arteor with Netatmo official range page",
+    "url": "https://www.legrand.co.za/arteor-netatmo-connected-switches-sockets.html",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|legrand|legrand-connected-electricity-meter-netatmo",
+  "name": "Connected Electricity Meter with Netatmo",
+  "slug": "legrand-connected-electricity-meter-netatmo",
+  "brand_name": "Legrand",
+  "brand_slug": "legrand",
+  "model": "Connected Electricity Meter",
+  "summary": "Rail-mounted energy module/meter for monitoring home electricity consumption.",
+  "product_type_slug": "energy-monitor",
+  "ecosystems": [
+   "alexa",
+   "google-home",
+   "apple-home"
+  ],
+  "countries": [],
+  "official_website_url": "https://www.legrand.co.za/arteor-netatmo-connected-switches-sockets.html",
+  "sources": [
+   {
+    "_key": "legrand-connected-electricity-meter-netatmo-src0",
+    "title": "Legrand Arteor with Netatmo official range page",
+    "url": "https://www.legrand.co.za/arteor-netatmo-connected-switches-sockets.html",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|legrand|legrand-smarther-netatmo-thermostat",
+  "name": "Smarther with Netatmo Thermostat",
+  "slug": "legrand-smarther-netatmo-thermostat",
+  "brand_name": "Legrand",
+  "brand_slug": "legrand",
+  "model": "Smarther",
+  "summary": "Connected thermostat for heating management, scenarios and voice-assistant control.",
+  "product_type_slug": "smart-thermostat",
+  "ecosystems": [
+   "alexa",
+   "google-home"
+  ],
+  "countries": [],
+  "official_website_url": "https://www.legrand.com/en/group/eliot-connected-devices-program/experiencing-connected-home",
+  "sources": [
+   {
+    "_key": "legrand-smarther-netatmo-thermostat-src0",
+    "title": "Legrand connected home official page",
+    "url": "https://www.legrand.com/en/group/eliot-connected-devices-program/experiencing-connected-home",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|legrand|legrand-classe-300eos-netatmo",
+  "name": "Classe 300EOS with Netatmo",
+  "slug": "legrand-classe-300eos-netatmo",
+  "brand_name": "Legrand",
+  "brand_slug": "legrand",
+  "model": "344842",
+  "summary": "Wi-Fi handsfree video internal unit with touchscreen and built-in Alexa for connected door entry.",
+  "product_type_slug": "smart-controller",
+  "ecosystems": [
+   "alexa"
+  ],
+  "countries": [],
+  "official_website_url": "https://assets.legrand.com/pim/NP-FT-GT/ST-00002703-EN.pdf",
+  "sources": [
+   {
+    "_key": "legrand-classe-300eos-netatmo-src0",
+    "title": "Legrand Classe 300EOS official datasheet",
+    "url": "https://assets.legrand.com/pim/NP-FT-GT/ST-00002703-EN.pdf",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|legrand|legrand-classe-100x-connected-video-door-entry",
+  "name": "Classe 100X Connected Video Door Entry",
+  "slug": "legrand-classe-100x-connected-video-door-entry",
+  "brand_name": "Legrand",
+  "brand_slug": "legrand",
+  "model": "Classe 100X",
+  "summary": "Connected video door-entry internal unit for smartphone call answering and access control.",
+  "product_type_slug": "smart-controller",
+  "ecosystems": [],
+  "countries": [],
+  "official_website_url": "https://www.legrand.co.za/arteor-netatmo-connected-switches-sockets.html",
+  "sources": [
+   {
+    "_key": "legrand-classe-100x-connected-video-door-entry-src0",
+    "title": "Legrand Arteor with Netatmo official range page",
+    "url": "https://www.legrand.co.za/arteor-netatmo-connected-switches-sockets.html",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|legrand|legrand-drivia-netatmo",
+  "name": "Drivia with Netatmo",
+  "slug": "legrand-drivia-netatmo",
+  "brand_name": "Legrand",
+  "brand_slug": "legrand",
+  "model": "Drivia",
+  "summary": "Connected distribution-board solution in Legrand's Eliot connected-home programme.",
+  "product_type_slug": "energy-monitor",
+  "ecosystems": [],
+  "countries": [],
+  "official_website_url": "https://www.legrand.com/en/group/eliot-connected-devices-program/legrand-las-vegas-ces-2020",
+  "sources": [
+   {
+    "_key": "legrand-drivia-netatmo-src0",
+    "title": "Legrand CES connected solutions official page",
+    "url": "https://www.legrand.com/en/group/eliot-connected-devices-program/legrand-las-vegas-ces-2020",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|schneider-electric-wiser|schneider-electric-wiser-room-thermostat",
+  "name": "Wiser Room Thermostat",
+  "slug": "schneider-electric-wiser-room-thermostat",
+  "brand_name": "Schneider Electric Wiser",
+  "brand_slug": "schneider-electric-wiser",
+  "model": "Wiser Room Thermostat",
+  "summary": "Room thermostat for Wiser heating control in the Wiser Home system.",
+  "product_type_slug": "smart-thermostat",
+  "ecosystems": [],
+  "countries": [],
+  "official_website_url": "https://productinfo.se.com/wiser_home",
+  "sources": [
+   {
+    "_key": "schneider-electric-wiser-room-thermostat-src0",
+    "title": "Wiser Home official product information",
+    "url": "https://productinfo.se.com/wiser_home",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|schneider-electric-wiser|schneider-electric-wiser-radiator-thermostat",
+  "name": "Wiser Radiator Thermostat",
+  "slug": "schneider-electric-wiser-radiator-thermostat",
+  "brand_name": "Schneider Electric Wiser",
+  "brand_slug": "schneider-electric-wiser",
+  "model": "Wiser Radiator Thermostat",
+  "summary": "Radiator thermostat for per-room Wiser heating control.",
+  "product_type_slug": "smart-thermostat",
+  "ecosystems": [],
+  "countries": [],
+  "official_website_url": "https://productinfo.se.com/wiser_home",
+  "sources": [
+   {
+    "_key": "schneider-electric-wiser-radiator-thermostat-src0",
+    "title": "Wiser Home official product information",
+    "url": "https://productinfo.se.com/wiser_home",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|schneider-electric-wiser|schneider-electric-wiser-flush-mounted-thermostat",
+  "name": "Wiser Flush-Mounted Thermostat",
+  "slug": "schneider-electric-wiser-flush-mounted-thermostat",
+  "brand_name": "Schneider Electric Wiser",
+  "brand_slug": "schneider-electric-wiser",
+  "model": "Wiser Flush-Mounted Thermostat",
+  "summary": "Flush-mounted thermostat for Wiser temperature control.",
+  "product_type_slug": "smart-thermostat",
+  "ecosystems": [],
+  "countries": [],
+  "official_website_url": "https://productinfo.se.com/wiser_home",
+  "sources": [
+   {
+    "_key": "schneider-electric-wiser-flush-mounted-thermostat-src0",
+    "title": "Wiser Home official product information",
+    "url": "https://productinfo.se.com/wiser_home",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|schneider-electric-wiser|schneider-electric-wiser-boiler-relay",
+  "name": "Wiser Boiler Relay",
+  "slug": "schneider-electric-wiser-boiler-relay",
+  "brand_name": "Schneider Electric Wiser",
+  "brand_slug": "schneider-electric-wiser",
+  "model": "Wiser Boiler Relay",
+  "summary": "Boiler relay/heating actuator for Wiser Home heating systems.",
+  "product_type_slug": "home-automation-device",
+  "ecosystems": [],
+  "countries": [],
+  "official_website_url": "https://productinfo.se.com/wiser_home",
+  "sources": [
+   {
+    "_key": "schneider-electric-wiser-boiler-relay-src0",
+    "title": "Wiser Home official product information",
+    "url": "https://productinfo.se.com/wiser_home",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|schneider-electric-wiser|schneider-electric-wiser-underfloor-heating-controller",
+  "name": "Wiser Underfloor Heating Controller",
+  "slug": "schneider-electric-wiser-underfloor-heating-controller",
+  "brand_name": "Schneider Electric Wiser",
+  "brand_slug": "schneider-electric-wiser",
+  "model": "Wiser UFH Controller",
+  "summary": "Underfloor heating controller/connection strip for Wiser Home.",
+  "product_type_slug": "home-automation-device",
+  "ecosystems": [],
+  "countries": [],
+  "official_website_url": "https://productinfo.se.com/wiser_home",
+  "sources": [
+   {
+    "_key": "schneider-electric-wiser-underfloor-heating-controller-src0",
+    "title": "Wiser Home official product information",
+    "url": "https://productinfo.se.com/wiser_home",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|schneider-electric-wiser|schneider-electric-wiser-micro-module-dimmer",
+  "name": "Wiser Micro Module Dimmer",
+  "slug": "schneider-electric-wiser-micro-module-dimmer",
+  "brand_name": "Schneider Electric Wiser",
+  "brand_slug": "schneider-electric-wiser",
+  "model": "CCT5010-0002",
+  "summary": "Micro module dimmer that makes a conventional push-button switch connected in Wiser.",
+  "product_type_slug": "smart-dimmer",
+  "ecosystems": [],
+  "countries": [],
+  "official_website_url": "https://productinfo.se.com/wiser_home/wiser-micro-module-dimmer_device-user-guide_wiser-home/English/Wiser_Micro_Module_Dimmer_Wiser_Home_Device%20user%20guide.pdf",
+  "sources": [
+   {
+    "_key": "schneider-electric-wiser-micro-module-dimmer-src0",
+    "title": "Wiser Micro Module Dimmer official guide",
+    "url": "https://productinfo.se.com/wiser_home/wiser-micro-module-dimmer_device-user-guide_wiser-home/English/Wiser_Micro_Module_Dimmer_Wiser_Home_Device%20user%20guide.pdf",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|schneider-electric-wiser|schneider-electric-wiser-micro-module-light-switch",
+  "name": "Wiser Micro Module Light Switch",
+  "slug": "schneider-electric-wiser-micro-module-light-switch",
+  "brand_name": "Schneider Electric Wiser",
+  "brand_slug": "schneider-electric-wiser",
+  "model": "CCT5011-0002",
+  "summary": "Micro module light switch converting compatible mechanical push-buttons into smart switches.",
+  "product_type_slug": "smart-switch",
+  "ecosystems": [],
+  "countries": [],
+  "official_website_url": "https://productinfo.se.com/wiser_home",
+  "sources": [
+   {
+    "_key": "schneider-electric-wiser-micro-module-light-switch-src0",
+    "title": "Wiser Home official product information",
+    "url": "https://productinfo.se.com/wiser_home",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|schneider-electric-wiser|schneider-electric-wiser-wireless-switch",
+  "name": "Wiser Wireless Switch",
+  "slug": "schneider-electric-wiser-wireless-switch",
+  "brand_name": "Schneider Electric Wiser",
+  "brand_slug": "schneider-electric-wiser",
+  "model": "Wiser Wireless Switch",
+  "summary": "Battery wireless switch for controlling Wiser connected devices.",
+  "product_type_slug": "smart-controller",
+  "ecosystems": [],
+  "countries": [],
+  "official_website_url": "https://productinfo.se.com/wiser_home",
+  "sources": [
+   {
+    "_key": "schneider-electric-wiser-wireless-switch-src0",
+    "title": "Wiser Home official product information",
+    "url": "https://productinfo.se.com/wiser_home",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|schneider-electric-wiser|schneider-electric-wiser-connected-socket-outlet",
+  "name": "Wiser Connected Socket Outlet",
+  "slug": "schneider-electric-wiser-connected-socket-outlet",
+  "brand_name": "Schneider Electric Wiser",
+  "brand_slug": "schneider-electric-wiser",
+  "model": "Wiser Connected Socket",
+  "summary": "Connected socket outlet for Wiser appliance switching and energy functions.",
+  "product_type_slug": "smart-plug",
+  "ecosystems": [],
+  "countries": [],
+  "official_website_url": "https://productinfo.se.com/wiser_home",
+  "sources": [
+   {
+    "_key": "schneider-electric-wiser-connected-socket-outlet-src0",
+    "title": "Wiser Home official product information",
+    "url": "https://productinfo.se.com/wiser_home",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|schneider-electric-wiser|schneider-electric-wiser-motion-sensor",
+  "name": "Wiser Motion Sensor",
+  "slug": "schneider-electric-wiser-motion-sensor",
+  "brand_name": "Schneider Electric Wiser",
+  "brand_slug": "schneider-electric-wiser",
+  "model": "CCT595011",
+  "summary": "Motion sensor reporting movement and measuring luminance for Wiser automations.",
+  "product_type_slug": "smart-sensor",
+  "ecosystems": [],
+  "countries": [],
+  "official_website_url": "https://productinfo.se.com/wiser_home",
+  "sources": [
+   {
+    "_key": "schneider-electric-wiser-motion-sensor-src0",
+    "title": "Wiser Home official product information",
+    "url": "https://productinfo.se.com/wiser_home",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|schneider-electric-wiser|schneider-electric-wiser-window-door-sensor",
+  "name": "Wiser Window/Door Sensor",
+  "slug": "schneider-electric-wiser-window-door-sensor",
+  "brand_name": "Schneider Electric Wiser",
+  "brand_slug": "schneider-electric-wiser",
+  "model": "CCT591011",
+  "summary": "Sensor detecting whether a door or window is opened or closed in Wiser.",
+  "product_type_slug": "smart-sensor",
+  "ecosystems": [],
+  "countries": [],
+  "official_website_url": "https://productinfo.se.com/wiser_home",
+  "sources": [
+   {
+    "_key": "schneider-electric-wiser-window-door-sensor-src0",
+    "title": "Wiser Home official product information",
+    "url": "https://productinfo.se.com/wiser_home",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|schneider-electric-wiser|schneider-electric-wiser-water-leakage-sensor",
+  "name": "Wiser Water Leakage Sensor",
+  "slug": "schneider-electric-wiser-water-leakage-sensor",
+  "brand_name": "Schneider Electric Wiser",
+  "brand_slug": "schneider-electric-wiser",
+  "model": "CCT592011",
+  "summary": "Sensor detecting water on a surface, with local sound alarm and Wiser reporting.",
+  "product_type_slug": "leak-detector",
+  "ecosystems": [],
+  "countries": [],
+  "official_website_url": "https://productinfo.se.com/wiser_home",
+  "sources": [
+   {
+    "_key": "schneider-electric-wiser-water-leakage-sensor-src0",
+    "title": "Wiser Home official product information",
+    "url": "https://productinfo.se.com/wiser_home",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|schneider-electric-wiser|schneider-electric-wiser-temperature-humidity-sensor",
+  "name": "Wiser Temperature/Humidity Sensor",
+  "slug": "schneider-electric-wiser-temperature-humidity-sensor",
+  "brand_name": "Schneider Electric Wiser",
+  "brand_slug": "schneider-electric-wiser",
+  "model": "CCT593011",
+  "summary": "Sensor measuring temperature and humidity for Wiser environmental control.",
+  "product_type_slug": "smart-sensor",
+  "ecosystems": [],
+  "countries": [],
+  "official_website_url": "https://productinfo.se.com/wiser_home",
+  "sources": [
+   {
+    "_key": "schneider-electric-wiser-temperature-humidity-sensor-src0",
+    "title": "Wiser Home official product information",
+    "url": "https://productinfo.se.com/wiser_home",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|schneider-electric-wiser|schneider-electric-wiser-smoke-alarm-battery",
+  "name": "Wiser Smoke Alarm Battery",
+  "slug": "schneider-electric-wiser-smoke-alarm-battery",
+  "brand_name": "Schneider Electric Wiser",
+  "brand_slug": "schneider-electric-wiser",
+  "model": "CCT599001",
+  "summary": "Battery smoke alarm with photoelectric and heat sensing and Wiser app notifications.",
+  "product_type_slug": "smart-sensor",
+  "ecosystems": [],
+  "countries": [],
+  "official_website_url": "https://productinfo.se.com/wiser_home",
+  "sources": [
+   {
+    "_key": "schneider-electric-wiser-smoke-alarm-battery-src0",
+    "title": "Wiser Home official product information",
+    "url": "https://productinfo.se.com/wiser_home",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|schneider-electric-wiser|schneider-electric-argus-motion-sensor-outdoor-360",
+  "name": "ARGUS Motion Sensor Outdoor 360",
+  "slug": "schneider-electric-argus-motion-sensor-outdoor-360",
+  "brand_name": "Schneider Electric Wiser",
+  "brand_slug": "schneider-electric-wiser",
+  "model": "CCT564114",
+  "summary": "Outdoor 360-degree motion sensor with lux measurement and temperature sensing.",
+  "product_type_slug": "smart-sensor",
+  "ecosystems": [],
+  "countries": [],
+  "official_website_url": "https://productinfo.se.com/wiser_home",
+  "sources": [
+   {
+    "_key": "schneider-electric-argus-motion-sensor-outdoor-360-src0",
+    "title": "Wiser Home official product information",
+    "url": "https://productinfo.se.com/wiser_home",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ }
+]

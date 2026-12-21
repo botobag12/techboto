@@ -1,0 +1,1586 @@
+[
+ {
+  "_id": "product-profile-flair-smart-vent",
+  "_type": "productProfile",
+  "title": "Flair Smart Vent",
+  "slug": {
+   "_type": "slug",
+   "current": "flair-smart-vent"
+  },
+  "brandSlug": "flair",
+  "productTypeSlug": "smart-controller",
+  "modelNumber": "Smart Vent",
+  "summary": "Motorised replacement vent that opens and closes to balance airflow room by room in a ducted central heating and cooling system.",
+  "body": [
+   {
+    "_key": "flair-smart-vent-h0",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "flair-smart-vent-h0s",
+      "_type": "span",
+      "text": "Our assessment",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "flair-smart-vent-p0",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "flair-smart-vent-p0s",
+      "_type": "span",
+      "text": "We recommend the Flair Smart Vent as our pick for a ducted home with rooms that run too hot or too cold, because it tackles the imbalance at the vent rather than asking one thermostat to fix every room. Flair states Smart Vents redirect airflow, integrate with existing thermostats and room sensors, and run on 2 C batteries for up to three years, with a 24VAC wired option.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "flair-smart-vent-h1",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "flair-smart-vent-h1s",
+      "_type": "span",
+      "text": "What to check before you buy",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "flair-smart-vent-p1",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "flair-smart-vent-p1s",
+      "_type": "span",
+      "text": "Measure every duct opening before ordering, because sizes can change from room to room and a size variant is not a different model. Every new Smart Vent home needs a Flair Bridge as hub, and every controlled room needs a Puck, an integrated smart thermostat or a supported room sensor. Smart Vents do not connect to Wi-Fi themselves; they talk to the Bridge over Flair 915 MHz radio. Matter, HomeKit and other platform support is Unknown unless Flair states it for your exact setup.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "ecosystems": [
+   "alexa",
+   "google-home"
+  ],
+  "protocols": [
+   "915 MHz"
+  ],
+  "compatibilityNotes": "Flair documents Amazon Alexa and Google Home voice control for its system, and integration with supported thermostats and room sensors; the vent itself needs a Flair Bridge or Bridge Pro. Matter, Apple Home and SmartThings status is Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+  "setupRequirements": [
+   "Ducted central heating or cooling with correctly measured vent sizes",
+   "Flair Bridge (or Bridge Pro) as hub",
+   "A Puck, integrated smart thermostat or supported room sensor in each controlled room"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the Flair Smart Vent as our pick for a ducted home with rooms that run too hot or too cold.",
+   "bestFor": [
+    "Room-by-room airflow balancing at the vent",
+    "Works alongside an existing thermostat",
+    "Battery or 24VAC wired power options stated by Flair"
+   ],
+   "notFor": [
+    "Bridge and per-room sensing are required, not optional",
+    "Vent size must be measured for every duct opening",
+    "No direct Wi-Fi; Matter/HomeKit Unknown"
+   ]
+  },
+  "strengths": [
+   "Room-by-room airflow balancing at the vent",
+   "Works alongside an existing thermostat",
+   "Battery or 24VAC wired power options stated by Flair"
+  ],
+  "considerations": [
+   "Bridge and per-room sensing are required, not optional",
+   "Vent size must be measured for every duct opening",
+   "No direct Wi-Fi; Matter/HomeKit Unknown"
+  ],
+  "faqs": [
+   {
+    "_key": "flair-smart-vent-faq0",
+    "question": "Does a Smart Vent need a Bridge?",
+    "answer": "Yes. Flair states every new home with Smart Vents needs a Bridge as its hub; Smart Vents do not connect to Wi-Fi themselves."
+   },
+   {
+    "_key": "flair-smart-vent-faq1",
+    "question": "Do I need a sensor in every room?",
+    "answer": "Every room with Smart Vents needs a temperature sensing device: a Flair Puck, an integrated smart thermostat or a supported room sensor."
+   },
+   {
+    "_key": "flair-smart-vent-faq2",
+    "question": "Does it work with Alexa and Google Home?",
+    "answer": "Flair states its system works with Amazon Alexa and Google Home for room-by-room voice control. Other platforms are Unknown."
+   }
+  ],
+  "seoTitle": "Flair Smart Vent Review: Our Recommendation and Compatibility Checks",
+  "seoDescription": "Our verdict on the Flair Smart Vent: key features, setup requirements, compatibility and the checks to make before buying.",
+  "verificationStatus": "verified",
+  "lastVerifiedAt": "2026-12-21",
+  "listingTier": "detailed",
+  "workflowStatus": "approved",
+  "targetMarkets": [
+   "UK",
+   "US",
+   "international"
+  ],
+  "sources": [
+   {
+    "_key": "flair-smart-vent-src0",
+    "title": "Flair product catalog",
+    "url": "https://flair.co/pages/catalog",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   },
+   {
+    "_key": "flair-smart-vent-src1",
+    "title": "Flair FAQ",
+    "url": "https://flair.co/pages/faq",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   },
+   {
+    "_key": "flair-smart-vent-src2",
+    "title": "Flair support: what devices do I need?",
+    "url": "https://support.flair.co/hc/en-us/articles/360045067472-What-Flair-devices-do-I-need",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "_id": "product-profile-flair-puck-2",
+  "_type": "productProfile",
+  "title": "Flair Puck 2",
+  "slug": {
+   "_type": "slug",
+   "current": "flair-puck-2"
+  },
+  "brandSlug": "flair",
+  "productTypeSlug": "smart-sensor",
+  "modelNumber": "Puck 2",
+  "summary": "Wireless temperature sensor and thermostat that controls Flair Smart Vents, or a mini-split, window or portable air conditioner by infrared.",
+  "body": [
+   {
+    "_key": "flair-puck-2-h0",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "flair-puck-2-h0s",
+      "_type": "span",
+      "text": "Our assessment",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "flair-puck-2-p0",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "flair-puck-2-p0s",
+      "_type": "span",
+      "text": "We recommend the Flair Puck 2 as our pick where one device should sense the room for Smart Vent zoning and also replace a mini-split handheld remote. Flair states it monitors temperature and humidity, twists to adjust temperature manually, works with 275+ brands of mini-splits, window and portable units with a standard infrared remote, and runs wire-free on 2 AAA batteries through a Bridge or plugged in Solo Mode for ductless control.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "flair-puck-2-h1",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "flair-puck-2-h1s",
+      "_type": "span",
+      "text": "What to check before you buy",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "flair-puck-2-p1",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "flair-puck-2-p1s",
+      "_type": "span",
+      "text": "For Smart Vent zoning a Bridge is required so Pucks can run wire-free; Solo Mode without a Bridge is for mini-splits only and the Puck must stay plugged in. Puck 2 is not a gateway for other Pucks, unlike the first-generation Puck. Check your air conditioner has a standard infrared remote whose display shows the settings being sent. Matter and HomeKit status is Unknown.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "ecosystems": [
+   "alexa",
+   "google-home"
+  ],
+  "protocols": [
+   "Wi-Fi",
+   "915 MHz",
+   "Infrared"
+  ],
+  "compatibilityNotes": "Flair documents Amazon Alexa and Google Home voice control. With a Bridge the Puck uses Flair 915 MHz radio; in Solo Mode it joins 2.4 GHz Wi-Fi and controls one ductless unit by infrared. Matter, Apple Home and SmartThings status is Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+  "setupRequirements": [
+   "One Puck 2 per mini-split head unit, or per Smart Vent room needing sensing",
+   "Flair Bridge for Smart Vent zoning or battery wire-free use",
+   "Standard infrared remote on the ductless unit, or a Flair Smart Vent system"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the Flair Puck 2 as our pick where one device should sense the room for Smart Vent zoning and also replace a mini-split handheld remote.",
+   "bestFor": [
+    "Temperature and humidity sensing with a manual dial",
+    "Infrared control of mini-splits, window and portable units",
+    "Wire-free with a Bridge, or Solo Mode plugged in"
+   ],
+   "notFor": [
+    "Bridge required for Smart Vent zoning and battery use",
+    "Not a gateway for other Pucks",
+    "Matter/HomeKit Unknown; infrared is one-way"
+   ]
+  },
+  "strengths": [
+   "Temperature and humidity sensing with a manual dial",
+   "Infrared control of mini-splits, window and portable units",
+   "Wire-free with a Bridge, or Solo Mode plugged in"
+  ],
+  "considerations": [
+   "Bridge required for Smart Vent zoning and battery use",
+   "Not a gateway for other Pucks",
+   "Matter/HomeKit Unknown; infrared is one-way"
+  ],
+  "faqs": [
+   {
+    "_key": "flair-puck-2-faq0",
+    "question": "Does Puck 2 need a Bridge?",
+    "answer": "For Smart Vent zoning, yes. For a mini-split it can run in Solo Mode plugged into power, or wire-free through a Bridge."
+   },
+   {
+    "_key": "flair-puck-2-faq1",
+    "question": "Can Puck 2 act as a gateway for other Pucks?",
+    "answer": "No. Flair states gateway mode was a first-generation Puck feature only; use a Bridge for a multi-device system."
+   },
+   {
+    "_key": "flair-puck-2-faq2",
+    "question": "Which air conditioners does it control?",
+    "answer": "Flair states mini-splits, window and portable units with a standard infrared remote; incremental remotes without a settings display are not compatible."
+   }
+  ],
+  "seoTitle": "Flair Puck 2 Review: Our Recommendation and Compatibility Checks",
+  "seoDescription": "Our verdict on the Flair Puck 2: key features, setup requirements, compatibility and the checks to make before buying.",
+  "verificationStatus": "verified",
+  "lastVerifiedAt": "2026-12-21",
+  "listingTier": "detailed",
+  "workflowStatus": "approved",
+  "targetMarkets": [
+   "UK",
+   "US",
+   "international"
+  ],
+  "sources": [
+   {
+    "_key": "flair-puck-2-src0",
+    "title": "Flair Puck 2 official product page",
+    "url": "https://flair.co/products/puck-2",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   },
+   {
+    "_key": "flair-puck-2-src1",
+    "title": "Flair product catalog",
+    "url": "https://flair.co/pages/catalog",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   },
+   {
+    "_key": "flair-puck-2-src2",
+    "title": "Flair FAQ",
+    "url": "https://flair.co/pages/faq",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "_id": "product-profile-keen-home-smart-vent",
+  "_type": "productProfile",
+  "title": "Keen Home Smart Vent",
+  "slug": {
+   "_type": "slug",
+   "current": "keen-home-smart-vent"
+  },
+  "brandSlug": "keen-home",
+  "productTypeSlug": "smart-controller",
+  "modelNumber": "Smart Vent",
+  "summary": "LEGACY WARNING: Zigbee motorised smart vent whose connected features depend on Keen Home cloud and app services concluding 20 March 2026.",
+  "body": [
+   {
+    "_key": "keen-home-smart-vent-h0",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "keen-home-smart-vent-h0s",
+      "_type": "span",
+      "text": "Our assessment",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "keen-home-smart-vent-p0",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "keen-home-smart-vent-p0s",
+      "_type": "span",
+      "text": "We would not choose the Keen Home Smart Vent for a new system. Keen Home pioneered residential smart vents, with embedded temperature and pressure sensing redirecting airflow room by room, but its own service announcement discontinues cloud-based support and app services, with access to connected features and remote functionality concluding on Friday 20 March 2026. That removes the basis for recommending a new purchase, however good the hardware was.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "keen-home-smart-vent-h1",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "keen-home-smart-vent-h1s",
+      "_type": "span",
+      "text": "What to check before you buy",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "keen-home-smart-vent-p1",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "keen-home-smart-vent-p1s",
+      "_type": "span",
+      "text": "Existing owners should read the official announcement, note the 20 March 2026 conclusion date, and plan how heating and cooling will be controlled once connected features stop; do not expand the system assuming support continues. Whether any vent keeps working locally through a third-party Zigbee hub after that date is Unknown from verified official sources, so do not buy on that assumption. Vent sizes are variants, not separate models.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "ecosystems": [
+   "smartthings",
+   "zigbee"
+  ],
+  "protocols": [
+   "Zigbee"
+  ],
+  "compatibilityNotes": "Keen Home documented Zigbee communication through its Smart Bridge, with SmartThings among its integration partners. After cloud and app services conclude on 20 March 2026, what keeps working is Unknown from verified official sources; treat every connected feature as at risk. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+  "setupRequirements": [
+   "Existing Keen Home system only; do not buy new",
+   "Keen Home Smart Bridge or a documented partner hub",
+   "A replacement zoning plan before 20 March 2026"
+  ],
+  "verdict": {
+   "stance": "insufficient-evidence",
+   "headline": "Legacy warning: do not buy new",
+   "recommendation": "We would not choose the Keen Home Smart Vent new; existing owners should plan a replacement zoning approach before cloud and app services conclude on 20 March 2026.",
+   "bestFor": [
+    "Historically capable room-by-room vent hardware",
+    "Embedded temperature and pressure sensing",
+    "Existing owners can check the official end date and plan ahead"
+   ],
+   "notFor": [
+    "LEGACY WARNING: cloud and app services conclude 20 March 2026",
+    "Post-shutdown local control is Unknown",
+    "Do not expand the system"
+   ]
+  },
+  "strengths": [
+   "Historically capable room-by-room vent hardware",
+   "Embedded temperature and pressure sensing",
+   "Existing owners can check the official end date and plan ahead"
+  ],
+  "considerations": [
+   "LEGACY WARNING: cloud and app services conclude 20 March 2026",
+   "Post-shutdown local control is Unknown",
+   "Do not expand the system"
+  ],
+  "faqs": [
+   {
+    "_key": "keen-home-smart-vent-faq0",
+    "question": "Is Keen Home still supported?",
+    "answer": "Keen Home states it will discontinue cloud-based support and app services, with connected features and remote functionality concluding on Friday 20 March 2026."
+   },
+   {
+    "_key": "keen-home-smart-vent-faq1",
+    "question": "Should I buy Keen Home Smart Vents now?",
+    "answer": "No. We would not recommend a new purchase while the services the system depends on are being discontinued."
+   },
+   {
+    "_key": "keen-home-smart-vent-faq2",
+    "question": "Will the vents work locally after the shutdown?",
+    "answer": "Unknown from verified official sources. Do not assume third-party Zigbee hub control will keep working."
+   }
+  ],
+  "seoTitle": "Keen Home Smart Vent Review: Our Recommendation and Compatibility Checks",
+  "seoDescription": "Our verdict on the Keen Home Smart Vent: key features, setup requirements, compatibility and the checks to make before buying.",
+  "verificationStatus": "disputed",
+  "lastVerifiedAt": "2026-12-21",
+  "listingTier": "detailed",
+  "workflowStatus": "approved",
+  "targetMarkets": [
+   "UK",
+   "US",
+   "international"
+  ],
+  "sources": [
+   {
+    "_key": "keen-home-smart-vent-src0",
+    "title": "Keen Home products service announcement",
+    "url": "https://keenhome.io/pages/keen-home-products-service-announcement",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   },
+   {
+    "_key": "keen-home-smart-vent-src1",
+    "title": "Keen Home zoning products",
+    "url": "https://keenhome.io/collections/products",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   },
+   {
+    "_key": "keen-home-smart-vent-src2",
+    "title": "Keen Home Smart Vent",
+    "url": "https://keenhome.io/products/smart-vent",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "_id": "product-profile-keen-home-temp-sensor",
+  "_type": "productProfile",
+  "title": "Keen Home Temp Sensor",
+  "slug": {
+   "_type": "slug",
+   "current": "keen-home-temp-sensor"
+  },
+  "brandSlug": "keen-home",
+  "productTypeSlug": "smart-sensor",
+  "modelNumber": "Temp Sensor",
+  "summary": "LEGACY WARNING: room temperature and humidity sensor for the Keen zoning system, whose cloud and app services conclude 20 March 2026.",
+  "body": [
+   {
+    "_key": "keen-home-temp-sensor-h0",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "keen-home-temp-sensor-h0s",
+      "_type": "span",
+      "text": "Our assessment",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "keen-home-temp-sensor-p0",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "keen-home-temp-sensor-p0s",
+      "_type": "span",
+      "text": "We would not choose the Keen Home Temp Sensor for a new system. It detects temperature and humidity in individual rooms and, with Smart Vents, creates a virtual thermostat in any room, but it belongs to a platform whose cloud-based support and app services Keen Home is discontinuing, concluding 20 March 2026. A sensor is only as useful as the system reading it.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "keen-home-temp-sensor-h1",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "keen-home-temp-sensor-h1s",
+      "_type": "span",
+      "text": "What to check before you buy",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "keen-home-temp-sensor-p1",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "keen-home-temp-sensor-p1s",
+      "_type": "span",
+      "text": "Existing owners should read the official service announcement and plan replacement room sensing before the conclusion date. Whether the sensor pairs usefully with a third-party Zigbee hub afterwards is Unknown from verified official sources, so do not buy spares on that assumption.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "ecosystems": [
+   "zigbee"
+  ],
+  "protocols": [
+   "Zigbee"
+  ],
+  "compatibilityNotes": "The Temp Sensor belongs to the Keen Home Zigbee zoning system. After cloud and app services conclude on 20 March 2026, any third-party hub use is Unknown from verified official sources. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+  "setupRequirements": [
+   "Existing Keen Home zoning system only; do not buy new",
+   "Keen Home Smart Bridge and Smart Vents",
+   "A replacement sensing plan before 20 March 2026"
+  ],
+  "verdict": {
+   "stance": "insufficient-evidence",
+   "headline": "Legacy warning: do not buy new",
+   "recommendation": "We would not choose the Keen Home Temp Sensor new; it depends on services concluding 20 March 2026.",
+   "bestFor": [
+    "Room temperature and humidity detection",
+    "Virtual thermostat with Smart Vents",
+    "Existing owners can plan ahead from the official announcement"
+   ],
+   "notFor": [
+    "LEGACY WARNING: cloud and app services conclude 20 March 2026",
+    "Post-shutdown hub use is Unknown",
+    "Useless without the Keen system reading it"
+   ]
+  },
+  "strengths": [
+   "Room temperature and humidity detection",
+   "Virtual thermostat with Smart Vents",
+   "Existing owners can plan ahead from the official announcement"
+  ],
+  "considerations": [
+   "LEGACY WARNING: cloud and app services conclude 20 March 2026",
+   "Post-shutdown hub use is Unknown",
+   "Useless without the Keen system reading it"
+  ],
+  "faqs": [
+   {
+    "_key": "keen-home-temp-sensor-faq0",
+    "question": "What does the Temp Sensor measure?",
+    "answer": "Keen Home states it detects temperature and humidity in individual rooms."
+   },
+   {
+    "_key": "keen-home-temp-sensor-faq1",
+    "question": "Is it still supported?",
+    "answer": "Keen Home cloud and app services conclude on 20 March 2026; read the official announcement before relying on it."
+   },
+   {
+    "_key": "keen-home-temp-sensor-faq2",
+    "question": "Should I buy one now?",
+    "answer": "No. We would not recommend buying into a system whose connected services are ending."
+   }
+  ],
+  "seoTitle": "Keen Home Temp Sensor Review: Our Recommendation and Compatibility Checks",
+  "seoDescription": "Our verdict on the Keen Home Temp Sensor: key features, setup requirements, compatibility and the checks to make before buying.",
+  "verificationStatus": "disputed",
+  "lastVerifiedAt": "2026-12-21",
+  "listingTier": "detailed",
+  "workflowStatus": "approved",
+  "targetMarkets": [
+   "UK",
+   "US",
+   "international"
+  ],
+  "sources": [
+   {
+    "_key": "keen-home-temp-sensor-src0",
+    "title": "Keen Home products service announcement",
+    "url": "https://keenhome.io/pages/keen-home-products-service-announcement",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   },
+   {
+    "_key": "keen-home-temp-sensor-src1",
+    "title": "Keen Home zoning products",
+    "url": "https://keenhome.io/collections/products",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   },
+   {
+    "_key": "keen-home-temp-sensor-src2",
+    "title": "Keen Home Smart Vent",
+    "url": "https://keenhome.io/products/smart-vent",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "_id": "product-profile-sensibo-air",
+  "_type": "productProfile",
+  "title": "Sensibo Air",
+  "slug": {
+   "_type": "slug",
+   "current": "sensibo-air"
+  },
+  "brandSlug": "sensibo",
+  "productTypeSlug": "smart-controller",
+  "modelNumber": "Air",
+  "summary": "Wi-Fi infrared controller that makes a remote-controlled air conditioner or heat pump smart, with temperature and humidity sensing and Apple Home support.",
+  "body": [
+   {
+    "_key": "sensibo-air-h0",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "sensibo-air-h0s",
+      "_type": "span",
+      "text": "Our assessment",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "sensibo-air-p0",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "sensibo-air-p0s",
+      "_type": "span",
+      "text": "We recommend the Sensibo Air as our pick for most homes smartening an existing split, window or portable air conditioner, because it keeps the unit you own and replaces only its remote. Sensibo states it works with any air conditioner or heat pump with a remote control, adds app control, 7-day schedules, Climate React and geofencing over 2.4 GHz Wi-Fi, and is Apple HomeKit certified alongside Alexa, Google Home and SmartThings.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "sensibo-air-h1",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "sensibo-air-h1s",
+      "_type": "span",
+      "text": "What to check before you buy",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "sensibo-air-p1",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "sensibo-air-p1s",
+      "_type": "span",
+      "text": "Plan one unit per air conditioner, a powered spot with line of sight to the infrared receiver, and remember infrared is one-way: the controller cannot read the unit's true state the way a wired adapter can. Room Sensors work with Air and Air PRO, not Sky. Matter status is Unknown unless Sensibo states it for your exact unit.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "ecosystems": [
+   "alexa",
+   "google-home",
+   "apple-home",
+   "smartthings"
+  ],
+  "protocols": [
+   "Wi-Fi",
+   "Infrared",
+   "Bluetooth LE"
+  ],
+  "compatibilityNotes": "Sensibo documents Google Home, Amazon Alexa, Apple HomeKit, SmartThings, IFTTT and an open API for Sensibo Air. Matter status is Unknown. Infrared control needs line of sight to the air conditioner receiver. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+  "setupRequirements": [
+   "Air conditioner or heat pump with an infrared remote",
+   "2.4 GHz Wi-Fi and USB power",
+   "Line of sight to the unit receiver; one Sensibo per air conditioner"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the Sensibo Air as our pick for most homes smartening an existing remote-controlled air conditioner.",
+   "bestFor": [
+    "Apple Home, Alexa, Google Home and SmartThings documented",
+    "Schedules, Climate React and geofencing",
+    "Optional Room Sensor for presence and room sensing"
+   ],
+   "notFor": [
+    "One unit per air conditioner",
+    "Infrared is one-way; line of sight needed",
+    "Matter status Unknown"
+   ]
+  },
+  "strengths": [
+   "Apple Home, Alexa, Google Home and SmartThings documented",
+   "Schedules, Climate React and geofencing",
+   "Optional Room Sensor for presence and room sensing"
+  ],
+  "considerations": [
+   "One unit per air conditioner",
+   "Infrared is one-way; line of sight needed",
+   "Matter status Unknown"
+  ],
+  "faqs": [
+   {
+    "_key": "sensibo-air-faq0",
+    "question": "Does Sensibo Air support Apple Home?",
+    "answer": "Yes. Sensibo states Sensibo Air is Apple HomeKit certified. Sensibo Sky does not support HomeKit."
+   },
+   {
+    "_key": "sensibo-air-faq1",
+    "question": "How many units do I need?",
+    "answer": "One Sensibo unit per air conditioner or heat pump you want to control."
+   },
+   {
+    "_key": "sensibo-air-faq2",
+    "question": "Does it need a subscription?",
+    "answer": "Sensibo states a device works without a subscription; its Energy Saver Plan is optional."
+   }
+  ],
+  "seoTitle": "Sensibo Air Review: Our Recommendation and Compatibility Checks",
+  "seoDescription": "Our verdict on the Sensibo Air: key features, setup requirements, compatibility and the checks to make before buying.",
+  "verificationStatus": "verified",
+  "lastVerifiedAt": "2026-12-21",
+  "listingTier": "detailed",
+  "workflowStatus": "approved",
+  "targetMarkets": [
+   "UK",
+   "US",
+   "international"
+  ],
+  "sources": [
+   {
+    "_key": "sensibo-air-src0",
+    "title": "Sensibo Air official product page",
+    "url": "https://sensibo.com/products/sensibo-air",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   },
+   {
+    "_key": "sensibo-air-src1",
+    "title": "Sensibo official website",
+    "url": "https://sensibo.com",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   },
+   {
+    "_key": "sensibo-air-src2",
+    "title": "Sensibo support: what is free",
+    "url": "https://support.sensibo.com/products/what-is-free-with-sensibo/",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "_id": "product-profile-sensibo-air-pro",
+  "_type": "productProfile",
+  "title": "Sensibo Air PRO",
+  "slug": {
+   "_type": "slug",
+   "current": "sensibo-air-pro"
+  },
+  "brandSlug": "sensibo",
+  "productTypeSlug": "smart-controller",
+  "modelNumber": "Air PRO",
+  "summary": "Smart air conditioner controller with built-in air-quality monitoring (TVOC and CO2 equivalent) on top of Sensibo Air control.",
+  "body": [
+   {
+    "_key": "sensibo-air-pro-h0",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "sensibo-air-pro-h0s",
+      "_type": "span",
+      "text": "Our assessment",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "sensibo-air-pro-p0",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "sensibo-air-pro-p0s",
+      "_type": "span",
+      "text": "We recommend the Sensibo Air PRO as our pick where air-quality insight matters as well as control, because it adds TVOC and CO2-equivalent sensing and PureBoost to everything the Sensibo Air does. Sensibo states it controls any remote-controlled air conditioner or heat pump by infrared over 2.4 GHz Wi-Fi, with schedules, Climate React, geofencing, Alexa, Google Assistant, Siri, SmartThings and native Apple HomeKit integration.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "sensibo-air-pro-h1",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "sensibo-air-pro-h1s",
+      "_type": "span",
+      "text": "What to check before you buy",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "sensibo-air-pro-p1",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "sensibo-air-pro-p1s",
+      "_type": "span",
+      "text": "Treat the CO2 figure honestly: Sensibo describes CO2 equivalent derived using TVOC, not a dedicated CO2 sensor reading, so use it as a ventilation trend, not a laboratory measurement. One unit per air conditioner, line of sight for infrared, and Matter status is Unknown. The pre-existing Sensibo Sky remains the simpler controller where HomeKit and air-quality sensing do not matter.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "ecosystems": [
+   "alexa",
+   "google-home",
+   "apple-home",
+   "smartthings"
+  ],
+  "protocols": [
+   "Wi-Fi",
+   "Infrared",
+   "Bluetooth LE"
+  ],
+  "compatibilityNotes": "Sensibo documents Google Home, Amazon Alexa, Apple HomeKit, SmartThings, IFTTT and an open API for Air PRO, and Room Sensor and Door/Window Sensor add-ons over Bluetooth. Matter status is Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+  "setupRequirements": [
+   "Air conditioner or heat pump with an infrared remote",
+   "2.4 GHz Wi-Fi and USB power",
+   "Line of sight to the receiver; one unit per air conditioner"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the Sensibo Air PRO as our pick where air-quality insight matters as well as air conditioner control.",
+   "bestFor": [
+    "Built-in TVOC and CO2-equivalent air-quality monitoring",
+    "Apple Home, Alexa, Google Home and SmartThings documented",
+    "Room Sensor and Door/Window Sensor add-ons"
+   ],
+   "notFor": [
+    "CO2 is an equivalent estimate from TVOC, not a dedicated sensor",
+    "One unit per air conditioner; infrared is one-way",
+    "Matter status Unknown"
+   ]
+  },
+  "strengths": [
+   "Built-in TVOC and CO2-equivalent air-quality monitoring",
+   "Apple Home, Alexa, Google Home and SmartThings documented",
+   "Room Sensor and Door/Window Sensor add-ons"
+  ],
+  "considerations": [
+   "CO2 is an equivalent estimate from TVOC, not a dedicated sensor",
+   "One unit per air conditioner; infrared is one-way",
+   "Matter status Unknown"
+  ],
+  "faqs": [
+   {
+    "_key": "sensibo-air-pro-faq0",
+    "question": "What does Air PRO add over Air?",
+    "answer": "Sensibo states built-in air-quality monitoring (CO2 equivalent and TVOC sensing) and PureBoost on top of Sensibo Air control."
+   },
+   {
+    "_key": "sensibo-air-pro-faq1",
+    "question": "Does it support Apple Home?",
+    "answer": "Yes. Sensibo states Air PRO works natively with the Apple Home app."
+   },
+   {
+    "_key": "sensibo-air-pro-faq2",
+    "question": "Is the CO2 reading a true CO2 measurement?",
+    "answer": "Sensibo describes CO2 equivalent using TVOC, so treat it as an estimate and trend, not a dedicated CO2 sensor."
+   }
+  ],
+  "seoTitle": "Sensibo Air PRO Review: Our Recommendation and Compatibility Checks",
+  "seoDescription": "Our verdict on the Sensibo Air PRO: key features, setup requirements, compatibility and the checks to make before buying.",
+  "verificationStatus": "verified",
+  "lastVerifiedAt": "2026-12-21",
+  "listingTier": "detailed",
+  "workflowStatus": "approved",
+  "targetMarkets": [
+   "UK",
+   "US",
+   "international"
+  ],
+  "sources": [
+   {
+    "_key": "sensibo-air-pro-src0",
+    "title": "Sensibo Air PRO official product page",
+    "url": "https://sensibo.com/products/sensibo-air-pro",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   },
+   {
+    "_key": "sensibo-air-pro-src1",
+    "title": "Sensibo official website",
+    "url": "https://sensibo.com",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   },
+   {
+    "_key": "sensibo-air-pro-src2",
+    "title": "Sensibo support: what is free",
+    "url": "https://support.sensibo.com/products/what-is-free-with-sensibo/",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "_id": "product-profile-ambi-climate-2",
+  "_type": "productProfile",
+  "title": "Ambi Climate 2",
+  "slug": {
+   "_type": "slug",
+   "current": "ambi-climate-2"
+  },
+  "brandSlug": "ambi-climate",
+  "productTypeSlug": "smart-controller",
+  "modelNumber": "Ambi Climate 2",
+  "summary": "AVAILABILITY WARNING: infrared smart AC controller with multi-sensor comfort learning; current availability, app support and subscription terms could not be verified from the official website when checked.",
+  "body": [
+   {
+    "_key": "ambi-climate-2-h0",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "ambi-climate-2-h0s",
+      "_type": "span",
+      "text": "Our assessment",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "ambi-climate-2-p0",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "ambi-climate-2-p0s",
+      "_type": "span",
+      "text": "We cannot recommend the Ambi Climate 2 today, and the reason is evidence, not the idea. Ambi Climate controllers were built around learned comfort rather than a fixed set temperature, combining temperature, humidity, sunlight and weather inputs to auto-adjust an infrared air conditioner. But the official website could not be verified as reachable when this profile was checked, so current availability, app support and any Comfort AI subscription terms are Unknown.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "ambi-climate-2-h1",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "ambi-climate-2-h1s",
+      "_type": "span",
+      "text": "What to check before you buy",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "ambi-climate-2-p1",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "ambi-climate-2-p1s",
+      "_type": "span",
+      "text": "Before buying new or used, confirm with Ambi Labs that the official store and app are active in your country, whether Comfort AI needs a subscription on this model, and that your air conditioner remote is supported. Alexa and Google Assistant support has been stated for Ambi Climate models, but confirm the exact model and region; official Apple Home support is Unknown and should not be assumed. Do not pay a premium for a controller whose cloud may not answer.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "ecosystems": [
+   "alexa",
+   "google-home"
+  ],
+  "protocols": [
+   "Wi-Fi",
+   "Infrared"
+  ],
+  "compatibilityNotes": "Alexa and Google Assistant support has been stated for Ambi Climate models; exact-model, region and current app status are Unknown because the official website could not be verified as reachable when checked. Apple Home and Matter status is Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+  "setupRequirements": [
+   "Written confirmation from Ambi Labs of current store, app and subscription status",
+   "Air conditioner with a supported infrared remote",
+   "2.4 GHz Wi-Fi (confirm for your exact unit)"
+  ],
+  "verdict": {
+   "stance": "insufficient-evidence",
+   "headline": "Availability warning: verify support first",
+   "recommendation": "We would not choose the Ambi Climate 2 until Ambi Labs confirms current availability, app support and subscription terms in your country.",
+   "bestFor": [
+    "Distinctive learned-comfort approach to AC control",
+    "Multi-sensor inputs beyond a single temperature",
+    "Existing owners should verify app status before replacing"
+   ],
+   "notFor": [
+    "AVAILABILITY WARNING: official website not verified as reachable",
+    "App, store and subscription status Unknown",
+    "Apple Home/Matter Unknown; do not assume"
+   ]
+  },
+  "strengths": [
+   "Distinctive learned-comfort approach to AC control",
+   "Multi-sensor inputs beyond a single temperature",
+   "Existing owners should verify app status before replacing"
+  ],
+  "considerations": [
+   "AVAILABILITY WARNING: official website not verified as reachable",
+   "App, store and subscription status Unknown",
+   "Apple Home/Matter Unknown; do not assume"
+  ],
+  "faqs": [
+   {
+    "_key": "ambi-climate-2-faq0",
+    "question": "Is Ambi Climate currently supported?",
+    "answer": "Unknown. Confirm current store availability, app support and subscription terms with Ambi Labs before purchase; the official website could not be verified as reachable when checked."
+   },
+   {
+    "_key": "ambi-climate-2-faq1",
+    "question": "Does it work with Alexa and Google Assistant?",
+    "answer": "Support has been stated for Ambi Climate models, but confirm the exact model, region and current app status before buying."
+   },
+   {
+    "_key": "ambi-climate-2-faq2",
+    "question": "Does it support Apple Home?",
+    "answer": "Unknown from verified official sources. Do not assume official HomeKit support."
+   }
+  ],
+  "seoTitle": "Ambi Climate 2 Review: Our Recommendation and Compatibility Checks",
+  "seoDescription": "Our verdict on the Ambi Climate 2: key features, setup requirements, compatibility and the checks to make before buying.",
+  "verificationStatus": "disputed",
+  "lastVerifiedAt": "2026-12-21",
+  "listingTier": "detailed",
+  "workflowStatus": "approved",
+  "targetMarkets": [
+   "UK",
+   "US",
+   "international"
+  ],
+  "sources": [
+   {
+    "_key": "ambi-climate-2-src0",
+    "title": "Ambi Climate official website (could not be verified as reachable when checked)",
+    "url": "https://www.ambiclimate.com",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "_id": "product-profile-ambi-climate-mini",
+  "_type": "productProfile",
+  "title": "Ambi Climate Mini",
+  "slug": {
+   "_type": "slug",
+   "current": "ambi-climate-mini"
+  },
+  "brandSlug": "ambi-climate",
+  "productTypeSlug": "smart-controller",
+  "modelNumber": "Mini",
+  "summary": "AVAILABILITY WARNING: compact infrared smart AC and heat pump controller; current availability, app support and subscription terms could not be verified from the official website when checked.",
+  "body": [
+   {
+    "_key": "ambi-climate-mini-h0",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "ambi-climate-mini-h0s",
+      "_type": "span",
+      "text": "Our assessment",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "ambi-climate-mini-p0",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "ambi-climate-mini-p0s",
+      "_type": "span",
+      "text": "We cannot recommend the Ambi Climate Mini today, and the reason is evidence, not the idea. Ambi Climate controllers were built around learned comfort rather than a fixed set temperature, combining temperature, humidity, sunlight and weather inputs to auto-adjust an infrared air conditioner. But the official website could not be verified as reachable when this profile was checked, so current availability, app support and any Comfort AI subscription terms are Unknown.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "ambi-climate-mini-h1",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "ambi-climate-mini-h1s",
+      "_type": "span",
+      "text": "What to check before you buy",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "ambi-climate-mini-p1",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "ambi-climate-mini-p1s",
+      "_type": "span",
+      "text": "Before buying new or used, confirm with Ambi Labs that the official store and app are active in your country, whether Comfort AI needs a subscription on this model, and that your air conditioner remote is supported. Alexa and Google Assistant support has been stated for Ambi Climate models, but confirm the exact model and region; official Apple Home support is Unknown and should not be assumed. Do not pay a premium for a controller whose cloud may not answer.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "ecosystems": [
+   "alexa",
+   "google-home"
+  ],
+  "protocols": [
+   "Wi-Fi",
+   "Infrared"
+  ],
+  "compatibilityNotes": "Alexa and Google Assistant support has been stated for Ambi Climate models; exact-model, region and current app status are Unknown because the official website could not be verified as reachable when checked. Apple Home and Matter status is Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+  "setupRequirements": [
+   "Written confirmation from Ambi Labs of current store, app and subscription status",
+   "Air conditioner with a supported infrared remote",
+   "2.4 GHz Wi-Fi (confirm for your exact unit)"
+  ],
+  "verdict": {
+   "stance": "insufficient-evidence",
+   "headline": "Availability warning: verify support first",
+   "recommendation": "We would not choose the Ambi Climate Mini until Ambi Labs confirms current availability, app support and subscription terms in your country.",
+   "bestFor": [
+    "Distinctive learned-comfort approach to AC control",
+    "Multi-sensor inputs beyond a single temperature",
+    "Existing owners should verify app status before replacing"
+   ],
+   "notFor": [
+    "AVAILABILITY WARNING: official website not verified as reachable",
+    "App, store and subscription status Unknown",
+    "Apple Home/Matter Unknown; do not assume"
+   ]
+  },
+  "strengths": [
+   "Distinctive learned-comfort approach to AC control",
+   "Multi-sensor inputs beyond a single temperature",
+   "Existing owners should verify app status before replacing"
+  ],
+  "considerations": [
+   "AVAILABILITY WARNING: official website not verified as reachable",
+   "App, store and subscription status Unknown",
+   "Apple Home/Matter Unknown; do not assume"
+  ],
+  "faqs": [
+   {
+    "_key": "ambi-climate-mini-faq0",
+    "question": "Is Ambi Climate currently supported?",
+    "answer": "Unknown. Confirm current store availability, app support and subscription terms with Ambi Labs before purchase; the official website could not be verified as reachable when checked."
+   },
+   {
+    "_key": "ambi-climate-mini-faq1",
+    "question": "Does it work with Alexa and Google Assistant?",
+    "answer": "Support has been stated for Ambi Climate models, but confirm the exact model, region and current app status before buying."
+   },
+   {
+    "_key": "ambi-climate-mini-faq2",
+    "question": "Does it support Apple Home?",
+    "answer": "Unknown from verified official sources. Do not assume official HomeKit support."
+   }
+  ],
+  "seoTitle": "Ambi Climate Mini Review: Our Recommendation and Compatibility Checks",
+  "seoDescription": "Our verdict on the Ambi Climate Mini: key features, setup requirements, compatibility and the checks to make before buying.",
+  "verificationStatus": "disputed",
+  "lastVerifiedAt": "2026-12-21",
+  "listingTier": "detailed",
+  "workflowStatus": "approved",
+  "targetMarkets": [
+   "UK",
+   "US",
+   "international"
+  ],
+  "sources": [
+   {
+    "_key": "ambi-climate-mini-src0",
+    "title": "Ambi Climate official website (could not be verified as reachable when checked)",
+    "url": "https://www.ambiclimate.com",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "_id": "product-profile-bold-elite",
+  "_type": "productProfile",
+  "title": "Bold Elite",
+  "slug": {
+   "_type": "slug",
+   "current": "bold-elite"
+  },
+  "brandSlug": "bold",
+  "productTypeSlug": "smart-lock",
+  "modelNumber": "Elite",
+  "summary": "SKG*** certified keyhole-free smart cylinder for euro-profile doors, activated by phone, backup PIN or Clicker, then turned by knob.",
+  "body": [
+   {
+    "_key": "bold-elite-h0",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "bold-elite-h0s",
+      "_type": "span",
+      "text": "Our assessment",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "bold-elite-p0",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "bold-elite-p0s",
+      "_type": "span",
+      "text": "We recommend the Bold Elite as our pick for a European or UK euro-profile door where removing the keyhole entirely appeals, because it replaces the cylinder itself with an SKG*** certified smart cylinder rather than turning an existing key. Bold states Auto Entry with the phone in your pocket, a personal backup PIN, scheduled access and access history, Matter certification with Google Home and Homey, and battery life up to three years, or up to eight years in Battery Save Mode.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "bold-elite-h1",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "bold-elite-h1s",
+      "_type": "span",
+      "text": "What to check before you buy",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "bold-elite-p1",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "bold-elite-p1s",
+      "_type": "span",
+      "text": "Measure both sides of your existing euro-profile cylinder and order the correct size; sizes and colours are variants, not separate models. The lock is manual after activation: someone at the door turns the knob, so Bold Connect remote activation still needs a person at the door to complete entry. Remote status, alerts and activation away from home need Bold Connect. The electronics knob must stay indoors, so it is not for exposed outdoor gates. Alexa, Apple Home and SmartThings support through Matter is Unknown for your exact controller until verified.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "ecosystems": [
+   "google-home",
+   "matter"
+  ],
+  "protocols": [
+   "Bluetooth",
+   "Matter"
+  ],
+  "compatibilityNotes": "Bold documents Bluetooth phone access, backup PIN and Clicker activation, Matter certification, Google Home and Homey for Bold Elite, with Bold Connect adding Wi-Fi remote activation, alerts and live status. Alexa, Apple Home and SmartThings via a specific Matter controller are Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+  "setupRequirements": [
+   "Euro-profile cylinder door, measured for correct size",
+   "Bold app account; phone, backup PIN or Clicker for activation",
+   "Bold Connect for remote activation, alerts and live status"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the Bold Elite as our pick for a euro-profile door where removing the keyhole entirely appeals.",
+   "bestFor": [
+    "SKG*** certified cylinder with no keyhole to pick or drill",
+    "Phone, backup PIN and Clicker access; scheduled sharing",
+    "Matter certified; Google Home and Homey documented"
+   ],
+   "notFor": [
+    "Euro-profile doors only; measure cylinder size first",
+    "Manual knob turn after activation, even remotely",
+    "Remote features need Bold Connect; other Matter platforms Unknown"
+   ]
+  },
+  "strengths": [
+   "SKG*** certified cylinder with no keyhole to pick or drill",
+   "Phone, backup PIN and Clicker access; scheduled sharing",
+   "Matter certified; Google Home and Homey documented"
+  ],
+  "considerations": [
+   "Euro-profile doors only; measure cylinder size first",
+   "Manual knob turn after activation, even remotely",
+   "Remote features need Bold Connect; other Matter platforms Unknown"
+  ],
+  "faqs": [
+   {
+    "_key": "bold-elite-faq0",
+    "question": "Does Bold Elite fit my door?",
+    "answer": "Bold states it fits most doors with a euro-profile cylinder in eight sizes; measure inside and outside cylinder length first."
+   },
+   {
+    "_key": "bold-elite-faq1",
+    "question": "Do I need Bold Connect?",
+    "answer": "No for local Bluetooth, PIN or Clicker access. Bold Connect adds remote activation, smart alerts and live locked status over Wi-Fi."
+   },
+   {
+    "_key": "bold-elite-faq2",
+    "question": "What if my phone battery dies?",
+    "answer": "Bold states a personal backup PIN can be used without the phone, and the Bold Clicker gives button-press access."
+   }
+  ],
+  "seoTitle": "Bold Elite Review: Our Recommendation and Compatibility Checks",
+  "seoDescription": "Our verdict on the Bold Elite: key features, setup requirements, compatibility and the checks to make before buying.",
+  "verificationStatus": "verified",
+  "lastVerifiedAt": "2026-12-21",
+  "listingTier": "detailed",
+  "workflowStatus": "approved",
+  "targetMarkets": [
+   "UK",
+   "US",
+   "international"
+  ],
+  "sources": [
+   {
+    "_key": "bold-elite-src0",
+    "title": "Bold Elite official product page",
+    "url": "https://boldsmartlock.com/en-uk/products/bold-elite",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   },
+   {
+    "_key": "bold-elite-src1",
+    "title": "Bold official website",
+    "url": "https://boldsmartlock.com/en-uk",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   },
+   {
+    "_key": "bold-elite-src2",
+    "title": "Bold how-to guide",
+    "url": "https://boldsmartlock.com/en-uk/how-to-guide",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "_id": "product-profile-bold-connect",
+  "_type": "productProfile",
+  "title": "Bold Connect",
+  "slug": {
+   "_type": "slug",
+   "current": "bold-connect"
+  },
+  "brandSlug": "bold",
+  "productTypeSlug": "smart-hub",
+  "modelNumber": "Connect",
+  "summary": "Wi-Fi bridge that puts Bold smart locks online for remote activation, smart alerts and live locked status.",
+  "body": [
+   {
+    "_key": "bold-connect-h0",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "bold-connect-h0s",
+      "_type": "span",
+      "text": "Our assessment",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "bold-connect-p0",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "bold-connect-p0s",
+      "_type": "span",
+      "text": "We recommend Bold Connect as our pick alongside a Bold Elite where remote access matters, because the lock alone only talks Bluetooth to a nearby phone. Bold states Connect adds remote activation, smart alerts and live locked status, keeps the lock online so events sync without someone at the door, and can act as a controller for systems such as garage doors or garden gates in controller mode.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "bold-connect-h1",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "bold-connect-h1s",
+      "_type": "span",
+      "text": "What to check before you buy",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "bold-connect-p1",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "bold-connect-p1s",
+      "_type": "span",
+      "text": "Place it within Bluetooth range of the lock, on Wi-Fi and mains power, and remember what it cannot do: it activates the lock remotely, but a person at the door must still turn the knob to enter. Without Connect, updates only appear when a phone with the Bold app comes within Bluetooth range. Exact Matter-controller and platform behaviour beyond Bold documented Google Home and Homey lock integration is Unknown.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "ecosystems": [
+   "google-home"
+  ],
+  "protocols": [
+   "Wi-Fi",
+   "Bluetooth"
+  ],
+  "compatibilityNotes": "Bold documents Connect as the Wi-Fi bridge for Bold locks, adding remote activation, alerts and live status; the lock itself documents Google Home, Homey and Matter. Other platform behaviour through Connect is Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+  "setupRequirements": [
+   "A Bold smart lock within Bluetooth range",
+   "Wi-Fi network and mains power near the door",
+   "Bold app account"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend Bold Connect as our pick alongside a Bold Elite where remote access, alerts and live status matter.",
+   "bestFor": [
+    "Remote activation away from home",
+    "Smart alerts and live locked status",
+    "Controller mode for gates or garage doors, per Bold"
+   ],
+   "notFor": [
+    "Only useful with a Bold lock; placement within Bluetooth range",
+    "A person must still turn the knob to enter",
+    "Other platform behaviour Unknown"
+   ]
+  },
+  "strengths": [
+   "Remote activation away from home",
+   "Smart alerts and live locked status",
+   "Controller mode for gates or garage doors, per Bold"
+  ],
+  "considerations": [
+   "Only useful with a Bold lock; placement within Bluetooth range",
+   "A person must still turn the knob to enter",
+   "Other platform behaviour Unknown"
+  ],
+  "faqs": [
+   {
+    "_key": "bold-connect-faq0",
+    "question": "Do I need Bold Connect to use a Bold lock?",
+    "answer": "No. The lock works locally by Bluetooth, backup PIN or Clicker. Connect adds remote activation, alerts and live status."
+   },
+   {
+    "_key": "bold-connect-faq1",
+    "question": "Can Connect unlock the door fully remotely?",
+    "answer": "It activates the lock remotely, but someone at the door must turn the knob to complete entry."
+   },
+   {
+    "_key": "bold-connect-faq2",
+    "question": "Where should it be placed?",
+    "answer": "Near the door, within Bluetooth range of the lock, on Wi-Fi and mains power."
+   }
+  ],
+  "seoTitle": "Bold Connect Review: Our Recommendation and Compatibility Checks",
+  "seoDescription": "Our verdict on the Bold Connect: key features, setup requirements, compatibility and the checks to make before buying.",
+  "verificationStatus": "verified",
+  "lastVerifiedAt": "2026-12-21",
+  "listingTier": "detailed",
+  "workflowStatus": "approved",
+  "targetMarkets": [
+   "UK",
+   "US",
+   "international"
+  ],
+  "sources": [
+   {
+    "_key": "bold-connect-src0",
+    "title": "Bold official website",
+    "url": "https://boldsmartlock.com/en-uk",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   },
+   {
+    "_key": "bold-connect-src1",
+    "title": "Bold how to install Bold Connect",
+    "url": "https://boldsmartlock.com/blog/how-to-install-your-bold-connect",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   },
+   {
+    "_key": "bold-connect-src2",
+    "title": "Bold Elite official product page",
+    "url": "https://boldsmartlock.com/en-uk/products/bold-elite",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ }
+]

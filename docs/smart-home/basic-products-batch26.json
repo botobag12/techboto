@@ -1,0 +1,1197 @@
+[
+  {
+    "entity_type": "product",
+    "identity_key": "product|tedee|tedee-go",
+    "name": "Tedee GO",
+    "slug": "tedee-go",
+    "brand_name": "Tedee",
+    "brand_slug": "tedee",
+    "model": "GO",
+    "summary": "Earlier DIY retrofit key-turner for European cylinders with Matter over Thread per Tedee; cylinder emergency-function and flat-key checks mandatory.",
+    "product_type_slug": "smart-lock",
+    "ecosystems": [
+      "matter"
+    ],
+    "countries": [],
+    "official_website_url": "https://tedee.com/shop/",
+    "sources": [
+      {
+        "_key": "tedee-go-src0",
+        "title": "Tedee official shop",
+        "url": "https://tedee.com/shop/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|tedee|tedee-bridge",
+    "name": "Tedee Bridge",
+    "slug": "tedee-bridge",
+    "brand_name": "Tedee",
+    "brand_slug": "tedee",
+    "model": "Bridge",
+    "summary": "Wi-Fi bridge linking Tedee locks/keypads by Bluetooth to cloud platforms and remote control; regional plug type (e.g. Type G UK) mandatory.",
+    "product_type_slug": "smart-hub",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "countries": [],
+    "official_website_url": "https://tedee.com/shop/",
+    "sources": [
+      {
+        "_key": "tedee-bridge-src0",
+        "title": "Tedee official shop",
+        "url": "https://tedee.com/shop/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|tedee|tedee-keypad",
+    "name": "Tedee Keypad",
+    "slug": "tedee-keypad",
+    "brand_name": "Tedee",
+    "brand_slug": "tedee",
+    "model": "Keypad",
+    "summary": "Wireless outdoor PIN keypad for Tedee PRO/GO locks; one lock per keypad, Bluetooth range and mounting position must be checked.",
+    "product_type_slug": "smart-controller",
+    "ecosystems": [],
+    "countries": [],
+    "official_website_url": "https://tedee.com/shop/",
+    "sources": [
+      {
+        "_key": "tedee-keypad-src0",
+        "title": "Tedee official shop",
+        "url": "https://tedee.com/shop/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|tedee|tedee-keypad-pro",
+    "name": "Tedee Keypad PRO",
+    "slug": "tedee-keypad-pro",
+    "brand_name": "Tedee",
+    "brand_slug": "tedee",
+    "model": "Keypad PRO",
+    "summary": "Biometric PIN/fingerprint keypad for Tedee PRO and GO(2), up to 100 PINs per Tedee; one lock at a time, outdoor mounting checks apply.",
+    "product_type_slug": "smart-controller",
+    "ecosystems": [],
+    "countries": [],
+    "official_website_url": "https://tedee.com/knowledge-base/tedee-keypad-pro/",
+    "sources": [
+      {
+        "_key": "tedee-keypad-pro-src0",
+        "title": "Tedee Keypad PRO official guide",
+        "url": "https://tedee.com/knowledge-base/tedee-keypad-pro/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|tedee|tedee-door-sensor",
+    "name": "Tedee Door Sensor",
+    "slug": "tedee-door-sensor",
+    "brand_name": "Tedee",
+    "brand_slug": "tedee",
+    "model": "Door Sensor (TDSV1.0)",
+    "summary": "Indoor Bluetooth door open/closed sensor for Tedee PRO/GO2/GO preventing locking on an open door; remote status needs Bridge.",
+    "product_type_slug": "smart-sensor",
+    "ecosystems": [],
+    "countries": [],
+    "official_website_url": "https://tedee.com/product-info/door-sensor/",
+    "sources": [
+      {
+        "_key": "tedee-door-sensor-src0",
+        "title": "Tedee Door Sensor official info",
+        "url": "https://tedee.com/product-info/door-sensor/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|tedee|tedee-dry-contact",
+    "name": "Tedee Dry Contact",
+    "slug": "tedee-dry-contact",
+    "brand_name": "Tedee",
+    "brand_slug": "tedee",
+    "model": "Dry Contact",
+    "summary": "Wired module controlling Tedee GO2/PRO from switches/alarm/access systems via Bluetooth; professional installation intended.",
+    "product_type_slug": "home-automation-device",
+    "ecosystems": [],
+    "countries": [],
+    "official_website_url": "https://tedee.com/product-info/tedee-dry-contact/",
+    "sources": [
+      {
+        "_key": "tedee-dry-contact-src0",
+        "title": "Tedee Dry Contact official info",
+        "url": "https://tedee.com/product-info/tedee-dry-contact/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|tedee|tedee-blebox-relay-module",
+    "name": "BleBox Relay Module (Tedee)",
+    "slug": "tedee-blebox-relay-module",
+    "brand_name": "Tedee",
+    "brand_slug": "tedee",
+    "model": "BleBox relay module",
+    "summary": "Relay module sold by Tedee to unlock shared entrances, garage doors and gates via the Tedee app; wiring/load checks mandatory.",
+    "product_type_slug": "home-automation-device",
+    "ecosystems": [],
+    "countries": [],
+    "official_website_url": "https://tedee.com/shop/",
+    "sources": [
+      {
+        "_key": "tedee-blebox-relay-module-src0",
+        "title": "Tedee official shop",
+        "url": "https://tedee.com/shop/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|tedee|tedee-pro-adapter",
+    "name": "Adapter for Tedee PRO",
+    "slug": "tedee-pro-adapter",
+    "brand_name": "Tedee",
+    "brand_slug": "tedee",
+    "model": "Adapter for Tedee PRO",
+    "summary": "Installation adapter to fit Tedee PRO on various lock hardware standards; exact standard/colour must match your cylinder/door.",
+    "product_type_slug": "smart-lock",
+    "ecosystems": [],
+    "countries": [],
+    "official_website_url": "https://tedee.com/shop/",
+    "sources": [
+      {
+        "_key": "tedee-pro-adapter-src0",
+        "title": "Tedee official shop",
+        "url": "https://tedee.com/shop/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|tedee|tedee-bar",
+    "name": "Tedee Bar",
+    "slug": "tedee-bar",
+    "brand_name": "Tedee",
+    "brand_slug": "tedee",
+    "model": "Tedee bar",
+    "summary": "Key adapter allowing Tedee GO installation on a compatible cylinder; cylinder compatibility must be confirmed first.",
+    "product_type_slug": "smart-lock",
+    "ecosystems": [],
+    "countries": [],
+    "official_website_url": "https://tedee.com/shop/",
+    "sources": [
+      {
+        "_key": "tedee-bar-src0",
+        "title": "Tedee official shop",
+        "url": "https://tedee.com/shop/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|tedee|tedee-go2-z-wave",
+    "name": "Tedee GO2 Z-Wave",
+    "slug": "tedee-go2-z-wave",
+    "brand_name": "Tedee",
+    "brand_slug": "tedee",
+    "model": "GO2 Z-Wave",
+    "summary": "Z-Wave variant of GO2 joining a Z-Wave controller as an end node per Tedee; regional Z-Wave frequency and cylinder checks mandatory.",
+    "product_type_slug": "smart-lock",
+    "ecosystems": [
+      "z-wave"
+    ],
+    "countries": [],
+    "official_website_url": "https://tedee.com/smart-home-integrations/",
+    "sources": [
+      {
+        "_key": "tedee-go2-z-wave-src0",
+        "title": "Tedee integrations (official)",
+        "url": "https://tedee.com/smart-home-integrations/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|igloohome|igloohome-deadbolt-2s",
+    "name": "igloohome Deadbolt 2S",
+    "slug": "igloohome-deadbolt-2s",
+    "brand_name": "igloohome",
+    "brand_slug": "igloohome",
+    "model": "Deadbolt 2S (IGB4)",
+    "summary": "Smart deadbolt with offline algoPIN, Bluetooth keys and physical key; deadbolt prep and Bridge-for-remote checks apply.",
+    "product_type_slug": "smart-lock",
+    "ecosystems": [],
+    "countries": [],
+    "official_website_url": "https://www.igloohome.co/developers",
+    "sources": [
+      {
+        "_key": "igloohome-deadbolt-2s-src0",
+        "title": "igloohome supported devices (official)",
+        "url": "https://www.igloohome.co/developers",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|igloohome|igloohome-deadbolt-go",
+    "name": "igloohome Deadbolt Go",
+    "slug": "igloohome-deadbolt-go",
+    "brand_name": "igloohome",
+    "brand_slug": "igloohome",
+    "model": "Deadbolt Go (DBX1/DBX2)",
+    "summary": "Fingerprint smart deadbolt in igloohome's range; exact SKU, door prep and regional availability must be confirmed.",
+    "product_type_slug": "smart-lock",
+    "ecosystems": [],
+    "countries": [],
+    "official_website_url": "https://www.igloohome.co/solutions/co-living",
+    "sources": [
+      {
+        "_key": "igloohome-deadbolt-go-src0",
+        "title": "igloohome co-living solutions (official)",
+        "url": "https://www.igloohome.co/solutions/co-living",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|igloohome|igloohome-retrofit-lock",
+    "name": "igloohome Retrofit Lock",
+    "slug": "igloohome-retrofit-lock",
+    "brand_name": "igloohome",
+    "brand_slug": "igloohome",
+    "model": "Retrofit Lock (OE1X)",
+    "summary": "Retrofit lock for single/Euro-cylinder doors keeping existing hardware; cylinder type and door fit are mandatory checks.",
+    "product_type_slug": "smart-lock",
+    "ecosystems": [],
+    "countries": [],
+    "official_website_url": "https://www.igloohome.co/developers",
+    "sources": [
+      {
+        "_key": "igloohome-retrofit-lock-src0",
+        "title": "igloohome supported devices (official)",
+        "url": "https://www.igloohome.co/developers",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|igloohome|igloohome-push-pull-mortise",
+    "name": "igloohome Push-Pull Mortise",
+    "slug": "igloohome-push-pull-mortise",
+    "brand_name": "igloohome",
+    "brand_slug": "igloohome",
+    "model": "Push-Pull Mortise (MP1F)",
+    "summary": "Push-pull handle mortise lock with algoPIN/Bluetooth access; mortise dimensions, handing and thickness must match.",
+    "product_type_slug": "smart-lock",
+    "ecosystems": [],
+    "countries": [],
+    "official_website_url": "https://www.igloohome.co/developers",
+    "sources": [
+      {
+        "_key": "igloohome-push-pull-mortise-src0",
+        "title": "igloohome supported devices (official)",
+        "url": "https://www.igloohome.co/developers",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|igloohome|igloohome-mortise-2",
+    "name": "igloohome Mortise 2",
+    "slug": "igloohome-mortise-2",
+    "brand_name": "igloohome",
+    "brand_slug": "igloohome",
+    "model": "Mortise 2 (IGM3)",
+    "summary": "Smart mortise lock below Mortise 2+ with PIN/Bluetooth/RFID access; mortise fit and regional variant checks mandatory.",
+    "product_type_slug": "smart-lock",
+    "ecosystems": [],
+    "countries": [],
+    "official_website_url": "https://www.igloohome.co/developers",
+    "sources": [
+      {
+        "_key": "igloohome-mortise-2-src0",
+        "title": "igloohome supported devices (official)",
+        "url": "https://www.igloohome.co/developers",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|igloohome|igloohome-lever-mortise",
+    "name": "igloohome Lever Mortise",
+    "slug": "igloohome-lever-mortise",
+    "brand_name": "igloohome",
+    "brand_slug": "igloohome",
+    "model": "Lever Mortise (ML5X)",
+    "summary": "Lever-handle mortise lock for commercial/common doors; mortise case, handing and fire-door rules must be checked.",
+    "product_type_slug": "smart-lock",
+    "ecosystems": [],
+    "countries": [],
+    "official_website_url": "https://www.igloohome.co/developers",
+    "sources": [
+      {
+        "_key": "igloohome-lever-mortise-src0",
+        "title": "igloohome supported devices (official)",
+        "url": "https://www.igloohome.co/developers",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|igloohome|igloohome-gate-lock",
+    "name": "igloohome Gate Lock",
+    "slug": "igloohome-gate-lock",
+    "brand_name": "igloohome",
+    "brand_slug": "igloohome",
+    "model": "Gate Lock (RM2)",
+    "summary": "Outdoor IP65 gate/rim lock with algoPIN access; gate material, weather exposure and mounting checks apply.",
+    "product_type_slug": "smart-lock",
+    "ecosystems": [],
+    "countries": [],
+    "official_website_url": "https://www.igloohome.co/developers",
+    "sources": [
+      {
+        "_key": "igloohome-gate-lock-src0",
+        "title": "igloohome supported devices (official)",
+        "url": "https://www.igloohome.co/developers",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|igloohome|igloohome-gate-lock-fingerprint",
+    "name": "igloohome Gate Lock Fingerprint",
+    "slug": "igloohome-gate-lock-fingerprint",
+    "brand_name": "igloohome",
+    "brand_slug": "igloohome",
+    "model": "Gate Lock Fingerprint (RM2F)",
+    "summary": "Fingerprint variant of igloohome's outdoor gate lock; gate fit and weather rating for exact SKU must be confirmed.",
+    "product_type_slug": "smart-lock",
+    "ecosystems": [],
+    "countries": [],
+    "official_website_url": "https://www.igloohome.co/developers",
+    "sources": [
+      {
+        "_key": "igloohome-gate-lock-fingerprint-src0",
+        "title": "igloohome supported devices (official)",
+        "url": "https://www.igloohome.co/developers",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|igloohome|igloohome-keybox-3",
+    "name": "igloohome Keybox 3",
+    "slug": "igloohome-keybox-3",
+    "brand_name": "igloohome",
+    "brand_slug": "igloohome",
+    "model": "Keybox 3 (IGK3)",
+    "summary": "Weatherproof smart lockbox for key handover with algoPIN/Bluetooth; mounting surface and Bridge range checks apply.",
+    "product_type_slug": "smart-lock",
+    "ecosystems": [],
+    "countries": [],
+    "official_website_url": "https://www.igloohome.co/developers",
+    "sources": [
+      {
+        "_key": "igloohome-keybox-3-src0",
+        "title": "igloohome supported devices (official)",
+        "url": "https://www.igloohome.co/developers",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|igloohome|igloohome-keybox-3e",
+    "name": "igloohome Keybox 3E",
+    "slug": "igloohome-keybox-3e",
+    "brand_name": "igloohome",
+    "brand_slug": "igloohome",
+    "model": "Keybox 3E (SK3E)",
+    "summary": "RFID-enabled keybox variant for managed key handover; exact credential and regional availability checks apply.",
+    "product_type_slug": "smart-lock",
+    "ecosystems": [],
+    "countries": [],
+    "official_website_url": "https://www.igloohome.co/developers",
+    "sources": [
+      {
+        "_key": "igloohome-keybox-3e-src0",
+        "title": "igloohome supported devices (official)",
+        "url": "https://www.igloohome.co/developers",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|igloohome|igloohome-padlock-2e",
+    "name": "igloohome Padlock 2E",
+    "slug": "igloohome-padlock-2e",
+    "brand_name": "igloohome",
+    "brand_slug": "igloohome",
+    "model": "Padlock 2E (SP2E)",
+    "summary": "RFID-enabled heavy-duty smart padlock with algoPIN/Bluetooth; shackle/hasp fit and outdoor rating must be checked.",
+    "product_type_slug": "smart-lock",
+    "ecosystems": [],
+    "countries": [],
+    "official_website_url": "https://www.igloohome.co/developers",
+    "sources": [
+      {
+        "_key": "igloohome-padlock-2e-src0",
+        "title": "igloohome supported devices (official)",
+        "url": "https://www.igloohome.co/developers",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|igloohome|igloohome-lockbox",
+    "name": "igloohome Lockbox",
+    "slug": "igloohome-lockbox",
+    "brand_name": "igloohome",
+    "brand_slug": "igloohome",
+    "model": "Lockbox",
+    "summary": "Heavy-duty lockbox storing keys/access cards on site per igloohome; mounting and access-method checks apply.",
+    "product_type_slug": "smart-lock",
+    "ecosystems": [],
+    "countries": [],
+    "official_website_url": "https://www.igloohome.co/solutions/short-term-rental",
+    "sources": [
+      {
+        "_key": "igloohome-lockbox-src0",
+        "title": "igloohome short-term rental solutions (official)",
+        "url": "https://www.igloohome.co/solutions/short-term-rental",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|igloohome|igloohome-bridge",
+    "name": "igloohome Bridge",
+    "slug": "igloohome-bridge",
+    "brand_name": "igloohome",
+    "brand_slug": "igloohome",
+    "model": "Bridge",
+    "summary": "Wi-Fi bridge for remote unlock/status of selected igloohome locks within short Bluetooth range; WPA/WPA2 routers only per igloohome.",
+    "product_type_slug": "smart-hub",
+    "ecosystems": [],
+    "countries": [],
+    "official_website_url": "https://www.igloohome.co/products/bridge",
+    "sources": [
+      {
+        "_key": "igloohome-bridge-src0",
+        "title": "igloohome Bridge (official)",
+        "url": "https://www.igloohome.co/products/bridge",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|igloohome|igloohome-rim-lock-wooden-doors",
+    "name": "igloohome Rim Lock for Wooden Doors",
+    "slug": "igloohome-rim-lock-wooden-doors",
+    "brand_name": "igloohome",
+    "brand_slug": "igloohome",
+    "model": "Rim Lock Wooden Doors (RW1X)",
+    "summary": "Surface-mount rim lock for wooden doors with algoPIN/Bluetooth; door material, thickness and handing checks mandatory.",
+    "product_type_slug": "smart-lock",
+    "ecosystems": [],
+    "countries": [],
+    "official_website_url": "https://www.igloohome.co/developers",
+    "sources": [
+      {
+        "_key": "igloohome-rim-lock-wooden-doors-src0",
+        "title": "igloohome supported devices (official)",
+        "url": "https://www.igloohome.co/developers",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|igloohome|igloohome-rim-lock-metal-gates",
+    "name": "igloohome Rim Lock for Metal Gates",
+    "slug": "igloohome-rim-lock-metal-gates",
+    "brand_name": "igloohome",
+    "brand_slug": "igloohome",
+    "model": "Rim Lock Metal Gates (IGR1)",
+    "summary": "Rim lock for metal gates in igloohome's range; gate construction, weather exposure and mounting checks mandatory.",
+    "product_type_slug": "smart-lock",
+    "ecosystems": [],
+    "countries": [],
+    "official_website_url": "https://www.igloohome.co/products/bridge",
+    "sources": [
+      {
+        "_key": "igloohome-rim-lock-metal-gates-src0",
+        "title": "igloohome Bridge (official)",
+        "url": "https://www.igloohome.co/products/bridge",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|ultraloq|ultraloq-bolt-pro",
+    "name": "ULTRALOQ Bolt Pro",
+    "slug": "ultraloq-bolt-pro",
+    "brand_name": "Ultraloq",
+    "brand_slug": "ultraloq",
+    "model": "Bolt Pro",
+    "summary": "Matter-over-Thread deadbolt with Aliro wallet tap, fingerprint, PIN, app and key; US deadbolt prep and wallet/region checks mandatory.",
+    "product_type_slug": "smart-lock",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "google-home",
+      "smartthings"
+    ],
+    "countries": [],
+    "official_website_url": "https://ultraloq.com/blogs/news/ultraloq-next-generation-smart-lock-collection",
+    "sources": [
+      {
+        "_key": "ultraloq-bolt-pro-src0",
+        "title": "ULTRALOQ next-generation collection (official)",
+        "url": "https://ultraloq.com/blogs/news/ultraloq-next-generation-smart-lock-collection",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|ultraloq|ultraloq-latch-5-pro",
+    "name": "ULTRALOQ Latch 5 Pro",
+    "slug": "ultraloq-latch-5-pro",
+    "brand_name": "Ultraloq",
+    "brand_slug": "ultraloq",
+    "model": "Latch 5 Pro",
+    "summary": "Matter-over-Thread lever lock with Aliro wallet tap for side/office/garage doors; lever-door prep and handing checks mandatory.",
+    "product_type_slug": "smart-lock",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "google-home",
+      "smartthings"
+    ],
+    "countries": [],
+    "official_website_url": "https://ultraloq.com/blogs/news/ultraloq-next-generation-smart-lock-collection",
+    "sources": [
+      {
+        "_key": "ultraloq-latch-5-pro-src0",
+        "title": "ULTRALOQ next-generation collection (official)",
+        "url": "https://ultraloq.com/blogs/news/ultraloq-next-generation-smart-lock-collection",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|ultraloq|ultraloq-bolt-nfc",
+    "name": "ULTRALOQ Bolt NFC",
+    "slug": "ultraloq-bolt-nfc",
+    "brand_name": "Ultraloq",
+    "brand_slug": "ultraloq",
+    "model": "Bolt NFC",
+    "summary": "Tap-to-unlock deadbolt with Apple HomeKey/NFC per ULTRALOQ; US deadbolt prep and phone/watch compatibility checks apply.",
+    "product_type_slug": "smart-lock",
+    "ecosystems": [
+      "apple-home"
+    ],
+    "countries": [],
+    "official_website_url": "https://ultraloq.com/",
+    "sources": [
+      {
+        "_key": "ultraloq-bolt-nfc-src0",
+        "title": "ULTRALOQ official site",
+        "url": "https://ultraloq.com/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|ultraloq|ultraloq-bolt-se",
+    "name": "ULTRALOQ Bolt SE",
+    "slug": "ultraloq-bolt-se",
+    "brand_name": "Ultraloq",
+    "brand_slug": "ultraloq",
+    "model": "Bolt SE",
+    "summary": "Essential fingerprint deadbolt with Wi-Fi or Matter-over-Thread variants; exact connectivity variant and US door prep must be confirmed.",
+    "product_type_slug": "smart-lock",
+    "ecosystems": [
+      "matter"
+    ],
+    "countries": [],
+    "official_website_url": "https://ultraloq.com/products/bolt-se",
+    "sources": [
+      {
+        "_key": "ultraloq-bolt-se-src0",
+        "title": "ULTRALOQ Bolt SE official page",
+        "url": "https://ultraloq.com/products/bolt-se",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|ultraloq|ultraloq-bolt-z-wave",
+    "name": "ULTRALOQ Bolt Z-Wave",
+    "slug": "ultraloq-bolt-z-wave",
+    "brand_name": "Ultraloq",
+    "brand_slug": "ultraloq",
+    "model": "Bolt Z-Wave",
+    "summary": "Z-Wave 800 smart deadbolt requiring a compatible Z-Wave hub; regional frequency, hub features and US door prep checks mandatory.",
+    "product_type_slug": "smart-lock",
+    "ecosystems": [
+      "z-wave"
+    ],
+    "countries": [],
+    "official_website_url": "https://ultraloq.com/products/bolt-z-wave",
+    "sources": [
+      {
+        "_key": "ultraloq-bolt-z-wave-src0",
+        "title": "ULTRALOQ Bolt Z-Wave official page",
+        "url": "https://ultraloq.com/products/bolt-z-wave",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|ultraloq|ultraloq-bolt-matter-fingerprint",
+    "name": "ULTRALOQ Bolt Matter Fingerprint",
+    "slug": "ultraloq-bolt-matter-fingerprint",
+    "brand_name": "Ultraloq",
+    "brand_slug": "ultraloq",
+    "model": "Bolt Matter Fingerprint Edition",
+    "summary": "Matter-over-Thread fingerprint deadbolt in ULTRALOQ's range; Thread border router and US deadbolt prep checks apply.",
+    "product_type_slug": "smart-lock",
+    "ecosystems": [
+      "matter"
+    ],
+    "countries": [],
+    "official_website_url": "https://ultraloq.com/",
+    "sources": [
+      {
+        "_key": "ultraloq-bolt-matter-fingerprint-src0",
+        "title": "ULTRALOQ official site",
+        "url": "https://ultraloq.com/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|ultraloq|ultraloq-latch-5-fingerprint",
+    "name": "ULTRALOQ Latch 5 Fingerprint",
+    "slug": "ultraloq-latch-5-fingerprint",
+    "brand_name": "Ultraloq",
+    "brand_slug": "ultraloq",
+    "model": "Latch 5 Fingerprint",
+    "summary": "Fingerprint lever lock for lever-style doors; handing, bore/backset and current availability must be confirmed.",
+    "product_type_slug": "smart-lock",
+    "ecosystems": [],
+    "countries": [],
+    "official_website_url": "https://ultraloq.com/",
+    "sources": [
+      {
+        "_key": "ultraloq-latch-5-fingerprint-src0",
+        "title": "ULTRALOQ official site",
+        "url": "https://ultraloq.com/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|ultraloq|ultraloq-latch-5-nfc",
+    "name": "ULTRALOQ Latch 5 NFC",
+    "slug": "ultraloq-latch-5-nfc",
+    "brand_name": "Ultraloq",
+    "brand_slug": "ultraloq",
+    "model": "Latch 5 NFC",
+    "summary": "NFC tap lever lock for lever-style doors; phone/watch/card compatibility and door prep checks apply.",
+    "product_type_slug": "smart-lock",
+    "ecosystems": [],
+    "countries": [],
+    "official_website_url": "https://ultraloq.com/",
+    "sources": [
+      {
+        "_key": "ultraloq-latch-5-nfc-src0",
+        "title": "ULTRALOQ official site",
+        "url": "https://ultraloq.com/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|ultraloq|ultraloq-latch-3",
+    "name": "ULTRALOQ Latch 3",
+    "slug": "ultraloq-latch-3",
+    "brand_name": "Ultraloq",
+    "brand_slug": "ultraloq",
+    "model": "Latch 3",
+    "summary": "Matter + Apple HomeKey smart lever lock per ULTRALOQ; lever-door prep, region and controller checks mandatory.",
+    "product_type_slug": "smart-lock",
+    "ecosystems": [
+      "matter",
+      "apple-home"
+    ],
+    "countries": [],
+    "official_website_url": "https://ultraloq.com/en-ca/products/latch-3",
+    "sources": [
+      {
+        "_key": "ultraloq-latch-3-src0",
+        "title": "ULTRALOQ Latch 3 official page",
+        "url": "https://ultraloq.com/en-ca/products/latch-3",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|ultraloq|ultraloq-latch-7",
+    "name": "ULTRALOQ Latch 7",
+    "slug": "ultraloq-latch-7",
+    "brand_name": "Ultraloq",
+    "brand_slug": "ultraloq",
+    "model": "Latch 7",
+    "summary": "Lever smart lock in ULTRALOQ's eligible range; exact features, door prep and regional availability are Unknown until confirmed.",
+    "product_type_slug": "smart-lock",
+    "ecosystems": [],
+    "countries": [],
+    "official_website_url": "https://ultraloq.com/pages/back-to-school",
+    "sources": [
+      {
+        "_key": "ultraloq-latch-7-src0",
+        "title": "ULTRALOQ official range page",
+        "url": "https://ultraloq.com/pages/back-to-school",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|ultraloq|ultraloq-u-bolt-pro-bluetooth",
+    "name": "ULTRALOQ U-Bolt Pro Bluetooth",
+    "slug": "ultraloq-u-bolt-pro-bluetooth",
+    "brand_name": "Ultraloq",
+    "brand_slug": "ultraloq",
+    "model": "U-Bolt Pro (Bluetooth)",
+    "summary": "Bluetooth fingerprint deadbolt generation below the WiFi model; remote access and platform status Unknown without exact-SKU confirmation.",
+    "product_type_slug": "smart-lock",
+    "ecosystems": [],
+    "countries": [],
+    "official_website_url": "https://ultraloq.com/",
+    "sources": [
+      {
+        "_key": "ultraloq-u-bolt-pro-bluetooth-src0",
+        "title": "ULTRALOQ official site",
+        "url": "https://ultraloq.com/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|ultraloq|ultraloq-u-bolt-z-wave",
+    "name": "ULTRALOQ U-Bolt Z-Wave",
+    "slug": "ultraloq-u-bolt-z-wave",
+    "brand_name": "Ultraloq",
+    "brand_slug": "ultraloq",
+    "model": "U-Bolt Z-Wave",
+    "summary": "Z-Wave U-Bolt series deadbolt for hub-based systems; regional frequency, hub support and US door prep checks mandatory.",
+    "product_type_slug": "smart-lock",
+    "ecosystems": [
+      "z-wave"
+    ],
+    "countries": [],
+    "official_website_url": "https://ultraloq.com/",
+    "sources": [
+      {
+        "_key": "ultraloq-u-bolt-z-wave-src0",
+        "title": "ULTRALOQ official site",
+        "url": "https://ultraloq.com/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|lockly|lockly-secure-plus",
+    "name": "Lockly Secure Plus",
+    "slug": "lockly-secure-plus",
+    "brand_name": "Lockly",
+    "brand_slug": "lockly",
+    "model": "Secure Plus",
+    "summary": "Bluetooth fingerprint deadbolt/latch with PIN Genie; remote/voice needs Secure Link hub, door type version must match.",
+    "product_type_slug": "smart-lock",
+    "ecosystems": [],
+    "countries": [],
+    "official_website_url": "https://lockly.com/collections/classics",
+    "sources": [
+      {
+        "_key": "lockly-secure-plus-src0",
+        "title": "Lockly Classics & Iconics (official)",
+        "url": "https://lockly.com/collections/classics",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|lockly|lockly-secure-proht",
+    "name": "Lockly Secure ProHT",
+    "slug": "lockly-secure-proht",
+    "brand_name": "Lockly",
+    "brand_slug": "lockly",
+    "model": "Secure ProHT",
+    "summary": "High-traffic Secure Pro deadbolt edition with doubled battery capacity per Lockly; door prep and version checks apply.",
+    "product_type_slug": "smart-lock",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "countries": [],
+    "official_website_url": "https://lockly.com/collections/classics",
+    "sources": [
+      {
+        "_key": "lockly-secure-proht-src0",
+        "title": "Lockly Classics & Iconics (official)",
+        "url": "https://lockly.com/collections/classics",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|lockly|lockly-vision-elite",
+    "name": "Lockly Vision Elite",
+    "slug": "lockly-vision-elite",
+    "brand_name": "Lockly",
+    "brand_slug": "lockly",
+    "model": "Vision Elite (PGD798NV)",
+    "summary": "Video smart lock with rechargeable battery, solar panel, night vision and fingerprint/PIN entry; Wi-Fi at door mandatory.",
+    "product_type_slug": "smart-lock",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "countries": [],
+    "official_website_url": "https://lockly.com/collections/classics",
+    "sources": [
+      {
+        "_key": "lockly-vision-elite-src0",
+        "title": "Lockly Classics & Iconics (official)",
+        "url": "https://lockly.com/collections/classics",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|lockly|lockly-vision-lux",
+    "name": "Lockly Vision Lux",
+    "slug": "lockly-vision-lux",
+    "brand_name": "Lockly",
+    "brand_slug": "lockly",
+    "model": "Vision Lux (PGD898)",
+    "summary": "Video smart lock in Lockly's Lux line; exact camera, power, door prep and regional SKU must be confirmed.",
+    "product_type_slug": "smart-lock",
+    "ecosystems": [],
+    "countries": [],
+    "official_website_url": "https://lockly.com/products/flex-touch-pro-retrofit-smart-lock",
+    "sources": [
+      {
+        "_key": "lockly-vision-lux-src0",
+        "title": "Lockly Flex Touch Pro official page",
+        "url": "https://lockly.com/products/flex-touch-pro-retrofit-smart-lock",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|lockly|lockly-vision-lux-plus",
+    "name": "Lockly Vision Lux+",
+    "slug": "lockly-vision-lux-plus",
+    "brand_name": "Lockly",
+    "brand_slug": "lockly",
+    "model": "Vision Lux+ (PGD898D)",
+    "summary": "Step-up Vision Lux video lock variant; exact features and door/region fit are Unknown until confirmed for the SKU.",
+    "product_type_slug": "smart-lock",
+    "ecosystems": [],
+    "countries": [],
+    "official_website_url": "https://lockly.com/products/flex-touch-pro-retrofit-smart-lock",
+    "sources": [
+      {
+        "_key": "lockly-vision-lux-plus-src0",
+        "title": "Lockly Flex Touch Pro official page",
+        "url": "https://lockly.com/products/flex-touch-pro-retrofit-smart-lock",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|lockly|lockly-guard-duo",
+    "name": "Lockly Guard Duo",
+    "slug": "lockly-guard-duo",
+    "brand_name": "Lockly",
+    "brand_slug": "lockly",
+    "model": "Guard Duo (PGD679D/PGD679L)",
+    "summary": "Guard-series smart lock in deadbolt/latch variants per Lockly model list; door type and exact features must be confirmed.",
+    "product_type_slug": "smart-lock",
+    "ecosystems": [],
+    "countries": [],
+    "official_website_url": "https://lockly.com/products/flex-touch-pro-retrofit-smart-lock",
+    "sources": [
+      {
+        "_key": "lockly-guard-duo-src0",
+        "title": "Lockly Flex Touch Pro official page",
+        "url": "https://lockly.com/products/flex-touch-pro-retrofit-smart-lock",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|lockly|lockly-guard-vision-latch",
+    "name": "Lockly Guard Vision Latch",
+    "slug": "lockly-guard-vision-latch",
+    "brand_name": "Lockly",
+    "brand_slug": "lockly",
+    "model": "Guard Vision Latch (PGD698)",
+    "summary": "Video latch lock in Lockly's Guard line; latch-door prep, Wi-Fi coverage and regional SKU checks mandatory.",
+    "product_type_slug": "smart-lock",
+    "ecosystems": [],
+    "countries": [],
+    "official_website_url": "https://lockly.com/products/flex-touch-pro-retrofit-smart-lock",
+    "sources": [
+      {
+        "_key": "lockly-guard-vision-latch-src0",
+        "title": "Lockly Flex Touch Pro official page",
+        "url": "https://lockly.com/products/flex-touch-pro-retrofit-smart-lock",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|lockly|lockly-flex-touch",
+    "name": "Lockly Flex Touch",
+    "slug": "lockly-flex-touch",
+    "brand_name": "Lockly",
+    "brand_slug": "lockly",
+    "model": "Flex Touch (PGD7Y)",
+    "summary": "Fingerprint deadbolt sold through retail channels per Lockly; single-cylinder/door prep and hub-for-remote checks apply.",
+    "product_type_slug": "smart-lock",
+    "ecosystems": [],
+    "countries": [],
+    "official_website_url": "https://lockly.com/pages/pressroom-flextouch",
+    "sources": [
+      {
+        "_key": "lockly-flex-touch-src0",
+        "title": "Lockly Flex Touch press room (official)",
+        "url": "https://lockly.com/pages/pressroom-flextouch",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|lockly|lockly-flex-touch-pro",
+    "name": "Lockly Flex Touch Pro",
+    "slug": "lockly-flex-touch-pro",
+    "brand_name": "Lockly",
+    "brand_slug": "lockly",
+    "model": "Flex Touch Pro (PGD7AW)",
+    "summary": "Retrofit fingerprint unit attaching to most common single-cylinder deadbolts with Secure Link hub; mortise/rim/double-cylinder excluded.",
+    "product_type_slug": "smart-lock",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "countries": [],
+    "official_website_url": "https://lockly.com/products/flex-touch-pro-retrofit-smart-lock",
+    "sources": [
+      {
+        "_key": "lockly-flex-touch-pro-src0",
+        "title": "Lockly Flex Touch Pro official page",
+        "url": "https://lockly.com/products/flex-touch-pro-retrofit-smart-lock",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|lockly|lockly-access-touch",
+    "name": "Lockly Access Touch",
+    "slug": "lockly-access-touch",
+    "brand_name": "Lockly",
+    "brand_slug": "lockly",
+    "model": "Access Touch (PGD7A)",
+    "summary": "Retrofit fingerprint reader attaching to an existing deadbolt; cylinder compatibility and hub-for-remote checks apply.",
+    "product_type_slug": "smart-lock",
+    "ecosystems": [],
+    "countries": [],
+    "official_website_url": "https://lockly.com/products/lockly-access-touch",
+    "sources": [
+      {
+        "_key": "lockly-access-touch-src0",
+        "title": "Lockly Access Touch official page",
+        "url": "https://lockly.com/products/lockly-access-touch",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|lockly|lockly-access-touch-pro",
+    "name": "Lockly Access Touch Pro",
+    "slug": "lockly-access-touch-pro",
+    "brand_name": "Lockly",
+    "brand_slug": "lockly",
+    "model": "Access Touch Pro (PGD7YW)",
+    "summary": "Wi-Fi fingerprint deadbolt with minimalist design per Lockly; door prep, thickness and regional SKU checks mandatory.",
+    "product_type_slug": "smart-lock",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "countries": [],
+    "official_website_url": "https://lockly.com/products/access-touch-pro-deadbolt",
+    "sources": [
+      {
+        "_key": "lockly-access-touch-pro-src0",
+        "title": "Lockly Access Touch Pro official page",
+        "url": "https://lockly.com/products/access-touch-pro-deadbolt",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|lockly|lockly-model-x",
+    "name": "Lockly Model X",
+    "slug": "lockly-model-x",
+    "brand_name": "Lockly",
+    "brand_slug": "lockly",
+    "model": "Model X (PGD7YAZ)",
+    "summary": "Sleek Flex Touch fingerprint deadbolt; door compatibility, thickness and hub-for-remote checks apply.",
+    "product_type_slug": "smart-lock",
+    "ecosystems": [],
+    "countries": [],
+    "official_website_url": "https://lockly.com/products/model-x",
+    "sources": [
+      {
+        "_key": "lockly-model-x-src0",
+        "title": "Lockly Model X official page",
+        "url": "https://lockly.com/products/model-x",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|lockly|lockly-secure-link-wi-fi-hub",
+    "name": "Lockly Secure Link Wi-Fi Hub",
+    "slug": "lockly-secure-link-wi-fi-hub",
+    "brand_name": "Lockly",
+    "brand_slug": "lockly",
+    "model": "Secure Link Wi-Fi Hub",
+    "summary": "Hub enabling remote control/voice for compatible Lockly locks; Matter only on latest Matter-supporting version with designated locks.",
+    "product_type_slug": "smart-hub",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "countries": [],
+    "official_website_url": "https://lockly.com/collections/classics",
+    "sources": [
+      {
+        "_key": "lockly-secure-link-wi-fi-hub-src0",
+        "title": "Lockly Classics & Iconics (official)",
+        "url": "https://lockly.com/collections/classics",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  }
+]

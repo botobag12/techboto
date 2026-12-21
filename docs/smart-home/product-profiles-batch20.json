@@ -1,0 +1,1530 @@
+[
+  {
+    "_id": "product-profile-tedee-pro",
+    "_type": "productProfile",
+    "title": "Tedee PRO Smart Lock",
+    "slug": {
+      "_type": "slug",
+      "current": "tedee-pro"
+    },
+    "brandSlug": "tedee",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "PRO",
+    "summary": "Premium retrofit key-turner smart lock for European-cylinder doors, with Apple Home locally and cloud platforms via the Tedee Bridge.",
+    "body": [
+      {
+        "_key": "tedee-pro-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "tedee-pro-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "tedee-pro-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "tedee-pro-p0s",
+            "_type": "span",
+            "text": "We recommend the Tedee PRO as our pick for a European-cylinder door where premium build and Apple Home matter most. Tedee positions it as its smallest, fastest, strongest lock, and its integrations page states Apple Home works with Tedee PRO only, while cloud systems such as Alexa and Google Home run through a Wi-Fi-connected Tedee Bridge.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "tedee-pro-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "tedee-pro-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "tedee-pro-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "tedee-pro-p1s",
+            "_type": "span",
+            "text": "Mandatory checks: confirm your door has a compatible European cylinder and order the correct installation hardware/adapter separately, as Tedee states; check cylinder protrusion, door swing and frame clearance, and your region's Bridge plug type (Type G for the UK). Matter status for the PRO is Unknown from official sources checked \u2014 do not assume the GO2's Matter support carries over.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [
+      "apple-home",
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Bluetooth",
+      "Wi-Fi"
+    ],
+    "compatibilityNotes": "Tedee documents Apple Home for Tedee PRO, and Alexa/Google Home and other cloud systems via the Tedee Bridge; Matter for this exact model is Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, door and cylinder type, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible European cylinder plus correct Tedee installation adapter/hardware",
+      "Tedee app account; Tedee Bridge for remote/cloud control",
+      "Apple Home hub for remote Apple Home control (optional)"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for European cylinders, with the checks below",
+      "recommendation": "We recommend the Tedee PRO as our pick for a European-cylinder door where premium build and Apple Home matter most.",
+      "bestFor": [
+        "Premium retrofit design; outside of door unchanged",
+        "Apple Home support documented by Tedee",
+        "Keypad PRO, Door Sensor and Dry Contact options"
+      ],
+      "notFor": [
+        "Installation hardware ordered separately",
+        "Cloud/remote control needs Tedee Bridge",
+        "Matter status Unknown; cylinder fit is mandatory"
+      ]
+    },
+    "strengths": [
+      "Premium retrofit design; outside of door unchanged",
+      "Apple Home support documented by Tedee",
+      "Keypad PRO, Door Sensor and Dry Contact options"
+    ],
+    "considerations": [
+      "Installation hardware ordered separately",
+      "Cloud/remote control needs Tedee Bridge",
+      "Matter status Unknown; cylinder fit is mandatory"
+    ],
+    "faqs": [
+      {
+        "_key": "tedee-pro-faq0",
+        "question": "Does it replace my cylinder?",
+        "answer": "No. It is a retrofit key-turner fitted inside; confirm cylinder type and the correct adapter before ordering."
+      },
+      {
+        "_key": "tedee-pro-faq1",
+        "question": "Does it work with Matter?",
+        "answer": "Unknown for the PRO from official sources checked; Tedee documents Matter over Thread for GO2/GO, not PRO."
+      },
+      {
+        "_key": "tedee-pro-faq2",
+        "question": "Do I need the Bridge?",
+        "answer": "For remote control and cloud platforms such as Alexa/Google Home, yes; Bluetooth/app and Apple Home work locally."
+      }
+    ],
+    "seoTitle": "Tedee PRO Smart Lock Review: Our Recommendation and Compatibility Checks",
+    "seoDescription": "Our verdict on the Tedee PRO Smart Lock: key features, door and cylinder checks, compatibility and what to verify before buying.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "tedee-pro-src0",
+        "title": "Tedee official shop: Tedee PRO",
+        "url": "https://tedee.com/shop/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "tedee-pro-src1",
+        "title": "Tedee integrations",
+        "url": "https://tedee.com/smart-home-integrations/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-tedee-go2",
+    "_type": "productProfile",
+    "title": "Tedee GO2 Smart Lock",
+    "slug": {
+      "_type": "slug",
+      "current": "tedee-go2"
+    },
+    "brandSlug": "tedee",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "GO2",
+    "summary": "DIY retrofit key-turner for European cylinders with Matter over Thread, smartphone unlocking and optional Bridge/Keypad PRO.",
+    "body": [
+      {
+        "_key": "tedee-go2-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "tedee-go2-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "tedee-go2-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "tedee-go2-p0s",
+            "_type": "span",
+            "text": "We recommend the Tedee GO2 as our pick for most European-cylinder homes: Tedee states it needs no lock replacement, works with Matter over Thread with major platforms without the Tedee app or Bridge, and adds cloud systems via the Bridge. It is the value choice against the PRO unless you specifically need the PRO's documented Apple Home route.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "tedee-go2-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "tedee-go2-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "tedee-go2-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "tedee-go2-p1s",
+            "_type": "span",
+            "text": "Mandatory checks: easy installation is for European lock cylinders only, flat keys only, and your existing cylinder must have the emergency function (keys both sides rotate together) or be replaced with a Tedee cylinder. Check inward/outward door swing and frame clearance (Tedee warns under 4 cm on outward doors), plus your region's Bridge plug type if buying one.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [
+      "matter",
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Bluetooth",
+      "Thread",
+      "Matter"
+    ],
+    "compatibilityNotes": "Tedee documents Matter over Thread for GO2 and Alexa/Google Home via the Tedee Bridge; exact platform features depend on your Matter controller and Thread border router. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, door and cylinder type, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+    "setupRequirements": [
+      "European cylinder with emergency function and flat key (or Tedee cylinder)",
+      "Matter controller with Thread border router for Matter use",
+      "Tedee Bridge (regional plug type) for remote/cloud control; Keypad PRO optional"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for most European-cylinder doors",
+      "recommendation": "We recommend the Tedee GO2 as our pick for most European-cylinder homes: Tedee states it needs no lock replacement, works with Matter over Thread with major platforms without the Tedee app or Bridge, and adds cloud systems via the Bridge.",
+      "bestFor": [
+        "Matter over Thread without Bridge",
+        "DIY retrofit; outside of door unchanged",
+        "Bridge/Keypad PRO/Door Sensor ecosystem"
+      ],
+      "notFor": [
+        "European cylinder and flat key only",
+        "Emergency-function cylinder mandatory",
+        "Remote cloud control needs Bridge"
+      ]
+    },
+    "strengths": [
+      "Matter over Thread without Bridge",
+      "DIY retrofit; outside of door unchanged",
+      "Bridge/Keypad PRO/Door Sensor ecosystem"
+    ],
+    "considerations": [
+      "European cylinder and flat key only",
+      "Emergency-function cylinder mandatory",
+      "Remote cloud control needs Bridge"
+    ],
+    "faqs": [
+      {
+        "_key": "tedee-go2-faq0",
+        "question": "Will it fit a US deadbolt or UK night latch?",
+        "answer": "No \u2014 Tedee states easy installation is for European lock cylinders only; check your cylinder first."
+      },
+      {
+        "_key": "tedee-go2-faq1",
+        "question": "Does it need the Bridge?",
+        "answer": "Not for Matter over Thread or Bluetooth; yes for remote control and cloud platforms."
+      },
+      {
+        "_key": "tedee-go2-faq2",
+        "question": "Can I unlock with a PIN?",
+        "answer": "Yes, with the separate Tedee Keypad PRO (PIN and fingerprint)."
+      }
+    ],
+    "seoTitle": "Tedee GO2 Smart Lock Review: Our Recommendation and Compatibility Checks",
+    "seoDescription": "Our verdict on the Tedee GO2 Smart Lock: key features, door and cylinder checks, compatibility and what to verify before buying.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "tedee-go2-src0",
+        "title": "Tedee GO2 official product info",
+        "url": "https://tedee.com/product-info/tedee-go2/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "tedee-go2-src1",
+        "title": "Tedee integrations",
+        "url": "https://tedee.com/smart-home-integrations/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-glue-smart-door-lock",
+    "_type": "productProfile",
+    "title": "Glue Smart Door Lock",
+    "slug": {
+      "_type": "slug",
+      "current": "glue-smart-door-lock"
+    },
+    "brandSlug": "glue",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "Glue Smart Lock",
+    "summary": "Legacy retrofit smart lock for Scandinavian, Euro-cylinder and US deadbolt doors; current availability and app/cloud support are unverified \u2014 do not buy new without confirmation.",
+    "body": [
+      {
+        "_key": "glue-smart-door-lock-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "glue-smart-door-lock-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "glue-smart-door-lock-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "glue-smart-door-lock-p0s",
+            "_type": "span",
+            "text": "We do not recommend buying the Glue Smart Door Lock new today. The design was sound \u2014 a retrofit unit replacing the inside thumb turn, keeping physical keys working, with digital keys in the Glue app \u2014 but we could not verify a current official store, current app/cloud support or warranty route from official sources, and a smart lock that depends on a vendor app and cloud is a poor risk if that service is no longer maintained. Existing owners should keep a physical key route and verify the app still works before relying on it.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "glue-smart-door-lock-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "glue-smart-door-lock-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "glue-smart-door-lock-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "glue-smart-door-lock-p1s",
+            "_type": "span",
+            "text": "Availability warning (mandatory): verify current sale, app availability on your phone OS, cloud/account service, support and returns in your region before any purchase; if any of those is Unknown, treat the lock as unsupported. Also confirm your exact lock standard (Scandinavian thumb-turn, Euro cylinder or US deadbolt variant), door thickness and that the Glue Wi-Fi Hub is included, since Glue's manual says the lock should only be used with its hub.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [],
+    "protocols": [
+      "Bluetooth"
+    ],
+    "compatibilityNotes": "No current Alexa, Google Home, Apple Home, Matter or other platform support could be verified from official sources; all ecosystem compatibility is Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, door and cylinder type, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+    "setupRequirements": [
+      "Verified current app/cloud service and support in your region (unverified \u2014 mandatory)",
+      "Matching lock standard variant and Glue Wi-Fi Hub",
+      "2.4 GHz Wi-Fi; hub 1\u20135 m from lock per Glue manual"
+    ],
+    "verdict": {
+      "stance": "insufficient-evidence",
+      "headline": "Not recommended new: availability and support unverified",
+      "recommendation": "We do not recommend buying the Glue Smart Door Lock new today.",
+      "bestFor": [
+        "Retrofit design kept physical keys working",
+        "Digital guest keys in Glue app (historical)",
+        "Scandinavian/Euro/US variants existed"
+      ],
+      "notFor": [
+        "Current availability and app/cloud support unverified",
+        "Vendor-app/cloud dependence risk",
+        "Ecosystem compatibility Unknown"
+      ]
+    },
+    "strengths": [
+      "Retrofit design kept physical keys working",
+      "Digital guest keys in Glue app (historical)",
+      "Scandinavian/Euro/US variants existed"
+    ],
+    "considerations": [
+      "Current availability and app/cloud support unverified",
+      "Vendor-app/cloud dependence risk",
+      "Ecosystem compatibility Unknown"
+    ],
+    "faqs": [
+      {
+        "_key": "glue-smart-door-lock-faq0",
+        "question": "Is Glue still sold and supported?",
+        "answer": "Unknown. We could not verify a current official store or support commitment; confirm in writing before buying."
+      },
+      {
+        "_key": "glue-smart-door-lock-faq1",
+        "question": "Does it work with Alexa, Google Home or Matter?",
+        "answer": "Unknown \u2014 no current official statement could be verified; do not assume it."
+      },
+      {
+        "_key": "glue-smart-door-lock-faq2",
+        "question": "Should existing owners replace it?",
+        "answer": "Keep physical keys working, test the app, and plan replacement if app/cloud access fails."
+      }
+    ],
+    "seoTitle": "Glue Smart Door Lock Review: Our Recommendation and Compatibility Checks",
+    "seoDescription": "Our verdict on the Glue Smart Door Lock: key features, door and cylinder checks, compatibility and what to verify before buying.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "glue-smart-door-lock-src0",
+        "title": "Glue support (official Zendesk)",
+        "url": "https://glue.zendesk.com/hc/en-gb/articles/360002999178-I-am-having-problems-installing-my-hub-or-my-hub-is-not-connected-What-do-I-do",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "glue-smart-door-lock-src1",
+        "title": "Glue Smart Lock user guide (official manual PDF)",
+        "url": "https://static.elongroup.se/Document/Article/204150/manual-overvakning--sakerhet-glue-gab01aal.pdf",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-glue-wi-fi-hub",
+    "_type": "productProfile",
+    "title": "Glue Wi-Fi Hub",
+    "slug": {
+      "_type": "slug",
+      "current": "glue-wi-fi-hub"
+    },
+    "brandSlug": "glue",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "Glue Wi-Fi Hub",
+    "summary": "Legacy Wi-Fi hub required for Glue Smart Lock remote control; current availability and cloud support are unverified.",
+    "body": [
+      {
+        "_key": "glue-wi-fi-hub-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "glue-wi-fi-hub-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "glue-wi-fi-hub-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "glue-wi-fi-hub-p0s",
+            "_type": "span",
+            "text": "We do not recommend buying the Glue Wi-Fi Hub new today, for the same reason as the lock: Glue's manual states the lock should only be used with this hub for remote locking, battery sensing and updates, yet current sale, cloud service and support could not be verified from official sources. A hub with an unverified cloud behind it should be treated as unsupported until Glue confirms otherwise.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "glue-wi-fi-hub-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "glue-wi-fi-hub-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "glue-wi-fi-hub-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "glue-wi-fi-hub-p1s",
+            "_type": "span",
+            "text": "Availability warning (mandatory): verify the hub is sold for your region's mains voltage/plug, that account registration and cloud service still work, and that support/returns exist. Glue support states the hub is 2.4 GHz only and performs best 1\u20135 m from the lock; region, voltage and app status are mandatory checks, and Unknown means do not buy.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth"
+    ],
+    "compatibilityNotes": "No current platform integrations could be verified from official sources; all ecosystem compatibility is Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, door and cylinder type, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+    "setupRequirements": [
+      "Verified current cloud/account service (unverified \u2014 mandatory)",
+      "Regional mains voltage/plug version",
+      "2.4 GHz Wi-Fi; placed 1\u20135 m from the Glue lock"
+    ],
+    "verdict": {
+      "stance": "insufficient-evidence",
+      "headline": "Not recommended new: availability and support unverified",
+      "recommendation": "We do not recommend buying the Glue Wi-Fi Hub new today, for the same reason as the lock: Glue's manual states the lock should only be used with this hub for remote locking, battery sensing and updates, yet current sale, cloud service and support could not be verified from official sources.",
+      "bestFor": [
+        "Enabled remote lock control and updates (historical)",
+        "Simple plug-in design"
+      ],
+      "notFor": [
+        "Current availability and cloud support unverified",
+        "2.4 GHz Wi-Fi only",
+        "Useless without a working Glue lock/service"
+      ]
+    },
+    "strengths": [
+      "Enabled remote lock control and updates (historical)",
+      "Simple plug-in design"
+    ],
+    "considerations": [
+      "Current availability and cloud support unverified",
+      "2.4 GHz Wi-Fi only",
+      "Useless without a working Glue lock/service"
+    ],
+    "faqs": [
+      {
+        "_key": "glue-wi-fi-hub-faq0",
+        "question": "Is the hub required?",
+        "answer": "Glue's manual says the lock should only be used with the hub; without it, remote features are lost."
+      },
+      {
+        "_key": "glue-wi-fi-hub-faq1",
+        "question": "Is it still supported?",
+        "answer": "Unknown. Verify current service and support before any purchase."
+      },
+      {
+        "_key": "glue-wi-fi-hub-faq2",
+        "question": "Does it work with other brands?",
+        "answer": "Unknown; no current official integration statement could be verified."
+      }
+    ],
+    "seoTitle": "Glue Wi-Fi Hub Review: Our Recommendation and Compatibility Checks",
+    "seoDescription": "Our verdict on the Glue Wi-Fi Hub: key features, door and cylinder checks, compatibility and what to verify before buying.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "glue-wi-fi-hub-src0",
+        "title": "Glue hub reset guide (official support)",
+        "url": "https://glue.zendesk.com/hc/en-gb/articles/360002999517-Hub-reset-guide",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "glue-wi-fi-hub-src1",
+        "title": "Glue Smart Lock user guide (official manual PDF)",
+        "url": "https://static.elongroup.se/Document/Article/204150/manual-overvakning--sakerhet-glue-gab01aal.pdf",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-igloohome-deadbolt-2e",
+    "_type": "productProfile",
+    "title": "igloohome Deadbolt 2E",
+    "slug": {
+      "_type": "slug",
+      "current": "igloohome-deadbolt-2e"
+    },
+    "brandSlug": "igloohome",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "Deadbolt 2E (IGB4E)",
+    "summary": "Slim smart deadbolt with offline algoPIN codes, Bluetooth keys and RFID, aimed at homes and rentals without Wi-Fi at the door.",
+    "body": [
+      {
+        "_key": "igloohome-deadbolt-2e-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "igloohome-deadbolt-2e-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "igloohome-deadbolt-2e-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "igloohome-deadbolt-2e-p0s",
+            "_type": "span",
+            "text": "We recommend the igloohome Deadbolt 2E as our pick for rental and guest-access doors that cannot rely on Wi-Fi: igloohome's algoPIN codes are generated in the app and verified offline at the door, and the 2E adds RFID to Bluetooth keys and PINs. For a primary home wanting live remote control and platform automations, a Wi-Fi/Matter deadbolt is the better fit.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "igloohome-deadbolt-2e-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "igloohome-deadbolt-2e-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "igloohome-deadbolt-2e-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "igloohome-deadbolt-2e-p1s",
+            "_type": "span",
+            "text": "Mandatory checks: confirm your door is a deadbolt door with compatible bore, backset, thickness and handing in your region, and whether the slim body clears your frame/handle. Remote unlock and live status need the separate igloohome Bridge within range; without it, treat remote control as unavailable. Alexa/Google/Apple Home/Matter status is Unknown unless igloohome states it for your exact SKU and region.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [],
+    "protocols": [
+      "Bluetooth"
+    ],
+    "compatibilityNotes": "igloohome documents algoPIN offline codes, Bluetooth keys, RFID and optional Bridge remote access; voice-platform and Matter status for this exact SKU/region is Unknown unless officially stated. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, door and cylinder type, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible deadbolt door prep (bore, backset, thickness, handing)",
+      "igloohome app account for codes/Bluetooth keys",
+      "igloohome Bridge within range for remote unlock (optional)"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for offline guest access, with door checks",
+      "recommendation": "We recommend the igloohome Deadbolt 2E as our pick for rental and guest-access doors that cannot rely on Wi-Fi: igloohome's algoPIN codes are generated in the app and verified offline at the door, and the 2E adds RFID to Bluetooth keys and PINs.",
+      "bestFor": [
+        "Offline algoPIN guest codes; no Wi-Fi needed",
+        "PIN, Bluetooth key, RFID and physical key routes",
+        "Slim deadbolt design for unit doors"
+      ],
+      "notFor": [
+        "Deadbolt door prep must match exactly",
+        "Remote control needs separate Bridge",
+        "Voice-platform/Matter status Unknown per SKU"
+      ]
+    },
+    "strengths": [
+      "Offline algoPIN guest codes; no Wi-Fi needed",
+      "PIN, Bluetooth key, RFID and physical key routes",
+      "Slim deadbolt design for unit doors"
+    ],
+    "considerations": [
+      "Deadbolt door prep must match exactly",
+      "Remote control needs separate Bridge",
+      "Voice-platform/Matter status Unknown per SKU"
+    ],
+    "faqs": [
+      {
+        "_key": "igloohome-deadbolt-2e-faq0",
+        "question": "Does it need Wi-Fi?",
+        "answer": "No for PIN/Bluetooth access; algoPIN works offline. Remote unlock needs the Bridge."
+      },
+      {
+        "_key": "igloohome-deadbolt-2e-faq1",
+        "question": "Can guests get time-limited codes?",
+        "answer": "Yes \u2014 that is the core algoPIN use case, managed in the igloohome app."
+      },
+      {
+        "_key": "igloohome-deadbolt-2e-faq2",
+        "question": "Does it work with Alexa or Matter?",
+        "answer": "Unknown for your exact SKU/region unless igloohome states it; do not assume it."
+      }
+    ],
+    "seoTitle": "igloohome Deadbolt 2E Review: Our Recommendation and Compatibility Checks",
+    "seoDescription": "Our verdict on the igloohome Deadbolt 2E: key features, door and cylinder checks, compatibility and what to verify before buying.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "igloohome-deadbolt-2e-src0",
+        "title": "igloohome supported devices (official)",
+        "url": "https://www.igloohome.co/developers",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "igloohome-deadbolt-2e-src1",
+        "title": "igloohome algoPIN how it works (official)",
+        "url": "https://www.igloohome.co/how-it-works",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-igloohome-mortise-2-plus",
+    "_type": "productProfile",
+    "title": "igloohome Mortise 2+",
+    "slug": {
+      "_type": "slug",
+      "current": "igloohome-mortise-2-plus"
+    },
+    "brandSlug": "igloohome",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "Mortise 2+ (IGM4)",
+    "summary": "Fingerprint smart mortise lock with PIN, Bluetooth key, RFID and offline algoPIN codes for mortise doors.",
+    "body": [
+      {
+        "_key": "igloohome-mortise-2-plus-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "igloohome-mortise-2-plus-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "igloohome-mortise-2-plus-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "igloohome-mortise-2-plus-p0s",
+            "_type": "span",
+            "text": "We recommend the igloohome Mortise 2+ as our pick where the door is already a mortise door and guest access matters: it combines fingerprint entry with offline algoPIN codes, Bluetooth keys and RFID, so rentals and multi-family doors keep working without Wi-Fi at the door. It is not a deadbolt replacement and should not be forced onto one.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "igloohome-mortise-2-plus-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "igloohome-mortise-2-plus-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "igloohome-mortise-2-plus-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "igloohome-mortise-2-plus-p1s",
+            "_type": "span",
+            "text": "Mandatory checks: confirm mortise case dimensions, door thickness, handing, latch/bolt alignment and regional variant with igloohome or a locksmith before ordering \u2014 mortise fit is the deciding check. Remote access needs the igloohome Bridge within about 7 m per igloohome. Voice-platform/Matter status is Unknown unless officially stated for your exact SKU/region.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [],
+    "protocols": [
+      "Bluetooth"
+    ],
+    "compatibilityNotes": "igloohome documents fingerprint, PIN/algoPIN, Bluetooth key and RFID, with Bridge remote access for selected models; voice-platform and Matter status is Unknown unless officially stated for the exact SKU. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, door and cylinder type, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible mortise door/case dimensions and handing (locksmith check advised)",
+      "igloohome app account",
+      "igloohome Bridge within range for remote access (optional)"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for mortise guest-access doors, fit permitting",
+      "recommendation": "We recommend the igloohome Mortise 2+ as our pick where the door is already a mortise door and guest access matters: it combines fingerprint entry with offline algoPIN codes, Bluetooth keys and RFID, so rentals and multi-family doors keep working without Wi-Fi at the door.",
+      "bestFor": [
+        "Fingerprint plus offline algoPIN codes",
+        "Bluetooth key and RFID options",
+        "Built for multi-family/rental access"
+      ],
+      "notFor": [
+        "Mortise fit is mandatory and exact",
+        "Remote access needs Bridge",
+        "Voice-platform/Matter status Unknown per SKU"
+      ]
+    },
+    "strengths": [
+      "Fingerprint plus offline algoPIN codes",
+      "Bluetooth key and RFID options",
+      "Built for multi-family/rental access"
+    ],
+    "considerations": [
+      "Mortise fit is mandatory and exact",
+      "Remote access needs Bridge",
+      "Voice-platform/Matter status Unknown per SKU"
+    ],
+    "faqs": [
+      {
+        "_key": "igloohome-mortise-2-plus-faq0",
+        "question": "Will it fit my deadbolt door?",
+        "answer": "No \u2014 it is a mortise lock; confirm mortise dimensions or choose a deadbolt model."
+      },
+      {
+        "_key": "igloohome-mortise-2-plus-faq1",
+        "question": "Does it work without Wi-Fi?",
+        "answer": "Yes for fingerprint/PIN/Bluetooth at the door; remote needs the Bridge."
+      },
+      {
+        "_key": "igloohome-mortise-2-plus-faq2",
+        "question": "Does it support Matter?",
+        "answer": "Unknown unless igloohome states it for your exact SKU/region."
+      }
+    ],
+    "seoTitle": "igloohome Mortise 2+ Review: Our Recommendation and Compatibility Checks",
+    "seoDescription": "Our verdict on the igloohome Mortise 2+: key features, door and cylinder checks, compatibility and what to verify before buying.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "igloohome-mortise-2-plus-src0",
+        "title": "igloohome supported devices (official)",
+        "url": "https://www.igloohome.co/developers",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "igloohome-mortise-2-plus-src1",
+        "title": "igloohome Bridge compatibility (official)",
+        "url": "https://www.igloohome.co/products/bridge",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-ultraloq-bolt-mission",
+    "_type": "productProfile",
+    "title": "ULTRALOQ Bolt Mission",
+    "slug": {
+      "_type": "slug",
+      "current": "ultraloq-bolt-mission"
+    },
+    "brandSlug": "ultraloq",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "Bolt Mission",
+    "summary": "Matter-over-Thread smart deadbolt with UWB hands-free approach-to-unlock for US-standard deadbolt doors.",
+    "body": [
+      {
+        "_key": "ultraloq-bolt-mission-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "ultraloq-bolt-mission-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "ultraloq-bolt-mission-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "ultraloq-bolt-mission-p0s",
+            "_type": "span",
+            "text": "We recommend the ULTRALOQ Bolt Mission as our pick for a US-standard front door where hands-free entry is the priority: ULTRALOQ states it combines UWB ranging with BLE discovery and presence sensing for intent-aware approach-to-unlock, and it is Matter Certified for platforms including Apple Home and Google Home. If you prefer tap-to-unlock wallet keys, choose Bolt Pro instead \u2014 Mission is the approach model, not the wallet model.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "ultraloq-bolt-mission-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "ultraloq-bolt-mission-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "ultraloq-bolt-mission-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "ultraloq-bolt-mission-p1s",
+            "_type": "span",
+            "text": "Mandatory checks: confirm a standard deadbolt door (face/latch holes, backset, thickness, handing), a Matter controller with Thread border router, and a supported phone for UWB hands-free entry in your region. Wallet/Aliro status for Mission is not the documented feature \u2014 treat it as Unknown. UK/Euro-cylinder doors are not its documented fit.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "google-home"
+    ],
+    "protocols": [
+      "Thread",
+      "Matter",
+      "Bluetooth"
+    ],
+    "compatibilityNotes": "ULTRALOQ documents Matter certification with Apple Home/Google Home and UWB hands-free entry with a supported phone; wallet-key and other platform features vary by device, OS and region and are otherwise Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, door and cylinder type, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+    "setupRequirements": [
+      "US-standard deadbolt door prep (holes, backset, thickness)",
+      "Matter controller with Thread border router",
+      "Supported UWB phone for hands-free entry"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for hands-free US deadbolt entry",
+      "recommendation": "We recommend the ULTRALOQ Bolt Mission as our pick for a US-standard front door where hands-free entry is the priority: ULTRALOQ states it combines UWB ranging with BLE discovery and presence sensing for intent-aware approach-to-unlock, and it is Matter Certified for platforms including Apple Home and Google Home.",
+      "bestFor": [
+        "UWB intent-aware approach-to-unlock",
+        "Matter over Thread, Apple/Google Home documented",
+        "Fingerprint/PIN/app/key fallbacks per ULTRALOQ"
+      ],
+      "notFor": [
+        "US deadbolt doors only as documented",
+        "Needs Thread border router and supported phone",
+        "Wallet-key status Unknown for this model"
+      ]
+    },
+    "strengths": [
+      "UWB intent-aware approach-to-unlock",
+      "Matter over Thread, Apple/Google Home documented",
+      "Fingerprint/PIN/app/key fallbacks per ULTRALOQ"
+    ],
+    "considerations": [
+      "US deadbolt doors only as documented",
+      "Needs Thread border router and supported phone",
+      "Wallet-key status Unknown for this model"
+    ],
+    "faqs": [
+      {
+        "_key": "ultraloq-bolt-mission-faq0",
+        "question": "Does it unlock as I approach?",
+        "answer": "Yes, with a supported UWB phone; ULTRALOQ describes intent-aware approach-to-unlock."
+      },
+      {
+        "_key": "ultraloq-bolt-mission-faq1",
+        "question": "Does it need a hub?",
+        "answer": "Matter use needs a compatible Thread border router/controller."
+      },
+      {
+        "_key": "ultraloq-bolt-mission-faq2",
+        "question": "Will it fit a Euro-cylinder door?",
+        "answer": "Not as documented \u2014 it replaces a standard deadbolt; check door prep first."
+      }
+    ],
+    "seoTitle": "ULTRALOQ Bolt Mission Review: Our Recommendation and Compatibility Checks",
+    "seoDescription": "Our verdict on the ULTRALOQ Bolt Mission: key features, door and cylinder checks, compatibility and what to verify before buying.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "ultraloq-bolt-mission-src0",
+        "title": "ULTRALOQ next-generation collection (official)",
+        "url": "https://ultraloq.com/blogs/news/ultraloq-next-generation-smart-lock-collection",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "ultraloq-bolt-mission-src1",
+        "title": "ULTRALOQ Intelligent Access Hub (official)",
+        "url": "https://ultraloq.com/pages/intelligent-access-hub",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-ultraloq-u-bolt-pro-wifi",
+    "_type": "productProfile",
+    "title": "ULTRALOQ U-Bolt Pro WiFi",
+    "slug": {
+      "_type": "slug",
+      "current": "ultraloq-u-bolt-pro-wifi"
+    },
+    "brandSlug": "ultraloq",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "U-Bolt Pro WiFi",
+    "summary": "Established fingerprint smart deadbolt with built-in Wi-Fi for US-standard doors; older generation beside the Bolt range.",
+    "body": [
+      {
+        "_key": "ultraloq-u-bolt-pro-wifi-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "ultraloq-u-bolt-pro-wifi-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "ultraloq-u-bolt-pro-wifi-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "ultraloq-u-bolt-pro-wifi-p0s",
+            "_type": "span",
+            "text": "We recommend the U-Bolt Pro WiFi only with conditions: it remains a capable fingerprint/PIN/app deadbolt with built-in Wi-Fi, but ULTRALOQ's own current range (Bolt Fingerprint, Bolt Pro, Bolt Mission) is where new buyers should look first for Matter and wallet options. Choose U-Bolt Pro WiFi if its exact SKU, region and app support are confirmed and the newer Bolts do not fit your needs.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "ultraloq-u-bolt-pro-wifi-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "ultraloq-u-bolt-pro-wifi-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "ultraloq-u-bolt-pro-wifi-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "ultraloq-u-bolt-pro-wifi-p1s",
+            "_type": "span",
+            "text": "Mandatory checks: confirm US-standard deadbolt prep (2-1/8 in face hole, 1 in latch hole, adjustable backset, thickness), 2.4 GHz Wi-Fi, and current app/firmware support for your exact SKU and region. Matter, HomeKit and wallet-key status for this model are Unknown unless ULTRALOQ states them for your SKU \u2014 do not transfer Bolt-range claims to it.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth"
+    ],
+    "compatibilityNotes": "ULTRALOQ documents fingerprint/PIN/app/key entry and Wi-Fi remote access for U-Bolt Pro WiFi, with Alexa/Google voice on supported SKUs; Matter/HomeKit/wallet status is Unknown unless stated for the exact SKU. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, door and cylinder type, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+    "setupRequirements": [
+      "US-standard deadbolt door prep",
+      "2.4 GHz Wi-Fi and ULTRALOQ/U-tec app account",
+      "Confirmed current support for exact SKU/region"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Capable, but check the newer Bolt range first",
+      "recommendation": "We recommend the U-Bolt Pro WiFi only with conditions: it remains a capable fingerprint/PIN/app deadbolt with built-in Wi-Fi, but ULTRALOQ's own current range (Bolt Fingerprint, Bolt Pro, Bolt Mission) is where new buyers should look first for Matter and wallet options.",
+      "bestFor": [
+        "Fingerprint, PIN, app and key entry",
+        "Built-in Wi-Fi, no hub for remote access",
+        "Long-established model"
+      ],
+      "notFor": [
+        "Older generation; Matter/HomeKit Unknown",
+        "US deadbolt prep mandatory",
+        "Exact-SKU support must be confirmed"
+      ]
+    },
+    "strengths": [
+      "Fingerprint, PIN, app and key entry",
+      "Built-in Wi-Fi, no hub for remote access",
+      "Long-established model"
+    ],
+    "considerations": [
+      "Older generation; Matter/HomeKit Unknown",
+      "US deadbolt prep mandatory",
+      "Exact-SKU support must be confirmed"
+    ],
+    "faqs": [
+      {
+        "_key": "ultraloq-u-bolt-pro-wifi-faq0",
+        "question": "Does it support Matter?",
+        "answer": "Unknown for this model unless your exact SKU states it; Bolt models are the Matter route."
+      },
+      {
+        "_key": "ultraloq-u-bolt-pro-wifi-faq1",
+        "question": "Does it need a hub?",
+        "answer": "No for Wi-Fi remote access on the WiFi model."
+      },
+      {
+        "_key": "ultraloq-u-bolt-pro-wifi-faq2",
+        "question": "Should I buy it over Bolt Fingerprint?",
+        "answer": "Only if exact-SKU support and fit are confirmed; otherwise we would choose the newer Bolt."
+      }
+    ],
+    "seoTitle": "ULTRALOQ U-Bolt Pro WiFi Review: Our Recommendation and Compatibility Checks",
+    "seoDescription": "Our verdict on the ULTRALOQ U-Bolt Pro WiFi: key features, door and cylinder checks, compatibility and what to verify before buying.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "ultraloq-u-bolt-pro-wifi-src0",
+        "title": "ULTRALOQ official site",
+        "url": "https://ultraloq.com/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "ultraloq-u-bolt-pro-wifi-src1",
+        "title": "ULTRALOQ Bolt SE official page (range context)",
+        "url": "https://ultraloq.com/products/bolt-se",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-lockly-secure-pro",
+    "_type": "productProfile",
+    "title": "Lockly Secure Pro",
+    "slug": {
+      "_type": "slug",
+      "current": "lockly-secure-pro"
+    },
+    "brandSlug": "lockly",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "Secure Pro",
+    "summary": "Fingerprint smart deadbolt/latch with PIN Genie keypad and Secure Link Wi-Fi Hub for remote control, Alexa and Google Assistant.",
+    "body": [
+      {
+        "_key": "lockly-secure-pro-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "lockly-secure-pro-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "lockly-secure-pro-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "lockly-secure-pro-p0s",
+            "_type": "span",
+            "text": "We recommend the Lockly Secure Pro as our pick for a standard deadbolt or latch door where fingerprint plus a peek-proof PIN keypad matters: Lockly documents 3D biometric fingerprint entry, PIN Genie, app control and voice control via the included Secure Link Wi-Fi Hub. Confirm which Secure Pro version you are buying, because Lockly also sells a newer built-in-Wi-Fi version and Matter support only applies to designated versions with the latest Matter hub.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "lockly-secure-pro-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "lockly-secure-pro-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "lockly-secure-pro-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "lockly-secure-pro-p1s",
+            "_type": "span",
+            "text": "Mandatory checks: choose deadbolt vs latch version for your door, confirm door thickness/handing and regional SKU, and check whether your exact version is Matter-designated before assuming Apple Home/Siri. Without the hub (or on non-Wi-Fi versions) remote and voice features are limited; treat unverified platform claims as Unknown.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Bluetooth",
+      "Wi-Fi"
+    ],
+    "compatibilityNotes": "Lockly documents Alexa and Google Assistant via the Secure Link Wi-Fi Hub; Matter/Siri applies only to designated versions with the latest Matter-supporting hub sold separately, otherwise Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, door and cylinder type, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+    "setupRequirements": [
+      "Correct deadbolt or latch version for your door",
+      "Secure Link Wi-Fi Hub and Lockly Home app for remote/voice",
+      "Latest Matter hub only if your version is Matter-designated"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for fingerprint + PIN Genie, version permitting",
+      "recommendation": "We recommend the Lockly Secure Pro as our pick for a standard deadbolt or latch door where fingerprint plus a peek-proof PIN keypad matters: Lockly documents 3D biometric fingerprint entry, PIN Genie, app control and voice control via the included Secure Link Wi-Fi Hub.",
+      "bestFor": [
+        "3D fingerprint and PIN Genie keypad",
+        "Hub enables remote control and voice",
+        "Deadbolt and latch options"
+      ],
+      "notFor": [
+        "Version differences matter (hub vs built-in Wi-Fi)",
+        "Matter only on designated versions/hub",
+        "Door type and thickness checks mandatory"
+      ]
+    },
+    "strengths": [
+      "3D fingerprint and PIN Genie keypad",
+      "Hub enables remote control and voice",
+      "Deadbolt and latch options"
+    ],
+    "considerations": [
+      "Version differences matter (hub vs built-in Wi-Fi)",
+      "Matter only on designated versions/hub",
+      "Door type and thickness checks mandatory"
+    ],
+    "faqs": [
+      {
+        "_key": "lockly-secure-pro-faq0",
+        "question": "Does it work with Matter/Apple Home?",
+        "answer": "Only designated versions with the latest Matter Secure Link hub; otherwise Unknown."
+      },
+      {
+        "_key": "lockly-secure-pro-faq1",
+        "question": "Deadbolt or latch?",
+        "answer": "Match your existing door hardware exactly; they are different versions."
+      },
+      {
+        "_key": "lockly-secure-pro-faq2",
+        "question": "Does it need the hub?",
+        "answer": "For remote control and voice on hub versions, yes; check your exact version."
+      }
+    ],
+    "seoTitle": "Lockly Secure Pro Review: Our Recommendation and Compatibility Checks",
+    "seoDescription": "Our verdict on the Lockly Secure Pro: key features, door and cylinder checks, compatibility and what to verify before buying.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "lockly-secure-pro-src0",
+        "title": "Lockly Secure Pro official product page",
+        "url": "https://lockly.com/products/lockly-secure-pro",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "lockly-secure-pro-src1",
+        "title": "Lockly Classics & Iconics (official)",
+        "url": "https://lockly.com/collections/classics",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-lockly-vision",
+    "_type": "productProfile",
+    "title": "Lockly Vision",
+    "slug": {
+      "_type": "slug",
+      "current": "lockly-vision"
+    },
+    "brandSlug": "lockly",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "Vision (PGD798)",
+    "summary": "Video smart deadbolt combining Full HD camera/doorbell, fingerprint entry and PIN Genie keypad in one unit.",
+    "body": [
+      {
+        "_key": "lockly-vision-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "lockly-vision-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "lockly-vision-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "lockly-vision-p0s",
+            "_type": "span",
+            "text": "We recommend the Lockly Vision as our pick where one device must be both lock and video doorbell: Lockly documents a Full HD camera with intercom, 3D fingerprint entry, PIN Genie keypad and app management with no monthly fee for local recording. If battery life and solar charging matter more, Lockly's Vision Elite is the step-up; if you do not need video, Secure Pro is simpler.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "lockly-vision-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "lockly-vision-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "lockly-vision-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "lockly-vision-p1s",
+            "_type": "span",
+            "text": "Mandatory checks: confirm deadbolt door prep, thickness, handing and regional SKU, Wi-Fi coverage at the door for video, and local recording/storage terms for your exact version. Matter/Apple Home status is Unknown unless Lockly states it for your exact SKU/hub combination; camera privacy/recording rules in your region are your responsibility to check.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth"
+    ],
+    "compatibilityNotes": "Lockly documents app video/intercom, fingerprint and PIN Genie entry, with Alexa/Google voice on supported network-connected versions; Matter/Apple Home for the exact SKU is Unknown unless officially stated. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, door and cylinder type, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible deadbolt door prep and handing",
+      "Reliable Wi-Fi at the door for video",
+      "Lockly Home app account; check recording terms"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for lock + video doorbell in one",
+      "recommendation": "We recommend the Lockly Vision as our pick where one device must be both lock and video doorbell: Lockly documents a Full HD camera with intercom, 3D fingerprint entry, PIN Genie keypad and app management with no monthly fee for local recording.",
+      "bestFor": [
+        "Full HD video doorbell and intercom built in",
+        "Fingerprint and PIN Genie entry",
+        "Local recording, no monthly fee per Lockly"
+      ],
+      "notFor": [
+        "Wi-Fi at door is mandatory for video",
+        "Matter/Apple Home Unknown per SKU",
+        "Camera/recording rules vary by region"
+      ]
+    },
+    "strengths": [
+      "Full HD video doorbell and intercom built in",
+      "Fingerprint and PIN Genie entry",
+      "Local recording, no monthly fee per Lockly"
+    ],
+    "considerations": [
+      "Wi-Fi at door is mandatory for video",
+      "Matter/Apple Home Unknown per SKU",
+      "Camera/recording rules vary by region"
+    ],
+    "faqs": [
+      {
+        "_key": "lockly-vision-faq0",
+        "question": "Does it replace a video doorbell?",
+        "answer": "Yes \u2014 camera, intercom and lock are one unit, per Lockly."
+      },
+      {
+        "_key": "lockly-vision-faq1",
+        "question": "Is there a monthly fee?",
+        "answer": "Lockly states no monthly fee for local recording; confirm terms for your version/region."
+      },
+      {
+        "_key": "lockly-vision-faq2",
+        "question": "Does it support Matter?",
+        "answer": "Unknown unless Lockly states it for your exact SKU/hub combination."
+      }
+    ],
+    "seoTitle": "Lockly Vision Review: Our Recommendation and Compatibility Checks",
+    "seoDescription": "Our verdict on the Lockly Vision: key features, door and cylinder checks, compatibility and what to verify before buying.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "lockly-vision-src0",
+        "title": "Lockly Vision official product page",
+        "url": "https://lockly.com/products/lockly-vision",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "lockly-vision-src1",
+        "title": "Lockly Classics & Iconics (official)",
+        "url": "https://lockly.com/collections/classics",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  }
+]

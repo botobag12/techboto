@@ -1,0 +1,1519 @@
+[
+  {
+    "_id": "product-profile-hager-coviva-smartbox",
+    "_type": "productProfile",
+    "title": "Hager coviva Smartbox",
+    "slug": {
+      "_type": "slug",
+      "current": "hager-coviva-smartbox"
+    },
+    "brandSlug": "hager",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "coviva Smartbox",
+    "summary": "Connected-home controller for Hager coviva wireless micro-modules, managed through the coviva app.",
+    "body": [
+      {
+        "_key": "hager-coviva-smartbox-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "hager-coviva-smartbox-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "hager-coviva-smartbox-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "hager-coviva-smartbox-p0s",
+            "_type": "span",
+            "text": "We recommend the coviva Smartbox as our pick for retrofitting smart control into a home already wired with Hager accessories, because the micro-modules sit behind existing switches and the Smartbox coordinates them without new bus cabling. It is a retrofit system, not a full KNX installation, so choose it for staged upgrades rather than a whole-house automation design.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "hager-coviva-smartbox-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "hager-coviva-smartbox-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "hager-coviva-smartbox-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "hager-coviva-smartbox-p1s",
+            "_type": "span",
+            "text": "Confirm coviva availability and radio-frequency variant in your country before ordering, and check which micro-module functions (switching, dimming, shutters) your circuits need. Voice-platform and Matter support for a specific installation is Unknown unless Hager states it for your exact setup.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [],
+    "protocols": [
+      "KNX radio",
+      "Wi-Fi"
+    ],
+    "compatibilityNotes": "Hager coviva works with its own wireless micro-modules and app; integration with other platforms for a specific home is Unknown unless officially stated for that setup. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+    "setupRequirements": [
+      "coviva micro-modules fitted by a qualified electrician",
+      "Home network and coviva app account",
+      "Country-specific radio variant confirmed"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for a Hager retrofit",
+      "recommendation": "We recommend the coviva Smartbox for staged retrofits in homes already specifying Hager wiring accessories.",
+      "bestFor": [
+        "Retrofit without new bus cabling",
+        "Micro-modules hide behind existing switches",
+        "App control and scenes"
+      ],
+      "notFor": [
+        "Country/radio availability must be confirmed",
+        "Not a substitute for a full KNX design",
+        "Matter/voice support Unknown for exact setup"
+      ]
+    },
+    "strengths": [
+      "Retrofit without new bus cabling",
+      "Micro-modules hide behind existing switches",
+      "App control and scenes"
+    ],
+    "considerations": [
+      "Country/radio availability must be confirmed",
+      "Not a substitute for a full KNX design",
+      "Matter/voice support Unknown for exact setup"
+    ],
+    "faqs": [
+      {
+        "_key": "hager-coviva-smartbox-faq0",
+        "question": "Does it need new wiring?",
+        "answer": "No bus cabling: coviva micro-modules fit behind existing switches and communicate wirelessly with the Smartbox, but mains work needs a qualified electrician."
+      },
+      {
+        "_key": "hager-coviva-smartbox-faq1",
+        "question": "Is it the same as Hager domovea KNX?",
+        "answer": "No. coviva is the wireless retrofit system; domovea is Hager's server for wired KNX installations."
+      },
+      {
+        "_key": "hager-coviva-smartbox-faq2",
+        "question": "Does it work with Matter or HomeKit?",
+        "answer": "Unknown for a specific installation unless Hager states it for your exact setup; do not assume it."
+      }
+    ],
+    "seoTitle": "Hager coviva Smartbox Review: Our Recommendation and Compatibility Checks",
+    "seoDescription": "Our verdict on the Hager coviva Smartbox: key features, setup requirements, compatibility and the checks to make before buying.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "hager-coviva-smartbox-src0",
+        "title": "Hager official website",
+        "url": "https://hager.com/uk",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "hager-coviva-smartbox-src1",
+        "title": "Hager domovea and connected homes",
+        "url": "https://hager.com/en-tr/solutions/connected-homes/domovea",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-hager-coviva-micro-module",
+    "_type": "productProfile",
+    "title": "Hager coviva Micro Module",
+    "slug": {
+      "_type": "slug",
+      "current": "hager-coviva-micro-module"
+    },
+    "brandSlug": "hager",
+    "productTypeSlug": "smart-switch",
+    "modelNumber": "coviva Micro Module",
+    "summary": "Wireless micro-module fitted behind an existing switch or in a connection box for smart switching, dimming or shutter control in a coviva system.",
+    "body": [
+      {
+        "_key": "hager-coviva-micro-module-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "hager-coviva-micro-module-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "hager-coviva-micro-module-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "hager-coviva-micro-module-p0s",
+            "_type": "span",
+            "text": "We recommend coviva micro-modules as our pick for keeping existing Hager switch plates while adding app control, because the intelligence hides in the wall box instead of replacing the visible accessory. Pick the exact function module for the load: on/off, dimmer and shutter modules are different devices, not settings on one module.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "hager-coviva-micro-module-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "hager-coviva-micro-module-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "hager-coviva-micro-module-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "hager-coviva-micro-module-p1s",
+            "_type": "span",
+            "text": "Confirm box depth, neutral availability, load type and rating with your electrician, and the country radio variant. A dimmer module needs dimmable lamps; a shutter module needs a compatible motor with limit settings.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [],
+    "protocols": [
+      "KNX radio"
+    ],
+    "compatibilityNotes": "coviva micro-modules work within the coviva system and app; other-platform compatibility for a specific home is Unknown unless officially stated. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+    "setupRequirements": [
+      "Deep enough wall box behind the existing switch",
+      "Correct function module for the load (switch, dimmer or shutter)",
+      "coviva Smartbox and app for smart control"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick to keep existing switches",
+      "recommendation": "We recommend coviva micro-modules where keeping the existing Hager switch plates matters more than visible smart switches.",
+      "bestFor": [
+        "Invisible behind existing switches",
+        "Switching, dimming and shutter functions",
+        "Staged room-by-room retrofit"
+      ],
+      "notFor": [
+        "Function module must match the load",
+        "Box depth and wiring checks needed",
+        "Needs the coviva system for app control"
+      ]
+    },
+    "strengths": [
+      "Invisible behind existing switches",
+      "Switching, dimming and shutter functions",
+      "Staged room-by-room retrofit"
+    ],
+    "considerations": [
+      "Function module must match the load",
+      "Box depth and wiring checks needed",
+      "Needs the coviva system for app control"
+    ],
+    "faqs": [
+      {
+        "_key": "hager-coviva-micro-module-faq0",
+        "question": "Can one module switch, dim and run shutters?",
+        "answer": "No. Choose the specific on/off, dimmer or shutter micro-module for each circuit."
+      },
+      {
+        "_key": "hager-coviva-micro-module-faq1",
+        "question": "Does it work without the Smartbox?",
+        "answer": "Local push-button control can work in a coviva installation, but app control and scenes need the Smartbox; confirm your exact configuration with Hager."
+      },
+      {
+        "_key": "hager-coviva-micro-module-faq2",
+        "question": "Does it work with Matter?",
+        "answer": "Unknown unless Hager states it for your exact module and setup."
+      }
+    ],
+    "seoTitle": "Hager coviva Micro Module Review: Our Recommendation and Compatibility Checks",
+    "seoDescription": "Our verdict on the Hager coviva Micro Module: key features, setup requirements, compatibility and the checks to make before buying.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "hager-coviva-micro-module-src0",
+        "title": "Hager official website",
+        "url": "https://hager.com/uk",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "hager-coviva-micro-module-src1",
+        "title": "Hager TRM693AU micro-module datasheet",
+        "url": "https://assets.hager.com/step-content/P/PDS_157737300000EN/Document/std.lang.all/PDS_TRM693AU_0000_en-GB.pdf",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-theben-thepixa-p360-knx",
+    "_type": "productProfile",
+    "title": "Theben thePixa P360 KNX",
+    "slug": {
+      "_type": "slug",
+      "current": "theben-thepixa-p360-knx"
+    },
+    "brandSlug": "theben",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "thePixa P360 KNX",
+    "summary": "Optical KNX presence detector that counts how many people are in a room and where they are, for lighting and building-operation automation.",
+    "body": [
+      {
+        "_key": "theben-thepixa-p360-knx-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "theben-thepixa-p360-knx-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "theben-thepixa-p360-knx-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "theben-thepixa-p360-knx-p0s",
+            "_type": "span",
+            "text": "We recommend the thePixa P360 KNX as our pick where occupancy counting, not just presence, drives the automation, because Theben states it detects how many people are in a room and where they are and triggers predefined KNX actions. For a normal living room it is over-specification; a conventional presence detector is the better buy there.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "theben-thepixa-p360-knx-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "theben-thepixa-p360-knx-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "theben-thepixa-p360-knx-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "theben-thepixa-p360-knx-p1s",
+            "_type": "span",
+            "text": "This is a KNX device: it needs a KNX bus, ETS programming and a designed application (desk-sharing, cleaning, occupancy optimisation). Confirm the 24 V or 230 V variant and ceiling mounting position before ordering.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [],
+    "protocols": [
+      "KNX"
+    ],
+    "compatibilityNotes": "thePixa is a KNX sensor; what it controls depends on the KNX actuators and programming in the project, and other-platform compatibility is Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+    "setupRequirements": [
+      "KNX bus installation with ETS programming",
+      "Ceiling mounting with clear view of the room",
+      "24 V or 230 V variant confirmed"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for people counting on KNX",
+      "recommendation": "We recommend the thePixa P360 KNX for KNX projects that genuinely use people-count data, not for ordinary presence switching.",
+      "bestFor": [
+        "Counts people and their position",
+        "Triggers predefined KNX actions",
+        "24 V retrofit variant available"
+      ],
+      "notFor": [
+        "Needs a KNX project and ETS programming",
+        "Overkill for simple presence lighting",
+        "Variant and mounting must be designed"
+      ]
+    },
+    "strengths": [
+      "Counts people and their position",
+      "Triggers predefined KNX actions",
+      "24 V retrofit variant available"
+    ],
+    "considerations": [
+      "Needs a KNX project and ETS programming",
+      "Overkill for simple presence lighting",
+      "Variant and mounting must be designed"
+    ],
+    "faqs": [
+      {
+        "_key": "theben-thepixa-p360-knx-faq0",
+        "question": "How is it different from a presence detector?",
+        "answer": "It counts occupants and their position optically, rather than only reporting that someone is present."
+      },
+      {
+        "_key": "theben-thepixa-p360-knx-faq1",
+        "question": "Does it work without KNX?",
+        "answer": "No, it is a KNX device and needs a KNX installation."
+      },
+      {
+        "_key": "theben-thepixa-p360-knx-faq2",
+        "question": "Does it work with Alexa or Matter?",
+        "answer": "Unknown; treat any voice or Matter route as unverified unless Theben states it for your exact system."
+      }
+    ],
+    "seoTitle": "Theben thePixa P360 KNX Review: Our Recommendation and Compatibility Checks",
+    "seoDescription": "Our verdict on the Theben thePixa P360 KNX: key features, setup requirements, compatibility and the checks to make before buying.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "theben-thepixa-p360-knx-src0",
+        "title": "Theben product catalogue 2025",
+        "url": "https://www.theben.de/assets/PDF/Downloads/THEBEN-Produktkatalog-2025-en-EN-LR.pdf",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "theben-thepixa-p360-knx-src1",
+        "title": "Theben press and product news",
+        "url": "https://www.theben.de/the-company-en-gb/topical-themes/press/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-theben-luxa-103-s360-12-knx",
+    "_type": "productProfile",
+    "title": "Theben LUXA 103 S360-12 KNX",
+    "slug": {
+      "_type": "slug",
+      "current": "theben-luxa-103-s360-12-knx"
+    },
+    "brandSlug": "theben",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "LUXA 103 S360-12 KNX",
+    "summary": "KNX presence detector with circular 360-degree detection for indoor lighting and HVAC control in offices, meeting rooms and utility spaces.",
+    "body": [
+      {
+        "_key": "theben-luxa-103-s360-12-knx-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "theben-luxa-103-s360-12-knx-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "theben-luxa-103-s360-12-knx-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "theben-luxa-103-s360-12-knx-p0s",
+            "_type": "span",
+            "text": "We recommend the LUXA 103 S360-12 KNX as our pick for dependable KNX presence detection in a single room, because Theben specifies a circular 12 m detection area at 3 m mounting height with two light and HVAC channels plus logic channels. It is a designed-system component, so its value depends on the KNX programming behind it.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "theben-luxa-103-s360-12-knx-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "theben-luxa-103-s360-12-knx-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "theben-luxa-103-s360-12-knx-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "theben-luxa-103-s360-12-knx-p1s",
+            "_type": "span",
+            "text": "Confirm mounting height and detection area for your room, flush or surface mounting, and that your KNX project has actuators for the light and HVAC channels you plan to use. The corridor variant is a different model with a rectangular detection area.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [],
+    "protocols": [
+      "KNX"
+    ],
+    "compatibilityNotes": "LUXA 103 KNX works within a KNX or LUXORliving system; compatibility with a specific actuator or platform is decided by the project design and is otherwise Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+    "setupRequirements": [
+      "KNX bus and ETS or LUXORliving programming",
+      "Ceiling mounting at a suitable height",
+      "KNX actuators for lighting/HVAC channels"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for single-room KNX presence",
+      "recommendation": "We recommend the LUXA 103 S360-12 KNX for designed KNX rooms that need light and HVAC presence channels.",
+      "bestFor": [
+        "360-degree circular detection",
+        "Light and HVAC channels plus logic",
+        "Flush, recessed or surface mounting"
+      ],
+      "notFor": [
+        "Needs KNX design and programming",
+        "Detection area depends on mounting height",
+        "Corridor use needs the corridor model"
+      ]
+    },
+    "strengths": [
+      "360-degree circular detection",
+      "Light and HVAC channels plus logic",
+      "Flush, recessed or surface mounting"
+    ],
+    "considerations": [
+      "Needs KNX design and programming",
+      "Detection area depends on mounting height",
+      "Corridor use needs the corridor model"
+    ],
+    "faqs": [
+      {
+        "_key": "theben-luxa-103-s360-12-knx-faq0",
+        "question": "Can it control heating as well as lights?",
+        "answer": "Yes, Theben specifies light and HVAC channels, provided the KNX project has suitable actuators."
+      },
+      {
+        "_key": "theben-luxa-103-s360-12-knx-faq1",
+        "question": "Is it suitable for a corridor?",
+        "answer": "Choose the S360-28 corridor variant with rectangular detection instead."
+      },
+      {
+        "_key": "theben-luxa-103-s360-12-knx-faq2",
+        "question": "Does it work standalone?",
+        "answer": "No, it is a KNX detector and needs a KNX system."
+      }
+    ],
+    "seoTitle": "Theben LUXA 103 S360-12 KNX Review: Our Recommendation and Compatibility Checks",
+    "seoDescription": "Our verdict on the Theben LUXA 103 S360-12 KNX: key features, setup requirements, compatibility and the checks to make before buying.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "theben-luxa-103-s360-12-knx-src0",
+        "title": "Theben product catalogue 2025",
+        "url": "https://www.theben.de/assets/PDF/Downloads/THEBEN-Produktkatalog-2025-en-EN-LR.pdf",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "theben-luxa-103-s360-12-knx-src1",
+        "title": "Theben press and product news",
+        "url": "https://www.theben.de/the-company-en-gb/topical-themes/press/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-steinel-multisensor-true-presence-knx",
+    "_type": "productProfile",
+    "title": "Steinel Multisensor True Presence KNX",
+    "slug": {
+      "_type": "slug",
+      "current": "steinel-multisensor-true-presence-knx"
+    },
+    "brandSlug": "steinel",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "Multisensor True Presence KNX",
+    "summary": "KNX multisensor detecting true presence plus brightness, temperature, humidity, CO2, VOC and air pressure for building automation.",
+    "body": [
+      {
+        "_key": "steinel-multisensor-true-presence-knx-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "steinel-multisensor-true-presence-knx-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "steinel-multisensor-true-presence-knx-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "steinel-multisensor-true-presence-knx-p0s",
+            "_type": "span",
+            "text": "We recommend the True Presence Multisensor KNX as our pick for rooms where still occupants must not be switched off, because Steinel's high-frequency sensing detects breathing micro-movements and the multisensor also reports air-quality values to the building system. It earns its place in designed KNX projects, not as a casual consumer sensor.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "steinel-multisensor-true-presence-knx-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "steinel-multisensor-true-presence-knx-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "steinel-multisensor-true-presence-knx-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "steinel-multisensor-true-presence-knx-p1s",
+            "_type": "span",
+            "text": "Plan ceiling position, KNX bus and ETS programming, and decide which of the measured values your HVAC and lighting actuators will actually use. Voice-platform or Matter routes are Unknown unless officially stated for your exact system.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [],
+    "protocols": [
+      "KNX",
+      "Bluetooth"
+    ],
+    "compatibilityNotes": "This is a KNX multisensor; controlled functions depend on the project's actuators and programming, and other-platform compatibility is Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+    "setupRequirements": [
+      "KNX bus installation and ETS programming",
+      "Ceiling mounting over the occupied zone",
+      "Actuators for lighting/HVAC responses"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for true presence on KNX",
+      "recommendation": "We recommend the True Presence Multisensor KNX where detecting still occupants and air quality both matter.",
+      "bestFor": [
+        "Detects breathing micro-movements",
+        "Presence plus air-quality sensing",
+        "Designed for KNX building control"
+      ],
+      "notFor": [
+        "Professional KNX design required",
+        "Over-specification for simple switching",
+        "Platform integrations Unknown"
+      ]
+    },
+    "strengths": [
+      "Detects breathing micro-movements",
+      "Presence plus air-quality sensing",
+      "Designed for KNX building control"
+    ],
+    "considerations": [
+      "Professional KNX design required",
+      "Over-specification for simple switching",
+      "Platform integrations Unknown"
+    ],
+    "faqs": [
+      {
+        "_key": "steinel-multisensor-true-presence-knx-faq0",
+        "question": "What does true presence mean?",
+        "answer": "Steinel states it detects micro-movements from breathing, so a still seated person still counts as present."
+      },
+      {
+        "_key": "steinel-multisensor-true-presence-knx-faq1",
+        "question": "What else does it measure?",
+        "answer": "Brightness, temperature, humidity, CO2, VOC and air pressure, per Steinel."
+      },
+      {
+        "_key": "steinel-multisensor-true-presence-knx-faq2",
+        "question": "Does it work without KNX?",
+        "answer": "This KNX version needs a KNX system; check other True Presence variants for non-KNX use."
+      }
+    ],
+    "seoTitle": "Steinel Multisensor True Presence KNX Review: Our Recommendation and Compatibility Checks",
+    "seoDescription": "Our verdict on the Steinel Multisensor True Presence KNX: key features, setup requirements, compatibility and the checks to make before buying.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "steinel-multisensor-true-presence-knx-src0",
+        "title": "Steinel presence detectors",
+        "url": "https://www.steinel.de/en/group/sensors/presence-detectors/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "steinel-multisensor-true-presence-knx-src1",
+        "title": "Steinel KNX range",
+        "url": "https://www.steinel.de/en/sensors/knx/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-steinel-l-360-s-sensorlight",
+    "_type": "productProfile",
+    "title": "Steinel L 360 S SensorLight",
+    "slug": {
+      "_type": "slug",
+      "current": "steinel-l-360-s-sensorlight"
+    },
+    "brandSlug": "steinel",
+    "productTypeSlug": "smart-lighting",
+    "modelNumber": "L 360 S",
+    "summary": "Outdoor sensor-switched wall light with 360-degree infrared motion detection for entrances and paths.",
+    "body": [
+      {
+        "_key": "steinel-l-360-s-sensorlight-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "steinel-l-360-s-sensorlight-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "steinel-l-360-s-sensorlight-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "steinel-l-360-s-sensorlight-p0s",
+            "_type": "span",
+            "text": "We recommend the L 360 S as our pick for a simple entrance light that switches itself, because the integrated 360-degree sensor removes the need for a separate detector and hub. It is a sensor light, not an app-controlled smart light, so choose a connected Steinel model if phone control or scenes matter.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "steinel-l-360-s-sensorlight-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "steinel-l-360-s-sensorlight-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "steinel-l-360-s-sensorlight-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "steinel-l-360-s-sensorlight-p1s",
+            "_type": "span",
+            "text": "Confirm 220-240 V mains wiring by a qualified electrician, mounting position so the detection zone covers the approach, and that standalone sensor switching (not app control) is what you want. Matter and voice compatibility are Unknown and should not be assumed.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [],
+    "protocols": [],
+    "compatibilityNotes": "Standalone sensor-switched light; smart-platform compatibility is Unknown unless Steinel states it for this exact model. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+    "setupRequirements": [
+      "220-240 V mains supply, qualified electrician",
+      "Wall mounting covering the approach path",
+      "Twilight and time settings adjusted on the unit"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for a self-switching entrance light",
+      "recommendation": "We recommend the L 360 S where automatic sensor switching matters more than app control.",
+      "bestFor": [
+        "Integrated 360-degree sensor",
+        "No hub or app needed",
+        "Made for entrances and paths"
+      ],
+      "notFor": [
+        "No app control assumed",
+        "Mains installation required",
+        "Matter/voice Unknown"
+      ]
+    },
+    "strengths": [
+      "Integrated 360-degree sensor",
+      "No hub or app needed",
+      "Made for entrances and paths"
+    ],
+    "considerations": [
+      "No app control assumed",
+      "Mains installation required",
+      "Matter/voice Unknown"
+    ],
+    "faqs": [
+      {
+        "_key": "steinel-l-360-s-sensorlight-faq0",
+        "question": "Does it need a hub or app?",
+        "answer": "No. It is a standalone sensor-switched light."
+      },
+      {
+        "_key": "steinel-l-360-s-sensorlight-faq1",
+        "question": "Can I control it with Alexa or Matter?",
+        "answer": "Unknown for this model; do not buy it expecting voice or Matter control."
+      },
+      {
+        "_key": "steinel-l-360-s-sensorlight-faq2",
+        "question": "Who should install it?",
+        "answer": "A qualified electrician, as it connects to mains voltage."
+      }
+    ],
+    "seoTitle": "Steinel L 360 S SensorLight Review: Our Recommendation and Compatibility Checks",
+    "seoDescription": "Our verdict on the Steinel L 360 S SensorLight: key features, setup requirements, compatibility and the checks to make before buying.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "steinel-l-360-s-sensorlight-src0",
+        "title": "Steinel presence detectors and sensor lights",
+        "url": "https://www.steinel.de/en/group/sensors/presence-detectors/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "steinel-l-360-s-sensorlight-src1",
+        "title": "Steinel official website",
+        "url": "https://www.steinel.de/en/company/about-steinel/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-doorbird-d1101v",
+    "_type": "productProfile",
+    "title": "DoorBird D1101V",
+    "slug": {
+      "_type": "slug",
+      "current": "doorbird-d1101v"
+    },
+    "brandSlug": "doorbird",
+    "productTypeSlug": "video-doorbell",
+    "modelNumber": "D1101V",
+    "summary": "Compact IP video door station with one call button, HD camera, motion sensor, Wi-Fi and PoE for single-family homes.",
+    "body": [
+      {
+        "_key": "doorbird-d1101v-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "doorbird-d1101v-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "doorbird-d1101v-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "doorbird-d1101v-p0s",
+            "_type": "span",
+            "text": "We recommend the D1101V as our pick for a wired-quality door station in a compact body, because DoorBird specifies Wi-Fi or PoE connection, an HD camera and app answering without relying on a battery doorbell. Plan mounting and power first: it is an installed intercom, not a stick-on doorbell.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "doorbird-d1101v-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "doorbird-d1101v-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "doorbird-d1101v-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "doorbird-d1101v-p1s",
+            "_type": "span",
+            "text": "Confirm surface or flush mounting, PoE or 15 V DC power, Wi-Fi coverage if not wired, and how the door release relay will be wired securely. Specific smart-home integrations depend on the exact platform and configuration and are otherwise Unknown.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [
+      "wi-fi"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Ethernet PoE",
+      "Bluetooth"
+    ],
+    "compatibilityNotes": "DoorBird documents an open API and app/indoor-station answering; compatibility with a specific third-party platform must be confirmed for that platform and is otherwise Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+    "setupRequirements": [
+      "PoE network cable or 15 V DC supply",
+      "Surface or flush mounting position at the door",
+      "DoorBird app account and door-release wiring plan"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for a compact IP door station",
+      "recommendation": "We recommend the D1101V for single-family homes that can plan power and mounting for a proper IP intercom.",
+      "bestFor": [
+        "Compact single-button station",
+        "Wi-Fi or PoE, no battery charging",
+        "HD camera and motion sensor"
+      ],
+      "notFor": [
+        "Installed intercom, not stick-on",
+        "Mounting/power planning required",
+        "Third-party integrations are exact-platform checks"
+      ]
+    },
+    "strengths": [
+      "Compact single-button station",
+      "Wi-Fi or PoE, no battery charging",
+      "HD camera and motion sensor"
+    ],
+    "considerations": [
+      "Installed intercom, not stick-on",
+      "Mounting/power planning required",
+      "Third-party integrations are exact-platform checks"
+    ],
+    "faqs": [
+      {
+        "_key": "doorbird-d1101v-faq0",
+        "question": "Does it need a network cable?",
+        "answer": "No, DoorBird states it can connect by Wi-Fi, but PoE gives power and data over one cable where cabling is possible."
+      },
+      {
+        "_key": "doorbird-d1101v-faq1",
+        "question": "Is it battery powered?",
+        "answer": "No. It uses PoE or a DC supply, so there is no battery to recharge."
+      },
+      {
+        "_key": "doorbird-d1101v-faq2",
+        "question": "Does it work with my smart-home platform?",
+        "answer": "Unknown until confirmed for your exact platform; DoorBird documents an open API for integration."
+      }
+    ],
+    "seoTitle": "DoorBird D1101V Review: Our Recommendation and Compatibility Checks",
+    "seoDescription": "Our verdict on the DoorBird D1101V: key features, setup requirements, compatibility and the checks to make before buying.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "doorbird-d1101v-src0",
+        "title": "DoorBird official website",
+        "url": "https://www.doorbird.com/en/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "doorbird-d1101v-src1",
+        "title": "DoorBird single-family solutions",
+        "url": "https://www.doorbird.com/solutions-residential",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-doorbird-a1101",
+    "_type": "productProfile",
+    "title": "DoorBird A1101",
+    "slug": {
+      "_type": "slug",
+      "current": "doorbird-a1101"
+    },
+    "brandSlug": "doorbird",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "A1101",
+    "summary": "IP video indoor station with touch display for answering DoorBird door stations and controlling doors and gates from inside.",
+    "body": [
+      {
+        "_key": "doorbird-a1101-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "doorbird-a1101-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "doorbird-a1101-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "doorbird-a1101-p0s",
+            "_type": "span",
+            "text": "We recommend the A1101 as our pick for homes that want a fixed indoor answering point rather than relying only on phones, because it pairs with DoorBird door stations for live video, two-way audio and door control. It only makes sense inside a DoorBird system; it is not a general-purpose tablet or intercom for other brands.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "doorbird-a1101-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "doorbird-a1101-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "doorbird-a1101-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "doorbird-a1101-p1s",
+            "_type": "span",
+            "text": "Confirm PoE or power supply at the indoor position, network connection to the door station, and wall or table mounting. Compatibility with non-DoorBird door stations is Unknown and should not be assumed.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [
+      "wi-fi"
+    ],
+    "protocols": [
+      "Ethernet PoE",
+      "Wi-Fi"
+    ],
+    "compatibilityNotes": "The A1101 is designed for DoorBird door stations; compatibility with other brands or platforms is Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+    "setupRequirements": [
+      "DoorBird IP door station on the same network",
+      "PoE or DC power at the indoor position",
+      "Wall or table mounting planned"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for a fixed indoor station",
+      "recommendation": "We recommend the A1101 for DoorBird homes that want an always-ready indoor answering display.",
+      "bestFor": [
+        "Fixed touch-display answering point",
+        "Live video and two-way audio",
+        "Door and gate control inside"
+      ],
+      "notFor": [
+        "Only sensible within a DoorBird system",
+        "Power/network at the position required",
+        "Other-brand compatibility Unknown"
+      ]
+    },
+    "strengths": [
+      "Fixed touch-display answering point",
+      "Live video and two-way audio",
+      "Door and gate control inside"
+    ],
+    "considerations": [
+      "Only sensible within a DoorBird system",
+      "Power/network at the position required",
+      "Other-brand compatibility Unknown"
+    ],
+    "faqs": [
+      {
+        "_key": "doorbird-a1101-faq0",
+        "question": "Can it replace the phone app?",
+        "answer": "It gives a fixed indoor answering point; the app can still be used alongside it."
+      },
+      {
+        "_key": "doorbird-a1101-faq1",
+        "question": "Does it work with other doorbell brands?",
+        "answer": "Unknown and not assumed; it is made for DoorBird door stations."
+      },
+      {
+        "_key": "doorbird-a1101-faq2",
+        "question": "How is it powered?",
+        "answer": "By PoE or a DC supply, depending on installation; confirm the exact variant."
+      }
+    ],
+    "seoTitle": "DoorBird A1101 Review: Our Recommendation and Compatibility Checks",
+    "seoDescription": "Our verdict on the DoorBird A1101: key features, setup requirements, compatibility and the checks to make before buying.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "doorbird-a1101-src0",
+        "title": "DoorBird official website",
+        "url": "https://www.doorbird.com/en/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "doorbird-a1101-src1",
+        "title": "DoorBird single-family solutions",
+        "url": "https://www.doorbird.com/solutions-residential",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-mysa-smart-thermostat-central-hvac",
+    "_type": "productProfile",
+    "title": "Mysa Smart Thermostat for Central HVAC",
+    "slug": {
+      "_type": "slug",
+      "current": "mysa-smart-thermostat-central-hvac"
+    },
+    "brandSlug": "mysa",
+    "productTypeSlug": "smart-thermostat",
+    "modelNumber": "Smart Thermostat for Central HVAC",
+    "summary": "Matter-certified 24 V smart thermostat for most furnaces, heat pumps and central air conditioning, with humidity sensing and app control.",
+    "body": [
+      {
+        "_key": "mysa-smart-thermostat-central-hvac-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "mysa-smart-thermostat-central-hvac-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "mysa-smart-thermostat-central-hvac-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "mysa-smart-thermostat-central-hvac-p0s",
+            "_type": "span",
+            "text": "We recommend the Mysa for Central HVAC as our pick for a 24 V system in a home that may also use Mysa's electric-heating thermostats, because one app then covers central and electric zones and Mysa states this model is Matter certified. Confirm C-wire or power-adapter needs before ordering, as with any 24 V thermostat.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "mysa-smart-thermostat-central-hvac-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "mysa-smart-thermostat-central-hvac-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "mysa-smart-thermostat-central-hvac-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "mysa-smart-thermostat-central-hvac-p1s",
+            "_type": "span",
+            "text": "Check your system is 24 V (furnace, central AC or ducted heat pump), wiring including C-wire, and stage count using Mysa's compatibility checker. It does not control humidifiers or ventilators via accessory terminals, and line-voltage baseboards need the Baseboard model instead.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "apple-home",
+      "matter"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Matter"
+    ],
+    "compatibilityNotes": "Mysa states Matter certification and major-platform support for this model; compatibility with your exact HVAC wiring and stages must be confirmed and is otherwise Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+    "setupRequirements": [
+      "24 V central HVAC system",
+      "C-wire or Mysa power adapter where required",
+      "2.4 GHz Wi-Fi and Mysa app account"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for 24 V central systems",
+      "recommendation": "We recommend the Mysa Central HVAC thermostat for confirmed 24 V systems, especially alongside other Mysa zones.",
+      "bestFor": [
+        "Matter certified, per Mysa",
+        "One app across Mysa heating types",
+        "Humidity sensing built in"
+      ],
+      "notFor": [
+        "24 V only; not for line-voltage heaters",
+        "C-wire/power check required",
+        "No accessory-terminal humidifier control"
+      ]
+    },
+    "strengths": [
+      "Matter certified, per Mysa",
+      "One app across Mysa heating types",
+      "Humidity sensing built in"
+    ],
+    "considerations": [
+      "24 V only; not for line-voltage heaters",
+      "C-wire/power check required",
+      "No accessory-terminal humidifier control"
+    ],
+    "faqs": [
+      {
+        "_key": "mysa-smart-thermostat-central-hvac-faq0",
+        "question": "Does it work with electric baseboards?",
+        "answer": "No. Use Mysa for Baseboard for line-voltage heaters; this model is for 24 V central systems."
+      },
+      {
+        "_key": "mysa-smart-thermostat-central-hvac-faq1",
+        "question": "Is it Matter certified?",
+        "answer": "Yes, Mysa states the Central HVAC model is Matter certified."
+      },
+      {
+        "_key": "mysa-smart-thermostat-central-hvac-faq2",
+        "question": "Does it need a C-wire?",
+        "answer": "Mysa specifies C-wire required, with a power adapter option for some systems; check your wiring first."
+      }
+    ],
+    "seoTitle": "Mysa Smart Thermostat for Central HVAC Review: Our Recommendation and Compatibility Checks",
+    "seoDescription": "Our verdict on the Mysa Smart Thermostat for Central HVAC: key features, setup requirements, compatibility and the checks to make before buying.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "mysa-smart-thermostat-central-hvac-src0",
+        "title": "Mysa official website",
+        "url": "https://getmysa.com",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "mysa-smart-thermostat-central-hvac-src1",
+        "title": "Mysa shop all models",
+        "url": "https://getmysa.com/collections/all",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-mysa-for-baseboard-gen3",
+    "_type": "productProfile",
+    "title": "Mysa for Baseboard Gen3",
+    "slug": {
+      "_type": "slug",
+      "current": "mysa-for-baseboard-gen3"
+    },
+    "brandSlug": "mysa",
+    "productTypeSlug": "smart-thermostat",
+    "modelNumber": "for Baseboard Gen3",
+    "summary": "Line-voltage smart thermostat for electric baseboard and fan-forced heaters, with room-by-room scheduling and measured energy use.",
+    "body": [
+      {
+        "_key": "mysa-for-baseboard-gen3-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "mysa-for-baseboard-gen3-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "mysa-for-baseboard-gen3-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "mysa-for-baseboard-gen3-p0s",
+            "_type": "span",
+            "text": "We recommend Mysa for Baseboard Gen3 as our pick for electrically heated rooms, because it replaces the line-voltage wall thermostat directly instead of forcing a low-voltage model onto baseboard heaters, and Mysa reports measured energy use per zone. The load and wiring checks are mandatory, not optional.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "mysa-for-baseboard-gen3-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "mysa-for-baseboard-gen3-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "mysa-for-baseboard-gen3-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "mysa-for-baseboard-gen3-p1s",
+            "_type": "span",
+            "text": "Confirm total heater load stays within Mysa's stated limits for your voltage, the gang box has room for the wiring, and a qualified electrician handles line-voltage work. Central 24 V systems need the Central HVAC model; Matter status for this exact model is Unknown unless Mysa states it.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "apple-home"
+    ],
+    "protocols": [
+      "Wi-Fi"
+    ],
+    "compatibilityNotes": "Mysa documents Alexa, Google and Apple Home support for its baseboard thermostat; Matter and other-platform status for this exact model is Unknown unless officially stated. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+    "setupRequirements": [
+      "Line-voltage electric baseboard or fan-forced heaters within load limits",
+      "Gang box space for wiring, qualified electrician",
+      "2.4 GHz Wi-Fi and Mysa app account"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for electric baseboard heat",
+      "recommendation": "We recommend Mysa for Baseboard Gen3 for line-voltage electric heating after load and wiring checks.",
+      "bestFor": [
+        "Purpose-built for line-voltage heaters",
+        "Room-by-room schedules",
+        "Measured energy use per zone"
+      ],
+      "notFor": [
+        "Load limits must be checked",
+        "Line-voltage installation; electrician advised",
+        "Matter status Unknown for this model"
+      ]
+    },
+    "strengths": [
+      "Purpose-built for line-voltage heaters",
+      "Room-by-room schedules",
+      "Measured energy use per zone"
+    ],
+    "considerations": [
+      "Load limits must be checked",
+      "Line-voltage installation; electrician advised",
+      "Matter status Unknown for this model"
+    ],
+    "faqs": [
+      {
+        "_key": "mysa-for-baseboard-gen3-faq0",
+        "question": "Can it control a furnace?",
+        "answer": "No. Furnaces and central AC use the 24 V Central HVAC model."
+      },
+      {
+        "_key": "mysa-for-baseboard-gen3-faq1",
+        "question": "How much heater load can it switch?",
+        "answer": "Check Mysa's stated wattage limit for your voltage before ordering; do not exceed it."
+      },
+      {
+        "_key": "mysa-for-baseboard-gen3-faq2",
+        "question": "Does it need a hub?",
+        "answer": "No hub is specified; it uses Wi-Fi and the Mysa app."
+      }
+    ],
+    "seoTitle": "Mysa for Baseboard Gen3 Review: Our Recommendation and Compatibility Checks",
+    "seoDescription": "Our verdict on the Mysa for Baseboard Gen3: key features, setup requirements, compatibility and the checks to make before buying.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "mysa-for-baseboard-gen3-src0",
+        "title": "Mysa official website",
+        "url": "https://getmysa.com",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "mysa-for-baseboard-gen3-src1",
+        "title": "Mysa shop all models",
+        "url": "https://getmysa.com/collections/all",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  }
+]
