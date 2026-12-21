@@ -1,0 +1,1678 @@
+[
+  {
+    "_id": "brand-profile-level",
+    "_type": "brandProfile",
+    "title": "Level",
+    "slug": {
+      "_type": "slug",
+      "current": "level"
+    },
+    "listingTier": "detailed",
+    "lastVerifiedAt": "2026-12-21",
+    "verificationStatus": "verified",
+    "workflowStatus": "owner-review",
+    "summary": "We recommend Level for buyers who want a smart lock that keeps a conventional door appearance, because current Level locks combine Bluetooth with Matter over Thread and Apple home keys on supported models. Check hub and door requirements before choosing a model.",
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for an invisible Matter smart lock",
+      "summary": "Level focuses only on locks and hides the technology inside the door, while Matter over Thread opens the lock to Apple Home, Google Home, Alexa and SmartThings on supported models.",
+      "recommendation": "We would choose a current Matter Level lock where a compatible Matter-over-Thread hub is already present or planned; otherwise plan the hub as part of the purchase.",
+      "bestFor": [
+        "Homes that want a discreet lock appearance",
+        "Apple Home users who want home keys on supported models",
+        "Matter-over-Thread homes"
+      ],
+      "notFor": [
+        "Homes with no compatible hub and no plan to add one",
+        "Doors outside Level's stated fit requirements"
+      ]
+    },
+    "strengths": [
+      "Lock-only focus with technology designed to sit inside the door",
+      "Current models support Matter over Thread alongside Bluetooth",
+      "Apple home keys supported on Level Lock+, Level Lock+ (Matter) and Level Lock Pro",
+      "Guest sharing, activity history and auto-lock are offered in the Level app"
+    ],
+    "considerations": [
+      "Remote and platform control needs a compatible Matter-over-Thread hub controller",
+      "Older Bluetooth Level Bolt units cannot be updated to Matter, according to Level",
+      "Check exact door, deadbolt and hub requirements for the chosen model"
+    ],
+    "history": "Level was founded in 2016 by John Martin and Ken Goto. In September 2024 ASSA ABLOY acquired the Level Lock hardware business, intellectual property, Level brand and related teams; Level Lock operates as an independent brand and subsidiary of ASSA ABLOY, headquartered in Redwood City, California.",
+    "foundationYear": 2016,
+    "headquarters": "Redwood City, California, United States",
+    "headquartersCountry": "US",
+    "countryOfOrigin": "US",
+    "countriesServed": [
+      "US"
+    ],
+    "ecosystems": [
+      "apple-home",
+      "google-home",
+      "alexa",
+      "smartthings",
+      "matter",
+      "thread",
+      "bluetooth"
+    ],
+    "productTypeSlugs": [
+      "smart-lock"
+    ],
+    "faqs": [
+      {
+        "_key": "f1",
+        "question": "Does a Level lock need a hub?",
+        "answer": "Bluetooth control works with the Level app, but Matter platform control and remote access require a compatible Matter-over-Thread hub controller or bridge, depending on the model and platform."
+      },
+      {
+        "_key": "f2",
+        "question": "Which platforms do current Level locks support?",
+        "answer": "Level states that its Matter locks work with Apple Home, Google Home, Amazon Alexa and Samsung SmartThings through Matter over Thread."
+      },
+      {
+        "_key": "f3",
+        "question": "Can an older Level Bolt be updated to Matter?",
+        "answer": "Level states that the existing Bluetooth Level Bolt cannot be updated to support Matter; current Level products support Matter over Thread out of the box."
+      }
+    ],
+    "sources": [
+      {
+        "_key": "s1",
+        "title": "Level — About Us",
+        "url": "https://www.level.co/about-us/people/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "s2",
+        "title": "Level — ASSA ABLOY Acquires Level Lock",
+        "url": "https://level.co/news/assa-abloy-acquires-level-lock/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "s3",
+        "title": "Level — Introducing Level Lock+ (Matter)",
+        "url": "https://level.co/press/introducing-level-lock-matter-the-worlds-most-advanced-smart-lock/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "s4",
+        "title": "Level — Guide to Matter-Enabled Smart Locks",
+        "url": "https://www.level.co/matter-smart-lock-guide/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "officialWebsiteUrl": "https://www.level.co/",
+    "parentCompanyName": "ASSA ABLOY",
+    "brandType": "manufacturer",
+    "targetMarkets": [
+      "us"
+    ],
+    "seoTitle": "Level Smart Locks: Brand Profile and Verdict",
+    "seoDescription": "Level brand profile: invisible Matter-over-Thread smart locks, Apple home keys, hub requirements, strengths, considerations and our recommendation.",
+    "body": [
+      {
+        "_key": "b1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "b1c",
+            "_type": "span",
+            "marks": [],
+            "text": "Why we recommend Level"
+          }
+        ]
+      },
+      {
+        "_key": "b2",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "b2c",
+            "_type": "span",
+            "marks": [],
+            "text": "Level is a specialist rather than a general smart-home brand. Its locks are designed so the smart hardware sits inside the door, preserving a conventional appearance while adding app control, guest access and activity history. Current models add Matter over Thread, which matters because the lock is no longer tied to a single platform."
+          }
+        ]
+      },
+      {
+        "_key": "b3",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "b3c",
+            "_type": "span",
+            "marks": [],
+            "text": "What to check before buying"
+          }
+        ]
+      },
+      {
+        "_key": "b4",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "b4c",
+            "_type": "span",
+            "marks": [],
+            "text": "The condition is the hub. Matter control needs a compatible Matter-over-Thread hub controller for your chosen platform, and Apple home keys have their own device requirements. Confirm the exact model, door fit and hub before ordering, and do not assume an older Bluetooth-only Level Bolt can gain Matter later."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "brand-profile-leviton",
+    "_type": "brandProfile",
+    "title": "Leviton",
+    "slug": {
+      "_type": "slug",
+      "current": "leviton"
+    },
+    "listingTier": "detailed",
+    "lastVerifiedAt": "2026-12-21",
+    "verificationStatus": "verified",
+    "workflowStatus": "owner-review",
+    "summary": "We recommend Leviton Decora Smart for wired lighting control in North American homes, because its switches, dimmers and plug-ins combine Wi-Fi control with Matter on supported models and no separate Leviton hub. Confirm neutral-wire and load requirements first.",
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for wired Matter lighting control",
+      "summary": "Leviton brings a long wiring-device history to Decora Smart switches, dimmers and plug-ins, with My Leviton app control and Matter support on supported models.",
+      "recommendation": "We would choose Decora Smart where the wiring, voltage and load suit the specific device; treat neutral-wire requirements as a buying condition, not an afterthought.",
+      "bestFor": [
+        "Homes replacing wall switches and dimmers",
+        "Matter, Alexa, Google Home, Apple Home or SmartThings users",
+        "Buyers who prefer established wiring-device brands"
+      ],
+      "notFor": [
+        "Homes outside Leviton's supported electrical standards",
+        "Circuits where the chosen model needs a neutral wire that is not present"
+      ]
+    },
+    "strengths": [
+      "Decora Smart range covers in-wall switches, dimmers, motion-sensing dimmers and plug-in devices",
+      "Supported models work with Matter, Alexa, Google Home, Apple Home and SmartThings",
+      "My Leviton app control without a Leviton hub on Wi-Fi models",
+      "Company history in wiring devices dating to 1906"
+    ],
+    "considerations": [
+      "Many in-wall models require a neutral wire and 2.4 GHz Wi-Fi",
+      "Matter availability varies by model and, on some 2nd Gen devices, needs a firmware update",
+      "Electrical standards and ratings are region-specific; check the exact model"
+    ],
+    "history": "Leviton was founded in 1906 by Evser and Isidor Leviton in Manhattan, New York, producing brass mantle tips for gas lighting. The Decora designer line launched in the 1970s, headquarters moved to Melville, Long Island in 2009, and the 2012 acquisition of Home Automation, Inc. expanded its smart-home offerings.",
+    "foundationYear": 1906,
+    "headquarters": "Melville, New York, United States",
+    "headquartersCountry": "US",
+    "countryOfOrigin": "US",
+    "countriesServed": [
+      "US",
+      "CA"
+    ],
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "apple-home",
+      "smartthings",
+      "matter",
+      "wi-fi",
+      "home-assistant"
+    ],
+    "productTypeSlugs": [
+      "smart-switch",
+      "smart-dimmer",
+      "smart-plug",
+      "smart-lighting"
+    ],
+    "faqs": [
+      {
+        "_key": "f1",
+        "question": "Does Leviton Decora Smart need a hub?",
+        "answer": "Decora Smart Wi-Fi devices connect to Wi-Fi and the My Leviton app without a Leviton hub; Matter platform control uses a compatible Matter controller for that platform."
+      },
+      {
+        "_key": "f2",
+        "question": "Do Decora Smart switches need a neutral wire?",
+        "answer": "Many in-wall Decora Smart models require a neutral wire. Leviton states the requirement on each product page, so check the exact model against your wiring."
+      },
+      {
+        "_key": "f3",
+        "question": "Which platforms does Decora Smart support?",
+        "answer": "Supported models work with Matter, Amazon Alexa, Google Home, Apple Home and Samsung SmartThings; some 2nd Gen devices need a firmware update to enable Matter."
+      }
+    ],
+    "sources": [
+      {
+        "_key": "s1",
+        "title": "Leviton — The History of Leviton",
+        "url": "https://leviton.com/company/about-leviton/our-history",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "s2",
+        "title": "Leviton — Decora Smart Wi-Fi Switch D315S-1BW",
+        "url": "https://leviton.com/products/d315s-1bw",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "s3",
+        "title": "Leviton — Updating Decora Smart Wi-Fi 2nd Gen to Matter",
+        "url": "https://leviton.com/support/resources/product-support/decora-smart-support/decora-smart-wi-fi/how-do-i-update-my-decora-smart-wi-fi-2nd-gen-device-to-support-matter",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "officialWebsiteUrl": "https://leviton.com/",
+    "brandType": "manufacturer",
+    "targetMarkets": [
+      "us"
+    ],
+    "seoTitle": "Leviton Decora Smart: Brand Profile and Verdict",
+    "seoDescription": "Leviton brand profile: Decora Smart switches, dimmers and plug-ins with Matter and Wi-Fi, wiring conditions, strengths and our recommendation.",
+    "body": [
+      {
+        "_key": "b1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "b1c",
+            "_type": "span",
+            "marks": [],
+            "text": "Why we recommend Leviton"
+          }
+        ]
+      },
+      {
+        "_key": "b2",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "b2c",
+            "_type": "span",
+            "marks": [],
+            "text": "Leviton is an electrical manufacturer first and a smart-home brand second, and that is the appeal of Decora Smart. The range replaces the wall switch or dimmer itself, so lighting control stays where household members expect it, while the My Leviton app adds schedules and scenes. Matter support on current models keeps the devices usable across major platforms."
+          }
+        ]
+      },
+      {
+        "_key": "b3",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "b3c",
+            "_type": "span",
+            "marks": [],
+            "text": "What to check before buying"
+          }
+        ]
+      },
+      {
+        "_key": "b4",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "b4c",
+            "_type": "span",
+            "marks": [],
+            "text": "Wiring decides suitability. Confirm neutral-wire availability, load type and rating, and 2.4 GHz Wi-Fi coverage at the switch location. Also confirm Matter support on the exact model, because some earlier 2nd Gen devices gain it only through a firmware update."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "brand-profile-ge-cync",
+    "_type": "brandProfile",
+    "title": "GE Cync",
+    "slug": {
+      "_type": "slug",
+      "current": "ge-cync"
+    },
+    "listingTier": "detailed",
+    "lastVerifiedAt": "2026-12-21",
+    "verificationStatus": "verified",
+    "workflowStatus": "owner-review",
+    "summary": "We recommend GE Cync for hub-free smart lighting and a wider Cync home range in North America, because bulbs, switches, plugs, cameras and a thermostat share the Cync app, with Matter on a growing subset. Check Matter support model by model.",
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for hub-free Cync lighting in North America",
+      "summary": "GE Lighting, a Savant company, runs Cync as a broad smart-home range led by lighting, with Alexa and Google control across the range and Matter on supported products.",
+      "recommendation": "We would choose Cync where its North American availability and app suit the home, and pick Matter models specifically if cross-platform control matters.",
+      "bestFor": [
+        "Hub-free smart bulbs, strips and fixtures",
+        "Alexa and Google Home households",
+        "Buyers wanting lighting plus plugs, cameras or a thermostat in one app"
+      ],
+      "notFor": [
+        "Homes outside Cync's North American market",
+        "Buyers who need Matter on every device rather than selected models"
+      ]
+    },
+    "strengths": [
+      "Wide Cync range spanning bulbs, light strips, switches, plugs, cameras, sensors and a thermostat",
+      "No hub required for Cync app control over 2.4 GHz Wi-Fi",
+      "Matter-compatible products connect to Apple Home, SmartThings, Alexa and Google Home",
+      "Backed by GE Lighting, a Savant company, headquartered at NELA Park in East Cleveland, Ohio"
+    ],
+    "considerations": [
+      "Matter support covers a subset of the range, not every Cync product",
+      "Availability is centred on North American retailers",
+      "GE is a trademark of General Electric Company, used under licence; the operator is GE Lighting, a Savant company"
+    ],
+    "history": "GE Lighting, a Savant company, is headquartered at historic NELA Park in East Cleveland, Ohio, with roots the company traces back nearly 130 years to Thomas Edison and the first light bulb. As part of Savant Systems Inc., it operates the Cync smart-home ecosystem, powered by Savant, and has expanded Matter-compatible products across bulbs, plugs and switches.",
+    "headquarters": "East Cleveland, Ohio, United States",
+    "headquartersCountry": "US",
+    "countryOfOrigin": "US",
+    "countriesServed": [
+      "US",
+      "CA"
+    ],
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "apple-home",
+      "smartthings",
+      "matter",
+      "wi-fi",
+      "bluetooth"
+    ],
+    "productTypeSlugs": [
+      "smart-bulb",
+      "smart-lighting",
+      "smart-switch",
+      "smart-plug",
+      "smart-thermostat",
+      "security-camera",
+      "smart-sensor"
+    ],
+    "faqs": [
+      {
+        "_key": "f1",
+        "question": "Does GE Cync need a hub?",
+        "answer": "Cync products connect directly to 2.4 GHz Wi-Fi through the Cync app, powered by Savant, with no hub or bridge required."
+      },
+      {
+        "_key": "f2",
+        "question": "Do all Cync products support Matter?",
+        "answer": "No. GE Lighting offers a suite of Matter-compatible Cync products, so check the exact model if Matter control through Apple Home or SmartThings matters."
+      },
+      {
+        "_key": "f3",
+        "question": "Who makes GE Cync products?",
+        "answer": "Cync is the smart-home ecosystem of GE Lighting, a Savant company. GE is a trademark of General Electric Company, used under trademark licence."
+      }
+    ],
+    "sources": [
+      {
+        "_key": "s1",
+        "title": "GE Lighting — About Us",
+        "url": "https://shop.gelighting.com/pages/about-us",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "s2",
+        "title": "GE Lighting — Major Additions to Cync Portfolio at CES 2022",
+        "url": "https://www.gelighting.com/pressroom/major-additions-cync-portfolio-announced-ces-2022",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "s3",
+        "title": "GE Lighting — New Matter-Compatible Smart Switches",
+        "url": "https://www.gelighting.com/pressroom/new-matter-compatible-smart-switches",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "officialWebsiteUrl": "https://www.gelighting.com/",
+    "parentCompanyName": "Savant Systems Inc.",
+    "brandType": "manufacturer-platform",
+    "targetMarkets": [
+      "us"
+    ],
+    "seoTitle": "GE Cync Smart Home: Brand Profile and Verdict",
+    "seoDescription": "GE Cync brand profile: hub-free smart lighting, switches, plugs and cameras, Matter on selected models, considerations and our recommendation.",
+    "body": [
+      {
+        "_key": "b1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "b1c",
+            "_type": "span",
+            "marks": [],
+            "text": "Why we recommend GE Cync"
+          }
+        ]
+      },
+      {
+        "_key": "b2",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "b2c",
+            "_type": "span",
+            "marks": [],
+            "text": "Cync's strength is breadth without a hub. Lighting leads the range, but switches, plugs, cameras, sensors and a thermostat sit in the same Cync app, which suits homes that want one app for everyday control. Alexa and Google voice control run across the range, and Matter models add Apple Home and SmartThings routes."
+          }
+        ]
+      },
+      {
+        "_key": "b3",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "b3c",
+            "_type": "span",
+            "marks": [],
+            "text": "What to check before buying"
+          }
+        ]
+      },
+      {
+        "_key": "b4",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "b4c",
+            "_type": "span",
+            "marks": [],
+            "text": "Check the exact model for Matter, because it is not universal across Cync. Also confirm North American electrical and retailer availability for your home, and 2.4 GHz Wi-Fi coverage where devices will sit."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "brand-profile-chamberlain",
+    "_type": "brandProfile",
+    "title": "Chamberlain",
+    "slug": {
+      "_type": "slug",
+      "current": "chamberlain"
+    },
+    "listingTier": "detailed",
+    "lastVerifiedAt": "2026-12-21",
+    "verificationStatus": "verified",
+    "workflowStatus": "owner-review",
+    "summary": "We recommend Chamberlain for smart garage access where a myQ opener or Smart Garage Control fits the door, because myQ adds app control, alerts and guest access to the largest entry point in many homes. Confirm opener compatibility and platform partners first.",
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for myQ smart garage control",
+      "summary": "Chamberlain Group designs residential garage door openers and access systems, with myQ connecting openers, cameras and accessories through one app.",
+      "recommendation": "We would choose Chamberlain myQ where the opener is compatible and app-based garage control is the goal; check current third-party integrations before relying on a specific platform.",
+      "bestFor": [
+        "Homes upgrading a garage door opener",
+        "Buyers wanting app alerts and guest access for the garage",
+        "Existing compatible openers adding Smart Garage Control"
+      ],
+      "notFor": [
+        "Homes wanting a general smart-home platform rather than garage access",
+        "Buyers who need a specific third-party integration that is not currently offered"
+      ]
+    },
+    "strengths": [
+      "Specialist in residential garage door openers, gate operators and entry control",
+      "myQ app provides remote open and close, status alerts and guest access",
+      "Smart Garage Control can add myQ to many existing openers",
+      "Secure View openers add a built-in camera with two-way audio on supported models"
+    ],
+    "considerations": [
+      "Third-party platform integrations change over time; verify current myQ partners before buying for one",
+      "Compatibility depends on opener brand, age and safety sensors",
+      "Some myQ features and video plans are subscription-based"
+    ],
+    "history": "Chamberlain Group describes itself as a global leader in access solutions, designing and manufacturing residential garage door openers, commercial door operators, gate operators and entry control systems, many connected through its myQ technology. The Chamberlain Group LLC lists its address in Oak Brook, Illinois. We do not state a foundation year because we could not verify one from an official Chamberlain source.",
+    "headquarters": "Oak Brook, Illinois, United States",
+    "headquartersCountry": "US",
+    "countryOfOrigin": "US",
+    "countriesServed": [
+      "US",
+      "CA"
+    ],
+    "ecosystems": [
+      "wi-fi",
+      "bluetooth",
+      "alexa",
+      "google-home"
+    ],
+    "productTypeSlugs": [
+      "garage-door-opener",
+      "security-camera",
+      "smart-controller"
+    ],
+    "faqs": [
+      {
+        "_key": "f1",
+        "question": "What is myQ?",
+        "answer": "myQ is Chamberlain Group's smart access platform. With a compatible opener or Smart Garage Control, the myQ app can open and close the garage, send activity alerts and grant guest access."
+      },
+      {
+        "_key": "f2",
+        "question": "Can myQ work with an existing garage door opener?",
+        "answer": "Chamberlain states that most garage door opener brands manufactured after 1993 with standard safety sensors are compatible with myQ technology, typically through a Smart Garage Control."
+      },
+      {
+        "_key": "f3",
+        "question": "Does Chamberlain support voice assistants?",
+        "answer": "myQ connects with partners including Amazon and Google Assistant, according to Chamberlain's myQ pages. Verify the current partner list before buying for a specific integration."
+      }
+    ],
+    "sources": [
+      {
+        "_key": "s1",
+        "title": "Chamberlain — Automotive Connectivity Solutions",
+        "url": "https://www.chamberlain.com/about-chamberlain/automotive-connectivity-solutions",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "s2",
+        "title": "Chamberlain — Terms and Conditions",
+        "url": "https://www.chamberlain.com/terms-and-conditions",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "s3",
+        "title": "myQ — Easy Setup for Smart Access Solutions",
+        "url": "https://www.myq.com/setup",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "s4",
+        "title": "myQ — App Overview",
+        "url": "https://www.myq.com/app/overview",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "officialWebsiteUrl": "https://www.chamberlain.com/",
+    "brandType": "manufacturer-platform",
+    "targetMarkets": [
+      "us"
+    ],
+    "seoTitle": "Chamberlain myQ: Brand Profile and Verdict",
+    "seoDescription": "Chamberlain brand profile: myQ garage door openers and Smart Garage Control, compatibility checks, strengths, considerations and our recommendation.",
+    "body": [
+      {
+        "_key": "b1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "b1c",
+            "_type": "span",
+            "marks": [],
+            "text": "Why we recommend Chamberlain"
+          }
+        ]
+      },
+      {
+        "_key": "b2",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "b2c",
+            "_type": "span",
+            "marks": [],
+            "text": "The garage door is a major entry point, and Chamberlain's myQ system is built specifically for it. App control, status alerts and guest access solve the everyday questions of whether the door was left open and who can get in, and Smart Garage Control can extend that to many existing openers without replacing the whole unit."
+          }
+        ]
+      },
+      {
+        "_key": "b3",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "b3c",
+            "_type": "span",
+            "marks": [],
+            "text": "What to check before buying"
+          }
+        ]
+      },
+      {
+        "_key": "b4",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "b4c",
+            "_type": "span",
+            "marks": [],
+            "text": "Confirm opener compatibility, safety sensors and Wi-Fi coverage in the garage. Also verify current third-party integrations and any video or feature subscriptions, because partner support and plan terms can change."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "brand-profile-simplisafe",
+    "_type": "brandProfile",
+    "title": "SimpliSafe",
+    "slug": {
+      "_type": "slug",
+      "current": "simplisafe"
+    },
+    "listingTier": "detailed",
+    "lastVerifiedAt": "2026-12-21",
+    "verificationStatus": "verified",
+    "workflowStatus": "owner-review",
+    "summary": "We recommend SimpliSafe for DIY home security in the United States and United Kingdom where professional monitoring is wanted without a long-term contract, because its base station, sensors and cameras form one system. Budget for the monitoring plan that unlocks the features you need.",
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for DIY security with optional monitoring",
+      "summary": "SimpliSafe built its name on do-it-yourself installation, and its current system combines sensors, cameras, a video doorbell and optional 24/7 professional monitoring.",
+      "recommendation": "We would choose SimpliSafe where its US or UK service, monitoring plans and camera features match the home; the plan choice is part of the product decision.",
+      "bestFor": [
+        "Renters and homeowners wanting DIY installation",
+        "US and UK homes wanting professional monitoring without a long contract",
+        "Buyers wanting sensors, cameras and doorbell in one system"
+      ],
+      "notFor": [
+        "Homes outside SimpliSafe's US and UK service area",
+        "Buyers who want full camera and app features with no subscription"
+      ]
+    },
+    "strengths": [
+      "DIY system covering entry, motion, glass-break, smoke, carbon monoxide, temperature and water sensing",
+      "Optional 24/7 professional monitoring with no long-term contract",
+      "Cameras and video doorbell integrate with the alarm system and app",
+      "Alexa and Google Assistant voice arming on supported plans"
+    ],
+    "considerations": [
+      "Key features, including camera recording and some integrations, depend on the monitoring plan",
+      "Service is centred on the United States and United Kingdom",
+      "Cameras need Wi-Fi even though basic alarm functions can work without it"
+    ],
+    "history": "SimpliSafe was founded in 2006 by Chad and Eleanor Laurans to make DIY home security more accessible. The company is headquartered in Boston, Massachusetts, with monitoring and customer support centres in Richmond, Virginia, and UK operations in Manchester, England.",
+    "foundationYear": 2006,
+    "headquarters": "Boston, Massachusetts, United States",
+    "headquartersCountry": "US",
+    "countryOfOrigin": "US",
+    "countriesServed": [
+      "US",
+      "GB"
+    ],
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "wi-fi"
+    ],
+    "productTypeSlugs": [
+      "security-system",
+      "security-camera",
+      "smart-sensor",
+      "smart-lock",
+      "video-doorbell"
+    ],
+    "faqs": [
+      {
+        "_key": "f1",
+        "question": "Does SimpliSafe require a monitoring plan?",
+        "answer": "The system can be self-monitored, but professional monitoring, camera recording and several app and integration features require a paid plan. Compare plan features before buying."
+      },
+      {
+        "_key": "f2",
+        "question": "Where is SimpliSafe available?",
+        "answer": "SimpliSafe states that it protects people throughout the United States and United Kingdom, with UK operations based in Manchester."
+      },
+      {
+        "_key": "f3",
+        "question": "Does SimpliSafe work with Alexa or Google Assistant?",
+        "answer": "SimpliSafe integrates with Amazon Alexa and Google Assistant for voice arming on supported plans, and cameras require Wi-Fi."
+      }
+    ],
+    "sources": [
+      {
+        "_key": "s1",
+        "title": "SimpliSafe — Press Room",
+        "url": "https://press.simplisafe.com/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "s2",
+        "title": "SimpliSafe — Professional Alarm Monitoring",
+        "url": "https://simplisafe.com/features-alarm-monitoring",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "s3",
+        "title": "SimpliSafe Support — Does SimpliSafe Require Wi-Fi?",
+        "url": "https://support.simplisafe.com/articles/using-your-system/does-simplisafe-require-wifi-or-a-computer-to-work",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "officialWebsiteUrl": "https://simplisafe.com/",
+    "brandType": "manufacturer-platform",
+    "targetMarkets": [
+      "uk",
+      "us"
+    ],
+    "seoTitle": "SimpliSafe Security: Brand Profile and Verdict",
+    "seoDescription": "SimpliSafe brand profile: DIY alarm, cameras and optional professional monitoring in the US and UK, plan conditions and our recommendation.",
+    "body": [
+      {
+        "_key": "b1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "b1c",
+            "_type": "span",
+            "marks": [],
+            "text": "Why we recommend SimpliSafe"
+          }
+        ]
+      },
+      {
+        "_key": "b2",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "b2c",
+            "_type": "span",
+            "marks": [],
+            "text": "SimpliSafe suits homes that want a real alarm system without professional installation or a long monitoring contract. Sensors, cameras and the video doorbell report into one app, and professional monitoring can be added, changed or cancelled as needs change. That flexibility is the core of the recommendation."
+          }
+        ]
+      },
+      {
+        "_key": "b3",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "b3c",
+            "_type": "span",
+            "marks": [],
+            "text": "What to check before buying"
+          }
+        ]
+      },
+      {
+        "_key": "b4",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "b4c",
+            "_type": "span",
+            "marks": [],
+            "text": "Price the plan, not just the hardware. Camera recording, video verification, outdoor protection and some smart-home integrations sit in paid tiers, and availability is limited to the United States and United Kingdom."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "brand-profile-rachio",
+    "_type": "brandProfile",
+    "title": "Rachio",
+    "slug": {
+      "_type": "slug",
+      "current": "rachio"
+    },
+    "listingTier": "detailed",
+    "lastVerifiedAt": "2026-12-21",
+    "verificationStatus": "verified",
+    "workflowStatus": "owner-review",
+    "summary": "We recommend Rachio for homes with in-ground irrigation, because its smart sprinkler controllers use hyper-local weather intelligence to adjust watering automatically and integrate with major voice platforms. Confirm zone count, wiring and Wi-Fi at the controller first.",
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for weather-aware smart irrigation",
+      "summary": "Rachio specialises in connected irrigation: sprinkler controllers and a smart hose timer that schedule watering around weather and yard conditions.",
+      "recommendation": "We would choose Rachio where there is an in-ground system or hose watering to automate and strong Wi-Fi at the controller; it is not a general smart-home hub.",
+      "bestFor": [
+        "Homes with in-ground sprinkler systems",
+        "Water-conscious gardeners wanting weather-based schedules",
+        "Alexa, Google Home, Apple Home or SmartThings users"
+      ],
+      "notFor": [
+        "Homes with no irrigation to automate",
+        "Controller locations without reliable Wi-Fi or suitable wiring"
+      ]
+    },
+    "strengths": [
+      "Weather Intelligence adjusts schedules using hyper-local weather, including rain skip and seasonal shift",
+      "Rachio 3 offered in 4, 8 and 16 zone models for in-ground systems",
+      "Integrates with Alexa, Google Assistant, Apple HomeKit on Rachio 3, and SmartThings",
+      "Smart Hose Timer extends automation to hose watering"
+    ],
+    "considerations": [
+      "Needs strong Wi-Fi where the controller is installed and a smartphone for setup",
+      "Zone count and existing wiring must match the chosen model",
+      "International use is supported only in the United States, Canada, Australia and the United Kingdom, according to Rachio support"
+    ],
+    "history": "Rachio was founded in Denver, Colorado in 2013 and pioneered the smart sprinkler controller category. In October 2025 Rain Bird Corporation acquired Rachio, Inc.; Rachio became a wholly owned subsidiary of Rain Bird and continues to be led by co-founder Chris Klein.",
+    "foundationYear": 2013,
+    "headquarters": "Denver, Colorado, United States",
+    "headquartersCountry": "US",
+    "countryOfOrigin": "US",
+    "countriesServed": [
+      "US",
+      "CA",
+      "AU",
+      "GB"
+    ],
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "apple-home",
+      "smartthings",
+      "wi-fi"
+    ],
+    "productTypeSlugs": [
+      "sprinkler-controller",
+      "smart-controller"
+    ],
+    "faqs": [
+      {
+        "_key": "f1",
+        "question": "How does Rachio save water?",
+        "answer": "Rachio uses hyper-local Weather Intelligence to adjust watering schedules, skip watering when it rains and shift schedules with the season, rather than running a fixed timer."
+      },
+      {
+        "_key": "f2",
+        "question": "Which platforms does Rachio work with?",
+        "answer": "Rachio 3 integrates with Amazon Alexa, Google Assistant and SmartThings, and supports Apple HomeKit. The Smart Hose Timer links with Alexa, Google Assistant and Siri through Shortcuts."
+      },
+      {
+        "_key": "f3",
+        "question": "Where is Rachio supported?",
+        "answer": "Rachio support states international use is supported in the United States, Canada, Australia and the United Kingdom."
+      }
+    ],
+    "sources": [
+      {
+        "_key": "s1",
+        "title": "Rachio — Rain Bird Acquires Rachio",
+        "url": "https://rachio.com/newsroom/rain-bird-to-acquire-rachio-news-release",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "s2",
+        "title": "Rachio — Rachio 3 16-Zone Smart Sprinkler Controller",
+        "url": "https://rachio.com/products/rachio-3-16-zone",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "s3",
+        "title": "Rachio Support — Using Alexa with Rachio",
+        "url": "https://support.rachio.com/en_us/using-alexa-with-rachio-SkKkuI1FD",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "officialWebsiteUrl": "https://rachio.com/",
+    "parentCompanyName": "Rain Bird Corporation",
+    "brandType": "manufacturer",
+    "targetMarkets": [
+      "uk",
+      "us"
+    ],
+    "seoTitle": "Rachio Smart Sprinklers: Brand Profile and Verdict",
+    "seoDescription": "Rachio brand profile: weather-aware sprinkler controllers and hose timer, platform integrations, installation checks and our recommendation.",
+    "body": [
+      {
+        "_key": "b1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "b1c",
+            "_type": "span",
+            "marks": [],
+            "text": "Why we recommend Rachio"
+          }
+        ]
+      },
+      {
+        "_key": "b2",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "b2c",
+            "_type": "span",
+            "marks": [],
+            "text": "Rachio does one job and builds the product around it: watering the right amount without a fixed timer. Weather-based adjustments, rain skip and seasonal shift address the main waste in conventional controllers, while app and voice control make manual runs and schedule changes simple."
+          }
+        ]
+      },
+      {
+        "_key": "b3",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "b3c",
+            "_type": "span",
+            "marks": [],
+            "text": "What to check before buying"
+          }
+        ]
+      },
+      {
+        "_key": "b4",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "b4c",
+            "_type": "span",
+            "marks": [],
+            "text": "Count zones, check existing valve wiring and power, and test Wi-Fi strength at the controller location. Also confirm supported-country status, because Rachio limits international use to named markets."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "brand-profile-moen",
+    "_type": "brandProfile",
+    "title": "Moen",
+    "slug": {
+      "_type": "slug",
+      "current": "moen"
+    },
+    "listingTier": "detailed",
+    "lastVerifiedAt": "2026-12-21",
+    "verificationStatus": "verified",
+    "workflowStatus": "owner-review",
+    "summary": "We recommend Moen for smart water protection where a Flo shutoff can be professionally installed on the main line, because it monitors pressure and flow, alerts the household and can shut water off automatically. It is a plumbing project, not a plug-in gadget.",
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for whole-home leak shutoff",
+      "summary": "Moen's Flo system combines an in-line shutoff, leak detectors and an app, building on a long-established plumbing brand rather than a standalone gadget.",
+      "recommendation": "We would choose Moen Flo where pipe size, power, Wi-Fi and professional installation suit the home, and where automatic shutoff is worth more than alerts alone.",
+      "bestFor": [
+        "Homes wanting automatic water shutoff, not only leak alerts",
+        "Owners away from home for long periods",
+        "Buyers who prefer an established plumbing brand"
+      ],
+      "notFor": [
+        "Renters who cannot modify the main water line",
+        "Homes without suitable pipe access, power or 2.4 GHz Wi-Fi at the install point"
+      ]
+    },
+    "strengths": [
+      "Flo Shutoff monitors pressure and flow and can turn water off automatically when a leak is identified",
+      "Daily microleak tests and app, phone and email alerts",
+      "Flo Detectors sense moisture in leak-prone areas",
+      "Moen is part of Fortune Brands Innovations and makes faucets, showers and water products"
+    ],
+    "considerations": [
+      "Installation removes a section of the main water pipe; Moen recommends a plumbing professional",
+      "Requires 2.4 GHz Wi-Fi and a nearby AC power outlet",
+      "Premium leak-protection services are subscription-based"
+    ],
+    "history": "Moen traces its story to 1937, when Al Moen set out to create a single-handle faucet after being splashed by hot water; the invention was finalised in 1939. Moen is part of Fortune Brands Innovations, headquartered in Deerfield, Illinois, and its product range includes the Moen Flo Shutoff smart water system. We do not state a foundation year because Moen's official story dates the invention, not a founding.",
+    "headquarters": "North Olmsted, Ohio, United States",
+    "headquartersCountry": "US",
+    "countryOfOrigin": "US",
+    "countriesServed": [
+      "US"
+    ],
+    "ecosystems": [
+      "alexa",
+      "wi-fi"
+    ],
+    "productTypeSlugs": [
+      "smart-water-monitor",
+      "smart-leak-detector"
+    ],
+    "faqs": [
+      {
+        "_key": "f1",
+        "question": "How does Moen Flo protect a home?",
+        "answer": "The Flo Shutoff is installed in line on the main cold water supply, monitors pressure and flow, learns usage patterns, sends alerts and can automatically shut off water when it identifies a leak."
+      },
+      {
+        "_key": "f2",
+        "question": "Can I install Moen Flo myself?",
+        "answer": "Moen recommends a plumbing professional because installation requires removing a section of the main water pipe. It also needs 2.4 GHz Wi-Fi and a nearby AC outlet."
+      },
+      {
+        "_key": "f3",
+        "question": "Does Moen Flo work with Alexa?",
+        "answer": "Moen states the Flo Shutoff works with Amazon Alexa, Ring, Alarm.com and NICE."
+      }
+    ],
+    "sources": [
+      {
+        "_key": "s1",
+        "title": "Moen — About Moen",
+        "url": "https://www.moen.com/pages/about-moen",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "s2",
+        "title": "Moen Flo — Freezing Pipes and Leak Protection",
+        "url": "https://flo.moen.com/pages/freezing-pipes",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "officialWebsiteUrl": "https://www.moen.com/",
+    "parentCompanyName": "Fortune Brands Innovations",
+    "brandType": "manufacturer",
+    "targetMarkets": [
+      "us"
+    ],
+    "seoTitle": "Moen Flo Smart Water: Brand Profile and Verdict",
+    "seoDescription": "Moen brand profile: Flo smart water monitor, automatic shutoff and leak detectors, installation conditions, strengths and our recommendation.",
+    "body": [
+      {
+        "_key": "b1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "b1c",
+            "_type": "span",
+            "marks": [],
+            "text": "Why we recommend Moen"
+          }
+        ]
+      },
+      {
+        "_key": "b2",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "b2c",
+            "_type": "span",
+            "marks": [],
+            "text": "Most leak products only send an alert. Moen Flo can act on what it detects by shutting off the main supply, which is the difference between knowing about a leak and limiting the damage while nobody is home. Detectors add moisture sensing where pipes and appliances are most likely to fail."
+          }
+        ]
+      },
+      {
+        "_key": "b3",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "b3c",
+            "_type": "span",
+            "marks": [],
+            "text": "What to check before buying"
+          }
+        ]
+      },
+      {
+        "_key": "b4",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "b4c",
+            "_type": "span",
+            "marks": [],
+            "text": "Treat this as plumbing work. Confirm pipe diameter and access, power within reach, 2.4 GHz Wi-Fi coverage and professional installation. Also check which protection features sit inside Moen's subscription service."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "brand-profile-yeelight",
+    "_type": "brandProfile",
+    "title": "Yeelight",
+    "slug": {
+      "_type": "slug",
+      "current": "yeelight"
+    },
+    "listingTier": "detailed",
+    "lastVerifiedAt": "2026-12-21",
+    "verificationStatus": "verified",
+    "workflowStatus": "owner-review",
+    "summary": "We recommend Yeelight for smart lighting choice beyond basic bulbs, because its range covers ceiling, table, ambiance and control products with Apple Home, Google Assistant and Alexa support on many models. Check platform support and regional availability per product.",
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for varied smart lighting fixtures",
+      "summary": "Yeelight specialises in lighting design and control, from bulbs and strips to ceiling and desk lamps, rather than treating lighting as one bulb category.",
+      "recommendation": "We would choose Yeelight where the fixture style and platform support fit the room; verify Apple Home, Matter or voice support on the exact model.",
+      "bestFor": [
+        "Homes wanting smart ceiling, desk and ambiance lighting",
+        "Apple Home, Google Assistant or Alexa households, model permitting",
+        "Buyers who value lighting design as well as app control"
+      ],
+      "notFor": [
+        "Buyers who need identical platform support across every product",
+        "Homes where regional voltage, fittings or app availability do not match the model"
+      ]
+    },
+    "strengths": [
+      "Broad lighting portfolio: home furnishing lights, table lights, ambiance lights and lighting controls",
+      "Products are compatible with Apple HomeKit, Google Assistant, Amazon Alexa and Xiaomi Mijia on supported models",
+      "Headquartered in Qingdao, China, with products shipped to over 100 countries and regions, according to Yeelight",
+      "Long-running smart lighting specialist, established in 2012"
+    ],
+    "considerations": [
+      "Platform support varies by product and region; check the exact model",
+      "Some products are controlled through the Yeelight app, others through Mi Home or platform apps",
+      "Confirm fitting, voltage and warranty support in your country"
+    ],
+    "history": "Yeelight was established in 2012 and joined the HAX intelligent hardware accelerator. Its milestones include diverse desk lamp and light strip lines in 2016 and the Mi Bedside Lamp 2 in 2018, described as the first Yeelight smart light supporting Apple HomeKit. Headquarters are in Qingdao, Shandong, China.",
+    "foundationYear": 2012,
+    "headquarters": "Qingdao, Shandong, China",
+    "headquartersCountry": "CN",
+    "countryOfOrigin": "CN",
+    "countriesServed": [
+      "CN",
+      "US"
+    ],
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "apple-home",
+      "wi-fi",
+      "bluetooth"
+    ],
+    "productTypeSlugs": [
+      "smart-bulb",
+      "smart-lighting",
+      "smart-switch"
+    ],
+    "faqs": [
+      {
+        "_key": "f1",
+        "question": "Which platforms do Yeelight products support?",
+        "answer": "Yeelight states its products are compatible with Apple HomeKit, Google Assistant, Amazon Alexa and Xiaomi Mijia on supported models. Check the exact product, because support varies."
+      },
+      {
+        "_key": "f2",
+        "question": "What does Yeelight make?",
+        "answer": "Yeelight makes smart home lighting including home furnishing lights, table lights, ambiance lights and smart lighting control products."
+      },
+      {
+        "_key": "f3",
+        "question": "Where is Yeelight based?",
+        "answer": "Yeelight lists its headquarters in Laoshan District, Qingdao, Shandong, China, with additional offices in Shenzhen and Hong Kong."
+      }
+    ],
+    "sources": [
+      {
+        "_key": "s1",
+        "title": "Yeelight — About Us",
+        "url": "https://www.yeelight.com/en_US/introduce",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "s2",
+        "title": "Yeelight — Milestones",
+        "url": "https://www.yeelight.com/en_US/history",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "s3",
+        "title": "Yeelight Store — About Us",
+        "url": "https://store.yeelight.com/pages/about-us",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "officialWebsiteUrl": "https://www.yeelight.com/",
+    "brandType": "manufacturer",
+    "targetMarkets": [
+      "international"
+    ],
+    "seoTitle": "Yeelight Smart Lighting: Brand Profile and Verdict",
+    "seoDescription": "Yeelight brand profile: smart ceiling, table and ambiance lighting, platform support by model, regional checks and our recommendation.",
+    "body": [
+      {
+        "_key": "b1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "b1c",
+            "_type": "span",
+            "marks": [],
+            "text": "Why we recommend Yeelight"
+          }
+        ]
+      },
+      {
+        "_key": "b2",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "b2c",
+            "_type": "span",
+            "marks": [],
+            "text": "Yeelight is worth considering when the light fitting itself matters. Ceiling lights, desk lamps and ambiance products give more design choice than a bulb-only range, and supported models connect to the major voice and home platforms. That makes it a lighting specialist rather than a general smart-home label."
+          }
+        ]
+      },
+      {
+        "_key": "b3",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "b3c",
+            "_type": "span",
+            "marks": [],
+            "text": "What to check before buying"
+          }
+        ]
+      },
+      {
+        "_key": "b4",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "b4c",
+            "_type": "span",
+            "marks": [],
+            "text": "Platform support is model-specific, so confirm Apple Home, Alexa, Google Assistant or Mijia support on the exact product and region. Also check fittings, voltage, app availability and local warranty before ordering."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "brand-profile-ezviz",
+    "_type": "brandProfile",
+    "title": "EZVIZ",
+    "slug": {
+      "_type": "slug",
+      "current": "ezviz"
+    },
+    "listingTier": "detailed",
+    "lastVerifiedAt": "2026-12-21",
+    "verificationStatus": "verified",
+    "workflowStatus": "owner-review",
+    "summary": "We recommend EZVIZ for camera-led smart security where its regional range and app suit the home, because cameras, video doorbells, smart locks and sensors sit in one ecosystem with Alexa and Google support on many models. Check storage subscriptions and model availability locally.",
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for a broad camera and entry range",
+      "summary": "EZVIZ has built a wide smart-home security range since 2013, interconnecting cameras, doorbells, locks, lighting, sensors and more through the EZVIZ app.",
+      "recommendation": "We would choose EZVIZ where the exact models, cloud or local storage options and regional support fit; verify voice-assistant support per device.",
+      "bestFor": [
+        "Homes wanting cameras, doorbell and lock in one app",
+        "Buyers wanting indoor, outdoor and battery camera choice",
+        "Alexa and Google Home households, model permitting"
+      ],
+      "notFor": [
+        "Buyers who want no cloud subscription under any circumstances",
+        "Homes where the chosen model is not sold or supported locally"
+      ]
+    },
+    "strengths": [
+      "Wide range interconnecting security cameras, video doorbells, smart locks, lighting, sensors and air purifiers",
+      "EZVIZ app manages devices together, with Alexa and Google Assistant support on many products",
+      "Global footprint in more than 130 countries, according to EZVIZ",
+      "Established in 2013 and listed on the Shanghai Stock Exchange in 2022"
+    ],
+    "considerations": [
+      "Cloud recording and some AI features may require a subscription; check local storage options per model",
+      "Availability and specifications vary by country",
+      "Voice-assistant support varies by product"
+    ],
+    "history": "EZVIZ was established in 2013 in Hangzhou, China, debuting with the Wi-Fi Home Camera C1. The EZVIZ company was officially established in Hangzhou in 2016, global operations expanded from 2015, and EZVIZ listed on the Shanghai Stock Exchange in 2022.",
+    "foundationYear": 2013,
+    "headquarters": "Hangzhou, China",
+    "headquartersCountry": "CN",
+    "countryOfOrigin": "CN",
+    "countriesServed": [
+      "CN",
+      "GB",
+      "US",
+      "CA",
+      "AU"
+    ],
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "wi-fi",
+      "bluetooth"
+    ],
+    "productTypeSlugs": [
+      "security-camera",
+      "video-doorbell",
+      "smart-lock",
+      "smart-sensor",
+      "smart-lighting"
+    ],
+    "faqs": [
+      {
+        "_key": "f1",
+        "question": "What does EZVIZ make?",
+        "answer": "EZVIZ makes smart home security and lifestyle products including cameras, video doorbells, smart door locks, smart lighting, home sensors and air purifiers, managed through the EZVIZ app."
+      },
+      {
+        "_key": "f2",
+        "question": "Does EZVIZ work with Alexa and Google Assistant?",
+        "answer": "Many EZVIZ cameras, doorbells and locks support Amazon Alexa and Google Assistant. Check the exact model's specifications before buying."
+      },
+      {
+        "_key": "f3",
+        "question": "Where is EZVIZ based?",
+        "answer": "EZVIZ began in Hangzhou, China in 2013 and states it has a footprint in more than 130 countries."
+      }
+    ],
+    "sources": [
+      {
+        "_key": "s1",
+        "title": "EZVIZ — About Us",
+        "url": "https://www.ezviz.com/uk/page/about-us",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "s2",
+        "title": "EZVIZ — Company Profile and History",
+        "url": "https://www.ezviz.com/ca/page/about-us",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "s3",
+        "title": "EZVIZ — Smart Home Security Products at CES 2019",
+        "url": "https://www.ezviz.com/newsroom/ezviz-presents-innovative-smart-home-security-products-at-ces-2019-transforming-your-home-and-business-into-smarter-and-safer-places/61",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "officialWebsiteUrl": "https://www.ezviz.com/",
+    "brandType": "manufacturer-platform",
+    "targetMarkets": [
+      "international"
+    ],
+    "seoTitle": "EZVIZ Smart Security: Brand Profile and Verdict",
+    "seoDescription": "EZVIZ brand profile: cameras, video doorbells, smart locks and sensors in one app, storage and regional checks, and our recommendation.",
+    "body": [
+      {
+        "_key": "b1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "b1c",
+            "_type": "span",
+            "marks": [],
+            "text": "Why we recommend EZVIZ"
+          }
+        ]
+      },
+      {
+        "_key": "b2",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "b2c",
+            "_type": "span",
+            "marks": [],
+            "text": "EZVIZ offers depth in the categories most homes start with: cameras, doorbells and locks. Keeping them in one app is simpler than mixing brands for each entry point, and the range spans indoor, outdoor and battery models so placement is rarely the limiting factor."
+          }
+        ]
+      },
+      {
+        "_key": "b3",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "b3c",
+            "_type": "span",
+            "marks": [],
+            "text": "What to check before buying"
+          }
+        ]
+      },
+      {
+        "_key": "b4",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "b4c",
+            "_type": "span",
+            "marks": [],
+            "text": "Decide on recording before choosing hardware. Check whether the model supports local storage, what cloud plans add, and whether Alexa or Google support is present on that exact device in your country."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "brand-profile-imou",
+    "_type": "brandProfile",
+    "title": "Imou",
+    "slug": {
+      "_type": "slug",
+      "current": "imou"
+    },
+    "listingTier": "detailed",
+    "lastVerifiedAt": "2026-12-21",
+    "verificationStatus": "verified",
+    "workflowStatus": "owner-review",
+    "summary": "We recommend Imou for camera-led home security where its models and Imou Life app fit the home, because indoor and outdoor cameras, doorbells and locks offer Alexa and Google Home viewing on supported products. Check local storage, cloud plans and regional availability first.",
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for flexible camera choice",
+      "summary": "Imou focuses on consumer surveillance and smart-home devices, with a wide camera range and official Alexa, Google Home and Home Assistant routes on supported products.",
+      "recommendation": "We would choose Imou where the exact camera, storage method and regional support suit the home; do not assume Apple Home support.",
+      "bestFor": [
+        "Homes wanting indoor, outdoor, battery or doorbell cameras",
+        "Alexa and Google Home households wanting live camera viewing",
+        "Home Assistant users exploring Imou's official integration"
+      ],
+      "notFor": [
+        "Apple Home households wanting native camera support",
+        "Buyers who have not checked cloud versus local storage costs and options"
+      ]
+    },
+    "strengths": [
+      "Wide consumer camera range including indoor, outdoor, battery and door-view models",
+      "Supported products work with Amazon Alexa and Google Home for live viewing",
+      "Imou Open Platform publishes an official Home Assistant integration",
+      "Local storage options such as microSD on supported models, alongside cloud services"
+    ],
+    "considerations": [
+      "Apple Home support is not a headline Imou feature; check the exact model",
+      "Cloud features and recording may require a subscription",
+      "Availability, specifications and support vary by country"
+    ],
+    "history": "Imou is operated by Hangzhou Huacheng Network Technology Co., Ltd., based in Hangzhou, China, according to Imou's own platform agreements. The brand provides consumer surveillance products and smart-home devices through the Imou Life app and cloud platform. We do not state a foundation year because we could not verify one from an official Imou source.",
+    "headquarters": "Hangzhou, China",
+    "headquartersCountry": "CN",
+    "countryOfOrigin": "CN",
+    "countriesServed": [
+      "CN",
+      "GB"
+    ],
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "wi-fi",
+      "home-assistant"
+    ],
+    "productTypeSlugs": [
+      "security-camera",
+      "video-doorbell",
+      "smart-lock",
+      "smart-sensor"
+    ],
+    "faqs": [
+      {
+        "_key": "f1",
+        "question": "Does Imou work with Alexa and Google Home?",
+        "answer": "Supported Imou products work with Amazon Alexa and Google Home, including live video viewing on compatible smart displays. Check the exact model."
+      },
+      {
+        "_key": "f2",
+        "question": "Does Imou support Home Assistant?",
+        "answer": "Imou's Open Platform publishes an official Imou Life integration for Home Assistant."
+      },
+      {
+        "_key": "f3",
+        "question": "Who operates Imou?",
+        "answer": "Imou's platform agreements name Hangzhou Huacheng Network Technology Co., Ltd. as Imou, based in Hangzhou, China."
+      }
+    ],
+    "sources": [
+      {
+        "_key": "s1",
+        "title": "Imou — VD3 Door View Camera",
+        "url": "https://www.imou.com/product/detail/vd3",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "s2",
+        "title": "Imou Open Platform — Home Assistant Integration",
+        "url": "https://open.imoulife.com/book/07-solutions/01.home-assistant.html",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "s3",
+        "title": "Imou Open Platform — Data Processing Agreement",
+        "url": "https://open.imoulife.com/DataProcessing",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "officialWebsiteUrl": "https://www.imou.com/",
+    "brandType": "manufacturer-platform",
+    "targetMarkets": [
+      "international"
+    ],
+    "seoTitle": "Imou Smart Cameras: Brand Profile and Verdict",
+    "seoDescription": "Imou brand profile: indoor, outdoor and doorbell cameras, Alexa and Google Home support, storage checks, strengths and our recommendation.",
+    "body": [
+      {
+        "_key": "b1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "b1c",
+            "_type": "span",
+            "marks": [],
+            "text": "Why we recommend Imou"
+          }
+        ]
+      },
+      {
+        "_key": "b2",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "b2c",
+            "_type": "span",
+            "marks": [],
+            "text": "Imou's appeal is camera choice. Indoor, outdoor, battery and door-view models cover awkward placements that a single camera design cannot, and supported products can show live video through Alexa and Google Home. The official Home Assistant integration is a further plus for platform-led homes."
+          }
+        ]
+      },
+      {
+        "_key": "b3",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "b3c",
+            "_type": "span",
+            "marks": [],
+            "text": "What to check before buying"
+          }
+        ]
+      },
+      {
+        "_key": "b4",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "b4c",
+            "_type": "span",
+            "marks": [],
+            "text": "Confirm recording and storage on the exact model, including microSD limits and cloud plan terms. Also check regional availability and do not assume Apple Home support, which Imou does not headline."
+          }
+        ]
+      }
+    ]
+  }
+]
