@@ -1,0 +1,1539 @@
+[
+ {
+  "_id": "product-profile-ikea-dirigera-hub",
+  "_type": "productProfile",
+  "title": "IKEA DIRIGERA Hub",
+  "slug": {
+   "_type": "slug",
+   "current": "ikea-dirigera-hub"
+  },
+  "brandSlug": "ikea",
+  "productTypeSlug": "smart-hub",
+  "modelNumber": "E2003/E2315",
+  "summary": "We recommend the DIRIGERA hub as the starting point for an IKEA-led smart home, because it runs IKEA products in the IKEA Home smart app while bridging supported Zigbee products into Matter and controlling supported Matter devices as a Thread border router. Check each device and platform feature before assuming full support.",
+  "body": [
+   {
+    "_key": "ikea-dirigera-hub-h0",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "ikea-dirigera-hub-h0s",
+      "_type": "span",
+      "text": "Our assessment",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "ikea-dirigera-hub-p0",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "ikea-dirigera-hub-p0s",
+      "_type": "span",
+      "text": "We recommend the DIRIGERA hub as the starting point for an IKEA-led smart home, because it runs IKEA products in the IKEA Home smart app while bridging supported Zigbee products into Matter and controlling supported Matter devices as a Thread border router. Check each device and platform feature before assuming full support.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "ikea-dirigera-hub-h1",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "ikea-dirigera-hub-h1s",
+      "_type": "span",
+      "text": "What to check before you buy",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "ikea-dirigera-hub-p1",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "ikea-dirigera-hub-p1s",
+      "_type": "span",
+      "text": "Confirm ecosystem and protocol support against the verified specifications on this page, and check regional model, voltage and fitting variants before ordering. Missing compatibility information stays Unknown in our checker, never assumed compatible.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "ecosystems": [
+   "matter",
+   "apple-home",
+   "alexa",
+   "google-home",
+   "smartthings"
+  ],
+  "protocols": [
+   "Zigbee",
+   "Thread",
+   "Matter",
+   "Ethernet"
+  ],
+  "compatibilityNotes": "DIRIGERA is a Matter bridge for supported IKEA Zigbee products, a Matter controller for supported Matter devices, and a Thread border router. Which devices and features appear depends on the platform and its Matter support; the deterministic checker decides verdicts from verified specs.",
+  "setupRequirements": [
+   "Wi-Fi network and router connection with the supplied cable",
+   "IKEA Home smart app",
+   "Supported IKEA or Matter smart products"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the DIRIGERA hub as the starting point for an IKEA-led smart home, because it runs IKEA products in the IKEA Home smart app while bridging supported Zigbee products into Matter and controlling supported Matter devices as a Thread border router. Check each device and platform feature before assuming full support.",
+   "bestFor": [
+    "Matter bridge, Matter controller and Thread border router in one hub",
+    "Keeps supported existing IKEA Zigbee products working",
+    "Multi-admin lets compatible devices be shared across Matter platforms"
+   ],
+   "notFor": [
+    "Device and feature support varies by platform",
+    "App control depends on the IKEA Home smart app and firmware staying up to date"
+   ]
+  },
+  "strengths": [
+   "Matter bridge, Matter controller and Thread border router in one hub",
+   "Keeps supported existing IKEA Zigbee products working",
+   "Multi-admin lets compatible devices be shared across Matter platforms"
+  ],
+  "considerations": [
+   "Device and feature support varies by platform",
+   "App control depends on the IKEA Home smart app and firmware staying up to date"
+  ],
+  "faqs": [
+   {
+    "_key": "ikea-dirigera-hub-faq0",
+    "question": "Does DIRIGERA support Matter?",
+    "answer": "Yes. IKEA states the hub is Matter-certified and works as a Matter bridge, a Matter controller and a Thread border router."
+   },
+   {
+    "_key": "ikea-dirigera-hub-faq1",
+    "question": "Do existing IKEA Zigbee products still work?",
+    "answer": "Yes, already connected IKEA Zigbee products continue to work with DIRIGERA, and many supported products can also be shared to Matter platforms through the bridge."
+   },
+   {
+    "_key": "ikea-dirigera-hub-faq2",
+    "question": "Can I use Apple Home, Google Home, Alexa or SmartThings?",
+    "answer": "IKEA states supported products can be connected to compatible Matter platforms including Apple Home, Google Home, Amazon Alexa and Samsung SmartThings; available features depend on the platform."
+   }
+  ],
+  "seoTitle": "IKEA DIRIGERA Hub — specs, compatibility and our verdict | TechBoto",
+  "seoDescription": "Our verdict on the IKEA DIRIGERA hub: Matter bridge, controller and Thread border router for IKEA-led homes, with platform checks before you buy.",
+  "verificationStatus": "verified",
+  "lastVerifiedAt": "2026-12-21",
+  "listingTier": "detailed",
+  "workflowStatus": "approved",
+  "targetMarkets": [
+   "UK",
+   "US",
+   "international"
+  ],
+  "sources": [
+   {
+    "_key": "ikea-dirigera-hub-src0",
+    "title": "IKEA DIRIGERA hub official product page",
+    "url": "https://www.ikea.com/us/en/p/dirigera-hub-for-smart-products-white-smart-50503414/",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   },
+   {
+    "_key": "ikea-dirigera-hub-src1",
+    "title": "IKEA support: Matter with the DIRIGERA hub",
+    "url": "https://www.ikea.com/de/en/customer-service/knowledge/articles/83a43279-abb8-4a4e-8c73-6b8581260176.html",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   },
+   {
+    "_key": "ikea-dirigera-hub-src2",
+    "title": "IKEA global: Matter-compatible smart home range",
+    "url": "https://www.ikea.com/global/en/newsroom/retail/the-new-smart-home-from-ikea-matter-compatible-251106",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "_id": "product-profile-ikea-myggspray-motion-sensor",
+  "_type": "productProfile",
+  "title": "IKEA MYGGSPRAY Wireless Motion Sensor",
+  "slug": {
+   "_type": "slug",
+   "current": "ikea-myggspray-motion-sensor"
+  },
+  "brandSlug": "ikea",
+  "productTypeSlug": "smart-sensor",
+  "modelNumber": "E2494",
+  "summary": "We recommend the MYGGSPRAY for hands-free lighting in entrances, staircases, garages and other indoor or outdoor spots, because it is Matter-certified over Thread and can also pair directly with up to 10 IKEA light sources without a smart system. For app control and adjustable settings you need a compatible hub with a Thread border router.",
+  "body": [
+   {
+    "_key": "ikea-myggspray-motion-sensor-h0",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "ikea-myggspray-motion-sensor-h0s",
+      "_type": "span",
+      "text": "Our assessment",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "ikea-myggspray-motion-sensor-p0",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "ikea-myggspray-motion-sensor-p0s",
+      "_type": "span",
+      "text": "We recommend the MYGGSPRAY for hands-free lighting in entrances, staircases, garages and other indoor or outdoor spots, because it is Matter-certified over Thread and can also pair directly with up to 10 IKEA light sources without a smart system. For app control and adjustable settings you need a compatible hub with a Thread border router.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "ikea-myggspray-motion-sensor-h1",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "ikea-myggspray-motion-sensor-h1s",
+      "_type": "span",
+      "text": "What to check before you buy",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "ikea-myggspray-motion-sensor-p1",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "ikea-myggspray-motion-sensor-p1s",
+      "_type": "span",
+      "text": "Confirm ecosystem and protocol support against the verified specifications on this page, and check regional model, voltage and fitting variants before ordering. Missing compatibility information stays Unknown in our checker, never assumed compatible.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "ecosystems": [
+   "matter",
+   "apple-home",
+   "alexa",
+   "google-home",
+   "smartthings"
+  ],
+  "protocols": [
+   "Thread",
+   "Matter"
+  ],
+  "compatibilityNotes": "MYGGSPRAY works with the IKEA Home smart system or another Matter system through a hub that functions as a Thread border router. IKEA states it is not compatible with the older TRÅDFRI gateway. Direct pairing to IKEA smart products works without a hub, with default behaviour.",
+  "setupRequirements": [
+   "2 x AAA/HR03 batteries",
+   "Thread border router or DIRIGERA hub for app/Matter control",
+   "IKEA Home smart app or another Matter platform app for settings"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the MYGGSPRAY for hands-free lighting in entrances, staircases, garages and other indoor or outdoor spots, because it is Matter-certified over Thread and can also pair directly with up to 10 IKEA light sources without a smart system. For app control and adjustable settings you need a compatible hub with a Thread border router.",
+   "bestFor": [
+    "Indoor and outdoor motion sensing for automatic lighting",
+    "Matter over Thread, so it is not tied to IKEA's hub alone",
+    "Direct pairing controls up to 10 IKEA light sources without a system"
+   ],
+   "notFor": [
+    "No app control or adjustable settings without a compatible hub",
+    "Not compatible with the older TRÅDFRI gateway"
+   ]
+  },
+  "strengths": [
+   "Indoor and outdoor motion sensing for automatic lighting",
+   "Matter over Thread, so it is not tied to IKEA's hub alone",
+   "Direct pairing controls up to 10 IKEA light sources without a system"
+  ],
+  "considerations": [
+   "No app control or adjustable settings without a compatible hub",
+   "Not compatible with the older TRÅDFRI gateway"
+  ],
+  "faqs": [
+   {
+    "_key": "ikea-myggspray-motion-sensor-faq0",
+    "question": "Do I need a hub?",
+    "answer": "Not for direct pairing to IKEA smart products. To use it with an app, IKEA states you need the DIRIGERA hub or another smart home hub that functions as a Thread border router."
+   },
+   {
+    "_key": "ikea-myggspray-motion-sensor-faq1",
+    "question": "What batteries does it use?",
+    "answer": "2 x AAA/HR03 batteries. IKEA's manual states new LADDA AAA HR03 batteries power the sensor for about 15 months."
+   },
+   {
+    "_key": "ikea-myggspray-motion-sensor-faq2",
+    "question": "Can it be used outdoors?",
+    "answer": "Yes, IKEA positions MYGGSPRAY as a motion sensor for both indoor and outdoor use, such as entrances, staircases and garages."
+   }
+  ],
+  "seoTitle": "IKEA MYGGSPRAY Wireless Motion Sensor — specs, compatibility and our verdict | TechBoto",
+  "seoDescription": "Our verdict on the IKEA MYGGSPRAY motion sensor: Matter over Thread indoor/outdoor sensing, with hub requirements checked before you buy.",
+  "verificationStatus": "verified",
+  "lastVerifiedAt": "2026-12-21",
+  "listingTier": "detailed",
+  "workflowStatus": "approved",
+  "targetMarkets": [
+   "UK",
+   "US",
+   "international"
+  ],
+  "sources": [
+   {
+    "_key": "ikea-myggspray-motion-sensor-src0",
+    "title": "IKEA MYGGSPRAY official product page",
+    "url": "https://www.ikea.com/us/en/p/myggspray-wireless-motion-sensor-smart-80619451/",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   },
+   {
+    "_key": "ikea-myggspray-motion-sensor-src1",
+    "title": "IKEA MYGGSPRAY advice and instructions",
+    "url": "https://www.ikea.com/pdoc/00019_2664594_3_100.pdf",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   },
+   {
+    "_key": "ikea-myggspray-motion-sensor-src2",
+    "title": "IKEA smart lighting support",
+    "url": "https://www.ikea.com/nl/en/customer-service/product-support/smart-lighting/smart-lighting-support-pubd8491250",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "_id": "product-profile-lutron-caseta-smart-hub",
+  "_type": "productProfile",
+  "title": "Lutron Caséta Smart Hub",
+  "slug": {
+   "_type": "slug",
+   "current": "lutron-caseta-smart-hub"
+  },
+  "brandSlug": "lutron",
+  "productTypeSlug": "smart-hub",
+  "modelNumber": "L-BDG2-WH",
+  "summary": "We recommend the Lutron Caséta Smart Hub as the starting point for a Caséta home, because it unlocks app, voice, schedule and Smart Away control for Caséta dimmers, switches, Pico remotes and Serena shades. Count your planned devices first: Lutron states one hub connects up to 75 Lutron devices.",
+  "body": [
+   {
+    "_key": "lutron-caseta-smart-hub-h0",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "lutron-caseta-smart-hub-h0s",
+      "_type": "span",
+      "text": "Our assessment",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "lutron-caseta-smart-hub-p0",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "lutron-caseta-smart-hub-p0s",
+      "_type": "span",
+      "text": "We recommend the Lutron Caséta Smart Hub as the starting point for a Caséta home, because it unlocks app, voice, schedule and Smart Away control for Caséta dimmers, switches, Pico remotes and Serena shades. Count your planned devices first: Lutron states one hub connects up to 75 Lutron devices.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "lutron-caseta-smart-hub-h1",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "lutron-caseta-smart-hub-h1s",
+      "_type": "span",
+      "text": "What to check before you buy",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "lutron-caseta-smart-hub-p1",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "lutron-caseta-smart-hub-p1s",
+      "_type": "span",
+      "text": "Confirm you have a free Ethernet port on your router, because the hub plugs into the router rather than using Wi-Fi, and check your total Caséta device count against the 75-device limit before expanding room by room.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "ecosystems": [
+   "apple-home",
+   "alexa",
+   "google-home",
+   "smartthings"
+  ],
+  "protocols": [
+   "Clear Connect RF",
+   "Ethernet"
+  ],
+  "compatibilityNotes": "The hub talks to Caséta devices over Lutron Clear Connect RF, not Wi-Fi, Zigbee, Z-Wave or Matter. Lutron lists Alexa, Apple HomeKit, Google Assistant and Serena among its integrations; ecosystem control is through the hub, so individual Caséta controls need it for app and voice features. The deterministic checker decides verdicts from verified specs.",
+  "setupRequirements": [
+   "Wired Ethernet connection to your router",
+   "Lutron app account",
+   "Caséta dimmers, switches, Pico remotes or Serena shades to control"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the Lutron Caséta Smart Hub as the starting point for a Caséta home, because it unlocks app, voice, schedule and Smart Away control for Caséta dimmers, switches, Pico remotes and Serena shades. Count your planned devices first: Lutron states one hub connects up to 75 Lutron devices.",
+   "bestFor": [
+    "Unlocks app, voice, schedules and Smart Away for the whole Caséta system",
+    "Clear Connect RF keeps device traffic off your Wi-Fi network",
+    "Supports up to 75 Lutron devices on one hub"
+   ],
+   "notFor": [
+    "Needs a wired Ethernet port; it does not join Wi-Fi",
+    "75-device ceiling counts every Caséta device, so large homes must plan the count",
+    "No Matter, Zigbee or Z-Wave radio for non-Lutron devices"
+   ]
+  },
+  "strengths": [
+   "Unlocks app, voice, schedules and Smart Away for the whole Caséta system",
+   "Clear Connect RF keeps device traffic off your Wi-Fi network",
+   "Supports up to 75 Lutron devices on one hub"
+  ],
+  "considerations": [
+   "Needs a wired Ethernet port; it does not join Wi-Fi",
+   "75-device ceiling counts every Caséta device, so large homes must plan the count",
+   "No Matter, Zigbee or Z-Wave radio for non-Lutron devices"
+  ],
+  "faqs": [
+   {
+    "_key": "lutron-caseta-smart-hub-faq0",
+    "question": "Does the Caséta Smart Hub need Wi-Fi?",
+    "answer": "No. Lutron states it plugs into your router and speaks to Caséta devices using Clear Connect RF, not your Wi-Fi network."
+   },
+   {
+    "_key": "lutron-caseta-smart-hub-faq1",
+    "question": "How many devices can one hub control?",
+    "answer": "Lutron states you can connect up to 75 Lutron devices with the smart hub."
+   },
+   {
+    "_key": "lutron-caseta-smart-hub-faq2",
+    "question": "Which voice assistants does it work with?",
+    "answer": "Lutron lists Alexa, Apple HomeKit and Google Assistant among the smart home devices the hub works with, alongside Serena shades and Sonos."
+   }
+  ],
+  "seoTitle": "Lutron Caséta Smart Hub — specs, compatibility and our verdict | TechBoto",
+  "seoDescription": "We recommend the Lutron Caséta Smart Hub as the starting point for a Caséta home, because it unlocks app, voice, schedule and Smart Away control for Caséta dimm",
+  "verificationStatus": "verified",
+  "lastVerifiedAt": "2026-12-21",
+  "listingTier": "detailed",
+  "workflowStatus": "approved",
+  "targetMarkets": [
+   "UK",
+   "US",
+   "international"
+  ],
+  "sources": [
+   {
+    "_key": "lutron-caseta-smart-hub-src0",
+    "title": "Caséta Smart Hub (formerly Smart Bridge) official product page",
+    "url": "https://www.casetawireless.com/us/en/products/expansion-kits-and-smart-bridge/smart-hub-formerly-smart-bridge",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   },
+   {
+    "_key": "lutron-caseta-smart-hub-src1",
+    "title": "Caséta smart hub advantage official page",
+    "url": "https://www.casetawireless.com/us/en/caseta-advantage/smart-hub-advantage",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "_id": "product-profile-lutron-diva-smart-dimmer",
+  "_type": "productProfile",
+  "title": "Lutron Diva Smart Dimmer",
+  "slug": {
+   "_type": "slug",
+   "current": "lutron-diva-smart-dimmer"
+  },
+  "brandSlug": "lutron",
+  "productTypeSlug": "smart-dimmer",
+  "modelNumber": "DVRF-6L-WH",
+  "summary": "We recommend the Lutron Diva Smart Dimmer for Caséta homes that want a familiar paddle switch, because it dims up to 150W of LED or 600W of incandescent/halogen lighting with preset recall and a soft-glow light bar, and needs no neutral wire. Add the Caséta Smart Hub for app and voice control; without it, control stays at the wall and paired Pico remotes.",
+  "body": [
+   {
+    "_key": "lutron-diva-smart-dimmer-h0",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "lutron-diva-smart-dimmer-h0s",
+      "_type": "span",
+      "text": "Our assessment",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "lutron-diva-smart-dimmer-p0",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "lutron-diva-smart-dimmer-p0s",
+      "_type": "span",
+      "text": "We recommend the Lutron Diva Smart Dimmer for Caséta homes that want a familiar paddle switch, because it dims up to 150W of LED or 600W of incandescent/halogen lighting with preset recall and a soft-glow light bar, and needs no neutral wire. Add the Caséta Smart Hub for app and voice control; without it, control stays at the wall and paired Pico remotes.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "lutron-diva-smart-dimmer-h1",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "lutron-diva-smart-dimmer-h1s",
+      "_type": "span",
+      "text": "What to check before you buy",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "lutron-diva-smart-dimmer-p1",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "lutron-diva-smart-dimmer-p1s",
+      "_type": "span",
+      "text": "Check your load against the 150W LED and 600W incandescent/halogen limits, confirm the bulbs are dimmable, and decide whether you need the Smart Hub for app, voice and scheduling or whether wall and Pico control is enough.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "ecosystems": [
+   "apple-home",
+   "alexa",
+   "google-home",
+   "smartthings"
+  ],
+  "protocols": [
+   "Clear Connect RF"
+  ],
+  "compatibilityNotes": "Works as part of a Caséta system over Clear Connect RF. Multi-location control uses Pico remotes or Claro Smart accessory switches; app, voice, scheduling and Smart Away require the Caséta Smart Hub. Ecosystem access (Apple Home, Alexa, Google Home, SmartThings) is via that hub, not direct from the dimmer. The deterministic checker decides verdicts from verified specs.",
+  "setupRequirements": [
+   "Dimmable LED or incandescent/halogen load within rating",
+   "No neutral wire required",
+   "Caséta Smart Hub for app and voice control (optional for wall/Pico use)"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the Lutron Diva Smart Dimmer for Caséta homes that want a familiar paddle switch, because it dims up to 150W of LED or 600W of incandescent/halogen lighting with preset recall and a soft-glow light bar, and needs no neutral wire. Add the Caséta Smart Hub for app and voice control; without it, control stays at the wall and paired Pico remotes.",
+   "bestFor": [
+    "Familiar Diva paddle design with preset recall and soft-glow light bar",
+    "No neutral wire required, suiting older switch boxes",
+    "Dims up to 150W LED or 600W incandescent/halogen"
+   ],
+   "notFor": [
+    "App and voice control require the separate Caséta Smart Hub",
+    "Not for ELV/MLV specialty loads; Lutron offers the Diva Smart ELV+ for those",
+    "Wallplate sold separately"
+   ]
+  },
+  "strengths": [
+   "Familiar Diva paddle design with preset recall and soft-glow light bar",
+   "No neutral wire required, suiting older switch boxes",
+   "Dims up to 150W LED or 600W incandescent/halogen"
+  ],
+  "considerations": [
+   "App and voice control require the separate Caséta Smart Hub",
+   "Not for ELV/MLV specialty loads; Lutron offers the Diva Smart ELV+ for those",
+   "Wallplate sold separately"
+  ],
+  "faqs": [
+   {
+    "_key": "lutron-diva-smart-dimmer-faq0",
+    "question": "Does the Diva Smart Dimmer need a neutral wire?",
+    "answer": "No. Lutron states no neutral wire is required for the Diva Smart Dimmer."
+   },
+   {
+    "_key": "lutron-diva-smart-dimmer-faq1",
+    "question": "What loads can it dim?",
+    "answer": "Up to 150W of dimmable LED or 600W of incandescent or halogen bulbs on the same circuit."
+   },
+   {
+    "_key": "lutron-diva-smart-dimmer-faq2",
+    "question": "Do I need a hub to use it?",
+    "answer": "Not for wall or paired Pico remote control. Lutron states adding a Smart Hub unlocks app control, voice assistant integration, scheduling and Smart Away."
+   }
+  ],
+  "seoTitle": "Lutron Diva Smart Dimmer — specs, compatibility and our verdict | TechBoto",
+  "seoDescription": "We recommend the Lutron Diva Smart Dimmer for Caséta homes that want a familiar paddle switch, because it dims up to 150W of LED or 600W of incandescent/halogen",
+  "verificationStatus": "verified",
+  "lastVerifiedAt": "2026-12-21",
+  "listingTier": "detailed",
+  "workflowStatus": "approved",
+  "targetMarkets": [
+   "UK",
+   "US",
+   "international"
+  ],
+  "sources": [
+   {
+    "_key": "lutron-diva-smart-dimmer-src0",
+    "title": "Lutron Diva Smart Dimmer DVRF-6L-WH official product page",
+    "url": "https://www.lutron.com/us/en/control/dimmers-switches/diva-dimmers?sku=dvrf-6l-wh",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "_id": "product-profile-shelly-1pm-gen3",
+  "_type": "productProfile",
+  "title": "Shelly 1PM Gen3",
+  "slug": {
+   "_type": "slug",
+   "current": "shelly-1pm-gen3"
+  },
+  "brandSlug": "shelly",
+  "productTypeSlug": "smart-switch",
+  "modelNumber": "S3SW-001P16EU",
+  "summary": "We recommend the Shelly 1PM Gen3 for making an existing switch or socket smart with power metering, because it retrofits behind the fitting, needs no hub and adds Matter after a firmware update. It is mains wiring, so check load, neutral and box depth first, and consider the Gen4 if you also want Zigbee.",
+  "body": [
+   {
+    "_key": "shelly-1pm-gen3-h0",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "shelly-1pm-gen3-h0s",
+      "_type": "span",
+      "text": "Our assessment",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "shelly-1pm-gen3-p0",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "shelly-1pm-gen3-p0s",
+      "_type": "span",
+      "text": "We recommend the Shelly 1PM Gen3 for making an existing switch or socket smart with power metering, because it retrofits behind the fitting, needs no hub and adds Matter after a firmware update. It is mains wiring, so check load, neutral and box depth first, and consider the Gen4 if you also want Zigbee.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "shelly-1pm-gen3-h1",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "shelly-1pm-gen3-h1s",
+      "_type": "span",
+      "text": "What to check before you buy",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "shelly-1pm-gen3-p1",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "shelly-1pm-gen3-p1s",
+      "_type": "span",
+      "text": "Confirm the load is within Shelly's stated 16 A at 240 V AC switching rating, that a neutral is available where required, and update firmware to 1.6.0 or newer for Matter. Missing compatibility information stays Unknown in our checker, never assumed compatible.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "ecosystems": [
+   "matter",
+   "apple-home",
+   "alexa",
+   "google-home",
+   "smartthings"
+  ],
+  "protocols": [
+   "Wi-Fi",
+   "Bluetooth",
+   "Matter"
+  ],
+  "compatibilityNotes": "Shelly lists Alexa, Google Smart Home and SmartThings integrations, with Matter available after updating to firmware 1.6.0 or newer; Apple Home works via Matter. It also acts as a Bluetooth gateway for Shelly BLU devices. The deterministic checker decides verdicts from verified specs.",
+  "setupRequirements": [
+   "110-240 V AC or 24-30 V DC supply and suitable wall box",
+   "2.4 GHz Wi-Fi network",
+   "Shelly Smart Control app or a Matter controller after firmware update",
+   "Qualified electrician for mains wiring where required"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the Shelly 1PM Gen3 for making an existing switch or socket smart with power metering, because it retrofits behind the fitting, needs no hub and adds Matter after a firmware update. It is mains wiring, so check load, neutral and box depth first, and consider the Gen4 if you also want Zigbee.",
+   "bestFor": [
+    "Retrofits behind existing switches and sockets, no hub required",
+    "Real-time power metering up to Shelly's stated 16 A rating",
+    "Matter after firmware update, plus scripting, MQTT and Bluetooth gateway"
+   ],
+   "notFor": [
+    "Mains wiring and neutral/box-depth checks before ordering",
+    "No Zigbee; the Gen4 adds multiprotocol connectivity",
+    "Scripting and Matter behaviour should be checked against your chosen platform"
+   ]
+  },
+  "strengths": [
+   "Retrofits behind existing switches and sockets, no hub required",
+   "Real-time power metering up to Shelly's stated 16 A rating",
+   "Matter after firmware update, plus scripting, MQTT and Bluetooth gateway"
+  ],
+  "considerations": [
+   "Mains wiring and neutral/box-depth checks before ordering",
+   "No Zigbee; the Gen4 adds multiprotocol connectivity",
+   "Scripting and Matter behaviour should be checked against your chosen platform"
+  ],
+  "faqs": [
+   {
+    "_key": "shelly-1pm-gen3-faq0",
+    "question": "Does the 1PM Gen3 need a hub?",
+    "answer": "No. Shelly states it connects directly to Wi-Fi and works through the Shelly Smart Control app, its web interface or supported platforms."
+   },
+   {
+    "_key": "shelly-1pm-gen3-faq1",
+    "question": "Does it support Matter?",
+    "answer": "Yes, Shelly states Matter is available after updating to firmware 1.6.0 or newer."
+   },
+   {
+    "_key": "shelly-1pm-gen3-faq2",
+    "question": "What load can it switch?",
+    "answer": "Shelly states a maximum switching current of 16 A at 240 V AC and 10 A at 30 V DC; check your load type against Shelly's guidance."
+   }
+  ],
+  "seoTitle": "Shelly 1PM Gen3 — specs, compatibility and our verdict | TechBoto",
+  "seoDescription": "We recommend the Shelly 1PM Gen3 for making an existing switch or socket smart with power metering, because it retrofits behind the fitting, needs no hub and ad",
+  "verificationStatus": "verified",
+  "lastVerifiedAt": "2026-12-21",
+  "listingTier": "detailed",
+  "workflowStatus": "approved",
+  "targetMarkets": [
+   "UK",
+   "US",
+   "international"
+  ],
+  "sources": [
+   {
+    "_key": "shelly-1pm-gen3-src0",
+    "title": "Shelly 1PM Gen3 official product page",
+    "url": "https://www.shelly.com/products/shelly-1pm-gen3",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "_id": "product-profile-shelly-blu-motion",
+  "_type": "productProfile",
+  "title": "Shelly BLU Motion",
+  "slug": {
+   "_type": "slug",
+   "current": "shelly-blu-motion"
+  },
+  "brandSlug": "shelly",
+  "productTypeSlug": "smart-sensor",
+  "modelNumber": "SBMO-003Z",
+  "summary": "We recommend the Shelly BLU Motion only where you already run a compatible Shelly gateway and can still buy it, because Shelly's European store now lists this Bluetooth model as discontinued. For a new setup, check current Shelly presence and motion models first rather than building around remaining stock.",
+  "body": [
+   {
+    "_key": "shelly-blu-motion-h0",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "shelly-blu-motion-h0s",
+      "_type": "span",
+      "text": "Our assessment",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "shelly-blu-motion-p0",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "shelly-blu-motion-p0s",
+      "_type": "span",
+      "text": "We recommend the Shelly BLU Motion only where you already run a compatible Shelly gateway and can still buy it, because Shelly's European store now lists this Bluetooth model as discontinued. For a new setup, check current Shelly presence and motion models first rather than building around remaining stock.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "shelly-blu-motion-h1",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "shelly-blu-motion-h1s",
+      "_type": "span",
+      "text": "What to check before you buy",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "shelly-blu-motion-p1",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "shelly-blu-motion-p1s",
+      "_type": "span",
+      "text": "A gateway is necessary for the Shelly Smart Control app: Shelly lists the BLU Gateway or a compatible Shelly Plus, Pro, Gen3 or Gen4 device excluding sensors. Confirm availability in your country, since Shelly Europe lists the model as discontinued and no longer produced or sold by Shelly Group.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "ecosystems": [],
+  "protocols": [
+   "Bluetooth"
+  ],
+  "compatibilityNotes": "Bluetooth only on Shelly's page; no Matter or voice-assistant support is stated for this device, so none is claimed here. It reports through a compatible Shelly gateway. The deterministic checker decides verdicts from verified specs.",
+  "setupRequirements": [
+   "Compatible Shelly gateway (BLU Gateway, or Plus, Pro, Gen3 or Gen4 device excluding sensors)",
+   "Shelly Smart Control app",
+   "CR2477 3 V battery, included according to Shelly"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the Shelly BLU Motion only where you already run a compatible Shelly gateway and can still buy it, because Shelly's European store now lists this Bluetooth model as discontinued. For a new setup, check current Shelly presence and motion models first rather than building around remaining stock.",
+   "bestFor": [
+    "Motion plus light-level sensing in one compact battery sensor",
+    "Shelly states up to 9 m detection, 120-degree angle and battery life up to 5 years",
+    "Useful trigger for Shelly lighting and heating automations via a gateway"
+   ],
+   "notFor": [
+    "Shelly Europe lists it as discontinued; availability varies by country",
+    "Gateway required; it does not connect to Wi-Fi itself",
+    "No Matter or voice-assistant support stated by Shelly for this model"
+   ]
+  },
+  "strengths": [
+   "Motion plus light-level sensing in one compact battery sensor",
+   "Shelly states up to 9 m detection, 120-degree angle and battery life up to 5 years",
+   "Useful trigger for Shelly lighting and heating automations via a gateway"
+  ],
+  "considerations": [
+   "Shelly Europe lists it as discontinued; availability varies by country",
+   "Gateway required; it does not connect to Wi-Fi itself",
+   "No Matter or voice-assistant support stated by Shelly for this model"
+  ],
+  "faqs": [
+   {
+    "_key": "shelly-blu-motion-faq0",
+    "question": "Does the BLU Motion need a gateway?",
+    "answer": "Yes. Shelly states a gateway is necessary to use it with the Shelly Smart Control app."
+   },
+   {
+    "_key": "shelly-blu-motion-faq1",
+    "question": "How long does the battery last?",
+    "answer": "Shelly states up to 5 years from the included CR2477 3 V battery, depending on daily usage."
+   },
+   {
+    "_key": "shelly-blu-motion-faq2",
+    "question": "Is it still sold?",
+    "answer": "Shelly's European store lists it as discontinued and no longer produced or sold by Shelly Group, so check local availability and current alternatives before buying."
+   }
+  ],
+  "seoTitle": "Shelly BLU Motion — specs, compatibility and our verdict | TechBoto",
+  "seoDescription": "We recommend the Shelly BLU Motion only where you already run a compatible Shelly gateway and can still buy it, because Shelly's European store now lists this B",
+  "verificationStatus": "verified",
+  "lastVerifiedAt": "2026-12-21",
+  "listingTier": "detailed",
+  "workflowStatus": "approved",
+  "targetMarkets": [
+   "UK",
+   "US",
+   "international"
+  ],
+  "sources": [
+   {
+    "_key": "shelly-blu-motion-src0",
+    "title": "Shelly BLU Motion official product page",
+    "url": "https://www.shelly.com/products/shelly-blu-motion",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "_id": "product-profile-sonoff-nspanel-pro-gen2",
+  "_type": "productProfile",
+  "title": "SONOFF NSPanel Pro Gen2",
+  "slug": {
+   "_type": "slug",
+   "current": "sonoff-nspanel-pro-gen2"
+  },
+  "brandSlug": "sonoff",
+  "productTypeSlug": "smart-hub",
+  "modelNumber": "NSPanel86PB-Relay / NSPanel86PW-Relay",
+  "summary": "We recommend the SONOFF NSPanel Pro Gen2 as a wall control panel that also works as a Zigbee and Matter hub, because its Matter Bridge can sync compatible Zigbee and Wi-Fi devices to Apple Home, Alexa, Google Home and Home Assistant. Check your 86-type back box, wiring and relay loads first, and note Home Assistant OS still needs a separate host.",
+  "body": [
+   {
+    "_key": "sonoff-nspanel-pro-gen2-h0",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "sonoff-nspanel-pro-gen2-h0s",
+      "_type": "span",
+      "text": "Our assessment",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "sonoff-nspanel-pro-gen2-p0",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "sonoff-nspanel-pro-gen2-p0s",
+      "_type": "span",
+      "text": "We recommend the SONOFF NSPanel Pro Gen2 as a wall control panel that also works as a Zigbee and Matter hub, because its Matter Bridge can sync compatible Zigbee and Wi-Fi devices to Apple Home, Alexa, Google Home and Home Assistant. Check your 86-type back box, wiring and relay loads first, and note Home Assistant OS still needs a separate host.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "sonoff-nspanel-pro-gen2-h1",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "sonoff-nspanel-pro-gen2-h1s",
+      "_type": "span",
+      "text": "What to check before you buy",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "sonoff-nspanel-pro-gen2-p1",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "sonoff-nspanel-pro-gen2-p1s",
+      "_type": "span",
+      "text": "Confirm ecosystem and protocol support against the verified specifications on this page, and check regional model, voltage and fitting variants before ordering. Missing compatibility information stays Unknown in our checker, never assumed compatible.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "ecosystems": [
+   "matter",
+   "apple-home",
+   "alexa",
+   "google-home",
+   "home-assistant"
+  ],
+  "protocols": [
+   "Wi-Fi",
+   "Zigbee",
+   "Matter"
+  ],
+  "compatibilityNotes": "SONOFF lists a built-in Zigbee 3.0 hub (Silicon Labs EFR32MG24), Matter hub support for third-party Matter devices in eWeLink, and a Matter Bridge that syncs compatible Zigbee and Wi-Fi devices under an eWeLink account, or devices in Home Assistant, to Apple Home, Alexa, Google Home and Home Assistant. In Zigbee Router mode it extends another hub's coverage but can no longer add Zigbee sub-devices or run local scenes. The deterministic checker decides verdicts from verified specs.",
+  "setupRequirements": [
+   "86-type back box and existing wiring checked against the 100-240V, 50/60Hz rating (max 5A per gang, 10A total resistive load)",
+   "Dual-band 2.4GHz or 5GHz Wi-Fi network",
+   "eWeLink account for SONOFF Wi-Fi devices, or a separate Home Assistant host if using Home Assistant (Home Assistant OS cannot run directly on the panel)",
+   "Qualified electrician installation if you are not confident with mains wiring"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the SONOFF NSPanel Pro Gen2 as a wall control panel that also works as a Zigbee and Matter hub, because its Matter Bridge can sync compatible Zigbee and Wi-Fi devices to Apple Home, Alexa, Google Home and Home Assistant. Check your 86-type back box, wiring and relay loads first, and note Home Assistant OS still needs a separate host.",
+   "bestFor": [
+    "Built-in Zigbee 3.0 hub and Matter hub, so no separate gateway is needed for Zigbee sub-devices",
+    "Matter Bridge syncs compatible Zigbee and Wi-Fi devices to Apple Home, Alexa, Google Home and Home Assistant",
+    "Integrated 2-channel relay replaces a traditional 2-gang wall switch, with 2GB RAM and 32GB storage for third-party apps via F-Droid without root"
+   ],
+   "notFor": [
+    "86-type fitting and 100-240V mains wiring will not suit every back box or region, so check before ordering",
+    "Home Assistant OS requires a separate host; the panel runs the Home Assistant app or web access, not the server",
+    "Zigbee Router mode disables adding Zigbee sub-devices and local scenes"
+   ]
+  },
+  "strengths": [
+   "Built-in Zigbee 3.0 hub and Matter hub, so no separate gateway is needed for Zigbee sub-devices",
+   "Matter Bridge syncs compatible Zigbee and Wi-Fi devices to Apple Home, Alexa, Google Home and Home Assistant",
+   "Integrated 2-channel relay replaces a traditional 2-gang wall switch, with 2GB RAM and 32GB storage for third-party apps via F-Droid without root"
+  ],
+  "considerations": [
+   "86-type fitting and 100-240V mains wiring will not suit every back box or region, so check before ordering",
+   "Home Assistant OS requires a separate host; the panel runs the Home Assistant app or web access, not the server",
+   "Zigbee Router mode disables adding Zigbee sub-devices and local scenes"
+  ],
+  "faqs": [
+   {
+    "_key": "sonoff-nspanel-pro-gen2-faq0",
+    "question": "Does the NSPanel Pro Gen2 need a separate Zigbee hub?",
+    "answer": "No. SONOFF lists a built-in Zigbee 3.0 gateway using the Silicon Labs EFR32MG24 chip, and it can also switch to Zigbee Router mode to extend another hub's coverage."
+   },
+   {
+    "_key": "sonoff-nspanel-pro-gen2-faq1",
+    "question": "Can it run Home Assistant by itself?",
+    "answer": "No. SONOFF states Home Assistant OS requires a separate host and cannot run directly on the NSPanel Pro Gen2; you can install the Home Assistant app via F-Droid or use its Webpages feature to control an existing Home Assistant setup."
+   },
+   {
+    "_key": "sonoff-nspanel-pro-gen2-faq2",
+    "question": "What relay load is it rated for?",
+    "answer": "SONOFF rates the Gen2 at 100-240V, 50/60Hz, maximum 5A per gang and 10A total resistive load across its 2-channel relay."
+   }
+  ],
+  "seoTitle": "SONOFF NSPanel Pro Gen2 — specs, compatibility and our verdict | TechBoto",
+  "seoDescription": "We recommend the SONOFF NSPanel Pro Gen2 as a wall control panel that also works as a Zigbee and Matter hub, because its Matter Bridge can sync",
+  "verificationStatus": "verified",
+  "lastVerifiedAt": "2026-12-21",
+  "listingTier": "detailed",
+  "workflowStatus": "approved",
+  "targetMarkets": [
+   "UK",
+   "US",
+   "international"
+  ],
+  "sources": [
+   {
+    "_key": "sonoff-nspanel-pro-gen2-src0",
+    "title": "SONOFF NSPanel Pro Gen2 official product page",
+    "url": "https://sonoff.tech/en-fr/products/sonoff-nspanel-pro-gen2-dual-channel-relay-smart-home-control-panel-86-type",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   },
+   {
+    "_key": "sonoff-nspanel-pro-gen2-src1",
+    "title": "SONOFF NSPanel Pro Gen2 official documentation",
+    "url": "https://help.sonoff.tech/docs/nspanel-pro-gen2",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "_id": "product-profile-sonoff-zigbee-dongle-plus-zbdongle-p",
+  "_type": "productProfile",
+  "title": "SONOFF Zigbee Dongle Plus (ZBDongle-P)",
+  "slug": {
+   "_type": "slug",
+   "current": "sonoff-zigbee-dongle-plus-zbdongle-p"
+  },
+  "brandSlug": "sonoff",
+  "productTypeSlug": "smart-hub",
+  "modelNumber": "ZBDongle-P",
+  "summary": "We recommend the SONOFF Zigbee Dongle Plus ZBDongle-P for a local Home Assistant or Zigbee2MQTT setup, because it arrives pre-flashed with Z-Stack coordinator firmware on the TI CC2652P chip with +20dBm output. It is a coordinator for an always-on host, not a standalone hub, and SONOFF lists openHAB as not supported.",
+  "body": [
+   {
+    "_key": "sonoff-zigbee-dongle-plus-zbdongle-p-h0",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "sonoff-zigbee-dongle-plus-zbdongle-p-h0s",
+      "_type": "span",
+      "text": "Our assessment",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "sonoff-zigbee-dongle-plus-zbdongle-p-p0",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "sonoff-zigbee-dongle-plus-zbdongle-p-p0s",
+      "_type": "span",
+      "text": "We recommend the SONOFF Zigbee Dongle Plus ZBDongle-P for a local Home Assistant or Zigbee2MQTT setup, because it arrives pre-flashed with Z-Stack coordinator firmware on the TI CC2652P chip with +20dBm output. It is a coordinator for an always-on host, not a standalone hub, and SONOFF lists openHAB as not supported.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "sonoff-zigbee-dongle-plus-zbdongle-p-h1",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "sonoff-zigbee-dongle-plus-zbdongle-p-h1s",
+      "_type": "span",
+      "text": "What to check before you buy",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "sonoff-zigbee-dongle-plus-zbdongle-p-p1",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "sonoff-zigbee-dongle-plus-zbdongle-p-p1s",
+      "_type": "span",
+      "text": "Confirm ecosystem and protocol support against the verified specifications on this page, and check regional model, voltage and fitting variants before ordering. Missing compatibility information stays Unknown in our checker, never assumed compatible.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "ecosystems": [
+   "home-assistant"
+  ],
+  "protocols": [
+   "Zigbee"
+  ],
+  "compatibilityNotes": "SONOFF lists ZHA in Home Assistant and Zigbee2MQTT support, with ioBroker, Domoticz and Jeedom named in its FAQ, and states openHAB is not supported on the ZBDongle-P. One dongle runs ZHA or Zigbee2MQTT, not both at once; a second dongle is needed to run both. It can be reflashed as a Zigbee router with SONOFF's Dongle Flasher tool. The deterministic checker decides verdicts from verified specs.",
+  "setupRequirements": [
+   "Always-on host running Home Assistant with ZHA, or Zigbee2MQTT (one integration per dongle)",
+   "Free USB port on the host; SONOFF highly recommends a USB extension cable to minimise interference",
+   "Driver installation first if the host runs Windows or macOS, per SONOFF's setup guide"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the SONOFF Zigbee Dongle Plus ZBDongle-P for a local Home Assistant or Zigbee2MQTT setup, because it arrives pre-flashed with Z-Stack coordinator firmware on the TI CC2652P chip with +20dBm output. It is a coordinator for an always-on host, not a standalone hub, and SONOFF lists openHAB as not supported.",
+   "bestFor": [
+    "Pre-flashed with Z-Stack 3.x.0 coordinator firmware, ready to use out of the box",
+    "TI CC2652P chipset with CP2102(N) USB bridge and +20dBm output gain for extended coverage",
+    "Works with ZHA in Home Assistant or Zigbee2MQTT, and can be reflashed as a Zigbee router to extend network range"
+   ],
+   "notFor": [
+    "Needs an always-on host; it is not a standalone hub and has no app of its own",
+    "SONOFF lists openHAB as not supported on the ZBDongle-P, unlike the ZBDongle-E",
+    "ZHA and Zigbee2MQTT cannot share one dongle; running both needs a second dongle"
+   ]
+  },
+  "strengths": [
+   "Pre-flashed with Z-Stack 3.x.0 coordinator firmware, ready to use out of the box",
+   "TI CC2652P chipset with CP2102(N) USB bridge and +20dBm output gain for extended coverage",
+   "Works with ZHA in Home Assistant or Zigbee2MQTT, and can be reflashed as a Zigbee router to extend network range"
+  ],
+  "considerations": [
+   "Needs an always-on host; it is not a standalone hub and has no app of its own",
+   "SONOFF lists openHAB as not supported on the ZBDongle-P, unlike the ZBDongle-E",
+   "ZHA and Zigbee2MQTT cannot share one dongle; running both needs a second dongle"
+  ],
+  "faqs": [
+   {
+    "_key": "sonoff-zigbee-dongle-plus-zbdongle-p-faq0",
+    "question": "Does the ZBDongle-P need flashing before use?",
+    "answer": "No. SONOFF states it comes pre-flashed with Z-Stack coordinator firmware, ready to work out of the box, and its Dongle Flasher tool can switch firmware types later."
+   },
+   {
+    "_key": "sonoff-zigbee-dongle-plus-zbdongle-p-faq1",
+    "question": "Can one dongle run ZHA and Zigbee2MQTT together?",
+    "answer": "No. SONOFF states you can run one or the other on a single dongle, or buy a second dongle and run both on separate dongles and Zigbee channels."
+   },
+   {
+    "_key": "sonoff-zigbee-dongle-plus-zbdongle-p-faq2",
+    "question": "How is it different from the ZBDongle-E?",
+    "answer": "SONOFF states the ZBDongle-P uses the TI CC2652P chip while the ZBDongle-E uses the EFR32MG21, and the ZBDongle-E supports openHAB while the ZBDongle-P does not yet."
+   }
+  ],
+  "seoTitle": "SONOFF Zigbee Dongle Plus (ZBDongle-P) — specs, compatibility and our verdict | TechBoto",
+  "seoDescription": "We recommend the SONOFF Zigbee Dongle Plus ZBDongle-P for a local Home Assistant or Zigbee2MQTT setup, because it arrives pre-flashed with Z-Stack",
+  "verificationStatus": "verified",
+  "lastVerifiedAt": "2026-12-21",
+  "listingTier": "detailed",
+  "workflowStatus": "approved",
+  "targetMarkets": [
+   "UK",
+   "US",
+   "international"
+  ],
+  "sources": [
+   {
+    "_key": "sonoff-zigbee-dongle-plus-zbdongle-p-src0",
+    "title": "SONOFF Zigbee 3.0 USB Dongle Plus ZBDongle-P official product page",
+    "url": "https://sonoff.tech/products/sonoff-zigbee-3-0-usb-dongle-plus-zbdongle-p",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   },
+   {
+    "_key": "sonoff-zigbee-dongle-plus-zbdongle-p-src1",
+    "title": "SONOFF Zigbee Dongle official support page",
+    "url": "https://dongle.sonoff.tech/support/zigbee-dongle/",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "_id": "product-profile-switchbot-hub-2",
+  "_type": "productProfile",
+  "title": "SwitchBot Hub 2",
+  "slug": {
+   "_type": "slug",
+   "current": "switchbot-hub-2"
+  },
+  "brandSlug": "switchbot",
+  "productTypeSlug": "smart-hub",
+  "modelNumber": "Hub 2",
+  "summary": "We recommend the SwitchBot Hub 2 as the starting hub for a SwitchBot-led home, because it bridges compatible SwitchBot Bluetooth devices into Matter, learns infrared remotes, and adds built-in temperature, humidity and light sensing with two smart buttons. It runs on 2.4GHz Wi-Fi only, so check your network and which of your SwitchBot devices are on its Matter-supported list before buying.",
+  "body": [
+   {
+    "_key": "switchbot-hub-2-h0",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "switchbot-hub-2-h0s",
+      "_type": "span",
+      "text": "Our assessment",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "switchbot-hub-2-p0",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "switchbot-hub-2-p0s",
+      "_type": "span",
+      "text": "We recommend the SwitchBot Hub 2 as the starting hub for a SwitchBot-led home, because it bridges compatible SwitchBot Bluetooth devices into Matter, learns infrared remotes, and adds built-in temperature, humidity and light sensing with two smart buttons. It runs on 2.4GHz Wi-Fi only, so check your network and which of your SwitchBot devices are on its Matter-supported list before buying.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "switchbot-hub-2-h1",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "switchbot-hub-2-h1s",
+      "_type": "span",
+      "text": "What to check before you buy",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "switchbot-hub-2-p1",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "switchbot-hub-2-p1s",
+      "_type": "span",
+      "text": "Confirm ecosystem and protocol support against the verified specifications on this page, and check regional model, voltage and fitting variants before ordering. Missing compatibility information stays Unknown in our checker, never assumed compatible.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "ecosystems": [
+   "matter",
+   "apple-home",
+   "alexa",
+   "google-home",
+   "smartthings"
+  ],
+  "protocols": [
+   "Wi-Fi",
+   "Bluetooth",
+   "Matter",
+   "Infrared"
+  ],
+  "compatibilityNotes": "Matter bridging covers supported SwitchBot devices such as Lock, Lock Pro, Curtain 3, Blind Tilt and Bot on current firmware; support is model- and firmware-specific, and a Matter controller from your platform is still required. The deterministic checker decides verdicts from verified specs.",
+  "setupRequirements": [
+   "2.4GHz Wi-Fi network (5GHz is not supported)",
+   "USB-C power (5V 2A)",
+   "SwitchBot app account",
+   "A Matter controller such as a HomePod mini or Nest hub for Matter platforms"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the SwitchBot Hub 2 as the starting hub for a SwitchBot-led home, because it bridges compatible SwitchBot Bluetooth devices into Matter, learns infrared remotes, and adds built-in temperature, humidity and light sensing with two smart buttons. It runs on 2.4GHz Wi-Fi only, so check your network and which of your SwitchBot devices are on its Matter-supported list before buying.",
+   "bestFor": [
+    "Matter bridge, infrared blaster and climate sensor in one hub",
+    "Temperature, humidity and light can trigger automations",
+    "Two smart buttons for scenes without opening the app"
+   ],
+   "notFor": [
+    "2.4GHz Wi-Fi only, with no Ethernet",
+    "Matter bridging is limited to supported SwitchBot models and firmware"
+   ]
+  },
+  "strengths": [
+   "Matter bridge, infrared blaster and climate sensor in one hub",
+   "Temperature, humidity and light can trigger automations",
+   "Two smart buttons for scenes without opening the app"
+  ],
+  "considerations": [
+   "2.4GHz Wi-Fi only, with no Ethernet",
+   "Matter bridging is limited to supported SwitchBot models and firmware"
+  ],
+  "faqs": [
+   {
+    "_key": "switchbot-hub-2-faq0",
+    "question": "Does the Hub 2 need a separate temperature sensor?",
+    "answer": "No. SwitchBot states the sensor chip is built into its 2-metre cable, with accuracy up to ±1.8% RH and ±0.36°F."
+   },
+   {
+    "_key": "switchbot-hub-2-faq1",
+    "question": "Which SwitchBot devices bridge to Matter through it?",
+    "answer": "SwitchBot lists devices including Lock, Lock Pro, Curtain 3, Blind Tilt and Bot, subject to firmware; check each model before buying."
+   },
+   {
+    "_key": "switchbot-hub-2-faq2",
+    "question": "Does it work on 5GHz Wi-Fi?",
+    "answer": "No, SwitchBot states the Hub 2 only supports 2.4GHz Wi-Fi."
+   }
+  ],
+  "seoTitle": "SwitchBot Hub 2 — specs, compatibility and our verdict | TechBoto",
+  "seoDescription": "We recommend the SwitchBot Hub 2 as the starting hub for a SwitchBot-led home, because it bridges compatible SwitchBot Bluetooth devices into Matter, learns inf",
+  "verificationStatus": "verified",
+  "lastVerifiedAt": "2026-12-21",
+  "listingTier": "detailed",
+  "workflowStatus": "approved",
+  "targetMarkets": [
+   "UK",
+   "US",
+   "international"
+  ],
+  "sources": [
+   {
+    "_key": "switchbot-hub-2-src0",
+    "title": "SwitchBot Hub 2 official product page",
+    "url": "https://us.switch-bot.com/products/switchbot-hub-2",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "_id": "product-profile-switchbot-lock-pro",
+  "_type": "productProfile",
+  "title": "SwitchBot Lock Pro",
+  "slug": {
+   "_type": "slug",
+   "current": "switchbot-lock-pro"
+  },
+  "brandSlug": "switchbot",
+  "productTypeSlug": "smart-lock",
+  "modelNumber": "Lock Pro",
+  "summary": "We recommend the SwitchBot Lock Pro for renters and retrofit homes that must keep their existing cylinder, because it fits Euro profile, UK oval, Swiss round and knob cylinders and keeps physical keys working. Fingerprint and passcode entry need the separate Keypad Touch, and Matter and remote unlocking need a SwitchBot hub, so budget for those if you want them.",
+  "body": [
+   {
+    "_key": "switchbot-lock-pro-h0",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "switchbot-lock-pro-h0s",
+      "_type": "span",
+      "text": "Our assessment",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "switchbot-lock-pro-p0",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "switchbot-lock-pro-p0s",
+      "_type": "span",
+      "text": "We recommend the SwitchBot Lock Pro for renters and retrofit homes that must keep their existing cylinder, because it fits Euro profile, UK oval, Swiss round and knob cylinders and keeps physical keys working. Fingerprint and passcode entry need the separate Keypad Touch, and Matter and remote unlocking need a SwitchBot hub, so budget for those if you want them.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "switchbot-lock-pro-h1",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "switchbot-lock-pro-h1s",
+      "_type": "span",
+      "text": "What to check before you buy",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "switchbot-lock-pro-p1",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "switchbot-lock-pro-p1s",
+      "_type": "span",
+      "text": "Confirm ecosystem and protocol support against the verified specifications on this page, and check regional model, voltage and fitting variants before ordering. Missing compatibility information stays Unknown in our checker, never assumed compatible.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "ecosystems": [
+   "matter",
+   "apple-home",
+   "alexa",
+   "google-home"
+  ],
+  "protocols": [
+   "Bluetooth",
+   "Matter"
+  ],
+  "compatibilityNotes": "The original Lock Pro is a Bluetooth retrofit lock: Matter, remote unlocking and voice control require a compatible SwitchBot hub such as Hub 2 (sold separately), and the separate Lock Pro Matter Enabled variant is a different model. Fingerprint, passcode and NFC entry require Keypad Touch. The deterministic checker decides verdicts from verified specs.",
+  "setupRequirements": [
+   "Compatible Euro profile, UK oval, Swiss round or knob cylinder (confirm before ordering, with an emergency function where required)",
+   "SwitchBot app account",
+   "Keypad Touch for fingerprint, passcode or NFC entry",
+   "A compatible SwitchBot hub for Matter, remote and voice unlocking"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the SwitchBot Lock Pro for renters and retrofit homes that must keep their existing cylinder, because it fits Euro profile, UK oval, Swiss round and knob cylinders and keeps physical keys working. Fingerprint and passcode entry need the separate Keypad Touch, and Matter and remote unlocking need a SwitchBot hub, so budget for those if you want them.",
+   "bestFor": [
+    "Retrofit fit keeps your existing cylinder and physical keys",
+    "Up to 15 unlock methods when paired with Keypad Touch and a hub",
+    "Four AA batteries rated for up to 9 months by SwitchBot"
+   ],
+   "notFor": [
+    "Fingerprint and passcode entry need the separate Keypad Touch",
+    "Matter and remote unlocking need a separate SwitchBot hub on this variant",
+    "Auto-Lock is not compatible with multipoint locks, per SwitchBot"
+   ]
+  },
+  "strengths": [
+   "Retrofit fit keeps your existing cylinder and physical keys",
+   "Up to 15 unlock methods when paired with Keypad Touch and a hub",
+   "Four AA batteries rated for up to 9 months by SwitchBot"
+  ],
+  "considerations": [
+   "Fingerprint and passcode entry need the separate Keypad Touch",
+   "Matter and remote unlocking need a separate SwitchBot hub on this variant",
+   "Auto-Lock is not compatible with multipoint locks, per SwitchBot"
+  ],
+  "faqs": [
+   {
+    "_key": "switchbot-lock-pro-faq0",
+    "question": "Does the Lock Pro replace my door cylinder?",
+    "answer": "No, it is a retrofit lock that mounts over your existing cylinder, and SwitchBot states physical keys keep working."
+   },
+   {
+    "_key": "switchbot-lock-pro-faq1",
+    "question": "Does it support Matter on its own?",
+    "answer": "No. On the original Lock Pro, SwitchBot states Matter requires a hub such as Hub 2 sold separately; a separate Matter Enabled variant exists."
+   },
+   {
+    "_key": "switchbot-lock-pro-faq2",
+    "question": "How is it powered?",
+    "answer": "SwitchBot states it uses 4 x AA batteries with up to 9 months of use, with low-battery reminders below 20%."
+   }
+  ],
+  "seoTitle": "SwitchBot Lock Pro — specs, compatibility and our verdict | TechBoto",
+  "seoDescription": "We recommend the SwitchBot Lock Pro for renters and retrofit homes that must keep their existing cylinder, because it fits Euro profile, UK oval, Swiss round an",
+  "verificationStatus": "verified",
+  "lastVerifiedAt": "2026-12-21",
+  "listingTier": "detailed",
+  "workflowStatus": "approved",
+  "targetMarkets": [
+   "UK",
+   "US",
+   "international"
+  ],
+  "sources": [
+   {
+    "_key": "switchbot-lock-pro-src0",
+    "title": "SwitchBot Lock Pro official product page",
+    "url": "https://uk.switch-bot.com/products/switchbot-lock-pro",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ }
+]
