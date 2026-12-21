@@ -82,6 +82,14 @@ free APIs / registries ──► adapters (allowlist, pacing, 429 hard-stop)
 
 - `GET /api/v1/directory/health` — tier/auto-publish status and
   enabled discovery sources. No public counts.
+- `GET /api/v1/directory/categories` — dynamic taxonomy: Sanity
+  `smartHomeCategory` documents merged over the seed types
+  (also served at `/api/v1/categories`).
+- `GET /api/v1/directory/brands` — integrated brand list
+  (Supabase catalogue joined with Sanity `brandProfile` by slug).
+- `GET /api/v1/directory/products?q=&type=&brand=` — integrated
+  product list (Supabase published joined with Sanity
+  `productProfile` by slug; specs/compatibility stay Supabase).
 - `GET /api/v1/directory/brands/[slug]` — joined brand (+ products).
 - `GET /api/v1/directory/products/[slug]` — joined product, specs,
   sources, compatibility summary (`unknown` without a setup).
@@ -113,6 +121,7 @@ basic listings are not rendered as pages.
 - `src/lib/directory/sanity-queries.js` — GROQ builders
 - `src/lib/directory/join.js` — precedence, visibility, compatibility
 - `src/lib/directory/service.js` — server joins (Supabase+Sanity+basic)
-- `src/sanity/schemas/{brandProfile,productProfile,directoryFields}.js`
-- `supabase/migrations/0019_directory_discovery_staging.sql` (draft)
+- `src/sanity/schemas/{brandProfile,productProfile,smartHomeCategory,directoryFields}.js`
+- `supabase/migrations/0019_directory_discovery_staging.sql`,
+  `0021_catalogue_completeness_variants.sql` (drafts, review before applying)
 - `tests/directory-*.test.js`

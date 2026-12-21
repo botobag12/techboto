@@ -10,3 +10,4 @@ export * from "./staging.js";
 export * from "./adapters.js";
 export * from "./sanity-queries.js";
 export * from "./join.js";
+export * from "./completeness.js";

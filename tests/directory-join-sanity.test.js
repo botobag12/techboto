@@ -142,3 +142,27 @@ test("sanity schemas registered for no-code detailed publishing", () => {
   assert.match(config, /brandProfile/);
   assert.match(config, /productProfile/);
 });
+
+import { joinCategories } from "../src/lib/directory/join.js";
+
+test("categories: Sanity publish adds/overrides taxonomy with no code change", () => {
+  const categories = joinCategories({
+    fallbackTypes: [["smart-lock", "Locks & access", "Seed description"]],
+    sanityCategories: [
+      { slug: "smart-lock", title: "Smart locks", summary: "Sanity summary", sortOrder: 5 },
+      { slug: "blinds-shutters", title: "Blinds & shutters", summary: "New category", sortOrder: 50 },
+    ],
+  });
+  assert.equal(categories.length, 2);
+  assert.equal(categories[0].name, "Smart locks");
+  assert.equal(categories[0].source, "sanity");
+  assert.equal(categories[1].slug, "blinds-shutters");
+});
+
+test("categories: seed fallback when Sanity has none", () => {
+  const categories = joinCategories({
+    fallbackTypes: [["smart-hub", "Controllers & hubs", "Seed"]],
+    sanityCategories: [],
+  });
+  assert.equal(categories[0].source, "taxonomy-seed");
+});

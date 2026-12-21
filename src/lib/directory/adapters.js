@@ -218,6 +218,42 @@ export function parseHomeAssistantManifest(manifest, now = new Date()) {
 }
 
 /**
+ * Zigbee2MQTT supported-device record -> product candidate.
+ * Expected shape: { vendor, model, description?, zigbeeModel? }.
+ * Identity hint only: Zigbee2MQTT support is not a manufacturer
+ * compatibility claim.
+ */
+export function parseZigbee2MqttDevice(record, now = new Date()) {
+  if (!record?.vendor || !record?.model) return [];
+  return [
+    normalizeCandidate({
+      sourceId: "zigbee2mqtt-devices",
+      entityType: "product",
+      name: record.description
+        ? `${record.vendor} ${record.model} ${record.description}`.trim()
+        : `${record.vendor} ${record.model}`,
+      brandName: record.vendor,
+      model: record.model,
+      ecosystems: ["zigbee", "home-assistant"],
+      externalIds: record.zigbeeModel
+        ? [{ system: "zigbee-model", value: String(record.zigbeeModel) }]
+        : [],
+      sources: [
+        {
+          sourceId: "zigbee2mqtt-devices",
+          url:
+            record.sourceUrl ??
+            `https://www.zigbee2mqtt.io/devices/${encodeURIComponent(record.model)}.html`,
+          title: `${record.vendor} ${record.model}`,
+          accessedAt: accessedToday(now),
+          official: false,
+        },
+      ],
+    }),
+  ];
+}
+
+/**
  * Matter DCL record (shape normalised by the operator's verified
  * endpoint reader) -> product candidate. Certification facts are
  * provenance, not a compatibility verdict: ecosystem support still

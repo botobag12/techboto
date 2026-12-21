@@ -25,6 +25,7 @@ import helpPage from "./schemas/helpPage";
 import questionGuide from "./schemas/questionGuide";
 import brandProfile from "./schemas/brandProfile";
 import productProfile from "./schemas/productProfile";
+import smartHomeCategory from "./schemas/smartHomeCategory";
 
 export default defineConfig({
   name: "techboto-studio",
@@ -45,6 +46,7 @@ export default defineConfig({
       // whole act; the site joins by slug (src/lib/directory/).
       brandProfile,
       productProfile,
+      smartHomeCategory,
     ],
   },
 });

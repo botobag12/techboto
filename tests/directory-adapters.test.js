@@ -6,6 +6,7 @@ import {
   parseHomeAssistantManifest,
   parseMatterDclRecord,
   parseOpenProductsFacts,
+  parseZigbee2MqttDevice,
   parseWikidataSearch,
   wikidataSearchUrl,
 } from "../src/lib/directory/adapters.js";
@@ -115,4 +116,17 @@ test("fetch guard: 429 is a hard stop with provider_rate_limit_stop", async () =
     }),
     (error) => error.code === "provider_rate_limit_stop" && error.retryAfter === "60",
   );
+});
+
+test("zigbee2mqtt adapter: identity hint only, staging tier", () => {
+  const [result] = parseZigbee2MqttDevice(
+    { vendor: "Aqara", model: "RTCGQ11LM", description: "Mi motion sensor", zigbeeModel: "lumi.sensor_motion.aq2" },
+    NOW,
+  );
+  assert.equal(result.candidate.brandName, "Aqara");
+  assert.equal(result.candidate.tier, "staging");
+  assert.equal(result.candidate.sources[0].official, false);
+  assert.deepEqual(result.candidate.externalIds, [
+    { system: "zigbee-model", value: "lumi.sensor_motion.aq2" },
+  ]);
 });

@@ -29,8 +29,17 @@ import {
 import { evaluateCompatibility, rulesForProduct } from "../compatibility/engine.js";
 import { getSanityClient } from "../sanity/client.js";
 import { getSupabasePublicClient } from "../supabase/public.js";
-import { compatibilitySummary, joinBrandDirectory, joinProductDirectory } from "./join.js";
-import { buildBrandProfileQuery, buildProductProfileQuery } from "./sanity-queries.js";
+import {
+  compatibilitySummary,
+  joinBrandDirectory,
+  joinCategories,
+  joinProductDirectory,
+} from "./join.js";
+import {
+  buildBrandProfileQuery,
+  buildCategoriesQuery,
+  buildProductProfileQuery,
+} from "./sanity-queries.js";
 import { isValidSlug } from "./normalize.js";
 
 async function fetchSanityProfile(builder, slug) {
@@ -170,5 +179,26 @@ export async function getDirectoryProduct(slug, { deviceSpecs = null } = {}) {
     specs,
     sources,
     compatibility,
+  });
+}
+
+/**
+ * Dynamic categories: Sanity smartHomeCategory documents merged
+ * over the taxonomy seed. Publishing a category in Studio is the
+ * whole act — it appears here and in /api/v1/categories with no
+ * code change. Sanity unreachable degrades to the seed taxonomy.
+ */
+export async function getDirectoryCategories() {
+  const { SMART_HOME_TYPES } = await import("../smart-home.js");
+  let sanityCategories = [];
+  try {
+    const { query, params } = buildCategoriesQuery();
+    sanityCategories = (await getSanityClient().fetch(query, params)) ?? [];
+  } catch {
+    sanityCategories = [];
+  }
+  return joinCategories({
+    sanityCategories,
+    fallbackTypes: SMART_HOME_TYPES,
   });
 }

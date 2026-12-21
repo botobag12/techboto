@@ -57,12 +57,36 @@ export function buildProductProfilesQuery({ brandSlug = null, limit = 100, offse
   };
 }
 
+const CATEGORY_PROJECTION = `_id, _updatedAt, title, "slug": slug.current,
+  summary, body, parentSlug, sortOrder, buyingChecks, ecosystems,
+  featuredImage, seoTitle, seoDescription, lastVerifiedAt, sources`;
+
+/** All published smart-home categories from Sanity (dynamic taxonomy). */
+export function buildCategoriesQuery() {
+  return {
+    query: `*[_type == "smartHomeCategory"] | order(sortOrder asc, title asc) {
+      ${CATEGORY_PROJECTION}
+    }`,
+    params: {},
+  };
+}
+
+export function buildCategoryQuery(slug) {
+  return {
+    query: `*[_type == "smartHomeCategory" && slug.current == $slug][0] {
+      ${CATEGORY_PROJECTION}
+    }`,
+    params: { slug },
+  };
+}
+
 /** Slugs + real change dates for sitemap inclusion of detailed pages. */
 export function buildDirectorySitemapQuery() {
   return {
     query: `{
       "brands": *[_type == "brandProfile"] { "slug": slug.current, _updatedAt, lastVerifiedAt },
-      "products": *[_type == "productProfile"] { "slug": slug.current, _updatedAt, lastVerifiedAt }
+      "products": *[_type == "productProfile"] { "slug": slug.current, _updatedAt, lastVerifiedAt },
+      "categories": *[_type == "smartHomeCategory"] { "slug": slug.current, _updatedAt, lastVerifiedAt }
     }`,
     params: {},
   };

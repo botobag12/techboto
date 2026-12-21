@@ -201,3 +201,53 @@ export function directorySitemapEntries(joinedList, siteUrl) {
       ...(entry.lastVerifiedAt ? { lastModified: entry.lastVerifiedAt } : {}),
     }));
 }
+
+/**
+ * Categories: Sanity-published smartHomeCategory documents are the
+ * dynamic taxonomy; the built-in type list is only a fallback seed
+ * so the site never shows an empty category surface before the
+ * first Studio publish. A Sanity category with a matching slug
+ * overrides name/description; a new slug adds a category with no
+ * code change.
+ */
+export function joinCategories({ sanityCategories = [], fallbackTypes = [] } = {}) {
+  const bySlug = new Map();
+  for (const [slug, name, description] of fallbackTypes) {
+    bySlug.set(slug, {
+      slug,
+      name,
+      description,
+      parentSlug: null,
+      sortOrder: 100,
+      buyingChecks: [],
+      ecosystems: [],
+      source: "taxonomy-seed",
+      href: `/categories/smart-home?type=${slug}`,
+    });
+  }
+  for (const category of sanityCategories ?? []) {
+    if (!category?.slug || !category?.title) continue;
+    const existing = bySlug.get(category.slug);
+    bySlug.set(category.slug, {
+      slug: category.slug,
+      name: category.title,
+      description: firstText(category.summary, existing?.description),
+      body: category.body ?? null,
+      parentSlug: category.parentSlug ?? null,
+      sortOrder: category.sortOrder ?? existing?.sortOrder ?? 100,
+      buyingChecks: category.buyingChecks ?? [],
+      ecosystems: category.ecosystems ?? [],
+      seo: {
+        title: firstText(category.seoTitle),
+        description: firstText(category.seoDescription),
+      },
+      lastVerifiedAt: firstText(category.lastVerifiedAt),
+      sources: category.sources ?? [],
+      source: "sanity",
+      href: `/categories/smart-home?type=${category.slug}`,
+    });
+  }
+  return [...bySlug.values()].sort(
+    (a, b) => a.sortOrder - b.sortOrder || a.name.localeCompare(b.name),
+  );
+}

@@ -124,6 +124,55 @@ export const DISCOVERY_SOURCES = [
       "logo use is governed by the media/provenance plan, not discovery.",
   },
   {
+    id: "zigbee2mqtt-devices",
+    name: "Zigbee2MQTT supported devices dataset",
+    kind: "dataset",
+    entityTypes: ["brand", "product"],
+    hosts: [],
+    licence: "dataset licence to verify at enablement; brand names are trademarks",
+    attributionRequired: true,
+    republish: "staging-only",
+    auth: "none for public repository/dataset export",
+    maxRequestsPerMinute: 10,
+    notes:
+      "Largest open Zigbee model catalogue: vendor + model identity hints " +
+      "for staging de-dupe and completeness audits. Support in " +
+      "Zigbee2MQTT is not a manufacturer compatibility claim and never " +
+      "seeds a spec; detailed facts still come from official sources. " +
+      "Never import device images from this source.",
+  },
+  {
+    id: "zha-device-handlers",
+    name: "ZHA device handlers (zigpy) dataset",
+    kind: "dataset",
+    entityTypes: ["brand", "product"],
+    hosts: [],
+    licence: "per-repository licence; brand names are trademarks",
+    attributionRequired: true,
+    republish: "staging-only",
+    auth: "none for public repositories",
+    maxRequestsPerMinute: 10,
+    notes:
+      "Manufacturer/model signature hints for Zigbee devices not in " +
+      "other datasets. Staging identity only; no specs, no images.",
+  },
+  {
+    id: "tasmota-templates",
+    name: "Tasmota device templates dataset",
+    kind: "dataset",
+    entityTypes: ["brand", "product"],
+    hosts: [],
+    licence: "dataset licence to verify at enablement; brand names are trademarks",
+    attributionRequired: true,
+    republish: "staging-only",
+    auth: "none for public dataset",
+    maxRequestsPerMinute: 10,
+    notes:
+      "Wi-Fi/ESP device identity hints, heavily white-label/Tuya-adjacent: " +
+      "quality gate must quarantine generic clones instead of seeding " +
+      "them as brands. Staging only.",
+  },
+  {
     id: "zwave-catalogue",
     name: "Z-Wave Alliance Certified Product Guide",
     kind: "manual-reference",
