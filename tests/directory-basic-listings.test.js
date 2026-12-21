@@ -95,12 +95,12 @@ test("listing UI: /brands, /products and homepage show approved basics", () => {
   const productsIndex = read("src/app/products/page.js");
   const homepage = read("src/app/page.js");
   const cards = read("src/components/directory/BasicListingCards.js");
-  assert.match(brandsIndex, /listBasicBrandListings/);
+  assert.match(brandsIndex, /getBrandDirectoryListing/);
   assert.match(productsIndex, /listBasicProductListings/);
-  assert.match(homepage, /listBasicBrandListings/);
+  assert.match(homepage, /getBrandDirectoryListing/);
   // De-duplicated against detailed/catalogue slugs on every surface.
+  assert.match(productsIndex, /mergeBasicListings/);
   for (const page of [brandsIndex, productsIndex, homepage]) {
-    assert.match(page, /mergeBasicListings/);
     assert.match(page, /BasicListingCards/);
   }
   assert.match(cards, /Basic listing — detailed profile coming soon/);
@@ -129,4 +129,13 @@ test("seed batch 1: idempotent basics + coverage, no deletes", () => {
   ]) {
     assert.match(seed, new RegExp(`'brand\\|${slug}'`));
   }
+});
+
+test("brand listing merges catalogue + Sanity detailed + basic (92 vs 100 fix)", () => {
+  const brandsPage = read("src/app/brands/page.js");
+  assert.match(service, /export function mergeBrandDirectory/);
+  assert.match(service, /export async function getBrandDirectoryListing/);
+  assert.match(service, /listSanityBrandProfiles/);
+  assert.match(brandsPage, /getBrandDirectoryListing\(brands\)/);
+  assert.doesNotMatch(brandsPage, /\.slice\(brands\.length\)/);
 });

@@ -7,7 +7,7 @@ import ListingFilterBar from "@/components/directory/ListingFilterBar";
 import { getBrands, getPublishedProducts } from "@/lib/products/queries";
 import BrandLogo from "@/components/products/BrandLogo";
 import BasicListingCards from "@/components/directory/BasicListingCards";
-import { listBasicBrandListings, mergeBasicListings } from "@/lib/directory/service";
+import { getBrandDirectoryListing } from "@/lib/directory/service";
 import {
   applyListingFilters,
   buildListingHref,
@@ -47,7 +47,8 @@ export default async function BrandsPage({ searchParams }) {
     if (p.brands?.slug) counts[p.brands.slug] = (counts[p.brands.slug] || 0) + 1;
   }
   const filters = parseListingFilters(params);
-  const detailedRows = brands.map((brand) => ({
+  const directory = await getBrandDirectoryListing(brands);
+  const detailedRows = directory.detailed.map((brand) => ({
     kind: "detailed",
     brand,
     name: brand.name,
@@ -55,19 +56,17 @@ export default async function BrandsPage({ searchParams }) {
     tier: "detailed",
     brandSlug: brand.slug,
     brandName: brand.name,
-    protocols: [],
-    ecosystems: [],
+    protocols: brand.ecosystems ?? [],
+    ecosystems: brand.ecosystems ?? [],
     pricePosition: null,
-    countries: [],
+    countries: brand.countries ?? [],
     productCount: counts[brand.slug] || 0,
     searchText: [brand.name, brand.description, brand.country_of_origin]
       .filter(Boolean)
       .join(" "),
     sortName: brand.name,
   }));
-  const basicRows = mergeBasicListings(brands, await listBasicBrandListings())
-    .slice(brands.length)
-    .map((listing) => ({
+  const basicRows = directory.basic.map((listing) => ({
       kind: "basic",
       listing,
       name: listing.name,

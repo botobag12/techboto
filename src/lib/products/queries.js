@@ -245,6 +245,15 @@ export async function getBrands() {
   return /** @type {Brand[]} */ (data ?? []);
 }
 
+/** Active brand rows for known smart-home slugs (logo enrichment). */
+export async function getBrandsBySlugs(slugs) {
+  const wanted=[...new Set((slugs??[]).filter(Boolean))];
+  if(!wanted.length) return [];
+  const supabase=getSupabasePublicClient(); const rows=[];
+  for(let i=0;i<wanted.length;i+=100){ const {data,error}=await supabase.from("brands").select(BRAND_COLUMNS).eq("is_active",true).in("slug",wanted.slice(i,i+100)); if(error) throw error; rows.push(...(data??[])); }
+  return rows;
+}
+
 /**
  * One active brand by slug, or null.
  * @param {string} slug

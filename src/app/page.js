@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Card from "@/components/ui/Card";
 import BasicListingCards from "@/components/directory/BasicListingCards";
-import { listBasicBrandListings, mergeBasicListings } from "@/lib/directory/service";
+import { getBrandDirectoryListing } from "@/lib/directory/service";
 import EmptyState from "@/components/ui/EmptyState";
 import SearchBar from "@/components/layout/SearchBar";
 import JsonLd from "@/components/seo/JsonLd";
@@ -131,9 +131,9 @@ export default async function Home() {
   try { brands = await getBrands(); } catch { brands = []; }
   // Approved basic brand listings (labelled, noindex detail),
   // de-duplicated against detailed brands; [] renders nothing.
-  const basicBrands = mergeBasicListings(brands, await listBasicBrandListings())
-    .slice(brands.length)
-    .slice(0, 8);
+  const brandDirectory = await getBrandDirectoryListing(brands);
+  const basicBrands = brandDirectory.basic.slice(0, 8);
+  if (stats) stats = { ...stats, brands: brandDirectory.detailed.length + brandDirectory.basic.length };
 
   // Recently added — the newest published products in the catalogue,
   // whatever their category or verification state. A failed fetch

@@ -41,8 +41,11 @@ export async function GET(req) {
     ]);
     const slugsWithProducts = new Set(products.map((p) => p.brands?.slug).filter(Boolean));
     const profileBySlug = new Map(sanityProfiles.map((p) => [p.slug, p]));
-    const joined = brands
-      .filter((b) => slugsWithProducts.has(b.slug))
+    const catalogueSlugs = new Set(brands.map((b) => b.slug));
+    const sanityOnly = sanityProfiles.filter((p) => !catalogueSlugs.has(p.slug)).map((p) => ({
+      slug: p.slug, name: p.title, description: p.summary ?? null,
+    }));
+    const joined = [...brands.filter((b) => slugsWithProducts.has(b.slug)), ...sanityOnly]
       .map((b) => {
         const profile = profileBySlug.get(b.slug);
         return {

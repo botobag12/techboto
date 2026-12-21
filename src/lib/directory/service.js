@@ -15,6 +15,7 @@
  */
 import {
   getBrandBySlug,
+  getBrandsBySlugs,
   getBrandProfileExtras,
   getProductSpecs,
   getProductSources,
@@ -37,6 +38,7 @@ import {
 } from "./join.js";
 import {
   buildBrandProfileQuery,
+  buildBrandProfilesQuery,
   buildCategoriesQuery,
   buildProductProfileQuery,
 } from "./sanity-queries.js";
@@ -339,4 +341,65 @@ export async function getDirectoryCategories() {
     sanityCategories,
     fallbackTypes: SMART_HOME_TYPES,
   });
+}
+
+/** Published Sanity brand profiles (detailed tier), [] on failure. */
+export async function listSanityBrandProfiles() {
+  try {
+    const { query, params } = buildBrandProfilesQuery({ limit: 500 });
+    const rows = await getSanityClient().fetch(query, params, { next: { revalidate: 60 } });
+    return (Array.isArray(rows) ? rows : []).filter((r) => isValidSlug(r?.slug) && r?.title);
+  } catch { return []; }
+}
+
+/**
+ * Three-source brand merge — THE listing contract.
+ * Catalogue brands (published smart-home products) UNION Sanity
+ * detailed brandProfiles UNION approved basic listings, deduped
+ * by slug, detailed wins over basic. A Sanity-only brand (no
+ * catalogue product yet) is detailed and MUST appear; previously
+ * /brands only merged catalogue+basic, so graduated brands showed
+ * as basic cards and the visible total capped below the detailed
+ * universe (92 instead of 100). Brand rows (logos) enrich by slug
+ * only for slugs already in the smart-home set — no cross-site leak.
+ */
+export function mergeBrandDirectory({ catalogueBrands = [], brandRows = [], sanityProfiles = [], basicListings = [] } = {}) {
+  const rowBySlug = new Map(brandRows.map((b) => [b.slug, b]));
+  const detailed = new Map();
+  for (const brand of catalogueBrands) {
+    if (!brand?.slug) continue;
+    detailed.set(brand.slug, { ...brand, ecosystems: [], countries: [] });
+  }
+  for (const profile of sanityProfiles) {
+    if (!profile?.slug) continue;
+    const row = rowBySlug.get(profile.slug);
+    const existing = detailed.get(profile.slug);
+    detailed.set(profile.slug, {
+      ...(row ?? {}),
+      ...(existing ?? {}),
+      id: existing?.id ?? row?.id ?? `sanity-${profile.slug}`,
+      slug: profile.slug,
+      name: profile.title || existing?.name || row?.name,
+      description: profile.summary || existing?.description || row?.description || null,
+      website_url: profile.officialWebsiteUrl || existing?.website_url || row?.website_url || null,
+      country_of_origin: profile.countryOfOrigin || existing?.country_of_origin || row?.country_of_origin || null,
+      logo_media: existing?.logo_media ?? row?.logo_media ?? null,
+      ecosystems: textList(profile.ecosystems),
+      countries: textList(profile.countriesServed),
+      sanityProfile: true,
+    });
+  }
+  const basic = (basicListings ?? []).filter((b) => b?.slug && !detailed.has(b.slug));
+  return { detailed: [...detailed.values()], basic };
+}
+
+/** Fetch + merge all three brand sources for listing surfaces. */
+export async function getBrandDirectoryListing(catalogueBrands) {
+  const [sanityProfiles, basicListings] = await Promise.all([
+    listSanityBrandProfiles(),
+    listBasicBrandListings(),
+  ]);
+  const slugs = [...sanityProfiles.map((p) => p.slug), ...basicListings.map((b) => b.slug)];
+  const brandRows = await getBrandsBySlugs(slugs).catch(() => []);
+  return mergeBrandDirectory({ catalogueBrands, brandRows, sanityProfiles, basicListings });
 }
