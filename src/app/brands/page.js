@@ -4,7 +4,7 @@ import PageBanner from "@/components/PageBanner";
 import EmptyState from "@/components/ui/EmptyState";
 import { getBrands, getPublishedProducts } from "@/lib/products/queries";
 import BrandLogo from "@/components/products/BrandLogo";
-export const revalidate = 3600;
+export const revalidate = 60;
 export const metadata = { title:"Smart Home Brands Worldwide", description:"TechBoto Smart Home brand profiles worldwide: description, history, foundation year, headquarters, official website and verified products.", alternates:{canonical:"/brands"} };
 /** Worldwide smart-home brand index. @returns {Promise<import("react").ReactElement>} */
 export default async function BrandsPage(){

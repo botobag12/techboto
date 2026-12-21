@@ -19,7 +19,7 @@ import { SMART_HOME_TYPES } from "@/lib/smart-home";
 
 // Public pages are static with revalidation (ARCHITECTURE.md §4);
 // on-demand revalidation on admin publish arrives in Phase 4.
-export const revalidate = 3600;
+export const revalidate = 60;
 
 export const metadata = {
   alternates: {

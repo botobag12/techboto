@@ -4,7 +4,7 @@ import PageBanner from "@/components/PageBanner";
 import JsonLd from "@/components/seo/JsonLd";
 import { SITE_URL, DEFAULT_OG_IMAGE } from "@/lib/site";
 import { SMART_HOME_TYPES, ECOSYSTEMS } from "@/lib/smart-home";
-export const revalidate = 3600;
+export const revalidate = 60;
 export const metadata = { title: "Smart Home Categories", description: "Browse TechBoto Smart Home categories: controllers, lighting, security, locks, climate, sensors, energy and appliances.", alternates:{canonical:"/categories"}, openGraph:{title:"Smart Home Categories | TechBoto",description:"Controllers, lighting, security, locks, climate, sensors, energy and appliances.",url:"/categories",type:"website",images:[DEFAULT_OG_IMAGE]} };
 const breadcrumbJsonLd={"@context":"https://schema.org","@type":"BreadcrumbList",itemListElement:[{"@type":"ListItem",position:1,name:"Home",item:`${SITE_URL}/`},{"@type":"ListItem",position:2,name:"Smart Home Categories"}]};
 /** Smart-home subcategories only. @returns {import("react").ReactElement} */

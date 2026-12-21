@@ -5,7 +5,7 @@ import ProductCard from "@/components/products/ProductCard";
 import EmptyState from "@/components/ui/EmptyState";
 import { getCategoryBySlug, getProductTypes, getPublishedProducts } from "@/lib/products/queries";
 import { SMART_HOME_TYPES, matchesSmartHome } from "@/lib/smart-home";
-export const revalidate = 3600;
+export const revalidate = 60;
 export const metadata = { title:"Smart Home Products Worldwide", description:"Verified smart home products from every brand: specifications, comparisons and compatibility checks.", alternates:{canonical:"/products"} };
 /** All smart-home products, regardless of brand. @param {object} props @param {Promise<{type?:string,q?:string}>} props.searchParams @returns {Promise<import("react").ReactElement>} */
 export default async function ProductsPage({searchParams}){
