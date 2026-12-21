@@ -1,0 +1,1525 @@
+[
+ {
+  "_id": "product-profile-fibaro-home-center-3",
+  "_type": "productProfile",
+  "title": "FIBARO Home Center 3",
+  "slug": {
+   "_type": "slug",
+   "current": "fibaro-home-center-3"
+  },
+  "brandSlug": "fibaro",
+  "productTypeSlug": "smart-hub",
+  "modelNumber": "FGHC3",
+  "summary": "Z-Wave home-automation gateway also supporting Zigbee, Wi-Fi, Bluetooth and Nice protocols, running the FIBARO system and app.",
+  "body": [
+   {
+    "_key": "fibaro-home-center-3-h0",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "fibaro-home-center-3-h0s",
+      "_type": "span",
+      "text": "Our assessment",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "fibaro-home-center-3-p0",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "fibaro-home-center-3-p0s",
+      "_type": "span",
+      "text": "We recommend the Home Center 3 as our pick for a dedicated FIBARO/Z-Wave installation because it is the full gateway rather than the cut-down Lite, with the broader radio set officially listed for the existing catalogue model. Buy it for local system control and FIBARO scenes, not as a generic Matter hub: Matter support is not verified here and is Unknown.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "fibaro-home-center-3-h1",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "fibaro-home-center-3-h1s",
+      "_type": "span",
+      "text": "What to check before you buy",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "fibaro-home-center-3-p1",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "fibaro-home-center-3-p1s",
+      "_type": "span",
+      "text": "Confirm the exact regional Z-Wave frequency SKU for your country before ordering; regional variants are not interchangeable and are not separate models. Check which of your existing devices are Z-Wave, Zigbee or Nice, and whether any device needs a specific integration, because third-party support varies by exact model and firmware.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "ecosystems": [],
+  "protocols": [
+   "Z-Wave",
+   "Zigbee",
+   "Wi-Fi",
+   "Bluetooth",
+   "Nice"
+  ],
+  "compatibilityNotes": "FIBARO-system and Z-Wave device support depends on the exact device, region and firmware; Matter and voice-platform compatibility for a specific setup are Unknown unless officially stated for that setup. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+  "setupRequirements": [
+   "Regional Z-Wave frequency SKU matching your country",
+   "Ethernet/network connection and FIBARO account/app",
+   "Compatible Z-Wave or other supported devices"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick for a FIBARO Z-Wave system",
+   "recommendation": "We recommend the Home Center 3 for buyers building around FIBARO and Z-Wave who confirm the regional SKU first.",
+   "bestFor": [
+    "Full FIBARO gateway, not the Lite",
+    "Broad radio set for a Z-Wave-centred system",
+    "Runs FIBARO scenes and app control"
+   ],
+   "notFor": [
+    "Regional Z-Wave SKU must match your country",
+    "Matter support unverified (Unknown)",
+    "Overkill for a single-device setup"
+   ]
+  },
+  "strengths": [
+   "Full FIBARO gateway, not the Lite",
+   "Broad radio set for a Z-Wave-centred system",
+   "Runs FIBARO scenes and app control"
+  ],
+  "considerations": [
+   "Regional Z-Wave SKU must match your country",
+   "Matter support unverified (Unknown)",
+   "Overkill for a single-device setup"
+  ],
+  "faqs": [
+   {
+    "_key": "fibaro-home-center-3-faq0",
+    "question": "Is it a Matter hub?",
+    "answer": "Matter support is not verified in the official sources checked, so treat it as Unknown."
+   },
+   {
+    "_key": "fibaro-home-center-3-faq1",
+    "question": "Which version should we buy?",
+    "answer": "The exact regional Z-Wave frequency version for your country; variants are not separate models."
+   },
+   {
+    "_key": "fibaro-home-center-3-faq2",
+    "question": "Do we need FIBARO devices only?",
+    "answer": "No, it is a Z-Wave gateway, but support for any third-party device depends on its exact model and firmware."
+   }
+  ],
+  "seoTitle": "FIBARO Home Center 3 Review: Our Recommendation and Compatibility Checks",
+  "seoDescription": "Our verdict on the FIBARO Home Center 3: key features, setup requirements, compatibility and the checks to make before buying.",
+  "verificationStatus": "verified",
+  "lastVerifiedAt": "2026-12-21",
+  "listingTier": "detailed",
+  "workflowStatus": "approved",
+  "targetMarkets": [
+   "UK",
+   "US",
+   "international"
+  ],
+  "sources": [
+   {
+    "_key": "fibaro-home-center-3-src0",
+    "title": "FIBARO Home Center 3 official product page",
+    "url": "https://www.fibaro.com/en/products/home-center-3/",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   },
+   {
+    "_key": "fibaro-home-center-3-src1",
+    "title": "FIBARO newsroom: Home Center 3",
+    "url": "https://newsroom.fibaro.com/en/ces-2020-home-center-3-the-most-advanced-smart-home-gateway-on-the-market/",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "_id": "product-profile-fibaro-motion-sensor-z-wave",
+  "_type": "productProfile",
+  "title": "FIBARO Motion Sensor (Z-Wave)",
+  "slug": {
+   "_type": "slug",
+   "current": "fibaro-motion-sensor-z-wave"
+  },
+  "brandSlug": "fibaro",
+  "productTypeSlug": "smart-sensor",
+  "modelNumber": "FGMS-001",
+  "summary": "Battery Z-Wave multisensor measuring motion, light and temperature, with an accelerometer, for FIBARO or other Z-Wave controllers.",
+  "body": [
+   {
+    "_key": "fibaro-motion-sensor-z-wave-h0",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "fibaro-motion-sensor-z-wave-h0s",
+      "_type": "span",
+      "text": "Our assessment",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "fibaro-motion-sensor-z-wave-p0",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "fibaro-motion-sensor-z-wave-p0s",
+      "_type": "span",
+      "text": "We would choose the Z-Wave Motion Sensor where one discreet battery sensor must cover motion, light and temperature for lighting or heating scenes. The official page confirms those three measurements plus tamper/movement detection via its accelerometer. It is not the separate Apple HomeKit Bluetooth version, so do not buy that SKU for a Z-Wave system.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "fibaro-motion-sensor-z-wave-h1",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "fibaro-motion-sensor-z-wave-h1s",
+      "_type": "span",
+      "text": "What to check before you buy",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "fibaro-motion-sensor-z-wave-p1",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "fibaro-motion-sensor-z-wave-p1s",
+      "_type": "span",
+      "text": "Check you are buying the Z-Wave version, not the HomeKit version, and that its Z-Wave region matches your controller. Confirm your hub exposes motion, lux and temperature for this exact model; a hub that only shows motion makes the extra sensing Unknown in practice.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "ecosystems": [],
+  "protocols": [
+   "Z-Wave"
+  ],
+  "compatibilityNotes": "Works with the FIBARO system or other compatible Z-Wave controllers per FIBARO; exposure of every measurement on a third-party hub is Unknown until that hub's device support is confirmed. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+  "setupRequirements": [
+   "Compatible Z-Wave controller in the same regional frequency",
+   "Battery power",
+   "Placement with a clear view of the room"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Recommended Z-Wave multisensor",
+   "recommendation": "We would choose the Z-Wave Motion Sensor for motion, light and temperature scenes on a confirmed Z-Wave system.",
+   "bestFor": [
+    "Motion, light and temperature in one sensor",
+    "Battery powered and repositionable",
+    "Accelerometer tamper/movement detection"
+   ],
+   "notFor": [
+    "Separate HomeKit version is not Z-Wave",
+    "Regional Z-Wave SKU must match",
+    "Third-party hub feature exposure varies"
+   ]
+  },
+  "strengths": [
+   "Motion, light and temperature in one sensor",
+   "Battery powered and repositionable",
+   "Accelerometer tamper/movement detection"
+  ],
+  "considerations": [
+   "Separate HomeKit version is not Z-Wave",
+   "Regional Z-Wave SKU must match",
+   "Third-party hub feature exposure varies"
+  ],
+  "faqs": [
+   {
+    "_key": "fibaro-motion-sensor-z-wave-faq0",
+    "question": "Does it work with Apple Home?",
+    "answer": "Only the separate HomeKit version does; this profile is the Z-Wave version."
+   },
+   {
+    "_key": "fibaro-motion-sensor-z-wave-faq1",
+    "question": "What does it measure?",
+    "answer": "Motion, light level and temperature, with accelerometer movement/tamper detection."
+   },
+   {
+    "_key": "fibaro-motion-sensor-z-wave-faq2",
+    "question": "Does it need wiring?",
+    "answer": "No, it is battery powered."
+   }
+  ],
+  "seoTitle": "FIBARO Motion Sensor (Z-Wave) Review: Our Recommendation and Compatibility Checks",
+  "seoDescription": "Our verdict on the FIBARO Motion Sensor (Z-Wave): key features, setup requirements, compatibility and the checks to make before buying.",
+  "verificationStatus": "verified",
+  "lastVerifiedAt": "2026-12-21",
+  "listingTier": "detailed",
+  "workflowStatus": "approved",
+  "targetMarkets": [
+   "UK",
+   "US",
+   "international"
+  ],
+  "sources": [
+   {
+    "_key": "fibaro-motion-sensor-z-wave-src0",
+    "title": "FIBARO Motion Sensor official product page",
+    "url": "https://www.fibaro.com/en/products/motion-sensor/",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "_id": "product-profile-aeotec-smart-home-hub-2",
+  "_type": "productProfile",
+  "title": "Aeotec Smart Home Hub 2",
+  "slug": {
+   "_type": "slug",
+   "current": "aeotec-smart-home-hub-2"
+  },
+  "brandSlug": "aeotec",
+  "productTypeSlug": "smart-hub",
+  "modelNumber": "GP-AEOHUBV4EU",
+  "summary": "SmartThings-powered hub supporting Matter and Zigbee devices, with BLE/QR onboarding and USB-C power.",
+  "body": [
+   {
+    "_key": "aeotec-smart-home-hub-2-h0",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "aeotec-smart-home-hub-2-h0s",
+      "_type": "span",
+      "text": "Our assessment",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "aeotec-smart-home-hub-2-p0",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "aeotec-smart-home-hub-2-p0s",
+      "_type": "span",
+      "text": "We recommend the Smart Home Hub 2 as our pick for a SmartThings-centred home that needs Matter and Zigbee in one hub: Aeotec's official page states support for Matter-certified and Zigbee-certified products and SmartThings control, plus Alexa, Google Home and Bixby voice routes. Do not assume Z-Wave: it is not in the verified radio list here, so Z-Wave device compatibility is Unknown/not offered on this model.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "aeotec-smart-home-hub-2-h1",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "aeotec-smart-home-hub-2-h1s",
+      "_type": "span",
+      "text": "What to check before you buy",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "aeotec-smart-home-hub-2-p1",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "aeotec-smart-home-hub-2-p1s",
+      "_type": "span",
+      "text": "Confirm the exact regional SKU, plug and radio variant, and list your existing devices by protocol before buying. If your home is built on Z-Wave sensors and switches, choose a Z-Wave controller instead; Matter-over-Thread device support still depends on the exact device and SmartThings integration.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "ecosystems": [
+   "smartthings",
+   "matter",
+   "alexa",
+   "google-home"
+  ],
+  "protocols": [
+   "Matter",
+   "Zigbee",
+   "Wi-Fi",
+   "Bluetooth"
+  ],
+  "compatibilityNotes": "Matter and Zigbee support are officially stated; support for any individual device, and any Z-Wave use, is Unknown unless SmartThings/Aeotec lists that exact model. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+  "setupRequirements": [
+   "SmartThings account and app",
+   "Network connection and USB-C power",
+   "Matter or Zigbee devices with confirmed SmartThings support"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick for SmartThings, Matter and Zigbee",
+   "recommendation": "We recommend the Smart Home Hub 2 for SmartThings homes built on Matter and Zigbee, after checking the regional SKU.",
+   "bestFor": [
+    "Matter and Zigbee in one SmartThings hub",
+    "BLE and QR onboarding",
+    "Alexa and Google Home voice routes stated"
+   ],
+   "notFor": [
+    "Z-Wave support not verified (Unknown)",
+    "Individual device support varies",
+    "Regional SKU and plug must match"
+   ]
+  },
+  "strengths": [
+   "Matter and Zigbee in one SmartThings hub",
+   "BLE and QR onboarding",
+   "Alexa and Google Home voice routes stated"
+  ],
+  "considerations": [
+   "Z-Wave support not verified (Unknown)",
+   "Individual device support varies",
+   "Regional SKU and plug must match"
+  ],
+  "faqs": [
+   {
+    "_key": "aeotec-smart-home-hub-2-faq0",
+    "question": "Does it support Z-Wave?",
+    "answer": "Z-Wave is not in the verified radio list for this model, so treat Z-Wave compatibility as Unknown and choose a Z-Wave controller for Z-Wave devices."
+   },
+   {
+    "_key": "aeotec-smart-home-hub-2-faq1",
+    "question": "What does it control?",
+    "answer": "Matter-certified and Zigbee-certified products that SmartThings supports, per Aeotec."
+   },
+   {
+    "_key": "aeotec-smart-home-hub-2-faq2",
+    "question": "Which app does it use?",
+    "answer": "SmartThings."
+   }
+  ],
+  "seoTitle": "Aeotec Smart Home Hub 2 Review: Our Recommendation and Compatibility Checks",
+  "seoDescription": "Our verdict on the Aeotec Smart Home Hub 2: key features, setup requirements, compatibility and the checks to make before buying.",
+  "verificationStatus": "verified",
+  "lastVerifiedAt": "2026-12-21",
+  "listingTier": "detailed",
+  "workflowStatus": "approved",
+  "targetMarkets": [
+   "UK",
+   "US",
+   "international"
+  ],
+  "sources": [
+   {
+    "_key": "aeotec-smart-home-hub-2-src0",
+    "title": "Aeotec Smart Home Hub 2 official product page",
+    "url": "https://aeotec.com/products/smartthings-smart-home-hub-2/",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "_id": "product-profile-aeotec-trisensor-8",
+  "_type": "productProfile",
+  "title": "Aeotec TriSensor 8",
+  "slug": {
+   "_type": "slug",
+   "current": "aeotec-trisensor-8"
+  },
+  "brandSlug": "aeotec",
+  "productTypeSlug": "smart-sensor",
+  "modelNumber": "ZWA045",
+  "summary": "Battery Z-Wave 800 motion, temperature and light sensor with S2 security and US Z-Wave Long Range support.",
+  "body": [
+   {
+    "_key": "aeotec-trisensor-8-h0",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "aeotec-trisensor-8-h0s",
+      "_type": "span",
+      "text": "Our assessment",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "aeotec-trisensor-8-p0",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "aeotec-trisensor-8-p0s",
+      "_type": "span",
+      "text": "We would choose the TriSensor 8 for a Z-Wave room sensor because the official store page confirms motion, temperature and light sensing on the 800-series radio with S2, and Long Range where the hub and region support it. That makes it our pick over older TriSensor stock for a new Z-Wave build, provided your controller is Z-Wave and in the same region.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "aeotec-trisensor-8-h1",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "aeotec-trisensor-8-h1s",
+      "_type": "span",
+      "text": "What to check before you buy",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "aeotec-trisensor-8-p1",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "aeotec-trisensor-8-p1s",
+      "_type": "span",
+      "text": "Buy the exact regional frequency variant for your controller; Long Range is stated for the US and needs a Long Range-capable hub, otherwise it is a normal Z-Wave sensor. Confirm your hub exposes all three measurements for model ZWA045 before relying on lux or temperature automations.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "ecosystems": [
+   "smartthings"
+  ],
+  "protocols": [
+   "Z-Wave"
+  ],
+  "compatibilityNotes": "Z-Wave controller required; SmartThings use is stated by Aeotec, while feature exposure on other hubs and Long Range operation are Unknown until hub, region and firmware are confirmed. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+  "setupRequirements": [
+   "Compatible Z-Wave controller in the same region",
+   "CR123A battery",
+   "Long Range-capable hub for Long Range mode"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Recommended 800-series Z-Wave multisensor",
+   "recommendation": "We would choose the TriSensor 8 for new Z-Wave installations that need motion, temperature and light in one battery sensor.",
+   "bestFor": [
+    "Motion, temperature and light in one device",
+    "Z-Wave 800 series with S2 security",
+    "Long Range where hub and region support it"
+   ],
+   "notFor": [
+    "Needs a Z-Wave controller",
+    "Regional frequency variant must match",
+    "Long Range needs hub and region support"
+   ]
+  },
+  "strengths": [
+   "Motion, temperature and light in one device",
+   "Z-Wave 800 series with S2 security",
+   "Long Range where hub and region support it"
+  ],
+  "considerations": [
+   "Needs a Z-Wave controller",
+   "Regional frequency variant must match",
+   "Long Range needs hub and region support"
+  ],
+  "faqs": [
+   {
+    "_key": "aeotec-trisensor-8-faq0",
+    "question": "Does it connect to Wi-Fi?",
+    "answer": "No, it is a Z-Wave sensor and needs a Z-Wave controller."
+   },
+   {
+    "_key": "aeotec-trisensor-8-faq1",
+    "question": "Is Long Range available everywhere?",
+    "answer": "Aeotec states Long Range for the US; it also needs a capable hub, so elsewhere treat it as Unknown."
+   },
+   {
+    "_key": "aeotec-trisensor-8-faq2",
+    "question": "What battery does it use?",
+    "answer": "One CR123A battery per the official specifications."
+   }
+  ],
+  "seoTitle": "Aeotec TriSensor 8 Review: Our Recommendation and Compatibility Checks",
+  "seoDescription": "Our verdict on the Aeotec TriSensor 8: key features, setup requirements, compatibility and the checks to make before buying.",
+  "verificationStatus": "verified",
+  "lastVerifiedAt": "2026-12-21",
+  "listingTier": "detailed",
+  "workflowStatus": "approved",
+  "targetMarkets": [
+   "UK",
+   "US",
+   "international"
+  ],
+  "sources": [
+   {
+    "_key": "aeotec-trisensor-8-src0",
+    "title": "Aeotec TriSensor 8 official store page",
+    "url": "https://store.aeotec.com/products/trisensor-8-zwa045",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "_id": "product-profile-zooz-zen77-s2-dimmer-800lr",
+  "_type": "productProfile",
+  "title": "Zooz ZEN77 S2 Dimmer (800LR)",
+  "slug": {
+   "_type": "slug",
+   "current": "zooz-zen77-s2-dimmer-800lr"
+  },
+  "brandSlug": "zooz",
+  "productTypeSlug": "smart-dimmer",
+  "modelNumber": "ZEN77 800LR",
+  "summary": "In-wall Z-Wave dimmer for LED and incandescent loads on 120 VAC, 60 Hz North American wiring, neutral required, with direct 3-way support.",
+  "body": [
+   {
+    "_key": "zooz-zen77-s2-dimmer-800lr-h0",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "zooz-zen77-s2-dimmer-800lr-h0s",
+      "_type": "span",
+      "text": "Our assessment",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "zooz-zen77-s2-dimmer-800lr-p0",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "zooz-zen77-s2-dimmer-800lr-p0s",
+      "_type": "span",
+      "text": "We recommend the ZEN77 800LR as our pick for North American Z-Wave dimming where a neutral is present: Zooz's manual confirms 800-series Z-Wave with Long Range, S2/SmartStart, scene multi-taps on supporting hubs, smart-bulb mode and direct wiring to existing mechanical switches in 3-way, 4-way and 5-way setups without an add-on. It is not a UK/EU dimmer.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "zooz-zen77-s2-dimmer-800lr-h1",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "zooz-zen77-s2-dimmer-800lr-h1s",
+      "_type": "span",
+      "text": "What to check before you buy",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "zooz-zen77-s2-dimmer-800lr-p1",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "zooz-zen77-s2-dimmer-800lr-p1s",
+      "_type": "span",
+      "text": "Confirm 120 VAC 60 Hz wiring, a neutral in the box, dimmable loads within the stated LED/incandescent limits, and no fan or tube-light load. Multi-tap scenes and Long Range depend on the exact hub; without hub support those features are Unknown, and voice control comes through the hub, not the dimmer itself.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "ecosystems": [
+   "home-assistant",
+   "smartthings"
+  ],
+  "protocols": [
+   "Z-Wave"
+  ],
+  "compatibilityNotes": "Z-Wave hub required; Zooz documents Home Assistant and SmartThings setup routes, while scene, Long Range and voice features depend on the exact hub and are otherwise Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+  "setupRequirements": [
+   "Z-Wave hub (Long Range-capable for Long Range mode)",
+   "120 VAC, 60 Hz wiring with neutral",
+   "Dimmable LED or incandescent load within limits"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick for North American Z-Wave dimming",
+   "recommendation": "We recommend the ZEN77 800LR for 120 VAC homes with a neutral and a compatible Z-Wave hub.",
+   "bestFor": [
+    "Direct 3-way with existing mechanical switches",
+    "800-series Z-Wave, S2 and SmartStart",
+    "Smart-bulb mode and multi-tap scenes on supporting hubs"
+   ],
+   "notFor": [
+    "North American 120 VAC only",
+    "Neutral required",
+    "No fan or tube-light loads"
+   ]
+  },
+  "strengths": [
+   "Direct 3-way with existing mechanical switches",
+   "800-series Z-Wave, S2 and SmartStart",
+   "Smart-bulb mode and multi-tap scenes on supporting hubs"
+  ],
+  "considerations": [
+   "North American 120 VAC only",
+   "Neutral required",
+   "No fan or tube-light loads"
+  ],
+  "faqs": [
+   {
+    "_key": "zooz-zen77-s2-dimmer-800lr-faq0",
+    "question": "Does it work in the UK or EU?",
+    "answer": "No. It is specified for 120 VAC, 60 Hz North American wiring and the US/CA/MX Z-Wave region."
+   },
+   {
+    "_key": "zooz-zen77-s2-dimmer-800lr-faq1",
+    "question": "Does it need a neutral?",
+    "answer": "Yes."
+   },
+   {
+    "_key": "zooz-zen77-s2-dimmer-800lr-faq2",
+    "question": "Does it work with Alexa directly?",
+    "answer": "No, voice control is through a compatible hub integration; otherwise it is Unknown."
+   }
+  ],
+  "seoTitle": "Zooz ZEN77 S2 Dimmer (800LR) Review: Our Recommendation and Compatibility Checks",
+  "seoDescription": "Our verdict on the Zooz ZEN77 S2 Dimmer (800LR): key features, setup requirements, compatibility and the checks to make before buying.",
+  "verificationStatus": "verified",
+  "lastVerifiedAt": "2026-12-21",
+  "listingTier": "detailed",
+  "workflowStatus": "approved",
+  "targetMarkets": [
+   "UK",
+   "US",
+   "international"
+  ],
+  "sources": [
+   {
+    "_key": "zooz-zen77-s2-dimmer-800lr-src0",
+    "title": "Zooz ZEN77 official product page",
+    "url": "https://www.getzooz.com/zooz-zen77-s2-dimmer/",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   },
+   {
+    "_key": "zooz-zen77-s2-dimmer-800lr-src1",
+    "title": "Zooz ZEN77 product manual",
+    "url": "https://www.support.getzooz.com/kb/article/2448-zen77-dimmer-product-manual/",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "_id": "product-profile-zooz-zse42-water-leak-xs-sensor-800lr",
+  "_type": "productProfile",
+  "title": "Zooz ZSE42 Water Leak XS Sensor (800LR)",
+  "slug": {
+   "_type": "slug",
+   "current": "zooz-zse42-water-leak-xs-sensor-800lr"
+  },
+  "brandSlug": "zooz",
+  "productTypeSlug": "leak-detector",
+  "modelNumber": "ZSE42 800LR",
+  "summary": "Battery Z-Wave water leak sensor, IP66, reporting leaks to a compatible hub with Long Range support where the hub supports it.",
+  "body": [
+   {
+    "_key": "zooz-zse42-water-leak-xs-sensor-800lr-h0",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "zooz-zse42-water-leak-xs-sensor-800lr-h0s",
+      "_type": "span",
+      "text": "Our assessment",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "zooz-zse42-water-leak-xs-sensor-800lr-p0",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "zooz-zse42-water-leak-xs-sensor-800lr-p0s",
+      "_type": "span",
+      "text": "We would choose the ZSE42 800LR as the leak sensor in a Z-Wave flood-protection setup because Zooz's manual confirms 800-series Z-Wave, S2/SmartStart, Long Range on capable hubs and an IP66 sealed body that fits under appliances. Pair it with a valve actuator for shut-off; on its own it only reports.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "zooz-zse42-water-leak-xs-sensor-800lr-h1",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "zooz-zse42-water-leak-xs-sensor-800lr-h1s",
+      "_type": "span",
+      "text": "What to check before you buy",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "zooz-zse42-water-leak-xs-sensor-800lr-p1",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "zooz-zse42-water-leak-xs-sensor-800lr-p1s",
+      "_type": "span",
+      "text": "Confirm a compatible Z-Wave hub in the same region and that notifications are configured and tested in the hub app. It detects water on the surface it sits on, cannot be submerged, and does not shut off water by itself; Long Range and association control depend on the exact hub.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "ecosystems": [
+   "home-assistant",
+   "smartthings"
+  ],
+  "protocols": [
+   "Z-Wave"
+  ],
+  "compatibilityNotes": "Z-Wave hub required; Zooz documents Home Assistant and SmartThings routes, while alerts, Long Range and valve automation depend on the exact hub configuration and are otherwise Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+  "setupRequirements": [
+   "Compatible Z-Wave hub in the same region",
+   "Coin battery as specified for the exact revision",
+   "Hub notifications configured; valve actuator for shut-off"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Recommended Z-Wave leak sensor",
+   "recommendation": "We would choose the ZSE42 800LR for Z-Wave leak alerts, paired with a valve actuator where shut-off is needed.",
+   "bestFor": [
+    "IP66 sealed, slim body for under appliances",
+    "800-series Z-Wave with S2 and SmartStart",
+    "Long Range on capable hubs"
+   ],
+   "notFor": [
+    "Reports only; no built-in shut-off",
+    "Cannot be submerged",
+    "Alerts depend on hub configuration"
+   ]
+  },
+  "strengths": [
+   "IP66 sealed, slim body for under appliances",
+   "800-series Z-Wave with S2 and SmartStart",
+   "Long Range on capable hubs"
+  ],
+  "considerations": [
+   "Reports only; no built-in shut-off",
+   "Cannot be submerged",
+   "Alerts depend on hub configuration"
+  ],
+  "faqs": [
+   {
+    "_key": "zooz-zse42-water-leak-xs-sensor-800lr-faq0",
+    "question": "Does it shut off the water?",
+    "answer": "No. It reports to the hub; pair it with a compatible valve actuator for shut-off."
+   },
+   {
+    "_key": "zooz-zse42-water-leak-xs-sensor-800lr-faq1",
+    "question": "Can it sit in water?",
+    "answer": "No. It is IP66 and splash-resistant but cannot be submerged."
+   },
+   {
+    "_key": "zooz-zse42-water-leak-xs-sensor-800lr-faq2",
+    "question": "Does it work without a hub?",
+    "answer": "No, it needs a compatible Z-Wave hub."
+   }
+  ],
+  "seoTitle": "Zooz ZSE42 Water Leak XS Sensor (800LR) Review: Our Recommendation and Compatibility Checks",
+  "seoDescription": "Our verdict on the Zooz ZSE42 Water Leak XS Sensor (800LR): key features, setup requirements, compatibility and the checks to make before buying.",
+  "verificationStatus": "verified",
+  "lastVerifiedAt": "2026-12-21",
+  "listingTier": "detailed",
+  "workflowStatus": "approved",
+  "targetMarkets": [
+   "UK",
+   "US",
+   "international"
+  ],
+  "sources": [
+   {
+    "_key": "zooz-zse42-water-leak-xs-sensor-800lr-src0",
+    "title": "Zooz ZSE42 official product page",
+    "url": "https://www.getzooz.com/zooz-zse42-water-leak-xs-sensor/",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   },
+   {
+    "_key": "zooz-zse42-water-leak-xs-sensor-800lr-src1",
+    "title": "Zooz ZSE42 user manual",
+    "url": "https://www.support.getzooz.com/kb/article/2240-zse42-water-leak-xs-sensor-user-manual/",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "_id": "product-profile-twinkly-strings",
+  "_type": "productProfile",
+  "title": "Twinkly Strings",
+  "slug": {
+   "_type": "slug",
+   "current": "twinkly-strings"
+  },
+  "brandSlug": "twinkly",
+  "productTypeSlug": "smart-lighting",
+  "modelNumber": "Strings",
+  "summary": "Mappable smart string lights whose app effects follow the installed shape, controlled over Wi-Fi/Bluetooth in the Twinkly app.",
+  "body": [
+   {
+    "_key": "twinkly-strings-h0",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "twinkly-strings-h0s",
+      "_type": "span",
+      "text": "Our assessment",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "twinkly-strings-p0",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "twinkly-strings-p0s",
+      "_type": "span",
+      "text": "We recommend Twinkly Strings as our pick for mapped decorative lighting because the effect follows the real installed shape after app mapping, which plain colour string lights cannot do. Choose the LED count, RGB or RGB+W profile and regional plug for the exact SKU; those variants are one product line, not separate models.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "twinkly-strings-h1",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "twinkly-strings-h1s",
+      "_type": "span",
+      "text": "What to check before you buy",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "twinkly-strings-p1",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "twinkly-strings-p1s",
+      "_type": "span",
+      "text": "Confirm indoor/outdoor rating, length and plug type for the exact SKU, and that grouping with other Twinkly lights matches LED profile rules. Voice-platform support varies by generation and region, so Alexa, Google Home or Apple Home control for a specific SKU is Unknown unless Twinkly lists it for that SKU.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "ecosystems": [
+   "alexa",
+   "google-home"
+  ],
+  "protocols": [
+   "Wi-Fi",
+   "Bluetooth"
+  ],
+  "compatibilityNotes": "Twinkly app control is the core route; voice-platform and grouping compatibility depend on generation, LED profile and region and are Unknown for an unlisted exact SKU. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+  "setupRequirements": [
+   "Twinkly app and 2.4 GHz Wi-Fi for setup",
+   "Regional plug/power adapter for the exact SKU",
+   "Camera mapping in the app after installation"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick for mapped string lighting",
+   "recommendation": "We recommend Twinkly Strings where mapped effects matter, after confirming LED profile, rating and regional plug.",
+   "bestFor": [
+    "Effects mapped to the installed shape",
+    "App effect library and grouping",
+    "RGB and RGB+W profile options"
+   ],
+   "notFor": [
+    "Exact SKU rating and plug vary by region",
+    "Grouping depends on LED profile",
+    "Voice support varies by generation/SKU"
+   ]
+  },
+  "strengths": [
+   "Effects mapped to the installed shape",
+   "App effect library and grouping",
+   "RGB and RGB+W profile options"
+  ],
+  "considerations": [
+   "Exact SKU rating and plug vary by region",
+   "Grouping depends on LED profile",
+   "Voice support varies by generation/SKU"
+  ],
+  "faqs": [
+   {
+    "_key": "twinkly-strings-faq0",
+    "question": "Are LED-count versions different models?",
+    "answer": "No, they are size/profile variants of Strings; buy the exact length and profile you need."
+   },
+   {
+    "_key": "twinkly-strings-faq1",
+    "question": "Does it need a hub?",
+    "answer": "No separate hub is the core model; it uses the Twinkly app over Wi-Fi/Bluetooth."
+   },
+   {
+    "_key": "twinkly-strings-faq2",
+    "question": "Can it group with other Twinkly lights?",
+    "answer": "Yes within Twinkly's LED-profile grouping rules; mismatched profiles may not group."
+   }
+  ],
+  "seoTitle": "Twinkly Strings Review: Our Recommendation and Compatibility Checks",
+  "seoDescription": "Our verdict on the Twinkly Strings: key features, setup requirements, compatibility and the checks to make before buying.",
+  "verificationStatus": "verified",
+  "lastVerifiedAt": "2026-12-21",
+  "listingTier": "detailed",
+  "workflowStatus": "approved",
+  "targetMarkets": [
+   "UK",
+   "US",
+   "international"
+  ],
+  "sources": [
+   {
+    "_key": "twinkly-strings-src0",
+    "title": "Twinkly official website",
+    "url": "https://twinkly.com",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   },
+   {
+    "_key": "twinkly-strings-src1",
+    "title": "Twinkly Help Center: Strings cable colours by market",
+    "url": "https://help.twinkly.com/hc/en-gb/articles/18277873807261-in-which-cable-colors-are-twinkly-strings-available",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "_id": "product-profile-twinkly-squares",
+  "_type": "productProfile",
+  "title": "Twinkly Squares",
+  "slug": {
+   "_type": "slug",
+   "current": "twinkly-squares"
+  },
+  "brandSlug": "twinkly",
+  "productTypeSlug": "smart-lighting",
+  "modelNumber": "Squares",
+  "summary": "Modular LED light panels for pixel art and gaming-room effects, mapped and customised in the Twinkly app.",
+  "body": [
+   {
+    "_key": "twinkly-squares-h0",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "twinkly-squares-h0s",
+      "_type": "span",
+      "text": "Our assessment",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "twinkly-squares-p0",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "twinkly-squares-p0s",
+      "_type": "span",
+      "text": "We would choose Squares for a wall feature rather than general room lighting: the official Home Range guidance positions them as modular panels that act as a pixel screen for effects, GIFs and pixel art. That is a decorative display first, so buy it for the wall art, not to light the room.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "twinkly-squares-h1",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "twinkly-squares-h1s",
+      "_type": "span",
+      "text": "What to check before you buy",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "twinkly-squares-p1",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "twinkly-squares-p1s",
+      "_type": "span",
+      "text": "Confirm how many panels, whether a master panel and power adapter are included, and the regional plug before ordering; extension panels alone are not a complete system. Voice and gaming integrations vary by platform and SKU and are Unknown unless listed for your exact setup.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "ecosystems": [
+   "alexa",
+   "google-home",
+   "apple-home"
+  ],
+  "protocols": [
+   "Wi-Fi",
+   "Bluetooth"
+  ],
+  "compatibilityNotes": "Twinkly app control is the core route; voice-platform and gaming integration support for a specific SKU/setup is Unknown unless Twinkly lists it. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+  "setupRequirements": [
+   "Twinkly app and Wi-Fi",
+   "Master panel plus correct power adapter for panel count",
+   "Wall mounting space and regional plug"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Recommended pixel-panel wall feature",
+   "recommendation": "We would choose Twinkly Squares for pixel art and gaming-room effects, not as primary room lighting.",
+   "bestFor": [
+    "Modular pixel panels with custom layouts",
+    "Effects, GIFs and pixel art in the app",
+    "Groups with other Twinkly lights under profile rules"
+   ],
+   "notFor": [
+    "Decorative display, not room lighting",
+    "Panel count and adapter must be checked",
+    "Integrations vary by SKU/platform"
+   ]
+  },
+  "strengths": [
+   "Modular pixel panels with custom layouts",
+   "Effects, GIFs and pixel art in the app",
+   "Groups with other Twinkly lights under profile rules"
+  ],
+  "considerations": [
+   "Decorative display, not room lighting",
+   "Panel count and adapter must be checked",
+   "Integrations vary by SKU/platform"
+  ],
+  "faqs": [
+   {
+    "_key": "twinkly-squares-faq0",
+    "question": "Is one extension panel enough?",
+    "answer": "No, you need a master panel and the correct power adapter for the panel count."
+   },
+   {
+    "_key": "twinkly-squares-faq1",
+    "question": "Can it show custom art?",
+    "answer": "Yes, the app supports custom effects, GIFs and pixel art per Twinkly's Home Range guidance."
+   },
+   {
+    "_key": "twinkly-squares-faq2",
+    "question": "Does it light a room?",
+    "answer": "Treat it as a decorative wall feature, not primary lighting."
+   }
+  ],
+  "seoTitle": "Twinkly Squares Review: Our Recommendation and Compatibility Checks",
+  "seoDescription": "Our verdict on the Twinkly Squares: key features, setup requirements, compatibility and the checks to make before buying.",
+  "verificationStatus": "verified",
+  "lastVerifiedAt": "2026-12-21",
+  "listingTier": "detailed",
+  "workflowStatus": "approved",
+  "targetMarkets": [
+   "UK",
+   "US",
+   "international"
+  ],
+  "sources": [
+   {
+    "_key": "twinkly-squares-src0",
+    "title": "Twinkly official website",
+    "url": "https://twinkly.com",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   },
+   {
+    "_key": "twinkly-squares-src1",
+    "title": "Twinkly Help Center: Home Range (Line, Flex, Squares)",
+    "url": "https://help.twinkly.com/hc/en-gb/articles/18277840514717-what-is-twinkly-home-range",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "_id": "product-profile-sengled-matter-smart-bulb-a19",
+  "_type": "productProfile",
+  "title": "Sengled Matter Smart Bulb A19 (Legacy)",
+  "slug": {
+   "_type": "slug",
+   "current": "sengled-matter-smart-bulb-a19"
+  },
+  "brandSlug": "sengled",
+  "productTypeSlug": "smart-bulb",
+  "modelNumber": "Matter Smart Bulb A19",
+  "summary": "Legacy Matter bulb that may work with a local Matter controller; Sengled cloud and Alexa skill are not reliable.",
+  "body": [
+   {
+    "_key": "sengled-matter-smart-bulb-a19-h0",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "sengled-matter-smart-bulb-a19-h0s",
+      "_type": "span",
+      "text": "Our assessment",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "sengled-matter-smart-bulb-a19-p0",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "sengled-matter-smart-bulb-a19-p0s",
+      "_type": "span",
+      "text": "We would not choose the Sengled Matter A19 for a new installation. LEGACY WARNING: Sengled's cloud suffered repeated outages and Amazon removed the Sengled Alexa skill in 2025, so anything depending on Sengled's cloud or skill must be treated as unreliable. The only defensible use is an existing or deeply discounted bulb paired directly to a local Matter controller, with no expectation of Sengled app, cloud or warranty support.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "sengled-matter-smart-bulb-a19-h1",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "sengled-matter-smart-bulb-a19-h1s",
+      "_type": "span",
+      "text": "What to check before you buy",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "sengled-matter-smart-bulb-a19-p1",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "sengled-matter-smart-bulb-a19-p1s",
+      "_type": "span",
+      "text": "Confirm the exact SKU is genuinely the Matter model (not a Wi-Fi or Zigbee lookalike), that your Matter controller and Thread/Wi-Fi route match its radio, and that setup does not require a Sengled account. If any step needs Sengled's cloud, compatibility is Unknown and we would walk away.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "ecosystems": [
+   "matter",
+   "apple-home",
+   "google-home"
+  ],
+  "protocols": [
+   "Matter",
+   "Wi-Fi"
+  ],
+  "compatibilityNotes": "Local Matter control may work with a compatible controller; Sengled cloud, Alexa skill and app support are unreliable/removed, and any other platform route is Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+  "setupRequirements": [
+   "Local Matter controller confirmed for the exact SKU",
+   "Setup route that does not need Sengled cloud/account",
+   "Acceptance that Sengled support may be unavailable"
+  ],
+  "verdict": {
+   "stance": "insufficient-evidence",
+   "headline": "Legacy warning: do not buy new",
+   "recommendation": "We would not choose the Sengled Matter A19 new; only consider existing stock paired locally over Matter with no cloud expectation.",
+   "bestFor": [
+    "May work locally over Matter without Sengled cloud",
+    "Standard A19 form factor",
+    "No hub needed beyond a Matter controller"
+   ],
+   "notFor": [
+    "LEGACY WARNING: cloud outages; Alexa skill removed in 2025",
+    "Sengled app/cloud/warranty support unreliable",
+    "Exact SKU radio must be verified"
+   ]
+  },
+  "strengths": [
+   "May work locally over Matter without Sengled cloud",
+   "Standard A19 form factor",
+   "No hub needed beyond a Matter controller"
+  ],
+  "considerations": [
+   "LEGACY WARNING: cloud outages; Alexa skill removed in 2025",
+   "Sengled app/cloud/warranty support unreliable",
+   "Exact SKU radio must be verified"
+  ],
+  "faqs": [
+   {
+    "_key": "sengled-matter-smart-bulb-a19-faq0",
+    "question": "Can we recommend buying it new?",
+    "answer": "No. Treat Sengled as legacy: cloud outages led Amazon to remove its Alexa skill in 2025."
+   },
+   {
+    "_key": "sengled-matter-smart-bulb-a19-faq1",
+    "question": "Will existing bulbs still work?",
+    "answer": "Matter models may keep working through a local Matter controller; cloud-dependent control is unreliable."
+   },
+   {
+    "_key": "sengled-matter-smart-bulb-a19-faq2",
+    "question": "Does Alexa work?",
+    "answer": "Not through the removed Sengled skill. Any Matter-to-Alexa route depends on the exact SKU and controller and is otherwise Unknown."
+   }
+  ],
+  "seoTitle": "Sengled Matter Smart Bulb A19 (Legacy) Review: Our Recommendation and Compatibility Checks",
+  "seoDescription": "Our verdict on the Sengled Matter Smart Bulb A19 (Legacy): key features, setup requirements, compatibility and the checks to make before buying.",
+  "verificationStatus": "disputed",
+  "lastVerifiedAt": "2026-12-21",
+  "listingTier": "detailed",
+  "workflowStatus": "approved",
+  "targetMarkets": [
+   "UK",
+   "US",
+   "international"
+  ],
+  "sources": [
+   {
+    "_key": "sengled-matter-smart-bulb-a19-src0",
+    "title": "Sengled official website",
+    "url": "https://www.sengled.com",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   },
+   {
+    "_key": "sengled-matter-smart-bulb-a19-src1",
+    "title": "Sengled support: Matter compatibility",
+    "url": "https://support.sengled.com/hc/en-us/articles/19515239654043-What-is-Matter-Is-my-Sengled-Matter-bulb-compatible-with-all-major-smart-home-systems",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   },
+   {
+    "_key": "sengled-matter-smart-bulb-a19-src2",
+    "title": "Amazon forum: Sengled Alexa skill removal",
+    "url": "https://www.amazonforum.com/s/question/0D5Kf00003nmhJeKAI/sengled-still-not-working",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "_id": "product-profile-sengled-zigbee-smart-led-bulb",
+  "_type": "productProfile",
+  "title": "Sengled Zigbee Smart LED Bulb (Legacy)",
+  "slug": {
+   "_type": "slug",
+   "current": "sengled-zigbee-smart-led-bulb"
+  },
+  "brandSlug": "sengled",
+  "productTypeSlug": "smart-bulb",
+  "modelNumber": "Zigbee Smart LED Bulb",
+  "summary": "Legacy Zigbee bulb that may work when paired directly to a compatible Zigbee hub; do not buy new.",
+  "body": [
+   {
+    "_key": "sengled-zigbee-smart-led-bulb-h0",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "sengled-zigbee-smart-led-bulb-h0s",
+      "_type": "span",
+      "text": "Our assessment",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "sengled-zigbee-smart-led-bulb-p0",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "sengled-zigbee-smart-led-bulb-p0s",
+      "_type": "span",
+      "text": "We would not choose Sengled Zigbee bulbs for a new installation. LEGACY WARNING: Sengled's cloud outages led Amazon to remove the Sengled Alexa skill in 2025 and Sengled service/support cannot be relied on. Existing bulbs are only worth keeping if they pair directly to a third-party Zigbee hub you control, bypassing Sengled's hub, app and cloud entirely.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "sengled-zigbee-smart-led-bulb-h1",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "sengled-zigbee-smart-led-bulb-h1s",
+      "_type": "span",
+      "text": "What to check before you buy",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "sengled-zigbee-smart-led-bulb-p1",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "sengled-zigbee-smart-led-bulb-p1s",
+      "_type": "span",
+      "text": "Confirm the exact model is Zigbee (not Wi-Fi/Bluetooth), reset it, and pair it directly to your Zigbee hub before relying on it; colour, dimming and power-on behaviour on that hub are Unknown until tested on your exact hub and firmware. Do not buy new stock expecting Sengled support.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "ecosystems": [
+   "zigbee",
+   "smartthings"
+  ],
+  "protocols": [
+   "Zigbee"
+  ],
+  "compatibilityNotes": "Direct pairing to a compatible third-party Zigbee hub may work; Sengled hub/app/cloud and Alexa-skill routes are unreliable/removed, and feature exposure on any hub is Unknown until confirmed. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+  "setupRequirements": [
+   "Third-party Zigbee hub you control",
+   "Exact Zigbee model confirmed (not Wi-Fi/Bluetooth)",
+   "No reliance on Sengled app, cloud or support"
+  ],
+  "verdict": {
+   "stance": "insufficient-evidence",
+   "headline": "Legacy warning: keep only if locally paired",
+   "recommendation": "We would not choose Sengled Zigbee bulbs new; keep existing ones only if they pair directly to your own Zigbee hub.",
+   "bestFor": [
+    "May work locally on a third-party Zigbee hub",
+    "No Sengled cloud needed when paired directly",
+    "Standard bulb form factors"
+   ],
+   "notFor": [
+    "LEGACY WARNING: cloud outages; Alexa skill removed in 2025",
+    "Sengled support and cloud unreliable",
+    "Hub feature exposure Unknown until paired"
+   ]
+  },
+  "strengths": [
+   "May work locally on a third-party Zigbee hub",
+   "No Sengled cloud needed when paired directly",
+   "Standard bulb form factors"
+  ],
+  "considerations": [
+   "LEGACY WARNING: cloud outages; Alexa skill removed in 2025",
+   "Sengled support and cloud unreliable",
+   "Hub feature exposure Unknown until paired"
+  ],
+  "faqs": [
+   {
+    "_key": "sengled-zigbee-smart-led-bulb-faq0",
+    "question": "Can we recommend buying it new?",
+    "answer": "No. Treat Sengled as legacy and do not buy new expecting app, cloud or support."
+   },
+   {
+    "_key": "sengled-zigbee-smart-led-bulb-faq1",
+    "question": "Will existing bulbs still work?",
+    "answer": "Possibly, if paired directly to a compatible third-party Zigbee hub; test on your exact hub."
+   },
+   {
+    "_key": "sengled-zigbee-smart-led-bulb-faq2",
+    "question": "Does it need the Sengled hub?",
+    "answer": "Avoid the Sengled hub/app route; direct third-party Zigbee pairing is the only route we would consider."
+   }
+  ],
+  "seoTitle": "Sengled Zigbee Smart LED Bulb (Legacy) Review: Our Recommendation and Compatibility Checks",
+  "seoDescription": "Our verdict on the Sengled Zigbee Smart LED Bulb (Legacy): key features, setup requirements, compatibility and the checks to make before buying.",
+  "verificationStatus": "disputed",
+  "lastVerifiedAt": "2026-12-21",
+  "listingTier": "detailed",
+  "workflowStatus": "approved",
+  "targetMarkets": [
+   "UK",
+   "US",
+   "international"
+  ],
+  "sources": [
+   {
+    "_key": "sengled-zigbee-smart-led-bulb-src0",
+    "title": "Sengled official website",
+    "url": "https://www.sengled.com",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   },
+   {
+    "_key": "sengled-zigbee-smart-led-bulb-src1",
+    "title": "Amazon forum: Sengled Alexa skill removal",
+    "url": "https://www.amazonforum.com/s/question/0D5Kf00003nmhJeKAI/sengled-still-not-working",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ }
+]
