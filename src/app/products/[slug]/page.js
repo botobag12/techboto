@@ -29,7 +29,8 @@ import {
   getRelatedProducts,
   getSpecDefinitions,
 } from "@/lib/products/queries";
-import { productImageSrc } from "@/lib/products/media";
+import { mediaDisplay, productImageSrc } from "@/lib/products/media";
+import ImageProvenance from "@/components/products/ImageProvenance";
 
 // Public pages are static with revalidation (ARCHITECTURE.md §4);
 // on-demand revalidation on admin publish arrives in Phase 4.
@@ -197,10 +198,8 @@ export default async function ProductPage({ params }) {
     .filter((other) => other.id !== product.id)
     .slice(0, 4);
   const imageSrc = productImageSrc(primaryMedia);
-  const imageAlt =
-    primaryMedia && primaryMedia.alt_text
-      ? primaryMedia.alt_text
-      : `${product.name} product photo`;
+  const imageDisplay = mediaDisplay(primaryMedia, product.name);
+  const imageAlt = imageDisplay ? imageDisplay.alt : `${product.name} product photo`;
   const brandName = product.brands ? product.brands.name : null;
   const priceLabel = product.price_position
     ? PRICE_POSITION_LABELS[product.price_position]
@@ -247,19 +246,20 @@ export default async function ProductPage({ params }) {
         <figure>
           {imageSrc && primaryMedia ? (
             <>
-              <div className="overflow-hidden rounded-xl border border-line bg-surface shadow-sm">
+              <div className="relative overflow-hidden rounded-xl border border-line bg-surface shadow-sm">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                   src={imageSrc}
                   alt={imageAlt}
                   className="aspect-[4/3] w-full object-cover"
                 />
+                {imageDisplay?.isIllustrative ? (
+                  <span className="absolute bottom-3 left-3 rounded-full bg-ink/85 px-3 py-1 text-xs font-semibold text-white">
+                    Illustrative image — not a product photograph
+                  </span>
+                ) : null}
               </div>
-              {primaryMedia.attribution_required && primaryMedia.attribution_text ? (
-                <figcaption className="mt-2 text-sm text-muted">
-                  {primaryMedia.attribution_text}
-                </figcaption>
-              ) : null}
+              <ImageProvenance image={imageDisplay} className="mt-2" />
             </>
           ) : (
             <div className="flex aspect-[4/3] w-full items-center justify-center rounded-xl border border-dashed border-line bg-surface px-4 text-center text-muted">

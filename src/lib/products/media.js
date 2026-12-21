@@ -68,9 +68,17 @@ export async function fetchPrimaryMedia(supabase, productId) {
  */
 export function productImageSrc(media) {
   if (!media || !media.storage_path) return null;
-  const filename = media.storage_path.split("/").filter(Boolean).pop();
+  const parts = media.storage_path.split("/").filter(Boolean);
+  const filename = parts.pop();
   if (!filename) return null;
-  return `/images/products/${filename}`;
+  // Folder decides the public directory: products/<slug>/<file> is
+  // served from /images/products/<file> (existing convention),
+  // brands/<slug>/<file> from /images/brands/<file>, and so on.
+  // Filenames must therefore be unique within their folder.
+  const folder = ["products", "brands", "categories", "smart-home"].includes(parts[0])
+    ? parts[0]
+    : "products";
+  return `/images/${folder}/${filename}`;
 }
 
 /**
@@ -83,7 +91,85 @@ export function productImageSrc(media) {
  */
 export function productImageAlt(media, productName) {
   if (media && media.alt_text) return media.alt_text;
+  // An AI/illustrative image must never be described as a photograph.
+  if (media && media.is_ai_generated) return `${productName} illustrative image`;
   return `${productName} product photo`;
+}
+
+/** Label shown wherever an AI-generated image appears. */
+export const ILLUSTRATIVE_IMAGE_LABEL =
+  "Illustrative image — not a product photograph";
+
+/**
+ * Provenance line for one media row: the required attribution when
+ * there is one, otherwise the recorded source and licence. Returns
+ * null when nothing is recorded — provenance is never invented.
+ * @param {ProductMedia|null|undefined} media
+ * @returns {string|null}
+ */
+export function mediaProvenanceText(media) {
+  if (!media) return null;
+  if (media.attribution_required && media.attribution_text) {
+    return media.attribution_text;
+  }
+  const parts = [];
+  if (media.source_name) parts.push(`Image: ${media.source_name}`);
+  if (media.licence) parts.push(media.licence);
+  return parts.length ? parts.join(" · ") : null;
+}
+
+/**
+ * Display shape for one media row (product image or brand logo):
+ * src, alt, illustrative flag/label, caption and provenance.
+ * @param {ProductMedia|null|undefined} media
+ * @param {string} fallbackName
+ * @returns {{ src: string, alt: string, isIllustrative: boolean,
+ *   illustrativeLabel: string|null, caption: string|null,
+ *   attributionText: string|null, provenanceText: string|null } | null}
+ */
+export function mediaDisplay(media, fallbackName) {
+  const src = productImageSrc(media);
+  if (!src) return null;
+  const isIllustrative = media.is_ai_generated === true;
+  return {
+    src,
+    alt: productImageAlt(media, fallbackName),
+    isIllustrative,
+    illustrativeLabel: isIllustrative ? ILLUSTRATIVE_IMAGE_LABEL : null,
+    caption: media.caption || null,
+    attributionText: media.attribution_required
+      ? media.attribution_text || null
+      : null,
+    provenanceText: mediaProvenanceText(media),
+  };
+}
+
+/**
+ * The brand logo to show, or null for the initial-letter fallback.
+ * A logo is a trademark: it is shown only when the media row is a
+ * logo whose commercial use is confirmed (commercial_use_allowed
+ * true, which the database only allows with licence evidence or a
+ * permission reference). Unknown/false never means yes, and an
+ * AI-generated "logo" is never a brand's logo.
+ * Note RLS: the logo media row must also carry brand_id = the brand
+ * (product_media_public_read), or the public embed returns null.
+ * @param {object|null|undefined} brand Brand row with optional
+ *   `logo_media` embed.
+ * @returns {ReturnType<typeof mediaDisplay>}
+ */
+export function brandLogoImage(brand) {
+  const media = brand?.logo_media;
+  if (!media || media.commercial_use_allowed !== true) return null;
+  if (media.is_ai_generated) return null;
+  if (media.media_type && media.media_type !== "logo") return null;
+  const display = mediaDisplay(media, brand.name);
+  if (!display) return null;
+  return {
+    ...display,
+    alt: media.alt_text || `${brand.name} logo`,
+    isIllustrative: false,
+    illustrativeLabel: null,
+  };
 }
 
 /**
@@ -93,17 +179,9 @@ export function productImageAlt(media, productName) {
  * "Product image not yet available" placeholder for null.
  * @param {object} product A product row with an optional
  *   `primary_media` embed (a product_media row or null).
- * @returns {{ src: string, alt: string, attributionText: string|null } | null}
+ * @returns {ReturnType<typeof mediaDisplay>}
  */
 export function productCardImage(product) {
   if (!product || !product.primary_media) return null;
-  const src = productImageSrc(product.primary_media);
-  if (!src) return null;
-  return {
-    src,
-    alt: productImageAlt(product.primary_media, product.name),
-    attributionText: product.primary_media.attribution_required
-      ? product.primary_media.attribution_text
-      : null,
-  };
+  return mediaDisplay(product.primary_media, product.name);
 }

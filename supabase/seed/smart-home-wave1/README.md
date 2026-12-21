@@ -97,10 +97,24 @@ Licensing for manufacturer product photos is unclear for all 19 brands in
 this pass, and no AI image may be used as a product photo. Pages will show
 the placeholder until a licensed image with evidence is added per product.
 
+## Deferred specs now designed (0018 + 05 + 06, review only)
+
+Spec definitions for `smart-lock`, `smart-thermostat` and
+`security-camera` are designed in
+`supabase/migrations/0018_smart_home_lock_thermostat_camera_specs.sql`
+(72 definitions, mandatory compatibility fields flagged), with idempotent
+spec values for the 17 deferred products in
+`05_specs_deferred_types.sql` (310 rows, official sources only,
+`is_verified=false`) and read-only verification/publish-gate queries in
+`06_verification_publish_gate.sql`. Design, mandatory fields, per-product
+caveats and sources: `docs/smart-home/SPEC_DEFINITIONS_0018_2026-12-21.md`.
+Run order after 01/02: migration 0018, then 05, then 06 (03 is
+independent). Nothing has been applied.
+
 ## Before any publish
 
 Re-verify each model, generation, regional variant and UK/USA availability
-model-by-model; design and approve spec definitions for `smart-lock`,
-`smart-thermostat` and `security-camera`; audit image licences; then
-publish staggered after Rahat's review. Do not publish the 17
-deferred-spec products as comparison-ready until their specs exist.
+model-by-model; audit image licences; then publish staggered after
+Rahat's review, only where the 06 publish gate returns
+`publish_ready=true`. Seeding specs makes the 17 comparison-ready, not
+publish-ready: values are unverified and primary images are still null.

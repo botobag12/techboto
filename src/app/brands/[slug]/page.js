@@ -6,6 +6,9 @@ import Pagination from "@/components/ui/Pagination";
 import JsonLd from "@/components/seo/JsonLd";
 import { SITE_URL, DEFAULT_OG_IMAGE } from "@/lib/site";
 import ProductCard from "@/components/products/ProductCard";
+import BrandLogo from "@/components/products/BrandLogo";
+import ImageProvenance from "@/components/products/ImageProvenance";
+import { brandLogoImage } from "@/lib/products/media";
 import NoProductsYet from "@/components/products/NoProductsYet";
 import {
   getBrandBySlug,
@@ -215,12 +218,10 @@ export default async function BrandPage({ params, searchParams }) {
       />
 
       <div className="mt-6 flex items-start gap-5">
-        <span
-          aria-hidden="true"
-          className="flex h-16 w-16 shrink-0 items-center justify-center rounded-xl bg-brand-soft text-2xl font-bold text-brand shadow-sm"
-        >
-          {brand.name.charAt(0).toUpperCase()}
-        </span>
+        <figure className="shrink-0">
+          <BrandLogo brand={brand} size="lg" decorative={false} />
+          <ImageProvenance image={brandLogoImage(brand)} className="mt-2 max-w-24" />
+        </figure>
         <div>
           <p className="eyebrow">Smart Home brand profile</p>
           <h1 className="mt-2 text-3xl font-bold md:text-4xl">{brand.name}</h1>

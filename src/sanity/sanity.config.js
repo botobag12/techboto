@@ -23,6 +23,8 @@ import categoryIntro from "./schemas/categoryIntro";
 import methodologyPage from "./schemas/methodologyPage";
 import helpPage from "./schemas/helpPage";
 import questionGuide from "./schemas/questionGuide";
+import brandProfile from "./schemas/brandProfile";
+import productProfile from "./schemas/productProfile";
 
 export default defineConfig({
   name: "techboto-studio",
@@ -32,6 +34,17 @@ export default defineConfig({
   dataset,
   plugins: [structureTool()],
   schema: {
-    types: [guide, post, questionGuide, categoryIntro, methodologyPage, helpPage],
+    types: [
+      guide,
+      post,
+      questionGuide,
+      categoryIntro,
+      methodologyPage,
+      helpPage,
+      // Detailed directory profiles: publishing in Studio is the
+      // whole act; the site joins by slug (src/lib/directory/).
+      brandProfile,
+      productProfile,
+    ],
   },
 });

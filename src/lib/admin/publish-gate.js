@@ -6,7 +6,11 @@
  *   2. it has at least one product_sources row;
  *   3. its primary image (if any) has commercial_use_allowed = true
  *      — unless an explicit override with a recorded reason is
- *      supplied, which is audit-logged by the caller.
+ *      supplied, which is audit-logged by the caller;
+ *   4. its primary image is not AI-generated (an AI illustration is
+ *      never a product photograph — editorial policy; the licence
+ *      override does not bypass this leg);
+ *   5. a required attribution actually has attribution text to show.
  *
  * This is a pure function over already-loaded rows, so the gate is
  * unit-tested without a database (tests/publish-gate.test.js) and
@@ -26,6 +30,10 @@ export const PUBLISH_GATE_FAILURES = {
     "The primary image is not confirmed for commercial use. Add licence evidence, or publish with an explicit override and a recorded reason.",
   OVERRIDE_WITHOUT_REASON:
     "A licence override needs a recorded reason.",
+  AI_PRIMARY_IMAGE:
+    "The primary image is AI-generated. An illustrative image can never be the product photograph — replace it with a licensed product photo or remove the primary image.",
+  ATTRIBUTION_TEXT_MISSING:
+    "The primary image requires attribution but has no attribution text to display.",
 };
 
 /**
@@ -80,6 +88,16 @@ export function checkPublishGate({
     } else {
       failures.push(PUBLISH_GATE_FAILURES.IMAGE_NOT_LICENSED);
     }
+  }
+
+  if (primaryMedia?.is_ai_generated) {
+    failures.push(PUBLISH_GATE_FAILURES.AI_PRIMARY_IMAGE);
+  }
+  if (
+    primaryMedia?.attribution_required &&
+    !(primaryMedia.attribution_text || "").trim()
+  ) {
+    failures.push(PUBLISH_GATE_FAILURES.ATTRIBUTION_TEXT_MISSING);
   }
 
   return { allowed: failures.length === 0, failures };

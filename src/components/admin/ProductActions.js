@@ -59,6 +59,10 @@ export default function ProductActions({
   const imageLicensed =
     !primaryMedia || primaryMedia.commercial_use_allowed === true;
   const imageLegApplies = primaryMedia !== null;
+  const imageNotAi = !primaryMedia?.is_ai_generated;
+  const attributionReady =
+    !primaryMedia?.attribution_required ||
+    Boolean((primaryMedia.attribution_text || "").trim());
 
   const gateRow = (label, ready, detail) => (
     <li className="flex items-baseline justify-between gap-4 border-b border-line py-2 text-sm last:border-b-0">
@@ -99,6 +103,20 @@ export default function ProductActions({
                 true,
                 "no primary image",
               )}
+          {imageLegApplies
+            ? gateRow(
+                "Primary image is a real product photograph (not AI-generated)",
+                imageNotAi,
+                imageNotAi ? "" : "AI illustration — replace it",
+              )
+            : null}
+          {imageLegApplies && primaryMedia.attribution_required
+            ? gateRow(
+                "Required attribution text present",
+                attributionReady,
+                attributionReady ? "" : "attribution text missing",
+              )
+            : null}
         </ul>
 
         {publishState?.error ? (

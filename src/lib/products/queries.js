@@ -136,8 +136,16 @@ import { fetchPrimaryMedia } from "./media";
 
 const CATEGORY_COLUMNS =
   "id, name, slug, short_name, description, icon_key, sort_order, is_active, updated_at";
+// Logo embed: brands.logo_media_id -> product_media (media_type
+// 'logo'). The licence fields ride along so brandLogoImage() can
+// refuse an unconfirmed logo; RLS additionally requires the media
+// row's brand_id to point at an active brand.
+const LOGO_MEDIA_COLUMNS =
+  "storage_path, alt_text, caption, source_name, licence, media_type, " +
+  "attribution_required, attribution_text, is_ai_generated, commercial_use_allowed";
 const BRAND_COLUMNS =
-  "id, name, slug, description, website_url, country_of_origin, is_active, updated_at";
+  "id, name, slug, description, website_url, country_of_origin, is_active, updated_at, logo_media_id, " +
+  `logo_media:product_media!brands_logo_media_id_fk ( ${LOGO_MEDIA_COLUMNS} )`;
 const SPEC_COLUMNS =
   "id, product_id, spec_definition_id, value_text, value_number, " +
   "value_boolean, value_json, value_display, is_verified";
@@ -163,9 +171,11 @@ async function getSmartHomeCategoryId(supabase) {
 const PRODUCT_COLUMNS =
   "id, category_id, product_type_id, brand_id, name, model, slug, tagline, " +
   "description, release_date, status, verification_status, price_position, " +
-  "brands ( name, slug ), " +
+  "brands ( name, slug, " +
+  `logo_media:product_media!brands_logo_media_id_fk ( ${LOGO_MEDIA_COLUMNS} ) ), ` +
   "primary_media:product_media!products_primary_media_id_fk " +
-  "( storage_path, alt_text, caption, attribution_required, attribution_text )";
+  "( storage_path, alt_text, caption, source_name, licence, media_type, " +
+  "attribution_required, attribution_text, is_ai_generated, commercial_use_allowed )";
 /**
  * All active categories, in display order.
  * @returns {Promise<Category[]>}

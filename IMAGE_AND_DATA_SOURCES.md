@@ -274,3 +274,35 @@ the reusable React component is `src/components/LogoMark.js`.
   after any change to `icon.svg`.
 - The check tick was verified legible at 16 px (zoomed screenshot
   in `~/workspace/techboto/design-check/logo-favicon-2026-12-11/`).
+
+## 14. Smart-home subcategory images and brand logos (plan, 2026-12-21)
+
+Audit and lawful plan: `docs/smart-home/MEDIA_AND_LOGO_PLAN_2026-12-21.md`;
+data/config: `src/lib/smart-home-media.js` (not wired into any page);
+review-only SQL: migration `0020_smart_home_media_assignment.sql` and
+`supabase/seed/smart-home-media-review.sql`. Nothing was downloaded,
+applied or deployed in that pass.
+
+- Subcategories are `product_types`; until 0018 there is nowhere to
+  assign a subcategory image. One Unsplash candidate per subcategory is
+  recorded as `candidate_unverified` / not publishable: unsplash.com
+  remains policy-blocked from this environment (§8), so free-vs-
+  Unsplash+ status, photographer and photo page must be verified on
+  Unsplash itself, with a full-size check for legible logos, recognisable
+  people, artwork and screen UI (the Unsplash License does not cover
+  those). Download from Unsplash only, serve locally, credit the
+  photographer in the caption. Generic photos are never product photos.
+- `smart-sensor` and `smart-appliance` use the generated illustrative
+  fallback (flat illustration, no text/logos/faces/identifiable product,
+  `is_ai_generated = true`, caption "Illustration — not a product
+  photo."). Same option for thermostat/controller if a photo fails the
+  rights check.
+- Brand logos (39 Wave 1 + Tier 1 brands): none acquired. Official
+  press/media/trademark resources only, exact source + terms recorded,
+  nominative identification only (§2.4), parent-vs-product-line mark
+  confirmed first. Where terms forbid or are unclear, keep the current
+  initial-letter tile / plain text name. Never image search, Wikipedia,
+  retailer, favicon scrape, or a generated/redrawn logo.
+- Unverified media must never be inserted into `product_media`: the
+  0009 RLS policy makes media for active brands/categories publicly
+  readable regardless of licence status.

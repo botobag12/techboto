@@ -32,6 +32,17 @@ export default function EditorialCard({ item, href, categoryLabel }) {
           />
         </div>
       ) : null}
+      {imageSrc && (item.featuredImage?.isIllustrative || item.featuredImage?.credit) ? (
+        <p className="mb-3 text-xs leading-relaxed text-muted">
+          {item.featuredImage.isIllustrative ? (
+            <span className="font-semibold text-ink">
+              Illustrative image — not a product photograph
+              {item.featuredImage.credit ? " · " : ""}
+            </span>
+          ) : null}
+          {item.featuredImage.credit || null}
+        </p>
+      ) : null}
       {label ? (
         <p className="text-xs font-semibold uppercase tracking-[0.14em] text-brand">
           {label}

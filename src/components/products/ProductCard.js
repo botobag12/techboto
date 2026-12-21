@@ -2,6 +2,8 @@ import Card from "@/components/ui/Card";
 import Badge from "@/components/ui/Badge";
 import CompareToggle from "@/components/compare/CompareToggle";
 import { productCardImage } from "@/lib/products/media";
+import BrandLogo from "@/components/products/BrandLogo";
+import ImageProvenance from "@/components/products/ImageProvenance";
 
 export const PRICE_POSITION_LABELS = {
   cheaper: "Cheaper than similar products",
@@ -39,15 +41,23 @@ export default function ProductCard({ product }) {
     <div className="relative h-full">
       <Card href={`/products/${product.slug}`}>
       {image ? (
-        <div className="mb-4 overflow-hidden rounded-lg border border-line bg-surface">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            src={image.src}
-            alt={image.alt}
-            className="aspect-[4/3] w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
-            loading="lazy"
-          />
-        </div>
+        <figure className="mb-4">
+          <div className="relative overflow-hidden rounded-lg border border-line bg-surface">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src={image.src}
+              alt={image.alt}
+              className="aspect-[4/3] w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
+              loading="lazy"
+            />
+            {image.isIllustrative ? (
+              <span className="absolute bottom-2 left-2 rounded-full bg-ink/85 px-2.5 py-0.5 text-[11px] font-semibold text-white">
+                Illustrative image
+              </span>
+            ) : null}
+          </div>
+          <ImageProvenance image={image} className="mt-1.5" />
+        </figure>
       ) : (
         <div className="mb-4 flex aspect-[4/3] w-full items-center justify-center rounded-lg border border-dashed border-line bg-surface px-4 text-center text-sm text-muted">
           Product image not yet available
@@ -55,7 +65,10 @@ export default function ProductCard({ product }) {
       )}
       <div className="flex flex-wrap items-center gap-2">
         {brandName ? (
-          <span className="text-sm font-medium text-brand">{brandName}</span>
+          <span className="inline-flex items-center gap-2 text-sm font-medium text-brand">
+            <BrandLogo brand={product.brands} size="sm" />
+            {brandName}
+          </span>
         ) : null}
         {product.verification_status === "verified" ? (
           <Badge tone="navy">Verified</Badge>

@@ -21,6 +21,9 @@ import {
   productImageSrc,
   productImageAlt,
   productCardImage,
+  brandLogoImage,
+  mediaProvenanceText,
+  ILLUSTRATIVE_IMAGE_LABEL,
 } from "../src/lib/products/media.js";
 import { FakeSupabase } from "./fake-supabase.js";
 
@@ -101,7 +104,11 @@ test("productCardImage returns src/alt for an embedded primary image", () => {
   assert.deepEqual(productCardImage(product), {
     src: "/images/products/canon-eos-r6-mark-ii.jpg",
     alt: "Canon EOS R6 Mark II mirrorless camera",
+    isIllustrative: false,
+    illustrativeLabel: null,
+    caption: null,
     attributionText: null,
+    provenanceText: "Image: Canon media resources · Manufacturer media use",
   });
 });
 
@@ -164,4 +171,48 @@ test("fetchPrimaryMedia returns null when the product has no primary image", asy
   const empty = new FakeSupabase({ product_media: [] });
   assert.equal(await fetchPrimaryMedia(fake, PRODUCT_ID), null);
   assert.equal(await fetchPrimaryMedia(empty, PRODUCT_ID), null);
+});
+
+test("an AI primary image is labelled illustrative, never a product photo", () => {
+  const image = productCardImage({
+    name: "Hub M3",
+    primary_media: mediaRow({ is_ai_generated: true, alt_text: "" }),
+  });
+  assert.equal(image.isIllustrative, true);
+  assert.equal(image.illustrativeLabel, ILLUSTRATIVE_IMAGE_LABEL);
+  assert.equal(image.alt, "Hub M3 illustrative image");
+});
+
+test("provenance prefers required attribution, else source and licence", () => {
+  assert.equal(
+    mediaProvenanceText(mediaRow({ attribution_required: true, attribution_text: "Photo: Canon" })),
+    "Photo: Canon",
+  );
+  assert.equal(mediaProvenanceText(mediaRow({ source_name: null, licence: null })), null);
+  assert.equal(mediaProvenanceText(null), null);
+});
+
+test("brandLogoImage shows only a confirmed, non-AI logo", () => {
+  const logo = mediaRow({
+    media_type: "logo",
+    storage_path: "brands/aqara/logo.svg",
+    alt_text: "",
+    source_name: "Aqara brand assets",
+  });
+  const shown = brandLogoImage({ name: "Aqara", logo_media: logo });
+  assert.equal(shown.src, "/images/brands/logo.svg");
+  assert.equal(shown.alt, "Aqara logo");
+  assert.equal(shown.provenanceText, "Image: Aqara brand assets · Manufacturer media use");
+  // Unknown/false licence, AI logo, wrong type, or no logo: initial tile.
+  for (const bad of [
+    { ...logo, commercial_use_allowed: null },
+    { ...logo, commercial_use_allowed: false },
+    { ...logo, is_ai_generated: true },
+    { ...logo, media_type: "product_photo" },
+    null,
+  ]) {
+    assert.equal(brandLogoImage({ name: "Aqara", logo_media: bad }), null);
+  }
+  assert.equal(brandLogoImage({ name: "Aqara" }), null);
+  assert.equal(brandLogoImage(null), null);
 });

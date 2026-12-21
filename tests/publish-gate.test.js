@@ -99,6 +99,33 @@ test("an override without a reason is refused", () => {
   }
 });
 
+test("an AI-generated primary image is refused, override cannot bypass", () => {
+  const ai = { ...licensedMedia, is_ai_generated: true };
+  assert.equal(
+    checkPublishGate({ product: verifiedProduct, sourceCount: 1, primaryMedia: ai }).allowed,
+    false,
+  );
+  const overridden = checkPublishGate({
+    product: verifiedProduct, sourceCount: 1, primaryMedia: ai,
+    licenceOverride: true, licenceOverrideReason: "Press-kit terms allow it.",
+  });
+  assert.ok(overridden.failures.includes(PUBLISH_GATE_FAILURES.AI_PRIMARY_IMAGE));
+});
+
+test("required attribution without text is refused", () => {
+  const result = checkPublishGate({
+    product: verifiedProduct, sourceCount: 1,
+    primaryMedia: { ...licensedMedia, attribution_required: true, attribution_text: "  " },
+  });
+  assert.equal(result.allowed, false);
+  assert.ok(result.failures.includes(PUBLISH_GATE_FAILURES.ATTRIBUTION_TEXT_MISSING));
+  const ok = checkPublishGate({
+    product: verifiedProduct, sourceCount: 1,
+    primaryMedia: { ...licensedMedia, attribution_required: true, attribution_text: "Photo: Maker" },
+  });
+  assert.equal(ok.allowed, true);
+});
+
 test("all failing legs are reported together", () => {
   const result = checkPublishGate({
     product: { verification_status: "pending", primary_media_id: "media-1" },
