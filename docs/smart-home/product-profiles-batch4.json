@@ -1,0 +1,1561 @@
+[
+  {
+    "_id": "product-profile-meross-matter-smart-plug-mss315",
+    "_type": "productProfile",
+    "title": "Meross Matter Smart Plug MSS315",
+    "slug": {
+      "_type": "slug",
+      "current": "meross-matter-smart-plug-mss315"
+    },
+    "brandSlug": "meross",
+    "productTypeSlug": "smart-plug",
+    "modelNumber": "MSS315",
+    "summary": "We recommend the Meross MSS315 if you want a Matter smart plug with energy monitoring that works across Apple Home, Alexa, Google Home and SmartThings without a Meross hub. It connects by Matter over 2.4 GHz Wi-Fi, supports Multi-Admin so more than one platform can control it, and the Meross app remains available for energy history and schedules.",
+    "body": [
+      {
+        "_key": "meross-matter-smart-plug-mss315-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "meross-matter-smart-plug-mss315-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "meross-matter-smart-plug-mss315-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "meross-matter-smart-plug-mss315-p0s",
+            "_type": "span",
+            "text": "We recommend the Meross MSS315 if you want a Matter smart plug with energy monitoring that works across Apple Home, Alexa, Google Home and SmartThings without a Meross hub. It connects by Matter over 2.4 GHz Wi-Fi, supports Multi-Admin so more than one platform can control it, and the Meross app remains available for energy history and schedules.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "meross-matter-smart-plug-mss315-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "meross-matter-smart-plug-mss315-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "meross-matter-smart-plug-mss315-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "meross-matter-smart-plug-mss315-p1s",
+            "_type": "span",
+            "text": "Check the regional version before ordering: load ratings differ by market, with US material rating the plug at 15 A/1800 W at 120 V and other regional versions rated differently, so match the plug type and rating to your socket and appliance. Energy data may be fuller in the Meross app than in your Matter platform, because platform support for energy reporting varies. You need 2.4 GHz Wi-Fi; no hub is required.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Matter"
+    ],
+    "compatibilityNotes": "Matter over Wi-Fi plug for Apple Home, Alexa, Google Home and SmartThings, subject to each platform having a Matter controller. Regional plug and load rating must match the installation. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "2.4 GHz Wi-Fi network",
+      "Matter controller in your chosen platform for platform control",
+      "Regional plug version matching your socket and load rating"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Meross MSS315 if you want a Matter smart plug with energy monitoring that works across Apple Home, Alexa, Google Home and SmartThings without a Meross hub. It connects by Matter over 2.4 GHz Wi-Fi, supports Multi-Admin so more than one platform can control it, and the Meross app remains available for energy history and schedules.",
+      "bestFor": [
+        "Matter over Wi-Fi with Multi-Admin across the major platforms",
+        "Built-in energy monitoring",
+        "No proprietary hub required"
+      ],
+      "notFor": [
+        "Regional versions and load ratings differ; the wrong version is not suitable",
+        "Energy reporting inside Matter platforms varies and may be fuller in the Meross app",
+        "2.4 GHz Wi-Fi only"
+      ]
+    },
+    "strengths": [
+      "Matter over Wi-Fi with Multi-Admin across the major platforms",
+      "Built-in energy monitoring",
+      "No proprietary hub required"
+    ],
+    "considerations": [
+      "Regional versions and load ratings differ; the wrong version is not suitable",
+      "Energy reporting inside Matter platforms varies and may be fuller in the Meross app",
+      "2.4 GHz Wi-Fi only"
+    ],
+    "faqs": [
+      {
+        "_key": "meross-matter-smart-plug-mss315-faq0",
+        "question": "Does the MSS315 need a hub?",
+        "answer": "No Meross hub is required. It uses Matter over 2.4 GHz Wi-Fi, although your chosen platform still needs its own Matter controller for control in that platform."
+      },
+      {
+        "_key": "meross-matter-smart-plug-mss315-faq1",
+        "question": "Which platforms does it work with?",
+        "answer": "Meross lists Apple Home, Amazon Alexa, Google Home and Samsung SmartThings via Matter, plus the Meross app."
+      },
+      {
+        "_key": "meross-matter-smart-plug-mss315-faq2",
+        "question": "Can I see energy use in Apple Home or Google Home?",
+        "answer": "Energy monitoring is built in, but how much history each Matter platform shows varies. The Meross app gives the fuller energy view."
+      }
+    ],
+    "seoTitle": "Meross Matter Smart Plug MSS315 — specs, compatibility and our verdict | TechBoto",
+    "seoDescription": "Our verdict on the Meross MSS315 Matter smart plug: cross-platform Matter control and energy monitoring, with regional rating and platform energy-reporting checks.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "meross-matter-smart-plug-mss315-src0",
+        "title": "Meross MSS315 official product page",
+        "url": "https://www.meross.com/en-gc/smart_plug_and_switch/matter-smart-plug/164",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "meross-matter-smart-plug-mss315-src1",
+        "title": "Meross Official Store MSS315 listing",
+        "url": "https://shop.meross.com/products/matter-smart-plug-mss315-us",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-meross-smart-garage-door-opener-msg200",
+    "_type": "productProfile",
+    "title": "Meross Smart Garage Door Opener MSG200",
+    "slug": {
+      "_type": "slug",
+      "current": "meross-smart-garage-door-opener-msg200"
+    },
+    "brandSlug": "meross",
+    "productTypeSlug": "home-automation-device",
+    "modelNumber": "MSG200 / MSG200HK",
+    "summary": "We recommend the Meross MSG200 if you want to retrofit app and voice control onto an existing garage door opener and control up to three single garage doors from one unit. Two wired magnetic door sensors are included for open/closed status, and an external antenna helps in garages with weak 2.4 GHz Wi-Fi.",
+    "body": [
+      {
+        "_key": "meross-smart-garage-door-opener-msg200-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "meross-smart-garage-door-opener-msg200-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "meross-smart-garage-door-opener-msg200-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "meross-smart-garage-door-opener-msg200-p0s",
+            "_type": "span",
+            "text": "We recommend the Meross MSG200 if you want to retrofit app and voice control onto an existing garage door opener and control up to three single garage doors from one unit. Two wired magnetic door sensors are included for open/closed status, and an external antenna helps in garages with weak 2.4 GHz Wi-Fi.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "meross-smart-garage-door-opener-msg200-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "meross-smart-garage-door-opener-msg200-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "meross-smart-garage-door-opener-msg200-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "meross-smart-garage-door-opener-msg200-p1s",
+            "_type": "span",
+            "text": "The exact variant decides Apple Home support: the MSG200HK supports Apple Home/HomeKit, while the non-HK MSG200 does not, so check the model suffix before buying for an Apple home. A third door needs an additional sensor kit. Opener compatibility must be checked by brand and model in Meross's compatibility checker; some openers need an accessory and Security+ 3.0 models have been reported as unsupported.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Wi-Fi"
+    ],
+    "compatibilityNotes": "Wi-Fi retrofit controller for compatible existing openers. Alexa, Google Home and SmartThings are supported; Apple Home requires the MSG200HK variant specifically. Opener brand/model compatibility must be confirmed. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible existing garage door opener confirmed in the Meross compatibility checker",
+      "2.4 GHz Wi-Fi coverage in the garage",
+      "MSG200HK variant if Apple Home control is required",
+      "Additional sensor kit for a third door"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Meross MSG200 if you want to retrofit app and voice control onto an existing garage door opener and control up to three single garage doors from one unit. Two wired magnetic door sensors are included for open/closed status, and an external antenna helps in garages with weak 2.4 GHz Wi-Fi.",
+      "bestFor": [
+        "Controls up to three single garage doors from one unit",
+        "Wired door-position sensors included for reliable status",
+        "Retrofits an existing opener instead of replacing it"
+      ],
+      "notFor": [
+        "Apple Home only on the MSG200HK variant, not the standard MSG200",
+        "Third door needs an extra sensor kit",
+        "Some opener models need an accessory or are unsupported"
+      ]
+    },
+    "strengths": [
+      "Controls up to three single garage doors from one unit",
+      "Wired door-position sensors included for reliable status",
+      "Retrofits an existing opener instead of replacing it"
+    ],
+    "considerations": [
+      "Apple Home only on the MSG200HK variant, not the standard MSG200",
+      "Third door needs an extra sensor kit",
+      "Some opener models need an accessory or are unsupported"
+    ],
+    "faqs": [
+      {
+        "_key": "meross-smart-garage-door-opener-msg200-faq0",
+        "question": "Does the MSG200 work with Apple Home?",
+        "answer": "Only the MSG200HK variant supports Apple Home/HomeKit. The standard MSG200 works with Alexa, Google Home and SmartThings, so check the exact suffix."
+      },
+      {
+        "_key": "meross-smart-garage-door-opener-msg200-faq1",
+        "question": "How many doors can it control?",
+        "answer": "Up to three single garage doors. Two wired sensors are included; the third door needs an additional sensor kit."
+      },
+      {
+        "_key": "meross-smart-garage-door-opener-msg200-faq2",
+        "question": "Will it fit my opener?",
+        "answer": "Check your opener brand and model in Meross compatibility checker first. Some models need an accessory, and Security+ 3.0 openers have been reported as unsupported."
+      }
+    ],
+    "seoTitle": "Meross Smart Garage Door Opener MSG200 — specs, compatibility and our verdict | TechBoto",
+    "seoDescription": "Our verdict on the Meross MSG200 garage door opener: three-door retrofit control, with the HK variant check for Apple Home and opener compatibility checks.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "meross-smart-garage-door-opener-msg200-src0",
+        "title": "Meross Official Store MSG200HK listing",
+        "url": "https://shop.meross.com/products/smart-garage-door-opener",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-eve-energy",
+    "_type": "productProfile",
+    "title": "Eve Energy",
+    "slug": {
+      "_type": "slug",
+      "current": "eve-energy"
+    },
+    "brandSlug": "eve",
+    "productTypeSlug": "smart-plug",
+    "modelNumber": "Eve Energy",
+    "summary": "We recommend Eve Energy if you want a Matter smart plug and power meter that also strengthens your Thread network. It works across Apple Home, Alexa, Google Home, SmartThings and Home Assistant, acts as a full Thread router node for other accessories, and Eve's no-cloud, no-registration approach keeps control local.",
+    "body": [
+      {
+        "_key": "eve-energy-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "eve-energy-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "eve-energy-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "eve-energy-p0s",
+            "_type": "span",
+            "text": "We recommend Eve Energy if you want a Matter smart plug and power meter that also strengthens your Thread network. It works across Apple Home, Alexa, Google Home, SmartThings and Home Assistant, acts as a full Thread router node for other accessories, and Eve's no-cloud, no-registration approach keeps control local.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "eve-energy-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "eve-energy-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "eve-energy-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "eve-energy-p1s",
+            "_type": "span",
+            "text": "Eve Energy is Matter over Thread, so you need a compatible hub that is both a Matter controller and a Thread Border Router; it will not join Wi-Fi directly. Buy the plug version for your country, and expect energy features to vary by platform, with the Eve app giving the fuller consumption view where supported.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings",
+      "home-assistant"
+    ],
+    "protocols": [
+      "Thread",
+      "Matter"
+    ],
+    "compatibilityNotes": "Matter over Thread plug requiring a Matter controller with Thread Border Router. Regional plug version and platform energy-feature support must be checked. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible hub with Matter controller and Thread Border Router",
+      "Regional plug version for your socket type",
+      "Eve app or a supported platform app for setup"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend Eve Energy if you want a Matter smart plug and power meter that also strengthens your Thread network. It works across Apple Home, Alexa, Google Home, SmartThings and Home Assistant, acts as a full Thread router node for other accessories, and Eve's no-cloud, no-registration approach keeps control local.",
+      "bestFor": [
+        "Matter over Thread across the major platforms and Home Assistant",
+        "Power metering plus Thread router duty for other devices",
+        "No Eve cloud, subscription or registration"
+      ],
+      "notFor": [
+        "Needs a Thread Border Router hub; no direct Wi-Fi connection",
+        "Energy features vary by platform",
+        "Regional plug versions are not interchangeable"
+      ]
+    },
+    "strengths": [
+      "Matter over Thread across the major platforms and Home Assistant",
+      "Power metering plus Thread router duty for other devices",
+      "No Eve cloud, subscription or registration"
+    ],
+    "considerations": [
+      "Needs a Thread Border Router hub; no direct Wi-Fi connection",
+      "Energy features vary by platform",
+      "Regional plug versions are not interchangeable"
+    ],
+    "faqs": [
+      {
+        "_key": "eve-energy-faq0",
+        "question": "Does Eve Energy need a hub?",
+        "answer": "Yes. It is a Matter over Thread device and needs a compatible hub with a Matter controller and Thread Border Router."
+      },
+      {
+        "_key": "eve-energy-faq1",
+        "question": "Does it measure energy use?",
+        "answer": "Yes, it is a smart plug and power meter. How much consumption detail you see depends on the platform, with the Eve app offering more where supported."
+      },
+      {
+        "_key": "eve-energy-faq2",
+        "question": "Does it help my Thread network?",
+        "answer": "Yes. As a mains-powered full Thread device it relays traffic for other Thread accessories."
+      }
+    ],
+    "seoTitle": "Eve Energy — specs, compatibility and our verdict | TechBoto",
+    "seoDescription": "Our verdict on Eve Energy: a Matter over Thread plug and power meter that doubles as a Thread router, provided you have a border-router hub.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "eve-energy-src0",
+        "title": "Eve Energy official product page",
+        "url": "https://www.evehome.com/en/eve-energy?open-shop-now",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-eve-motion",
+    "_type": "productProfile",
+    "title": "Eve Motion",
+    "slug": {
+      "_type": "slug",
+      "current": "eve-motion"
+    },
+    "brandSlug": "eve",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "Eve Motion",
+    "summary": "We recommend Eve Motion if you want a battery motion sensor with a built-in light sensor for Matter over Thread automations indoors or out. Eve rates it IPX3 with a 120-degree field of view and detection up to 9 m at a 2 m mounting height, and it runs on two replaceable AAA batteries.",
+    "body": [
+      {
+        "_key": "eve-motion-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "eve-motion-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "eve-motion-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "eve-motion-p0s",
+            "_type": "span",
+            "text": "We recommend Eve Motion if you want a battery motion sensor with a built-in light sensor for Matter over Thread automations indoors or out. Eve rates it IPX3 with a 120-degree field of view and detection up to 9 m at a 2 m mounting height, and it runs on two replaceable AAA batteries.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "eve-motion-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "eve-motion-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "eve-motion-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "eve-motion-p1s",
+            "_type": "span",
+            "text": "You need a compatible hub with a Matter controller and Thread Border Router. Light-level features and history depend on your platform, so check what your platform exposes before planning lux-based automations. Mounting height and placement decide real detection coverage, and IPX3 means splash resistance, not full weatherproofing.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings",
+      "home-assistant"
+    ],
+    "protocols": [
+      "Thread",
+      "Matter"
+    ],
+    "compatibilityNotes": "Matter over Thread motion and light sensor requiring a Matter controller with Thread Border Router. Platform support for light-level data varies. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible hub with Matter controller and Thread Border Router",
+      "2 x AAA batteries",
+      "Suitable mounting position, freestanding or wall-mounted"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend Eve Motion if you want a battery motion sensor with a built-in light sensor for Matter over Thread automations indoors or out. Eve rates it IPX3 with a 120-degree field of view and detection up to 9 m at a 2 m mounting height, and it runs on two replaceable AAA batteries.",
+      "bestFor": [
+        "Motion plus integrated light sensing in one battery device",
+        "IPX3 rating for indoor or sheltered outdoor use",
+        "Replaceable AAA batteries instead of a sealed cell"
+      ],
+      "notFor": [
+        "Needs a Thread Border Router hub",
+        "Light-level feature availability depends on platform",
+        "IPX3 is splash resistance only"
+      ]
+    },
+    "strengths": [
+      "Motion plus integrated light sensing in one battery device",
+      "IPX3 rating for indoor or sheltered outdoor use",
+      "Replaceable AAA batteries instead of a sealed cell"
+    ],
+    "considerations": [
+      "Needs a Thread Border Router hub",
+      "Light-level feature availability depends on platform",
+      "IPX3 is splash resistance only"
+    ],
+    "faqs": [
+      {
+        "_key": "eve-motion-faq0",
+        "question": "Does Eve Motion work outdoors?",
+        "answer": "It is IPX3 rated for indoor and outdoor use, but that is splash resistance, so sheltered placement is sensible."
+      },
+      {
+        "_key": "eve-motion-faq1",
+        "question": "What hub does it need?",
+        "answer": "A compatible hub that provides both a Matter controller and a Thread Border Router."
+      },
+      {
+        "_key": "eve-motion-faq2",
+        "question": "Can it trigger lights only when it is dark?",
+        "answer": "It has an integrated light sensor with a twilight setting, but light-level features depend on what your platform supports."
+      }
+    ],
+    "seoTitle": "Eve Motion — specs, compatibility and our verdict | TechBoto",
+    "seoDescription": "Our verdict on Eve Motion: Matter over Thread motion and light sensing with replaceable batteries, subject to hub and platform light-data checks.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "eve-motion-src0",
+        "title": "Eve Motion official product page",
+        "url": "https://www.evehome.com/en/eve-motion",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-nanoleaf-shapes-hexagons",
+    "_type": "productProfile",
+    "title": "Nanoleaf Shapes Hexagons",
+    "slug": {
+      "_type": "slug",
+      "current": "nanoleaf-shapes-hexagons"
+    },
+    "brandSlug": "nanoleaf",
+    "productTypeSlug": "smart-lighting",
+    "modelNumber": "NL42",
+    "summary": "We recommend Nanoleaf Shapes Hexagons if you want modular wall light panels that go beyond a bulb: 16M+ colours, tunable whites, touch gestures, Music Sync and Screen Mirror through the desktop app. Current kits connect over 2.4 GHz Wi-Fi with Bluetooth for setup and include a Thread Border Router in the controller.",
+    "body": [
+      {
+        "_key": "nanoleaf-shapes-hexagons-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "nanoleaf-shapes-hexagons-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "nanoleaf-shapes-hexagons-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "nanoleaf-shapes-hexagons-p0s",
+            "_type": "span",
+            "text": "We recommend Nanoleaf Shapes Hexagons if you want modular wall light panels that go beyond a bulb: 16M+ colours, tunable whites, touch gestures, Music Sync and Screen Mirror through the desktop app. Current kits connect over 2.4 GHz Wi-Fi with Bluetooth for setup and include a Thread Border Router in the controller.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "nanoleaf-shapes-hexagons-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "nanoleaf-shapes-hexagons-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "nanoleaf-shapes-hexagons-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "nanoleaf-shapes-hexagons-p1s",
+            "_type": "span",
+            "text": "Matter status depends on the exact kit, controller generation and firmware: Nanoleaf's current UK material lists Shapes as Matter certified with Apple Home, Google Home, Alexa and SmartThings, but older controllers should not be assumed to be Matter devices. Check the exact kit before buying for a Matter home, and plan wall space and panel count, because brightness is per panel.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth",
+      "Thread",
+      "Matter"
+    ],
+    "compatibilityNotes": "Current Shapes Hexagons kits are listed by Nanoleaf with Matter, Apple Home, Google Home, Alexa and SmartThings. Controller generation and firmware decide Matter support on older kits. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "2.4 GHz Wi-Fi network",
+      "Bluetooth for setup",
+      "Current-generation controller and firmware for Matter features",
+      "Wall space and power outlet for the panel layout"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend Nanoleaf Shapes Hexagons if you want modular wall light panels that go beyond a bulb: 16M+ colours, tunable whites, touch gestures, Music Sync and Screen Mirror through the desktop app. Current kits connect over 2.4 GHz Wi-Fi with Bluetooth for setup and include a Thread Border Router in the controller.",
+      "bestFor": [
+        "Modular hexagon panels with touch, music and screen-mirror effects",
+        "Built-in Thread Border Router in current controllers",
+        "Works with the major platforms on current kits"
+      ],
+      "notFor": [
+        "Matter support depends on kit, controller generation and firmware",
+        "Brightness is per panel, so small kits are accent lighting",
+        "Bluetooth is required for setup"
+      ]
+    },
+    "strengths": [
+      "Modular hexagon panels with touch, music and screen-mirror effects",
+      "Built-in Thread Border Router in current controllers",
+      "Works with the major platforms on current kits"
+    ],
+    "considerations": [
+      "Matter support depends on kit, controller generation and firmware",
+      "Brightness is per panel, so small kits are accent lighting",
+      "Bluetooth is required for setup"
+    ],
+    "faqs": [
+      {
+        "_key": "nanoleaf-shapes-hexagons-faq0",
+        "question": "Do Shapes Hexagons support Matter?",
+        "answer": "Current kits are listed by Nanoleaf as Matter certified, but older controllers and firmware differ. Check the exact kit before assuming Matter support."
+      },
+      {
+        "_key": "nanoleaf-shapes-hexagons-faq1",
+        "question": "What connection do they use?",
+        "answer": "2.4 GHz Wi-Fi for control, Bluetooth for setup, and current controllers include a Thread Border Router."
+      },
+      {
+        "_key": "nanoleaf-shapes-hexagons-faq2",
+        "question": "Can I expand the layout later?",
+        "answer": "Yes, Shapes is modular, so panels can be added and rearranged within the Shapes system limits."
+      }
+    ],
+    "seoTitle": "Nanoleaf Shapes Hexagons — specs, compatibility and our verdict | TechBoto",
+    "seoDescription": "Our verdict on Nanoleaf Shapes Hexagons: modular light panels with strong effects, with a controller-generation check for Matter.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "nanoleaf-shapes-hexagons-src0",
+        "title": "Nanoleaf Shapes official product page",
+        "url": "https://nanoleaf.me/en-gb/products/nanoleaf-shapes-starter-kits",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-nanoleaf-sense-plus",
+    "_type": "productProfile",
+    "title": "Nanoleaf Sense+ Smart Wireless Switch",
+    "slug": {
+      "_type": "slug",
+      "current": "nanoleaf-sense-plus"
+    },
+    "brandSlug": "nanoleaf",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "N4400C02-1BUT",
+    "summary": "We recommend the Nanoleaf Sense+ if you want a battery wireless switch that also senses motion and daylight for Nanoleaf lighting automations. Two programmable side buttons give up to six custom actions, it mounts magnetically or travels around the room, and the included CR2477 battery is rated for over a year.",
+    "body": [
+      {
+        "_key": "nanoleaf-sense-plus-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "nanoleaf-sense-plus-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "nanoleaf-sense-plus-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "nanoleaf-sense-plus-p0s",
+            "_type": "span",
+            "text": "We recommend the Nanoleaf Sense+ if you want a battery wireless switch that also senses motion and daylight for Nanoleaf lighting automations. Two programmable side buttons give up to six custom actions, it mounts magnetically or travels around the room, and the included CR2477 battery is rated for over a year.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "nanoleaf-sense-plus-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "nanoleaf-sense-plus-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "nanoleaf-sense-plus-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "nanoleaf-sense-plus-p1s",
+            "_type": "span",
+            "text": "Matter support has been described by Nanoleaf as Early Access, and platform support is narrower than many Matter devices: Nanoleaf lists Apple Home, Amazon Alexa and SmartThings, with no Google Home listing, and you need a compatible Matter hub with a Thread Border Router. It controls most Nanoleaf smart lights but not Original Light Panels, Canvas or Smarter Partner products.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "smartthings"
+    ],
+    "protocols": [
+      "Thread",
+      "Matter",
+      "Bluetooth",
+      "Nanoleaf Litewave"
+    ],
+    "compatibilityNotes": "Matter over Thread and Nanoleaf Litewave switch with motion and daylight sensing. Nanoleaf lists Apple Home, Alexa and SmartThings; Google Home is not listed. Matter has been in Early Access. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible Matter hub with Thread Border Router for Matter platform control",
+      "Bluetooth for setup",
+      "Compatible Nanoleaf lights for direct Litewave control",
+      "CR2477 battery, included"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Nanoleaf Sense+ if you want a battery wireless switch that also senses motion and daylight for Nanoleaf lighting automations. Two programmable side buttons give up to six custom actions, it mounts magnetically or travels around the room, and the included CR2477 battery is rated for over a year.",
+      "bestFor": [
+        "Switch, motion sensor and daylight sensor in one battery device",
+        "Up to six custom actions from two programmable buttons",
+        "Magnetic mounting plate or portable use"
+      ],
+      "notFor": [
+        "Matter described as Early Access; check current firmware and platform support",
+        "Google Home is not listed by Nanoleaf",
+        "Not compatible with Original Light Panels, Canvas or Smarter Partner products"
+      ]
+    },
+    "strengths": [
+      "Switch, motion sensor and daylight sensor in one battery device",
+      "Up to six custom actions from two programmable buttons",
+      "Magnetic mounting plate or portable use"
+    ],
+    "considerations": [
+      "Matter described as Early Access; check current firmware and platform support",
+      "Google Home is not listed by Nanoleaf",
+      "Not compatible with Original Light Panels, Canvas or Smarter Partner products"
+    ],
+    "faqs": [
+      {
+        "_key": "nanoleaf-sense-plus-faq0",
+        "question": "Does Sense+ work with Google Home?",
+        "answer": "Nanoleaf does not list Google Home for Sense+. Listed platforms are Apple Home, Amazon Alexa and SmartThings via Matter."
+      },
+      {
+        "_key": "nanoleaf-sense-plus-faq1",
+        "question": "What does it sense?",
+        "answer": "It has built-in motion and daylight sensors alongside its two programmable buttons."
+      },
+      {
+        "_key": "nanoleaf-sense-plus-faq2",
+        "question": "Which Nanoleaf lights does it control?",
+        "answer": "Most Nanoleaf smart lights, excluding Original Light Panels, Canvas and Smarter Partner products."
+      }
+    ],
+    "seoTitle": "Nanoleaf Sense+ Smart Wireless Switch — specs, compatibility and our verdict | TechBoto",
+    "seoDescription": "Our verdict on Nanoleaf Sense+: a sensing wireless switch for Nanoleaf homes, with Matter Early Access and no Google Home listing.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "nanoleaf-sense-plus-src0",
+        "title": "Nanoleaf Sense+ official product page",
+        "url": "https://nanoleaf.me/en-eu/products/nanoleaf-sense-plus-wireless-smart-switch",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-yale-linus-smart-lock-l2",
+    "_type": "productProfile",
+    "title": "Yale Linus Smart Lock L2",
+    "slug": {
+      "_type": "slug",
+      "current": "yale-linus-smart-lock-l2"
+    },
+    "brandSlug": "yale",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "Linus Smart Lock L2",
+    "summary": "We recommend the Yale Linus Smart Lock L2 if you want a retrofit smart lock over an existing cylinder with Yale Home app control, activity feed, smart alerts, auto-lock and auto-unlock, guest access and DoorSense door-position sensing. Optional Smart Keypad and Yale Dot accessories add PIN, fingerprint or tap entry, and the rechargeable battery pack is rated for up to six months per charge in Yale launch material.",
+    "body": [
+      {
+        "_key": "yale-linus-smart-lock-l2-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "yale-linus-smart-lock-l2-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "yale-linus-smart-lock-l2-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "yale-linus-smart-lock-l2-p0s",
+            "_type": "span",
+            "text": "We recommend the Yale Linus Smart Lock L2 if you want a retrofit smart lock over an existing cylinder with Yale Home app control, activity feed, smart alerts, auto-lock and auto-unlock, guest access and DoorSense door-position sensing. Optional Smart Keypad and Yale Dot accessories add PIN, fingerprint or tap entry, and the rechargeable battery pack is rated for up to six months per charge in Yale launch material.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "yale-linus-smart-lock-l2-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "yale-linus-smart-lock-l2-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "yale-linus-smart-lock-l2-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "yale-linus-smart-lock-l2-p1s",
+            "_type": "span",
+            "text": "Regional revisions differ and Yale's own pages conflict: launch material describes built-in Wi-Fi with Matter over Wi-Fi via later firmware, while Yale UK getting-started material describes Matter over Thread, no built-in Wi-Fi, and a Yale Connect Wi-Fi Bridge for non-Matter third-party connection. Check the exact regional revision, radio and firmware before buying, and confirm cylinder fit and lift-to-lock behaviour for your door.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Bluetooth",
+      "Thread",
+      "Wi-Fi",
+      "Matter"
+    ],
+    "compatibilityNotes": "Matter support and transport vary by regional revision and firmware; Yale material describes both Matter over Wi-Fi and Matter over Thread versions. Exact revision, bridge needs and platform support must be confirmed. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible existing cylinder and door type",
+      "Yale Home app account",
+      "Matter controller and, for Thread revisions, a Thread Border Router",
+      "Yale Connect Wi-Fi Bridge where the revision requires it for remote or third-party access"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Yale Linus Smart Lock L2 if you want a retrofit smart lock over an existing cylinder with Yale Home app control, activity feed, smart alerts, auto-lock and auto-unlock, guest access and DoorSense door-position sensing. Optional Smart Keypad and Yale Dot accessories add PIN, fingerprint or tap entry, and the rechargeable battery pack is rated for up to six months per charge in Yale launch material.",
+      "bestFor": [
+        "Retrofit fit over an existing cylinder keeps the outside of the door unchanged",
+        "DoorSense, guest access, activity feed and auto-lock/unlock",
+        "Optional keypad and Yale Dot entry accessories"
+      ],
+      "notFor": [
+        "Yale regional material conflicts on Wi-Fi versus Thread radio; check the exact revision",
+        "Matter may depend on firmware version",
+        "Bridge may be required for some connections"
+      ]
+    },
+    "strengths": [
+      "Retrofit fit over an existing cylinder keeps the outside of the door unchanged",
+      "DoorSense, guest access, activity feed and auto-lock/unlock",
+      "Optional keypad and Yale Dot entry accessories"
+    ],
+    "considerations": [
+      "Yale regional material conflicts on Wi-Fi versus Thread radio; check the exact revision",
+      "Matter may depend on firmware version",
+      "Bridge may be required for some connections"
+    ],
+    "faqs": [
+      {
+        "_key": "yale-linus-smart-lock-l2-faq0",
+        "question": "Does the Linus L2 have built-in Wi-Fi?",
+        "answer": "It depends on the regional revision. Yale launch material says built-in Wi-Fi, while Yale UK getting-started material says Matter over Thread with no built-in Wi-Fi. Check the exact version sold in your market."
+      },
+      {
+        "_key": "yale-linus-smart-lock-l2-faq1",
+        "question": "Does it support Matter?",
+        "answer": "Yale lists Matter support, but transport and firmware requirements vary by revision, so confirm before buying for a Matter platform."
+      },
+      {
+        "_key": "yale-linus-smart-lock-l2-faq2",
+        "question": "Can guests get in without the app?",
+        "answer": "Yes, with optional accessories such as the Smart Keypad for codes or fingerprint, or Yale Dot for tap entry."
+      }
+    ],
+    "seoTitle": "Yale Linus Smart Lock L2 — specs, compatibility and our verdict | TechBoto",
+    "seoDescription": "Our verdict on the Yale Linus Smart Lock L2: a strong retrofit lock, with a regional radio and firmware check because Yale material conflicts.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "yale-linus-smart-lock-l2-src0",
+        "title": "Yale Linus Smart Lock L2 launch page",
+        "url": "https://www.yalehome.com/it/en/stories/news/introducing-the-yale-linus-smart-lock-l2",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "yale-linus-smart-lock-l2-src1",
+        "title": "Yale UK Linus L2 getting started",
+        "url": "https://yalehome.co.uk/support-for-linus-l2-getting-started/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "yale-linus-smart-lock-l2-src2",
+        "title": "Yale UK smart home security ecosystem",
+        "url": "https://yalehome.co.uk/smart-home-security-ecosystem/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-yale-assure-lock-2",
+    "_type": "productProfile",
+    "title": "Yale Assure Lock 2",
+    "slug": {
+      "_type": "slug",
+      "current": "yale-assure-lock-2"
+    },
+    "brandSlug": "yale",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "YRD430-WF1 / YRD450-WF1",
+    "summary": "We recommend the Yale Assure Lock 2 Wi-Fi version if you want a US/Canada deadbolt replacement with keypad or touchscreen entry, Yale Access app control, DoorSense open/closed sensing, Auto-Lock and Auto-Unlock. Wi-Fi models work with Alexa, Google Home and Apple HomeKit, and Bluetooth is built in across the range.",
+    "body": [
+      {
+        "_key": "yale-assure-lock-2-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "yale-assure-lock-2-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "yale-assure-lock-2-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "yale-assure-lock-2-p0s",
+            "_type": "span",
+            "text": "We recommend the Yale Assure Lock 2 Wi-Fi version if you want a US/Canada deadbolt replacement with keypad or touchscreen entry, Yale Access app control, DoorSense open/closed sensing, Auto-Lock and Auto-Unlock. Wi-Fi models work with Alexa, Google Home and Apple HomeKit, and Bluetooth is built in across the range.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "yale-assure-lock-2-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "yale-assure-lock-2-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "yale-assure-lock-2-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "yale-assure-lock-2-p1s",
+            "_type": "span",
+            "text": "This is a family, not one lock: keypad and touchscreen, keyed and key-free, and Bluetooth-only, Wi-Fi and Z-Wave module versions all exist, and remote access depends on the module fitted. Standard Assure Lock 2 is not a Matter lock; Yale's Matter offering is a separate model. Check door thickness, backset and bore size against Yale's fit ranges before ordering.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth"
+    ],
+    "compatibilityNotes": "Wi-Fi module versions support Alexa, Google Home, Apple HomeKit and SmartThings; Bluetooth-only versions are limited mainly to Apple HomeKit at the door. No Matter support on the standard Assure Lock 2. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "US/Canada-style deadbolt door within Yale thickness, backset and bore ranges",
+      "Yale Access app account",
+      "Wi-Fi module version for remote access and voice assistants",
+      "4 x AA batteries"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Yale Assure Lock 2 Wi-Fi version if you want a US/Canada deadbolt replacement with keypad or touchscreen entry, Yale Access app control, DoorSense open/closed sensing, Auto-Lock and Auto-Unlock. Wi-Fi models work with Alexa, Google Home and Apple HomeKit, and Bluetooth is built in across the range.",
+      "bestFor": [
+        "Keypad or touchscreen deadbolt with DoorSense and auto-lock/unlock",
+        "Wi-Fi version covers Alexa, Google Home, Apple HomeKit and SmartThings",
+        "ANSI/BHMA Grade 2 rating with 9V emergency battery override"
+      ],
+      "notFor": [
+        "Remote access depends on the exact module version",
+        "Not a Matter lock in standard form",
+        "US/Canada deadbolt fit only"
+      ]
+    },
+    "strengths": [
+      "Keypad or touchscreen deadbolt with DoorSense and auto-lock/unlock",
+      "Wi-Fi version covers Alexa, Google Home, Apple HomeKit and SmartThings",
+      "ANSI/BHMA Grade 2 rating with 9V emergency battery override"
+    ],
+    "considerations": [
+      "Remote access depends on the exact module version",
+      "Not a Matter lock in standard form",
+      "US/Canada deadbolt fit only"
+    ],
+    "faqs": [
+      {
+        "_key": "yale-assure-lock-2-faq0",
+        "question": "Does Assure Lock 2 support Matter?",
+        "answer": "No. The standard Assure Lock 2 uses Bluetooth with optional Wi-Fi or Z-Wave modules. Yale sells a separate Smart Lock with Matter."
+      },
+      {
+        "_key": "yale-assure-lock-2-faq1",
+        "question": "Do I need a hub?",
+        "answer": "Wi-Fi versions connect directly for remote access. Bluetooth-only versions need a compatible bridge or module for remote features."
+      },
+      {
+        "_key": "yale-assure-lock-2-faq2",
+        "question": "What happens if the batteries die?",
+        "answer": "It runs on 4 AA batteries, rated up to about nine months, with a 9V battery override for emergency power."
+      }
+    ],
+    "seoTitle": "Yale Assure Lock 2 — specs, compatibility and our verdict | TechBoto",
+    "seoDescription": "Our verdict on the Yale Assure Lock 2: a capable Wi-Fi deadbolt for US/Canada doors, with module-version and door-fit checks.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "yale-assure-lock-2-src0",
+        "title": "Yale Assure Lock 2 launch page",
+        "url": "https://shopyalehome.com/blogs/news-room/yale-home-launches-yale-assure-lock-2-reimagined-smart",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "yale-assure-lock-2-src1",
+        "title": "Yale Assure Lock 2 support FAQs",
+        "url": "https://support.shopyalehome.com/en_us/pre-installation-faqs-for-yale-assure-lock-2-B1z803ba9",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-bosch-smart-home-controller-ii",
+    "_type": "productProfile",
+    "title": "Bosch Smart Home Controller II",
+    "slug": {
+      "_type": "slug",
+      "current": "bosch-smart-home-controller-ii"
+    },
+    "brandSlug": "bosch-smart-home",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "BSHC-2",
+    "summary": "We recommend the Bosch Smart Home Controller II if you are building a Bosch Smart Home system and want local control with a Matter Bridge bonus. It runs Bosch Generation II devices over Zigbee from the Bosch Smart Home app, stores data locally by default, and a firmware update lets listed Bosch devices appear in Matter platforms.",
+    "body": [
+      {
+        "_key": "bosch-smart-home-controller-ii-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "bosch-smart-home-controller-ii-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "bosch-smart-home-controller-ii-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "bosch-smart-home-controller-ii-p0s",
+            "_type": "span",
+            "text": "We recommend the Bosch Smart Home Controller II if you are building a Bosch Smart Home system and want local control with a Matter Bridge bonus. It runs Bosch Generation II devices over Zigbee from the Bosch Smart Home app, stores data locally by default, and a firmware update lets listed Bosch devices appear in Matter platforms.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "bosch-smart-home-controller-ii-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "bosch-smart-home-controller-ii-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "bosch-smart-home-controller-ii-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "bosch-smart-home-controller-ii-p1s",
+            "_type": "span",
+            "text": "Understand the Matter role precisely: Controller II is a Matter Bridge for listed Bosch devices, not a general Matter controller, and Bosch states third-party Matter or Thread devices cannot connect directly to it and it does not support Thread. First-generation Bosch devices may need a radio stick, and partner integrations such as Alexa, Google Assistant and Apple HomeKit apply to supported devices rather than everything.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Zigbee",
+      "Ethernet",
+      "Matter"
+    ],
+    "compatibilityNotes": "Bosch system controller and Matter Bridge for listed Bosch devices. It does not act as a Thread Border Router or general Matter controller for third-party devices. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Ethernet connection to the router and USB-C power",
+      "Bosch Smart Home app",
+      "Supported Bosch Generation II devices, or radio stick for some first-generation devices",
+      "Matter platform hub for bridged-device control"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Bosch Smart Home Controller II if you are building a Bosch Smart Home system and want local control with a Matter Bridge bonus. It runs Bosch Generation II devices over Zigbee from the Bosch Smart Home app, stores data locally by default, and a firmware update lets listed Bosch devices appear in Matter platforms.",
+      "bestFor": [
+        "Local-first Bosch system control with data stored on the controller by default",
+        "Matter Bridge firmware exposes listed Bosch devices to Matter platforms",
+        "Supports Generation II devices plus named earlier products"
+      ],
+      "notFor": [
+        "Matter Bridge only; no Thread and no direct third-party Matter devices",
+        "Some first-generation devices need a radio stick",
+        "Partner voice and platform support is per-device"
+      ]
+    },
+    "strengths": [
+      "Local-first Bosch system control with data stored on the controller by default",
+      "Matter Bridge firmware exposes listed Bosch devices to Matter platforms",
+      "Supports Generation II devices plus named earlier products"
+    ],
+    "considerations": [
+      "Matter Bridge only; no Thread and no direct third-party Matter devices",
+      "Some first-generation devices need a radio stick",
+      "Partner voice and platform support is per-device"
+    ],
+    "faqs": [
+      {
+        "_key": "bosch-smart-home-controller-ii-faq0",
+        "question": "Is Controller II a Matter hub for any Matter device?",
+        "answer": "No. It bridges listed Bosch devices into Matter platforms. Bosch states third-party Matter and Thread devices cannot connect directly to it."
+      },
+      {
+        "_key": "bosch-smart-home-controller-ii-faq1",
+        "question": "Does it need the cloud?",
+        "answer": "Data is stored locally by default, with optional partner cloud services for integrations."
+      },
+      {
+        "_key": "bosch-smart-home-controller-ii-faq2",
+        "question": "Which Bosch devices work with it?",
+        "answer": "Generation II devices plus named products such as Outdoor Siren, Motion Detector, Twinguard, Twist, Water Detector and Plug Compact. Some first-generation devices need a radio stick."
+      }
+    ],
+    "seoTitle": "Bosch Smart Home Controller II — specs, compatibility and our verdict | TechBoto",
+    "seoDescription": "Our verdict on the Bosch Smart Home Controller II: the right centre for a Bosch system and a Matter Bridge, not a universal Matter controller.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "bosch-smart-home-controller-ii-src0",
+        "title": "Bosch Smart Home product help index",
+        "url": "https://www.bosch-smarthome.com/gb/en/support/help/product-help/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "bosch-smart-home-controller-ii-src1",
+        "title": "Bosch Matter Bridge press release",
+        "url": "https://www.bosch-presse.de/pressportal/de/media/dam_images/pi11829/press_release_bosch_smart_home_matter_update_en.pdf",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "bosch-smart-home-controller-ii-src2",
+        "title": "Bosch Controller II launch release",
+        "url": "https://www.bosch-presse.de/pressportal/de/media/dam_images/pi11586/pi11586_en.pdf",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-bosch-smart-plug-compact-m",
+    "_type": "productProfile",
+    "title": "Bosch Smart Plug Compact [+M]",
+    "slug": {
+      "_type": "slug",
+      "current": "bosch-smart-plug-compact-m"
+    },
+    "brandSlug": "bosch-smart-home",
+    "productTypeSlug": "smart-plug",
+    "modelNumber": "BSP-FD",
+    "summary": "We recommend the Bosch Smart Plug Compact [+M] if you want one plug that can live either in a Bosch Smart Home system over Zigbee or in a third-party Matter system over Thread, with integrated energy and power metering either way. In Bosch mode it also extends range for compatible Zigbee devices, and voice control is available through the Bosch controller with Alexa, Google Assistant and Apple HomeKit.",
+    "body": [
+      {
+        "_key": "bosch-smart-plug-compact-m-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "bosch-smart-plug-compact-m-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "bosch-smart-plug-compact-m-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "bosch-smart-plug-compact-m-p0s",
+            "_type": "span",
+            "text": "We recommend the Bosch Smart Plug Compact [+M] if you want one plug that can live either in a Bosch Smart Home system over Zigbee or in a third-party Matter system over Thread, with integrated energy and power metering either way. In Bosch mode it also extends range for compatible Zigbee devices, and voice control is available through the Bosch controller with Alexa, Google Assistant and Apple HomeKit.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "bosch-smart-plug-compact-m-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "bosch-smart-plug-compact-m-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "bosch-smart-plug-compact-m-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "bosch-smart-plug-compact-m-p1s",
+            "_type": "span",
+            "text": "You must choose one system at a time: switching between Bosch Zigbee mode and Matter over Thread mode requires a reset procedure. Matter mode needs a Matter controller supporting Thread, plus a Thread Border Router if the controller lacks one, and metering features in Matter depend on the platform. It is IP20 indoor only, rated to 16 A, has no surge protection or USB, and must not be plugged into a power strip.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Zigbee",
+      "Thread",
+      "Matter"
+    ],
+    "compatibilityNotes": "Dual-protocol plug: Zigbee in a Bosch Smart Home system or Matter over Thread in a third-party Matter system, one at a time. Platform features, including metering, vary by mode and provider. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Bosch Smart Home controller and app for Bosch mode, or Matter controller with Thread support for Matter mode",
+      "Thread Border Router if the Matter controller does not include one",
+      "Indoor socket within the 16 A rating, not on a power strip"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Bosch Smart Plug Compact [+M] if you want one plug that can live either in a Bosch Smart Home system over Zigbee or in a third-party Matter system over Thread, with integrated energy and power metering either way. In Bosch mode it also extends range for compatible Zigbee devices, and voice control is available through the Bosch controller with Alexa, Google Assistant and Apple HomeKit.",
+      "bestFor": [
+        "One plug for Bosch Zigbee or third-party Matter over Thread",
+        "Integrated energy and power metering",
+        "Range-extender duty in Bosch mode"
+      ],
+      "notFor": [
+        "Only one system at a time; switching needs a reset",
+        "IP20 indoor only, no surge protection, no USB",
+        "Matter metering features depend on the platform"
+      ]
+    },
+    "strengths": [
+      "One plug for Bosch Zigbee or third-party Matter over Thread",
+      "Integrated energy and power metering",
+      "Range-extender duty in Bosch mode"
+    ],
+    "considerations": [
+      "Only one system at a time; switching needs a reset",
+      "IP20 indoor only, no surge protection, no USB",
+      "Matter metering features depend on the platform"
+    ],
+    "faqs": [
+      {
+        "_key": "bosch-smart-plug-compact-m-faq0",
+        "question": "Can it be in Bosch and Matter at the same time?",
+        "answer": "No. You choose Bosch Zigbee mode or Matter over Thread mode, and switching requires a reset procedure."
+      },
+      {
+        "_key": "bosch-smart-plug-compact-m-faq1",
+        "question": "Does it measure energy?",
+        "answer": "Yes, it has integrated energy and power metering, although what a Matter platform displays depends on that platform."
+      },
+      {
+        "_key": "bosch-smart-plug-compact-m-faq2",
+        "question": "Can I use it outdoors or on a power strip?",
+        "answer": "No. It is IP20 indoor only and Bosch states it must not be plugged into a power strip."
+      }
+    ],
+    "seoTitle": "Bosch Smart Plug Compact [+M] — specs, compatibility and our verdict | TechBoto",
+    "seoDescription": "Our verdict on the Bosch Smart Plug Compact [+M]: a flexible dual-protocol metering plug, with one-system-at-a-time and indoor-only limits.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "bosch-smart-plug-compact-m-src0",
+        "title": "Bosch Plug Compact [+M] official help page",
+        "url": "https://www.bosch-smarthome.com/gb/en/support/help/product-help/plug-compact-m-help/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "bosch-smart-plug-compact-m-src1",
+        "title": "Bosch Plug Compact [+M] press release",
+        "url": "https://www.bosch-presse.de/pressportal/de/en/smart-home-with-no-compromises-future-proof-and-flexible-269440.html",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  }
+]

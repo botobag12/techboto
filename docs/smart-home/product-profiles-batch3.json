@@ -1,0 +1,1499 @@
+[
+  {
+    "_id": "product-profile-amazon-echo-4th-gen",
+    "_type": "productProfile",
+    "title": "Amazon Echo (4th Gen)",
+    "slug": {
+      "_type": "slug",
+      "current": "amazon-echo-4th-gen"
+    },
+    "brandSlug": "amazon-echo",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "Echo (4th Gen)",
+    "summary": "We recommend the Echo (4th Gen) for Alexa homes that want a full-size speaker which also works as a smart home hub, because Amazon lists it as a Matter controller and Thread border router with Zigbee support. Check that your devices use protocols and device types Alexa supports before relying on it as your only hub.",
+    "body": [
+      {
+        "_key": "amazon-echo-4th-gen-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "amazon-echo-4th-gen-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "amazon-echo-4th-gen-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "amazon-echo-4th-gen-p0s",
+            "_type": "span",
+            "text": "We recommend the Echo (4th Gen) for Alexa homes that want a full-size speaker which also works as a smart home hub, because Amazon lists it as a Matter controller and Thread border router with Zigbee support. Check that your devices use protocols and device types Alexa supports before relying on it as your only hub.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "amazon-echo-4th-gen-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "amazon-echo-4th-gen-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "amazon-echo-4th-gen-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "amazon-echo-4th-gen-p1s",
+            "_type": "span",
+            "text": "Confirm ecosystem and protocol support against the verified specifications on this page, and check regional model, voltage and fitting variants before ordering. Missing compatibility information stays Unknown in our checker, never assumed compatible.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [
+      "alexa",
+      "matter"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth",
+      "Zigbee",
+      "Thread",
+      "Matter"
+    ],
+    "compatibilityNotes": "Amazon states Echo (4th Gen) supports Matter over Wi-Fi and Matter over Thread as a Thread border router, alongside Zigbee and Bluetooth Low Energy Mesh. Which devices and features work depends on Alexa's supported Matter device types; the deterministic checker decides verdicts from verified specs, and missing information stays Unknown.",
+    "setupRequirements": [
+      "Wi-Fi network",
+      "Amazon Alexa app and Amazon account",
+      "Compatible Alexa, Zigbee or Matter smart devices"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Echo (4th Gen) for Alexa homes that want a full-size speaker which also works as a smart home hub, because Amazon lists it as a Matter controller and Thread border router with Zigbee support. Check that your devices use protocols and device types Alexa supports before relying on it as your only hub.",
+      "bestFor": [
+        "Built-in Zigbee, Matter and Thread border router hub functions",
+        "Full-size spherical Alexa speaker rather than a compact Dot",
+        "Matter support added by Amazon for Echo (4th Gen)"
+      ],
+      "notFor": [
+        "Alexa-only ecosystem; it does not control Apple Home or Google Home directly",
+        "Matter device-type support depends on Alexa's current supported list"
+      ]
+    },
+    "strengths": [
+      "Built-in Zigbee, Matter and Thread border router hub functions",
+      "Full-size spherical Alexa speaker rather than a compact Dot",
+      "Matter support added by Amazon for Echo (4th Gen)"
+    ],
+    "considerations": [
+      "Alexa-only ecosystem; it does not control Apple Home or Google Home directly",
+      "Matter device-type support depends on Alexa's current supported list"
+    ],
+    "faqs": [
+      {
+        "_key": "amazon-echo-4th-gen-faq0",
+        "question": "Is the Echo (4th Gen) a smart home hub?",
+        "answer": "Yes. Amazon lists it with built-in Zigbee hub functions, Matter controller support and a Thread border router."
+      },
+      {
+        "_key": "amazon-echo-4th-gen-faq1",
+        "question": "Can it control Matter over Thread devices?",
+        "answer": "Yes, Amazon states Echo (4th Gen) acts as a Thread border router for Matter-enabled Thread devices."
+      },
+      {
+        "_key": "amazon-echo-4th-gen-faq2",
+        "question": "Does it work with Apple Home or Google Home?",
+        "answer": "No. It is an Alexa device; control of other platforms' devices depends on those devices also supporting Alexa or Matter multi-admin where applicable."
+      }
+    ],
+    "seoTitle": "Amazon Echo (4th Gen) — specs, compatibility and our verdict | TechBoto",
+    "seoDescription": "Our verdict on the Amazon Echo (4th Gen): Echo (4th Gen) for Alexa homes that want a full-size speaker which also works as a smart home hub with compatibility checks before you buy.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "amazon-echo-4th-gen-src0",
+        "title": "Amazon Echo (4th Gen) official product page",
+        "url": "https://www.amazon.com/dp/B085HK4KL6",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "amazon-echo-4th-gen-src1",
+        "title": "Amazon developer documentation: Matter support on Echo devices",
+        "url": "https://developer.amazon.com/docs/alexaplus/smarthome/matter-support",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "amazon-echo-4th-gen-src2",
+        "title": "Amazon developer documentation: Thread support on Echo devices",
+        "url": "https://developer.amazon.com/docs/alexaplus/smarthome/thread-support",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-amazon-echo-dot-max",
+    "_type": "productProfile",
+    "title": "Amazon Echo Dot Max",
+    "slug": {
+      "_type": "slug",
+      "current": "amazon-echo-dot-max"
+    },
+    "brandSlug": "amazon-echo",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "Echo Dot Max (2025 release)",
+    "summary": "We recommend the Echo Dot Max as our compact Alexa pick for living rooms and medium spaces, because it pairs a 0.8-inch tweeter and 2.5-inch woofer with a built-in Zigbee, Matter and Thread border router hub and presence, temperature and light sensors. It is still an Alexa-first device, so check platform support before buying.",
+    "body": [
+      {
+        "_key": "amazon-echo-dot-max-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "amazon-echo-dot-max-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "amazon-echo-dot-max-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "amazon-echo-dot-max-p0s",
+            "_type": "span",
+            "text": "We recommend the Echo Dot Max as our compact Alexa pick for living rooms and medium spaces, because it pairs a 0.8-inch tweeter and 2.5-inch woofer with a built-in Zigbee, Matter and Thread border router hub and presence, temperature and light sensors. It is still an Alexa-first device, so check platform support before buying.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "amazon-echo-dot-max-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "amazon-echo-dot-max-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "amazon-echo-dot-max-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "amazon-echo-dot-max-p1s",
+            "_type": "span",
+            "text": "Confirm ecosystem and protocol support against the verified specifications on this page, and check regional model, voltage and fitting variants before ordering. Missing compatibility information stays Unknown in our checker, never assumed compatible.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [
+      "alexa",
+      "matter"
+    ],
+    "protocols": [
+      "Wi-Fi 6E",
+      "Bluetooth 5.3",
+      "Zigbee",
+      "Thread",
+      "Matter"
+    ],
+    "compatibilityNotes": "Amazon's technical details list a smart home hub with Zigbee, Matter and Thread border router functions. Supported Matter device types and features depend on Alexa; the deterministic checker decides verdicts from verified specs, and missing information stays Unknown.",
+    "setupRequirements": [
+      "Wi-Fi network",
+      "Amazon Alexa app and Amazon account",
+      "Included 22W power adapter"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Echo Dot Max as our compact Alexa pick for living rooms and medium spaces, because it pairs a 0.8-inch tweeter and 2.5-inch woofer with a built-in Zigbee, Matter and Thread border router hub and presence, temperature and light sensors. It is still an Alexa-first device, so check platform support before buying.",
+      "bestFor": [
+        "Built-in smart home hub: Zigbee, Matter and Thread border router",
+        "Two-way audio with 0.8-inch tweeter and 2.5-inch woofer",
+        "Built-in presence, ambient temperature and ambient light sensors",
+        "Wi-Fi 6E and Bluetooth 5.3"
+      ],
+      "notFor": [
+        "Alexa-only ecosystem",
+        "Compact speaker, so deep bass is limited compared with larger Echo models"
+      ]
+    },
+    "strengths": [
+      "Built-in smart home hub: Zigbee, Matter and Thread border router",
+      "Two-way audio with 0.8-inch tweeter and 2.5-inch woofer",
+      "Built-in presence, ambient temperature and ambient light sensors",
+      "Wi-Fi 6E and Bluetooth 5.3"
+    ],
+    "considerations": [
+      "Alexa-only ecosystem",
+      "Compact speaker, so deep bass is limited compared with larger Echo models"
+    ],
+    "faqs": [
+      {
+        "_key": "amazon-echo-dot-max-faq0",
+        "question": "Does Echo Dot Max have a built-in hub?",
+        "answer": "Yes. Amazon lists Zigbee, Matter and Thread border router hub functions in its technical details."
+      },
+      {
+        "_key": "amazon-echo-dot-max-faq1",
+        "question": "What sensors does it have?",
+        "answer": "Amazon lists ambient temperature, ambient light, presence detection and an accelerometer for tap gestures."
+      },
+      {
+        "_key": "amazon-echo-dot-max-faq2",
+        "question": "What is in the box?",
+        "answer": "Amazon lists the Echo Dot Max (2025 release), a 22W power adapter and a quick start guide."
+      }
+    ],
+    "seoTitle": "Amazon Echo Dot Max — specs, compatibility and our verdict | TechBoto",
+    "seoDescription": "Our verdict on the Amazon Echo Dot Max: Echo Dot Max as our compact Alexa pick for living rooms and medium spaces with compatibility checks before you buy.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "amazon-echo-dot-max-src0",
+        "title": "Amazon Echo Dot Max official product page",
+        "url": "https://www.amazon.com/dp/B0D6SX8VLQ",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "amazon-echo-dot-max-src1",
+        "title": "Amazon developer documentation: Matter support on Echo devices",
+        "url": "https://developer.amazon.com/docs/alexaplus/smarthome/matter-support",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-arlo-pro-security-camera-2k-6th-gen",
+    "_type": "productProfile",
+    "title": "Arlo Pro Security Camera 2K (6th Gen)",
+    "slug": {
+      "_type": "slug",
+      "current": "arlo-pro-security-camera-2k-6th-gen"
+    },
+    "brandSlug": "arlo",
+    "productTypeSlug": "security-camera",
+    "modelNumber": "VMC4070",
+    "summary": "We recommend the Arlo Pro Security Camera 2K (6th Gen) for wire-free outdoor coverage where detail matters, because it records 2K HDR video with a 160-degree field of view, colour night vision and a removable rechargeable battery, connecting directly to dual-band Wi-Fi or through an optional Arlo SmartHub. Budget for Arlo Secure if you want cloud recording and AI notifications.",
+    "body": [
+      {
+        "_key": "arlo-pro-security-camera-2k-6th-gen-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "arlo-pro-security-camera-2k-6th-gen-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "arlo-pro-security-camera-2k-6th-gen-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "arlo-pro-security-camera-2k-6th-gen-p0s",
+            "_type": "span",
+            "text": "We recommend the Arlo Pro Security Camera 2K (6th Gen) for wire-free outdoor coverage where detail matters, because it records 2K HDR video with a 160-degree field of view, colour night vision and a removable rechargeable battery, connecting directly to dual-band Wi-Fi or through an optional Arlo SmartHub. Budget for Arlo Secure if you want cloud recording and AI notifications.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "arlo-pro-security-camera-2k-6th-gen-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "arlo-pro-security-camera-2k-6th-gen-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "arlo-pro-security-camera-2k-6th-gen-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "arlo-pro-security-camera-2k-6th-gen-p1s",
+            "_type": "span",
+            "text": "Confirm ecosystem and protocol support against the verified specifications on this page, and check regional model, voltage and fitting variants before ordering. Missing compatibility information stays Unknown in our checker, never assumed compatible.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [],
+    "protocols": [
+      "Wi-Fi 2.4 GHz",
+      "Wi-Fi 5 GHz"
+    ],
+    "compatibilityNotes": "Arlo states this camera connects directly to a Wi-Fi router or through an optional Arlo SmartHub (VMB5000 or VMB4540 only), and that it is not compatible with SecureLink. Voice-assistant and platform support should be confirmed per feature; the deterministic checker decides verdicts from verified specs, and missing information stays Unknown.",
+    "setupRequirements": [
+      "2.4 GHz or 5 GHz Wi-Fi network, or a compatible Arlo SmartHub (VMB5000/VMB4540)",
+      "Arlo Secure app and account",
+      "Charged removable battery; USB-C charging"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Arlo Pro Security Camera 2K (6th Gen) for wire-free outdoor coverage where detail matters, because it records 2K HDR video with a 160-degree field of view, colour night vision and a removable rechargeable battery, connecting directly to dual-band Wi-Fi or through an optional Arlo SmartHub. Budget for Arlo Secure if you want cloud recording and AI notifications.",
+      "bestFor": [
+        "2K HDR video (2560 x 1440) with 160-degree diagonal field of view",
+        "Colour night vision with integrated spotlight and two-way audio",
+        "Connects directly to 2.4 GHz and 5 GHz Wi-Fi or via optional SmartHub",
+        "Removable rechargeable battery with USB-C charging"
+      ],
+      "notFor": [
+        "Cloud recording and AI features depend on an Arlo Secure plan",
+        "Only SmartHub models VMB5000 and VMB4540 are supported, per Arlo"
+      ]
+    },
+    "strengths": [
+      "2K HDR video (2560 x 1440) with 160-degree diagonal field of view",
+      "Colour night vision with integrated spotlight and two-way audio",
+      "Connects directly to 2.4 GHz and 5 GHz Wi-Fi or via optional SmartHub",
+      "Removable rechargeable battery with USB-C charging"
+    ],
+    "considerations": [
+      "Cloud recording and AI features depend on an Arlo Secure plan",
+      "Only SmartHub models VMB5000 and VMB4540 are supported, per Arlo"
+    ],
+    "faqs": [
+      {
+        "_key": "arlo-pro-security-camera-2k-6th-gen-faq0",
+        "question": "Do I need a SmartHub?",
+        "answer": "No. Arlo states it can connect directly to your Wi-Fi router, or through an optional Arlo SmartHub."
+      },
+      {
+        "_key": "arlo-pro-security-camera-2k-6th-gen-faq1",
+        "question": "What resolution does it record?",
+        "answer": "Up to 2K (2560 x 1440) HDR video, with a 160-degree diagonal field of view."
+      },
+      {
+        "_key": "arlo-pro-security-camera-2k-6th-gen-faq2",
+        "question": "Is a subscription required?",
+        "answer": "Arlo states a subscription is not required for the camera to work after the trial, but cloud recording and AI notifications are Arlo Secure plan features."
+      }
+    ],
+    "seoTitle": "Arlo Pro Security Camera 2K (6th Gen) — specs, compatibility and our verdict | TechBoto",
+    "seoDescription": "Our verdict on the Arlo Pro Security Camera 2K (6th Gen): Arlo Pro Security Camera 2K (6th Gen) for wire-free outdoor coverage where detail matters with compatibility checks before you buy.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "arlo-pro-security-camera-2k-6th-gen-src0",
+        "title": "Arlo Pro Security Camera 2K (6th Gen) spec sheet VMC4070",
+        "url": "https://kb.arlo.com/000063719/Arlo-Pro-Security-Camera-2K-6th-Gen-Spec-Sheet-VMC4070",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "arlo-pro-security-camera-2k-6th-gen-src1",
+        "title": "Arlo camera and video doorbell product lineup",
+        "url": "https://kb.arlo.com/000063709/Arlo-Camera-and-Video-Doorbell-Product-Lineup",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-arlo-essential-security-camera-2k-3rd-gen",
+    "_type": "productProfile",
+    "title": "Arlo Essential Security Camera 2K (3rd Gen)",
+    "slug": {
+      "_type": "slug",
+      "current": "arlo-essential-security-camera-2k-3rd-gen"
+    },
+    "brandSlug": "arlo",
+    "productTypeSlug": "security-camera",
+    "modelNumber": "VMC3080",
+    "summary": "We recommend the Arlo Essential Security Camera 2K (3rd Gen) as the value Arlo pick for straightforward wire-free monitoring, because it records up to 2K video with a 130-degree field of view, colour night vision and two-way audio over dual-band Wi-Fi, with or without a SmartHub. Its battery is integrated, so charging means bringing the camera to a USB-C cable.",
+    "body": [
+      {
+        "_key": "arlo-essential-security-camera-2k-3rd-gen-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "arlo-essential-security-camera-2k-3rd-gen-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "arlo-essential-security-camera-2k-3rd-gen-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "arlo-essential-security-camera-2k-3rd-gen-p0s",
+            "_type": "span",
+            "text": "We recommend the Arlo Essential Security Camera 2K (3rd Gen) as the value Arlo pick for straightforward wire-free monitoring, because it records up to 2K video with a 130-degree field of view, colour night vision and two-way audio over dual-band Wi-Fi, with or without a SmartHub. Its battery is integrated, so charging means bringing the camera to a USB-C cable.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "arlo-essential-security-camera-2k-3rd-gen-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "arlo-essential-security-camera-2k-3rd-gen-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "arlo-essential-security-camera-2k-3rd-gen-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "arlo-essential-security-camera-2k-3rd-gen-p1s",
+            "_type": "span",
+            "text": "Confirm ecosystem and protocol support against the verified specifications on this page, and check regional model, voltage and fitting variants before ordering. Missing compatibility information stays Unknown in our checker, never assumed compatible.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [],
+    "protocols": [
+      "Wi-Fi 2.4 GHz",
+      "Wi-Fi 5 GHz"
+    ],
+    "compatibilityNotes": "Arlo states this camera connects directly to a Wi-Fi router or through an optional Arlo SmartHub. Confirm the exact 2K model VMC3080 rather than the HD VMC2080 variant; the deterministic checker decides verdicts from verified specs, and missing information stays Unknown.",
+    "setupRequirements": [
+      "2.4 GHz or 5 GHz Wi-Fi network, or a compatible Arlo SmartHub",
+      "Arlo Secure app and account",
+      "USB-C charging for the integrated battery"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Arlo Essential Security Camera 2K (3rd Gen) as the value Arlo pick for straightforward wire-free monitoring, because it records up to 2K video with a 130-degree field of view, colour night vision and two-way audio over dual-band Wi-Fi, with or without a SmartHub. Its battery is integrated, so charging means bringing the camera to a USB-C cable.",
+      "bestFor": [
+        "Up to 2K video (2560 x 1440) with 130-degree diagonal field of view",
+        "Colour night vision, spotlight and two-way audio",
+        "Direct dual-band Wi-Fi connection or optional SmartHub"
+      ],
+      "notFor": [
+        "Integrated non-removable battery, unlike the Pro model's removable pack",
+        "Cloud recording and AI notifications depend on an Arlo Secure plan"
+      ]
+    },
+    "strengths": [
+      "Up to 2K video (2560 x 1440) with 130-degree diagonal field of view",
+      "Colour night vision, spotlight and two-way audio",
+      "Direct dual-band Wi-Fi connection or optional SmartHub"
+    ],
+    "considerations": [
+      "Integrated non-removable battery, unlike the Pro model's removable pack",
+      "Cloud recording and AI notifications depend on an Arlo Secure plan"
+    ],
+    "faqs": [
+      {
+        "_key": "arlo-essential-security-camera-2k-3rd-gen-faq0",
+        "question": "Is this the 2K or HD version?",
+        "answer": "The 2K version is model VMC3080 (2560 x 1440); Arlo also sells an HD version, VMC2080, so check the model number."
+      },
+      {
+        "_key": "arlo-essential-security-camera-2k-3rd-gen-faq1",
+        "question": "Do I need a SmartHub?",
+        "answer": "No. Arlo states it can connect directly to your Wi-Fi router or through an optional Arlo SmartHub."
+      },
+      {
+        "_key": "arlo-essential-security-camera-2k-3rd-gen-faq2",
+        "question": "Can I remove the battery?",
+        "answer": "No. Arlo lists an integrated non-removable rechargeable battery."
+      }
+    ],
+    "seoTitle": "Arlo Essential Security Camera 2K (3rd Gen) — specs, compatibility and our verdict | TechBoto",
+    "seoDescription": "Our verdict on the Arlo Essential Security Camera 2K (3rd Gen): Arlo Essential Security Camera 2K (3rd Gen) as the value Arlo pick for straightforward wire-free monitoring with compatibility checks before you buy.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "arlo-essential-security-camera-2k-3rd-gen-src0",
+        "title": "Arlo Essential Security Camera (3rd Gen) spec sheet",
+        "url": "https://kb.arlo.com/000063729",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "arlo-essential-security-camera-2k-3rd-gen-src1",
+        "title": "Arlo camera and video doorbell product lineup",
+        "url": "https://kb.arlo.com/000063709/Arlo-Camera-and-Video-Doorbell-Product-Lineup",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-eufy-solocam-s340",
+    "_type": "productProfile",
+    "title": "eufy SoloCam S340",
+    "slug": {
+      "_type": "slug",
+      "current": "eufy-solocam-s340"
+    },
+    "brandSlug": "eufy",
+    "productTypeSlug": "security-camera",
+    "modelNumber": "T8170",
+    "summary": "We recommend the eufy SoloCam S340 for wire-free outdoor spots where you want to follow movement, because its dual lenses combine a 3K wide-angle camera with a 2K telephoto camera and 8x hybrid zoom on a pan-and-tilt head, powered by battery and a removable solar panel with built-in 8 GB local storage. It is 2.4 GHz Wi-Fi only, so check signal strength at the mounting point.",
+    "body": [
+      {
+        "_key": "eufy-solocam-s340-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "eufy-solocam-s340-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "eufy-solocam-s340-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "eufy-solocam-s340-p0s",
+            "_type": "span",
+            "text": "We recommend the eufy SoloCam S340 for wire-free outdoor spots where you want to follow movement, because its dual lenses combine a 3K wide-angle camera with a 2K telephoto camera and 8x hybrid zoom on a pan-and-tilt head, powered by battery and a removable solar panel with built-in 8 GB local storage. It is 2.4 GHz Wi-Fi only, so check signal strength at the mounting point.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "eufy-solocam-s340-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "eufy-solocam-s340-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "eufy-solocam-s340-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "eufy-solocam-s340-p1s",
+            "_type": "span",
+            "text": "Confirm ecosystem and protocol support against the verified specifications on this page, and check regional model, voltage and fitting variants before ordering. Missing compatibility information stays Unknown in our checker, never assumed compatible.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi 2.4 GHz"
+    ],
+    "compatibilityNotes": "eufy lists Alexa and Google Assistant smart integrations and HomeBase S380 compatibility for the SoloCam S340. HomeBase features depend on firmware and model pairing; the deterministic checker decides verdicts from verified specs, and missing information stays Unknown.",
+    "setupRequirements": [
+      "2.4 GHz Wi-Fi network with good signal at the mounting point",
+      "eufy app and account",
+      "Sunlight for the solar panel, or USB charging access"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the eufy SoloCam S340 for wire-free outdoor spots where you want to follow movement, because its dual lenses combine a 3K wide-angle camera with a 2K telephoto camera and 8x hybrid zoom on a pan-and-tilt head, powered by battery and a removable solar panel with built-in 8 GB local storage. It is 2.4 GHz Wi-Fi only, so check signal strength at the mounting point.",
+      "bestFor": [
+        "Dual cameras: 3K wide-angle and 2K telephoto with 8x hybrid zoom",
+        "Pan-and-tilt tracking with colour night vision and spotlight",
+        "Battery plus adjustable removable 2.2W solar panel",
+        "Built-in 8 GB eMMC local storage; Alexa and Google Assistant integrations listed by eufy"
+      ],
+      "notFor": [
+        "2.4 GHz Wi-Fi only",
+        "Official pan figures differ between eufy pages, so confirm coverage for your mounting position"
+      ]
+    },
+    "strengths": [
+      "Dual cameras: 3K wide-angle and 2K telephoto with 8x hybrid zoom",
+      "Pan-and-tilt tracking with colour night vision and spotlight",
+      "Battery plus adjustable removable 2.2W solar panel",
+      "Built-in 8 GB eMMC local storage; Alexa and Google Assistant integrations listed by eufy"
+    ],
+    "considerations": [
+      "2.4 GHz Wi-Fi only",
+      "Official pan figures differ between eufy pages, so confirm coverage for your mounting position"
+    ],
+    "faqs": [
+      {
+        "_key": "eufy-solocam-s340-faq0",
+        "question": "Does it need a HomeBase?",
+        "answer": "No. It works standalone with built-in 8 GB storage, and eufy lists HomeBase S380 compatibility for expanded features."
+      },
+      {
+        "_key": "eufy-solocam-s340-faq1",
+        "question": "How is it powered?",
+        "answer": "A built-in rechargeable battery with an adjustable, removable 2.2W solar panel; eufy claims up to 3 months standalone battery life."
+      },
+      {
+        "_key": "eufy-solocam-s340-faq2",
+        "question": "Which voice assistants does it support?",
+        "answer": "eufy lists Alexa and Google Assistant smart integrations."
+      }
+    ],
+    "seoTitle": "eufy SoloCam S340 — specs, compatibility and our verdict | TechBoto",
+    "seoDescription": "Our verdict on the eufy SoloCam S340: eufy SoloCam S340 for wire-free outdoor spots where you want to follow movement with compatibility checks before you buy.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "eufy-solocam-s340-src0",
+        "title": "eufy SoloCam S340 official product page",
+        "url": "https://www.eufy.com/products/t81701w1",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-eufy-floodlight-cam-e340",
+    "_type": "productProfile",
+    "title": "eufy Floodlight Cam E340",
+    "slug": {
+      "_type": "slug",
+      "current": "eufy-floodlight-cam-e340"
+    },
+    "brandSlug": "eufy",
+    "productTypeSlug": "security-camera",
+    "modelNumber": "T8425",
+    "summary": "We recommend the eufy Floodlight Cam E340 for driveways and yards with existing outdoor wiring, because its dual 3K and 2K cameras pan and tilt to track people, vehicles and pets while twin floodlight panels deliver up to 2,000 lumens, with 24/7 recording to a microSD card. It must be hardwired, so it is not a battery camera.",
+    "body": [
+      {
+        "_key": "eufy-floodlight-cam-e340-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "eufy-floodlight-cam-e340-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "eufy-floodlight-cam-e340-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "eufy-floodlight-cam-e340-p0s",
+            "_type": "span",
+            "text": "We recommend the eufy Floodlight Cam E340 for driveways and yards with existing outdoor wiring, because its dual 3K and 2K cameras pan and tilt to track people, vehicles and pets while twin floodlight panels deliver up to 2,000 lumens, with 24/7 recording to a microSD card. It must be hardwired, so it is not a battery camera.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "eufy-floodlight-cam-e340-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "eufy-floodlight-cam-e340-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "eufy-floodlight-cam-e340-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "eufy-floodlight-cam-e340-p1s",
+            "_type": "span",
+            "text": "Confirm ecosystem and protocol support against the verified specifications on this page, and check regional model, voltage and fitting variants before ordering. Missing compatibility information stays Unknown in our checker, never assumed compatible.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [],
+    "protocols": [
+      "Wi-Fi"
+    ],
+    "compatibilityNotes": "eufy positions the Floodlight Cam E340 within its security ecosystem with HomeBase compatibility listed for the model family; confirm HomeBase model and firmware before relying on shared storage or AI features. The deterministic checker decides verdicts from verified specs, and missing information stays Unknown.",
+    "setupRequirements": [
+      "Hardwired AC 100V-240V outdoor power connection",
+      "Wi-Fi network",
+      "eufy app and account",
+      "microSD card up to 128 GB for local continuous recording"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the eufy Floodlight Cam E340 for driveways and yards with existing outdoor wiring, because its dual 3K and 2K cameras pan and tilt to track people, vehicles and pets while twin floodlight panels deliver up to 2,000 lumens, with 24/7 recording to a microSD card. It must be hardwired, so it is not a battery camera.",
+      "bestFor": [
+        "Dual cameras with 3K and 2K resolution and pan-and-tilt tracking",
+        "Up to 2,000 lumens of floodlighting across two panels",
+        "24/7 recording with up to 128 GB microSD local storage",
+        "IP65 weatherproof rating listed by eufy"
+      ],
+      "notFor": [
+        "Requires hardwired AC 100V-240V installation",
+        "Continuous recording needs a microSD card or a compatible HomeBase"
+      ]
+    },
+    "strengths": [
+      "Dual cameras with 3K and 2K resolution and pan-and-tilt tracking",
+      "Up to 2,000 lumens of floodlighting across two panels",
+      "24/7 recording with up to 128 GB microSD local storage",
+      "IP65 weatherproof rating listed by eufy"
+    ],
+    "considerations": [
+      "Requires hardwired AC 100V-240V installation",
+      "Continuous recording needs a microSD card or a compatible HomeBase"
+    ],
+    "faqs": [
+      {
+        "_key": "eufy-floodlight-cam-e340-faq0",
+        "question": "Is it battery powered?",
+        "answer": "No. eufy states the Floodlight Cam E340 requires hardwired installation with AC 100V-240V."
+      },
+      {
+        "_key": "eufy-floodlight-cam-e340-faq1",
+        "question": "Can it record continuously?",
+        "answer": "Yes, 24/7 recording is listed, requiring a microSD card up to 128 GB or connection to a compatible HomeBase."
+      },
+      {
+        "_key": "eufy-floodlight-cam-e340-faq2",
+        "question": "How bright are the floodlights?",
+        "answer": "eufy lists up to 2,000 lumens across two panels at 4,000K."
+      }
+    ],
+    "seoTitle": "eufy Floodlight Cam E340 — specs, compatibility and our verdict | TechBoto",
+    "seoDescription": "Our verdict on the eufy Floodlight Cam E340: eufy Floodlight Cam E340 for driveways and yards with existing outdoor wiring with compatibility checks before you buy.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "eufy-floodlight-cam-e340-src0",
+        "title": "eufy Floodlight Cam E340 official product page",
+        "url": "https://www.eufy.com/products/t8425121",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-reolink-trackmix-battery",
+    "_type": "productProfile",
+    "title": "Reolink TrackMix (Battery)",
+    "slug": {
+      "_type": "slug",
+      "current": "reolink-trackmix-battery"
+    },
+    "brandSlug": "reolink",
+    "productTypeSlug": "security-camera",
+    "modelNumber": "TrackMix (Battery)",
+    "summary": "We recommend the Reolink TrackMix (Battery) for large wire-free areas such as driveways, because its wide-angle 4K lens and telephoto lens share one pan-and-tilt head for 6x hybrid zoom auto-tracking, with dual-band Wi-Fi 6, a 5,100 mAh battery and solar charging. It is a large camera, so check the mounting space first.",
+    "body": [
+      {
+        "_key": "reolink-trackmix-battery-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "reolink-trackmix-battery-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "reolink-trackmix-battery-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "reolink-trackmix-battery-p0s",
+            "_type": "span",
+            "text": "We recommend the Reolink TrackMix (Battery) for large wire-free areas such as driveways, because its wide-angle 4K lens and telephoto lens share one pan-and-tilt head for 6x hybrid zoom auto-tracking, with dual-band Wi-Fi 6, a 5,100 mAh battery and solar charging. It is a large camera, so check the mounting space first.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "reolink-trackmix-battery-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "reolink-trackmix-battery-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "reolink-trackmix-battery-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "reolink-trackmix-battery-p1s",
+            "_type": "span",
+            "text": "Confirm ecosystem and protocol support against the verified specifications on this page, and check regional model, voltage and fitting variants before ordering. Missing compatibility information stays Unknown in our checker, never assumed compatible.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [],
+    "protocols": [
+      "Wi-Fi 6",
+      "Wi-Fi 2.4 GHz",
+      "Wi-Fi 5 GHz",
+      "Bluetooth 5.0"
+    ],
+    "compatibilityNotes": "Reolink lists person, vehicle and animal detection and local storage without a subscription for this model; Home Hub and NVR compatibility depends on hardware version and firmware. The deterministic checker decides verdicts from verified specs, and missing information stays Unknown.",
+    "setupRequirements": [
+      "Dual-band Wi-Fi network",
+      "Reolink app and account",
+      "microSD card for local storage, or a compatible Reolink Home Hub/NVR",
+      "Solar panel positioning or USB-C charging access"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Reolink TrackMix (Battery) for large wire-free areas such as driveways, because its wide-angle 4K lens and telephoto lens share one pan-and-tilt head for 6x hybrid zoom auto-tracking, with dual-band Wi-Fi 6, a 5,100 mAh battery and solar charging. It is a large camera, so check the mounting space first.",
+      "bestFor": [
+        "Dual lenses: 4K wide-angle plus 1080p telephoto with 6x hybrid zoom",
+        "355-degree pan and 90-degree tilt with auto-tracking",
+        "Dual-band Wi-Fi 6 and 5,100 mAh rechargeable battery with solar panel support",
+        "Local microSD storage up to 512 GB listed by Reolink"
+      ],
+      "notFor": [
+        "Large body (228 x 147 x 129 mm, about 1.4 kg) needs a sturdy mount",
+        "Battery recording is event-based; battery life varies with settings and temperature"
+      ]
+    },
+    "strengths": [
+      "Dual lenses: 4K wide-angle plus 1080p telephoto with 6x hybrid zoom",
+      "355-degree pan and 90-degree tilt with auto-tracking",
+      "Dual-band Wi-Fi 6 and 5,100 mAh rechargeable battery with solar panel support",
+      "Local microSD storage up to 512 GB listed by Reolink"
+    ],
+    "considerations": [
+      "Large body (228 x 147 x 129 mm, about 1.4 kg) needs a sturdy mount",
+      "Battery recording is event-based; battery life varies with settings and temperature"
+    ],
+    "faqs": [
+      {
+        "_key": "reolink-trackmix-battery-faq0",
+        "question": "How does the dual-lens system work?",
+        "answer": "The wide-angle lens records the full scene in 4K while the telephoto lens records a zoomed close-up, giving 6x hybrid zoom tracking."
+      },
+      {
+        "_key": "reolink-trackmix-battery-faq1",
+        "question": "Does it need a subscription?",
+        "answer": "No. Reolink lists local microSD storage up to 512 GB, with optional Home Hub or NVR recording."
+      },
+      {
+        "_key": "reolink-trackmix-battery-faq2",
+        "question": "How long does the battery last?",
+        "answer": "Reolink states battery life varies with settings, usage and temperature; it supports the Reolink Solar Panel 2 for continuous charging."
+      }
+    ],
+    "seoTitle": "Reolink TrackMix (Battery) — specs, compatibility and our verdict | TechBoto",
+    "seoDescription": "Our verdict on the Reolink TrackMix (Battery): Reolink TrackMix (Battery) for large wire-free areas such as driveways with compatibility checks before you buy.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "reolink-trackmix-battery-src0",
+        "title": "Reolink TrackMix (Battery) official product page",
+        "url": "https://business.reolink.com/product/reolink-trackmix/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-reolink-argus-pt-ultra",
+    "_type": "productProfile",
+    "title": "Reolink Argus PT Ultra",
+    "slug": {
+      "_type": "slug",
+      "current": "reolink-argus-pt-ultra"
+    },
+    "brandSlug": "reolink",
+    "productTypeSlug": "security-camera",
+    "modelNumber": "Argus PT Ultra",
+    "summary": "We recommend the Reolink Argus PT Ultra as the compact wire-free pan-and-tilt pick, because it records 4K video on a head that pans 355 degrees and tilts 140 degrees, tracks people, vehicles and pets, and runs from a rechargeable battery with a detachable solar panel. Night colour range is shorter than the TrackMix, so place it closer to what matters.",
+    "body": [
+      {
+        "_key": "reolink-argus-pt-ultra-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "reolink-argus-pt-ultra-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "reolink-argus-pt-ultra-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "reolink-argus-pt-ultra-p0s",
+            "_type": "span",
+            "text": "We recommend the Reolink Argus PT Ultra as the compact wire-free pan-and-tilt pick, because it records 4K video on a head that pans 355 degrees and tilts 140 degrees, tracks people, vehicles and pets, and runs from a rechargeable battery with a detachable solar panel. Night colour range is shorter than the TrackMix, so place it closer to what matters.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "reolink-argus-pt-ultra-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "reolink-argus-pt-ultra-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "reolink-argus-pt-ultra-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "reolink-argus-pt-ultra-p1s",
+            "_type": "span",
+            "text": "Confirm ecosystem and protocol support against the verified specifications on this page, and check regional model, voltage and fitting variants before ordering. Missing compatibility information stays Unknown in our checker, never assumed compatible.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [],
+    "protocols": [
+      "Wi-Fi 2.4 GHz",
+      "Wi-Fi 5 GHz"
+    ],
+    "compatibilityNotes": "Reolink lists Home Hub compatibility for most battery Wi-Fi cameras including this model family, subject to hardware version and firmware. The deterministic checker decides verdicts from verified specs, and missing information stays Unknown.",
+    "setupRequirements": [
+      "Dual-band Wi-Fi network",
+      "Reolink app and account",
+      "microSD card for local storage, or a compatible Reolink Home Hub",
+      "Solar panel positioning or USB-C charging access"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Reolink Argus PT Ultra as the compact wire-free pan-and-tilt pick, because it records 4K video on a head that pans 355 degrees and tilts 140 degrees, tracks people, vehicles and pets, and runs from a rechargeable battery with a detachable solar panel. Night colour range is shorter than the TrackMix, so place it closer to what matters.",
+      "bestFor": [
+        "4K (3840 x 2160) recording with 355-degree pan and 140-degree tilt",
+        "Auto-tracking with person, vehicle and pet detection",
+        "Spotlight colour night vision plus infrared night vision",
+        "Dual-band Wi-Fi and detachable solar panel"
+      ],
+      "notFor": [
+        "Colour night vision range is about 10 m, shorter than larger Reolink models",
+        "Storage and weather-rating figures differ between official Reolink pages; confirm before relying on either"
+      ]
+    },
+    "strengths": [
+      "4K (3840 x 2160) recording with 355-degree pan and 140-degree tilt",
+      "Auto-tracking with person, vehicle and pet detection",
+      "Spotlight colour night vision plus infrared night vision",
+      "Dual-band Wi-Fi and detachable solar panel"
+    ],
+    "considerations": [
+      "Colour night vision range is about 10 m, shorter than larger Reolink models",
+      "Storage and weather-rating figures differ between official Reolink pages; confirm before relying on either"
+    ],
+    "faqs": [
+      {
+        "_key": "reolink-argus-pt-ultra-faq0",
+        "question": "What resolution and movement does it offer?",
+        "answer": "4K (3840 x 2160) video with 355-degree pan and 140-degree tilt, per Reolink support specifications."
+      },
+      {
+        "_key": "reolink-argus-pt-ultra-faq1",
+        "question": "How is it powered?",
+        "answer": "A 21.6 Wh rechargeable battery with a detachable Reolink Solar Panel 2 and USB-C charging."
+      },
+      {
+        "_key": "reolink-argus-pt-ultra-faq2",
+        "question": "Does it track movement automatically?",
+        "answer": "Yes. Reolink lists auto-tracking with person, vehicle and pet detection."
+      }
+    ],
+    "seoTitle": "Reolink Argus PT Ultra — specs, compatibility and our verdict | TechBoto",
+    "seoDescription": "Our verdict on the Reolink Argus PT Ultra: Reolink Argus PT Ultra as the compact wire-free pan-and-tilt pick with compatibility checks before you buy.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "reolink-argus-pt-ultra-src0",
+        "title": "Reolink Argus PT Ultra support specifications",
+        "url": "https://support.reolink.com/c/argus-pt-ultra/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-govee-led-strip-light-m1-matter",
+    "_type": "productProfile",
+    "title": "Govee LED Strip Light M1 (Matter Compatible)",
+    "slug": {
+      "_type": "slug",
+      "current": "govee-led-strip-light-m1-matter"
+    },
+    "brandSlug": "govee",
+    "productTypeSlug": "smart-lighting",
+    "modelNumber": "LED Strip Light M1 Matter Compatible",
+    "summary": "We recommend the Matter-compatible Govee LED Strip Light M1 for buyers who want a bright strip that is not tied to one platform, because Govee states it pairs with Apple HomeKit, Google Home, Amazon Alexa and Samsung SmartThings over Matter, with RGBIC+ segmented colour at 60 light beads per metre. Make sure you buy the Matter Compatible variant, not the earlier M1.",
+    "body": [
+      {
+        "_key": "govee-led-strip-light-m1-matter-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "govee-led-strip-light-m1-matter-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "govee-led-strip-light-m1-matter-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "govee-led-strip-light-m1-matter-p0s",
+            "_type": "span",
+            "text": "We recommend the Matter-compatible Govee LED Strip Light M1 for buyers who want a bright strip that is not tied to one platform, because Govee states it pairs with Apple HomeKit, Google Home, Amazon Alexa and Samsung SmartThings over Matter, with RGBIC+ segmented colour at 60 light beads per metre. Make sure you buy the Matter Compatible variant, not the earlier M1.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "govee-led-strip-light-m1-matter-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "govee-led-strip-light-m1-matter-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "govee-led-strip-light-m1-matter-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "govee-led-strip-light-m1-matter-p1s",
+            "_type": "span",
+            "text": "Confirm ecosystem and protocol support against the verified specifications on this page, and check regional model, voltage and fitting variants before ordering. Missing compatibility information stays Unknown in our checker, never assumed compatible.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Matter"
+    ],
+    "compatibilityNotes": "Govee states the Matter Compatible M1 pairs with certified Matter platforms including Apple HomeKit, Google Home, Amazon Alexa and Samsung SmartThings; a compatible Matter controller is needed for those platforms. The deterministic checker decides verdicts from verified specs, and missing information stays Unknown.",
+    "setupRequirements": [
+      "Wi-Fi network",
+      "Govee Home app",
+      "Compatible Matter controller for Apple Home, Google Home, Alexa or SmartThings control",
+      "Clean, dry mounting surface for the adhesive strip"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Matter-compatible Govee LED Strip Light M1 for buyers who want a bright strip that is not tied to one platform, because Govee states it pairs with Apple HomeKit, Google Home, Amazon Alexa and Samsung SmartThings over Matter, with RGBIC+ segmented colour at 60 light beads per metre. Make sure you buy the Matter Compatible variant, not the earlier M1.",
+      "bestFor": [
+        "Matter pairing with Apple HomeKit, Google Home, Amazon Alexa and Samsung SmartThings",
+        "RGBIC+ segmented colour with 60 light beads per metre",
+        "Govee Home app control with preset light modes"
+      ],
+      "notFor": [
+        "Only the Matter Compatible M1 variant has Matter; the earlier M1 must not be assumed to",
+        "A Matter controller is required for platform control beyond the Govee app"
+      ]
+    },
+    "strengths": [
+      "Matter pairing with Apple HomeKit, Google Home, Amazon Alexa and Samsung SmartThings",
+      "RGBIC+ segmented colour with 60 light beads per metre",
+      "Govee Home app control with preset light modes"
+    ],
+    "considerations": [
+      "Only the Matter Compatible M1 variant has Matter; the earlier M1 must not be assumed to",
+      "A Matter controller is required for platform control beyond the Govee app"
+    ],
+    "faqs": [
+      {
+        "_key": "govee-led-strip-light-m1-matter-faq0",
+        "question": "Does the M1 support Matter?",
+        "answer": "Only the LED Strip Light M1 Matter Compatible variant does; Govee launched it as its first Matter-enabled product."
+      },
+      {
+        "_key": "govee-led-strip-light-m1-matter-faq1",
+        "question": "Which platforms can it pair with?",
+        "answer": "Govee lists Apple HomeKit, Google Home, Amazon Alexa and Samsung SmartThings."
+      },
+      {
+        "_key": "govee-led-strip-light-m1-matter-faq2",
+        "question": "Can it be extended?",
+        "answer": "Govee offers an extension kit to double the 2 m Matter strip length."
+      }
+    ],
+    "seoTitle": "Govee LED Strip Light M1 (Matter Compatible) — specs, compatibility and our verdict | TechBoto",
+    "seoDescription": "Our verdict on the Govee LED Strip Light M1 (Matter Compatible): Matter-compatible Govee LED Strip Light M1 for buyers who want a bright strip that is not tied to one platform with compatibility checks before you buy.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "govee-led-strip-light-m1-matter-src0",
+        "title": "Govee LED Strip Light M1 Matter Compatible announcement",
+        "url": "https://us.govee.com/blogs/news-list/govees-first-matter-compatible-led-strip-light-m1-6-56ft-is-now-available",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-govee-permanent-outdoor-lights-2",
+    "_type": "productProfile",
+    "title": "Govee Permanent Outdoor Lights 2",
+    "slug": {
+      "_type": "slug",
+      "current": "govee-permanent-outdoor-lights-2"
+    },
+    "brandSlug": "govee",
+    "productTypeSlug": "smart-lighting",
+    "modelNumber": "H705D / H705E / H705F",
+    "summary": "We recommend the Govee Permanent Outdoor Lights 2 for roofline lighting you install once and leave up all year, because the IP67 light string supports Matter for platform control alongside the Govee Home app, in length variants for different house widths. Check your regional plug variant and measure your eaves before ordering.",
+    "body": [
+      {
+        "_key": "govee-permanent-outdoor-lights-2-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "govee-permanent-outdoor-lights-2-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "govee-permanent-outdoor-lights-2-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "govee-permanent-outdoor-lights-2-p0s",
+            "_type": "span",
+            "text": "We recommend the Govee Permanent Outdoor Lights 2 for roofline lighting you install once and leave up all year, because the IP67 light string supports Matter for platform control alongside the Govee Home app, in length variants for different house widths. Check your regional plug variant and measure your eaves before ordering.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "govee-permanent-outdoor-lights-2-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "govee-permanent-outdoor-lights-2-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "govee-permanent-outdoor-lights-2-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "govee-permanent-outdoor-lights-2-p1s",
+            "_type": "span",
+            "text": "Confirm ecosystem and protocol support against the verified specifications on this page, and check regional model, voltage and fitting variants before ordering. Missing compatibility information stays Unknown in our checker, never assumed compatible.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [
+      "matter"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Matter"
+    ],
+    "compatibilityNotes": "Govee lists Matter support for the Permanent Outdoor Lights 2; a compatible Matter controller is required for platform control, and feature availability varies by platform. The deterministic checker decides verdicts from verified specs, and missing information stays Unknown.",
+    "setupRequirements": [
+      "Outdoor power outlet matching your regional plug variant",
+      "Wi-Fi network and Govee Home app",
+      "Compatible Matter controller for platform control",
+      "Measured eaves run to choose the H705D, H705E or H705F length"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Govee Permanent Outdoor Lights 2 for roofline lighting you install once and leave up all year, because the IP67 light string supports Matter for platform control alongside the Govee Home app, in length variants for different house widths. Check your regional plug variant and measure your eaves before ordering.",
+      "bestFor": [
+        "Permanent roofline installation for year-round use",
+        "Matter support for smart platform control",
+        "IP67 light string with IP65 control box",
+        "Length variants H705D, H705E and H705F"
+      ],
+      "notFor": [
+        "Regional plug variant must match your country",
+        "Installation along eaves takes planning for power and control-box placement"
+      ]
+    },
+    "strengths": [
+      "Permanent roofline installation for year-round use",
+      "Matter support for smart platform control",
+      "IP67 light string with IP65 control box",
+      "Length variants H705D, H705E and H705F"
+    ],
+    "considerations": [
+      "Regional plug variant must match your country",
+      "Installation along eaves takes planning for power and control-box placement"
+    ],
+    "faqs": [
+      {
+        "_key": "govee-permanent-outdoor-lights-2-faq0",
+        "question": "Does it support Matter?",
+        "answer": "Yes, Govee lists Matter support for the Permanent Outdoor Lights 2."
+      },
+      {
+        "_key": "govee-permanent-outdoor-lights-2-faq1",
+        "question": "What are the model variants?",
+        "answer": "H705D, H705E and H705F are the length variants; choose by your measured roofline run."
+      },
+      {
+        "_key": "govee-permanent-outdoor-lights-2-faq2",
+        "question": "How weatherproof is it?",
+        "answer": "The light string is IP67 and the control box IP65, per Govee's product listing."
+      }
+    ],
+    "seoTitle": "Govee Permanent Outdoor Lights 2 — specs, compatibility and our verdict | TechBoto",
+    "seoDescription": "Our verdict on the Govee Permanent Outdoor Lights 2: Govee Permanent Outdoor Lights 2 for roofline lighting you install once and leave up all year with compatibility checks before you buy.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "govee-permanent-outdoor-lights-2-src0",
+        "title": "Govee Permanent Outdoor Lights 2 official product page",
+        "url": "https://store.govee.com/products/govee-permanent-outdoor-lights-2",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  }
+]
