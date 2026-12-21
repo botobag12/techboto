@@ -581,3 +581,45 @@ export async function getBrandProfileExtras(slug) {
     return data;
   } catch { return null; }
 }
+
+/**
+ * Verified protocol/ecosystem spec rows for every published
+ * smart-home product, keyed by product id — the facet source for
+ * listing filters (protocol, ecosystem). Only verified rows count:
+ * an unverified claim must never make a product appear under a
+ * Matter/Zigbee/Alexa filter. RLS already limits anon reads to
+ * specs of published products. Degrades to an empty map on error
+ * so listing pages still render without facet filters matching.
+ * @returns {Promise<Map<string, Array<object>>>} productId -> spec rows with `key`
+ */
+export async function getPublishedProductFacetSpecs() {
+  try {
+    const supabase = getSupabasePublicClient();
+    const { data, error } = await supabase
+      .from("product_specifications")
+      .select(
+        "product_id, value_text, value_json, value_boolean, value_display, " +
+          "specification_definitions!inner ( key )",
+      )
+      .eq("is_verified", true)
+      .in("specification_definitions.key", [
+        "protocols",
+        "matter_support",
+        "voice_assistants",
+        "smart_home_platforms",
+      ])
+      .range(0, 4999);
+    if (error) throw error;
+    const byProduct = new Map();
+    for (const row of data ?? []) {
+      const key = row.specification_definitions?.key;
+      if (!key) continue;
+      const list = byProduct.get(row.product_id) ?? [];
+      list.push({ ...row, key });
+      byProduct.set(row.product_id, list);
+    }
+    return byProduct;
+  } catch {
+    return new Map();
+  }
+}

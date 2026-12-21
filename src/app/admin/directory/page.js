@@ -154,9 +154,11 @@ async function DirectoryContent({ searchParams }) {
     ? {
         status: parsed.data.status ?? "",
         entityType: parsed.data.entity_type ?? "",
+        q: parsed.data.q ?? "",
+        minQuality: parsed.data.min_quality ?? null,
         page: parsed.data.page,
       }
-    : { status: "", entityType: "", page: 1 };
+    : { status: "", entityType: "", q: "", minQuality: null, page: 1 };
 
   let overview;
   let staging;
@@ -185,6 +187,8 @@ async function DirectoryContent({ searchParams }) {
     const query = new URLSearchParams();
     if (status) query.set("status", status);
     if (filters.entityType) query.set("entity_type", filters.entityType);
+    if (filters.q) query.set("q", filters.q);
+    if (filters.minQuality !== null) query.set("min_quality", String(filters.minQuality));
     const text = query.toString();
     return text ? `/admin/directory?${text}` : "/admin/directory";
   };
@@ -330,6 +334,29 @@ async function DirectoryContent({ searchParams }) {
       </div>
 
       <h3 className="mt-10 text-lg font-semibold text-ink">Staging queue</h3>
+      <form method="get" action="/admin/directory" className="mt-3 flex flex-wrap items-end gap-3" aria-label="Search staging queue">
+        {filters.status ? <input type="hidden" name="status" value={filters.status} /> : null}
+        <label className="flex flex-col gap-1 text-xs font-medium text-muted">
+          Search candidates
+          <input type="search" name="q" defaultValue={filters.q} placeholder="Brand, product, model or slug" inputMode="search" className="rounded-md border border-line px-3 py-2 text-base text-ink" />
+        </label>
+        <label className="flex flex-col gap-1 text-xs font-medium text-muted">
+          Entity
+          <select name="entity_type" defaultValue={filters.entityType} className="rounded-md border border-line bg-white px-2 py-2 text-sm text-ink">
+            <option value="">Brands + products</option>
+            <option value="brand">Brands</option>
+            <option value="product">Products</option>
+          </select>
+        </label>
+        <label className="flex flex-col gap-1 text-xs font-medium text-muted">
+          Min quality
+          <input type="number" name="min_quality" min="0" max="100" defaultValue={filters.minQuality ?? ""} placeholder="0–100" className="w-24 rounded-md border border-line px-3 py-2 text-sm text-ink" />
+        </label>
+        <button type="submit" className="btn-primary px-4 py-2">Filter queue</button>
+        {filters.q || filters.entityType || filters.minQuality !== null ? (
+          <Link href={filters.status ? `/admin/directory?status=${filters.status}` : "/admin/directory"} className="btn-secondary px-4 py-2">Clear search</Link>
+        ) : null}
+      </form>
       <nav aria-label="Candidate status filter" className="mt-3 flex flex-wrap gap-3 text-sm">
         <Link
           href={filterHref("")}
@@ -417,6 +444,16 @@ async function DirectoryContent({ searchParams }) {
               <CandidateActions key="actions" candidate={candidate} />,
             ])}
           />
+          {staging.totalPages > 1 ? (
+            <nav aria-label="Staging queue pages" className="mt-4 flex gap-2 text-sm">
+              {staging.page > 1 ? (
+                <Link className="btn-secondary px-3 py-1.5" href={`${filterHref(filters.status)}${filterHref(filters.status).includes("?") ? "&" : "?"}page=${staging.page - 1}`}>← Previous</Link>
+              ) : null}
+              {staging.page < staging.totalPages ? (
+                <Link className="btn-secondary px-3 py-1.5" href={`${filterHref(filters.status)}${filterHref(filters.status).includes("?") ? "&" : "?"}page=${staging.page + 1}`}>Next →</Link>
+              ) : null}
+            </nav>
+          ) : null}
         </div>
       )}
 

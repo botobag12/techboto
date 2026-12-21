@@ -113,6 +113,8 @@ export const directoryGraduationSchema = z.object({
 export const directoryListSchema = z.object({
   status: z.enum(CANDIDATE_STATUSES).optional(),
   entity_type: z.enum(["brand", "product"]).optional(),
+  q: z.string().trim().max(120).optional().default(""),
+  min_quality: z.coerce.number().int().min(0).max(100).optional(),
   page: z.coerce.number().int().min(1).default(1),
 });
 
@@ -168,19 +170,30 @@ async function countRows(client, table, column, value) {
  * @param {object} [filters]
  * @param {string} [filters.status]
  * @param {string} [filters.entityType] - brand | product.
+ * @param {string} [filters.q] - name/brand/model/slug search.
+ * @param {number} [filters.minQuality] - minimum quality score.
  * @param {number} [filters.page]
  * @param {number} [filters.perPage]
  * @returns {Promise<object>}
  */
 export async function listStagingCandidates(
   client,
-  { status = "", entityType = "", page = 1, perPage = DIRECTORY_PAGE_SIZE } = {},
+  { status = "", entityType = "", q = "", minQuality = null, page = 1, perPage = DIRECTORY_PAGE_SIZE } = {},
 ) {
   const offset = (page - 1) * perPage;
   const apply = (query) => {
     let filtered = query;
     if (status) filtered = filtered.eq("status", status);
     if (entityType) filtered = filtered.eq("entity_type", entityType);
+    if (minQuality !== null && minQuality !== undefined) {
+      filtered = filtered.gte("quality_score", minQuality);
+    }
+    const term = String(q).replace(/[%_,()]/g, " ").trim();
+    if (term) {
+      filtered = filtered.or(
+        `name.ilike.%${term}%,brand_name.ilike.%${term}%,model.ilike.%${term}%,slug.ilike.%${term}%`,
+      );
+    }
     return filtered;
   };
   const countQuery = apply(

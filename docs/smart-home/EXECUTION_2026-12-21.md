@@ -87,3 +87,31 @@ not revert a later publish or primary image.
 - About, disclaimer, methodology, data-accuracy, editorial,
   compatibility, terms, privacy, cookie, affiliate, contact, footer
   and manifest copy updated to the Smart Home directory model.
+
+## Listing filters/search + expansion batch 2 (2026-12-21, later)
+
+- Shared filter engine `src/lib/directory/listing-filters.js` +
+  `ListingFilterBar` (server-rendered GET form, shareable URLs,
+  clean canonicals): search, brand, category, protocol
+  (Matter/Thread/Zigbee/Z-Wave/Wi-Fi/Bluetooth), ecosystem
+  (Alexa/Apple Home/Google Home/SmartThings), relative price band
+  (never exact prices), recorded availability (UK/USA/
+  international; article targeting stays backend-only), listing
+  tier (detailed/basic), sort, pagination 24/page (max 48).
+- Wired into /products and /brands (detailed + basic unified,
+  de-duplicated), /categories (searchable + protocol/ecosystem
+  browse paths), directory API products/brands (same params).
+  Protocol/ecosystem facets for detailed products come only from
+  verified specs; unknown is never shown as supported.
+- Admin /admin/directory staging queue: search, entity filter,
+  minimum quality, pager links (status filter preserved).
+- Expansion batch 2 seed (review/run by Rahat, after batch 1):
+  `supabase/seed/smart-home-directory/03_basic_listings_batch2.sql`
+  then `04_verification_batch2.sql` — 20 brands + 40 products
+  (UK/EU/US/Asia depth from the approved 93-brand pack), basic
+  noindex, official-site sources, no prices/compatibility claims.
+- Verification: 448 tests pass, lint 0 errors on touched files,
+  production build passes; local production /products, /brands,
+  /categories and filtered variants return 200 with filter bar
+  (placeholder Supabase env here, so catalogue rows load on
+  Rahat's machine with real .env.local).

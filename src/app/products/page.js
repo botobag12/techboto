@@ -3,37 +3,173 @@ import Breadcrumbs from "@/components/layout/Breadcrumbs";
 import PageBanner from "@/components/PageBanner";
 import ProductCard from "@/components/products/ProductCard";
 import EmptyState from "@/components/ui/EmptyState";
-import { getCategoryBySlug, getProductTypes, getPublishedProducts } from "@/lib/products/queries";
-import { SMART_HOME_TYPES, matchesSmartHome } from "@/lib/smart-home";
+import Pagination from "@/components/ui/Pagination";
+import ListingFilterBar from "@/components/directory/ListingFilterBar";
 import BasicListingCards from "@/components/directory/BasicListingCards";
+import {
+  getBrands,
+  getCategoryBySlug,
+  getProductTypes,
+  getPublishedProductFacetSpecs,
+  getPublishedProducts,
+} from "@/lib/products/queries";
+import { SMART_HOME_TYPES } from "@/lib/smart-home";
 import { listBasicProductListings, mergeBasicListings } from "@/lib/directory/service";
+import {
+  applyListingFilters,
+  buildListingHref,
+  facetsFromSpecs,
+  parseListingFilters,
+} from "@/lib/directory/listing-filters";
+
 export const revalidate = 60;
-export const metadata = { title:"Smart Home Products Worldwide", description:"Verified smart home products from every brand: specifications, comparisons and compatibility checks.", alternates:{canonical:"/products"} };
-/** All smart-home products, regardless of brand. @param {object} props @param {Promise<{type?:string,q?:string}>} props.searchParams @returns {Promise<import("react").ReactElement>} */
-export default async function ProductsPage({searchParams}){
- const search=await searchParams; const typeSlug=typeof search?.type==="string"?search.type:""; const q=typeof search?.q==="string"?search.q:"";
- let products=[]; let error=false;
- try{
-  const category=await getCategoryBySlug("smart-home");
-  const types=category?await getProductTypes(category.id):[];
-  const type=types.find((t)=>t.slug===typeSlug);
-  products=await getPublishedProducts({productTypeId:type?.id,limit:500,sort:"name-asc"});
-  if(q) products=products.filter((p)=>matchesSmartHome(p,q));
- }catch{ error=true; }
- // Approved basic product listings, labelled and de-duplicated
- // against published products; filtered with the same type/search.
- let basicProducts=mergeBasicListings(products,await listBasicProductListings()).slice(products.length);
- if(typeSlug) basicProducts=basicProducts.filter((p)=>p.productTypeSlug===typeSlug);
- if(q) basicProducts=basicProducts.filter((p)=>matchesSmartHome({name:p.name,model:p.model,brands:{name:p.brandName}},q));
- return <div>
-  <PageBanner title="TechBoto Smart Home Products" subtitle="Every verified smart home product in one place, regardless of brand. Brand is shown on every card; compatibility decides our recommendation." image="/images/banners/categories.webp" imageWidth={2352} imageHeight={1008}/>
-  <div className="mx-auto max-w-6xl px-4 py-12 md:py-16">
-   <Breadcrumbs items={[{label:"Home",href:"/"},{label:"Smart Home Products"}]}/>
-   <div className="mt-6 flex flex-wrap gap-2"><Link className="btn-secondary" href="/products">All smart home</Link>{SMART_HOME_TYPES.map(([slug,name])=><Link key={slug} className="btn-secondary" href={`/products?type=${slug}`}>{name}</Link>)}</div>
-   <p className="mt-6 border-t border-line pt-5 text-sm text-muted">{error?"Products unavailable right now.":`${products.length} smart home product${products.length===1?"":"s"} shown.`}</p>
-   {products.length?<div className="mt-4 grid grid-cols-2 gap-4 lg:grid-cols-4">{products.map((p)=><ProductCard key={p.id} product={p}/>)}</div>:
-   basicProducts.length?null:
-   <div className="mt-8"><EmptyState title="No smart home products found" description="Try another category or search term. New brands and products are added only after official-source verification."/></div>}
-   <BasicListingCards listings={basicProducts} heading="More smart home products" description="These products have a human-approved basic listing from the manufacturer's official website while we verify specifications for their detailed TechBoto profile. Basic listings make no compatibility claim."/>
-  </div></div>;
+export const metadata = {
+  title: "Smart Home Products Worldwide",
+  description:
+    "Verified smart home products from every brand: search and filter by category, brand, protocol, ecosystem, price band and availability.",
+  alternates: { canonical: "/products" },
+};
+
+/**
+ * All smart-home products, regardless of brand — detailed profiles
+ * and human-approved basic listings in one searchable, filterable,
+ * paginated listing. Filter state lives in the URL (shareable);
+ * the clean /products URL stays canonical.
+ * @param {object} props
+ * @param {Promise<object>} props.searchParams
+ * @returns {Promise<import("react").ReactElement>}
+ */
+export default async function ProductsPage({ searchParams }) {
+  const params = await searchParams;
+  let products = [];
+  let brands = [];
+  let facetSpecs = new Map();
+  let typeSlugById = new Map();
+  let error = false;
+  try {
+    const category = await getCategoryBySlug("smart-home");
+    const types = category ? await getProductTypes(category.id) : [];
+    typeSlugById = new Map(types.map((t) => [t.id, t.slug]));
+    [products, brands, facetSpecs] = await Promise.all([
+      getPublishedProducts({ limit: 1000, sort: "name-asc" }),
+      getBrands(),
+      getPublishedProductFacetSpecs(),
+    ]);
+  } catch {
+    error = true;
+  }
+
+  const brandOptions = brands.map((b) => [b.slug, b.name]);
+  const filters = parseListingFilters(params, {
+    typeSlugs: SMART_HOME_TYPES.map(([slug]) => slug),
+    brandSlugs: brandOptions.map(([slug]) => slug),
+  });
+
+  const detailedRows = products.map((p) => {
+    const facets = facetsFromSpecs(facetSpecs.get(p.id));
+    return {
+      kind: "detailed",
+      product: p,
+      name: p.name,
+      slug: p.slug,
+      tier: "detailed",
+      brandSlug: p.brands?.slug ?? null,
+      brandName: p.brands?.name ?? "",
+      typeSlug: typeSlugById.get(p.product_type_id) ?? null,
+      protocols: facets.protocols,
+      ecosystems: facets.ecosystems,
+      pricePosition: p.price_position ?? null,
+      countries: [],
+      searchText: [p.name, p.model, p.tagline, p.brands?.name].filter(Boolean).join(" "),
+      sortName: p.name,
+    };
+  });
+  const basicRows = mergeBasicListings(products, await listBasicProductListings())
+    .slice(products.length)
+    .map((listing) => ({
+      kind: "basic",
+      listing,
+      name: listing.name,
+      slug: listing.slug,
+      tier: "basic",
+      brandSlug: listing.brandSlug,
+      brandName: listing.brandName ?? "",
+      typeSlug: listing.productTypeSlug,
+      protocols: listing.ecosystems ?? [],
+      ecosystems: listing.ecosystems ?? [],
+      pricePosition: null,
+      countries: listing.countries ?? [],
+      searchText: [listing.name, listing.model, listing.brandName, listing.summary]
+        .filter(Boolean)
+        .join(" "),
+      sortName: listing.name,
+    }));
+
+  const result = applyListingFilters([...detailedRows, ...basicRows], filters);
+  const detailedShown = result.items.filter((r) => r.kind === "detailed");
+  const basicShown = result.items.filter((r) => r.kind === "basic").map((r) => r.listing);
+
+  return (
+    <div>
+      <PageBanner
+        title="TechBoto Smart Home Products"
+        subtitle="Every verified smart home product in one place, regardless of brand. Brand is shown on every card; compatibility decides our recommendation."
+        image="/images/banners/categories.webp"
+        imageWidth={2352}
+        imageHeight={1008}
+      />
+      <div className="mx-auto max-w-6xl px-4 py-12 md:py-16">
+        <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "Smart Home Products" }]} />
+        <ListingFilterBar
+          action="/products"
+          filters={filters}
+          searchLabel="Search products, brands or models — e.g. doorbell, Matter lock"
+          brandOptions={brandOptions}
+          typeOptions={SMART_HOME_TYPES.map(([slug, name]) => [slug, name])}
+          showProtocol
+          showEcosystem
+          showPrice
+          showAvailability
+          showTier
+        />
+        <p className="mt-6 border-t border-line pt-5 text-sm text-muted" role="status">
+          {error
+            ? "Products unavailable right now."
+            : `${result.total} smart home product${result.total === 1 ? "" : "s"} match — page ${result.page} of ${result.totalPages}.`}
+        </p>
+        {detailedShown.length ? (
+          <div className="mt-4 grid grid-cols-2 gap-4 lg:grid-cols-4">
+            {detailedShown.map((row) => (
+              <ProductCard key={row.product.id} product={row.product} />
+            ))}
+          </div>
+        ) : null}
+        <BasicListingCards
+          listings={basicShown}
+          heading="Basic listings"
+          description="Human-approved basic listings from the manufacturer's official website while we verify specifications for the detailed TechBoto profile. Basic listings make no compatibility claim."
+        />
+        {!result.items.length && !error ? (
+          <div className="mt-8">
+            <EmptyState
+              title="No smart home products match"
+              description="Try removing a filter or another search term. New brands and products are added only after official-source verification."
+            />
+            <p className="mt-4 text-sm">
+              <Link className="font-medium text-brand" href="/products">
+                Clear all filters →
+              </Link>
+            </p>
+          </div>
+        ) : null}
+        <div className="mt-10">
+          <Pagination
+            page={result.page}
+            totalPages={result.totalPages}
+            buildHref={(page) => buildListingHref("/products", filters, { page })}
+          />
+        </div>
+      </div>
+    </div>
+  );
 }
