@@ -1,0 +1,1555 @@
+[
+  {
+    "_id": "product-profile-avm-fritzbox-7590-ax",
+    "_type": "productProfile",
+    "title": "AVM FRITZ!Box 7590 AX",
+    "slug": {
+      "_type": "slug",
+      "current": "avm-fritzbox-7590-ax"
+    },
+    "brandSlug": "avm-fritz",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "FRITZ!Box 7590 AX",
+    "summary": "DSL router and DECT ULE smart-home base with Wi-Fi 6, FRITZ!OS schedules, scenes and if-then routines for FRITZ! Smart Home devices.",
+    "body": [
+      {
+        "_key": "avm-fritzbox-7590-ax-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "avm-fritzbox-7590-ax-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "avm-fritzbox-7590-ax-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "avm-fritzbox-7590-ax-p0s",
+            "_type": "span",
+            "text": "We recommend the FRITZ!Box 7590 AX as our pick for a DSL household that wants its router to double as the smart-home hub. Its DECT base station runs FRITZ! radiator controls, smart plugs, switches and sensors from FRITZ!OS or the FRITZ!App Smart Home, with schedules, scenes and if-then routines, so there is no separate hub to buy for DECT ULE devices.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "avm-fritzbox-7590-ax-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "avm-fritzbox-7590-ax-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "avm-fritzbox-7590-ax-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "avm-fritzbox-7590-ax-p1s",
+            "_type": "span",
+            "text": "Connection type is the mandatory check: this is a (V)DSL model for lines up to 300 Mbit/s, so confirm your broadband type and provider requirements before ordering, and check the regional variant for your country. It has no built-in Zigbee or Matter radio, so Zigbee devices and Matter voice control need the FRITZ!Smart Gateway, and non-DECT devices must not be assumed compatible.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [],
+    "protocols": [
+      "Wi-Fi",
+      "DECT ULE"
+    ],
+    "compatibilityNotes": "DECT ULE smart-home devices are supported natively; Zigbee and Matter require a FRITZ!Smart Gateway and are otherwise Unknown. Regional DSL and telephony variants differ, so the exact article number and country version must be confirmed. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible (V)DSL line or WAN connection, confirmed with your provider",
+      "Correct regional FRITZ!Box variant",
+      "FRITZ!OS setup via browser or FRITZ!App Smart Home",
+      "FRITZ!Smart Gateway if you need Zigbee or Matter"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the FRITZ!Box 7590 AX as our pick for a DSL household that wants its router to double as the smart-home hub.",
+      "bestFor": [
+        "Router and DECT smart-home hub in one",
+        "FRITZ!OS schedules, scenes and routines",
+        "Wi-Fi 6 with Mesh support"
+      ],
+      "notFor": [
+        "DSL model, not a cable or fibre modem",
+        "No native Zigbee or Matter radio",
+        "Regional variants must be matched"
+      ]
+    },
+    "strengths": [
+      "Router and DECT smart-home hub in one",
+      "FRITZ!OS schedules, scenes and routines",
+      "Wi-Fi 6 with Mesh support"
+    ],
+    "considerations": [
+      "DSL model, not a cable or fibre modem",
+      "No native Zigbee or Matter radio",
+      "Regional variants must be matched"
+    ],
+    "faqs": [
+      {
+        "_key": "avm-fritzbox-7590-ax-faq0",
+        "question": "Does the 7590 AX need a separate smart-home hub?",
+        "answer": "Not for DECT ULE devices: the built-in DECT base station is the hub. Zigbee and Matter need the FRITZ!Smart Gateway."
+      },
+      {
+        "_key": "avm-fritzbox-7590-ax-faq1",
+        "question": "Which broadband does it suit?",
+        "answer": "AVM states (V)DSL up to 300 Mbit/s and ADSL2+, plus a gigabit WAN/LAN port for use behind another modem."
+      },
+      {
+        "_key": "avm-fritzbox-7590-ax-faq2",
+        "question": "Can it control devices by voice?",
+        "answer": "Voice control through Matter controllers requires the FRITZ!Smart Gateway; it is not built into this model."
+      }
+    ],
+    "seoTitle": "AVM FRITZ!Box 7590 AX Review: Our Recommendation and Compatibility Checks",
+    "seoDescription": "Our verdict on the AVM FRITZ!Box 7590 AX: key features, setup requirements, compatibility and the checks to make before buying.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "avm-fritzbox-7590-ax-src0",
+        "title": "FRITZ!Box 7590 AX official product page",
+        "url": "https://fritz.com/en-it/products/fritz-box-7590-ax-20002999",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "avm-fritzbox-7590-ax-src1",
+        "title": "FRITZ! Smart Home official overview",
+        "url": "https://fritz.com/en/pages/smart-home",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-avm-fritzdect-302",
+    "_type": "productProfile",
+    "title": "AVM FRITZ!DECT 302 Radiator Control",
+    "slug": {
+      "_type": "slug",
+      "current": "avm-fritzdect-302"
+    },
+    "brandSlug": "avm-fritz",
+    "productTypeSlug": "smart-thermostat",
+    "modelNumber": "FRITZ!DECT 302 / FRITZ!Smart Thermo 302",
+    "summary": "DECT ULE smart radiator thermostat, now sold as FRITZ!Smart Thermo 302, with per-room schedules controlled from a FRITZ!Box or the FRITZ!App Smart Home.",
+    "body": [
+      {
+        "_key": "avm-fritzdect-302-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "avm-fritzdect-302-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "avm-fritzdect-302-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "avm-fritzdect-302-p0s",
+            "_type": "span",
+            "text": "We recommend the FRITZ!DECT 302, now named FRITZ!Smart Thermo 302, as our pick for FRITZ!Box households heating room by room. Individual schedules heat each radiator independently, settings can be changed remotely in the app, and it pairs with the FRITZ!Smart Control 440 switch or Control 350 window sensor for temperature sensing and open-window response.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "avm-fritzdect-302-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "avm-fritzdect-302-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "avm-fritzdect-302-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "avm-fritzdect-302-p1s",
+            "_type": "span",
+            "text": "It is not a standalone thermostat: it needs a compatible FRITZ!Box with a DECT base station, or a FRITZ!Smart Gateway registered to one, within DECT range of the radiator. Check your radiator valve thread and whether an adapter is needed before ordering, and confirm battery access on your valve, because a valve it cannot physically fit is a mandatory failure.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [],
+    "protocols": [
+      "DECT ULE"
+    ],
+    "compatibilityNotes": "Requires a FRITZ!Box DECT base station (or FRITZ!Smart Gateway on one); it does not connect directly to Wi-Fi, Zigbee or Matter controllers, and Matter voice control is only via the Gateway bridge. Valve fit must be confirmed; otherwise compatibility is Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+    "setupRequirements": [
+      "FRITZ!Box with DECT base station, or FRITZ!Smart Gateway",
+      "Radiator valve fit and adapter checked",
+      "FRITZ!App Smart Home or FRITZ!OS for schedules",
+      "Batteries fitted and DECT range confirmed"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the FRITZ!DECT 302, now named FRITZ!Smart Thermo 302, as our pick for FRITZ!Box households heating room by room.",
+      "bestFor": [
+        "Per-room heating schedules",
+        "Remote control in FRITZ!App Smart Home",
+        "Works with Control 440 and 350 sensors"
+      ],
+      "notFor": [
+        "Needs a FRITZ!Box DECT base",
+        "Radiator valve fit must be checked",
+        "No direct Wi-Fi or Matter radio"
+      ]
+    },
+    "strengths": [
+      "Per-room heating schedules",
+      "Remote control in FRITZ!App Smart Home",
+      "Works with Control 440 and 350 sensors"
+    ],
+    "considerations": [
+      "Needs a FRITZ!Box DECT base",
+      "Radiator valve fit must be checked",
+      "No direct Wi-Fi or Matter radio"
+    ],
+    "faqs": [
+      {
+        "_key": "avm-fritzdect-302-faq0",
+        "question": "Is the FRITZ!DECT 302 the same as the FRITZ!Smart Thermo 302?",
+        "answer": "Yes. AVM renamed its FRITZ!DECT smart-home range to FRITZ!Smart; the 302 radiator control continues under the Thermo name."
+      },
+      {
+        "_key": "avm-fritzdect-302-faq1",
+        "question": "Does it work without a FRITZ!Box?",
+        "answer": "No. It registers to a FRITZ!Box DECT base station, or a FRITZ!Smart Gateway connected to one."
+      },
+      {
+        "_key": "avm-fritzdect-302-faq2",
+        "question": "Can a window sensor turn the heating down?",
+        "answer": "Yes, paired with the FRITZ!Smart Control 350 door/window sensor, routines can respond when a window opens."
+      }
+    ],
+    "seoTitle": "AVM FRITZ!DECT 302 Radiator Control Review: Our Recommendation and Compatibility Checks",
+    "seoDescription": "Our verdict on the AVM FRITZ!DECT 302 Radiator Control: key features, setup requirements, compatibility and the checks to make before buying.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "avm-fritzdect-302-src0",
+        "title": "FRITZ! Smart Home official overview",
+        "url": "https://fritz.com/en/pages/smart-home",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "avm-fritzdect-302-src1",
+        "title": "AVM official FRITZ!Smart renaming announcement",
+        "url": "https://about.fritz.com/en/press/press-releases/2024/09/everything-for-the-smart-home-network-fritzdect-becomes-fritzsmart-ifa-premiere-a-sensor-for-digital-electricity-meters",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-velux-active",
+    "_type": "productProfile",
+    "title": "VELUX ACTIVE with NETATMO",
+    "slug": {
+      "_type": "slug",
+      "current": "velux-active"
+    },
+    "brandSlug": "velux",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "VELUX ACTIVE with NETATMO",
+    "summary": "Indoor-climate control kit with gateway, temperature, humidity and CO2 sensor and departure switch that automates motorised VELUX roof windows, blinds and shutters.",
+    "body": [
+      {
+        "_key": "velux-active-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "velux-active-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "velux-active-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "velux-active-p0s",
+            "_type": "span",
+            "text": "We recommend VELUX ACTIVE with NETATMO as our pick if you already have, or are fitting, motorised VELUX roof windows and want ventilation handled for you. Its sensor monitors temperature, humidity and CO2 and automatically operates connected windows, blinds and shutters, with manual app control, schedules and a departure switch that closes windows as you leave.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "velux-active-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "velux-active-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "velux-active-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "velux-active-p1s",
+            "_type": "span",
+            "text": "It only controls motorised VELUX INTEGRA and io-homecontrol products, so manual windows must be converted or replaced first, and every product must be checked for io-homecontrol compatibility and regional radio version. The gateway needs mains power, 2.4 GHz Wi-Fi in range of both router and windows, and one indoor climate sensor per room you want automated.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [
+      "apple-home",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "io-homecontrol"
+    ],
+    "compatibilityNotes": "Apple Home and Google Assistant voice control are supported through the ACTIVE gateway; other ecosystems are Unknown unless VELUX states them for your region. Only compatible motorised VELUX io-homecontrol windows, blinds and shutters can be automated; manual products are not compatible without conversion. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+    "setupRequirements": [
+      "Motorised VELUX io-homecontrol windows, blinds or shutters",
+      "Gateway on mains power within Wi-Fi and radio range",
+      "2.4 GHz Wi-Fi network",
+      "Indoor climate sensor in each automated room"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend VELUX ACTIVE with NETATMO as our pick if you already have, or are fitting, motorised VELUX roof windows and want ventilation handled for you.",
+      "bestFor": [
+        "Automatic ventilation from CO2, humidity and temperature",
+        "App, schedule and departure-switch control",
+        "Apple Home and Google Assistant support"
+      ],
+      "notFor": [
+        "Only motorised VELUX products can be controlled",
+        "Gateway, Wi-Fi and sensor placement matter",
+        "Manual windows need conversion first"
+      ]
+    },
+    "strengths": [
+      "Automatic ventilation from CO2, humidity and temperature",
+      "App, schedule and departure-switch control",
+      "Apple Home and Google Assistant support"
+    ],
+    "considerations": [
+      "Only motorised VELUX products can be controlled",
+      "Gateway, Wi-Fi and sensor placement matter",
+      "Manual windows need conversion first"
+    ],
+    "faqs": [
+      {
+        "_key": "velux-active-faq0",
+        "question": "What is in the VELUX ACTIVE kit?",
+        "answer": "VELUX lists a gateway, an indoor climate sensor and a departure switch, controlled through the VELUX ACTIVE app; extra sensors and switches can be added."
+      },
+      {
+        "_key": "velux-active-faq1",
+        "question": "Will it work with my existing roof windows?",
+        "answer": "Only if they are motorised VELUX INTEGRA or io-homecontrol models. Manual windows need a motor conversion or replacement."
+      },
+      {
+        "_key": "velux-active-faq2",
+        "question": "Does it work with voice assistants?",
+        "answer": "VELUX supports Apple HomeKit/Siri and Google Assistant voice control through the gateway, subject to regional setup."
+      }
+    ],
+    "seoTitle": "VELUX ACTIVE with NETATMO Review: Our Recommendation and Compatibility Checks",
+    "seoDescription": "Our verdict on the VELUX ACTIVE with NETATMO: key features, setup requirements, compatibility and the checks to make before buying.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "velux-active-src0",
+        "title": "VELUX ACTIVE official overview",
+        "url": "https://www.velux.co.uk/magazine/the-best-smart-home-devices-for-a-healthier-home",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "velux-active-src1",
+        "title": "VELUX ACTIVE official terms and components",
+        "url": "https://www.velux.ie/legal/active-term-of-use",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-velux-integra-roof-window",
+    "_type": "productProfile",
+    "title": "VELUX INTEGRA Roof Window",
+    "slug": {
+      "_type": "slug",
+      "current": "velux-integra-roof-window"
+    },
+    "brandSlug": "velux",
+    "productTypeSlug": "home-automation-device",
+    "modelNumber": "VELUX INTEGRA",
+    "summary": "Solar or electric motorised roof window with wall switch and integrated rain sensor, ready for VELUX App Control or VELUX ACTIVE automation.",
+    "body": [
+      {
+        "_key": "velux-integra-roof-window-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "velux-integra-roof-window-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "velux-integra-roof-window-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "velux-integra-roof-window-p0s",
+            "_type": "span",
+            "text": "We recommend the VELUX INTEGRA roof window as our pick for a loft or extension where the window is out of easy reach. Solar and electric versions open and close from the included wall switch, an integrated rain sensor closes the window when rain starts, and adding VELUX App Control or ACTIVE brings phone control, schedules and automatic ventilation.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "velux-integra-roof-window-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "velux-integra-roof-window-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "velux-integra-roof-window-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "velux-integra-roof-window-p1s",
+            "_type": "span",
+            "text": "Roof fit is the mandatory check: pitch, size, flashing, glazing and whether solar or mains-electric power suits the roof must all be confirmed for your exact roof before ordering, ideally with a VELUX installer or roofer. App and voice control are not built in, they need the VELUX gateway through App Control or ACTIVE, and regional radio versions must match.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [],
+    "protocols": [
+      "io-homecontrol"
+    ],
+    "compatibilityNotes": "Wall-switch control is included; app, Apple Home and Google Assistant control require VELUX App Control or VELUX ACTIVE with its gateway. Compatibility with non-VELUX hubs is Unknown, and roof pitch, size and flashing fit must be confirmed before purchase. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+    "setupRequirements": [
+      "Roof pitch, size and flashing confirmed for your roof",
+      "Solar version, or mains supply for the electric version",
+      "Wall switch pairing, plus VELUX gateway for app control",
+      "Professional roof installation recommended"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the VELUX INTEGRA roof window as our pick for a loft or extension where the window is out of easy reach.",
+      "bestFor": [
+        "Motorised opening for out-of-reach windows",
+        "Integrated rain sensor closes it automatically",
+        "Upgradeable to App Control or ACTIVE"
+      ],
+      "notFor": [
+        "App control needs a VELUX gateway",
+        "Roof pitch, size and flashing must match",
+        "Solar or mains power choice is fixed at order"
+      ]
+    },
+    "strengths": [
+      "Motorised opening for out-of-reach windows",
+      "Integrated rain sensor closes it automatically",
+      "Upgradeable to App Control or ACTIVE"
+    ],
+    "considerations": [
+      "App control needs a VELUX gateway",
+      "Roof pitch, size and flashing must match",
+      "Solar or mains power choice is fixed at order"
+    ],
+    "faqs": [
+      {
+        "_key": "velux-integra-roof-window-faq0",
+        "question": "What is the difference between solar and electric INTEGRA windows?",
+        "answer": "Solar models charge from a panel on the window and need no wiring; electric models are wired to the mains supply."
+      },
+      {
+        "_key": "velux-integra-roof-window-faq1",
+        "question": "Does it close when it rains?",
+        "answer": "Yes, VELUX states solar and electric roof windows include an integrated rain sensor that closes the window when rain is sensed."
+      },
+      {
+        "_key": "velux-integra-roof-window-faq2",
+        "question": "Can I control it from my phone?",
+        "answer": "Yes, by adding VELUX App Control or VELUX ACTIVE with its gateway; the included wall switch works without them."
+      }
+    ],
+    "seoTitle": "VELUX INTEGRA Roof Window Review: Our Recommendation and Compatibility Checks",
+    "seoDescription": "Our verdict on the VELUX INTEGRA Roof Window: key features, setup requirements, compatibility and the checks to make before buying.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "velux-integra-roof-window-src0",
+        "title": "VELUX solar and electric roof windows official page",
+        "url": "https://www.velux.co.uk/products/solar-and-electric-solutions/solar-and-electric-roof-windows",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "velux-integra-roof-window-src1",
+        "title": "VELUX official product overview",
+        "url": "https://www.velux.com/products/product-overview",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-kwikset-halo-touch",
+    "_type": "productProfile",
+    "title": "Kwikset Halo Touch Fingerprint Smart Lock",
+    "slug": {
+      "_type": "slug",
+      "current": "kwikset-halo-touch"
+    },
+    "brandSlug": "kwikset",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "Halo Touch",
+    "summary": "Wi-Fi fingerprint deadbolt storing up to 100 fingerprints for 50 users, with Kwikset app remote control, Alexa and Google Assistant support and a physical key backup.",
+    "body": [
+      {
+        "_key": "kwikset-halo-touch-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "kwikset-halo-touch-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "kwikset-halo-touch-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "kwikset-halo-touch-p0s",
+            "_type": "span",
+            "text": "We recommend the Kwikset Halo Touch as our pick if your household wants keyless entry without remembering codes. A fingerprint locks and unlocks it, fingerprints are stored locally on the lock, built-in Wi-Fi gives remote control and notifications in the Kwikset app with no hub, and Alexa and Google Assistant voice control are supported.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "kwikset-halo-touch-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "kwikset-halo-touch-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "kwikset-halo-touch-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "kwikset-halo-touch-p1s",
+            "_type": "span",
+            "text": "There is no keypad, so guests without an enrolled fingerprint or the app cannot be given a code; households that need guest codes should choose a keypad or touchscreen Halo instead. It needs a password-protected 2.4 GHz Wi-Fi network, four AA batteries and a standard door fit checked against Kwikset's stated dimensions, and Kwikset app products work only in the United States and Canada.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth"
+    ],
+    "compatibilityNotes": "Alexa and Google Assistant work through the Kwikset app over Wi-Fi; Apple Home, Matter and Z-Wave are not supported on this model. Door thickness, backset and bore must be confirmed, and app service is limited to the United States and Canada. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+    "setupRequirements": [
+      "Standard door fit confirmed against Kwikset dimensions",
+      "2.4 GHz Wi-Fi network with WPA2 security",
+      "Kwikset app for setup and fingerprint enrolment",
+      "Four AA batteries"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Kwikset Halo Touch as our pick if your household wants keyless entry without remembering codes.",
+      "bestFor": [
+        "Fingerprint entry, up to 100 prints",
+        "Built-in Wi-Fi, no hub required",
+        "Alexa and Google Assistant voice control"
+      ],
+      "notFor": [
+        "No keypad or guest access codes",
+        "App service limited to US and Canada",
+        "Requires 2.4 GHz Wi-Fi"
+      ]
+    },
+    "strengths": [
+      "Fingerprint entry, up to 100 prints",
+      "Built-in Wi-Fi, no hub required",
+      "Alexa and Google Assistant voice control"
+    ],
+    "considerations": [
+      "No keypad or guest access codes",
+      "App service limited to US and Canada",
+      "Requires 2.4 GHz Wi-Fi"
+    ],
+    "faqs": [
+      {
+        "_key": "kwikset-halo-touch-faq0",
+        "question": "How many fingerprints can the Halo Touch store?",
+        "answer": "Kwikset states up to 100 fingerprints, covering 50 users, stored locally on the lock rather than in the cloud."
+      },
+      {
+        "_key": "kwikset-halo-touch-faq1",
+        "question": "Does it need a hub?",
+        "answer": "No. It connects directly to your 2.4 GHz Wi-Fi network for remote control in the Kwikset app."
+      },
+      {
+        "_key": "kwikset-halo-touch-faq2",
+        "question": "Can guests use an access code?",
+        "answer": "No, there is no keypad. Guests need an enrolled fingerprint, app access or the physical key."
+      }
+    ],
+    "seoTitle": "Kwikset Halo Touch Fingerprint Smart Lock Review: Our Recommendation and Compatibility Checks",
+    "seoDescription": "Our verdict on the Kwikset Halo Touch Fingerprint Smart Lock: key features, setup requirements, compatibility and the checks to make before buying.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "kwikset-halo-touch-src0",
+        "title": "Kwikset Halo Touch official announcement",
+        "url": "https://www.kwikset.com/about-kwikset/news-press/press-releases/2020/01/03/kwikset-announces-new-halo-touch-fingerprint-smart-lock-at-ces-2020",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "kwikset-halo-touch-src1",
+        "title": "Kwikset Halo official FAQs",
+        "url": "https://www.kwikset.com/support/answers/halo-faqs",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-kwikset-home-connect-620",
+    "_type": "productProfile",
+    "title": "Kwikset Home Connect 620 Smart Lock",
+    "slug": {
+      "_type": "slug",
+      "current": "kwikset-home-connect-620"
+    },
+    "brandSlug": "kwikset",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "Home Connect 620",
+    "summary": "Z-Wave keypad deadbolt with S2 security and SmartStart enrolment for home-automation hubs, SmartKey re-keying and a physical key backup.",
+    "body": [
+      {
+        "_key": "kwikset-home-connect-620-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "kwikset-home-connect-620-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "kwikset-home-connect-620-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "kwikset-home-connect-620-p0s",
+            "_type": "span",
+            "text": "We recommend the Kwikset Home Connect 620 as our pick for a household already running a Z-Wave hub. It is built for that system, with a keypad for code entry, one-touch locking, auto-lock, SmartKey re-keying in under a minute and remote control through your automation platform once enrolled, including Alexa or Google Assistant where your hub provides them.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "kwikset-home-connect-620-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "kwikset-home-connect-620-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "kwikset-home-connect-620-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "kwikset-home-connect-620-p1s",
+            "_type": "span",
+            "text": "A compatible Z-Wave hub or panel is mandatory: without one the smart features do not work, and the Z-Wave region and hub support for S2 and SmartStart must be checked before buying. Confirm door thickness, backset and bolt-hole depth, fit four AA batteries, and note the interior assembly is not intended for full outdoor use such as gates.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Z-Wave"
+    ],
+    "compatibilityNotes": "Alexa and Google Assistant work only through a compatible home-automation system, not directly. A Z-Wave hub in the correct regional frequency is required; without one, smart compatibility is not established, and door fit must be confirmed. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible Z-Wave hub or panel in your region",
+      "Door thickness, backset and bolt-hole depth checked",
+      "Four AA batteries",
+      "Entry-door installation, interior side indoors"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Kwikset Home Connect 620 as our pick for a household already running a Z-Wave hub.",
+      "bestFor": [
+        "Purpose-built for Z-Wave automation systems",
+        "Keypad codes with one-touch locking",
+        "SmartKey re-keying without a locksmith"
+      ],
+      "notFor": [
+        "Useless smart features without a Z-Wave hub",
+        "Voice control depends on your hub",
+        "Z-Wave region must match your system"
+      ]
+    },
+    "strengths": [
+      "Purpose-built for Z-Wave automation systems",
+      "Keypad codes with one-touch locking",
+      "SmartKey re-keying without a locksmith"
+    ],
+    "considerations": [
+      "Useless smart features without a Z-Wave hub",
+      "Voice control depends on your hub",
+      "Z-Wave region must match your system"
+    ],
+    "faqs": [
+      {
+        "_key": "kwikset-home-connect-620-faq0",
+        "question": "Does the Home Connect 620 need a hub?",
+        "answer": "Yes. It is a Z-Wave lock and needs a compatible Z-Wave hub or home-automation panel for remote and voice control."
+      },
+      {
+        "_key": "kwikset-home-connect-620-faq1",
+        "question": "How is it powered?",
+        "answer": "Kwikset states four AA batteries; there is no hardwiring."
+      },
+      {
+        "_key": "kwikset-home-connect-620-faq2",
+        "question": "Can I re-key it to my existing key?",
+        "answer": "Yes, its SmartKey cylinder can be re-keyed to an existing Kwikset key following Kwikset's instructions."
+      }
+    ],
+    "seoTitle": "Kwikset Home Connect 620 Smart Lock Review: Our Recommendation and Compatibility Checks",
+    "seoDescription": "Our verdict on the Kwikset Home Connect 620 Smart Lock: key features, setup requirements, compatibility and the checks to make before buying.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "kwikset-home-connect-620-src0",
+        "title": "Kwikset official literature and sell sheets",
+        "url": "https://www.kwikset.com/trade-professionals/resources/literature",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "kwikset-home-connect-620-src1",
+        "title": "Kwikset Halo Keypad official page listing Home Connect 620",
+        "url": "https://www.kwikset.com/products/detail/halo-keypad-wi-fi-enabled-smart-lock?variant=938-wifi-kypd-11p",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-level-lock-plus",
+    "_type": "productProfile",
+    "title": "Level Level Lock+ Smart Lock",
+    "slug": {
+      "_type": "slug",
+      "current": "level-lock-plus"
+    },
+    "brandSlug": "level",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "Level Lock+ (Matter)",
+    "summary": "Compact full-replacement deadbolt hidden inside the door, with Apple home keys, Matter-over-Thread, Bluetooth, Level app control and a physical key.",
+    "body": [
+      {
+        "_key": "level-lock-plus-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "level-lock-plus-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "level-lock-plus-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "level-lock-plus-p0s",
+            "_type": "span",
+            "text": "We recommend the Level Lock+ as our pick if you want a smart lock that still looks like an ordinary deadbolt. The mechanism sits inside the door, Apple home keys let you tap an iPhone or Apple Watch to unlock, Matter-over-Thread connects it to Apple Home, Google Home, Alexa or SmartThings, and the Level app, optional keypad, key fobs and physical key give further ways in.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "level-lock-plus-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "level-lock-plus-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "level-lock-plus-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "level-lock-plus-p1s",
+            "_type": "span",
+            "text": "Exact version matters: confirm you are buying the Matter model or that an earlier Lock+ has received the Matter firmware update, and check your door against Level's American standard deadbolt requirements before ordering. Remote access needs a Matter-over-Thread hub or the Level Connect Wi-Fi Bridge, home keys need a compatible iPhone or Apple Watch, and power is a CR2 battery.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [
+      "apple-home",
+      "google-home",
+      "alexa",
+      "smartthings",
+      "matter"
+    ],
+    "protocols": [
+      "Bluetooth",
+      "Thread",
+      "Matter",
+      "NFC"
+    ],
+    "compatibilityNotes": "Matter-over-Thread works with Apple Home, Google Home, Alexa and SmartThings subject to a compatible Thread hub/controller and firmware; without one, remote compatibility is Unknown. Apple home keys require a compatible iPhone or Apple Watch, and door fit must be confirmed. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+    "setupRequirements": [
+      "American standard deadbolt door fit confirmed",
+      "Matter-over-Thread hub or Level Connect for remote access",
+      "Level Home app for setup",
+      "CR2 battery; compatible iPhone or Apple Watch for home keys"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Level Lock+ as our pick if you want a smart lock that still looks like an ordinary deadbolt.",
+      "bestFor": [
+        "Invisible design inside the door",
+        "Apple home keys tap-to-unlock",
+        "Matter-over-Thread across major platforms"
+      ],
+      "notFor": [
+        "Remote access needs a Thread hub or bridge",
+        "Exact Matter version or firmware must be checked",
+        "CR2 battery, not AA"
+      ]
+    },
+    "strengths": [
+      "Invisible design inside the door",
+      "Apple home keys tap-to-unlock",
+      "Matter-over-Thread across major platforms"
+    ],
+    "considerations": [
+      "Remote access needs a Thread hub or bridge",
+      "Exact Matter version or firmware must be checked",
+      "CR2 battery, not AA"
+    ],
+    "faqs": [
+      {
+        "_key": "level-lock-plus-faq0",
+        "question": "Does the Level Lock+ support Matter?",
+        "answer": "The current Level Lock+ (Matter) does, over Thread, and Level offered a Matter firmware update for earlier Lock+ owners; check the exact unit and firmware."
+      },
+      {
+        "_key": "level-lock-plus-faq1",
+        "question": "What do I need for remote access?",
+        "answer": "A Matter-over-Thread hub/controller for your platform, or the Level Connect Wi-Fi Bridge."
+      },
+      {
+        "_key": "level-lock-plus-faq2",
+        "question": "Can guests use a code?",
+        "answer": "Yes, with the optional Level Keypad, sold separately; the lock itself has no keypad."
+      }
+    ],
+    "seoTitle": "Level Level Lock+ Smart Lock Review: Our Recommendation and Compatibility Checks",
+    "seoDescription": "Our verdict on the Level Level Lock+ Smart Lock: key features, setup requirements, compatibility and the checks to make before buying.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "level-lock-plus-src0",
+        "title": "Level Lock+ Matter official announcement",
+        "url": "https://level.co/press/introducing-level-lock-matter-the-worlds-most-advanced-smart-lock/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "level-lock-plus-src1",
+        "title": "Level Lock+ home keys official announcement",
+        "url": "https://level.co/news/the-next-generation-of-the-worlds-smallest-most-advanced-smart-lock-now-featuring-apple-home-keys-2/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-level-bolt",
+    "_type": "productProfile",
+    "title": "Level Level Bolt Retrofit Smart Deadbolt",
+    "slug": {
+      "_type": "slug",
+      "current": "level-bolt"
+    },
+    "brandSlug": "level",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "Level Bolt (Matter)",
+    "summary": "Invisible retrofit that motorizes an existing American standard deadbolt from inside the door, keeping your exterior hardware and keys, with Matter-over-Thread.",
+    "body": [
+      {
+        "_key": "level-bolt-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "level-bolt-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "level-bolt-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "level-bolt-p0s",
+            "_type": "span",
+            "text": "We recommend the Level Bolt as our pick if you like your existing door hardware and keys and want them made smart invisibly. It installs inside the door behind your current deadbolt, adds Level app control and Matter-over-Thread for Apple Home, Google Home, Alexa and SmartThings, and the physical key keeps working exactly as before.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "level-bolt-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "level-bolt-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "level-bolt-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "level-bolt-p1s",
+            "_type": "span",
+            "text": "Your existing deadbolt must be a compatible American standard model, so run Level's compatibility check for your exact lock and door before ordering; an incompatible deadbolt is a mandatory failure. Remote access needs a Matter-over-Thread hub or Level Connect bridge, there is no tap-to-unlock on your existing exterior, guest codes need the optional keypad, and power is a CR2 battery.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [
+      "apple-home",
+      "google-home",
+      "alexa",
+      "smartthings",
+      "matter"
+    ],
+    "protocols": [
+      "Bluetooth",
+      "Thread",
+      "Matter"
+    ],
+    "compatibilityNotes": "Matter-over-Thread remote control requires a compatible hub/controller or Level Connect; otherwise only Bluetooth app and key access are established. Existing deadbolt compatibility must be confirmed with Level's guide, and Apple home key tap-to-unlock is not available on Bolt. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible American standard deadbolt confirmed",
+      "Matter-over-Thread hub or Level Connect for remote access",
+      "Level Home app for setup",
+      "CR2 battery; optional Level Keypad for guest codes"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Level Bolt as our pick if you like your existing door hardware and keys and want them made smart invisibly.",
+      "bestFor": [
+        "Keeps your existing hardware and keys",
+        "Invisible retrofit inside the door",
+        "Matter-over-Thread across major platforms"
+      ],
+      "notFor": [
+        "Existing deadbolt must be compatible",
+        "No tap-to-unlock on the exterior",
+        "Remote access needs a hub or bridge"
+      ]
+    },
+    "strengths": [
+      "Keeps your existing hardware and keys",
+      "Invisible retrofit inside the door",
+      "Matter-over-Thread across major platforms"
+    ],
+    "considerations": [
+      "Existing deadbolt must be compatible",
+      "No tap-to-unlock on the exterior",
+      "Remote access needs a hub or bridge"
+    ],
+    "faqs": [
+      {
+        "_key": "level-bolt-faq0",
+        "question": "Do I keep my existing keys with Level Bolt?",
+        "answer": "Yes. Bolt motorizes your existing deadbolt from inside the door, so your exterior hardware and keys stay the same."
+      },
+      {
+        "_key": "level-bolt-faq1",
+        "question": "What do I need for remote access?",
+        "answer": "A Matter-over-Thread hub/controller, or the Level Connect Wi-Fi Bridge; Bluetooth app control works nearby without them."
+      },
+      {
+        "_key": "level-bolt-faq2",
+        "question": "Can guests use a code?",
+        "answer": "Yes, with the optional Level Keypad mounted near the door, sold separately."
+      }
+    ],
+    "seoTitle": "Level Level Bolt Retrofit Smart Deadbolt Review: Our Recommendation and Compatibility Checks",
+    "seoDescription": "Our verdict on the Level Level Bolt Retrofit Smart Deadbolt: key features, setup requirements, compatibility and the checks to make before buying.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "level-bolt-src0",
+        "title": "Level Bolt official product page",
+        "url": "https://level.co:443/level-bolt/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "level-bolt-src1",
+        "title": "Level official support and compatibility articles",
+        "url": "https://www.level.co/support/articles",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-leviton-decora-smart-dimmer",
+    "_type": "productProfile",
+    "title": "Leviton Decora Smart Wi-Fi Dimmer",
+    "slug": {
+      "_type": "slug",
+      "current": "leviton-decora-smart-dimmer"
+    },
+    "brandSlug": "leviton",
+    "productTypeSlug": "smart-dimmer",
+    "modelNumber": "D36HD",
+    "summary": "In-wall Wi-Fi dimmer with My Leviton app control, Matter, Alexa, Google Home, Apple Home and SmartThings support, for dimmable LED, CFL, incandescent and MLV loads.",
+    "body": [
+      {
+        "_key": "leviton-decora-smart-dimmer-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "leviton-decora-smart-dimmer-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "leviton-decora-smart-dimmer-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "leviton-decora-smart-dimmer-p0s",
+            "_type": "span",
+            "text": "We recommend the Leviton Decora Smart Wi-Fi Dimmer, model D36HD, as our pick for a wired lighting circuit you want in every major ecosystem. It dims from the wall, the My Leviton app or by voice, is Matter-ready out of the box, and supports schedules, preset levels and fade rates without a hub, with wired or wire-free companions for multi-location control.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "leviton-decora-smart-dimmer-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "leviton-decora-smart-dimmer-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "leviton-decora-smart-dimmer-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "leviton-decora-smart-dimmer-p1s",
+            "_type": "span",
+            "text": "Wiring is the mandatory check: it needs a neutral wire, a 120 V North American circuit and a load within Leviton's ratings, and it is not compatible with standard 3-way switches, so multi-location circuits need Leviton companions. Confirm bulb and fixture dimming compatibility, use a qualified electrician where required, and check the 2.4 GHz Wi-Fi signal at the wallbox.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "apple-home",
+      "smartthings",
+      "matter"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth",
+      "Matter"
+    ],
+    "compatibilityNotes": "Matter, Alexa, Google Home, Apple Home and SmartThings are supported subject to controller and firmware requirements; Apple Home remote control needs an Apple home hub. Neutral wire, voltage, region and load type must match Leviton's ratings or compatibility is Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+    "setupRequirements": [
+      "Neutral wire in the wallbox",
+      "120 V circuit and load within Leviton ratings",
+      "2.4 GHz Wi-Fi network and My Leviton app",
+      "Leviton companions for multi-location control"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Leviton Decora Smart Wi-Fi Dimmer, model D36HD, as our pick for a wired lighting circuit you want in every major ecosystem.",
+      "bestFor": [
+        "Matter-ready, no hub required",
+        "Alexa, Google, Apple and SmartThings support",
+        "Schedules, presets and fade rates"
+      ],
+      "notFor": [
+        "Neutral wire required",
+        "North American 120 V wiring only",
+        "Not for standard 3-way switches"
+      ]
+    },
+    "strengths": [
+      "Matter-ready, no hub required",
+      "Alexa, Google, Apple and SmartThings support",
+      "Schedules, presets and fade rates"
+    ],
+    "considerations": [
+      "Neutral wire required",
+      "North American 120 V wiring only",
+      "Not for standard 3-way switches"
+    ],
+    "faqs": [
+      {
+        "_key": "leviton-decora-smart-dimmer-faq0",
+        "question": "Does the D36HD need a hub?",
+        "answer": "No. It connects to 2.4 GHz Wi-Fi for the My Leviton app and is Matter-ready for a compatible Matter controller."
+      },
+      {
+        "_key": "leviton-decora-smart-dimmer-faq1",
+        "question": "Does it need a neutral wire?",
+        "answer": "Yes. If your wallbox has no neutral, Leviton's No-Neutral dimmer with its Wi-Fi Bridge is the alternative to check."
+      },
+      {
+        "_key": "leviton-decora-smart-dimmer-faq2",
+        "question": "What loads can it dim?",
+        "answer": "Leviton rates it for dimmable LED, CFL and incandescent loads and MLV loads within the stated wattage limits; check your fixture first."
+      }
+    ],
+    "seoTitle": "Leviton Decora Smart Wi-Fi Dimmer Review: Our Recommendation and Compatibility Checks",
+    "seoDescription": "Our verdict on the Leviton Decora Smart Wi-Fi Dimmer: key features, setup requirements, compatibility and the checks to make before buying.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "leviton-decora-smart-dimmer-src0",
+        "title": "Leviton D36HD official product page",
+        "url": "https://leviton.com/products/d36hd-1bw",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "leviton-decora-smart-dimmer-src1",
+        "title": "Leviton Decora Smart official overview",
+        "url": "https://leviton.com/automation",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-leviton-decora-smart-switch",
+    "_type": "productProfile",
+    "title": "Leviton Decora Smart Wi-Fi Switch",
+    "slug": {
+      "_type": "slug",
+      "current": "leviton-decora-smart-switch"
+    },
+    "brandSlug": "leviton",
+    "productTypeSlug": "smart-switch",
+    "modelNumber": "D315S",
+    "summary": "15 A in-wall Wi-Fi switch with My Leviton app scheduling and sunrise/sunset automation for lights, fans and motor loads, with Alexa, Google and Apple support.",
+    "body": [
+      {
+        "_key": "leviton-decora-smart-switch-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "leviton-decora-smart-switch-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "leviton-decora-smart-switch-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "leviton-decora-smart-switch-p0s",
+            "_type": "span",
+            "text": "We recommend the Leviton Decora Smart Wi-Fi Switch, model D315S, as our pick for a circuit that needs reliable on/off control rather than dimming, such as porch lights on a sunrise and sunset schedule, exhaust fans or other motor loads within its 15 A rating. The My Leviton app, voice assistants and companion switches cover control from anywhere and from extra wall locations.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "leviton-decora-smart-switch-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "leviton-decora-smart-switch-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "leviton-decora-smart-switch-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "leviton-decora-smart-switch-p1s",
+            "_type": "span",
+            "text": "Wiring is the mandatory check: it needs a neutral wire and a 120 V North American circuit, the load must be within Leviton's 15 A and motor ratings, and multi-location control needs Leviton wired or Anywhere companions rather than standard 3-way switches. Matter availability depends on model firmware, so treat Matter as Unknown until the checker confirms your exact unit, and use a qualified electrician where required.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "apple-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth"
+    ],
+    "compatibilityNotes": "Alexa, Google Home, Apple Home and SmartThings work through My Leviton integrations subject to account and hub requirements; Matter support depends on the exact model and firmware and is Unknown until confirmed. Neutral wire, voltage, region and load rating must match or compatibility is not established. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+    "setupRequirements": [
+      "Neutral wire in the wallbox",
+      "120 V circuit, load within 15 A rating",
+      "2.4 GHz Wi-Fi network and My Leviton app",
+      "Leviton companions for multi-location control"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Leviton Decora Smart Wi-Fi Switch, model D315S, as our pick for a circuit that needs reliable on/off control rather than dimming, such as porch lights on a sunrise and sunset schedule, exhaust fans or other motor loads within its 15 A rating.",
+      "bestFor": [
+        "15 A rating covers fans and motor loads",
+        "Sunrise, sunset and schedule automation",
+        "No hub required for app control"
+      ],
+      "notFor": [
+        "Neutral wire required",
+        "North American 120 V wiring only",
+        "Matter depends on exact firmware"
+      ]
+    },
+    "strengths": [
+      "15 A rating covers fans and motor loads",
+      "Sunrise, sunset and schedule automation",
+      "No hub required for app control"
+    ],
+    "considerations": [
+      "Neutral wire required",
+      "North American 120 V wiring only",
+      "Matter depends on exact firmware"
+    ],
+    "faqs": [
+      {
+        "_key": "leviton-decora-smart-switch-faq0",
+        "question": "What can the D315S switch control?",
+        "answer": "Leviton rates it up to 15 A for lights and general loads, including ceiling and exhaust fans and motor loads within the stated limits."
+      },
+      {
+        "_key": "leviton-decora-smart-switch-faq1",
+        "question": "Does it need a neutral wire?",
+        "answer": "Yes. Homes without a neutral should check Leviton's No-Neutral switch with its Wi-Fi Bridge instead."
+      },
+      {
+        "_key": "leviton-decora-smart-switch-faq2",
+        "question": "Does it support Matter?",
+        "answer": "That depends on the exact model and firmware; confirm it in the checker rather than assuming, as earlier Decora Smart models gained Matter by update."
+      }
+    ],
+    "seoTitle": "Leviton Decora Smart Wi-Fi Switch Review: Our Recommendation and Compatibility Checks",
+    "seoDescription": "Our verdict on the Leviton Decora Smart Wi-Fi Switch: key features, setup requirements, compatibility and the checks to make before buying.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "leviton-decora-smart-switch-src0",
+        "title": "Leviton official smart lighting guide",
+        "url": "https://leviton.com/support/literature/blogs/best-smart-lighting-solutions-by-use-case",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "leviton-decora-smart-switch-src1",
+        "title": "Leviton Decora Smart official overview",
+        "url": "https://leviton.com/automation",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  }
+]

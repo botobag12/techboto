@@ -1,0 +1,1546 @@
+[
+  {
+    "_id": "product-profile-lightwave-smart-dimmer",
+    "_type": "productProfile",
+    "title": "Lightwave Smart Dimmer (1 Gang)",
+    "slug": {
+      "_type": "slug",
+      "current": "lightwave-smart-dimmer"
+    },
+    "brandSlug": "lightwave",
+    "productTypeSlug": "smart-dimmer",
+    "modelNumber": "LP21MK2",
+    "summary": "Retrofit UK smart dimmer for dimmable LED lighting that works with or without a neutral and gains app, timer and voice control through the Link Plus hub.",
+    "body": [
+      {
+        "_key": "lightwave-smart-dimmer-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "lightwave-smart-dimmer-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "lightwave-smart-dimmer-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "lightwave-smart-dimmer-p0s",
+            "_type": "span",
+            "text": "We recommend the Lightwave Smart Dimmer if you want to make existing UK lighting smart without rewiring for a neutral. It replaces a standard switch, works with dimmable LED lamps, and through the Link Plus hub adds app control, timers, scenes and Alexa, Google Assistant and Apple HomeKit voice control. It is our pick for UK retrofit homes that prefer a proper wall dimmer over smart bulbs.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "lightwave-smart-dimmer-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "lightwave-smart-dimmer-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "lightwave-smart-dimmer-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "lightwave-smart-dimmer-p1s",
+            "_type": "span",
+            "text": "Check the back box and lamp load first: Lightwave states a standard 35mm back box for flush fitting, and your lamps must be dimmable and within the dimmer's rated load in the current manual. A neutral is optional, not required, but app, voice, timer and automation features require the Link Plus hub; without it, it works only as a conventional dimmer. Exact lamp compatibility beyond dimmable LED guidance is Unknown until checked against Lightwave's current compatibility information.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "apple-home"
+    ],
+    "protocols": [
+      "LightwaveRF"
+    ],
+    "compatibilityNotes": "App, voice, timer and automation control require the Lightwave Link Plus hub. Lightwave lists Alexa, Google Assistant and Apple HomeKit control through the hub. The dimmer is for dimmable LED lamps and works with or without a neutral; back-box depth and lamp load must be confirmed. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Standard 35mm back box for flush fitting",
+      "Dimmable LED lamps within the rated load",
+      "Link Plus hub for app, voice and automations",
+      "Lightwave app for setup"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Lightwave Smart Dimmer for UK homes that want retrofit wall dimming without a neutral, provided the back box, lamp type and load check out and a Link Plus hub is part of the plan.",
+      "bestFor": [
+        "Works with or without a neutral",
+        "Retrofit replacement for a standard UK switch",
+        "App, scene and voice control through Link Plus"
+      ],
+      "notFor": [
+        "Link Plus hub required for smart features",
+        "Dimmable lamps and rated load must be checked",
+        "35mm back box needed for flush fitting"
+      ]
+    },
+    "strengths": [
+      "Works with or without a neutral",
+      "Retrofit replacement for a standard UK switch",
+      "App, scene and voice control through Link Plus"
+    ],
+    "considerations": [
+      "Link Plus hub required for smart features",
+      "Dimmable lamps and rated load must be checked",
+      "35mm back box needed for flush fitting"
+    ],
+    "faqs": [
+      {
+        "_key": "lightwave-smart-dimmer-faq0",
+        "question": "Does the Lightwave Smart Dimmer need a neutral wire?",
+        "answer": "No. Lightwave states its smart dimmers work both with and without a neutral connection."
+      },
+      {
+        "_key": "lightwave-smart-dimmer-faq1",
+        "question": "Does it need a hub?",
+        "answer": "For app, voice, timer and automation control, yes: the Link Plus hub is required. Without it, it works as a conventional dimmer."
+      },
+      {
+        "_key": "lightwave-smart-dimmer-faq2",
+        "question": "Which voice assistants does it support?",
+        "answer": "Through Link Plus, Lightwave lists Amazon Alexa, Google Assistant and Apple HomeKit."
+      }
+    ],
+    "seoTitle": "Lightwave Smart Dimmer (1 Gang) Review: Our Recommendation and Compatibility Checks",
+    "seoDescription": "Our verdict on the Lightwave Smart Dimmer (1 Gang): key features, setup requirements, compatibility and the checks to make before buying.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "lightwave-smart-dimmer-src0",
+        "title": "Lightwave Smart Dimmer official product page",
+        "url": "https://lightwaverf.com/products/l21-smart-dimmer",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "lightwave-smart-dimmer-src1",
+        "title": "Lightwave Smart Power official page",
+        "url": "https://lightwaverf.com/pages/smart-power",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-lightwave-link-plus",
+    "_type": "productProfile",
+    "title": "Lightwave Link Plus Hub",
+    "slug": {
+      "_type": "slug",
+      "current": "lightwave-link-plus"
+    },
+    "brandSlug": "lightwave",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "L2",
+    "summary": "Ethernet hub at the centre of the Lightwave system, enabling app, automation and Alexa, Google Assistant and Apple HomeKit control of Lightwave devices.",
+    "body": [
+      {
+        "_key": "lightwave-link-plus-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "lightwave-link-plus-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "lightwave-link-plus-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "lightwave-link-plus-p0s",
+            "_type": "span",
+            "text": "We recommend the Link Plus if you are building a Lightwave system, because it is the part that makes the dimmers, sockets and relays smart. It plugs into your broadband router, enables control from anywhere in the Lightwave app, and adds timers, scenes, triggers and voice control through Alexa, Google Assistant and Apple HomeKit. It is our pick as the single hub for a UK Lightwave retrofit, and Lightwave states one hub can control hundreds of its devices in a property.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "lightwave-link-plus-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "lightwave-link-plus-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "lightwave-link-plus-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "lightwave-link-plus-p1s",
+            "_type": "span",
+            "text": "Budget for the hub as part of the system, not an optional extra: Smart Series devices need it for app and voice control. It needs an internet connection and a router connection by ethernet cable, and Lightwave is a proprietary radio system, so compatibility with non-Lightwave devices is limited to the integrations Lightwave lists; anything not listed, including Matter, is Unknown and must not be assumed. It is backward compatible with first-generation Connect Series devices according to Lightwave.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "apple-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Ethernet",
+      "LightwaveRF"
+    ],
+    "compatibilityNotes": "Link Plus is required for app and voice control of Lightwave Smart Series devices and is backward compatible with first-generation Connect Series devices. Alexa, Google Assistant, Apple HomeKit and Samsung SmartThings are listed by Lightwave on its system pages; unlisted integrations are Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Broadband router with a free ethernet connection",
+      "Internet connection",
+      "Lightwave app for setup",
+      "Lightwave devices to control"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Link Plus as the required hub for a Lightwave system, provided you accept a proprietary Lightwave radio system and have a wired router connection available.",
+      "bestFor": [
+        "Enables app, timer, scene and automation control",
+        "Alexa, Google Assistant and Apple HomeKit voice control",
+        "Backward compatible with Connect Series devices"
+      ],
+      "notFor": [
+        "Required, not optional, for smart control",
+        "Proprietary system; unlisted integrations are Unknown",
+        "Needs ethernet and internet connection"
+      ]
+    },
+    "strengths": [
+      "Enables app, timer, scene and automation control",
+      "Alexa, Google Assistant and Apple HomeKit voice control",
+      "Backward compatible with Connect Series devices"
+    ],
+    "considerations": [
+      "Required, not optional, for smart control",
+      "Proprietary system; unlisted integrations are Unknown",
+      "Needs ethernet and internet connection"
+    ],
+    "faqs": [
+      {
+        "_key": "lightwave-link-plus-faq0",
+        "question": "Do Lightwave devices work without Link Plus?",
+        "answer": "They work as conventional switches and sockets, but app, voice, timer and automation control require the Link Plus hub."
+      },
+      {
+        "_key": "lightwave-link-plus-faq1",
+        "question": "How does Link Plus connect?",
+        "answer": "It plugs into an existing broadband router; Lightwave states an internet connection is required and an ethernet cable is included."
+      },
+      {
+        "_key": "lightwave-link-plus-faq2",
+        "question": "Does Link Plus work with older Lightwave devices?",
+        "answer": "Lightwave states it is backward compatible with first-generation Connect Series devices, with a migration assistant in the app."
+      }
+    ],
+    "seoTitle": "Lightwave Link Plus Hub Review: Our Recommendation and Compatibility Checks",
+    "seoDescription": "Our verdict on the Lightwave Link Plus Hub: key features, setup requirements, compatibility and the checks to make before buying.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "lightwave-link-plus-src0",
+        "title": "Lightwave Link Plus official product page",
+        "url": "https://lightwaverf.com/collections/eon-kits-none-l-p/products/link-plus",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "lightwave-link-plus-src1",
+        "title": "Lightwave Accessories official page",
+        "url": "https://lightwaverf.com/pages/accessories",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-heatmiser-neostat",
+    "_type": "productProfile",
+    "title": "Heatmiser neoStat v3",
+    "slug": {
+      "_type": "slug",
+      "current": "heatmiser-neostat"
+    },
+    "brandSlug": "heatmiser",
+    "productTypeSlug": "smart-thermostat",
+    "modelNumber": "neoStat v3",
+    "summary": "230V mains-powered smart room thermostat for radiator and water underfloor heating zones, with app control when paired to a neoHub.",
+    "body": [
+      {
+        "_key": "heatmiser-neostat-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "heatmiser-neostat-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "heatmiser-neostat-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "heatmiser-neostat-p0s",
+            "_type": "span",
+            "text": "We recommend the neoStat v3 for wired UK heating zones where a permanent mains-powered thermostat is the right fit. It works as a standalone programmable thermostat and, paired to a neoHub, adds app control from anywhere, self-learning preheat and mesh networking in which each mains-powered neoStat relays signals for the system. It is our pick for multi-zone radiator or wet underfloor heating when an installer confirms the wiring and zone design.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "heatmiser-neostat-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "heatmiser-neostat-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "heatmiser-neostat-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "heatmiser-neostat-p1s",
+            "_type": "span",
+            "text": "Variant choice is the mandatory check: the standard neoStat v3 is 230V with a 3A maximum current, while electric floor heating, hot-water changeover and 12V systems need the neoStat-e, neoStat-hw or neoStat 12v instead. App control requires a compatible neoHub; Heatmiser's table lists neoHub Gen 2 compatibility for v3 models and no Gen 1 or neoHub Mini support. Remote air and floor sensor connections are available, but the floor sensor is not included with the standard model.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "apple-home"
+    ],
+    "protocols": [
+      "Zigbee"
+    ],
+    "compatibilityNotes": "Standalone thermostat operation does not need a hub; app and voice control require a compatible neoHub, through which Heatmiser lists Apple Home, Google Home and Amazon Alexa. Heatmiser lists neoStat v3 as compatible with neoHub Gen 2 and not with neoHub Gen 1 or neoHub Mini. Heating type, supply voltage and switching current must match the exact variant. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "230V mains supply and suitable thermostat wiring",
+      "Compatible neoHub for app and voice control",
+      "neoApp for remote setup and control",
+      "Installer confirmation of zone and boiler wiring"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the neoStat v3 for wired heating zones in a neo system, provided the variant matches the heating type and a compatible neoHub is included for app control.",
+      "bestFor": [
+        "Standalone or neoHub app control",
+        "Self-learning preheat and temperature hold",
+        "Mesh repeater in a multi-zone neo system"
+      ],
+      "notFor": [
+        "App control needs a compatible neoHub",
+        "Electric floor, hot water and 12V need other variants",
+        "230V wiring and 3A limit must be checked"
+      ]
+    },
+    "strengths": [
+      "Standalone or neoHub app control",
+      "Self-learning preheat and temperature hold",
+      "Mesh repeater in a multi-zone neo system"
+    ],
+    "considerations": [
+      "App control needs a compatible neoHub",
+      "Electric floor, hot water and 12V need other variants",
+      "230V wiring and 3A limit must be checked"
+    ],
+    "faqs": [
+      {
+        "_key": "heatmiser-neostat-faq0",
+        "question": "Does the neoStat v3 need a neoHub?",
+        "answer": "Not to work as a thermostat, but yes for app control from anywhere and smart-home voice integration."
+      },
+      {
+        "_key": "heatmiser-neostat-faq1",
+        "question": "Can it control electric underfloor heating?",
+        "answer": "Use the neoStat-e v3 for electric floor heating; it switches up to 16A and includes a floor sensor."
+      },
+      {
+        "_key": "heatmiser-neostat-faq2",
+        "question": "Which neoHubs does it work with?",
+        "answer": "Heatmiser lists neoHub Gen 2 compatibility for the v3 range and states Gen 1 and neoHub Mini are not supported for these models."
+      }
+    ],
+    "seoTitle": "Heatmiser neoStat v3 Review: Our Recommendation and Compatibility Checks",
+    "seoDescription": "Our verdict on the Heatmiser neoStat v3: key features, setup requirements, compatibility and the checks to make before buying.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "heatmiser-neostat-src0",
+        "title": "Heatmiser neoStat official page",
+        "url": "https://www.heatmiser.com/neo-smart-thermostat/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "heatmiser-neostat-src1",
+        "title": "Heatmiser neoHub official page",
+        "url": "https://www.heatmiser.com/neohub-smart-control/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-heatmiser-neohub",
+    "_type": "productProfile",
+    "title": "Heatmiser neoHub G3",
+    "slug": {
+      "_type": "slug",
+      "current": "heatmiser-neohub"
+    },
+    "brandSlug": "heatmiser",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "neoHub G3",
+    "summary": "Ethernet gateway for the Heatmiser neo system, connecting up to 32 neo devices to the neoApp, Apple Home, Google Home, Alexa and IFTTT.",
+    "body": [
+      {
+        "_key": "heatmiser-neohub-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "heatmiser-neohub-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "heatmiser-neohub-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "heatmiser-neohub-p0s",
+            "_type": "span",
+            "text": "We recommend the neoHub G3 if you want app and voice control over a Heatmiser neo heating system. It connects by ethernet for stability, supports up to 32 neo devices, uses mesh networking through connected thermostats, and brings Apple Home, Google Home, Amazon Alexa and IFTTT integration. It is our pick as the gateway for multi-zone neoStat, neoAir and neoPlug systems.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "heatmiser-neohub-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "heatmiser-neohub-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "heatmiser-neohub-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "heatmiser-neohub-p1s",
+            "_type": "span",
+            "text": "You need a free ethernet port on the router; this is a wired gateway, not a Wi-Fi hub. Check every existing device against Heatmiser's compatibility list before buying, because older generations are not universally supported: the neoHub page lists neoStat, neoStat-hw, neoStat 12v, neoAir v2, v2-M and v3, neoStat-e, neoStat-HC and neoPlug. Compatibility for anything not listed is Unknown.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "apple-home"
+    ],
+    "protocols": [
+      "Ethernet",
+      "Zigbee"
+    ],
+    "compatibilityNotes": "neoHub G3 connects by ethernet and supports up to 32 listed neo devices, with Apple Home, Google Home, Amazon Alexa and IFTTT. Devices not on Heatmiser's compatibility list are Unknown and must not be assumed to pair. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Free ethernet port on the broadband router",
+      "Internet connection for app control",
+      "Compatible neo devices",
+      "neoApp for setup"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the neoHub G3 as the gateway for a Heatmiser neo system, provided a wired router connection is available and every device is on the compatibility list.",
+      "bestFor": [
+        "Up to 32 neo devices in one system",
+        "Apple Home, Google Home, Alexa and IFTTT",
+        "Ethernet connection and mesh networking"
+      ],
+      "notFor": [
+        "Needs a free router ethernet port",
+        "Older device generations must be checked",
+        "32-device limit per hub"
+      ]
+    },
+    "strengths": [
+      "Up to 32 neo devices in one system",
+      "Apple Home, Google Home, Alexa and IFTTT",
+      "Ethernet connection and mesh networking"
+    ],
+    "considerations": [
+      "Needs a free router ethernet port",
+      "Older device generations must be checked",
+      "32-device limit per hub"
+    ],
+    "faqs": [
+      {
+        "_key": "heatmiser-neohub-faq0",
+        "question": "How does the neoHub G3 connect?",
+        "answer": "Directly to the internet router by ethernet cable; a free network port is required."
+      },
+      {
+        "_key": "heatmiser-neohub-faq1",
+        "question": "How many devices can it support?",
+        "answer": "Heatmiser states up to 32 neo devices can be added."
+      },
+      {
+        "_key": "heatmiser-neohub-faq2",
+        "question": "Which platforms does it work with?",
+        "answer": "Heatmiser lists Apple Home, Google Home, Amazon Alexa and IFTTT automations."
+      }
+    ],
+    "seoTitle": "Heatmiser neoHub G3 Review: Our Recommendation and Compatibility Checks",
+    "seoDescription": "Our verdict on the Heatmiser neoHub G3: key features, setup requirements, compatibility and the checks to make before buying.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "heatmiser-neohub-src0",
+        "title": "Heatmiser neoHub official page",
+        "url": "https://www.heatmiser.com/neohub-smart-control/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "heatmiser-neohub-src1",
+        "title": "Heatmiser Neo System Overview official page",
+        "url": "https://www.heatmiser.com/heatmiser-neo-overview/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-salus-it500",
+    "_type": "productProfile",
+    "title": "SALUS iT500 Internet Thermostat",
+    "slug": {
+      "_type": "slug",
+      "current": "salus-it500"
+    },
+    "brandSlug": "salus",
+    "productTypeSlug": "smart-thermostat",
+    "modelNumber": "iT500",
+    "summary": "Internet thermostat system controlled through the iT500 Plus app, configurable for one heating zone, two heating zones or heating plus hot water.",
+    "body": [
+      {
+        "_key": "salus-it500-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "salus-it500-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "salus-it500-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "salus-it500-p0s",
+            "_type": "span",
+            "text": "We recommend the iT500 only with clear eyes: it remains a capable app-controlled heating system for one zone, two zones or heating plus hot water, and SALUS confirms the thermostat and iT500 Plus app are not being discontinued. It is our pick for existing iT500 homes and like-for-like replacements where the receiver, gateway and app account are already understood, rather than as a first choice for a brand-new smart-home build.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "salus-it500-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "salus-it500-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "salus-it500-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "salus-it500-p1s",
+            "_type": "span",
+            "text": "The important check is service scope: SALUS permanently closed the iT500 web login portal after a security review, so control is through the official iT500 Plus mobile app, not the retired website. Confirm the full system is present and working, including thermostat, receiver and internet gateway, that your boiler wiring suits the receiver, and that a second heating zone has the additional sensor it requires. Voice-assistant and wider smart-home compatibility are not confirmed here and are Unknown.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [],
+    "protocols": [
+      "868 MHz"
+    ],
+    "compatibilityNotes": "The iT500 is controlled through the official iT500 Plus app; SALUS states the web login portal is permanently closed while the thermostat and app remain available. Boiler, receiver, gateway and zone configuration must be confirmed for the exact installation. Alexa, Google Home, Apple Home and Matter compatibility are Unknown and must not be assumed. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Complete iT500 thermostat, receiver and gateway system",
+      "Broadband router connection for the gateway",
+      "iT500 Plus app account",
+      "Installer confirmation of boiler and zone wiring"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the iT500 for existing systems and like-for-like use through the iT500 Plus app, provided the complete receiver and gateway system is present and the closed web portal is understood.",
+      "bestFor": [
+        "One zone, two zones or heating plus hot water",
+        "App control through iT500 Plus",
+        "SALUS confirms thermostat and app are not discontinued"
+      ],
+      "notFor": [
+        "Web login portal permanently closed",
+        "Complete receiver and gateway system required",
+        "Voice and smart-home compatibility Unknown"
+      ]
+    },
+    "strengths": [
+      "One zone, two zones or heating plus hot water",
+      "App control through iT500 Plus",
+      "SALUS confirms thermostat and app are not discontinued"
+    ],
+    "considerations": [
+      "Web login portal permanently closed",
+      "Complete receiver and gateway system required",
+      "Voice and smart-home compatibility Unknown"
+    ],
+    "faqs": [
+      {
+        "_key": "salus-it500-faq0",
+        "question": "Can I still control the iT500 online?",
+        "answer": "Yes, through the official iT500 Plus mobile app. SALUS states the separate web login portal has been permanently closed."
+      },
+      {
+        "_key": "salus-it500-faq1",
+        "question": "Is the iT500 discontinued?",
+        "answer": "SALUS states the iT500 thermostat and iT500 Plus app remain available and are not being discontinued; only the web portal closed."
+      },
+      {
+        "_key": "salus-it500-faq2",
+        "question": "Can it control two heating zones?",
+        "answer": "The system can be configured for two heating zones, with an additional sensor required for the second zone, or for one heating zone plus hot water."
+      }
+    ],
+    "seoTitle": "SALUS iT500 Internet Thermostat Review: Our Recommendation and Compatibility Checks",
+    "seoDescription": "Our verdict on the SALUS iT500 Internet Thermostat: key features, setup requirements, compatibility and the checks to make before buying.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "salus-it500-src0",
+        "title": "SALUS End of Life official page",
+        "url": "https://saluscontrols.com/global/end-of-life/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "salus-it500-src1",
+        "title": "SALUS iT500 portal closure official notice",
+        "url": "https://saluscontrols.com/wp-content/uploads/2026/11/SALUS_iT500_Portal_Closure.pdf",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-salus-smart-plug",
+    "_type": "productProfile",
+    "title": "SALUS Smart Plug SPE600",
+    "slug": {
+      "_type": "slug",
+      "current": "salus-smart-plug"
+    },
+    "brandSlug": "salus",
+    "productTypeSlug": "smart-plug",
+    "modelNumber": "SPE600",
+    "summary": "Zigbee smart plug for the SALUS Smart Home system, controlled through a SALUS universal gateway and app with a 16A maximum rating.",
+    "body": [
+      {
+        "_key": "salus-smart-plug-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "salus-smart-plug-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "salus-smart-plug-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "salus-smart-plug-p0s",
+            "_type": "span",
+            "text": "We recommend the SALUS Smart Plug if you are already building a SALUS Smart Home heating system and want plug-in loads under the same app and automations. It plugs into an existing socket, is rated to 16A maximum in SALUS's guide, and works through a SALUS universal gateway rather than as a standalone Wi-Fi plug. It is our pick for SALUS-system homes, not as a general-purpose plug for other ecosystems.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "salus-smart-plug-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "salus-smart-plug-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "salus-smart-plug-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "salus-smart-plug-p1s",
+            "_type": "span",
+            "text": "Gateway and regional socket type are the mandatory checks: SALUS states the plug must be used with a UG600, UGE600 or UG800 universal gateway and the SALUS app, is for indoor use, and is offered in standardised EU, UK and USA versions, so order the exact regional model. Do not exceed the 16A maximum or use it outdoors. Compatibility with non-SALUS Zigbee hubs is Unknown and must not be assumed from the Zigbee radio alone.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Zigbee"
+    ],
+    "compatibilityNotes": "Requires a SALUS UG600, UGE600 or UG800 universal gateway and the SALUS app. SALUS lists Alexa and Google Home integration for supported devices through its gateway and app; the exact model and region must be confirmed. Third-party Zigbee hub compatibility is Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "SALUS UG600, UGE600 or UG800 universal gateway",
+      "Correct regional socket version (EU, UK or USA)",
+      "Indoor socket and load within 16A maximum",
+      "SALUS app for setup"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the SALUS Smart Plug for homes already using a SALUS gateway system, provided the regional socket version, indoor location and 16A limit are respected.",
+      "bestFor": [
+        "Same app and automations as the SALUS system",
+        "16A maximum rating in the official guide",
+        "EU, UK and USA versions stated by SALUS"
+      ],
+      "notFor": [
+        "SALUS gateway required; not standalone Wi-Fi",
+        "Regional socket version must match",
+        "Indoor use only"
+      ]
+    },
+    "strengths": [
+      "Same app and automations as the SALUS system",
+      "16A maximum rating in the official guide",
+      "EU, UK and USA versions stated by SALUS"
+    ],
+    "considerations": [
+      "SALUS gateway required; not standalone Wi-Fi",
+      "Regional socket version must match",
+      "Indoor use only"
+    ],
+    "faqs": [
+      {
+        "_key": "salus-smart-plug-faq0",
+        "question": "Does the SALUS Smart Plug need a gateway?",
+        "answer": "Yes. SALUS states it must be used with a UG600, UGE600 or UG800 universal gateway and the SALUS app."
+      },
+      {
+        "_key": "salus-smart-plug-faq1",
+        "question": "What is its maximum load?",
+        "answer": "The official guide states 16A maximum; the connected load must stay within that rating."
+      },
+      {
+        "_key": "salus-smart-plug-faq2",
+        "question": "Can I use it outdoors?",
+        "answer": "No. SALUS states it is designed exclusively for indoor use and must be kept dry."
+      }
+    ],
+    "seoTitle": "SALUS Smart Plug SPE600 Review: Our Recommendation and Compatibility Checks",
+    "seoDescription": "Our verdict on the SALUS Smart Plug SPE600: key features, setup requirements, compatibility and the checks to make before buying.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "salus-smart-plug-src0",
+        "title": "SALUS SPE600 Smart Plug official quick guide",
+        "url": "https://saluscontrols.com/global/wp-content/uploads/sites/3/resources/SPE600/gb/Quick%20Guide.pdf",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "salus-smart-plug-src1",
+        "title": "SALUS Smart Home Systems official page",
+        "url": "https://saluscontrols.com/gb/smart-home/smart-systems/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-era-touchkey",
+    "_type": "productProfile",
+    "title": "ERA TouchKey",
+    "slug": {
+      "_type": "slug",
+      "current": "era-touchkey"
+    },
+    "brandSlug": "era",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "DHATK",
+    "summary": "Three-part keyless door solution combining a smarter handle, auto-fire multi-point lock and security cylinder for new composite and timber doors.",
+    "body": [
+      {
+        "_key": "era-touchkey-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "era-touchkey-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "era-touchkey-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "era-touchkey-p0s",
+            "_type": "span",
+            "text": "We recommend TouchKey when you are specifying a new composite or timber entrance door and want keyless entry built into the door itself. It combines fingerprint access for up to 50 fingerprints, ERA Smart Home app and Bluetooth geolocation unlocking, Siri voice unlock for iPhone users, and a hidden manual key override with three keys supplied. It is our pick for new-door projects, not as a retrofit lock for an existing door.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "era-touchkey-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "era-touchkey-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "era-touchkey-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "era-touchkey-p1s",
+            "_type": "span",
+            "text": "Door suitability is decisive: ERA states TouchKey is designed for newly made and installed composite and timber doors, cannot currently be fitted into an existing door, and needs professional installation. The handle is battery powered by four CR123 batteries and does not itself connect to the internet; remote unlocking requires the additional TouchKey Communications Module and an ERA Protect smart hub. Apple Home, Alexa and Google Home compatibility are not confirmed here and are Unknown.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [],
+    "protocols": [
+      "Bluetooth 5.0",
+      "868 MHz"
+    ],
+    "compatibilityNotes": "Local entry uses fingerprint, Bluetooth app access, geolocation and manual key override. Remote unlocking requires the TouchKey Communications Module and an ERA Protect smart hub, communicating at 868MHz. Apple Home, Alexa, Google Home and Matter compatibility are Unknown and must not be assumed. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "New composite or timber entrance door",
+      "Professional installation",
+      "ERA Smart Home app for setup and e-keys",
+      "Four CR123 batteries for the handle",
+      "Communications Module and ERA Protect hub for remote unlocking"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend TouchKey for new composite or timber doors specified with professional installation, provided remote unlocking extras are budgeted for if that feature is required.",
+      "bestFor": [
+        "Fingerprint, app, geolocation and key override",
+        "Auto-fire multi-point lock in one door solution",
+        "Up to 50 fingerprints stored in the handle"
+      ],
+      "notFor": [
+        "New doors only; not a retrofit for existing doors",
+        "Professional installation required",
+        "Remote unlocking needs extra module and hub"
+      ]
+    },
+    "strengths": [
+      "Fingerprint, app, geolocation and key override",
+      "Auto-fire multi-point lock in one door solution",
+      "Up to 50 fingerprints stored in the handle"
+    ],
+    "considerations": [
+      "New doors only; not a retrofit for existing doors",
+      "Professional installation required",
+      "Remote unlocking needs extra module and hub"
+    ],
+    "faqs": [
+      {
+        "_key": "era-touchkey-faq0",
+        "question": "Can TouchKey be fitted to my existing door?",
+        "answer": "ERA states it is designed for newly made and installed composite and timber doors and currently cannot be fitted into an existing door."
+      },
+      {
+        "_key": "era-touchkey-faq1",
+        "question": "How many fingerprints can it store?",
+        "answer": "Up to 50 fingerprints can be stored directly within the handle."
+      },
+      {
+        "_key": "era-touchkey-faq2",
+        "question": "Can I unlock it remotely?",
+        "answer": "Remote unlocking requires the additional TouchKey Communications Module and an ERA Protect smart hub; the handle itself does not connect to the internet."
+      }
+    ],
+    "seoTitle": "ERA TouchKey Review: Our Recommendation and Compatibility Checks",
+    "seoDescription": "Our verdict on the ERA TouchKey: key features, setup requirements, compatibility and the checks to make before buying.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "era-touchkey-src0",
+        "title": "ERA TouchKey official page",
+        "url": "https://www.eraeverywhere.com/touchkey",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "era-touchkey-src1",
+        "title": "ERA TouchKey FAQs official page",
+        "url": "https://eraprotect.com/pages/touchkey-faq",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-era-protect-outdoor-camera",
+    "_type": "productProfile",
+    "title": "ERA Protect Outdoor Camera",
+    "slug": {
+      "_type": "slug",
+      "current": "era-protect-outdoor-camera"
+    },
+    "brandSlug": "era",
+    "productTypeSlug": "security-camera",
+    "modelNumber": "SCAEXWH1080",
+    "summary": "Weatherproof outdoor camera with motion alerts, live view, two-way talk and cloud recordings, usable standalone or with the ERA Protect alarm system.",
+    "body": [
+      {
+        "_key": "era-protect-outdoor-camera-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "era-protect-outdoor-camera-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "era-protect-outdoor-camera-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "era-protect-outdoor-camera-p0s",
+            "_type": "span",
+            "text": "We recommend the ERA Protect Outdoor Camera for driveways, gardens and outbuildings, especially if you already use or plan an ERA Protect alarm. It alerts you when motion is detected, offers live view day or night and two-way talk, stores recordings securely in the cloud, and can run standalone or in the same app as the Protect alarm. It is our pick for ERA-system homes that want camera and alarm events together.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "era-protect-outdoor-camera-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "era-protect-outdoor-camera-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "era-protect-outdoor-camera-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "era-protect-outdoor-camera-p1s",
+            "_type": "span",
+            "text": "Check connectivity, power and recording costs before buying: ERA Protect cameras connect to 2.4GHz Wi-Fi, and cloud recording features are tied to ERA's subscription and cover-plan structure, so confirm exactly what is included without a plan. Confirm the power supply and mounting position from the current manual for your installation. Local storage and third-party platform compatibility beyond ERA's listed Alexa and Google integration are Unknown and must not be assumed.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi 2.4 GHz"
+    ],
+    "compatibilityNotes": "Works standalone or combined with the ERA Protect alarm system in one app. ERA states Protect cameras need 2.4GHz Wi-Fi and that the system integrates with Amazon Alexa Echo and Google Nest Audio products; exact camera-level voice features, local storage and other platforms are Unknown until confirmed. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "2.4GHz Wi-Fi network with suitable upload speed",
+      "ERA Protect app account",
+      "Power supply and mounting position confirmed from the manual",
+      "ERA subscription or cover plan if cloud features required"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the ERA Protect Outdoor Camera for ERA-system homes needing weatherproof outdoor coverage, provided 2.4GHz Wi-Fi, power and cloud-recording terms are checked first.",
+      "bestFor": [
+        "Standalone or integrated with ERA Protect alarm",
+        "Motion alerts, live view and two-way talk",
+        "Weatherproof design with sun shield"
+      ],
+      "notFor": [
+        "Cloud recording terms and subscription must be checked",
+        "2.4GHz Wi-Fi required",
+        "Local storage compatibility Unknown"
+      ]
+    },
+    "strengths": [
+      "Standalone or integrated with ERA Protect alarm",
+      "Motion alerts, live view and two-way talk",
+      "Weatherproof design with sun shield"
+    ],
+    "considerations": [
+      "Cloud recording terms and subscription must be checked",
+      "2.4GHz Wi-Fi required",
+      "Local storage compatibility Unknown"
+    ],
+    "faqs": [
+      {
+        "_key": "era-protect-outdoor-camera-faq0",
+        "question": "Can it work without the ERA Protect alarm hub?",
+        "answer": "Yes. ERA states the outdoor camera can be used as a standalone device or combined with the Protect alarm system in one app."
+      },
+      {
+        "_key": "era-protect-outdoor-camera-faq1",
+        "question": "What Wi-Fi does it need?",
+        "answer": "ERA states Protect range cameras connect to the home Wi-Fi network using the 2.4GHz frequency."
+      },
+      {
+        "_key": "era-protect-outdoor-camera-faq2",
+        "question": "Are recordings stored in the cloud?",
+        "answer": "ERA states recordings are stored securely in the cloud; check the current subscription or cover-plan terms for the recording features you need."
+      }
+    ],
+    "seoTitle": "ERA Protect Outdoor Camera Review: Our Recommendation and Compatibility Checks",
+    "seoDescription": "Our verdict on the ERA Protect Outdoor Camera: key features, setup requirements, compatibility and the checks to make before buying.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "era-protect-outdoor-camera-src0",
+        "title": "ERA Protect Products official page",
+        "url": "https://www.erahomesecurity.com/security-products/smart-security/era-protect-smart-security/era-protect-products/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "era-protect-outdoor-camera-src1",
+        "title": "ERA Protect FAQs official page",
+        "url": "https://eraprotect.com/pages/faqs",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-homematic-ip-access-point",
+    "_type": "productProfile",
+    "title": "Homematic IP Access Point",
+    "slug": {
+      "_type": "slug",
+      "current": "homematic-ip-access-point"
+    },
+    "brandSlug": "homematic-ip",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "Access Point 2",
+    "summary": "Central control unit connecting Homematic IP devices to the Homematic IP app and cloud, with Alexa and Google Assistant voice control.",
+    "body": [
+      {
+        "_key": "homematic-ip-access-point-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "homematic-ip-access-point-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "homematic-ip-access-point-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "homematic-ip-access-point-p0s",
+            "_type": "span",
+            "text": "We recommend the Homematic IP Access Point as the starting point for a Homematic IP system. It connects wireless devices to the free app and cloud for control at home or away, supports voice control through Amazon Alexa and Google Assistant, and is set up by connecting it to the router and scanning its QR code in the app. It is our pick for European homes planning to build heating, lighting, shading and security room by room in one system.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "homematic-ip-access-point-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "homematic-ip-access-point-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "homematic-ip-access-point-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "homematic-ip-access-point-p1s",
+            "_type": "span",
+            "text": "Check country availability, plug and device support before ordering, because Homematic IP is a European system and not every product is sold or supported in every market. It is a cloud-connected Access Point system, so internet access is part of normal app control, and it only manages Homematic IP devices; compatibility with other brands' radios is Unknown unless Homematic IP lists a specific integration. Keep it at the manufacturer-recommended distance from the Wi-Fi router during setup.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Ethernet",
+      "868 MHz"
+    ],
+    "compatibilityNotes": "The Access Point connects Homematic IP devices to the Homematic IP app and cloud, with Alexa and Google Assistant voice control listed by the manufacturer. Non-Homematic IP devices and unlisted integrations are Unknown and must not be assumed to pair. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Broadband router with network cable connection",
+      "Internet connection for cloud and app control",
+      "Homematic IP app for QR-code setup",
+      "Homematic IP devices sold and supported in your country"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Homematic IP Access Point as the hub for a Homematic IP system, provided the devices you want are sold and supported in your country.",
+      "bestFor": [
+        "App and cloud control from home or away",
+        "Alexa and Google Assistant voice control",
+        "One system across heating, light, shading and security"
+      ],
+      "notFor": [
+        "European availability must be checked by country",
+        "Cloud system; internet access required",
+        "Only Homematic IP devices unless integration is listed"
+      ]
+    },
+    "strengths": [
+      "App and cloud control from home or away",
+      "Alexa and Google Assistant voice control",
+      "One system across heating, light, shading and security"
+    ],
+    "considerations": [
+      "European availability must be checked by country",
+      "Cloud system; internet access required",
+      "Only Homematic IP devices unless integration is listed"
+    ],
+    "faqs": [
+      {
+        "_key": "homematic-ip-access-point-faq0",
+        "question": "How is the Access Point installed?",
+        "answer": "Connect it to the router with the network cable, supply power, then scan the QR code in the Homematic IP app."
+      },
+      {
+        "_key": "homematic-ip-access-point-faq1",
+        "question": "Does it support voice control?",
+        "answer": "Homematic IP lists voice control with Amazon Alexa and Google Assistant."
+      },
+      {
+        "_key": "homematic-ip-access-point-faq2",
+        "question": "Can it control other brands' devices?",
+        "answer": "It is the central unit for Homematic IP devices. Any other-brand integration must be specifically listed; otherwise compatibility is Unknown."
+      }
+    ],
+    "seoTitle": "Homematic IP Access Point Review: Our Recommendation and Compatibility Checks",
+    "seoDescription": "Our verdict on the Homematic IP Access Point: key features, setup requirements, compatibility and the checks to make before buying.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "homematic-ip-access-point-src0",
+        "title": "Homematic IP Access Point 2 official product page",
+        "url": "https://homematic-ip.com/en/product/access-point-2",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "homematic-ip-access-point-src1",
+        "title": "Homematic IP Access Point 2 anthracite official product page",
+        "url": "https://homematic-ip.com/en/product/access-point-2-anthracite",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-homematic-ip-radiator-thermostat",
+    "_type": "productProfile",
+    "title": "Homematic IP Radiator Thermostat",
+    "slug": {
+      "_type": "slug",
+      "current": "homematic-ip-radiator-thermostat"
+    },
+    "brandSlug": "homematic-ip",
+    "productTypeSlug": "smart-thermostat",
+    "modelNumber": "HmIP-eTRV-2",
+    "summary": "Battery-powered radiator thermostat with app, on-device and voice control through a Homematic IP Access Point, fitting common M30 radiator valves.",
+    "body": [
+      {
+        "_key": "homematic-ip-radiator-thermostat-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "homematic-ip-radiator-thermostat-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "homematic-ip-radiator-thermostat-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "homematic-ip-radiator-thermostat-p0s",
+            "_type": "span",
+            "text": "We recommend the Homematic IP Radiator Thermostat for room-by-room radiator control inside a Homematic IP system. It screws onto the existing radiator valve without draining the heating system, supports up to three heating profiles with 13 changes per day, and can be controlled in the app, on the device or by Alexa and Google Assistant voice control through the Access Point. It is our pick when combined with a wall thermostat and window contact for ventilation-aware heating.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "homematic-ip-radiator-thermostat-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "homematic-ip-radiator-thermostat-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "homematic-ip-radiator-thermostat-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "homematic-ip-radiator-thermostat-p1s",
+            "_type": "span",
+            "text": "Valve fit is the mandatory check: Homematic IP states its radiator thermostats are compatible with most standard radiator valves including M30 x 1.5 thread, with adapters supplied for common valve types in starter sets, but your exact valve must be confirmed before ordering. App and voice control require a Homematic IP Access Point and internet-connected cloud service. Battery life, display and feature details vary by radiator thermostat variant, so confirm the exact model rather than assuming basic, flex or Evo features.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "868 MHz"
+    ],
+    "compatibilityNotes": "App and voice control require a Homematic IP Access Point; Alexa and Google Assistant are listed by the manufacturer. Radiator valve thread and adapter fit must be confirmed for the exact valve. Compatibility with other systems is Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Radiator valve confirmed compatible, commonly M30 x 1.5",
+      "Homematic IP Access Point for app and voice control",
+      "Homematic IP app for heating profiles",
+      "Two AA batteries"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Homematic IP Radiator Thermostat for Homematic IP homes needing room-by-room radiator control, provided valve fit is confirmed and an Access Point is part of the system.",
+      "bestFor": [
+        "No draining or heating-system alteration to fit",
+        "Three heating profiles, 13 changes per day",
+        "App, on-device and voice control through Access Point"
+      ],
+      "notFor": [
+        "Valve thread and adapter fit must be confirmed",
+        "Access Point required for app and voice control",
+        "Features vary by radiator thermostat variant"
+      ]
+    },
+    "strengths": [
+      "No draining or heating-system alteration to fit",
+      "Three heating profiles, 13 changes per day",
+      "App, on-device and voice control through Access Point"
+    ],
+    "considerations": [
+      "Valve thread and adapter fit must be confirmed",
+      "Access Point required for app and voice control",
+      "Features vary by radiator thermostat variant"
+    ],
+    "faqs": [
+      {
+        "_key": "homematic-ip-radiator-thermostat-faq0",
+        "question": "Will it fit my radiator valve?",
+        "answer": "Homematic IP states compatibility with most standard radiator valves including M30 x 1.5 thread; confirm your exact valve and adapter before ordering."
+      },
+      {
+        "_key": "homematic-ip-radiator-thermostat-faq1",
+        "question": "Does it need an Access Point?",
+        "answer": "For app and voice control, yes. The Access Point connects it to the Homematic IP app and cloud."
+      },
+      {
+        "_key": "homematic-ip-radiator-thermostat-faq2",
+        "question": "How many heating profiles can I set?",
+        "answer": "Homematic IP states up to three heating profiles with 13 changes per day."
+      }
+    ],
+    "seoTitle": "Homematic IP Radiator Thermostat Review: Our Recommendation and Compatibility Checks",
+    "seoDescription": "Our verdict on the Homematic IP Radiator Thermostat: key features, setup requirements, compatibility and the checks to make before buying.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "homematic-ip-radiator-thermostat-src0",
+        "title": "Homematic IP Starter Set Climate Control official page",
+        "url": "https://homematic-ip.com/en/product/starter-set-climate-control?grid_value=4&field_type_target_id%5B0%5D=964&field_type_target_id%5B1%5D=521&items_per_page=4&page=12",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "homematic-ip-radiator-thermostat-src1",
+        "title": "Homematic IP Radiator Thermostat basic official page",
+        "url": "https://homematic-ip.com/en/product/radiator-thermostat-basic?field_type_target_id%5B0%5D=964&field_type_target_id%5B1%5D=521&grid_value=4&items_per_page=4&page=12",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  }
+]
