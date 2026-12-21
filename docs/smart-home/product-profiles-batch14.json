@@ -1,0 +1,1522 @@
+[
+  {
+    "_id": "product-profile-notion-sensor",
+    "_type": "productProfile",
+    "title": "Notion Sensor",
+    "slug": {
+      "_type": "slug",
+      "current": "notion-sensor"
+    },
+    "brandSlug": "notion",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "Sensor",
+    "summary": "Multi-function home-monitoring sensor for leaks, opening doors and windows, sounding alarms and temperature, working through a Notion Bridge.",
+    "body": [
+      {
+        "_key": "notion-sensor-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "notion-sensor-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "notion-sensor-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "notion-sensor-p0s",
+            "_type": "span",
+            "text": "We would not choose the Notion Sensor for a new installation until Notion confirms current service, app support and availability in writing. The official site checked on 2026-12-21 presents privacy and terms information rather than a current product catalogue, so current buying and long-term service support are unverified.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "notion-sensor-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "notion-sensor-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "notion-sensor-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "notion-sensor-p1s",
+            "_type": "span",
+            "text": "Confirm directly with Notion that new accounts, the app, bridge activation and alert delivery still work in your country before buying new or used sensors. A sensor without a working bridge and service is not a complete monitoring system; third-party platform compatibility is Unknown.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [],
+    "protocols": [
+      "Notion Bridge link"
+    ],
+    "compatibilityNotes": "No current official platform integration is verified; compatibility is Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+    "setupRequirements": [
+      "Working Notion Bridge and account",
+      "Written confirmation of current service and app support",
+      "2.4 GHz Wi-Fi for the bridge"
+    ],
+    "verdict": {
+      "stance": "insufficient-evidence",
+      "headline": "Do not buy until service is confirmed",
+      "recommendation": "We would not choose the Notion Sensor for a new installation until Notion confirms current service, app support and availability in writing.",
+      "bestFor": [
+        "One sensor covers several alert types",
+        "Peel-and-stick placement concept",
+        "Works as part of a bridge-based system"
+      ],
+      "notFor": [
+        "Current service and availability unverified",
+        "Needs a working bridge and account",
+        "No verified platform integration"
+      ]
+    },
+    "strengths": [
+      "One sensor covers several alert types",
+      "Peel-and-stick placement concept",
+      "Works as part of a bridge-based system"
+    ],
+    "considerations": [
+      "Current service and availability unverified",
+      "Needs a working bridge and account",
+      "No verified platform integration"
+    ],
+    "faqs": [
+      {
+        "_key": "notion-sensor-faq0",
+        "question": "Can we recommend buying it new?",
+        "answer": "Not until Notion confirms current service, app support and availability; the official site checked did not present a current catalogue."
+      },
+      {
+        "_key": "notion-sensor-faq1",
+        "question": "Does it work alone?",
+        "answer": "No. It is part of a bridge-and-app system."
+      },
+      {
+        "_key": "notion-sensor-faq2",
+        "question": "What does it monitor?",
+        "answer": "The established Notion system design covers water leaks, opening, sounding alarms and temperature, but current service operation must be confirmed."
+      }
+    ],
+    "seoTitle": "Notion Sensor Review: Our Recommendation and Compatibility Checks",
+    "seoDescription": "Our verdict on the Notion Sensor: key features, setup requirements, compatibility and the checks to make before buying.",
+    "verificationStatus": "disputed",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "notion-sensor-src0",
+        "title": "Notion official website",
+        "url": "https://www.getnotion.com",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-notion-bridge",
+    "_type": "productProfile",
+    "title": "Notion Bridge",
+    "slug": {
+      "_type": "slug",
+      "current": "notion-bridge"
+    },
+    "brandSlug": "notion",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "Bridge",
+    "summary": "Wi-Fi bridge that relays Notion Sensor events to the Notion app; current service and activation status must be confirmed before purchase.",
+    "body": [
+      {
+        "_key": "notion-bridge-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "notion-bridge-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "notion-bridge-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "notion-bridge-p0s",
+            "_type": "span",
+            "text": "We would not choose the Notion Bridge for a new system until Notion confirms activation, app and alert service are still supported. The official site checked on 2026-12-21 does not present a current shop catalogue, so a bridge bought second-hand may not be activatable.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "notion-bridge-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "notion-bridge-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "notion-bridge-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "notion-bridge-p1s",
+            "_type": "span",
+            "text": "Ask Notion to confirm bridge activation, account creation, sensor pairing and alert delivery for your exact bridge and country. Do not assume Matter, Alexa, Google Home, Apple Home or SmartThings support; it is Unknown.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [],
+    "protocols": [
+      "Wi-Fi"
+    ],
+    "compatibilityNotes": "No current official platform integration is verified; compatibility is Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+    "setupRequirements": [
+      "2.4 GHz Wi-Fi and mains outlet",
+      "Notion account and app",
+      "Written service confirmation before purchase"
+    ],
+    "verdict": {
+      "stance": "insufficient-evidence",
+      "headline": "Do not buy until activation is confirmed",
+      "recommendation": "We would not choose the Notion Bridge for a new system until Notion confirms activation, app and alert service are still supported.",
+      "bestFor": [
+        "Central relay for Notion sensors",
+        "Simple Wi-Fi bridge concept",
+        "One bridge serves a sensor system"
+      ],
+      "notFor": [
+        "Current activation and service unverified",
+        "Used bridges may not reactivate",
+        "No verified platform integration"
+      ]
+    },
+    "strengths": [
+      "Central relay for Notion sensors",
+      "Simple Wi-Fi bridge concept",
+      "One bridge serves a sensor system"
+    ],
+    "considerations": [
+      "Current activation and service unverified",
+      "Used bridges may not reactivate",
+      "No verified platform integration"
+    ],
+    "faqs": [
+      {
+        "_key": "notion-bridge-faq0",
+        "question": "Does the bridge work without Notion service?",
+        "answer": "That is unverified; confirm account, app and alert support before buying."
+      },
+      {
+        "_key": "notion-bridge-faq1",
+        "question": "What Wi-Fi does it need?",
+        "answer": "The established setup uses 2.4 GHz Wi-Fi."
+      },
+      {
+        "_key": "notion-bridge-faq2",
+        "question": "Is it a Matter hub?",
+        "answer": "No Matter support is verified; treat compatibility as Unknown."
+      }
+    ],
+    "seoTitle": "Notion Bridge Review: Our Recommendation and Compatibility Checks",
+    "seoDescription": "Our verdict on the Notion Bridge: key features, setup requirements, compatibility and the checks to make before buying.",
+    "verificationStatus": "disputed",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "notion-bridge-src0",
+        "title": "Notion official website",
+        "url": "https://www.getnotion.com",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-yolink-hub",
+    "_type": "productProfile",
+    "title": "YoLink Hub",
+    "slug": {
+      "_type": "slug",
+      "current": "yolink-hub"
+    },
+    "brandSlug": "yolink",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "YS1603",
+    "summary": "Long-range YoLink hub connecting compatible YoLink sensors and controllers to the YoLink app over Ethernet or Wi-Fi.",
+    "body": [
+      {
+        "_key": "yolink-hub-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "yolink-hub-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "yolink-hub-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "yolink-hub-p0s",
+            "_type": "span",
+            "text": "We recommend the YoLink Hub as our pick for starting a YoLink leak, temperature or door-sensor system where Wi-Fi sensors struggle to reach. YoLink states its sensors use a low-power long-range radio to a compatible hub, with app alerts requiring the hub to be powered and online.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "yolink-hub-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "yolink-hub-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "yolink-hub-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "yolink-hub-p1s",
+            "_type": "span",
+            "text": "YoLink radio is not standard LoRaWAN and sensors do not join third-party LoRaWAN gateways. Check each device's hub requirement and integration function; Alexa, Google Home and Home Assistant support varies by exact model and feature.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "home-assistant"
+    ],
+    "protocols": [
+      "YoLink radio",
+      "Ethernet",
+      "Wi-Fi"
+    ],
+    "compatibilityNotes": "YoLink documents Alexa, Google Home and Home Assistant paths with model- and function-specific limits; unsupported functions are Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+    "setupRequirements": [
+      "Mains power and Ethernet or Wi-Fi internet",
+      "YoLink app and account",
+      "Compatible YoLink devices within radio coverage"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the YoLink Hub as our pick for starting a YoLink leak, temperature or door-sensor system where Wi-Fi sensors struggle to reach.",
+      "bestFor": [
+        "Long-range sensor radio",
+        "One hub for many YoLink devices",
+        "Control-D2D on supported pairs"
+      ],
+      "notFor": [
+        "Proprietary YoLink ecosystem",
+        "App alerts need power and internet",
+        "Integration features vary by model"
+      ]
+    },
+    "strengths": [
+      "Long-range sensor radio",
+      "One hub for many YoLink devices",
+      "Control-D2D on supported pairs"
+    ],
+    "considerations": [
+      "Proprietary YoLink ecosystem",
+      "App alerts need power and internet",
+      "Integration features vary by model"
+    ],
+    "faqs": [
+      {
+        "_key": "yolink-hub-faq0",
+        "question": "Is it LoRaWAN?",
+        "answer": "No. YoLink states its sensors do not connect to standard LoRaWAN gateways."
+      },
+      {
+        "_key": "yolink-hub-faq1",
+        "question": "Does it need internet?",
+        "answer": "App access and remote alerts need a powered hub with internet; supported Control-D2D pairs are separate."
+      },
+      {
+        "_key": "yolink-hub-faq2",
+        "question": "How many hubs do I need?",
+        "answer": "Compatible devices can share a hub within radio coverage; large or obstructed properties may need placement checks."
+      }
+    ],
+    "seoTitle": "YoLink Hub Review: Our Recommendation and Compatibility Checks",
+    "seoDescription": "Our verdict on the YoLink Hub: key features, setup requirements, compatibility and the checks to make before buying.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "yolink-hub-src0",
+        "title": "YoLink: how the system works",
+        "url": "https://shop.yosmart.com/pages/explore-home-page",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "yolink-hub-src1",
+        "title": "YoLink security and access guide",
+        "url": "https://shop.yosmart.com/pages/security-access-guide",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-yolink-water-leak-sensor-6",
+    "_type": "productProfile",
+    "title": "YoLink Water Leak Sensor 6",
+    "slug": {
+      "_type": "slug",
+      "current": "yolink-water-leak-sensor-6"
+    },
+    "brandSlug": "yolink",
+    "productTypeSlug": "leak-detector",
+    "modelNumber": "YS7984",
+    "summary": "Rope-style leak sensor detecting water along an 11.5 ft sensing rope, with temperature and humidity alerts at the sensor body.",
+    "body": [
+      {
+        "_key": "yolink-water-leak-sensor-6-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "yolink-water-leak-sensor-6-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "yolink-water-leak-sensor-6-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "yolink-water-leak-sensor-6-p0s",
+            "_type": "span",
+            "text": "We recommend the YoLink Water Leak Sensor 6 as our pick for concealed leak paths behind appliances and cabinets. YoLink states the supplied rope detects water along its length and the body also monitors temperature and humidity, with alerts in the YoLink app through a hub.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "yolink-water-leak-sensor-6-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "yolink-water-leak-sensor-6-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "yolink-water-leak-sensor-6-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "yolink-water-leak-sensor-6-p1s",
+            "_type": "span",
+            "text": "It has no built-in audible alarm, the sensor body must stay dry indoors, and YoLink showed it currently unavailable when checked. A compatible YoLink hub is required for app alerts and is sold separately.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [],
+    "protocols": [
+      "YoLink radio"
+    ],
+    "compatibilityNotes": "It works within the YoLink hub system; third-party platform functions for this exact model are Unknown unless YoLink documents them. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible YoLink hub online",
+      "Dry indoor location for sensor body",
+      "Rope routed clean and unobstructed, tested periodically"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the YoLink Water Leak Sensor 6 as our pick for concealed leak paths behind appliances and cabinets.",
+      "bestFor": [
+        "Detects along an 11.5 ft rope",
+        "Temperature and humidity alerts",
+        "Suited to concealed appliance paths"
+      ],
+      "notFor": [
+        "No built-in audible alarm",
+        "Hub sold separately",
+        "Availability must be rechecked"
+      ]
+    },
+    "strengths": [
+      "Detects along an 11.5 ft rope",
+      "Temperature and humidity alerts",
+      "Suited to concealed appliance paths"
+    ],
+    "considerations": [
+      "No built-in audible alarm",
+      "Hub sold separately",
+      "Availability must be rechecked"
+    ],
+    "faqs": [
+      {
+        "_key": "yolink-water-leak-sensor-6-faq0",
+        "question": "Does it sound an alarm?",
+        "answer": "No, YoLink states there is no built-in sounder; it uses app alerts and LED indication."
+      },
+      {
+        "_key": "yolink-water-leak-sensor-6-faq1",
+        "question": "Does it need a hub?",
+        "answer": "Yes, a YoLink hub is required for app alerts."
+      },
+      {
+        "_key": "yolink-water-leak-sensor-6-faq2",
+        "question": "Can the body get wet?",
+        "answer": "Keep the body dry indoors; only the sensing rope is for water contact."
+      }
+    ],
+    "seoTitle": "YoLink Water Leak Sensor 6 Review: Our Recommendation and Compatibility Checks",
+    "seoDescription": "Our verdict on the YoLink Water Leak Sensor 6: key features, setup requirements, compatibility and the checks to make before buying.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "yolink-water-leak-sensor-6-src0",
+        "title": "YoLink Water Leak Sensor 6 official product page",
+        "url": "https://shop.yosmart.com/products/ys7984",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "yolink-water-leak-sensor-6-src1",
+        "title": "YoLink smart water solutions",
+        "url": "https://shop.yosmart.com/pages/yolink-smart-water-solutions",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-inovelli-blue-series-2-in-1-smart-dimmer",
+    "_type": "productProfile",
+    "title": "Inovelli Blue Series 2-in-1 Smart Dimmer",
+    "slug": {
+      "_type": "slug",
+      "current": "inovelli-blue-series-2-in-1-smart-dimmer"
+    },
+    "brandSlug": "inovelli",
+    "productTypeSlug": "smart-dimmer",
+    "modelNumber": "VZM31-SN",
+    "summary": "Zigbee 2-in-1 dimmer/on-off wall switch with scene control, LED notifications and smart-bulb mode for North American wiring.",
+    "body": [
+      {
+        "_key": "inovelli-blue-series-2-in-1-smart-dimmer-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "inovelli-blue-series-2-in-1-smart-dimmer-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "inovelli-blue-series-2-in-1-smart-dimmer-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "inovelli-blue-series-2-in-1-smart-dimmer-p0s",
+            "_type": "span",
+            "text": "We recommend the Inovelli Blue Series 2-in-1 Smart Dimmer as our pick for a Zigbee home that wants deep switch customisation. Inovelli positions Blue as its Zigbee line with bindings, multi-tap scene control and configurable parameters through a compatible hub.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "inovelli-blue-series-2-in-1-smart-dimmer-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "inovelli-blue-series-2-in-1-smart-dimmer-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "inovelli-blue-series-2-in-1-smart-dimmer-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "inovelli-blue-series-2-in-1-smart-dimmer-p1s",
+            "_type": "span",
+            "text": "It is for lighting loads only, not outlets, fans or motor loads, and only supports 120V. Apple Home, Google Home and Philips Hue hub compatibility are not supported for Blue; check your exact hub, neutral wiring and load before buying.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [
+      "smartthings",
+      "home-assistant",
+      "alexa"
+    ],
+    "protocols": [
+      "Zigbee"
+    ],
+    "compatibilityNotes": "Inovelli lists SmartThings, Hubitat, Home Assistant with a Zigbee dongle and Amazon Echo paths for Blue, with hub-specific feature limits; unlisted hubs are Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible Zigbee hub",
+      "120V North American wiring check",
+      "Lighting load within rating; electrician if unsure"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Inovelli Blue Series 2-in-1 Smart Dimmer as our pick for a Zigbee home that wants deep switch customisation.",
+      "bestFor": [
+        "Zigbee bindings and scene control",
+        "Dimmer or on/off modes",
+        "LED notifications and parameters"
+      ],
+      "notFor": [
+        "120V lighting loads only",
+        "No Apple Home or Google Home",
+        "Hub feature support varies"
+      ]
+    },
+    "strengths": [
+      "Zigbee bindings and scene control",
+      "Dimmer or on/off modes",
+      "LED notifications and parameters"
+    ],
+    "considerations": [
+      "120V lighting loads only",
+      "No Apple Home or Google Home",
+      "Hub feature support varies"
+    ],
+    "faqs": [
+      {
+        "_key": "inovelli-blue-series-2-in-1-smart-dimmer-faq0",
+        "question": "Does it work with Apple Home?",
+        "answer": "No, Inovelli lists Apple Home as incompatible for Blue Series."
+      },
+      {
+        "_key": "inovelli-blue-series-2-in-1-smart-dimmer-faq1",
+        "question": "Can it control a fan or outlet?",
+        "answer": "No, it is meant for lighting purposes only."
+      },
+      {
+        "_key": "inovelli-blue-series-2-in-1-smart-dimmer-faq2",
+        "question": "Does it need a hub?",
+        "answer": "Yes, a compatible Zigbee hub is required for smart control."
+      }
+    ],
+    "seoTitle": "Inovelli Blue Series 2-in-1 Smart Dimmer Review: Our Recommendation and Compatibility Checks",
+    "seoDescription": "Our verdict on the Inovelli Blue Series 2-in-1 Smart Dimmer: key features, setup requirements, compatibility and the checks to make before buying.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "inovelli-blue-series-2-in-1-smart-dimmer-src0",
+        "title": "Inovelli protocol and hub guide",
+        "url": "https://inovelli.com/pages/start-building-your-smart-home",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "inovelli-blue-series-2-in-1-smart-dimmer-src1",
+        "title": "Inovelli Red vs Blue vs White Series",
+        "url": "https://help.inovelli.com/en/articles/8569727-red-series-vs-blue-series-vs-white-series-which-is-best-for-you",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-inovelli-white-series-smart-dimmer",
+    "_type": "productProfile",
+    "title": "Inovelli White Series Smart Dimmer",
+    "slug": {
+      "_type": "slug",
+      "current": "inovelli-white-series-smart-dimmer"
+    },
+    "brandSlug": "inovelli",
+    "productTypeSlug": "smart-dimmer",
+    "modelNumber": "VTM31-SN",
+    "summary": "Matter over Thread dimmer/on-off wall switch with scene control, colour notifications and smart-bulb mode.",
+    "body": [
+      {
+        "_key": "inovelli-white-series-smart-dimmer-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "inovelli-white-series-smart-dimmer-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "inovelli-white-series-smart-dimmer-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "inovelli-white-series-smart-dimmer-p0s",
+            "_type": "span",
+            "text": "We recommend the Inovelli White Series Smart Dimmer as our pick for a Matter-first home that wants a proper wall dimmer. Inovelli states Matter over Thread, multi-tap scene control, full-colour notifications and smart-bulb mode, with platform support varying by feature.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "inovelli-white-series-smart-dimmer-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "inovelli-white-series-smart-dimmer-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "inovelli-white-series-smart-dimmer-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "inovelli-white-series-smart-dimmer-p1s",
+            "_type": "span",
+            "text": "It needs a Thread border router/Matter controller, only supports 120V, and is for lighting only, not outlets, fans, transformers or low-voltage loads. Philips Hue hub control is not supported even though Hue supports Matter.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Matter",
+      "Thread"
+    ],
+    "compatibilityNotes": "Inovelli lists Amazon, Apple, Google, SmartThings, Homey, Home Assistant and Hubitat paths with conditions; feature exposure varies by platform and unlisted setups are Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+    "setupRequirements": [
+      "Matter controller with Thread border router",
+      "120V wiring and lighting-load check",
+      "Platform feature check for notifications and scenes"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Inovelli White Series Smart Dimmer as our pick for a Matter-first home that wants a proper wall dimmer.",
+      "bestFor": [
+        "Matter over Thread",
+        "Scene control and notifications",
+        "Smart-bulb mode"
+      ],
+      "notFor": [
+        "Thread equipment required",
+        "120V lighting loads only",
+        "Platform features vary"
+      ]
+    },
+    "strengths": [
+      "Matter over Thread",
+      "Scene control and notifications",
+      "Smart-bulb mode"
+    ],
+    "considerations": [
+      "Thread equipment required",
+      "120V lighting loads only",
+      "Platform features vary"
+    ],
+    "faqs": [
+      {
+        "_key": "inovelli-white-series-smart-dimmer-faq0",
+        "question": "Does it need a hub?",
+        "answer": "Yes, a hub/controller that supports Thread and Matter is required."
+      },
+      {
+        "_key": "inovelli-white-series-smart-dimmer-faq1",
+        "question": "Can it dim low-voltage lights?",
+        "answer": "No, Inovelli states it does not work with ELV/MLV or low-voltage lights."
+      },
+      {
+        "_key": "inovelli-white-series-smart-dimmer-faq2",
+        "question": "Does it work with the Hue hub?",
+        "answer": "No, Inovelli states its devices will not connect to the Philips Hue hub."
+      }
+    ],
+    "seoTitle": "Inovelli White Series Smart Dimmer Review: Our Recommendation and Compatibility Checks",
+    "seoDescription": "Our verdict on the Inovelli White Series Smart Dimmer: key features, setup requirements, compatibility and the checks to make before buying.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "inovelli-white-series-smart-dimmer-src0",
+        "title": "Inovelli White Series Smart Dimmer official product page",
+        "url": "https://inovelli.com/products/thread-matter-white-series-smart-2-1-on-off-dimmer-switch",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "inovelli-white-series-smart-dimmer-src1",
+        "title": "Inovelli protocol and hub guide",
+        "url": "https://inovelli.com/pages/start-building-your-smart-home",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-feit-electric-a19-colour-changing-smart-bulb",
+    "_type": "productProfile",
+    "title": "Feit Electric A19 Colour-Changing Smart Bulb",
+    "slug": {
+      "_type": "slug",
+      "current": "feit-electric-a19-colour-changing-smart-bulb"
+    },
+    "brandSlug": "feit-electric",
+    "productTypeSlug": "smart-bulb",
+    "modelNumber": "A19",
+    "summary": "Wi-Fi colour-changing A19 smart bulb controlled in the Feit Electric app with no hub, for standard E26 sockets.",
+    "body": [
+      {
+        "_key": "feit-electric-a19-colour-changing-smart-bulb-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "feit-electric-a19-colour-changing-smart-bulb-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "feit-electric-a19-colour-changing-smart-bulb-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "feit-electric-a19-colour-changing-smart-bulb-p0s",
+            "_type": "span",
+            "text": "We recommend the Feit Electric A19 Colour-Changing Smart Bulb as our pick for a simple no-hub colour bulb in a lamp or pendant. Feit states its smart devices connect directly to 2.4 GHz Wi-Fi and are controlled in the Feit Electric app, with Alexa and Google voice paths on compatible products.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "feit-electric-a19-colour-changing-smart-bulb-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "feit-electric-a19-colour-changing-smart-bulb-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "feit-electric-a19-colour-changing-smart-bulb-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "feit-electric-a19-colour-changing-smart-bulb-p1s",
+            "_type": "span",
+            "text": "Leave the wall switch on for app control and do not dim it from a traditional dimmer. Matter, SmartThings, IFTTT and Apple HomeKit are select-product features at Feit, so treat them as Unknown for an exact SKU unless its page states them.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi"
+    ],
+    "compatibilityNotes": "Feit documents Alexa and Google Home for compatible smart products; exact-SKU Matter/HomeKit/SmartThings support is Unknown unless stated on that SKU page. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+    "setupRequirements": [
+      "E26 socket and 2.4 GHz Wi-Fi",
+      "Feit Electric app",
+      "Wall switch left on for smart control"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Feit Electric A19 Colour-Changing Smart Bulb as our pick for a simple no-hub colour bulb in a lamp or pendant.",
+      "bestFor": [
+        "No hub required",
+        "Colour and tunable white class",
+        "App, schedule and voice control"
+      ],
+      "notFor": [
+        "2.4 GHz Wi-Fi only",
+        "Exact-SKU platform extras vary",
+        "Not for traditional dimmer control"
+      ]
+    },
+    "strengths": [
+      "No hub required",
+      "Colour and tunable white class",
+      "App, schedule and voice control"
+    ],
+    "considerations": [
+      "2.4 GHz Wi-Fi only",
+      "Exact-SKU platform extras vary",
+      "Not for traditional dimmer control"
+    ],
+    "faqs": [
+      {
+        "_key": "feit-electric-a19-colour-changing-smart-bulb-faq0",
+        "question": "Does it need a hub?",
+        "answer": "No, Feit smart devices connect directly to 2.4 GHz Wi-Fi."
+      },
+      {
+        "_key": "feit-electric-a19-colour-changing-smart-bulb-faq1",
+        "question": "Can I use a wall dimmer?",
+        "answer": "Dim through the app or voice, not a traditional dimmer switch."
+      },
+      {
+        "_key": "feit-electric-a19-colour-changing-smart-bulb-faq2",
+        "question": "Is it Matter?",
+        "answer": "Only select Feit products support Matter; check the exact SKU, otherwise Unknown."
+      }
+    ],
+    "seoTitle": "Feit Electric A19 Colour-Changing Smart Bulb Review: Our Recommendation and Compatibility Checks",
+    "seoDescription": "Our verdict on the Feit Electric A19 Colour-Changing Smart Bulb: key features, setup requirements, compatibility and the checks to make before buying.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "feit-electric-a19-colour-changing-smart-bulb-src0",
+        "title": "Feit Electric app official page",
+        "url": "https://www.feit.com/pages/feit-app",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "feit-electric-a19-colour-changing-smart-bulb-src1",
+        "title": "Feit Electric colour-changing smart bulbs",
+        "url": "https://www.feit.com/collections/color-changing-smart-bulbs",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-feit-electric-smart-door-lock-with-camera-doorbell",
+    "_type": "productProfile",
+    "title": "Feit Electric Smart Door Lock with Camera Doorbell",
+    "slug": {
+      "_type": "slug",
+      "current": "feit-electric-smart-door-lock-with-camera-doorbell"
+    },
+    "brandSlug": "feit-electric",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "DOORVIDEOLOCKAG",
+    "summary": "Wi-Fi smart lock with built-in HD camera doorbell, fingerprint, keypad, app and physical-key entry, and up to 100 user codes.",
+    "body": [
+      {
+        "_key": "feit-electric-smart-door-lock-with-camera-doorbell-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "feit-electric-smart-door-lock-with-camera-doorbell-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "feit-electric-smart-door-lock-with-camera-doorbell-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "feit-electric-smart-door-lock-with-camera-doorbell-p0s",
+            "_type": "span",
+            "text": "We recommend the Feit Electric Smart Door Lock with Camera Doorbell as our pick where one front-door device should handle entry and visitor video. Feit states fingerprint, keypad, app and key entry, two-way audio, up to 100 codes, USB-C backup power and no hub requirement.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "feit-electric-smart-door-lock-with-camera-doorbell-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "feit-electric-smart-door-lock-with-camera-doorbell-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "feit-electric-smart-door-lock-with-camera-doorbell-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "feit-electric-smart-door-lock-with-camera-doorbell-p1s",
+            "_type": "span",
+            "text": "Check door thickness, backset, weather exposure and Wi-Fi strength at the door before buying. Feit states Alexa and Google Home support for its locks; Apple Home, Matter and SmartThings for this exact model are Unknown unless Feit states them.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi"
+    ],
+    "compatibilityNotes": "Feit states its smart door locks work with Amazon Alexa and Google Home; other platforms for this exact model are Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible door and lock preparation",
+      "2.4 GHz Wi-Fi at the door",
+      "Feit Electric app; physical backup key kept safely"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Feit Electric Smart Door Lock with Camera Doorbell as our pick where one front-door device should handle entry and visitor video.",
+      "bestFor": [
+        "Lock and camera doorbell in one",
+        "Fingerprint, keypad, app and key",
+        "Up to 100 user codes"
+      ],
+      "notFor": [
+        "Door fit and Wi-Fi checks mandatory",
+        "Battery and backup-power planning",
+        "Other platforms Unknown"
+      ]
+    },
+    "strengths": [
+      "Lock and camera doorbell in one",
+      "Fingerprint, keypad, app and key",
+      "Up to 100 user codes"
+    ],
+    "considerations": [
+      "Door fit and Wi-Fi checks mandatory",
+      "Battery and backup-power planning",
+      "Other platforms Unknown"
+    ],
+    "faqs": [
+      {
+        "_key": "feit-electric-smart-door-lock-with-camera-doorbell-faq0",
+        "question": "Does it need a hub?",
+        "answer": "No, Feit states its locks connect directly to home Wi-Fi."
+      },
+      {
+        "_key": "feit-electric-smart-door-lock-with-camera-doorbell-faq1",
+        "question": "How many codes?",
+        "answer": "Feit states up to 100 unique user codes."
+      },
+      {
+        "_key": "feit-electric-smart-door-lock-with-camera-doorbell-faq2",
+        "question": "What if the battery runs low?",
+        "answer": "Feit states USB-C backup power and a physical backup key."
+      }
+    ],
+    "seoTitle": "Feit Electric Smart Door Lock with Camera Doorbell Review: Our Recommendation and Compatibility Checks",
+    "seoDescription": "Our verdict on the Feit Electric Smart Door Lock with Camera Doorbell: key features, setup requirements, compatibility and the checks to make before buying.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "feit-electric-smart-door-lock-with-camera-doorbell-src0",
+        "title": "Feit Electric smart door locks official collection",
+        "url": "https://www.feit.com/collections/smart-door-locks",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "feit-electric-smart-door-lock-with-camera-doorbell-src1",
+        "title": "Feit Electric app official page",
+        "url": "https://www.feit.com/pages/feit-app",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-wiz-bulb-100w-a60-e27",
+    "_type": "productProfile",
+    "title": "WiZ Bulb 100W A60 E27",
+    "slug": {
+      "_type": "slug",
+      "current": "wiz-bulb-100w-a60-e27"
+    },
+    "brandSlug": "wiz",
+    "productTypeSlug": "smart-bulb",
+    "modelNumber": "Bulb 100W A60 E27",
+    "summary": "Full-colour Wi-Fi A60 smart bulb for E27 sockets, controlled in the WiZ app or by voice with no hub.",
+    "body": [
+      {
+        "_key": "wiz-bulb-100w-a60-e27-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "wiz-bulb-100w-a60-e27-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "wiz-bulb-100w-a60-e27-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "wiz-bulb-100w-a60-e27-p0s",
+            "_type": "span",
+            "text": "We recommend the WiZ Bulb 100W A60 E27 as our pick for a brighter standard-socket colour bulb without a hub. WiZ states its lights connect to existing Wi-Fi, with app and voice control, schedules and SpaceSense on supported setups.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "wiz-bulb-100w-a60-e27-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "wiz-bulb-100w-a60-e27-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "wiz-bulb-100w-a60-e27-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "wiz-bulb-100w-a60-e27-p1s",
+            "_type": "span",
+            "text": "Check E27 fitting, regional voltage and whether the exact bulb is Matter-certified before assuming Apple Home or SmartThings control. SpaceSense needs at least two compatible WiZ devices in the room.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth"
+    ],
+    "compatibilityNotes": "WiZ documents app and voice control; Matter and Apple Home support depend on the exact regional model marking, otherwise Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+    "setupRequirements": [
+      "E27 socket and regional voltage check",
+      "Wi-Fi network and WiZ app",
+      "Second WiZ device if using SpaceSense"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the WiZ Bulb 100W A60 E27 as our pick for a brighter standard-socket colour bulb without a hub.",
+      "bestFor": [
+        "No hub required",
+        "Full colour plus tunable white class",
+        "App, voice and schedules"
+      ],
+      "notFor": [
+        "Exact-model Matter status must be checked",
+        "SpaceSense needs two devices",
+        "Regional fitting and voltage vary"
+      ]
+    },
+    "strengths": [
+      "No hub required",
+      "Full colour plus tunable white class",
+      "App, voice and schedules"
+    ],
+    "considerations": [
+      "Exact-model Matter status must be checked",
+      "SpaceSense needs two devices",
+      "Regional fitting and voltage vary"
+    ],
+    "faqs": [
+      {
+        "_key": "wiz-bulb-100w-a60-e27-faq0",
+        "question": "Does it need a hub?",
+        "answer": "No, WiZ lights connect to existing Wi-Fi."
+      },
+      {
+        "_key": "wiz-bulb-100w-a60-e27-faq1",
+        "question": "Is every version Matter?",
+        "answer": "Check the exact regional model marking; otherwise treat Matter as Unknown."
+      },
+      {
+        "_key": "wiz-bulb-100w-a60-e27-faq2",
+        "question": "What is SpaceSense?",
+        "answer": "WiZ motion activation using at least two compatible WiZ devices in a room."
+      }
+    ],
+    "seoTitle": "WiZ Bulb 100W A60 E27 Review: Our Recommendation and Compatibility Checks",
+    "seoDescription": "Our verdict on the WiZ Bulb 100W A60 E27: key features, setup requirements, compatibility and the checks to make before buying.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "wiz-bulb-100w-a60-e27-src0",
+        "title": "WiZ bulbs official collection",
+        "url": "https://www.wizconnected.com/en-gb/products/bulbs",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "wiz-bulb-100w-a60-e27-src1",
+        "title": "WiZ Bulb 60W A60 E27 official product page",
+        "url": "https://www.wizconnected.com/en-au/p/modern-bulb-bulb-60w-a60-e27/8720169072299",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-wiz-gradient-floor-light",
+    "_type": "productProfile",
+    "title": "WiZ Gradient Floor Light",
+    "slug": {
+      "_type": "slug",
+      "current": "wiz-gradient-floor-light"
+    },
+    "brandSlug": "wiz",
+    "productTypeSlug": "smart-lighting",
+    "modelNumber": "Gradient Floor Light",
+    "summary": "Matter-certified RGBIC gradient floor light with music sync and TV sync when paired with a WiZ HDMI Sync Box.",
+    "body": [
+      {
+        "_key": "wiz-gradient-floor-light-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "wiz-gradient-floor-light-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "wiz-gradient-floor-light-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "wiz-gradient-floor-light-p0s",
+            "_type": "span",
+            "text": "We recommend the WiZ Gradient Floor Light as our pick for corner wall-washing colour that can join a Matter home. WiZ states RGBIC multi-colour displays, preset modes, music sync, Matter control through major platforms, and TV matching when an HDMI Sync Box is added.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "wiz-gradient-floor-light-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "wiz-gradient-floor-light-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "wiz-gradient-floor-light-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "wiz-gradient-floor-light-p1s",
+            "_type": "span",
+            "text": "TV sync is not built in: the HDMI Sync Box is separate. Check regional voltage, floor space for the tall lamp, and which Matter features your controller exposes before buying.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth",
+      "Matter"
+    ],
+    "compatibilityNotes": "WiZ states Matter certification for control through Google Home, Amazon Alexa, Apple Home or another Matter platform; feature exposure varies by controller. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+    "setupRequirements": [
+      "Wi-Fi and WiZ app for setup",
+      "Matter controller for Matter control",
+      "HDMI Sync Box separately for TV sync"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the WiZ Gradient Floor Light as our pick for corner wall-washing colour that can join a Matter home.",
+      "bestFor": [
+        "RGBIC gradient wall wash",
+        "Matter certified",
+        "Music sync; TV sync with Sync Box"
+      ],
+      "notFor": [
+        "Sync Box sold separately",
+        "Tall floor-lamp footprint",
+        "Controller features vary"
+      ]
+    },
+    "strengths": [
+      "RGBIC gradient wall wash",
+      "Matter certified",
+      "Music sync; TV sync with Sync Box"
+    ],
+    "considerations": [
+      "Sync Box sold separately",
+      "Tall floor-lamp footprint",
+      "Controller features vary"
+    ],
+    "faqs": [
+      {
+        "_key": "wiz-gradient-floor-light-faq0",
+        "question": "Does TV sync work alone?",
+        "answer": "No, WiZ states an HDMI Sync Box is needed for TV sync."
+      },
+      {
+        "_key": "wiz-gradient-floor-light-faq1",
+        "question": "Is it Matter?",
+        "answer": "Yes, WiZ states this product is Matter certified."
+      },
+      {
+        "_key": "wiz-gradient-floor-light-faq2",
+        "question": "Does it need a hub for app control?",
+        "answer": "WiZ app control uses Wi-Fi; Matter control needs a Matter controller."
+      }
+    ],
+    "seoTitle": "WiZ Gradient Floor Light Review: Our Recommendation and Compatibility Checks",
+    "seoDescription": "Our verdict on the WiZ Gradient Floor Light: key features, setup requirements, compatibility and the checks to make before buying.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "wiz-gradient-floor-light-src0",
+        "title": "WiZ Gradient Floor Light official product page",
+        "url": "https://www.wizconnected.com/en-ca/p/floor-lamps-gradient-floor-light/046677640040",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "wiz-gradient-floor-light-src1",
+        "title": "WiZ entertainment sync official page",
+        "url": "https://www.wizconnected.com/en-gb/explore-wiz/entertainment",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  }
+]

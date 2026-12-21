@@ -1,0 +1,1531 @@
+[
+  {
+    "_id": "product-profile-kangaroo-video-doorbell",
+    "_type": "productProfile",
+    "title": "Kangaroo Video Doorbell",
+    "slug": {
+      "_type": "slug",
+      "current": "kangaroo-video-doorbell"
+    },
+    "brandSlug": "kangaroo",
+    "productTypeSlug": "video-doorbell",
+    "modelNumber": "Video Doorbell",
+    "summary": "Livestreaming Wi-Fi video doorbell with two-way talk, person detection and a plug-in chime, for hub-free DIY front-door cover.",
+    "body": [
+      {
+        "_key": "kangaroo-video-doorbell-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "kangaroo-video-doorbell-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "kangaroo-video-doorbell-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "kangaroo-video-doorbell-p0s",
+            "_type": "span",
+            "text": "We recommend the Kangaroo Video Doorbell as our pick for renters who want live front-door video without a hub or drilling-heavy install. Kangaroo states livestreaming, two-way talk and person detection, supplied with a plug-in Chime, inside an app-based system that works out of the box.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "kangaroo-video-doorbell-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "kangaroo-video-doorbell-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "kangaroo-video-doorbell-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "kangaroo-video-doorbell-p1s",
+            "_type": "span",
+            "text": "Wi-Fi is required for Kangaroo devices to work, and premium camera features and professional monitoring sit in Cam Protect or Complete Protect plans, so confirm which features are free before buying. Do not confuse it with the cheaper photo-based Doorbell Camera; exact power, mounting and plan terms for your address must be checked, and platform support beyond Alexa and Google Assistant is Unknown.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi"
+    ],
+    "compatibilityNotes": "Kangaroo states integration with Amazon Alexa and Google Assistant; Apple Home, Matter and SmartThings support is not stated and is Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+    "setupRequirements": [
+      "Home Wi-Fi and the Kangaroo app",
+      "Plug-in Chime location indoors",
+      "Cam Protect or Complete Protect plan check for premium features and monitoring"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Kangaroo Video Doorbell as our pick for renters who want live front-door video without a hub or drilling-heavy install.",
+      "bestFor": [
+        "Livestream, two-way talk and person detection",
+        "Plug-in chime included",
+        "No separate hub needed"
+      ],
+      "notFor": [
+        "Wi-Fi dependent, no stated cellular backup",
+        "Premium features need a paid plan",
+        "Not the photo Doorbell Camera model"
+      ]
+    },
+    "strengths": [
+      "Livestream, two-way talk and person detection",
+      "Plug-in chime included",
+      "No separate hub needed"
+    ],
+    "considerations": [
+      "Wi-Fi dependent, no stated cellular backup",
+      "Premium features need a paid plan",
+      "Not the photo Doorbell Camera model"
+    ],
+    "faqs": [
+      {
+        "_key": "kangaroo-video-doorbell-faq0",
+        "question": "Does the Kangaroo Video Doorbell need a hub?",
+        "answer": "No. Kangaroo devices work over home Wi-Fi with the app; a Wi-Fi connection is required."
+      },
+      {
+        "_key": "kangaroo-video-doorbell-faq1",
+        "question": "Is professional monitoring included?",
+        "answer": "App-based security works out of the box; professional monitoring and premium camera features require a Cam Protect or Complete Protect plan."
+      },
+      {
+        "_key": "kangaroo-video-doorbell-faq2",
+        "question": "Does it work with Alexa and Google Assistant?",
+        "answer": "Kangaroo states it integrates with Amazon Alexa and Google Assistant. Other platforms are Unknown."
+      }
+    ],
+    "seoTitle": "Kangaroo Video Doorbell Review: Our Recommendation and Compatibility Checks",
+    "seoDescription": "Our verdict on the Kangaroo Video Doorbell: key features, setup requirements, compatibility and the checks to make before buying.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "kangaroo-video-doorbell-src0",
+        "title": "Kangaroo official website",
+        "url": "https://heykangaroo.com/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "kangaroo-video-doorbell-src1",
+        "title": "Kangaroo official product guide",
+        "url": "https://www.blog.heykangaroo.com/blog/affordable-diy-home-security-tips-for-families-with-young-kids",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-kangaroo-motion-entry-sensor",
+    "_type": "productProfile",
+    "title": "Kangaroo Motion + Entry Sensor",
+    "slug": {
+      "_type": "slug",
+      "current": "kangaroo-motion-entry-sensor"
+    },
+    "brandSlug": "kangaroo",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "Motion + Entry Sensor",
+    "summary": "Peel-and-stick Wi-Fi sensor that detects both motion and door or window opening for hub-free DIY security.",
+    "body": [
+      {
+        "_key": "kangaroo-motion-entry-sensor-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "kangaroo-motion-entry-sensor-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "kangaroo-motion-entry-sensor-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "kangaroo-motion-entry-sensor-p0s",
+            "_type": "span",
+            "text": "We recommend the Kangaroo Motion + Entry Sensor as our pick for covering a door or window and the room behind it with one peel-and-stick device. Kangaroo positions it as the core sensor of its hub-free, app-managed system, triggering alerts when entry points open or movement is detected.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "kangaroo-motion-entry-sensor-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "kangaroo-motion-entry-sensor-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "kangaroo-motion-entry-sensor-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "kangaroo-motion-entry-sensor-p1s",
+            "_type": "span",
+            "text": "It depends on home Wi-Fi and the Kangaroo app, so an internet or router outage affects alerts, and professional monitoring requires a Complete Protect plan. Check placement, battery and current stock before ordering; it is distinct from the standalone Motion Sensor, and compatibility with other alarm hubs is Unknown.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi"
+    ],
+    "compatibilityNotes": "Kangaroo states Alexa and Google Assistant integration for its system; use with third-party hubs or platforms is not stated and is Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+    "setupRequirements": [
+      "Home Wi-Fi and the Kangaroo app",
+      "Peel-and-stick placement on the entry point",
+      "Complete Protect plan if professional monitoring is required"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Kangaroo Motion + Entry Sensor as our pick for covering a door or window and the room behind it with one peel-and-stick device.",
+      "bestFor": [
+        "Motion and entry sensing in one device",
+        "Peel-and-stick renter-friendly fitting",
+        "No separate hub needed"
+      ],
+      "notFor": [
+        "Wi-Fi dependent alerts",
+        "Professional monitoring is a paid plan",
+        "Current stock must be confirmed"
+      ]
+    },
+    "strengths": [
+      "Motion and entry sensing in one device",
+      "Peel-and-stick renter-friendly fitting",
+      "No separate hub needed"
+    ],
+    "considerations": [
+      "Wi-Fi dependent alerts",
+      "Professional monitoring is a paid plan",
+      "Current stock must be confirmed"
+    ],
+    "faqs": [
+      {
+        "_key": "kangaroo-motion-entry-sensor-faq0",
+        "question": "What does the Motion + Entry Sensor detect?",
+        "answer": "It detects motion and door or window opening, alerting through the Kangaroo app."
+      },
+      {
+        "_key": "kangaroo-motion-entry-sensor-faq1",
+        "question": "Does it need a hub?",
+        "answer": "No separate hub is required, but home Wi-Fi and the Kangaroo app are required."
+      },
+      {
+        "_key": "kangaroo-motion-entry-sensor-faq2",
+        "question": "Is it the same as the Motion Sensor?",
+        "answer": "No. Kangaroo also lists a standalone Motion Sensor; this model combines motion with entry sensing."
+      }
+    ],
+    "seoTitle": "Kangaroo Motion + Entry Sensor Review: Our Recommendation and Compatibility Checks",
+    "seoDescription": "Our verdict on the Kangaroo Motion + Entry Sensor: key features, setup requirements, compatibility and the checks to make before buying.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "kangaroo-motion-entry-sensor-src0",
+        "title": "Kangaroo official website",
+        "url": "https://heykangaroo.com/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "kangaroo-motion-entry-sensor-src1",
+        "title": "Kangaroo official product list",
+        "url": "https://www.blog.heykangaroo.com/blog/no-contract-security-system-decoding-the-best-self-monitored-home-security-systems",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-frontpoint-display-hub-plus",
+    "_type": "productProfile",
+    "title": "Frontpoint Display Hub+",
+    "slug": {
+      "_type": "slug",
+      "current": "frontpoint-display-hub-plus"
+    },
+    "brandSlug": "frontpoint",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "Display Hub+",
+    "summary": "7-inch touchscreen control panel for Frontpoint cameras, sensors, locks and alerts, with two-way camera audio from the panel.",
+    "body": [
+      {
+        "_key": "frontpoint-display-hub-plus-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "frontpoint-display-hub-plus-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "frontpoint-display-hub-plus-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "frontpoint-display-hub-plus-p0s",
+            "_type": "span",
+            "text": "We recommend the Frontpoint Display Hub+ as our pick for Frontpoint households that want full control at the wall, not just in the app. Frontpoint states a 7-inch touchscreen showing system status, sensor activity, event history and live camera feeds, with two-way audio through compatible cameras and control of compatible smart locks.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "frontpoint-display-hub-plus-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "frontpoint-display-hub-plus-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "frontpoint-display-hub-plus-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "frontpoint-display-hub-plus-p1s",
+            "_type": "span",
+            "text": "It is part of a professionally monitored Frontpoint system, so confirm monitoring-plan terms, contract length and which cameras, locks and Z-Wave devices are compatible before ordering. A 2.4GHz or 5GHz Wi-Fi network is required for the Display Hub+, and Apple HomeKit support must not be assumed; anything not confirmed for your exact panel generation is Unknown.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "z-wave"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Z-Wave",
+      "Cellular",
+      "Bluetooth"
+    ],
+    "compatibilityNotes": "Frontpoint states Alexa and Siri integration for its Hub system and Z-Wave expansion; exact Display Hub+ generation, device and HomeKit compatibility must be confirmed, otherwise Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+    "setupRequirements": [
+      "Frontpoint monitoring plan",
+      "2.4GHz or 5GHz Wi-Fi network",
+      "Compatible Frontpoint sensors, cameras and locks confirmed before ordering"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Frontpoint Display Hub+ as our pick for Frontpoint households that want full control at the wall, not just in the app.",
+      "bestFor": [
+        "Touchscreen status, history and live camera feeds",
+        "Two-way audio through compatible cameras",
+        "Controls compatible smart locks"
+      ],
+      "notFor": [
+        "Monitoring plan and contract terms apply",
+        "Wi-Fi required for panel features",
+        "Exact generation and device compatibility must be checked"
+      ]
+    },
+    "strengths": [
+      "Touchscreen status, history and live camera feeds",
+      "Two-way audio through compatible cameras",
+      "Controls compatible smart locks"
+    ],
+    "considerations": [
+      "Monitoring plan and contract terms apply",
+      "Wi-Fi required for panel features",
+      "Exact generation and device compatibility must be checked"
+    ],
+    "faqs": [
+      {
+        "_key": "frontpoint-display-hub-plus-faq0",
+        "question": "What does the Display Hub+ control?",
+        "answer": "Frontpoint states it shows status, sensor activity, event history and camera feeds, and controls compatible smart locks."
+      },
+      {
+        "_key": "frontpoint-display-hub-plus-faq1",
+        "question": "Does it replace keypads?",
+        "answer": "Frontpoint says it can replace the need for extra keypads and touchscreens for many homes."
+      },
+      {
+        "_key": "frontpoint-display-hub-plus-faq2",
+        "question": "Does it need Wi-Fi?",
+        "answer": "Yes, Frontpoint lists a 2.4GHz or 5GHz Wi-Fi network for the Display Hub+."
+      }
+    ],
+    "seoTitle": "Frontpoint Display Hub+ Review: Our Recommendation and Compatibility Checks",
+    "seoDescription": "Our verdict on the Frontpoint Display Hub+: key features, setup requirements, compatibility and the checks to make before buying.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "frontpoint-display-hub-plus-src0",
+        "title": "Frontpoint Display Hub+ official article",
+        "url": "https://www.frontpointsecurity.com/blog/frontpoint-display-hub-smarter-home-security-control",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "frontpoint-display-hub-plus-src1",
+        "title": "Frontpoint official shop",
+        "url": "https://www.frontpointsecurity.com/shop",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-frontpoint-wireless-outdoor-camera",
+    "_type": "productProfile",
+    "title": "Frontpoint Wireless Outdoor Camera",
+    "slug": {
+      "_type": "slug",
+      "current": "frontpoint-wireless-outdoor-camera"
+    },
+    "brandSlug": "frontpoint",
+    "productTypeSlug": "security-camera",
+    "modelNumber": "Wireless Outdoor Camera",
+    "summary": "Battery-powered 4MP/1520p outdoor camera with spotlight colour night vision, siren, two-way audio and person, animal and vehicle analytics.",
+    "body": [
+      {
+        "_key": "frontpoint-wireless-outdoor-camera-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "frontpoint-wireless-outdoor-camera-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "frontpoint-wireless-outdoor-camera-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "frontpoint-wireless-outdoor-camera-p0s",
+            "_type": "span",
+            "text": "We recommend the Frontpoint Wireless Outdoor Camera as our pick for a monitored Frontpoint home that needs outdoor cover where wiring is impractical. Frontpoint states vivid 4MP 1520p video, a removable rechargeable battery, integrated spotlight for colour night vision, Perimeter Guard siren and strobe deterrence, two-way audio and analytics that distinguish people, animals and vehicles.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "frontpoint-wireless-outdoor-camera-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "frontpoint-wireless-outdoor-camera-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "frontpoint-wireless-outdoor-camera-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "frontpoint-wireless-outdoor-camera-p1s",
+            "_type": "span",
+            "text": "Battery cameras do not support continuous recording and may take longer to start recording, and AI Deterrence is a paid add-on, so confirm plan and add-on costs first. It needs 2.4GHz or 5GHz Wi-Fi at the mounting point and a drill or compatible no-drill mount; use outside a Frontpoint system is Unknown.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [],
+    "protocols": [
+      "Wi-Fi"
+    ],
+    "compatibilityNotes": "The camera is designed for the Frontpoint app and monitored system; standalone or third-party platform compatibility is not stated and is Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+    "setupRequirements": [
+      "Frontpoint system and app",
+      "2.4GHz or 5GHz Wi-Fi at the mounting point",
+      "Screws and drill, or a compatible no-drill mount bought separately"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Frontpoint Wireless Outdoor Camera as our pick for a monitored Frontpoint home that needs outdoor cover where wiring is impractical.",
+      "bestFor": [
+        "Wire-free battery placement",
+        "Spotlight, siren and Perimeter Guard deterrence",
+        "Person, animal and vehicle analytics"
+      ],
+      "notFor": [
+        "No continuous recording on battery",
+        "AI Deterrence is a paid add-on",
+        "Frontpoint system required"
+      ]
+    },
+    "strengths": [
+      "Wire-free battery placement",
+      "Spotlight, siren and Perimeter Guard deterrence",
+      "Person, animal and vehicle analytics"
+    ],
+    "considerations": [
+      "No continuous recording on battery",
+      "AI Deterrence is a paid add-on",
+      "Frontpoint system required"
+    ],
+    "faqs": [
+      {
+        "_key": "frontpoint-wireless-outdoor-camera-faq0",
+        "question": "Is the Wireless Outdoor Camera battery powered?",
+        "answer": "Yes. Frontpoint states a removable, rechargeable 6450 mAh battery."
+      },
+      {
+        "_key": "frontpoint-wireless-outdoor-camera-faq1",
+        "question": "Does it record continuously?",
+        "answer": "No. Frontpoint states battery cameras do not support continuous recording."
+      },
+      {
+        "_key": "frontpoint-wireless-outdoor-camera-faq2",
+        "question": "What Wi-Fi does it need?",
+        "answer": "Frontpoint lists a 2.4GHz preferred or 5GHz Wi-Fi connection."
+      }
+    ],
+    "seoTitle": "Frontpoint Wireless Outdoor Camera Review: Our Recommendation and Compatibility Checks",
+    "seoDescription": "Our verdict on the Frontpoint Wireless Outdoor Camera: key features, setup requirements, compatibility and the checks to make before buying.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "frontpoint-wireless-outdoor-camera-src0",
+        "title": "Frontpoint Wireless Outdoor Camera official page",
+        "url": "https://www.frontpointsecurity.com/shop/wireless-outdoor-camera?power+source=Battery+++Solar",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "frontpoint-wireless-outdoor-camera-src1",
+        "title": "Frontpoint camera capabilities help",
+        "url": "https://help.frontpointsecurity.com/en/video-only-intro",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-scout-hub",
+    "_type": "productProfile",
+    "title": "Scout Hub",
+    "slug": {
+      "_type": "slug",
+      "current": "scout-hub"
+    },
+    "brandSlug": "scout-alarm",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "Scout Hub",
+    "summary": "Scout central hub with Zigbee and Z-Wave radios, 105dB siren, 12-hour backup battery and 4G LTE cellular chip.",
+    "body": [
+      {
+        "_key": "scout-hub-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "scout-hub-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "scout-hub-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "scout-hub-p0s",
+            "_type": "span",
+            "text": "We recommend the Scout Hub as our pick for DIY buyers who want a design-led hub system with flexible monitoring rather than a traditional panel. Scout states the Hub contains Zigbee and Z-Wave chipsets, a 105dB siren, a 12-hour backup battery and a 4G LTE cellular chip, and pairs wirelessly with Scout sensors.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "scout-hub-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "scout-hub-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "scout-hub-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "scout-hub-p1s",
+            "_type": "span",
+            "text": "The Hub requires a router, internet connection and power outlet, comes with a pre-installed AT&T SIM, and cannot itself arm or disarm the system; you need the app, a Door Panel with key fob or RFID sticker, or a Keypad. Confirm current US shipping, monitoring plan and integration support, and treat third-party Zigbee or Z-Wave device support as Unknown until Scout confirms the exact model.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "zigbee",
+      "z-wave"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Zigbee",
+      "Z-Wave",
+      "Cellular"
+    ],
+    "compatibilityNotes": "Scout states Zigbee and Z-Wave radios plus Alexa and Google Assistant integrations; exact third-party device pairing must be confirmed, otherwise Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+    "setupRequirements": [
+      "Router, internet connection and power outlet",
+      "At least one Scout sensor",
+      "Scout app and a Door Panel, Keypad or key fob to arm and disarm"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Scout Hub as our pick for DIY buyers who want a design-led hub system with flexible monitoring rather than a traditional panel.",
+      "bestFor": [
+        "Zigbee and Z-Wave radios in one hub",
+        "105dB siren and 12-hour backup battery",
+        "4G LTE cellular backup"
+      ],
+      "notFor": [
+        "No arm/disarm control on the Hub itself",
+        "Router and power outlet required",
+        "Third-party device support must be confirmed per model"
+      ]
+    },
+    "strengths": [
+      "Zigbee and Z-Wave radios in one hub",
+      "105dB siren and 12-hour backup battery",
+      "4G LTE cellular backup"
+    ],
+    "considerations": [
+      "No arm/disarm control on the Hub itself",
+      "Router and power outlet required",
+      "Third-party device support must be confirmed per model"
+    ],
+    "faqs": [
+      {
+        "_key": "scout-hub-faq0",
+        "question": "Is the Scout Hub required?",
+        "answer": "Yes. Scout states the Hub is required and pairs with Scout sensors; cameras and the video doorbell are the stated exceptions."
+      },
+      {
+        "_key": "scout-hub-faq1",
+        "question": "Can you arm Scout from the Hub?",
+        "answer": "No. Scout states the Hub has no RFID reader and cannot arm or disarm; use the app, Door Panel or Keypad."
+      },
+      {
+        "_key": "scout-hub-faq2",
+        "question": "What radios does it have?",
+        "answer": "Scout states Zigbee and Z-Wave chipsets, plus a 4G LTE cellular chip."
+      }
+    ],
+    "seoTitle": "Scout Hub Review: Our Recommendation and Compatibility Checks",
+    "seoDescription": "Our verdict on the Scout Hub: key features, setup requirements, compatibility and the checks to make before buying.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "scout-hub-src0",
+        "title": "Scout Hub official product listing",
+        "url": "https://www.scoutalarm.com/pages/how-it-works",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "scout-hub-src1",
+        "title": "Scout overview official support",
+        "url": "https://support.scoutalarm.com/en_us/scout-overview-BJjhGVdQ6",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "scout-hub-src2",
+        "title": "Scout FAQ official support",
+        "url": "https://support.scoutalarm.com/en_us/frequently-asked-questions-rJMBfqx3",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-scout-door-panel",
+    "_type": "productProfile",
+    "title": "Scout Door Panel",
+    "slug": {
+      "_type": "slug",
+      "current": "scout-door-panel"
+    },
+    "brandSlug": "scout-alarm",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "Door Panel",
+    "summary": "Entry-door panel with open/close sensing, 105dB siren, status LED and RFID reader for key fob or sticker arming.",
+    "body": [
+      {
+        "_key": "scout-door-panel-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "scout-door-panel-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "scout-door-panel-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "scout-door-panel-p0s",
+            "_type": "span",
+            "text": "We recommend the Scout Door Panel as our pick for the main entry of a Scout system, because it combines entry sensing with the physical way to arm and disarm at the door. Scout states it monitors door opening and closing, contains a 105dB siren and status LED, and reads RFID key fobs or stickers, with two key fobs and one RFID sticker included.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "scout-door-panel-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "scout-door-panel-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "scout-door-panel-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "scout-door-panel-p1s",
+            "_type": "span",
+            "text": "It needs a Scout Hub, is for indoor use, and its batteries last around a year according to Scout, so plan replacements. It has no keypad or panic button; if you want code entry, add the Scout Keypad. Finish and colour are variants, not separate models, and use with non-Scout hubs is Unknown.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [],
+    "protocols": [
+      "Zigbee"
+    ],
+    "compatibilityNotes": "The Door Panel pairs with the Scout Hub; compatibility with other hubs or platforms is not stated and is Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+    "setupRequirements": [
+      "Scout Hub required",
+      "Main entry door mounting with adhesive backing",
+      "Key fob or RFID sticker, app or Keypad for arming"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Scout Door Panel as our pick for the main entry of a Scout system, because it combines entry sensing with the physical way to arm and disarm at the door.",
+      "bestFor": [
+        "Entry sensing plus 105dB siren",
+        "RFID arm/disarm at the door",
+        "Two key fobs and one sticker included"
+      ],
+      "notFor": [
+        "Scout Hub required",
+        "No keypad or panic button",
+        "Indoor use only"
+      ]
+    },
+    "strengths": [
+      "Entry sensing plus 105dB siren",
+      "RFID arm/disarm at the door",
+      "Two key fobs and one sticker included"
+    ],
+    "considerations": [
+      "Scout Hub required",
+      "No keypad or panic button",
+      "Indoor use only"
+    ],
+    "faqs": [
+      {
+        "_key": "scout-door-panel-faq0",
+        "question": "What is in the Door Panel?",
+        "answer": "Scout states a siren, status LED and RFID reader, plus open/close monitoring."
+      },
+      {
+        "_key": "scout-door-panel-faq1",
+        "question": "How is it different from an Access Sensor?",
+        "answer": "The Door Panel has a siren, chirp and RFID reader; Access Sensors do not."
+      },
+      {
+        "_key": "scout-door-panel-faq2",
+        "question": "Does it have a keypad?",
+        "answer": "No. Scout states the Door Panel has no keypad or panic button."
+      }
+    ],
+    "seoTitle": "Scout Door Panel Review: Our Recommendation and Compatibility Checks",
+    "seoDescription": "Our verdict on the Scout Door Panel: key features, setup requirements, compatibility and the checks to make before buying.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "scout-door-panel-src0",
+        "title": "Scout Door Panel official listing",
+        "url": "https://www.scoutalarm.com/pages/how-it-works",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "scout-door-panel-src1",
+        "title": "Scout FAQ official support",
+        "url": "https://support.scoutalarm.com/en_us/frequently-asked-questions-rJMBfqx3",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-deep-sentinel-ds2-wireless-security-camera-system",
+    "_type": "productProfile",
+    "title": "Deep Sentinel DS2 Wireless Security Camera System",
+    "slug": {
+      "_type": "slug",
+      "current": "deep-sentinel-ds2-wireless-security-camera-system"
+    },
+    "brandSlug": "deep-sentinel",
+    "productTypeSlug": "security-system",
+    "modelNumber": "DS2",
+    "summary": "Wireless outdoor camera system with AI smart hub and 24/7 live guard surveillance, two-way audio and LED floodlight night vision.",
+    "body": [
+      {
+        "_key": "deep-sentinel-ds2-wireless-security-camera-system-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "deep-sentinel-ds2-wireless-security-camera-system-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "deep-sentinel-ds2-wireless-security-camera-system-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "deep-sentinel-ds2-wireless-security-camera-system-p0s",
+            "_type": "span",
+            "text": "We recommend the Deep Sentinel DS2 only as our pick for US households that specifically want live guards watching outdoor camera feeds and intervening by two-way audio, because that human surveillance service is the product, not a conventional alarm panel. Deep Sentinel states Full HD cameras with LED floodlight, a local AI smart hub supporting up to six wireless cameras, and guards who engage within seconds of suspicious activity.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "deep-sentinel-ds2-wireless-security-camera-system-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "deep-sentinel-ds2-wireless-security-camera-system-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "deep-sentinel-ds2-wireless-security-camera-system-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "deep-sentinel-ds2-wireless-security-camera-system-p1s",
+            "_type": "span",
+            "text": "Surveillance is outdoors only, only available in the United States, and requires a 1-year minimum contract plus upload speed of 5 Mbps for the hub and 1.5 Mbps per camera, so confirm service rates and placement before committing; the residential hardware was shown sold out when checked. Indoor surveillance, smart-home platform integration and use without the guard service are Unknown.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [],
+    "protocols": [
+      "Wi-Fi"
+    ],
+    "compatibilityNotes": "No Alexa, Google Home, Apple Home or Matter integration is stated; platform compatibility is Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+    "setupRequirements": [
+      "US property and outdoor camera placement",
+      "5 Mbps upload plus 1.5 Mbps per camera",
+      "Live guard service contract, minimum 1 year"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Deep Sentinel DS2 only as our pick for US households that specifically want live guards watching outdoor camera feeds and intervening by two-way audio, because that human surveillance service is the product, not a conventional alarm panel.",
+      "bestFor": [
+        "Live guards intervene by two-way audio",
+        "Local AI hub for up to six cameras",
+        "LED floodlight and IP65 outdoor cameras"
+      ],
+      "notFor": [
+        "Outdoor surveillance only, US only",
+        "1-year minimum service contract",
+        "Residential hardware shown sold out when checked"
+      ]
+    },
+    "strengths": [
+      "Live guards intervene by two-way audio",
+      "Local AI hub for up to six cameras",
+      "LED floodlight and IP65 outdoor cameras"
+    ],
+    "considerations": [
+      "Outdoor surveillance only, US only",
+      "1-year minimum service contract",
+      "Residential hardware shown sold out when checked"
+    ],
+    "faqs": [
+      {
+        "_key": "deep-sentinel-ds2-wireless-security-camera-system-faq0",
+        "question": "Is the DS2 a normal alarm system?",
+        "answer": "No. Deep Sentinel combines cameras and AI with live guards who monitor and intervene; it is not a conventional sensor alarm panel."
+      },
+      {
+        "_key": "deep-sentinel-ds2-wireless-security-camera-system-faq1",
+        "question": "Where is surveillance available?",
+        "answer": "Deep Sentinel states outdoors only and only in the United States."
+      },
+      {
+        "_key": "deep-sentinel-ds2-wireless-security-camera-system-faq2",
+        "question": "What internet speed is required?",
+        "answer": "Deep Sentinel states 5 Mbps upload for the hub plus 1.5 Mbps per camera."
+      }
+    ],
+    "seoTitle": "Deep Sentinel DS2 Wireless Security Camera System Review: Our Recommendation and Compatibility Checks",
+    "seoDescription": "Our verdict on the Deep Sentinel DS2 Wireless Security Camera System: key features, setup requirements, compatibility and the checks to make before buying.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "deep-sentinel-ds2-wireless-security-camera-system-src0",
+        "title": "Deep Sentinel DS2 official page",
+        "url": "https://www.deepsentinel.com/shop-wireless-home2/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-deep-sentinel-4k-poe-dome-camera",
+    "_type": "productProfile",
+    "title": "Deep Sentinel 4K PoE Dome Camera",
+    "slug": {
+      "_type": "slug",
+      "current": "deep-sentinel-4k-poe-dome-camera"
+    },
+    "brandSlug": "deep-sentinel",
+    "productTypeSlug": "security-camera",
+    "modelNumber": "DSPOE-8MP-D-C1",
+    "summary": "4K/8MP Power-over-Ethernet dome camera with 89-degree view, starlight low-light technology and 97dB two-way audio for live guard systems.",
+    "body": [
+      {
+        "_key": "deep-sentinel-4k-poe-dome-camera-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "deep-sentinel-4k-poe-dome-camera-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "deep-sentinel-4k-poe-dome-camera-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "deep-sentinel-4k-poe-dome-camera-p0s",
+            "_type": "span",
+            "text": "We recommend the Deep Sentinel 4K PoE Dome Camera as our pick for larger US properties that want wired camera stability with live guard intervention. Deep Sentinel states 4K Ultra HD 3840 x 2160 video, an 89-degree field of view, starlight low-light technology and 97dB two-way audio, paired with its Smart PoE Hub options.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "deep-sentinel-4k-poe-dome-camera-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "deep-sentinel-4k-poe-dome-camera-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "deep-sentinel-4k-poe-dome-camera-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "deep-sentinel-4k-poe-dome-camera-p1s",
+            "_type": "span",
+            "text": "PoE usually needs professional installation if the property is not pre-wired, plus internet upload for streaming to guards and a service agreement, so confirm installer, hub size and contract first. It is part of the Deep Sentinel guard system; standalone recording, third-party NVR use and smart-home platform support are Unknown.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [],
+    "protocols": [
+      "Ethernet"
+    ],
+    "compatibilityNotes": "The camera works with Deep Sentinel PoE hubs and guard service; third-party recorder or platform compatibility is not stated and is Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+    "setupRequirements": [
+      "Deep Sentinel PoE hub and guard service",
+      "PoE cabling, professional installation recommended if not pre-wired",
+      "Internet upload for guard streaming"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Deep Sentinel 4K PoE Dome Camera as our pick for larger US properties that want wired camera stability with live guard intervention.",
+      "bestFor": [
+        "4K/8MP wired PoE video",
+        "Starlight low-light technology",
+        "97dB two-way audio for guard intervention"
+      ],
+      "notFor": [
+        "Professional PoE installation usually required",
+        "Guard service contract applies",
+        "Standalone use is Unknown"
+      ]
+    },
+    "strengths": [
+      "4K/8MP wired PoE video",
+      "Starlight low-light technology",
+      "97dB two-way audio for guard intervention"
+    ],
+    "considerations": [
+      "Professional PoE installation usually required",
+      "Guard service contract applies",
+      "Standalone use is Unknown"
+    ],
+    "faqs": [
+      {
+        "_key": "deep-sentinel-4k-poe-dome-camera-faq0",
+        "question": "What resolution is the 4K PoE Dome Camera?",
+        "answer": "Deep Sentinel states 4K Ultra HD 3840 x 2160."
+      },
+      {
+        "_key": "deep-sentinel-4k-poe-dome-camera-faq1",
+        "question": "Does it need professional installation?",
+        "answer": "Deep Sentinel highly recommends professional installation if the property is not pre-wired for PoE."
+      },
+      {
+        "_key": "deep-sentinel-4k-poe-dome-camera-faq2",
+        "question": "Which hub does it use?",
+        "answer": "Deep Sentinel offers PoE and Mini-Hub options depending on camera count."
+      }
+    ],
+    "seoTitle": "Deep Sentinel 4K PoE Dome Camera Review: Our Recommendation and Compatibility Checks",
+    "seoDescription": "Our verdict on the Deep Sentinel 4K PoE Dome Camera: key features, setup requirements, compatibility and the checks to make before buying.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "deep-sentinel-4k-poe-dome-camera-src0",
+        "title": "Deep Sentinel 4K PoE Dome Camera official specs",
+        "url": "https://www.deepsentinel.com/4k-dome-camera-specs/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "deep-sentinel-4k-poe-dome-camera-src1",
+        "title": "Deep Sentinel PoE official page",
+        "url": "https://www.deepsentinel.com/poe-products/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-ooma-telo-base-station",
+    "_type": "productProfile",
+    "title": "Ooma Telo Base Station",
+    "slug": {
+      "_type": "slug",
+      "current": "ooma-telo-base-station"
+    },
+    "brandSlug": "ooma",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "Telo Base Station",
+    "summary": "Telo base station that acts as the hub for Ooma Smart Security sensors over DECT ULE, alongside Ooma home phone service.",
+    "body": [
+      {
+        "_key": "ooma-telo-base-station-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "ooma-telo-base-station-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "ooma-telo-base-station-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "ooma-telo-base-station-p0s",
+            "_type": "span",
+            "text": "We recommend the Ooma Telo Base Station mainly as our pick for households that already want Ooma phone service, because its sensors connect to the Telo you may already own rather than a separate alarm hub. Ooma states Smart Security works with all Telo Base Stations, sensors connect by DECT Ultra Low Energy, and equipment should be within about 200 feet of the Telo.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "ooma-telo-base-station-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "ooma-telo-base-station-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "ooma-telo-base-station-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "ooma-telo-base-station-p1s",
+            "_type": "span",
+            "text": "If you do not want Ooma phone service, a dedicated DIY alarm is usually the cleaner choice, and some features need Secure or Pro Security plans, so confirm plan terms first. Check whether the wired Telo, Telo Air or Telo LTE fits your internet connection; compatibility with non-Ooma sensors and smart-home platforms beyond stated Alexa siren control is Unknown.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [],
+    "protocols": [
+      "Ethernet",
+      "DECT ULE"
+    ],
+    "compatibilityNotes": "Ooma sensors pair to the Telo by DECT ULE; third-party sensor or platform compatibility is not stated and is Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+    "setupRequirements": [
+      "Internet connection for the Telo",
+      "Ooma Smart Security app",
+      "Sensors within about 200 feet of the Telo"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Ooma Telo Base Station mainly as our pick for households that already want Ooma phone service, because its sensors connect to the Telo you may already own rather than a separate alarm hub.",
+      "bestFor": [
+        "Security hub and home phone base in one",
+        "DECT ULE sensor connection",
+        "Works with all Telo Base Stations, per Ooma"
+      ],
+      "notFor": [
+        "Best value only with Ooma phone service",
+        "Some features need paid plans",
+        "Sensor range about 200 feet"
+      ]
+    },
+    "strengths": [
+      "Security hub and home phone base in one",
+      "DECT ULE sensor connection",
+      "Works with all Telo Base Stations, per Ooma"
+    ],
+    "considerations": [
+      "Best value only with Ooma phone service",
+      "Some features need paid plans",
+      "Sensor range about 200 feet"
+    ],
+    "faqs": [
+      {
+        "_key": "ooma-telo-base-station-faq0",
+        "question": "Does Ooma Smart Security need a Telo?",
+        "answer": "Yes. Ooma states Smart Security links to your Telo Base Station."
+      },
+      {
+        "_key": "ooma-telo-base-station-faq1",
+        "question": "How do sensors connect?",
+        "answer": "Ooma states DECT Ultra Low Energy technology, with equipment within about 200 feet of the Telo."
+      },
+      {
+        "_key": "ooma-telo-base-station-faq2",
+        "question": "Can it also be a home phone?",
+        "answer": "Yes. Ooma states the Telo can support home phone service alongside security."
+      }
+    ],
+    "seoTitle": "Ooma Telo Base Station Review: Our Recommendation and Compatibility Checks",
+    "seoDescription": "Our verdict on the Ooma Telo Base Station: key features, setup requirements, compatibility and the checks to make before buying.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "ooma-telo-base-station-src0",
+        "title": "Ooma build your own system official page",
+        "url": "https://www.ooma.com/home-security/build-your-own-system/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "ooma-telo-base-station-src1",
+        "title": "Ooma Smart Security overview official page",
+        "url": "https://www.ooma.com/home-security/resources/get-started/overview/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "ooma-telo-base-station-src2",
+        "title": "Ooma Telo official page",
+        "url": "https://www.ooma.com/telo/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "product-profile-ooma-door-and-window-sensor",
+    "_type": "productProfile",
+    "title": "Ooma Door and Window Sensor",
+    "slug": {
+      "_type": "slug",
+      "current": "ooma-door-and-window-sensor"
+    },
+    "brandSlug": "ooma",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "Door and Window Sensor",
+    "summary": "Wireless entry sensor that alerts when a door or window opens or closes, paired to an Ooma Telo Base Station.",
+    "body": [
+      {
+        "_key": "ooma-door-and-window-sensor-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "ooma-door-and-window-sensor-h0s",
+            "_type": "span",
+            "text": "Our assessment",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "ooma-door-and-window-sensor-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "ooma-door-and-window-sensor-p0s",
+            "_type": "span",
+            "text": "We recommend the Ooma Door and Window Sensor as our pick for entry-point cover inside an existing Ooma Telo household. Ooma states it monitors vulnerable entry points and sends alerts for unexpected activity near doors and windows, managed through the Ooma Smart Security app.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "ooma-door-and-window-sensor-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "ooma-door-and-window-sensor-h1s",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "ooma-door-and-window-sensor-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "ooma-door-and-window-sensor-p1s",
+            "_type": "span",
+            "text": "It requires a Telo Base Station, should be within about 200 feet of it, and most Ooma sensors have battery life around 1.5 years, so plan replacements and confirm whether your plan includes the notifications you need. Use with other alarm hubs or platforms is Unknown.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "ecosystems": [],
+    "protocols": [
+      "DECT ULE"
+    ],
+    "compatibilityNotes": "The sensor pairs to an Ooma Telo by DECT ULE; other hub or platform compatibility is not stated and is Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible (Unknown), and this profile does not override the checker.",
+    "setupRequirements": [
+      "Ooma Telo Base Station required",
+      "Within about 200 feet of the Telo",
+      "Ooma Smart Security app for pairing and alerts"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Ooma Door and Window Sensor as our pick for entry-point cover inside an existing Ooma Telo household.",
+      "bestFor": [
+        "Entry open/close alerts in the Ooma app",
+        "Wireless DIY fitting",
+        "Pairs to existing Telo households"
+      ],
+      "notFor": [
+        "Telo Base Station required",
+        "About 200-foot sensor range",
+        "Battery replacement around every 1.5 years"
+      ]
+    },
+    "strengths": [
+      "Entry open/close alerts in the Ooma app",
+      "Wireless DIY fitting",
+      "Pairs to existing Telo households"
+    ],
+    "considerations": [
+      "Telo Base Station required",
+      "About 200-foot sensor range",
+      "Battery replacement around every 1.5 years"
+    ],
+    "faqs": [
+      {
+        "_key": "ooma-door-and-window-sensor-faq0",
+        "question": "What does the sensor detect?",
+        "answer": "Ooma states it alerts when a door or window opens or closes."
+      },
+      {
+        "_key": "ooma-door-and-window-sensor-faq1",
+        "question": "Does it need a Telo?",
+        "answer": "Yes, it pairs with an Ooma Telo Base Station."
+      },
+      {
+        "_key": "ooma-door-and-window-sensor-faq2",
+        "question": "How far can it be from the Telo?",
+        "answer": "Ooma states Smart Security equipment should be within about 200 feet for optimal performance."
+      }
+    ],
+    "seoTitle": "Ooma Door and Window Sensor Review: Our Recommendation and Compatibility Checks",
+    "seoDescription": "Our verdict on the Ooma Door and Window Sensor: key features, setup requirements, compatibility and the checks to make before buying.",
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-21",
+    "listingTier": "detailed",
+    "workflowStatus": "approved",
+    "targetMarkets": [
+      "UK",
+      "US",
+      "international"
+    ],
+    "sources": [
+      {
+        "_key": "ooma-door-and-window-sensor-src0",
+        "title": "Ooma build your own system official page",
+        "url": "https://www.ooma.com/home-security/build-your-own-system/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "ooma-door-and-window-sensor-src1",
+        "title": "Ooma Smart Security overview official page",
+        "url": "https://www.ooma.com/home-security/resources/get-started/overview/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  }
+]

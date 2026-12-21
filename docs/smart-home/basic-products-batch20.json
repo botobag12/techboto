@@ -1,0 +1,1390 @@
+[
+  {
+    "entity_type": "product",
+    "identity_key": "product|notion|notion-magnet",
+    "name": "Magnet",
+    "slug": "notion-magnet",
+    "brand_name": "Notion",
+    "brand_slug": "notion",
+    "model": "Magnet",
+    "summary": "Accessory magnet used with a Notion Sensor on sliding doors/windows to turn movement into open/closed notifications; current service must be confirmed.",
+    "product_type_slug": "smart-security-accessory",
+    "ecosystems": [],
+    "countries": [],
+    "official_website_url": "https://www.getnotion.com",
+    "sources": [
+      {
+        "_key": "notion-magnet-src0",
+        "title": "Notion official website",
+        "url": "https://www.getnotion.com",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|yolink|yolink-speakerhub",
+    "name": "SpeakerHub",
+    "slug": "yolink-speakerhub",
+    "brand_name": "YoLink",
+    "brand_slug": "yolink",
+    "model": "YS1604",
+    "summary": "YoLink hub with speaker messaging for supported scenes and alerts; exact integration functions are model-specific.",
+    "product_type_slug": "smart-hub",
+    "ecosystems": [
+      "alexa"
+    ],
+    "countries": [],
+    "official_website_url": "https://shop.yosmart.com/pages/alexa",
+    "sources": [
+      {
+        "_key": "yolink-speakerhub-src0",
+        "title": "YoLink with Amazon Alexa official page",
+        "url": "https://shop.yosmart.com/pages/alexa",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|yolink|yolink-local-hub",
+    "name": "Local Hub",
+    "slug": "yolink-local-hub",
+    "brand_name": "YoLink",
+    "brand_slug": "yolink",
+    "model": "YS1606",
+    "summary": "YoLink hub with separately configured local automations, Local API and Matter paths where supported; functions must be checked per device.",
+    "product_type_slug": "smart-hub",
+    "ecosystems": [
+      "matter"
+    ],
+    "countries": [],
+    "official_website_url": "https://shop.yosmart.com/pages/alexa",
+    "sources": [
+      {
+        "_key": "yolink-local-hub-src0",
+        "title": "YoLink with Amazon Alexa official page",
+        "url": "https://shop.yosmart.com/pages/alexa",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|yolink|yolink-door-sensor",
+    "name": "Door Sensor",
+    "slug": "yolink-door-sensor",
+    "brand_name": "YoLink",
+    "brand_slug": "yolink",
+    "model": "YS7704",
+    "summary": "Battery door/window open-closed sensor for a YoLink hub, rated by YoLink for long battery life on two AAA batteries.",
+    "product_type_slug": "smart-sensor",
+    "ecosystems": [],
+    "countries": [],
+    "official_website_url": "https://shop.yosmart.com/pages/security-access-guide",
+    "sources": [
+      {
+        "_key": "yolink-door-sensor-src0",
+        "title": "YoLink security and access guide",
+        "url": "https://shop.yosmart.com/pages/security-access-guide",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|yolink|yolink-motion-sensor",
+    "name": "Motion Sensor",
+    "slug": "yolink-motion-sensor",
+    "brand_name": "YoLink",
+    "brand_slug": "yolink",
+    "model": "YS7804",
+    "summary": "Indoor motion sensor for YoLink hub alerts and alarm strategies; platform integration varies by function.",
+    "product_type_slug": "smart-sensor",
+    "ecosystems": [],
+    "countries": [],
+    "official_website_url": "https://shop.yosmart.com/pages/security-access-guide",
+    "sources": [
+      {
+        "_key": "yolink-motion-sensor-src0",
+        "title": "YoLink security and access guide",
+        "url": "https://shop.yosmart.com/pages/security-access-guide",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|yolink|yolink-temperature-and-humidity-sensor",
+    "name": "Temperature and Humidity Sensor",
+    "slug": "yolink-temperature-and-humidity-sensor",
+    "brand_name": "YoLink",
+    "brand_slug": "yolink",
+    "model": "YS8003",
+    "summary": "Indoor temperature and humidity sensor with app high/low alerts through a compatible YoLink hub.",
+    "product_type_slug": "smart-sensor",
+    "ecosystems": [],
+    "countries": [],
+    "official_website_url": "https://shop.yosmart.com/pages/temperature-humidity-guide",
+    "sources": [
+      {
+        "_key": "yolink-temperature-and-humidity-sensor-src0",
+        "title": "YoLink temperature and humidity guide",
+        "url": "https://shop.yosmart.com/pages/temperature-humidity-guide",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|yolink|yolink-water-leak-sensor-5",
+    "name": "Water Leak Sensor 5",
+    "slug": "yolink-water-leak-sensor-5",
+    "brand_name": "YoLink",
+    "brand_slug": "yolink",
+    "model": "YS7986",
+    "summary": "Body-contact leak sensor with audible alarm and advanced temperature alerts through a YoLink hub.",
+    "product_type_slug": "leak-detector",
+    "ecosystems": [],
+    "countries": [],
+    "official_website_url": "https://shop.yosmart.com/pages/yolink-smart-water-solutions",
+    "sources": [
+      {
+        "_key": "yolink-water-leak-sensor-5-src0",
+        "title": "YoLink smart water solutions",
+        "url": "https://shop.yosmart.com/pages/yolink-smart-water-solutions",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|yolink|yolink-water-leak-sensor-1",
+    "name": "Water Leak Sensor 1",
+    "slug": "yolink-water-leak-sensor-1",
+    "brand_name": "YoLink",
+    "brand_slug": "yolink",
+    "model": "YS7903",
+    "summary": "Simple top-and-bottom contact leak sensor for app alerts through a YoLink hub; no built-in sounder.",
+    "product_type_slug": "leak-detector",
+    "ecosystems": [],
+    "countries": [],
+    "official_website_url": "https://shop.yosmart.com/pages/yolink-smart-water-solutions",
+    "sources": [
+      {
+        "_key": "yolink-water-leak-sensor-1-src0",
+        "title": "YoLink smart water solutions",
+        "url": "https://shop.yosmart.com/pages/yolink-smart-water-solutions",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|yolink|yolink-water-leak-sensor-2",
+    "name": "Water Leak Sensor 2",
+    "slug": "yolink-water-leak-sensor-2",
+    "brand_name": "YoLink",
+    "brand_slug": "yolink",
+    "model": "YS7904G",
+    "summary": "Rope-style leak sensor detecting water along a compatible sensing cable, with audible alarm.",
+    "product_type_slug": "leak-detector",
+    "ecosystems": [],
+    "countries": [],
+    "official_website_url": "https://shop.yosmart.com/pages/yolink-smart-water-solutions",
+    "sources": [
+      {
+        "_key": "yolink-water-leak-sensor-2-src0",
+        "title": "YoLink smart water solutions",
+        "url": "https://shop.yosmart.com/pages/yolink-smart-water-solutions",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|yolink|yolink-water-leak-sensor-3",
+    "name": "Water Leak Sensor 3",
+    "slug": "yolink-water-leak-sensor-3",
+    "brand_name": "YoLink",
+    "brand_slug": "yolink",
+    "model": "YS7904W",
+    "summary": "Probe-cable leak sensor detecting water at the probe tip, with audible alarm.",
+    "product_type_slug": "leak-detector",
+    "ecosystems": [],
+    "countries": [],
+    "official_website_url": "https://shop.yosmart.com/pages/yolink-smart-water-solutions",
+    "sources": [
+      {
+        "_key": "yolink-water-leak-sensor-3-src0",
+        "title": "YoLink smart water solutions",
+        "url": "https://shop.yosmart.com/pages/yolink-smart-water-solutions",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|yolink|yolink-valve-controller-2",
+    "name": "Valve Controller 2",
+    "slug": "yolink-valve-controller-2",
+    "brand_name": "YoLink",
+    "brand_slug": "yolink",
+    "model": "YS5003S",
+    "summary": "Controller for compatible YoLink-approved valve operators for automatic water shutoff with supported leak sensors.",
+    "product_type_slug": "home-automation-device",
+    "ecosystems": [],
+    "countries": [],
+    "official_website_url": "https://shop.yosmart.com/pages/yolink-smart-water-solutions",
+    "sources": [
+      {
+        "_key": "yolink-valve-controller-2-src0",
+        "title": "YoLink smart water solutions",
+        "url": "https://shop.yosmart.com/pages/yolink-smart-water-solutions",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|yolink|yolink-x3-valve-controller",
+    "name": "X3 Valve Controller",
+    "slug": "yolink-x3-valve-controller",
+    "brand_name": "YoLink",
+    "brand_slug": "yolink",
+    "model": "YS5001S",
+    "summary": "Lithium-powered X3 controller for compatible YoLink-approved valve operators and automatic shutoff setups.",
+    "product_type_slug": "home-automation-device",
+    "ecosystems": [],
+    "countries": [],
+    "official_website_url": "https://shop.yosmart.com/pages/yolink-smart-water-solutions",
+    "sources": [
+      {
+        "_key": "yolink-x3-valve-controller-src0",
+        "title": "YoLink smart water solutions",
+        "url": "https://shop.yosmart.com/pages/yolink-smart-water-solutions",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|yolink|yolink-siren-alarm",
+    "name": "Siren Alarm",
+    "slug": "yolink-siren-alarm",
+    "brand_name": "YoLink",
+    "brand_slug": "yolink",
+    "model": "Siren Alarm",
+    "summary": "Audible siren response for configured YoLink alarm strategies; trigger setup and testing are required.",
+    "product_type_slug": "smart-security-accessory",
+    "ecosystems": [],
+    "countries": [],
+    "official_website_url": "https://shop.yosmart.com/pages/security-access-guide",
+    "sources": [
+      {
+        "_key": "yolink-siren-alarm-src0",
+        "title": "YoLink security and access guide",
+        "url": "https://shop.yosmart.com/pages/security-access-guide",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|yolink|yolink-smart-lock",
+    "name": "Smart Lock",
+    "slug": "yolink-smart-lock",
+    "brand_name": "YoLink",
+    "brand_slug": "yolink",
+    "model": "Smart Lock",
+    "summary": "YoLink smart lock for hub-based access control; exact model, door fit and local entry method must be checked.",
+    "product_type_slug": "smart-lock",
+    "ecosystems": [],
+    "countries": [],
+    "official_website_url": "https://shop.yosmart.com/pages/security-access-guide",
+    "sources": [
+      {
+        "_key": "yolink-smart-lock-src0",
+        "title": "YoLink security and access guide",
+        "url": "https://shop.yosmart.com/pages/security-access-guide",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|yolink|yolink-garage-door-controller",
+    "name": "Garage Door Controller",
+    "slug": "yolink-garage-door-controller",
+    "brand_name": "YoLink",
+    "brand_slug": "yolink",
+    "model": "Garage Door Controller",
+    "summary": "Garage access controller for a YoLink system; opener compatibility and safety sensors must be checked.",
+    "product_type_slug": "home-automation-device",
+    "ecosystems": [],
+    "countries": [],
+    "official_website_url": "https://shop.yosmart.com/pages/security-access-guide",
+    "sources": [
+      {
+        "_key": "yolink-garage-door-controller-src0",
+        "title": "YoLink security and access guide",
+        "url": "https://shop.yosmart.com/pages/security-access-guide",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|inovelli|inovelli-blue-series-mmwave-dimmer",
+    "name": "Blue Series mmWave Dimmer",
+    "slug": "inovelli-blue-series-mmwave-dimmer",
+    "brand_name": "Inovelli",
+    "brand_slug": "inovelli",
+    "model": "VZM32-SN",
+    "summary": "Zigbee dimmer with mmWave presence sensing, scene control and LED notifications for compatible Zigbee hubs.",
+    "product_type_slug": "smart-dimmer",
+    "ecosystems": [
+      "smartthings",
+      "home-assistant"
+    ],
+    "countries": [],
+    "official_website_url": "https://help.inovelli.com/en/articles/8208104-edge-drivers-smartthings",
+    "sources": [
+      {
+        "_key": "inovelli-blue-series-mmwave-dimmer-src0",
+        "title": "Inovelli Edge Drivers official list",
+        "url": "https://help.inovelli.com/en/articles/8208104-edge-drivers-smartthings",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|inovelli|inovelli-blue-series-on-off-switch",
+    "name": "Blue Series On/Off Switch",
+    "slug": "inovelli-blue-series-on-off-switch",
+    "brand_name": "Inovelli",
+    "brand_slug": "inovelli",
+    "model": "VZM30-SN",
+    "summary": "Zigbee on/off switch with humidity sensing for lighting and suitable motor/general loads; neutral required.",
+    "product_type_slug": "smart-switch",
+    "ecosystems": [
+      "smartthings",
+      "home-assistant"
+    ],
+    "countries": [],
+    "official_website_url": "https://inovelli.com/products/blue-series-smart-on-off-switch-w-humidity-sensor?variant=42960961405093&utm_medium=feed&utm_campaign=meta_catalog&utm_content=product_card",
+    "sources": [
+      {
+        "_key": "inovelli-blue-series-on-off-switch-src0",
+        "title": "Inovelli Blue Series On/Off Switch official product page",
+        "url": "https://inovelli.com/products/blue-series-smart-on-off-switch-w-humidity-sensor?variant=42960961405093&utm_medium=feed&utm_campaign=meta_catalog&utm_content=product_card",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|inovelli|inovelli-blue-series-fan-switch",
+    "name": "Blue Series Fan Switch",
+    "slug": "inovelli-blue-series-fan-switch",
+    "brand_name": "Inovelli",
+    "brand_slug": "inovelli",
+    "model": "VZM35-SN",
+    "summary": "Zigbee ceiling-fan speed control switch for compatible Zigbee hubs; fan and wiring compatibility must be checked.",
+    "product_type_slug": "smart-switch",
+    "ecosystems": [
+      "smartthings",
+      "home-assistant"
+    ],
+    "countries": [],
+    "official_website_url": "https://help.inovelli.com/en/articles/8208104-edge-drivers-smartthings",
+    "sources": [
+      {
+        "_key": "inovelli-blue-series-fan-switch-src0",
+        "title": "Inovelli Edge Drivers official list",
+        "url": "https://help.inovelli.com/en/articles/8208104-edge-drivers-smartthings",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|inovelli|inovelli-blue-series-fan-light-canopy-module",
+    "name": "Blue Series Fan/Light Canopy Module",
+    "slug": "inovelli-blue-series-fan-light-canopy-module",
+    "brand_name": "Inovelli",
+    "brand_slug": "inovelli",
+    "model": "VZM36",
+    "summary": "Zigbee canopy module for individual AC fan-speed and light-dim control; DC motors are not supported.",
+    "product_type_slug": "home-automation-device",
+    "ecosystems": [
+      "smartthings",
+      "home-assistant"
+    ],
+    "countries": [],
+    "official_website_url": "https://inovelli.com/collections/inovelli-blue-series/products/zigbee-blue-series-smart-fan-light-canopy-module?_pos=4&_fid=54251abb0&_ss=c",
+    "sources": [
+      {
+        "_key": "inovelli-blue-series-fan-light-canopy-module-src0",
+        "title": "Inovelli Blue Series Canopy Module official product page",
+        "url": "https://inovelli.com/collections/inovelli-blue-series/products/zigbee-blue-series-smart-fan-light-canopy-module?_pos=4&_fid=54251abb0&_ss=c",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|inovelli|inovelli-white-series-on-off-switch",
+    "name": "White Series On/Off Switch",
+    "slug": "inovelli-white-series-on-off-switch",
+    "brand_name": "Inovelli",
+    "brand_slug": "inovelli",
+    "model": "VTM30-SN",
+    "summary": "Matter over Thread on/off switch with humidity sensing; neutral required and platform features vary.",
+    "product_type_slug": "smart-switch",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "countries": [],
+    "official_website_url": "https://help.inovelli.com/en/articles/12566697-white-series-on-off-switch-manual",
+    "sources": [
+      {
+        "_key": "inovelli-white-series-on-off-switch-src0",
+        "title": "Inovelli White Series On/Off Switch manual",
+        "url": "https://help.inovelli.com/en/articles/12566697-white-series-on-off-switch-manual",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|inovelli|inovelli-white-series-fan-switch",
+    "name": "White Series Fan Switch",
+    "slug": "inovelli-white-series-fan-switch",
+    "brand_name": "Inovelli",
+    "brand_slug": "inovelli",
+    "model": "VTM35-SN",
+    "summary": "Matter over Thread ceiling-fan speed switch; platform fan-profile support must be checked.",
+    "product_type_slug": "smart-switch",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "countries": [],
+    "official_website_url": "https://help.inovelli.com/en/articles/8208104-edge-drivers-smartthings",
+    "sources": [
+      {
+        "_key": "inovelli-white-series-fan-switch-src0",
+        "title": "Inovelli Edge Drivers official list",
+        "url": "https://help.inovelli.com/en/articles/8208104-edge-drivers-smartthings",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|inovelli|inovelli-white-series-fan-light-canopy-module",
+    "name": "White Series Fan/Light Canopy Module",
+    "slug": "inovelli-white-series-fan-light-canopy-module",
+    "brand_name": "Inovelli",
+    "brand_slug": "inovelli",
+    "model": "VTM36",
+    "summary": "Matter over Thread canopy module for individual AC fan-speed and light-dim control; DC motors are not supported.",
+    "product_type_slug": "home-automation-device",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "google-home",
+      "smartthings"
+    ],
+    "countries": [],
+    "official_website_url": "https://inovelli.com/products/thread-matter-white-series-smart-fan-light-canopy-module?pr_prod_strat=pinned&pr_rec_id=2072f4e57&pr_rec_pid=8356479697061&pr_ref_pid=8307259637925&pr_request_id=4205d043-2d7b-4a3e-8586-1efb0e3d4288-1796901818&pr_seq=uniform",
+    "sources": [
+      {
+        "_key": "inovelli-white-series-fan-light-canopy-module-src0",
+        "title": "Inovelli White Series Canopy Module official product page",
+        "url": "https://inovelli.com/products/thread-matter-white-series-smart-fan-light-canopy-module?pr_prod_strat=pinned&pr_rec_id=2072f4e57&pr_rec_pid=8356479697061&pr_ref_pid=8307259637925&pr_request_id=4205d043-2d7b-4a3e-8586-1efb0e3d4288-1796901818&pr_seq=uniform",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|inovelli|inovelli-red-series-smart-dimmer",
+    "name": "Red Series Smart Dimmer",
+    "slug": "inovelli-red-series-smart-dimmer",
+    "brand_name": "Inovelli",
+    "brand_slug": "inovelli",
+    "model": "VZW31-SN",
+    "summary": "Z-Wave 800 Series dimmer/on-off switch with scene control and LED notifications for compatible Z-Wave hubs.",
+    "product_type_slug": "smart-dimmer",
+    "ecosystems": [
+      "smartthings",
+      "home-assistant"
+    ],
+    "countries": [],
+    "official_website_url": "https://inovelli.com/products/z-wave-800-red-series-smart-2-1-on-off-dimmer-switch",
+    "sources": [
+      {
+        "_key": "inovelli-red-series-smart-dimmer-src0",
+        "title": "Inovelli Red Series Smart Dimmer official product page",
+        "url": "https://inovelli.com/products/z-wave-800-red-series-smart-2-1-on-off-dimmer-switch",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|inovelli|inovelli-red-series-mmwave-dimmer",
+    "name": "Red Series mmWave Dimmer",
+    "slug": "inovelli-red-series-mmwave-dimmer",
+    "brand_name": "Inovelli",
+    "brand_slug": "inovelli",
+    "model": "VZW32-SN",
+    "summary": "Z-Wave dimmer with mmWave presence sensing, scene control and energy monitoring for compatible Z-Wave hubs.",
+    "product_type_slug": "smart-dimmer",
+    "ecosystems": [
+      "smartthings",
+      "home-assistant"
+    ],
+    "countries": [],
+    "official_website_url": "https://help.inovelli.com/en/articles/8808909-red-series-mmwave-presence-dimmer-switch-manual",
+    "sources": [
+      {
+        "_key": "inovelli-red-series-mmwave-dimmer-src0",
+        "title": "Inovelli Red Series mmWave Dimmer manual",
+        "url": "https://help.inovelli.com/en/articles/8808909-red-series-mmwave-presence-dimmer-switch-manual",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|inovelli|inovelli-red-series-on-off-switch",
+    "name": "Red Series On/Off Switch",
+    "slug": "inovelli-red-series-on-off-switch",
+    "brand_name": "Inovelli",
+    "brand_slug": "inovelli",
+    "model": "VZW30-SN",
+    "summary": "Z-Wave 800 Series on/off switch with humidity sensing; neutral required and load compatibility must be checked.",
+    "product_type_slug": "smart-switch",
+    "ecosystems": [
+      "smartthings",
+      "home-assistant"
+    ],
+    "countries": [],
+    "official_website_url": "https://inovelli.com/products/red-series-z-wave-smart-on-off-switch",
+    "sources": [
+      {
+        "_key": "inovelli-red-series-on-off-switch-src0",
+        "title": "Inovelli Red Series On/Off Switch official product page",
+        "url": "https://inovelli.com/products/red-series-z-wave-smart-on-off-switch",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|inovelli|inovelli-aux-add-on-switch",
+    "name": "Aux/Add-On Switch",
+    "slug": "inovelli-aux-add-on-switch",
+    "brand_name": "Inovelli",
+    "brand_slug": "inovelli",
+    "model": "AUX01",
+    "summary": "Non-smart auxiliary switch wired to a compatible Inovelli smart switch for multi-way dimming and scene control.",
+    "product_type_slug": "smart-switch",
+    "ecosystems": [],
+    "countries": [],
+    "official_website_url": "https://help.inovelli.com/en/articles/8479523-aux-add-on-switch-manual",
+    "sources": [
+      {
+        "_key": "inovelli-aux-add-on-switch-src0",
+        "title": "Inovelli Aux/Add-On Switch manual",
+        "url": "https://help.inovelli.com/en/articles/8479523-aux-add-on-switch-manual",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|feit-electric|feit-electric-br30-tunable-white-smart-bulb",
+    "name": "BR30 Tunable White Smart Bulb",
+    "slug": "feit-electric-br30-tunable-white-smart-bulb",
+    "brand_name": "Feit Electric",
+    "brand_slug": "feit-electric",
+    "model": "BR30/CCT/CA/AG",
+    "summary": "Wi-Fi BR30 tunable-white bulb for recessed and track lighting, controlled in the Feit app with no hub.",
+    "product_type_slug": "smart-bulb",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "countries": [],
+    "official_website_url": "https://www.feit.com/products/7-2w-65w-replacement-tunable-white-e26-base-br30-smart-light-bulb-br30-cct-ca-ag",
+    "sources": [
+      {
+        "_key": "feit-electric-br30-tunable-white-smart-bulb-src0",
+        "title": "Feit Electric BR30 official product page",
+        "url": "https://www.feit.com/products/7-2w-65w-replacement-tunable-white-e26-base-br30-smart-light-bulb-br30-cct-ca-ag",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|feit-electric|feit-electric-par38-rgbw-smart-bulb",
+    "name": "PAR38 RGBW Smart Bulb",
+    "slug": "feit-electric-par38-rgbw-smart-bulb",
+    "brand_name": "Feit Electric",
+    "brand_slug": "feit-electric",
+    "model": "PAR38RGBW/CA/AG",
+    "summary": "Wi-Fi PAR38 RGBW reflector bulb for recessed and outdoor fixtures; wet-location and exact-SKU checks apply.",
+    "product_type_slug": "smart-bulb",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "countries": [],
+    "official_website_url": "https://www.feit.com/collections/new-arrivals/products/11-1w-90w-replacement-rgbw-par38-e26-base-dimmable-alexa-google-smart-light-bulb-4-pack-par38rgbw-ca-ag-rp-4",
+    "sources": [
+      {
+        "_key": "feit-electric-par38-rgbw-smart-bulb-src0",
+        "title": "Feit Electric PAR38 official product page",
+        "url": "https://www.feit.com/collections/new-arrivals/products/11-1w-90w-replacement-rgbw-par38-e26-base-dimmable-alexa-google-smart-light-bulb-4-pack-par38rgbw-ca-ag-rp-4",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|feit-electric|feit-electric-indoor-smart-camera",
+    "name": "Indoor Smart Camera",
+    "slug": "feit-electric-indoor-smart-camera",
+    "brand_name": "Feit Electric",
+    "brand_slug": "feit-electric",
+    "model": "CAM1/WIFI",
+    "summary": "Plug-in 1080p indoor Wi-Fi camera with motion alerts and app viewing; storage terms must be checked.",
+    "product_type_slug": "security-camera",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "countries": [],
+    "official_website_url": "https://www.feit.com/products/indoor-hd-smart-wi-fi-camera-cam1-wifi",
+    "sources": [
+      {
+        "_key": "feit-electric-indoor-smart-camera-src0",
+        "title": "Feit Electric Indoor Smart Camera official product page",
+        "url": "https://www.feit.com/products/indoor-hd-smart-wi-fi-camera-cam1-wifi",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|feit-electric|feit-electric-smart-indoor-pan-and-tilt-camera",
+    "name": "Smart Indoor Pan and Tilt Camera",
+    "slug": "feit-electric-smart-indoor-pan-and-tilt-camera",
+    "brand_name": "Feit Electric",
+    "brand_slug": "feit-electric",
+    "model": "CAM/PAN/WIFI/G2",
+    "summary": "Plug-in 1080p indoor camera with remote pan and tilt, two-way audio and motion alerts in the Feit app.",
+    "product_type_slug": "security-camera",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "countries": [],
+    "official_website_url": "https://www.feit.com/collections/2-way-audio-smart-cameras/products/smart-indoor-pan-and-tilt-camera-cam-pan-wifi-g2",
+    "sources": [
+      {
+        "_key": "feit-electric-smart-indoor-pan-and-tilt-camera-src0",
+        "title": "Feit Electric Pan and Tilt Camera official product page",
+        "url": "https://www.feit.com/collections/2-way-audio-smart-cameras/products/smart-indoor-pan-and-tilt-camera-cam-pan-wifi-g2",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|feit-electric|feit-electric-wired-ai-smart-camera-doorbell",
+    "name": "Wired AI Smart Camera Doorbell",
+    "slug": "feit-electric-wired-ai-smart-camera-doorbell",
+    "brand_name": "Feit Electric",
+    "brand_slug": "feit-electric",
+    "model": "CAM/DOOR/WIFI/G2",
+    "summary": "Wired 2K video doorbell with motion alerts, two-way talk, wireless chime and local microSD storage option.",
+    "product_type_slug": "video-doorbell",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "countries": [],
+    "official_website_url": "https://WWW.FEIT.COM/collections/smart-cameras/products/smart-wired-doorbell-camera-cam-door-wifi-g2",
+    "sources": [
+      {
+        "_key": "feit-electric-wired-ai-smart-camera-doorbell-src0",
+        "title": "Feit Electric Wired AI Doorbell official product page",
+        "url": "https://WWW.FEIT.COM/collections/smart-cameras/products/smart-wired-doorbell-camera-cam-door-wifi-g2",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|feit-electric|feit-electric-smart-touch-keycard-door-lock",
+    "name": "Smart Touch + Keycard Door Lock",
+    "slug": "feit-electric-smart-touch-keycard-door-lock",
+    "brand_name": "Feit Electric",
+    "brand_slug": "feit-electric",
+    "model": "DOORTOUCHLOCKWIFI",
+    "summary": "Wi-Fi lock with fingerprint, NFC keycard, keypad, app and physical-key entry; finish is a variant, not a separate model.",
+    "product_type_slug": "smart-lock",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "countries": [],
+    "official_website_url": "https://www.feit.com/collections/smart-door-locks",
+    "sources": [
+      {
+        "_key": "feit-electric-smart-touch-keycard-door-lock-src0",
+        "title": "Feit Electric smart door locks official collection",
+        "url": "https://www.feit.com/collections/smart-door-locks",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|feit-electric|feit-electric-smart-wifi-motion-sensor",
+    "name": "Smart Wi-Fi Motion Sensor",
+    "slug": "feit-electric-smart-wifi-motion-sensor",
+    "brand_name": "Feit Electric",
+    "brand_slug": "feit-electric",
+    "model": "MOT/PIR/WIFI/BAT",
+    "summary": "Rechargeable Wi-Fi motion sensor with app alerts and smart-light scenes; detection range and placement must be checked.",
+    "product_type_slug": "smart-sensor",
+    "ecosystems": [],
+    "countries": [],
+    "official_website_url": "https://www.feit.com/products/smart-wi-fi-motion-sensor-mot-pir-wifi-bat",
+    "sources": [
+      {
+        "_key": "feit-electric-smart-wifi-motion-sensor-src0",
+        "title": "Feit Electric Motion Sensor official product page",
+        "url": "https://www.feit.com/products/smart-wi-fi-motion-sensor-mot-pir-wifi-bat",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|feit-electric|feit-electric-3-outlet-smart-outdoor-plug",
+    "name": "3-Outlet Smart Outdoor Plug",
+    "slug": "feit-electric-3-outlet-smart-outdoor-plug",
+    "brand_name": "Feit Electric",
+    "brand_slug": "feit-electric",
+    "model": "PLUG3/WIFI/WP",
+    "summary": "Outdoor smart plug with three outlets for app and voice control; weather rating and load limits must be checked.",
+    "product_type_slug": "smart-plug",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "countries": [],
+    "official_website_url": "https://www.feit.com/collections/smart-outdoor-lighting",
+    "sources": [
+      {
+        "_key": "feit-electric-3-outlet-smart-outdoor-plug-src0",
+        "title": "Feit Electric smart outdoor lighting official collection",
+        "url": "https://www.feit.com/collections/smart-outdoor-lighting",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|feit-electric|feit-electric-smart-wifi-plug-with-usb",
+    "name": "Smart Wi-Fi Plug with USB-A and USB-C",
+    "slug": "feit-electric-smart-wifi-plug-with-usb",
+    "brand_name": "Feit Electric",
+    "brand_slug": "feit-electric",
+    "model": "PLUG/WIFI/AC",
+    "summary": "Smart plug with USB-A and USB-C ports for app scheduling and voice control; load limits must be checked.",
+    "product_type_slug": "smart-plug",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "countries": [],
+    "official_website_url": "https://www.feit.com/collections/smart-outdoor-lighting",
+    "sources": [
+      {
+        "_key": "feit-electric-smart-wifi-plug-with-usb-src0",
+        "title": "Feit Electric smart outdoor lighting official collection",
+        "url": "https://www.feit.com/collections/smart-outdoor-lighting",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|feit-electric|feit-electric-smart-dome-path-lights",
+    "name": "Smart Dome Path Lights",
+    "slug": "feit-electric-smart-dome-path-lights",
+    "brand_name": "Feit Electric",
+    "brand_slug": "feit-electric",
+    "model": "PATH/RGBW/AG",
+    "summary": "Colour-changing tunable-white dome path lights for app and voice control; pack size is a variant.",
+    "product_type_slug": "smart-lighting",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "countries": [],
+    "official_website_url": "https://www.feit.com/collections/smart-outdoor-lighting",
+    "sources": [
+      {
+        "_key": "feit-electric-smart-dome-path-lights-src0",
+        "title": "Feit Electric smart outdoor lighting official collection",
+        "url": "https://www.feit.com/collections/smart-outdoor-lighting",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|feit-electric|feit-electric-smart-spotlights",
+    "name": "Smart Spotlights",
+    "slug": "feit-electric-smart-spotlights",
+    "brand_name": "Feit Electric",
+    "brand_slug": "feit-electric",
+    "model": "SPOT/RGBW/AG",
+    "summary": "Colour-changing tunable-white outdoor spotlights for app and voice control; pack size is a variant.",
+    "product_type_slug": "smart-lighting",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "countries": [],
+    "official_website_url": "https://www.feit.com/collections/smart-outdoor-lighting",
+    "sources": [
+      {
+        "_key": "feit-electric-smart-spotlights-src0",
+        "title": "Feit Electric smart outdoor lighting official collection",
+        "url": "https://www.feit.com/collections/smart-outdoor-lighting",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|feit-electric|feit-electric-smart-landscape-light",
+    "name": "Smart Landscape Light",
+    "slug": "feit-electric-smart-landscape-light",
+    "brand_name": "Feit Electric",
+    "brand_slug": "feit-electric",
+    "model": "LV/LANDSCAPE/RGBW/AG",
+    "summary": "RGBW smart landscape light for app and voice control; low-voltage system requirements must be checked.",
+    "product_type_slug": "smart-lighting",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "countries": [],
+    "official_website_url": "https://www.feit.com/collections/smart-outdoor-lighting",
+    "sources": [
+      {
+        "_key": "feit-electric-smart-landscape-light-src0",
+        "title": "Feit Electric smart outdoor lighting official collection",
+        "url": "https://www.feit.com/collections/smart-outdoor-lighting",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|feit-electric|feit-electric-smart-string-light",
+    "name": "Smart String Light",
+    "slug": "feit-electric-smart-string-light",
+    "brand_name": "Feit Electric",
+    "brand_slug": "feit-electric",
+    "model": "SL24-12/RGBW/AG",
+    "summary": "Colour-changing smart string light for app and voice control; length is a variant, not a separate model.",
+    "product_type_slug": "smart-lighting",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "countries": [],
+    "official_website_url": "https://www.feit.com/collections/smart-outdoor-lighting",
+    "sources": [
+      {
+        "_key": "feit-electric-smart-string-light-src0",
+        "title": "Feit Electric smart outdoor lighting official collection",
+        "url": "https://www.feit.com/collections/smart-outdoor-lighting",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|feit-electric|feit-electric-smart-strip-light",
+    "name": "Smart Strip Light",
+    "slug": "feit-electric-smart-strip-light",
+    "brand_name": "Feit Electric",
+    "brand_slug": "feit-electric",
+    "model": "TAPE/RGBW/AG",
+    "summary": "Colour-changing tunable-white smart strip light for accent lighting; length and chasing variants are not separate models.",
+    "product_type_slug": "smart-lighting",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "countries": [],
+    "official_website_url": "https://www.feit.com/collections/smart-accent-lighting",
+    "sources": [
+      {
+        "_key": "feit-electric-smart-strip-light-src0",
+        "title": "Feit Electric smart accent lighting official collection",
+        "url": "https://www.feit.com/collections/smart-accent-lighting",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|feit-electric|feit-electric-smart-dimmer-switch",
+    "name": "Smart Dimmer Switch",
+    "slug": "feit-electric-smart-dimmer-switch",
+    "brand_name": "Feit Electric",
+    "brand_slug": "feit-electric",
+    "model": "Smart Dimmer",
+    "summary": "In-wall Wi-Fi dimmer for app, schedule and voice control of a lighting circuit; wiring and dimmable-load checks apply.",
+    "product_type_slug": "smart-dimmer",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "countries": [],
+    "official_website_url": "https://www.feit.com/blogs/inspire/smart-lighting-for-beginners-how-to-start",
+    "sources": [
+      {
+        "_key": "feit-electric-smart-dimmer-switch-src0",
+        "title": "Feit Electric smart lighting guide",
+        "url": "https://www.feit.com/blogs/inspire/smart-lighting-for-beginners-how-to-start",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|wiz|wiz-candle-40w-c37-e14",
+    "name": "Candle 40W C37 E14",
+    "slug": "wiz-candle-40w-c37-e14",
+    "brand_name": "WiZ",
+    "brand_slug": "wiz",
+    "model": "Candle 40W C37 E14",
+    "summary": "Full-colour candle smart bulb for E14 fixtures, controlled in the WiZ app or by voice with no hub.",
+    "product_type_slug": "smart-bulb",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "countries": [],
+    "official_website_url": "https://www.wizconnected.com/en-gb/products/bulbs",
+    "sources": [
+      {
+        "_key": "wiz-candle-40w-c37-e14-src0",
+        "title": "WiZ bulbs official collection",
+        "url": "https://www.wizconnected.com/en-gb/products/bulbs",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|wiz|wiz-bulb-40w-p45-e27",
+    "name": "Bulb 40W P45 E27",
+    "slug": "wiz-bulb-40w-p45-e27",
+    "brand_name": "WiZ",
+    "brand_slug": "wiz",
+    "model": "Bulb 40W P45 E27",
+    "summary": "Compact full-colour P45 smart bulb for small E27 fixtures, controlled in the WiZ app or by voice.",
+    "product_type_slug": "smart-bulb",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "countries": [],
+    "official_website_url": "https://www.wizconnected.com/en-gb/p/modern-bulb-bulb-40w-p45-e27/8719514554672",
+    "sources": [
+      {
+        "_key": "wiz-bulb-40w-p45-e27-src0",
+        "title": "WiZ P45 official product page",
+        "url": "https://www.wizconnected.com/en-gb/p/modern-bulb-bulb-40w-p45-e27/8719514554672",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|wiz|wiz-bulb-150w-a80-e27",
+    "name": "Bulb 150W A80 E27",
+    "slug": "wiz-bulb-150w-a80-e27",
+    "brand_name": "WiZ",
+    "brand_slug": "wiz",
+    "model": "Bulb 150W A80 E27",
+    "summary": "High-output full-colour A80 smart bulb for E27 fixtures; regional voltage and fitting must be checked.",
+    "product_type_slug": "smart-bulb",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "countries": [],
+    "official_website_url": "https://www.wizconnected.com/en-au/p/modern-bulb-bulb-150w-a80-e27/8719514554634",
+    "sources": [
+      {
+        "_key": "wiz-bulb-150w-a80-e27-src0",
+        "title": "WiZ A80 official product page",
+        "url": "https://www.wizconnected.com/en-au/p/modern-bulb-bulb-150w-a80-e27/8719514554634",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|wiz|wiz-filament-bulb-clear-40w-a60-e27",
+    "name": "Filament Bulb Clear 40W A60 E27",
+    "slug": "wiz-filament-bulb-clear-40w-a60-e27",
+    "brand_name": "WiZ",
+    "brand_slug": "wiz",
+    "model": "Filament A60 E27",
+    "summary": "Tunable-white filament A60 smart bulb for decorative E27 fixtures.",
+    "product_type_slug": "smart-bulb",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "countries": [],
+    "official_website_url": "https://www.wizconnected.com/en-gb/products/bulbs",
+    "sources": [
+      {
+        "_key": "wiz-filament-bulb-clear-40w-a60-e27-src0",
+        "title": "WiZ bulbs official collection",
+        "url": "https://www.wizconnected.com/en-gb/products/bulbs",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|wiz|wiz-filament-globe-clear-40w-g95-e27",
+    "name": "Filament Globe Clear 40W G95 E27",
+    "slug": "wiz-filament-globe-clear-40w-g95-e27",
+    "brand_name": "WiZ",
+    "brand_slug": "wiz",
+    "model": "Filament G95 E27",
+    "summary": "Tunable-white filament globe smart bulb for decorative E27 fixtures.",
+    "product_type_slug": "smart-bulb",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "countries": [],
+    "official_website_url": "https://www.wizconnected.com/en-gb/p/led-lamp-filament-clear-g95-e27/8718699786694",
+    "sources": [
+      {
+        "_key": "wiz-filament-globe-clear-40w-g95-e27-src0",
+        "title": "WiZ Filament G95 official product page",
+        "url": "https://www.wizconnected.com/en-gb/p/led-lamp-filament-clear-g95-e27/8718699786694",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|wiz|wiz-filament-bulb-clear-40w-st64-e27",
+    "name": "Filament Bulb Clear 40W ST64 E27",
+    "slug": "wiz-filament-bulb-clear-40w-st64-e27",
+    "brand_name": "WiZ",
+    "brand_slug": "wiz",
+    "model": "Filament ST64 E27",
+    "summary": "Tunable-white filament ST64 smart bulb for decorative E27 fixtures.",
+    "product_type_slug": "smart-bulb",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "countries": [],
+    "official_website_url": "https://www.wizconnected.com/en-gb/products/bulbs",
+    "sources": [
+      {
+        "_key": "wiz-filament-bulb-clear-40w-st64-e27-src0",
+        "title": "WiZ bulbs official collection",
+        "url": "https://www.wizconnected.com/en-gb/products/bulbs",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|wiz|wiz-globe-75w-g95-e27",
+    "name": "Globe 75W G95 E27",
+    "slug": "wiz-globe-75w-g95-e27",
+    "brand_name": "WiZ",
+    "brand_slug": "wiz",
+    "model": "Globe 75W G95 E27",
+    "summary": "Full-colour globe smart bulb for E27 fixtures, controlled in the WiZ app or by voice.",
+    "product_type_slug": "smart-bulb",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "countries": [],
+    "official_website_url": "https://www.wizconnected.com/en-gb/products/bulbs",
+    "sources": [
+      {
+        "_key": "wiz-globe-75w-g95-e27-src0",
+        "title": "WiZ bulbs official collection",
+        "url": "https://www.wizconnected.com/en-gb/products/bulbs",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|wiz|wiz-led-strip",
+    "name": "LED Strip",
+    "slug": "wiz-led-strip",
+    "brand_name": "WiZ",
+    "brand_slug": "wiz",
+    "model": "LED Strip",
+    "summary": "Matter-certified full-colour LED strip for accent lighting; length is a variant, not a separate model.",
+    "product_type_slug": "smart-lighting",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home"
+    ],
+    "countries": [],
+    "official_website_url": "https://www.wizconnected.com/en-sg/p/light-strip-led-strip-10m/8720169077546",
+    "sources": [
+      {
+        "_key": "wiz-led-strip-src0",
+        "title": "WiZ LED Strip official product page",
+        "url": "https://www.wizconnected.com/en-sg/p/light-strip-led-strip-10m/8720169077546",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|wiz|wiz-smart-plug",
+    "name": "Smart Plug",
+    "slug": "wiz-smart-plug",
+    "brand_name": "WiZ",
+    "brand_slug": "wiz",
+    "model": "Accessory Smart Plug",
+    "summary": "Matter-certified smart plug with power meter for app and voice control; regional plug type must be checked.",
+    "product_type_slug": "smart-plug",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home"
+    ],
+    "countries": [],
+    "official_website_url": "https://www.wizconnected.com/en-gb/p/accessory-smart-plug/8719514552982",
+    "sources": [
+      {
+        "_key": "wiz-smart-plug-src0",
+        "title": "WiZ Smart Plug official product page",
+        "url": "https://www.wizconnected.com/en-gb/p/accessory-smart-plug/8719514552982",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|wiz|wiz-motion-sensor",
+    "name": "Motion Sensor",
+    "slug": "wiz-motion-sensor",
+    "brand_name": "WiZ",
+    "brand_slug": "wiz",
+    "model": "Accessory Motion Sensor",
+    "summary": "Battery indoor motion sensor that controls WiZ lights in a room, including when Wi-Fi is down.",
+    "product_type_slug": "smart-sensor",
+    "ecosystems": [],
+    "countries": [],
+    "official_website_url": "https://www.wizconnected.com/en-gb/p/accessory-motion-sensor/8718699788209",
+    "sources": [
+      {
+        "_key": "wiz-motion-sensor-src0",
+        "title": "WiZ Motion Sensor official product page",
+        "url": "https://www.wizconnected.com/en-gb/p/accessory-motion-sensor/8718699788209",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|wiz|wiz-smart-button",
+    "name": "Smart Button",
+    "slug": "wiz-smart-button",
+    "brand_name": "WiZ",
+    "brand_slug": "wiz",
+    "model": "Accessory Smart Button",
+    "summary": "Battery button for WiZ light on/off and brightness control within a linked room.",
+    "product_type_slug": "smart-controller",
+    "ecosystems": [],
+    "countries": [],
+    "official_website_url": "https://www.wizconnected.com/en-gb/p/accessory-smart-button/8719514554795A",
+    "sources": [
+      {
+        "_key": "wiz-smart-button-src0",
+        "title": "WiZ Smart Button official product page",
+        "url": "https://www.wizconnected.com/en-gb/p/accessory-smart-button/8719514554795A",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|wiz|wiz-wizmote",
+    "name": "WiZmote",
+    "slug": "wiz-wizmote",
+    "brand_name": "WiZ",
+    "brand_slug": "wiz",
+    "model": "Accessory WiZmote",
+    "summary": "Battery remote for WiZ lights with favourite modes and nightlight, working even if Wi-Fi goes down.",
+    "product_type_slug": "smart-controller",
+    "ecosystems": [],
+    "countries": [],
+    "official_website_url": "https://www.wizconnected.com/en-gb/p/accessory-wizmote/8718699789220A",
+    "sources": [
+      {
+        "_key": "wiz-wizmote-src0",
+        "title": "WiZ WiZmote official product page",
+        "url": "https://www.wizconnected.com/en-gb/p/accessory-wizmote/8718699789220A",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|wiz|wiz-gradient-light-bars",
+    "name": "Gradient Light Bars",
+    "slug": "wiz-gradient-light-bars",
+    "brand_name": "WiZ",
+    "brand_slug": "wiz",
+    "model": "Gradient Light Bars",
+    "summary": "Matter RGBIC light bars for desk or TV accent lighting; TV sync needs a separate HDMI Sync Box.",
+    "product_type_slug": "smart-lighting",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home"
+    ],
+    "countries": [],
+    "official_website_url": "https://www.wizconnected.com/en-my/p/table-lamps-gradient-light-bars/8719514865259",
+    "sources": [
+      {
+        "_key": "wiz-gradient-light-bars-src0",
+        "title": "WiZ Gradient Light Bars official product page",
+        "url": "https://www.wizconnected.com/en-my/p/table-lamps-gradient-light-bars/8719514865259",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|wiz|wiz-hdmi-sync-box",
+    "name": "HDMI Sync Box with TV Backlight",
+    "slug": "wiz-hdmi-sync-box",
+    "brand_name": "WiZ",
+    "brand_slug": "wiz",
+    "model": "HDMI Sync Box",
+    "summary": "HDMI 2.0 sync box with TV backlight that mimics screen colours and can link compatible WiZ lights; TV size is a variant.",
+    "product_type_slug": "home-automation-device",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "countries": [],
+    "official_website_url": "https://www.wizconnected.com/en-gb/explore-wiz/entertainment",
+    "sources": [
+      {
+        "_key": "wiz-hdmi-sync-box-src0",
+        "title": "WiZ entertainment sync official page",
+        "url": "https://www.wizconnected.com/en-gb/explore-wiz/entertainment",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  }
+]
