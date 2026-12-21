@@ -21,6 +21,8 @@ import Badge from "@/components/ui/Badge";
 import Card from "@/components/ui/Card";
 import EmptyState from "@/components/ui/EmptyState";
 import Table from "@/components/ui/Table";
+import AdminSiteSelector from "@/components/admin/AdminSiteSelector";
+import { resolveAdminSite } from "@/lib/admin/sites";
 
 /**
  * Admin directory — the human side of the worldwide Smart Home
@@ -598,14 +600,22 @@ async function DirectoryContent({ searchParams }) {
  * @param {Promise<object>} props.searchParams
  * @returns {import("react").ReactElement}
  */
-export default function AdminDirectoryPage({ searchParams }) {
+export default async function AdminDirectoryPage({ searchParams }) {
+  const site = resolveAdminSite((await searchParams)?.site);
+  const directoryLive = site.slug === "smart-home" || site.isAll;
   return (
     <div>
-      <h2 className="text-xl font-semibold text-ink">Directory</h2>
+      <h2 className="text-xl font-semibold text-ink">{site.name} directory</h2>
+      <AdminSiteSelector currentSite={site.slug} basePath="/admin/directory" />
+      {!directoryLive ? (
+        <div className="mt-6"><EmptyState title={`${site.name} directory not launched yet`} description="The same staging → basic listing → detailed profile queue will serve this subdomain. Smart Home is the live directory today; no separate admin or database is needed." /></div>
+      ) : null}
       <div className="mt-4">
-        <Suspense fallback={<p className="text-sm text-muted">Loading directory queues…</p>}>
-          <DirectoryContent searchParams={searchParams} />
-        </Suspense>
+        {directoryLive ? (
+          <Suspense fallback={<p className="text-sm text-muted">Loading directory queues…</p>}>
+            <DirectoryContent searchParams={searchParams} />
+          </Suspense>
+        ) : null}
       </div>
     </div>
   );

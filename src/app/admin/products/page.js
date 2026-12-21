@@ -11,6 +11,8 @@ import Badge from "@/components/ui/Badge";
 import Table from "@/components/ui/Table";
 import Pagination from "@/components/ui/Pagination";
 import EmptyState from "@/components/ui/EmptyState";
+import AdminSiteSelector from "@/components/admin/AdminSiteSelector";
+import { resolveAdminSite } from "@/lib/admin/sites";
 
 /**
  * Admin product list (Phase 4, slice 1).
@@ -41,20 +43,24 @@ const VERIFICATION_TONE = {
  */
 async function ProductList({ searchParams }) {
   const parsed = adminProductListSchema.safeParse(await searchParams);
+  const rawParams = await searchParams;
+  const site = resolveAdminSite(parsed.success ? parsed.data.site : rawParams?.site);
   const filters = parsed.success
     ? {
+        site: site.slug,
         q: parsed.data.q,
         status: parsed.data.status ?? "",
         verification: parsed.data.verification ?? "",
         page: parsed.data.page,
       }
-    : { q: "", status: "", verification: "", page: 1 };
+    : { site: site.slug, q: "", status: "", verification: "", page: 1 };
 
   let result = null;
   let loadError = null;
   try {
     result = await listAdminProducts(getSupabaseAdminClient(), {
       ...filters,
+      categorySlug: filters.site,
       perPage: ADMIN_PAGE_SIZE,
     });
   } catch (error) {
@@ -72,6 +78,7 @@ async function ProductList({ searchParams }) {
 
   const buildHref = (page) => {
     const params = new URLSearchParams();
+    params.set("site", filters.site);
     if (filters.q) params.set("q", filters.q);
     if (filters.status) params.set("status", filters.status);
     if (filters.verification) params.set("verification", filters.verification);
@@ -147,18 +154,21 @@ async function ProductList({ searchParams }) {
  * @param {Promise<object>} props.searchParams
  * @returns {import("react").JSX.Element}
  */
-export default function AdminProductsPage({ searchParams }) {
+export default async function AdminProductsPage({ searchParams }) {
+  const site = resolveAdminSite((await searchParams)?.site);
   return (
     <div>
       <div className="flex flex-wrap items-center justify-between gap-4">
-        <h2 className="text-xl font-semibold text-ink">Products</h2>
+        <div><h2 className="text-xl font-semibold text-ink">{site.name} products</h2><p className="mt-1 text-sm text-muted">Filtered to this website section only.</p></div>
         <Button href="/admin/products/new">Add product</Button>
       </div>
 
+      <AdminSiteSelector currentSite={site.slug} basePath="/admin/products" />
       <form
         method="get"
         className="mt-6 flex flex-wrap items-end gap-3 rounded-lg border border-line bg-surface p-4"
       >
+        <input type="hidden" name="site" value={site.slug} />
         <div className="min-w-48 flex-1">
           <label htmlFor="admin-q" className="mb-1 block text-sm font-medium text-ink">
             Search

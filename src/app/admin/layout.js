@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Suspense } from "react";
 import { requireAdmin } from "@/lib/auth/guards.js";
 import { signOutAction } from "@/lib/auth/actions";
 import AdminNav from "@/components/admin/AdminNav";
@@ -52,7 +53,7 @@ export default async function AdminLayout({ children }) {
             </form>
           </div>
         </div>
-        <AdminNav />
+        <Suspense fallback={null}><AdminNav /></Suspense>
       </header>
       <main>{children}</main>
     </div>

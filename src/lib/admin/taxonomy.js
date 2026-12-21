@@ -1,5 +1,5 @@
 import { logAdminAction } from "./audit.js";
-import { ADMIN_PAGE_SIZE, escapeIlike } from "./products.js";
+import { ADMIN_PAGE_SIZE, escapeIlike, resolveCategoryId } from "./products.js";
 
 /**
  * Admin category / product-type / brand data access and mutations
@@ -476,14 +476,25 @@ export async function deleteAdminProductType(client, actorId, id) {
  */
 export async function listAdminBrands(
   client,
-  { q = "", page = 1, perPage = ADMIN_PAGE_SIZE } = {},
+  { q = "", categorySlug = "", page = 1, perPage = ADMIN_PAGE_SIZE } = {},
 ) {
   const offset = (page - 1) * perPage;
+  let brandIds = null;
+  if (categorySlug && categorySlug !== "all") {
+    const categoryId = await resolveCategoryId(client, categorySlug);
+    if (!categoryId) return { brands: [], total: 0, page, perPage, totalPages: 1 };
+    const { data: linked, error: linkedError } = await client
+      .from("products").select("brand_id").eq("category_id", categoryId);
+    if (linkedError) throw linkedError;
+    brandIds = [...new Set((linked ?? []).map((row) => row.brand_id).filter(Boolean))];
+    if (!brandIds.length) return { brands: [], total: 0, page, perPage, totalPages: 1 };
+  }
+  const applyBrandScope = (query) => brandIds ? query.in("id", brandIds) : query;
 
   let countQuery = client
     .from("brands")
     .select("id", { count: "exact", head: true });
-  countQuery = applySearch(countQuery, q);
+  countQuery = applyBrandScope(applySearch(countQuery, q));
   const { count, error: countError } = await countQuery;
   if (countError) throw countError;
 
@@ -492,7 +503,7 @@ export async function listAdminBrands(
     .select(BRAND_COLUMNS)
     .order("name", { ascending: true })
     .range(offset, offset + perPage - 1);
-  query = applySearch(query, q);
+  query = applyBrandScope(applySearch(query, q));
   const { data, error } = await query;
   if (error) throw error;
 

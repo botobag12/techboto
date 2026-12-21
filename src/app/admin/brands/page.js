@@ -9,6 +9,8 @@ import Badge from "@/components/ui/Badge";
 import Table from "@/components/ui/Table";
 import Pagination from "@/components/ui/Pagination";
 import EmptyState from "@/components/ui/EmptyState";
+import AdminSiteSelector from "@/components/admin/AdminSiteSelector";
+import { resolveAdminSite } from "@/lib/admin/sites";
 
 /**
  * Admin brand list (Phase 4, slice 3).
@@ -30,15 +32,18 @@ export const metadata = {
  */
 async function BrandList({ searchParams }) {
   const parsed = adminBrandListSchema.safeParse(await searchParams);
+  const rawParams = await searchParams;
+  const site = resolveAdminSite(parsed.success ? parsed.data.site : rawParams?.site);
   const filters = parsed.success
-    ? { q: parsed.data.q, page: parsed.data.page }
-    : { q: "", page: 1 };
+    ? { site: site.slug, q: parsed.data.q, page: parsed.data.page }
+    : { site: site.slug, q: "", page: 1 };
 
   let result = null;
   let loadError = null;
   try {
     result = await listAdminBrands(getSupabaseAdminClient(), {
       ...filters,
+      categorySlug: filters.site,
       perPage: ADMIN_PAGE_SIZE,
     });
   } catch (error) {
@@ -56,6 +61,7 @@ async function BrandList({ searchParams }) {
 
   const buildHref = (page) => {
     const params = new URLSearchParams();
+    params.set("site", filters.site);
     if (filters.q) params.set("q", filters.q);
     if (page > 1) params.set("page", String(page));
     const query = params.toString();
@@ -133,10 +139,11 @@ async function BrandList({ searchParams }) {
  * @returns {Promise<import("react").JSX.Element>}
  */
 export default async function AdminBrandsPage({ searchParams }) {
+  const site = resolveAdminSite((await searchParams)?.site);
   return (
     <div>
       <div className="flex flex-wrap items-center justify-between gap-4">
-        <h2 className="text-xl font-semibold text-ink">Brands</h2>
+        <div><h2 className="text-xl font-semibold text-ink">{site.name} brands</h2><p className="mt-1 text-sm text-muted">Brands with products in this website section.</p></div>
         <Button href="/admin/brands/new">Add brand</Button>
       </div>
       <p className="mt-2 max-w-2xl text-sm text-muted">
@@ -146,10 +153,12 @@ export default async function AdminBrandsPage({ searchParams }) {
         reference the brand.
       </p>
 
+      <AdminSiteSelector currentSite={site.slug} basePath="/admin/brands" />
       <form
         method="get"
         className="mt-6 flex flex-wrap items-end gap-3 rounded-lg border border-line bg-surface p-4"
       >
+        <input type="hidden" name="site" value={site.slug} />
         <div className="min-w-48 flex-1">
           <label htmlFor="admin-q" className="mb-1 block text-sm font-medium text-ink">
             Search

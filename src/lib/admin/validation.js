@@ -222,7 +222,10 @@ export const adminPriceSchema = z.object({
  * safeParse in the page; an invalid value falls back to no filter
  * rather than erroring.
  */
+const adminSiteField = z.enum(["all", "smart-home", "photography", "nas-storage", "computer-accessories", "assistive-technology"]).optional();
+
 export const adminProductListSchema = z.object({
+  site: adminSiteField,
   q: z.string().trim().max(200).optional().default(""),
   status: z.enum(PRODUCT_STATUSES).optional(),
   verification: z.enum(VERIFICATION_STATUSES).optional(),
@@ -722,6 +725,7 @@ export const adminProductTypeListSchema = z.object({
 });
 
 export const adminBrandListSchema = z.object({
+  site: adminSiteField,
   q: z.string().trim().max(200).optional().default(""),
   page: z.coerce.number().int().min(1).default(1),
 });

@@ -72,8 +72,9 @@ export function escapeIlike(term) {
  * @param {AdminProductFilters} filters
  * @returns {object} The same builder, filtered.
  */
-function applyProductFilters(query, { q, status, verification }) {
+function applyProductFilters(query, { q, status, verification, categoryId }) {
   let filtered = query;
+  if (categoryId) filtered = filtered.eq("category_id", categoryId);
   if (q) {
     const pattern = `%${escapeIlike(q)}%`;
     filtered = filtered.or(
@@ -86,6 +87,22 @@ function applyProductFilters(query, { q, status, verification }) {
 }
 
 /**
+ * Resolve a category/site slug to its database id.
+ * @param {object} client
+ * @param {string} slug
+ * @returns {Promise<string|null>}
+ */
+export async function resolveCategoryId(client, slug) {
+  const { data, error } = await client
+    .from("categories")
+    .select("id")
+    .eq("slug", slug)
+    .maybeSingle();
+  if (error) throw error;
+  return data?.id ?? null;
+}
+
+/**
  * Paginated admin product list, newest first.
  * @param {import("@supabase/supabase-js").SupabaseClient} client
  * @param {AdminProductFilters} [filters]
@@ -94,13 +111,19 @@ function applyProductFilters(query, { q, status, verification }) {
  */
 export async function listAdminProducts(
   client,
-  { q = "", status = "", verification = "", page = 1, perPage = ADMIN_PAGE_SIZE } = {},
+  { q = "", status = "", verification = "", categorySlug = "", page = 1, perPage = ADMIN_PAGE_SIZE } = {},
 ) {
+  const categoryId = categorySlug && categorySlug !== "all"
+    ? await resolveCategoryId(client, categorySlug)
+    : "";
+  if (categorySlug && categorySlug !== "all" && !categoryId) {
+    return { products: [], total: 0, page, perPage, totalPages: 1 };
+  }
   const offset = (page - 1) * perPage;
   let countQuery = client
     .from("products")
     .select("id", { count: "exact", head: true });
-  countQuery = applyProductFilters(countQuery, { q, status, verification });
+  countQuery = applyProductFilters(countQuery, { q, status, verification, categoryId });
   const { count, error: countError } = await countQuery;
   if (countError) throw countError;
 
@@ -109,7 +132,7 @@ export async function listAdminProducts(
     .select(PRODUCT_LIST_COLUMNS)
     .order("created_at", { ascending: false })
     .range(offset, offset + perPage - 1);
-  query = applyProductFilters(query, { q, status, verification });
+  query = applyProductFilters(query, { q, status, verification, categoryId });
   const { data, error } = await query;
   if (error) throw error;
 
@@ -217,74 +240,96 @@ export async function getAdminProductById(client, id) {
  *     brands: number }, mediaCount: number, sourceCount: number,
  *   verificationQueue: object[] }>}
  */
-export async function getAdminDashboardStats(client) {
-  const countWhere = async (table, column, value) => {
-    const { count, error } = await client
-      .from(table)
-      .select("id", { count: "exact", head: true })
-      .eq(column, value);
+export async function getAdminDashboardStats(client, { categorySlug = "all" } = {}) {
+  const categoryId = categorySlug && categorySlug !== "all"
+    ? await resolveCategoryId(client, categorySlug)
+    : null;
+  const scoped = Boolean(categorySlug && categorySlug !== "all");
+  if (scoped && !categoryId) {
+    return {
+      byStatus: { draft: 0, published: 0, archived: 0 },
+      byVerification: { unverified: 0, pending: 0, verified: 0, disputed: 0 },
+      openIssues: 0, recentAudit: [],
+      catalogue: { categories: 0, productTypes: 0, brands: 0 },
+      mediaCount: 0, sourceCount: 0, verificationQueue: [],
+    };
+  }
+  const countWhere = async (table, column, value, extraColumn, extraValue) => {
+    let query = client.from(table).select("id", { count: "exact", head: true }).eq(column, value);
+    if (extraColumn) query = query.eq(extraColumn, extraValue);
+    const { count, error } = await query;
     if (error) throw error;
     return count ?? 0;
   };
+  const productCount = (column, value) => scoped
+    ? countWhere("products", column, value, "category_id", categoryId)
+    : countWhere("products", column, value);
 
-  const countAll = async (table) => {
-    const { count, error } = await client
-      .from(table)
-      .select("id", { count: "exact", head: true });
-    if (error) throw error;
-    return count ?? 0;
-  };
-
-  const [draft, published, archived, unverified, pending, verified, disputed, openIssues] =
+  const [draft, published, archived, unverified, pending, verified, disputed] =
     await Promise.all([
-      countWhere("products", "status", "draft"),
-      countWhere("products", "status", "published"),
-      countWhere("products", "status", "archived"),
-      countWhere("products", "verification_status", "unverified"),
-      countWhere("products", "verification_status", "pending"),
-      countWhere("products", "verification_status", "verified"),
-      countWhere("products", "verification_status", "disputed"),
-      countWhere("reported_data_issues", "status", "open"),
+      productCount("status", "draft"), productCount("status", "published"),
+      productCount("status", "archived"), productCount("verification_status", "unverified"),
+      productCount("verification_status", "pending"), productCount("verification_status", "verified"),
+      productCount("verification_status", "disputed"),
     ]);
+
+  // Product-linked totals are scoped through this section's products.
+  let productIds = null;
+  let brandIds = null;
+  if (scoped) {
+    const { data, error } = await client.from("products").select("id, brand_id").eq("category_id", categoryId);
+    if (error) throw error;
+    productIds = (data ?? []).map((row) => row.id);
+    brandIds = [...new Set((data ?? []).map((row) => row.brand_id).filter(Boolean))];
+  }
+  const countLinked = async (table, column = "product_id") => {
+    if (!scoped) {
+      const { count, error } = await client.from(table).select("id", { count: "exact", head: true });
+      if (error) throw error;
+      return count ?? 0;
+    }
+    if (!productIds.length) return 0;
+    const { count, error } = await client.from(table).select("id", { count: "exact", head: true }).in(column, productIds);
+    if (error) throw error;
+    return count ?? 0;
+  };
+  const [openIssues, mediaCount, sourceCount] = await Promise.all([
+    scoped ? (async () => {
+      if (!productIds.length) return 0;
+      const { count, error } = await client.from("reported_data_issues").select("id", { count: "exact", head: true }).eq("status", "open").in("product_id", productIds);
+      if (error) throw error;
+      return count ?? 0;
+    })() : countWhere("reported_data_issues", "status", "open"),
+    countLinked("product_media"), countLinked("product_sources"),
+  ]);
 
   const { data: recentAudit, error: auditError } = await client
     .from("admin_audit_log")
-    .select(
-      "id, actor_id, action, table_name, record_id, created_at",
-    )
-    .order("created_at", { ascending: false })
-    .limit(10);
+    .select("id, actor_id, action, table_name, record_id, created_at")
+    .order("created_at", { ascending: false }).limit(10);
   if (auditError) throw auditError;
 
-  const [categories, productTypes, brands, mediaCount, sourceCount] =
-    await Promise.all([
-      countWhere("categories", "is_active", true),
-      countWhere("product_types", "is_active", true),
-      countWhere("brands", "is_active", true),
-      countAll("product_media"),
-      countAll("product_sources"),
-    ]);
+  const [categories, productTypes, brands] = await Promise.all([
+    scoped ? Promise.resolve(1) : countWhere("categories", "is_active", true),
+    scoped ? countWhere("product_types", "is_active", true, "category_id", categoryId)
+      : countWhere("product_types", "is_active", true),
+    scoped ? Promise.resolve(brandIds.length) : countWhere("brands", "is_active", true),
+  ]);
 
-  // Verification queue: products still waiting for a verdict,
-  // newest first. Pending is the live queue; unverified is
-  // everything never reviewed.
-  const { data: verificationQueue, error: queueError } = await client
-    .from("products")
+  let queueQuery = client.from("products")
     .select("id, name, slug, status, verification_status, created_at")
-    .in("verification_status", ["pending", "unverified"])
-    .order("created_at", { ascending: false })
-    .limit(8);
+    .in("verification_status", ["pending", "unverified"]);
+  if (scoped) queueQuery = queueQuery.eq("category_id", categoryId);
+  const { data: verificationQueue, error: queueError } = await queueQuery
+    .order("created_at", { ascending: false }).limit(8);
   if (queueError) throw queueError;
 
   return {
     byStatus: { draft, published, archived },
     byVerification: { unverified, pending, verified, disputed },
-    openIssues,
-    recentAudit: recentAudit ?? [],
+    openIssues, recentAudit: recentAudit ?? [],
     catalogue: { categories, productTypes, brands },
-    mediaCount,
-    sourceCount,
-    verificationQueue: verificationQueue ?? [],
+    mediaCount, sourceCount, verificationQueue: verificationQueue ?? [],
   };
 }
 

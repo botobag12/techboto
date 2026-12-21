@@ -1,7 +1,8 @@
 "use client";
 
 import Link from "next/link";
-import { usePathname } from "next/navigation";
+import { usePathname, useSearchParams } from "next/navigation";
+import { adminSiteHref, resolveAdminSite } from "@/lib/admin/sites";
 
 /**
  * Admin section navigation, with the current section highlighted.
@@ -13,13 +14,14 @@ import { usePathname } from "next/navigation";
  */
 export default function AdminNav() {
   const pathname = usePathname();
+  const site = resolveAdminSite(useSearchParams().get("site")).slug;
   const link = (href, label) => {
     const active =
       href === "/admin" ? pathname === "/admin" : pathname.startsWith(href);
     return (
       <Link
         key={href}
-        href={href}
+        href={adminSiteHref(href, site)}
         aria-current={active ? "page" : undefined}
         className={
           active

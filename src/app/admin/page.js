@@ -6,6 +6,8 @@ import Card from "@/components/ui/Card";
 import Button from "@/components/ui/Button";
 import Table from "@/components/ui/Table";
 import EmptyState from "@/components/ui/EmptyState";
+import AdminSiteSelector from "@/components/admin/AdminSiteSelector";
+import { adminSiteHref, resolveAdminSite } from "@/lib/admin/sites";
 
 /**
  * Admin dashboard overview (Phase 4, slices 1 and 3).
@@ -28,20 +30,24 @@ export const metadata = {
  * and quick links. With no products yet every section is an honest
  * empty state. Reads go through the service-role client, behind
  * requireAdmin() in the layout.
+ * @param {object} props
+ * @param {Promise<object>} props.searchParams
  * @returns {Promise<import("react").ReactElement>} The dashboard.
  */
-export default async function AdminDashboardPage() {
+export default async function AdminDashboardPage({ searchParams }) {
+  const params = await searchParams;
+  const site = resolveAdminSite(params?.site);
   let stats = null;
   let directory = null;
   let loadError = null;
   try {
     const client = getSupabaseAdminClient();
-    stats = await getAdminDashboardStats(client);
+    stats = await getAdminDashboardStats(client, { categorySlug: site.slug });
     // Directory status degrades on its own: absent staging /
     // completeness / analytics tables read as unavailable in the
     // overview, and a hard failure here must not blank the whole
     // dashboard.
-    directory = await getDirectoryOverview(client).catch(() => null);
+    directory = site.slug === "smart-home" || site.isAll ? await getDirectoryOverview(client).catch(() => null) : null;
   } catch (error) {
     loadError = error instanceof Error ? error.message : "Unknown error.";
   }
@@ -49,7 +55,7 @@ export default async function AdminDashboardPage() {
   if (!stats) {
     return (
       <div>
-        <h2 className="text-xl font-semibold text-ink">Dashboard</h2>
+        <div><h2 className="text-xl font-semibold text-ink">{site.name} dashboard</h2><p className="mt-1 text-sm text-muted">{site.domain} · {site.description}</p></div>
         <EmptyState
           title="Admin data unavailable"
           description={`The dashboard could not load its counts: ${loadError}`}
@@ -70,13 +76,14 @@ export default async function AdminDashboardPage() {
       <div className="flex flex-wrap items-center justify-between gap-4">
         <h2 className="text-xl font-semibold text-ink">Dashboard</h2>
         <div className="flex gap-2">
-          <Button href="/admin/products" variant="secondary">
+          <Button href={adminSiteHref("/admin/products", site.slug)} variant="secondary">
             Manage products
           </Button>
           <Button href="/admin/products/new">Add product</Button>
         </div>
       </div>
 
+      <AdminSiteSelector currentSite={site.slug} />
       <div className="mt-6 grid gap-4 md:grid-cols-3">
         <Card title="Products by status">
           {countRow("Draft", stats.byStatus.draft)}
@@ -111,7 +118,7 @@ export default async function AdminDashboardPage() {
             </Link>
             {" · "}
             <Link
-              href="/admin/brands"
+              href={adminSiteHref("/admin/brands", site.slug)}
               className="text-brand hover:underline"
             >
               Brands
@@ -166,7 +173,7 @@ export default async function AdminDashboardPage() {
       </div>
 
       <div className="mt-8 grid gap-4 md:grid-cols-3">
-        <Card title="Smart Home directory">
+        <Card title={`${site.name} directory`}>
           {directory ? (
             <>
               {countRow("Staging (actionable)", directory.tiers.staging ?? "—")}
@@ -183,11 +190,11 @@ export default async function AdminDashboardPage() {
             </>
           ) : (
             <p className="text-sm text-muted">
-              Directory status unavailable right now.
+              Directory staging is currently built for Smart Home. This section will use the same queue when its subdomain launches.
             </p>
           )}
           <p className="mt-2 text-sm">
-            <Link href="/admin/directory" className="text-brand hover:underline">
+            <Link href={adminSiteHref("/admin/directory", site.slug)} className="text-brand hover:underline">
               Open directory queues
             </Link>
           </p>
@@ -231,7 +238,7 @@ export default async function AdminDashboardPage() {
       </div>
 
       <div className="mt-8">
-        <h3 className="text-lg font-semibold text-ink">Recent activity</h3>
+        <h3 className="text-lg font-semibold text-ink">Recent activity <span className="text-sm font-normal text-muted">(all sites audit)</span></h3>
         {stats.recentAudit.length === 0 ? (
           <div className="mt-3">
             <EmptyState
