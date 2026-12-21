@@ -22,5 +22,5 @@ WITH wave1(slug) AS (VALUES
      AND m.commercial_use_allowed IS TRUE AND COALESCE(m.is_ai_generated,false)=false
      AND (m.licence_evidence_url IS NOT NULL OR m.permission_reference IS NOT NULL))
 )
-UPDATE public.products p SET status='published', published_at=COALESCE(p.published_at, now())
-FROM eligible e WHERE p.id=e.id RETURNING p.slug, p.status, p.published_at;
+UPDATE public.products p SET status='published'
+FROM eligible e WHERE p.id=e.id RETURNING p.slug, p.status, p.updated_at;
