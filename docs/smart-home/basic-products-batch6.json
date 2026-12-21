@@ -1,0 +1,740 @@
+[
+  {
+    "entity_type": "product",
+    "identity_key": "product|mysa|mysa-smart-thermostat-central-hvac",
+    "name": "Mysa Smart Thermostat for Central HVAC",
+    "slug": "mysa-smart-thermostat-central-hvac",
+    "brand_name": "Mysa",
+    "brand_slug": "mysa",
+    "model": "Smart Thermostat for Central HVAC",
+    "summary": "Matter-certified smart thermostat for most 24V furnaces, heat pumps and central air conditioning.",
+    "product_type_slug": "smart-thermostat",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "apple-home",
+      "matter",
+      "wi-fi"
+    ],
+    "countries": [
+      "CA",
+      "US"
+    ],
+    "official_website_url": "https://getmysa.com",
+    "sources": [
+      {
+        "title": "Mysa official website",
+        "url": "https://getmysa.com",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "status": "basic-candidate",
+    "listingTier": "basic",
+    "lastVerifiedAt": "2026-12-21",
+    "workflowStatus": "owner-review"
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|mysa|mysa-for-baseboard-gen3",
+    "name": "Mysa for Baseboard Gen3",
+    "slug": "mysa-for-baseboard-gen3",
+    "brand_name": "Mysa",
+    "brand_slug": "mysa",
+    "model": "for Baseboard Gen3",
+    "summary": "Smart thermostat for line-voltage electric baseboard and fan-forced heaters.",
+    "product_type_slug": "smart-thermostat",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "apple-home",
+      "wi-fi"
+    ],
+    "countries": [
+      "CA",
+      "US"
+    ],
+    "official_website_url": "https://getmysa.com",
+    "sources": [
+      {
+        "title": "Mysa official website",
+        "url": "https://getmysa.com",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "status": "basic-candidate",
+    "listingTier": "basic",
+    "lastVerifiedAt": "2026-12-21",
+    "workflowStatus": "owner-review"
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|flair|flair-smart-vent",
+    "name": "Flair Smart Vent",
+    "slug": "flair-smart-vent",
+    "brand_name": "Flair",
+    "brand_slug": "flair",
+    "model": "Smart Vent",
+    "summary": "Motorised vent that balances airflow room by room; requires a Flair Bridge and per-room temperature sensing.",
+    "product_type_slug": "smart-controller",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "wi-fi"
+    ],
+    "countries": [
+      "US",
+      "CA"
+    ],
+    "official_website_url": "https://flair.co",
+    "sources": [
+      {
+        "title": "Flair official website",
+        "url": "https://flair.co",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "status": "basic-candidate",
+    "listingTier": "basic",
+    "lastVerifiedAt": "2026-12-21",
+    "workflowStatus": "owner-review"
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|flair|flair-puck-2",
+    "name": "Flair Puck 2",
+    "slug": "flair-puck-2",
+    "brand_name": "Flair",
+    "brand_slug": "flair",
+    "model": "Puck 2",
+    "summary": "Room temperature controller for Flair Smart Vents and ductless mini-splits.",
+    "product_type_slug": "smart-sensor",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "wi-fi"
+    ],
+    "countries": [
+      "US",
+      "CA"
+    ],
+    "official_website_url": "https://flair.co",
+    "sources": [
+      {
+        "title": "Flair official website",
+        "url": "https://flair.co",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "status": "basic-candidate",
+    "listingTier": "basic",
+    "lastVerifiedAt": "2026-12-21",
+    "workflowStatus": "owner-review"
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|keen-home|keen-home-smart-vent",
+    "name": "Keen Home Smart Vent",
+    "slug": "keen-home-smart-vent",
+    "brand_name": "Keen Home",
+    "brand_slug": "keen-home",
+    "model": "Smart Vent",
+    "summary": "Legacy Zigbee smart vent; connected features depend on Keen Home cloud and app services ending 20 March 2026.",
+    "product_type_slug": "smart-controller",
+    "ecosystems": [
+      "zigbee",
+      "smartthings"
+    ],
+    "countries": [
+      "US"
+    ],
+    "official_website_url": "https://keenhome.io",
+    "sources": [
+      {
+        "title": "Keen Home official website",
+        "url": "https://keenhome.io",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "status": "basic-candidate",
+    "listingTier": "basic",
+    "lastVerifiedAt": "2026-12-21",
+    "workflowStatus": "owner-review"
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|keen-home|keen-home-temp-sensor",
+    "name": "Keen Home Temp Sensor",
+    "slug": "keen-home-temp-sensor",
+    "brand_name": "Keen Home",
+    "brand_slug": "keen-home",
+    "model": "Temp Sensor",
+    "summary": "Legacy room temperature and humidity sensor for the Keen zoning system; check the official service announcement before buying.",
+    "product_type_slug": "smart-sensor",
+    "ecosystems": [
+      "zigbee"
+    ],
+    "countries": [
+      "US"
+    ],
+    "official_website_url": "https://keenhome.io",
+    "sources": [
+      {
+        "title": "Keen Home official website",
+        "url": "https://keenhome.io",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "status": "basic-candidate",
+    "listingTier": "basic",
+    "lastVerifiedAt": "2026-12-21",
+    "workflowStatus": "owner-review"
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|sensibo|sensibo-air",
+    "name": "Sensibo Air",
+    "slug": "sensibo-air",
+    "brand_name": "Sensibo",
+    "brand_slug": "sensibo",
+    "model": "Air",
+    "summary": "Smart AC controller with temperature and humidity sensing and Apple Home support.",
+    "product_type_slug": "smart-controller",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "apple-home",
+      "smartthings",
+      "wi-fi"
+    ],
+    "countries": [
+      "US",
+      "GB",
+      "IL"
+    ],
+    "official_website_url": "https://sensibo.com",
+    "sources": [
+      {
+        "title": "Sensibo official website",
+        "url": "https://sensibo.com",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "status": "basic-candidate",
+    "listingTier": "basic",
+    "lastVerifiedAt": "2026-12-21",
+    "workflowStatus": "owner-review"
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|sensibo|sensibo-sky",
+    "name": "Sensibo Sky",
+    "slug": "sensibo-sky",
+    "brand_name": "Sensibo",
+    "brand_slug": "sensibo",
+    "model": "Sky",
+    "summary": "Smart AC controller with schedules, geofencing and Climate React; no Apple HomeKit support.",
+    "product_type_slug": "smart-controller",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "smartthings",
+      "wi-fi"
+    ],
+    "countries": [
+      "US",
+      "GB",
+      "IL"
+    ],
+    "official_website_url": "https://sensibo.com",
+    "sources": [
+      {
+        "title": "Sensibo official website",
+        "url": "https://sensibo.com",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "status": "basic-candidate",
+    "listingTier": "basic",
+    "lastVerifiedAt": "2026-12-21",
+    "workflowStatus": "owner-review"
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|ambi-climate|ambi-climate-2",
+    "name": "Ambi Climate 2",
+    "slug": "ambi-climate-2",
+    "brand_name": "Ambi Climate",
+    "brand_slug": "ambi-climate",
+    "model": "Ambi Climate 2",
+    "summary": "Smart AC controller with multi-sensor comfort learning; confirm current availability and support before buying.",
+    "product_type_slug": "smart-controller",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "wi-fi"
+    ],
+    "countries": [
+      "HK",
+      "GB",
+      "US"
+    ],
+    "official_website_url": "https://www.ambiclimate.com",
+    "sources": [
+      {
+        "title": "Ambi Climate official website",
+        "url": "https://www.ambiclimate.com",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "status": "basic-candidate",
+    "listingTier": "basic",
+    "lastVerifiedAt": "2026-12-21",
+    "workflowStatus": "owner-review"
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|ambi-climate|ambi-climate-mini",
+    "name": "Ambi Climate Mini",
+    "slug": "ambi-climate-mini",
+    "brand_name": "Ambi Climate",
+    "brand_slug": "ambi-climate",
+    "model": "Mini",
+    "summary": "Compact smart AC and heat pump controller; confirm current availability, app support and subscription terms before buying.",
+    "product_type_slug": "smart-controller",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "wi-fi"
+    ],
+    "countries": [
+      "HK",
+      "GB",
+      "US"
+    ],
+    "official_website_url": "https://www.ambiclimate.com",
+    "sources": [
+      {
+        "title": "Ambi Climate official website",
+        "url": "https://www.ambiclimate.com",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "status": "basic-candidate",
+    "listingTier": "basic",
+    "lastVerifiedAt": "2026-12-21",
+    "workflowStatus": "owner-review"
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|bold|bold-elite",
+    "name": "Bold Elite",
+    "slug": "bold-elite",
+    "brand_name": "Bold",
+    "brand_slug": "bold",
+    "model": "Elite",
+    "summary": "SKG*** certified keyhole-free smart cylinder for euro-profile doors, controlled by phone and backup PIN.",
+    "product_type_slug": "smart-lock",
+    "ecosystems": [
+      "bluetooth",
+      "matter",
+      "thread"
+    ],
+    "countries": [
+      "NL",
+      "GB",
+      "BE",
+      "DE"
+    ],
+    "official_website_url": "https://boldsmartlock.com",
+    "sources": [
+      {
+        "title": "Bold official website",
+        "url": "https://boldsmartlock.com",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "status": "basic-candidate",
+    "listingTier": "basic",
+    "lastVerifiedAt": "2026-12-21",
+    "workflowStatus": "owner-review"
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|bold|bold-connect",
+    "name": "Bold Connect",
+    "slug": "bold-connect",
+    "brand_name": "Bold",
+    "brand_slug": "bold",
+    "model": "Connect",
+    "summary": "Wi-Fi bridge adding remote access, smart alerts and live locked status to Bold locks.",
+    "product_type_slug": "smart-hub",
+    "ecosystems": [
+      "wi-fi",
+      "bluetooth",
+      "google-home"
+    ],
+    "countries": [
+      "NL",
+      "GB",
+      "BE",
+      "DE"
+    ],
+    "official_website_url": "https://boldsmartlock.com",
+    "sources": [
+      {
+        "title": "Bold official website",
+        "url": "https://boldsmartlock.com",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "status": "basic-candidate",
+    "listingTier": "basic",
+    "lastVerifiedAt": "2026-12-21",
+    "workflowStatus": "owner-review"
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|tedee|tedee-pro",
+    "name": "Tedee PRO",
+    "slug": "tedee-pro",
+    "brand_name": "Tedee",
+    "brand_slug": "tedee",
+    "model": "PRO",
+    "summary": "Compact premium smart lock for euro-profile doors with Apple Home support; Bridge adds remote control.",
+    "product_type_slug": "smart-lock",
+    "ecosystems": [
+      "bluetooth",
+      "apple-home",
+      "alexa",
+      "google-home"
+    ],
+    "countries": [
+      "PL",
+      "GB",
+      "DE",
+      "US"
+    ],
+    "official_website_url": "https://tedee.com",
+    "sources": [
+      {
+        "title": "Tedee official website",
+        "url": "https://tedee.com",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "status": "basic-candidate",
+    "listingTier": "basic",
+    "lastVerifiedAt": "2026-12-21",
+    "workflowStatus": "owner-review"
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|tedee|tedee-go2",
+    "name": "Tedee GO2",
+    "slug": "tedee-go2",
+    "brand_name": "Tedee",
+    "brand_slug": "tedee",
+    "model": "GO2",
+    "summary": "Do-it-yourself smart lock that fits over the existing key without replacing the cylinder.",
+    "product_type_slug": "smart-lock",
+    "ecosystems": [
+      "bluetooth",
+      "matter",
+      "thread"
+    ],
+    "countries": [
+      "PL",
+      "GB",
+      "DE",
+      "US"
+    ],
+    "official_website_url": "https://tedee.com",
+    "sources": [
+      {
+        "title": "Tedee official website",
+        "url": "https://tedee.com",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "status": "basic-candidate",
+    "listingTier": "basic",
+    "lastVerifiedAt": "2026-12-21",
+    "workflowStatus": "owner-review"
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|glue|glue-smart-door-lock",
+    "name": "Glue Smart Door Lock",
+    "slug": "glue-smart-door-lock",
+    "brand_name": "Glue",
+    "brand_slug": "glue",
+    "model": "Smart Door Lock",
+    "summary": "Motorised retrofit smart lock with app-shared digital keys; confirm current availability and lock compatibility before buying.",
+    "product_type_slug": "smart-lock",
+    "ecosystems": [
+      "bluetooth",
+      "wi-fi"
+    ],
+    "countries": [
+      "SE"
+    ],
+    "official_website_url": "https://www.gluehome.com",
+    "sources": [
+      {
+        "title": "Glue official website",
+        "url": "https://www.gluehome.com",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "status": "basic-candidate",
+    "listingTier": "basic",
+    "lastVerifiedAt": "2026-12-21",
+    "workflowStatus": "owner-review"
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|glue|glue-wi-fi-hub",
+    "name": "Glue Wi-Fi Hub",
+    "slug": "glue-wi-fi-hub",
+    "brand_name": "Glue",
+    "brand_slug": "glue",
+    "model": "Wi-Fi Hub",
+    "summary": "Hub connecting the Glue lock for remote access; confirm current bundle and support before buying.",
+    "product_type_slug": "smart-hub",
+    "ecosystems": [
+      "wi-fi",
+      "bluetooth"
+    ],
+    "countries": [
+      "SE"
+    ],
+    "official_website_url": "https://www.gluehome.com",
+    "sources": [
+      {
+        "title": "Glue official website",
+        "url": "https://www.gluehome.com",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "status": "basic-candidate",
+    "listingTier": "basic",
+    "lastVerifiedAt": "2026-12-21",
+    "workflowStatus": "owner-review"
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|igloohome|igloohome-deadbolt-2e",
+    "name": "igloohome Deadbolt 2E",
+    "slug": "igloohome-deadbolt-2e",
+    "brand_name": "igloohome",
+    "brand_slug": "igloohome",
+    "model": "Deadbolt 2E",
+    "summary": "Slim smart deadbolt with offline PIN codes, Bluetooth keys and physical backup keys.",
+    "product_type_slug": "smart-lock",
+    "ecosystems": [
+      "bluetooth"
+    ],
+    "countries": [
+      "SG",
+      "US",
+      "GB"
+    ],
+    "official_website_url": "https://www.igloohome.co",
+    "sources": [
+      {
+        "title": "igloohome official website",
+        "url": "https://www.igloohome.co",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "status": "basic-candidate",
+    "listingTier": "basic",
+    "lastVerifiedAt": "2026-12-21",
+    "workflowStatus": "owner-review"
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|igloohome|igloohome-padlock-2",
+    "name": "igloohome Padlock 2",
+    "slug": "igloohome-padlock-2",
+    "brand_name": "igloohome",
+    "brand_slug": "igloohome",
+    "model": "Padlock 2",
+    "summary": "Smart padlock with PIN code and Bluetooth key access that works without Wi-Fi.",
+    "product_type_slug": "smart-lock",
+    "ecosystems": [
+      "bluetooth"
+    ],
+    "countries": [
+      "SG",
+      "US",
+      "GB"
+    ],
+    "official_website_url": "https://www.igloohome.co",
+    "sources": [
+      {
+        "title": "igloohome official website",
+        "url": "https://www.igloohome.co",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "status": "basic-candidate",
+    "listingTier": "basic",
+    "lastVerifiedAt": "2026-12-21",
+    "workflowStatus": "owner-review"
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|ultraloq|ultraloq-u-bolt-pro-wifi",
+    "name": "Ultraloq U-Bolt Pro WiFi",
+    "slug": "ultraloq-u-bolt-pro-wifi",
+    "brand_name": "Ultraloq",
+    "brand_slug": "ultraloq",
+    "model": "U-Bolt Pro WiFi",
+    "summary": "Fingerprint and keypad deadbolt with built-in Wi-Fi for US-standard doors.",
+    "product_type_slug": "smart-lock",
+    "ecosystems": [
+      "wi-fi",
+      "bluetooth",
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "countries": [
+      "US",
+      "CA"
+    ],
+    "official_website_url": "https://www.ultraloq.com",
+    "sources": [
+      {
+        "title": "Ultraloq official website",
+        "url": "https://www.ultraloq.com",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "status": "basic-candidate",
+    "listingTier": "basic",
+    "lastVerifiedAt": "2026-12-21",
+    "workflowStatus": "owner-review"
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|ultraloq|ultraloq-bolt-fingerprint",
+    "name": "Ultraloq Bolt Fingerprint",
+    "slug": "ultraloq-bolt-fingerprint",
+    "brand_name": "Ultraloq",
+    "brand_slug": "ultraloq",
+    "model": "Bolt Fingerprint",
+    "summary": "Fingerprint deadbolt with built-in Wi-Fi and Apple Home support on the stated variant; confirm variant before ordering.",
+    "product_type_slug": "smart-lock",
+    "ecosystems": [
+      "wi-fi",
+      "bluetooth",
+      "apple-home",
+      "alexa",
+      "google-home"
+    ],
+    "countries": [
+      "US",
+      "CA"
+    ],
+    "official_website_url": "https://www.ultraloq.com",
+    "sources": [
+      {
+        "title": "Ultraloq official website",
+        "url": "https://www.ultraloq.com",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "status": "basic-candidate",
+    "listingTier": "basic",
+    "lastVerifiedAt": "2026-12-21",
+    "workflowStatus": "owner-review"
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|lockly|lockly-secure-pro",
+    "name": "Lockly Secure Pro",
+    "slug": "lockly-secure-pro",
+    "brand_name": "Lockly",
+    "brand_slug": "lockly",
+    "model": "Secure Pro",
+    "summary": "Fingerprint and PIN Genie smart lock with Secure Link Wi-Fi Hub for remote control.",
+    "product_type_slug": "smart-lock",
+    "ecosystems": [
+      "wi-fi",
+      "bluetooth",
+      "alexa",
+      "google-home"
+    ],
+    "countries": [
+      "US"
+    ],
+    "official_website_url": "https://lockly.com",
+    "sources": [
+      {
+        "title": "Lockly official website",
+        "url": "https://lockly.com",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "status": "basic-candidate",
+    "listingTier": "basic",
+    "lastVerifiedAt": "2026-12-21",
+    "workflowStatus": "owner-review"
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|lockly|lockly-vision",
+    "name": "Lockly Vision",
+    "slug": "lockly-vision",
+    "brand_name": "Lockly",
+    "brand_slug": "lockly",
+    "model": "Vision",
+    "summary": "Video smart lock combining HD video doorbell, fingerprint and PIN Genie keypad with local recording.",
+    "product_type_slug": "smart-lock",
+    "ecosystems": [
+      "wi-fi",
+      "bluetooth",
+      "alexa",
+      "google-home"
+    ],
+    "countries": [
+      "US"
+    ],
+    "official_website_url": "https://lockly.com",
+    "sources": [
+      {
+        "title": "Lockly official website",
+        "url": "https://lockly.com",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "status": "basic-candidate",
+    "listingTier": "basic",
+    "lastVerifiedAt": "2026-12-21",
+    "workflowStatus": "owner-review"
+  }
+]

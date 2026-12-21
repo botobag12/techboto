@@ -1,0 +1,1671 @@
+[
+  {
+    "_id": "brand-profile-inovelli",
+    "_type": "brandProfile",
+    "title": "Inovelli",
+    "slug": {
+      "_type": "slug",
+      "current": "inovelli"
+    },
+    "listingTier": "detailed",
+    "lastVerifiedAt": "2026-12-21",
+    "verificationStatus": "verified",
+    "workflowStatus": "owner-review",
+    "legalName": "Inovelli, LLC",
+    "brandType": "manufacturer",
+    "foundationYear": 2016,
+    "headquarters": "Kalamazoo, Michigan, United States",
+    "headquartersCountry": "US",
+    "countryOfOrigin": "US",
+    "countriesServed": [
+      "US",
+      "CA"
+    ],
+    "officialWebsiteUrl": "https://inovelli.com",
+    "targetMarkets": [
+      "us"
+    ],
+    "summary": "We recommend Inovelli for North American homes that want a premium in-wall dimmer built around a chosen protocol, because its Red (Z-Wave), Blue (Zigbee) and White (Matter over Thread) lines let the switch match the hub you already run. A compatible hub or Thread border router is required.",
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for protocol-first smart dimmers",
+      "summary": "Inovelli is a small, community-driven switch specialist: three protocol lines, LED notification bars, multi-tap scene control and public firmware work, rather than a broad gadget catalogue.",
+      "recommendation": "We would choose the Blue Series for Zigbee homes, White Series for Matter over Thread, and Red Series for Z-Wave. Confirm neutral wiring, load type and hub support for the exact model first.",
+      "bestFor": [
+        "Zigbee, Z-Wave or Matter-over-Thread households",
+        "Buyers who want LED notifications and multi-tap scenes at the switch",
+        "Homes replacing a standard North American wall switch"
+      ],
+      "notFor": [
+        "Homes without a compatible hub or Thread border router",
+        "UK/EU wall boxes and voltages",
+        "Buyers who want a hub-free Wi-Fi switch"
+      ]
+    },
+    "strengths": [
+      "Three distinct protocol lines: Red Z-Wave, Blue Zigbee, White Matter over Thread",
+      "Community-driven development with public firmware improvement",
+      "LED bar notifications, multi-tap scene control and smart-bulb mode on key models",
+      "Non-neutral installations supported on the 2-in-1 dimmers, with a bypass where required"
+    ],
+    "considerations": [
+      "A compatible hub or Thread border router is required; these are not Wi-Fi switches",
+      "North American 120V fittings do not suit UK/EU wall boxes",
+      "Feature depth differs by protocol, with Matter models exposing fewer parameters"
+    ],
+    "history": "Inovelli began in March 2016 as an MBA project analysing the smart-home industry and grew into a community-driven brand. Its Red Series Z-Wave switches launched in 2019, the Blue Series Zigbee line followed in 2022 and became its flagship, and the White Series Matter-over-Thread line arrived from December 2023. The company is based in Kalamazoo, Michigan.",
+    "ecosystems": [
+      "z-wave",
+      "zigbee",
+      "matter",
+      "thread",
+      "alexa",
+      "google-home",
+      "apple-home",
+      "smartthings",
+      "home-assistant"
+    ],
+    "productTypeSlugs": [
+      "smart-switch",
+      "smart-dimmer",
+      "smart-lighting"
+    ],
+    "seoTitle": "Inovelli Smart Switches: Red, Blue & White Series",
+    "seoDescription": "We recommend Inovelli for protocol-first dimmers. Red Z-Wave, Blue Zigbee and White Matter lines, history and checks from official sources.",
+    "faqs": [
+      {
+        "_key": "inovelli-faq0",
+        "question": "Which Inovelli series should I choose?",
+        "answer": "Choose by protocol: Red for Z-Wave, Blue for Zigbee and White for Matter over Thread. Match the series to the hub or border router you already run."
+      },
+      {
+        "_key": "inovelli-faq1",
+        "question": "Do Inovelli switches need a hub?",
+        "answer": "Yes. Red and Blue models need a compatible Z-Wave or Zigbee hub, and White models need a Thread border router for Matter control."
+      },
+      {
+        "_key": "inovelli-faq2",
+        "question": "Do Inovelli dimmers work without a neutral wire?",
+        "answer": "The 2-in-1 dimmers support non-neutral installations, but a bypass may be required, especially with low-draw LED loads. Check the exact model's guidance."
+      }
+    ],
+    "body": [
+      {
+        "_key": "inovelli-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "inovelli-h0s",
+            "_type": "span",
+            "text": "A switch specialist, not a gadget catalogue",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "inovelli-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "inovelli-p0s",
+            "_type": "span",
+            "text": "Inovelli does one thing in depth: in-wall lighting control shaped by its community of smart-home owners. That focus is why we recommend it where the wall switch itself, not an app, should carry notifications, scenes and dimming behaviour.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "inovelli-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "inovelli-h1s",
+            "_type": "span",
+            "text": "Protocol choice is the whole decision",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "inovelli-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "inovelli-p1s",
+            "_type": "span",
+            "text": "Decide Z-Wave, Zigbee or Matter over Thread first, then the model. Check neutral wiring, load limits and whether your hub exposes the parameters you want, because feature depth is not identical across the three lines.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "_key": "inovelli-src0",
+        "title": "Inovelli official website",
+        "url": "https://inovelli.com",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "inovelli-src1",
+        "title": "Inovelli: Our Story",
+        "url": "https://inovelli.com/pages/our-story",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "inovelli-src2",
+        "title": "Inovelli: Red vs Blue vs White Series",
+        "url": "https://help.inovelli.com/en/articles/8569727-red-series-vs-blue-series-vs-white-series-which-is-best-for-you",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "brand-profile-feit-electric",
+    "_type": "brandProfile",
+    "title": "Feit Electric",
+    "slug": {
+      "_type": "slug",
+      "current": "feit-electric"
+    },
+    "listingTier": "detailed",
+    "lastVerifiedAt": "2026-12-21",
+    "verificationStatus": "verified",
+    "workflowStatus": "owner-review",
+    "brandType": "manufacturer-platform",
+    "foundationYear": 1978,
+    "headquarters": "Pico Rivera, California, United States",
+    "headquartersCountry": "US",
+    "countryOfOrigin": "US",
+    "countriesServed": [
+      "US"
+    ],
+    "officialWebsiteUrl": "https://www.feit.com",
+    "targetMarkets": [
+      "us"
+    ],
+    "summary": "We recommend Feit Electric for US homes that want hub-free smart bulbs and plugs from a long-established lighting maker, because its Wi-Fi range runs in the Feit app with Alexa and Google Home control and Matter on the latest models. Check Matter support model by model.",
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for hub-free US smart lighting value",
+      "summary": "Feit has made lighting since 1978 and acquired LIFX in 2022. Its own smart range is Wi-Fi-first and hub-free, with Matter arriving on newer models rather than across the whole catalogue.",
+      "recommendation": "We would choose Feit for straightforward Alexa or Google Home lighting and plugs. If Apple Home or SmartThings matter, pick a specifically Matter-certified model.",
+      "bestFor": [
+        "US homes wanting smart bulbs without a hub",
+        "Alexa and Google Home households",
+        "Buyers who value an established lighting brand and wide retail availability"
+      ],
+      "notFor": [
+        "Homes outside North American voltages and fittings",
+        "Buyers assuming every Feit model supports Matter or Apple Home",
+        "Zigbee or Z-Wave households wanting local mesh control"
+      ]
+    },
+    "strengths": [
+      "Family-owned lighting maker founded in Pico Rivera, California in 1978",
+      "Hub-free Wi-Fi bulbs and plugs controlled in the Feit Electric app",
+      "Alexa and Google Home control, with Matter on the latest models",
+      "Acquired premium smart-lighting brand LIFX in 2022"
+    ],
+    "considerations": [
+      "Matter, Apple Home and SmartThings support is model-specific, not range-wide",
+      "Smart bulbs need constant power and should not sit on traditional wall dimmers",
+      "Range and fittings are centred on the US market"
+    ],
+    "history": "Feit Electric was founded in Pico Rivera, California in 1978 as a family-owned lighting business. It moved through CFL and LED transitions, introduced Bluetooth smart lighting in 2017, and acquired Wi-Fi smart-lighting brand LIFX in 2022, expanding its smart-home portfolio alongside its own Feit app range.",
+    "ecosystems": [
+      "wi-fi",
+      "bluetooth",
+      "alexa",
+      "google-home",
+      "apple-home",
+      "smartthings",
+      "matter"
+    ],
+    "productTypeSlugs": [
+      "smart-bulb",
+      "smart-lighting",
+      "smart-plug"
+    ],
+    "seoTitle": "Feit Electric Smart Bulbs & Plugs: Brand Profile",
+    "seoDescription": "We recommend Feit Electric for hub-free US smart lighting. App, Alexa, Google and Matter models, history and checks from official sources.",
+    "faqs": [
+      {
+        "_key": "feit-electric-faq0",
+        "question": "Do Feit Electric smart bulbs need a hub?",
+        "answer": "No. Feit Wi-Fi bulbs connect directly to a 2.4 GHz network and are controlled in the Feit Electric app, with Alexa and Google Home voice control."
+      },
+      {
+        "_key": "feit-electric-faq1",
+        "question": "Does Feit Electric support Matter and Apple Home?",
+        "answer": "Only on the latest, specifically Matter-certified models. Check the exact product page before relying on Apple Home or SmartThings."
+      },
+      {
+        "_key": "feit-electric-faq2",
+        "question": "Can I use a Feit smart bulb with a wall dimmer?",
+        "answer": "No. Smart bulbs need constant power; dimming is handled in the app or by voice, not by a traditional wall dimmer."
+      }
+    ],
+    "body": [
+      {
+        "_key": "feit-electric-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "feit-electric-h0s",
+            "_type": "span",
+            "text": "Lighting heritage behind the smart range",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "feit-electric-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "feit-electric-p0s",
+            "_type": "span",
+            "text": "Feit's appeal is that the smart range sits inside a lighting company with decades of bulb and fixture experience, plus LIFX in the same family. For simple hub-free lighting, that is a reassuring place to start.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "feit-electric-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "feit-electric-h1s",
+            "_type": "span",
+            "text": "Check the model, not just the brand",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "feit-electric-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "feit-electric-p1s",
+            "_type": "span",
+            "text": "Alexa and Google Home support is broad, but Matter and Apple Home are newer and model-specific. Confirm the exact SKU, base type and voltage before buying.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "_key": "feit-electric-src0",
+        "title": "Feit Electric official website",
+        "url": "https://www.feit.com",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "feit-electric-src1",
+        "title": "Feit Electric: About Us",
+        "url": "https://www.feit.com/pages/about-us",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "feit-electric-src2",
+        "title": "Feit Electric: colour-changing smart bulbs",
+        "url": "https://www.feit.com/collections/color-changing-smart-bulbs",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "brand-profile-kasa",
+    "_type": "brandProfile",
+    "title": "Kasa",
+    "slug": {
+      "_type": "slug",
+      "current": "kasa"
+    },
+    "listingTier": "detailed",
+    "lastVerifiedAt": "2026-12-21",
+    "verificationStatus": "verified",
+    "workflowStatus": "owner-review",
+    "aliases": [
+      "Kasa Smart"
+    ],
+    "parentCompanyName": "TP-Link",
+    "brandType": "manufacturer-platform",
+    "foundationYear": 2015,
+    "countryOfOrigin": "US",
+    "countriesServed": [
+      "US"
+    ],
+    "officialWebsiteUrl": "https://www.kasasmart.com/us",
+    "targetMarkets": [
+      "us"
+    ],
+    "summary": "We recommend Kasa for US homes that want dependable hub-free plugs and switches with a clear Matter upgrade path, because TP-Link's Kasa range pairs Wi-Fi simplicity with Matter-certified plugs and switches for Apple Home, Alexa, Google Home and SmartThings. Pick Matter models deliberately.",
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for Matter-ready plugs and switches",
+      "summary": "Kasa Smart, founded in Silicon Valley in 2015 as a TP-Link brand, built its name on Wi-Fi plugs, switches, bulbs and cameras in one app, and was early to Matter certification.",
+      "recommendation": "We would choose Kasa's Matter-certified plugs and switches where cross-platform control matters, and its standard Wi-Fi models for Alexa or Google Home homes. Confirm neutral wiring for switches.",
+      "bestFor": [
+        "Homes wanting Matter plugs and switches without a brand hub",
+        "Alexa, Google Home, Apple Home and SmartThings households, model permitting",
+        "Buyers who want energy monitoring on selected plugs"
+      ],
+      "notFor": [
+        "Homes outside Kasa's main North American market",
+        "Buyers assuming older Kasa Wi-Fi models gained Matter",
+        "Switch installations without a neutral wire where one is required"
+      ]
+    },
+    "strengths": [
+      "TP-Link brand founded in Silicon Valley in 2015, focused on one-app smart-home control",
+      "Matter-certified plugs and switches alongside the standard Wi-Fi range",
+      "Energy monitoring on selected smart plugs",
+      "No hub required for Kasa app control over 2.4 GHz Wi-Fi"
+    ],
+    "considerations": [
+      "Matter support covers certified models only; older Wi-Fi devices are not upgraded by assumption",
+      "Kasa and Tapo are separate TP-Link ranges, so check which app a model uses",
+      "Smart switches may require neutral wiring and a suitable wall box"
+    ],
+    "history": "Kasa Smart was founded in 2015 in Silicon Valley as TP-Link's consumer smart-home brand, bringing plugs, switches, bulbs and cameras together in the Kasa app. TP-Link itself was founded in 1996. Kasa was among the early brands to ship Matter-certified products, starting with its KP125M energy-monitoring plug in 2023.",
+    "ecosystems": [
+      "wi-fi",
+      "bluetooth",
+      "alexa",
+      "google-home",
+      "apple-home",
+      "smartthings",
+      "matter"
+    ],
+    "productTypeSlugs": [
+      "smart-plug",
+      "smart-switch",
+      "smart-dimmer",
+      "smart-bulb",
+      "security-camera"
+    ],
+    "seoTitle": "Kasa Smart by TP-Link: Plugs, Switches & Matter",
+    "seoDescription": "We recommend Kasa for Matter-ready plugs and switches. Range, ecosystems, history and wiring checks verified from official TP-Link sources.",
+    "faqs": [
+      {
+        "_key": "kasa-faq0",
+        "question": "Is Kasa the same as Tapo?",
+        "answer": "No. Kasa and Tapo are separate TP-Link smart-home ranges with their own apps. Check which range and app a model belongs to before buying."
+      },
+      {
+        "_key": "kasa-faq1",
+        "question": "Which Kasa devices support Matter?",
+        "answer": "Only Matter-certified models such as the KP125M plug and KS205 switch. Older Wi-Fi-only Kasa devices should not be assumed to support Matter."
+      },
+      {
+        "_key": "kasa-faq2",
+        "question": "Do Kasa switches need a neutral wire?",
+        "answer": "Many do. Check the exact model's wiring requirements and your wall box before ordering."
+      }
+    ],
+    "body": [
+      {
+        "_key": "kasa-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "kasa-h0s",
+            "_type": "span",
+            "text": "Wi-Fi simplicity with a Matter path",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "kasa-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "kasa-p0s",
+            "_type": "span",
+            "text": "Kasa earned its place by making plugs and switches that simply work over Wi-Fi, then added Matter certification so newer models can join Apple Home and SmartThings as well as Alexa and Google Home.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "kasa-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "kasa-h1s",
+            "_type": "span",
+            "text": "Buy the certified model, not the promise",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "kasa-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "kasa-p1s",
+            "_type": "span",
+            "text": "The range spans pre-Matter and Matter devices. If cross-platform control is the reason for choosing Kasa, buy the specific Matter-certified plug or switch and confirm wiring for in-wall models.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "_key": "kasa-src0",
+        "title": "Kasa Smart official website",
+        "url": "https://www.kasasmart.com/us",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "kasa-src1",
+        "title": "TP-Link: Kasa KP125M Matter plug launch",
+        "url": "https://www.tp-link.com/us/press/news/20552/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "kasa-src2",
+        "title": "TP-Link: Matter product list",
+        "url": "https://www.tp-link.com/us/matter/product-list/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "brand-profile-wiz",
+    "_type": "brandProfile",
+    "title": "WiZ",
+    "slug": {
+      "_type": "slug",
+      "current": "wiz"
+    },
+    "listingTier": "detailed",
+    "lastVerifiedAt": "2026-12-21",
+    "verificationStatus": "verified",
+    "workflowStatus": "owner-review",
+    "parentCompanyName": "Signify",
+    "brandType": "manufacturer-platform",
+    "foundationYear": 2017,
+    "headquarters": "Hong Kong",
+    "headquartersCountry": "HK",
+    "countryOfOrigin": "HK",
+    "countriesServed": [
+      "GB",
+      "US"
+    ],
+    "officialWebsiteUrl": "https://www.wizconnected.com",
+    "targetMarkets": [
+      "uk",
+      "us"
+    ],
+    "summary": "We recommend WiZ for UK and US homes that want hub-free smart lighting with a Matter path, because Signify's WiZ range connects over Wi-Fi, works in the WiZ app and voice assistants, and newer bulbs are Matter-certified for Apple Home, Alexa, Google Home and SmartThings.",
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for hub-free Matter lighting value",
+      "summary": "WiZ began as a Hong Kong start-up in 2017 and joined Signify, the company behind Philips Hue, in 2019. It is Signify's Wi-Fi, no-bridge lighting platform rather than a Hue replacement.",
+      "recommendation": "We would choose WiZ where bulbs, spots and strips should work without a bridge. Buy Matter-certified models specifically if Apple Home or SmartThings control matters.",
+      "bestFor": [
+        "Homes that do not want a lighting bridge",
+        "UK E27/GU10 and US E26 fittings, model permitting",
+        "Buyers who want Signify backing at Wi-Fi-bulb prices"
+      ],
+      "notFor": [
+        "Homes wanting Hue's Zigbee bridge ecosystem and accessories",
+        "Buyers assuming every older WiZ bulb is Matter-certified",
+        "Anyone needing advanced scenes inside Matter rather than the WiZ app"
+      ]
+    },
+    "strengths": [
+      "Backed by Signify, the lighting group behind Philips Hue",
+      "Hub-free Wi-Fi bulbs, spots, strips and luminaires in the WiZ app",
+      "Matter-certified models for Apple Home, Alexa, Google Home and SmartThings",
+      "Sold in both UK and US fitting and voltage variants"
+    ],
+    "considerations": [
+      "Matter control covers basic functions; dynamic scenes and advanced features stay in the WiZ app",
+      "Matter certification is model-specific, including firmware-updated older devices",
+      "WiZ and Hue are separate platforms and apps despite sharing a parent"
+    ],
+    "history": "WiZ development began with a software team in Hong Kong in 2015, the brand launched in 2017, and Signify acquired WiZ Connected in 2019. WiZ continues as Signify's Wi-Fi connected-lighting platform, sold under its own brand and through partner labels, with Matter certification rolled out across much of the range.",
+    "ecosystems": [
+      "wi-fi",
+      "bluetooth",
+      "alexa",
+      "google-home",
+      "apple-home",
+      "smartthings",
+      "matter"
+    ],
+    "productTypeSlugs": [
+      "smart-bulb",
+      "smart-lighting",
+      "smart-light-strip"
+    ],
+    "seoTitle": "WiZ Smart Lighting by Signify: Brand Profile",
+    "seoDescription": "We recommend WiZ for hub-free Matter lighting in the UK and US. Range, app, ecosystems and history verified from official Signify sources.",
+    "faqs": [
+      {
+        "_key": "wiz-faq0",
+        "question": "Is WiZ the same as Philips Hue?",
+        "answer": "No. Both sit under Signify, but WiZ is Wi-Fi and hub-free with its own app, while Hue is built around its Zigbee bridge ecosystem."
+      },
+      {
+        "_key": "wiz-faq1",
+        "question": "Do WiZ bulbs work with Apple Home?",
+        "answer": "Matter-certified WiZ models do. Check the exact bulb and firmware, because certification varies across the range."
+      },
+      {
+        "_key": "wiz-faq2",
+        "question": "Do I need a hub for WiZ?",
+        "answer": "No bridge is required for WiZ app control. Matter control needs a compatible Matter platform or controller in the home."
+      }
+    ],
+    "body": [
+      {
+        "_key": "wiz-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "wiz-h0s",
+            "_type": "span",
+            "text": "Signify's hub-free lighting platform",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "wiz-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "wiz-p0s",
+            "_type": "span",
+            "text": "WiZ makes most sense as the no-bridge counterpart to Hue: Wi-Fi bulbs and fittings controlled by app or voice, now with Matter on newer models for cross-platform homes.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "wiz-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "wiz-h1s",
+            "_type": "span",
+            "text": "Matter for basics, WiZ app for the rest",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "wiz-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "wiz-p1s",
+            "_type": "span",
+            "text": "Matter handles switching, dimming, temperature and colour, while dynamic modes and richer scenes remain WiZ app features. Choose certified models and the correct regional fitting.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "_key": "wiz-src0",
+        "title": "WiZ official website",
+        "url": "https://www.wizconnected.com",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "wiz-src1",
+        "title": "WiZ: About WiZ",
+        "url": "https://www.wizconnected.com/en-gb/about-wiz",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "wiz-src2",
+        "title": "Signify acquires WiZ Connected (2019)",
+        "url": "https://www.signify.com/global/our-company/news/press-releases/2019/20190416-signify-acquires-wiz-connected-to-further-expand-its-leadership-in-connected-lighting",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "brand-profile-twinkly",
+    "_type": "brandProfile",
+    "title": "Twinkly",
+    "slug": {
+      "_type": "slug",
+      "current": "twinkly"
+    },
+    "listingTier": "detailed",
+    "lastVerifiedAt": "2026-12-21",
+    "verificationStatus": "verified",
+    "workflowStatus": "owner-review",
+    "legalName": "Ledworks S.p.A.",
+    "brandType": "manufacturer-platform",
+    "foundationYear": 2016,
+    "headquarters": "Veneto, Italy",
+    "headquartersCountry": "IT",
+    "countryOfOrigin": "IT",
+    "countriesServed": [
+      "GB",
+      "US",
+      "IT"
+    ],
+    "officialWebsiteUrl": "https://twinkly.com",
+    "targetMarkets": [
+      "international"
+    ],
+    "summary": "We recommend Twinkly for homes that want decorative lighting as a display, not just illumination, because its patented mapping learns each LED's position so effects follow the real shape of a tree, wall or facade. It is a premium, app-led choice rather than everyday room lighting.",
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for mapped decorative light displays",
+      "summary": "Twinkly is an Italian technology company founded in 2016 around mappable LED lights: Strings, Squares, Flex, Dots and outdoor lines controlled and mapped in the Twinkly app.",
+      "recommendation": "We would choose Twinkly for Christmas trees, gaming walls and festive or event displays. Confirm generation, indoor/outdoor rating and platform support for the exact product.",
+      "bestFor": [
+        "Christmas and festive displays that should animate as one canvas",
+        "Gaming and media rooms wanting pixel-art panels",
+        "Homes that value app-created effects over simple colour bulbs"
+      ],
+      "notFor": [
+        "Buyers wanting general-purpose room lighting",
+        "Homes that need Matter or a single lighting app for everything",
+        "Anyone assuming every Twinkly product supports Apple HomeKit"
+      ]
+    },
+    "strengths": [
+      "Patented LED mapping so effects follow the installed shape",
+      "Wide decorative range: Strings, Squares, Flex, Dots, Festoon and outdoor lines",
+      "Alexa and Google Home integration, with HomeKit on supported Generation II devices",
+      "Headquarters and innovation centre in Italy"
+    ],
+    "considerations": [
+      "Platform support varies by product and generation, including HomeKit exceptions",
+      "Effects and mapping live in the Twinkly app, not in Matter",
+      "Premium decorative lighting rather than a substitute for everyday bulbs"
+    ],
+    "history": "Twinkly was founded in Italy in 2016 by Ledworks and built its name on patented mappable-light technology, becoming a leader in smart festive decoration. Its headquarters and innovation centre are in Italy's Veneto region, and the range has expanded from Christmas Strings into year-round home decor panels, strips and outdoor lighting.",
+    "ecosystems": [
+      "wi-fi",
+      "bluetooth",
+      "alexa",
+      "google-home",
+      "apple-home"
+    ],
+    "productTypeSlugs": [
+      "smart-lighting",
+      "smart-light-strip"
+    ],
+    "seoTitle": "Twinkly Smart Decorative Lights: Brand Profile",
+    "seoDescription": "We recommend Twinkly for mapped decorative displays. Strings, Squares, app mapping, platforms and history from official Twinkly sources.",
+    "faqs": [
+      {
+        "_key": "twinkly-faq0",
+        "question": "What makes Twinkly different from ordinary string lights?",
+        "answer": "The Twinkly app maps the position of every LED using your phone camera, so animations play across the actual shape you installed."
+      },
+      {
+        "_key": "twinkly-faq1",
+        "question": "Does Twinkly work with Apple HomeKit?",
+        "answer": "Supported Generation II devices do, with named exceptions such as USB-C Strings and the Tree Topper. Check the exact product."
+      },
+      {
+        "_key": "twinkly-faq2",
+        "question": "Is Twinkly everyday lighting?",
+        "answer": "No. We recommend it for decorative displays and effects, alongside ordinary smart bulbs for general room lighting."
+      }
+    ],
+    "body": [
+      {
+        "_key": "twinkly-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "twinkly-h0s",
+            "_type": "span",
+            "text": "Decorative lighting as a canvas",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "twinkly-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "twinkly-p0s",
+            "_type": "span",
+            "text": "Twinkly's mapping is the point: place Strings or Squares however you like, map them once, and effects behave like a screen wrapped around your tree or wall. Nothing else in mainstream smart lighting does quite this.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "twinkly-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "twinkly-h1s",
+            "_type": "span",
+            "text": "Check generation and platform",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "twinkly-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "twinkly-p1s",
+            "_type": "span",
+            "text": "Alexa and Google Home support is broad, but HomeKit and feature depth depend on product and generation. Confirm indoor or outdoor rating and controller placement before installing.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "_key": "twinkly-src0",
+        "title": "Twinkly official website",
+        "url": "https://twinkly.com",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "twinkly-src1",
+        "title": "Twinkly: About",
+        "url": "https://twinkly.com/pages/twinkly",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "twinkly-src2",
+        "title": "Twinkly Help: What is Twinkly?",
+        "url": "https://help.twinkly.com/hc/en-gb/articles/18277842789917-what-s-twinkly",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "brand-profile-sengled",
+    "_type": "brandProfile",
+    "title": "Sengled",
+    "slug": {
+      "_type": "slug",
+      "current": "sengled"
+    },
+    "listingTier": "detailed",
+    "lastVerifiedAt": "2026-12-21",
+    "verificationStatus": "pending",
+    "workflowStatus": "owner-review",
+    "brandType": "manufacturer",
+    "headquarters": "Shanghai, China",
+    "headquartersCountry": "CN",
+    "countryOfOrigin": "CN",
+    "countriesServed": [
+      "US"
+    ],
+    "officialWebsiteUrl": "https://www.sengled.com",
+    "targetMarkets": [
+      "us"
+    ],
+    "summary": "Legacy warning: we would not choose Sengled for a new smart-lighting purchase. After prolonged cloud outages, Amazon removed the Sengled Alexa skill in August 2025, and Sengled's official store was unavailable when checked on 21 December 2026. Existing Zigbee, Matter or Bluetooth bulbs may still work locally with a compatible hub.",
+    "verdict": {
+      "stance": "not-recommended",
+      "headline": "Legacy brand: do not buy new Sengled smart lights",
+      "summary": "Sengled's cloud-dependent Wi-Fi bulbs lost Alexa control when Amazon permanently removed its skill after unresolved outages. No official Sengled shutdown announcement was found, so this is a service-risk warning, not a confirmed closure.",
+      "recommendation": "We would not buy new Sengled bulbs. Existing owners should move Zigbee, Matter or Bluetooth models to a compatible local hub where possible and treat cloud Wi-Fi models as ordinary bulbs.",
+      "bestFor": [
+        "Existing owners keeping Zigbee or Matter bulbs on a local hub"
+      ],
+      "notFor": [
+        "Anyone buying new smart lighting",
+        "Homes relying on the Sengled app, cloud or Alexa skill",
+        "Buyers expecting firmware, warranty or support continuity"
+      ]
+    },
+    "strengths": [
+      "Historically wide Zigbee, Wi-Fi, Bluetooth and Matter bulb range",
+      "Zigbee, Matter and Bluetooth models can bypass Sengled's cloud with a compatible hub"
+    ],
+    "considerations": [
+      "LEGACY WARNING: Amazon removed the Sengled Alexa skill after prolonged unresolved outages in 2025",
+      "Sengled's official store was unavailable when checked on 21 December 2026; no official shutdown statement was found",
+      "Cloud-dependent Wi-Fi bulbs may lose app, voice and remote control",
+      "Support, firmware and warranty continuity cannot be assumed"
+    ],
+    "history": "Sengled, headquartered in Shanghai, built a large smart-bulb range across Zigbee, Wi-Fi, Bluetooth and later Matter. In 2025 its cloud suffered prolonged outages; Amazon said the Sengled Alexa skill had experienced unresolved outages and removed it from 1 August 2025, while noting Zigbee, Matter and Bluetooth bulbs could still connect directly. When checked on 21 December 2026, sengled.com did not respond and the US store returned unavailable. No official Sengled announcement confirming closure was found.",
+    "ecosystems": [
+      "wi-fi",
+      "zigbee",
+      "bluetooth",
+      "matter",
+      "alexa",
+      "google-home",
+      "apple-home",
+      "smartthings"
+    ],
+    "productTypeSlugs": [
+      "smart-bulb",
+      "smart-lighting",
+      "smart-plug"
+    ],
+    "seoTitle": "Sengled Legacy Warning: Alexa Skill Removed",
+    "seoDescription": "Legacy warning: Amazon removed Sengled's Alexa skill after prolonged outages. What still works locally and why we would not buy new.",
+    "faqs": [
+      {
+        "_key": "sengled-faq0",
+        "question": "Is Sengled out of business?",
+        "answer": "No official Sengled shutdown announcement was found. What is confirmed is prolonged cloud outages, Amazon's removal of the Alexa skill in August 2025, and the official store being unavailable when checked in December 2026."
+      },
+      {
+        "_key": "sengled-faq1",
+        "question": "Will my Sengled bulbs still work?",
+        "answer": "Zigbee, Matter and Bluetooth models may work directly with a compatible hub or Echo. Cloud Wi-Fi models that depended on Sengled's servers and Alexa skill may only work as ordinary bulbs from the switch."
+      },
+      {
+        "_key": "sengled-faq2",
+        "question": "Should I buy Sengled bulbs now?",
+        "answer": "No. We would not choose Sengled for a new purchase while service, support and warranty continuity are in doubt."
+      }
+    ],
+    "body": [
+      {
+        "_key": "sengled-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "sengled-h0s",
+            "_type": "span",
+            "text": "A legacy warning, not a recommendation",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "sengled-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "sengled-p0s",
+            "_type": "span",
+            "text": "This profile exists so existing owners can understand what happened and new buyers can avoid the risk. The confirmed facts are the 2025 outages and Amazon's permanent removal of the Sengled Alexa skill; a formal Sengled closure has not been officially announced.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "sengled-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "sengled-h1s",
+            "_type": "span",
+            "text": "What existing owners should do",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "sengled-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "sengled-p1s",
+            "_type": "span",
+            "text": "Identify the radio first. Zigbee, Matter and Bluetooth bulbs can often move to a local hub and keep working. Cloud Wi-Fi bulbs should be planned around as plain bulbs, and no new Sengled purchase should rely on its app or cloud returning.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "_key": "sengled-src0",
+        "title": "Sengled support: Matter bulb compatibility",
+        "url": "https://support.sengled.com/hc/en-us/articles/19515239654043-What-is-Matter-Is-my-Sengled-Matter-bulb-compatible-with-all-major-smart-home-systems",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "sengled-src1",
+        "title": "Amazon forum: Sengled Alexa skill removal notice",
+        "url": "https://www.amazonforum.com/s/question/0D5Kf00003nmhJeKAI/sengled-still-not-working",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "sengled-src2",
+        "title": "PCWorld: Amazon yanks Sengled's Alexa skill (2025)",
+        "url": "https://www.pcworld.com/article/2864586/amazon-yanks-sengleds-alexa-skill-after-a-series-of-service-outages.html",
+        "official": false,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "brand-profile-treatlife",
+    "_type": "brandProfile",
+    "title": "Treatlife",
+    "slug": {
+      "_type": "slug",
+      "current": "treatlife"
+    },
+    "listingTier": "detailed",
+    "lastVerifiedAt": "2026-12-21",
+    "verificationStatus": "verified",
+    "workflowStatus": "owner-review",
+    "brandType": "manufacturer-platform",
+    "countriesServed": [
+      "US"
+    ],
+    "officialWebsiteUrl": "https://www.treatlife.tech",
+    "targetMarkets": [
+      "us"
+    ],
+    "summary": "We recommend Treatlife for US homes that want value-priced smart dimmers, switches and fan controls in the Smart Life ecosystem, because its range covers single-pole, 3-way and ceiling-fan control with Alexa and Google Home voice control. Neutral wiring and exact model choice matter.",
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for value dimmers and fan controls",
+      "summary": "Treatlife started with smart lighting and expanded into switches, dimmers, plugs, sensors and fan controls, sold mainly for North American fittings with app and voice control.",
+      "recommendation": "We would choose Treatlife where a dimmer or fan control is needed at a value price and Smart Life is acceptable. Confirm single-pole versus 3-way, neutral wire and load before ordering.",
+      "bestFor": [
+        "US homes replacing dimmers or ceiling-fan controls",
+        "Alexa and Google Home households",
+        "Buyers comfortable with the Smart Life app ecosystem"
+      ],
+      "notFor": [
+        "Homes without a neutral wire where the model requires one",
+        "Apple Home-first households",
+        "Buyers wanting Matter or local-only control"
+      ]
+    },
+    "strengths": [
+      "Broad value range: dimmers, switches, fan controls, plugs, bulbs and sensors",
+      "Single-pole and 3-way dimmer options plus dedicated ceiling-fan controls",
+      "Alexa and Google Assistant voice control with schedules in the app",
+      "Two-year warranty stated on its official store"
+    ],
+    "considerations": [
+      "Many wall controls require a neutral wire and North American fittings",
+      "Control depends on Wi-Fi and the Smart Life/Treatlife app ecosystem",
+      "Company history and headquarters are not clearly stated on the official site, so we leave them blank"
+    ],
+    "history": "Treatlife says it started with a smart lighting system and expanded into wider smart-home control, with founder Allen Zhong positioning it on accessible pricing by cutting out middlemen. Its official store now spans dimmers, switches, fan controls, plugs, bulbs and sensors for the North American market. Founding year and headquarters were not verified from official sources and are left blank.",
+    "ecosystems": [
+      "wi-fi",
+      "alexa",
+      "google-home"
+    ],
+    "productTypeSlugs": [
+      "smart-dimmer",
+      "smart-switch",
+      "smart-plug",
+      "smart-bulb",
+      "smart-sensor"
+    ],
+    "seoTitle": "Treatlife Smart Dimmers & Fan Controls: Profile",
+    "seoDescription": "We recommend Treatlife for value US dimmers and fan controls. Models, wiring checks, ecosystems and history from official sources.",
+    "faqs": [
+      {
+        "_key": "treatlife-faq0",
+        "question": "Do Treatlife dimmers need a neutral wire?",
+        "answer": "Many do, including the DS01C single-pole dimmer. Check your switch box and the exact model before ordering."
+      },
+      {
+        "_key": "treatlife-faq1",
+        "question": "Single-pole or 3-way: which Treatlife dimmer do I need?",
+        "answer": "Single-pole models such as DS01C control a light from one switch. If two switches control the same light, choose a 3-way model such as DS02."
+      },
+      {
+        "_key": "treatlife-faq2",
+        "question": "Does Treatlife work with Alexa and Google Home?",
+        "answer": "Yes, its dimmers and switches offer Alexa and Google Assistant voice control alongside app schedules."
+      }
+    ],
+    "body": [
+      {
+        "_key": "treatlife-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "treatlife-h0s",
+            "_type": "span",
+            "text": "Value wall control, including fans",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "treatlife-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "treatlife-p0s",
+            "_type": "span",
+            "text": "Treatlife's strength is covering the awkward wall-control jobs — dimming, 3-way circuits and ceiling fans — at value prices, rather than trying to be a whole-home platform.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "treatlife-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "treatlife-h1s",
+            "_type": "span",
+            "text": "Model and wiring checks come first",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "treatlife-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "treatlife-p1s",
+            "_type": "span",
+            "text": "Single-pole, 3-way and fan-control models are not interchangeable, and neutral-wire requirements catch buyers out. Verify the circuit before choosing the model.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "_key": "treatlife-src0",
+        "title": "Treatlife official website",
+        "url": "https://www.treatlife.tech/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "treatlife-src1",
+        "title": "Treatlife: About Us",
+        "url": "https://www.treatlife.tech/pages/about-us",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "treatlife-src2",
+        "title": "Treatlife: choosing the right device",
+        "url": "https://www.treatlife.tech/blogs/buyers-guide/choosing-the-right-smart-home-device-guide",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "brand-profile-gosund",
+    "_type": "brandProfile",
+    "title": "Gosund",
+    "slug": {
+      "_type": "slug",
+      "current": "gosund"
+    },
+    "listingTier": "detailed",
+    "lastVerifiedAt": "2026-12-21",
+    "verificationStatus": "verified",
+    "workflowStatus": "owner-review",
+    "brandType": "manufacturer-platform",
+    "foundationYear": 2007,
+    "headquarters": "Shenzhen, China",
+    "headquartersCountry": "CN",
+    "countryOfOrigin": "CN",
+    "countriesServed": [
+      "US",
+      "GB",
+      "TH"
+    ],
+    "officialWebsiteUrl": "https://www.gosund.com",
+    "targetMarkets": [
+      "international"
+    ],
+    "summary": "We recommend Gosund only with model-level checks: its regional smart plugs offer energy monitoring and Alexa or Google control through the Gosund, Smart Life or Tuya apps, and Gosund claims Matter support across its socket range. Verify the exact plug, firmware and regional fitting before buying.",
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Value plugs, but verify model and firmware",
+      "summary": "Gosund is a Shenzhen smart-home brand focused on plugs, switches and locks. Its official store lists regional plug variants and claims Matter via firmware, which makes exact-model verification essential.",
+      "recommendation": "We would choose a Gosund plug where its regional fitting, load rating and app suit the home, and only rely on Matter where the specific unit and firmware confirm it.",
+      "bestFor": [
+        "Homes wanting regional smart plugs with energy monitoring",
+        "Alexa and Google Home households using Smart Life or Tuya",
+        "Buyers who will verify model, fitting and firmware before ordering"
+      ],
+      "notFor": [
+        "Buyers assuming Matter works on every unit out of the box",
+        "Homes needing a clearly documented local-control platform",
+        "Anyone mixing regional plug variants across countries"
+      ]
+    },
+    "strengths": [
+      "Regional plug variants for US, EU, UK and Thai fittings",
+      "Energy monitoring on models such as the EU SP112",
+      "Works through Gosund, Smart Life and Tuya apps with Alexa and Google Assistant",
+      "Gosund claims Matter support across its smart-socket portfolio via firmware"
+    ],
+    "considerations": [
+      "Matter claims depend on model and firmware; verify before relying on Apple Home or SmartThings",
+      "Official store listings showed sold-out status when checked, so availability needs confirming",
+      "Regional variants differ in voltage, load and plug shape and are not interchangeable"
+    ],
+    "history": "Gosund's official site says the brand was founded in 2007 and specialises in smart plugs, switches and door locks, with Shenzhen as its base. It has sold regional smart-socket variants internationally through the Gosund, Smart Life and Tuya app ecosystems, and now claims Matter compatibility across its socket range through firmware updates and new units.",
+    "ecosystems": [
+      "wi-fi",
+      "bluetooth",
+      "alexa",
+      "google-home",
+      "apple-home",
+      "smartthings",
+      "matter"
+    ],
+    "productTypeSlugs": [
+      "smart-plug",
+      "smart-switch",
+      "smart-lock"
+    ],
+    "seoTitle": "Gosund Smart Plugs: Models, Matter & Checks",
+    "seoDescription": "Gosund smart plugs with energy monitoring and claimed Matter support. Regional models, apps and verification checks from official sources.",
+    "faqs": [
+      {
+        "_key": "gosund-faq0",
+        "question": "Does every Gosund plug support Matter?",
+        "answer": "Gosund claims Matter across its socket range, via firmware on existing units. Verify the exact model and firmware before relying on Apple Home or SmartThings."
+      },
+      {
+        "_key": "gosund-faq1",
+        "question": "Which app do Gosund plugs use?",
+        "answer": "Official listings name the Gosund, Smart Life and Tuya apps, with Alexa and Google Assistant voice control."
+      },
+      {
+        "_key": "gosund-faq2",
+        "question": "Can I use a Gosund plug from another region?",
+        "answer": "No. US, EU, UK and Thai variants differ in plug shape, voltage and load rating. Buy the variant for your country."
+      }
+    ],
+    "body": [
+      {
+        "_key": "gosund-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "gosund-h0s",
+            "_type": "span",
+            "text": "Regional plugs are the story",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "gosund-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "gosund-p0s",
+            "_type": "span",
+            "text": "Gosund's range is built around socket variants for different countries, many with energy monitoring. That breadth is useful only if the exact regional model matches your fitting, voltage and load.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "gosund-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "gosund-h1s",
+            "_type": "span",
+            "text": "Treat Matter as a claim to verify",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "gosund-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "gosund-p1s",
+            "_type": "span",
+            "text": "Gosund's Matter rollout is firmware-based, so two similar-looking plugs may behave differently. Confirm model, firmware and app before building automations around it.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "_key": "gosund-src0",
+        "title": "Gosund official website",
+        "url": "https://www.gosund.com",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "gosund-src1",
+        "title": "Gosund: About Us",
+        "url": "https://www.gosund.com/pages/about-us",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "gosund-src2",
+        "title": "Gosund: Matter support for smart sockets",
+        "url": "https://www.gosund.com/blogs/news/gosund-rolls-out-matter-support-for-all-smart-socketssubhead",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "brand-profile-bn-link",
+    "_type": "brandProfile",
+    "title": "BN-Link",
+    "slug": {
+      "_type": "slug",
+      "current": "bn-link"
+    },
+    "listingTier": "detailed",
+    "lastVerifiedAt": "2026-12-21",
+    "verificationStatus": "verified",
+    "workflowStatus": "owner-review",
+    "aliases": [
+      "HBN"
+    ],
+    "brandType": "manufacturer",
+    "countriesServed": [
+      "US"
+    ],
+    "officialWebsiteUrl": "https://www.bn-link.com",
+    "targetMarkets": [
+      "us"
+    ],
+    "summary": "We recommend BN-Link for US homes that want timer-first plug control, because its range spans heavy-duty outdoor smart plugs, mini Wi-Fi outlets and programmable timers, with Alexa and Google Home control on smart models. It is a practical timer brand, not a whole-home platform.",
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for timer-first smart plugs",
+      "summary": "BN-Link, also sold as HBN, specialises in plug-in timers and Wi-Fi outlets for lamps, fans, aquariums, holiday lights and outdoor loads, including heavy-duty grounded models.",
+      "recommendation": "We would choose BN-Link where scheduling and load rating matter more than ecosystem depth. Confirm indoor or outdoor rating, load limits and 2.4 GHz Wi-Fi for smart models.",
+      "bestFor": [
+        "Outdoor lights, fountains and seasonal displays on a schedule",
+        "Heavy-duty plug-in loads within the stated rating",
+        "Alexa and Google Home households wanting simple timers"
+      ],
+      "notFor": [
+        "Homes wanting Matter, Apple Home or energy monitoring",
+        "Buyers outside North American plug and voltage standards",
+        "Anyone needing a unified smart-home platform rather than timers"
+      ]
+    },
+    "strengths": [
+      "Timer specialism across smart plugs, digital timers and photocell outdoor timers",
+      "Heavy-duty grounded outdoor model rated 15A/1875W resistive",
+      "Alexa and Google Home voice control on Wi-Fi models, no hub required",
+      "ETL-listed smart plug models"
+    ],
+    "considerations": [
+      "Smart models need secured 2.4 GHz Wi-Fi and the BN-Link Smart Life or Tuya apps",
+      "No Matter or Apple Home support is claimed on the checked models",
+      "Company founding and headquarters are not clearly stated officially, so we leave them blank"
+    ],
+    "history": "BN-Link sells plug-in timers and smart outlets, often under the HBN name, through its official store for the North American market. The range runs from mechanical and digital programmable timers to Wi-Fi smart plugs with app schedules and voice control. Founding year and headquarters were not verified from official sources and are left blank.",
+    "ecosystems": [
+      "wi-fi",
+      "alexa",
+      "google-home"
+    ],
+    "productTypeSlugs": [
+      "smart-plug"
+    ],
+    "seoTitle": "BN-Link Smart Plugs & Timers: Brand Profile",
+    "seoDescription": "We recommend BN-Link for timer-first US smart plugs. Heavy-duty outdoor models, apps, ratings and checks from official BN-Link sources.",
+    "faqs": [
+      {
+        "_key": "bn-link-faq0",
+        "question": "Do BN-Link smart plugs need a hub?",
+        "answer": "No. Wi-Fi models connect to a secured 2.4 GHz network and are controlled in the BN-Link Smart Life or Tuya apps, with Alexa and Google Home voice control."
+      },
+      {
+        "_key": "bn-link-faq1",
+        "question": "Can BN-Link plugs handle heavy-duty loads?",
+        "answer": "The outdoor U151T is rated 1875W resistive / 15A. Always check the exact model's rating against your appliance before use."
+      },
+      {
+        "_key": "bn-link-faq2",
+        "question": "Is BN-Link the same as HBN?",
+        "answer": "BN-Link products are also sold under the HBN name on its official store; check the model number rather than the badge."
+      }
+    ],
+    "body": [
+      {
+        "_key": "bn-link-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "bn-link-h0s",
+            "_type": "span",
+            "text": "Timers first, smart second",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "bn-link-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "bn-link-p0s",
+            "_type": "span",
+            "text": "BN-Link understands the unglamorous jobs: lights at dusk, pumps on a cycle, holiday displays off at midnight. Its smart plugs add app and voice control to that timer heritage.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "bn-link-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "bn-link-h1s",
+            "_type": "span",
+            "text": "Ratings and placement matter",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "bn-link-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "bn-link-p1s",
+            "_type": "span",
+            "text": "Outdoor models must be mounted correctly and loads kept within rating. Confirm weatherproofing, grounded outlet needs and Wi-Fi band before installing.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "_key": "bn-link-src0",
+        "title": "BN-Link official website",
+        "url": "https://www.bn-link.com",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "bn-link-src1",
+        "title": "BN-Link: outdoor smart plug U151T",
+        "url": "https://www.bn-link.com/products/bn-link-heavy-duty-wi-fi-timer-with-one-grounded-outlet",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "_id": "brand-profile-emporia",
+    "_type": "brandProfile",
+    "title": "Emporia",
+    "slug": {
+      "_type": "slug",
+      "current": "emporia"
+    },
+    "listingTier": "detailed",
+    "lastVerifiedAt": "2026-12-21",
+    "verificationStatus": "verified",
+    "workflowStatus": "owner-review",
+    "legalName": "Emporia Energy",
+    "brandType": "manufacturer-platform",
+    "foundationYear": 2018,
+    "headquarters": "Littleton, Colorado, United States",
+    "headquartersCountry": "US",
+    "countryOfOrigin": "US",
+    "countriesServed": [
+      "US",
+      "GB"
+    ],
+    "officialWebsiteUrl": "https://www.emporiaenergy.com",
+    "targetMarkets": [
+      "uk",
+      "us"
+    ],
+    "summary": "We recommend Emporia for homes that want to see and act on energy use circuit by circuit, because the Vue monitor installs in the electrical panel and its plugs and EV chargers join the same app. Panel installation and cloud dependence are the trade-offs to accept first.",
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for circuit-level energy visibility",
+      "summary": "Emporia was founded in Littleton, Colorado in 2018 around home energy visibility. The Vue monitor is the foundation, with smart plugs, Level 2 EV chargers and utility programmes layered on top.",
+      "recommendation": "We would choose Emporia where panel-level monitoring will actually change behaviour or charging decisions. Arrange safe panel installation and confirm utility-programme availability locally.",
+      "bestFor": [
+        "Homes wanting circuit-level energy monitoring",
+        "EV owners coordinating charging with home load",
+        "Solar and time-of-use households optimising when loads run"
+      ],
+      "notFor": [
+        "Renters who cannot install equipment in the electrical panel",
+        "Buyers wanting local-only data with no cloud account",
+        "Homes outside Emporia's supported electrical systems and programmes"
+      ]
+    },
+    "strengths": [
+      "Vue monitor tracks whole-home and individual circuits from the electrical panel",
+      "Smart plugs and EV chargers integrate with Vue data in one app",
+      "Alexa and Google Home voice control for plugs and chargers",
+      "Founded in 2018 in Littleton, Colorado, focused solely on home energy"
+    ],
+    "considerations": [
+      "Vue installation involves the electrical panel and should be done safely, often by an electrician",
+      "Key features require an internet connection and Emporia cloud account",
+      "Voice control is basic on/off; detailed energy data lives in the Emporia app"
+    ],
+    "history": "Emporia was founded in 2018 in Littleton, Colorado by a team led by energy-trading veteran Shawn McLaughlin, on the insight that homeowners had almost no visibility into their own energy use. The Vue home energy monitor came first, followed by smart plugs, Level 2 EV chargers, home battery and utility grid programmes managed in one platform.",
+    "ecosystems": [
+      "wi-fi",
+      "alexa",
+      "google-home"
+    ],
+    "productTypeSlugs": [
+      "energy-monitor",
+      "smart-plug",
+      "ev-charger"
+    ],
+    "seoTitle": "Emporia Vue Energy Monitor & EV Charging Profile",
+    "seoDescription": "We recommend Emporia for circuit-level energy visibility. Vue monitor, plugs, EV chargers and installation checks from official sources.",
+    "faqs": [
+      {
+        "_key": "emporia-faq0",
+        "question": "How does the Emporia Vue monitor work?",
+        "answer": "It installs in the electrical panel with current sensors on the mains and branch circuits, sending circuit-level usage to the Emporia app over Wi-Fi."
+      },
+      {
+        "_key": "emporia-faq1",
+        "question": "Do I need an electrician for Emporia Vue?",
+        "answer": "Panel work should be done safely; many homeowners use an electrician. Emporia publishes installation guidance for the Vue."
+      },
+      {
+        "_key": "emporia-faq2",
+        "question": "Does Emporia work with Alexa and Google Home?",
+        "answer": "Yes, for basic on/off voice control of smart plugs and EV chargers. Detailed energy monitoring stays in the Emporia app."
+      }
+    ],
+    "body": [
+      {
+        "_key": "emporia-h0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "emporia-h0s",
+            "_type": "span",
+            "text": "Visibility first, automation second",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "emporia-p0",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "emporia-p0s",
+            "_type": "span",
+            "text": "Emporia's argument is that you cannot manage what you cannot see. Circuit-level Vue data shows which loads actually drive the bill, then plugs and chargers act on that picture.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "emporia-h1",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "emporia-h1s",
+            "_type": "span",
+            "text": "Accept the installation and cloud trade-offs",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "emporia-p1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "emporia-p1s",
+            "_type": "span",
+            "text": "The Vue lives in your panel and depends on Emporia's cloud for its key features. If that is acceptable, it is the most complete home-energy picture in this directory.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "_key": "emporia-src0",
+        "title": "Emporia Energy official website",
+        "url": "https://www.emporiaenergy.com",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "emporia-src1",
+        "title": "Emporia: About",
+        "url": "https://www.emporiaenergy.com/about/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "emporia-src2",
+        "title": "Emporia: Vue 3 energy monitor",
+        "url": "https://shop.emporiaenergy.com/products/emporia-vue-3",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  }
+]

@@ -1,0 +1,663 @@
+[
+  {
+    "entity_type": "product",
+    "identity_key": "product|inovelli|inovelli-blue-series-2-in-1-smart-dimmer",
+    "name": "Inovelli Blue Series 2-in-1 Smart Dimmer",
+    "slug": "inovelli-blue-series-2-in-1-smart-dimmer",
+    "brand_name": "Inovelli",
+    "brand_slug": "inovelli",
+    "model": "VZM31-SN",
+    "summary": "Zigbee 2-in-1 smart switch and dimmer with LED notification bar.",
+    "product_type_slug": "smart-dimmer",
+    "ecosystems": [
+      "smartthings",
+      "home-assistant"
+    ],
+    "countries": [
+      "US",
+      "CA"
+    ],
+    "official_website_url": "https://inovelli.com",
+    "sources": [
+      {
+        "title": "Inovelli official website",
+        "url": "https://inovelli.com",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "status": "basic-candidate",
+    "listingTier": "basic",
+    "lastVerifiedAt": "2026-12-21",
+    "workflowStatus": "owner-review"
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|inovelli|inovelli-white-series-smart-dimmer",
+    "name": "Inovelli White Series Smart Dimmer",
+    "slug": "inovelli-white-series-smart-dimmer",
+    "brand_name": "Inovelli",
+    "brand_slug": "inovelli",
+    "model": "VTM31-SN",
+    "summary": "Matter-over-Thread smart dimmer for Apple Home, Google Home and Alexa homes.",
+    "product_type_slug": "smart-dimmer",
+    "ecosystems": [
+      "matter",
+      "thread",
+      "apple-home",
+      "google-home",
+      "alexa"
+    ],
+    "countries": [
+      "US",
+      "CA"
+    ],
+    "official_website_url": "https://inovelli.com",
+    "sources": [
+      {
+        "title": "Inovelli official website",
+        "url": "https://inovelli.com",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "status": "basic-candidate",
+    "listingTier": "basic",
+    "lastVerifiedAt": "2026-12-21",
+    "workflowStatus": "owner-review"
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|feit-electric|feit-electric-a19-colour-changing-smart-bulb",
+    "name": "Feit Electric A19 Colour-Changing Smart Bulb",
+    "slug": "feit-electric-a19-colour-changing-smart-bulb",
+    "brand_name": "Feit Electric",
+    "brand_slug": "feit-electric",
+    "model": "OM60/RGBW/CA/AG",
+    "summary": "Wi-Fi A19 colour-changing smart bulb with Alexa and Google Home control, no hub required.",
+    "product_type_slug": "smart-bulb",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "countries": [
+      "US"
+    ],
+    "official_website_url": "https://www.feit.com",
+    "sources": [
+      {
+        "title": "Feit Electric official website",
+        "url": "https://www.feit.com",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "status": "basic-candidate",
+    "listingTier": "basic",
+    "lastVerifiedAt": "2026-12-21",
+    "workflowStatus": "owner-review"
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|feit-electric|feit-electric-indoor-smart-wifi-plug",
+    "name": "Feit Electric Indoor Smart Wi-Fi Plug",
+    "slug": "feit-electric-indoor-smart-wifi-plug",
+    "brand_name": "Feit Electric",
+    "brand_slug": "feit-electric",
+    "model": "PLUG/WIFI",
+    "summary": "Indoor Wi-Fi smart plug with app schedules and Alexa or Google voice control.",
+    "product_type_slug": "smart-plug",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "countries": [
+      "US"
+    ],
+    "official_website_url": "https://www.feit.com",
+    "sources": [
+      {
+        "title": "Feit Electric official website",
+        "url": "https://www.feit.com",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "status": "basic-candidate",
+    "listingTier": "basic",
+    "lastVerifiedAt": "2026-12-21",
+    "workflowStatus": "owner-review"
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|kasa|kasa-smart-wifi-plug-slim-energy-monitoring",
+    "name": "Kasa Smart Wi-Fi Plug Slim Energy Monitoring",
+    "slug": "kasa-smart-wifi-plug-slim-energy-monitoring",
+    "brand_name": "Kasa",
+    "brand_slug": "kasa",
+    "model": "KP125M",
+    "summary": "Matter-certified smart plug with energy monitoring for Apple Home, Alexa, Google Home and SmartThings.",
+    "product_type_slug": "smart-plug",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "countries": [
+      "US"
+    ],
+    "official_website_url": "https://www.kasasmart.com/us",
+    "sources": [
+      {
+        "title": "Kasa official website",
+        "url": "https://www.kasasmart.com/us",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "status": "basic-candidate",
+    "listingTier": "basic",
+    "lastVerifiedAt": "2026-12-21",
+    "workflowStatus": "owner-review"
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|kasa|kasa-smart-wifi-light-switch-matter",
+    "name": "Kasa Smart Wi-Fi Light Switch Matter",
+    "slug": "kasa-smart-wifi-light-switch-matter",
+    "brand_name": "Kasa",
+    "brand_slug": "kasa",
+    "model": "KS205",
+    "summary": "Matter-certified Wi-Fi light switch with app and voice control, no hub required.",
+    "product_type_slug": "smart-switch",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "countries": [
+      "US"
+    ],
+    "official_website_url": "https://www.kasasmart.com/us",
+    "sources": [
+      {
+        "title": "Kasa official website",
+        "url": "https://www.kasasmart.com/us",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "status": "basic-candidate",
+    "listingTier": "basic",
+    "lastVerifiedAt": "2026-12-21",
+    "workflowStatus": "owner-review"
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|wiz|wiz-bulb-100w-a60-e27",
+    "name": "WiZ Bulb 100W A60 E27",
+    "slug": "wiz-bulb-100w-a60-e27",
+    "brand_name": "WiZ",
+    "brand_slug": "wiz",
+    "model": "Bulb 100W A60 E27",
+    "summary": "Full-colour Wi-Fi smart bulb, Matter-certified, controlled by app or voice with no bridge.",
+    "product_type_slug": "smart-bulb",
+    "ecosystems": [
+      "matter",
+      "alexa",
+      "google-home",
+      "apple-home"
+    ],
+    "countries": [
+      "GB",
+      "US"
+    ],
+    "official_website_url": "https://www.wizconnected.com",
+    "sources": [
+      {
+        "title": "WiZ official website",
+        "url": "https://www.wizconnected.com",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "status": "basic-candidate",
+    "listingTier": "basic",
+    "lastVerifiedAt": "2026-12-21",
+    "workflowStatus": "owner-review"
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|wiz|wiz-spot-50w-par16-gu10",
+    "name": "WiZ Spot 50W PAR16 GU10",
+    "slug": "wiz-spot-50w-par16-gu10",
+    "brand_name": "WiZ",
+    "brand_slug": "wiz",
+    "model": "Spot 50W PAR16 GU10",
+    "summary": "GU10 smart spot with tunable and colour light, Matter-certified on current models.",
+    "product_type_slug": "smart-bulb",
+    "ecosystems": [
+      "matter",
+      "alexa",
+      "google-home",
+      "apple-home"
+    ],
+    "countries": [
+      "GB",
+      "US"
+    ],
+    "official_website_url": "https://www.wizconnected.com",
+    "sources": [
+      {
+        "title": "WiZ official website",
+        "url": "https://www.wizconnected.com",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "status": "basic-candidate",
+    "listingTier": "basic",
+    "lastVerifiedAt": "2026-12-21",
+    "workflowStatus": "owner-review"
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|twinkly|twinkly-strings",
+    "name": "Twinkly Strings",
+    "slug": "twinkly-strings",
+    "brand_name": "Twinkly",
+    "brand_slug": "twinkly",
+    "model": "Strings",
+    "summary": "Mappable smart string lights whose effects follow the installed shape.",
+    "product_type_slug": "smart-lighting",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "countries": [
+      "GB",
+      "US",
+      "IT"
+    ],
+    "official_website_url": "https://twinkly.com",
+    "sources": [
+      {
+        "title": "Twinkly official website",
+        "url": "https://twinkly.com",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "status": "basic-candidate",
+    "listingTier": "basic",
+    "lastVerifiedAt": "2026-12-21",
+    "workflowStatus": "owner-review"
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|twinkly|twinkly-squares",
+    "name": "Twinkly Squares",
+    "slug": "twinkly-squares",
+    "brand_name": "Twinkly",
+    "brand_slug": "twinkly",
+    "model": "Squares",
+    "summary": "Modular LED light panels for pixel art and gaming-room effects.",
+    "product_type_slug": "smart-lighting",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "apple-home"
+    ],
+    "countries": [
+      "GB",
+      "US",
+      "IT"
+    ],
+    "official_website_url": "https://twinkly.com",
+    "sources": [
+      {
+        "title": "Twinkly official website",
+        "url": "https://twinkly.com",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "status": "basic-candidate",
+    "listingTier": "basic",
+    "lastVerifiedAt": "2026-12-21",
+    "workflowStatus": "owner-review"
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|sengled|sengled-matter-smart-bulb-a19",
+    "name": "Sengled Matter Smart Bulb A19 (Legacy)",
+    "slug": "sengled-matter-smart-bulb-a19",
+    "brand_name": "Sengled",
+    "brand_slug": "sengled",
+    "model": "Matter Smart Bulb A19",
+    "summary": "Legacy Matter bulb: may work with a local Matter controller; Sengled cloud and Alexa skill are not reliable.",
+    "product_type_slug": "smart-bulb",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "google-home"
+    ],
+    "countries": [
+      "US"
+    ],
+    "official_website_url": "https://www.sengled.com",
+    "sources": [
+      {
+        "title": "Sengled official website",
+        "url": "https://www.sengled.com",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "title": "Amazon forum: Sengled Alexa skill removal",
+        "url": "https://www.amazonforum.com/s/question/0D5Kf00003nmhJeKAI/sengled-still-not-working",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "status": "basic-candidate",
+    "listingTier": "basic",
+    "lastVerifiedAt": "2026-12-21",
+    "workflowStatus": "owner-review"
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|sengled|sengled-zigbee-smart-led-bulb",
+    "name": "Sengled Zigbee Smart LED Bulb (Legacy)",
+    "slug": "sengled-zigbee-smart-led-bulb",
+    "brand_name": "Sengled",
+    "brand_slug": "sengled",
+    "model": "Zigbee Smart LED Bulb",
+    "summary": "Legacy Zigbee bulb: may work when paired directly to a compatible Zigbee hub; do not buy new.",
+    "product_type_slug": "smart-bulb",
+    "ecosystems": [
+      "zigbee",
+      "smartthings"
+    ],
+    "countries": [
+      "US"
+    ],
+    "official_website_url": "https://www.sengled.com",
+    "sources": [
+      {
+        "title": "Sengled official website",
+        "url": "https://www.sengled.com",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "title": "Amazon forum: Sengled Alexa skill removal",
+        "url": "https://www.amazonforum.com/s/question/0D5Kf00003nmhJeKAI/sengled-still-not-working",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "status": "basic-candidate",
+    "listingTier": "basic",
+    "lastVerifiedAt": "2026-12-21",
+    "workflowStatus": "owner-review"
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|treatlife|treatlife-ds01c-smart-dimmer-switch",
+    "name": "Treatlife DS01C Smart Dimmer Switch",
+    "slug": "treatlife-ds01c-smart-dimmer-switch",
+    "brand_name": "Treatlife",
+    "brand_slug": "treatlife",
+    "model": "DS01C",
+    "summary": "Single-pole Wi-Fi smart dimmer, neutral wire required, with Alexa and Google voice control.",
+    "product_type_slug": "smart-dimmer",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "countries": [
+      "US"
+    ],
+    "official_website_url": "https://www.treatlife.tech",
+    "sources": [
+      {
+        "title": "Treatlife official website",
+        "url": "https://www.treatlife.tech",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "status": "basic-candidate",
+    "listingTier": "basic",
+    "lastVerifiedAt": "2026-12-21",
+    "workflowStatus": "owner-review"
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|treatlife|treatlife-ds02-3-way-smart-dimmer-switch",
+    "name": "Treatlife DS02 3-Way Smart Dimmer Switch",
+    "slug": "treatlife-ds02-3-way-smart-dimmer-switch",
+    "brand_name": "Treatlife",
+    "brand_slug": "treatlife",
+    "model": "DS02",
+    "summary": "3-way Wi-Fi smart dimmer for lights controlled from two switches.",
+    "product_type_slug": "smart-dimmer",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "countries": [
+      "US"
+    ],
+    "official_website_url": "https://www.treatlife.tech",
+    "sources": [
+      {
+        "title": "Treatlife official website",
+        "url": "https://www.treatlife.tech",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "status": "basic-candidate",
+    "listingTier": "basic",
+    "lastVerifiedAt": "2026-12-21",
+    "workflowStatus": "owner-review"
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|gosund|gosund-wp3-smart-plug",
+    "name": "Gosund WP3 Smart Plug",
+    "slug": "gosund-wp3-smart-plug",
+    "brand_name": "Gosund",
+    "brand_slug": "gosund",
+    "model": "WP3",
+    "summary": "US Wi-Fi smart plug with app and Alexa or Google voice control.",
+    "product_type_slug": "smart-plug",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "countries": [
+      "US",
+      "GB",
+      "TH"
+    ],
+    "official_website_url": "https://www.gosund.com",
+    "sources": [
+      {
+        "title": "Gosund official website",
+        "url": "https://www.gosund.com",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "status": "basic-candidate",
+    "listingTier": "basic",
+    "lastVerifiedAt": "2026-12-21",
+    "workflowStatus": "owner-review"
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|gosund|gosund-sp112-smart-plug",
+    "name": "Gosund SP112 Smart Plug",
+    "slug": "gosund-sp112-smart-plug",
+    "brand_name": "Gosund",
+    "brand_slug": "gosund",
+    "model": "SP112",
+    "summary": "EU Wi-Fi smart plug with energy monitoring and USB outputs.",
+    "product_type_slug": "smart-plug",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "countries": [
+      "US",
+      "GB",
+      "TH"
+    ],
+    "official_website_url": "https://www.gosund.com",
+    "sources": [
+      {
+        "title": "Gosund official website",
+        "url": "https://www.gosund.com",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "status": "basic-candidate",
+    "listingTier": "basic",
+    "lastVerifiedAt": "2026-12-21",
+    "workflowStatus": "owner-review"
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|bn-link|bn-link-outdoor-smart-plug-u151t",
+    "name": "BN-Link Outdoor Smart Plug U151T",
+    "slug": "bn-link-outdoor-smart-plug-u151t",
+    "brand_name": "BN-Link",
+    "brand_slug": "bn-link",
+    "model": "U151T",
+    "summary": "Heavy-duty outdoor Wi-Fi smart plug timer with one grounded outlet.",
+    "product_type_slug": "smart-plug",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "countries": [
+      "US"
+    ],
+    "official_website_url": "https://www.bn-link.com",
+    "sources": [
+      {
+        "title": "BN-Link official website",
+        "url": "https://www.bn-link.com",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "status": "basic-candidate",
+    "listingTier": "basic",
+    "lastVerifiedAt": "2026-12-21",
+    "workflowStatus": "owner-review"
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|bn-link|bn-link-mini-smart-wifi-plug-u152t",
+    "name": "BN-Link Mini Smart Wi-Fi Plug U152T",
+    "slug": "bn-link-mini-smart-wifi-plug-u152t",
+    "brand_name": "BN-Link",
+    "brand_slug": "bn-link",
+    "model": "U152T",
+    "summary": "Mini indoor Wi-Fi smart plug with timer schedules and voice control.",
+    "product_type_slug": "smart-plug",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "countries": [
+      "US"
+    ],
+    "official_website_url": "https://www.bn-link.com",
+    "sources": [
+      {
+        "title": "BN-Link official website",
+        "url": "https://www.bn-link.com",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "status": "basic-candidate",
+    "listingTier": "basic",
+    "lastVerifiedAt": "2026-12-21",
+    "workflowStatus": "owner-review"
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|emporia|emporia-vue-3-home-energy-monitor",
+    "name": "Emporia Vue 3 Home Energy Monitor",
+    "slug": "emporia-vue-3-home-energy-monitor",
+    "brand_name": "Emporia",
+    "brand_slug": "emporia",
+    "model": "Vue 3",
+    "summary": "Panel-installed energy monitor tracking whole-home and circuit-level usage in the Emporia app.",
+    "product_type_slug": "energy-monitor",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "countries": [
+      "US",
+      "GB"
+    ],
+    "official_website_url": "https://www.emporiaenergy.com",
+    "sources": [
+      {
+        "title": "Emporia official website",
+        "url": "https://www.emporiaenergy.com",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "status": "basic-candidate",
+    "listingTier": "basic",
+    "lastVerifiedAt": "2026-12-21",
+    "workflowStatus": "owner-review"
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|emporia|emporia-smart-plug",
+    "name": "Emporia Smart Plug",
+    "slug": "emporia-smart-plug",
+    "brand_name": "Emporia",
+    "brand_slug": "emporia",
+    "model": "Smart Plug",
+    "summary": "Energy-monitoring smart plug with schedules and Alexa or Google voice control.",
+    "product_type_slug": "smart-plug",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "countries": [
+      "US",
+      "GB"
+    ],
+    "official_website_url": "https://www.emporiaenergy.com",
+    "sources": [
+      {
+        "title": "Emporia official website",
+        "url": "https://www.emporiaenergy.com",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "status": "basic-candidate",
+    "listingTier": "basic",
+    "lastVerifiedAt": "2026-12-21",
+    "workflowStatus": "owner-review"
+  }
+]

@@ -1,0 +1,1813 @@
+[
+  {
+    "_id": "brand-profile-mysa",
+    "_type": "brandProfile",
+    "title": "Mysa",
+    "slug": {
+      "_type": "slug",
+      "current": "mysa"
+    },
+    "listingTier": "detailed",
+    "lastVerifiedAt": "2026-12-21",
+    "verificationStatus": "verified",
+    "workflowStatus": "owner-review",
+    "brandType": "manufacturer",
+    "summary": "We recommend Mysa for homes heated electrically, because it makes dedicated smart thermostats for baseboard heaters, in-floor heating, mini-splits and central HVAC rather than forcing one low-voltage model onto every system. Choose the model by heating type and wiring first.",
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for electric baseboard heating",
+      "summary": "Mysa built its name on line-voltage electric baseboard control that mainstream low-voltage thermostats cannot switch, and now covers central HVAC, mini-splits and electric in-floor heating in one app.",
+      "recommendation": "We would choose Mysa where electric heating is the main system, starting with the baseboard model for baseboard homes and the Matter-certified central HVAC model for furnaces, heat pumps and central air conditioning.",
+      "bestFor": [
+        "Electric baseboard and fan-forced heater homes",
+        "Households mixing baseboard, mini-split and in-floor zones in one app",
+        "Buyers who want scheduling and energy tracking without a subscription-led pitch"
+      ],
+      "notFor": [
+        "Homes whose heating type does not match a Mysa model",
+        "Anyone assuming every Mysa model has identical platform support"
+      ]
+    },
+    "strengths": [
+      "Dedicated models for baseboard, in-floor, mini-split and central HVAC systems",
+      "Central HVAC model is Matter certified for Apple Home, Google Home and Alexa",
+      "One app manages multiple Mysa thermostats and schedules",
+      "Official site states a 5-year warranty"
+    ],
+    "considerations": [
+      "The correct model depends on voltage and heating system, so wiring checks come first",
+      "Platform support varies by model; Matter is stated for the central HVAC thermostat",
+      "North America focus, so check local availability and electrical rules elsewhere"
+    ],
+    "history": "Mysa is based in St. John's, Newfoundland and Labrador, and was founded by brothers Joshua and Zachary Green. It started with a smart thermostat for electric baseboard heaters, a heating type common in Canadian homes, and has since expanded to central HVAC, ductless mini-splits and electric in-floor heating.",
+    "countriesServed": [
+      "CA",
+      "US"
+    ],
+    "ecosystems": [
+      "wi-fi",
+      "alexa",
+      "google-home",
+      "apple-home",
+      "matter",
+      "smartthings"
+    ],
+    "productTypeSlugs": [
+      "smart-thermostat",
+      "smart-sensor"
+    ],
+    "faqs": [
+      {
+        "_key": "mysa-faq0",
+        "question": "Which Mysa thermostat do I need?",
+        "answer": "Match the model to your system: baseboard models for line-voltage electric baseboards and fan-forced heaters, the central HVAC model for most 24V furnaces, heat pumps and central air conditioning, and dedicated models for mini-splits and electric in-floor heating."
+      },
+      {
+        "_key": "mysa-faq1",
+        "question": "Does Mysa work with Alexa, Google Home and Apple Home?",
+        "answer": "Mysa states integrations with Alexa, Google Home and Apple Home, and the central HVAC thermostat is Matter certified. Confirm the exact model before relying on a platform."
+      },
+      {
+        "_key": "mysa-faq2",
+        "question": "Can one app control several Mysa thermostats?",
+        "answer": "Yes. Mysa states that unlimited Mysa thermostats can be added to one account, covering baseboard, mini-split, central HVAC and in-floor models."
+      }
+    ],
+    "body": [
+      {
+        "_key": "mysa-b0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "mysa-b0c",
+            "_type": "span",
+            "text": "Built for the heating mainstream thermostats ignore",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "mysa-b1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "mysa-b1c",
+            "_type": "span",
+            "text": "Most smart thermostats assume a low-voltage central system. Mysa exists for the homes that do not have one: electric baseboards, fan-forced heaters, radiant floors and ductless mini-splits, with a central HVAC model for conventional systems. That focus is the reason to choose it.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "mysa-b2",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "mysa-b2c",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "mysa-b3",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "mysa-b3c",
+            "_type": "span",
+            "text": "Confirm your heating type, voltage and wiring, then the exact platform support of the model you are buying. A two-wire central system may need the Mysa C-Wire Power Adapter, and baseboard installations must match the heater load.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "_key": "mysa-src0",
+        "title": "Mysa official website",
+        "url": "https://getmysa.com",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "mysa-src1",
+        "title": "Mysa: Mysa vs Sensibo comparison",
+        "url": "https://getmysa.com/blogs/all/mysa-vs-sensibo",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "mysa-src2",
+        "title": "Government of Newfoundland and Labrador: Mysa support release",
+        "url": "https://www.gov.nl.ca/releases/2021/iet/0715n02/",
+        "official": false,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "officialWebsiteUrl": "https://getmysa.com",
+    "targetMarkets": [
+      "us"
+    ],
+    "seoTitle": "Mysa Smart Thermostats: Brand Profile and Verdict",
+    "seoDescription": "Mysa profile: our pick for electric baseboard heating, plus central HVAC, mini-split and in-floor models, ecosystems and checks before buying.",
+    "relatedProductSlugs": [
+      "mysa-smart-thermostat-central-hvac",
+      "mysa-for-baseboard-gen3"
+    ],
+    "legalName": "Empowered Homes Inc.",
+    "headquarters": "St. John's, Newfoundland and Labrador, Canada",
+    "headquartersCountry": "CA",
+    "countryOfOrigin": "CA"
+  },
+  {
+    "_id": "brand-profile-flair",
+    "_type": "brandProfile",
+    "title": "Flair",
+    "slug": {
+      "_type": "slug",
+      "current": "flair"
+    },
+    "listingTier": "detailed",
+    "lastVerifiedAt": "2026-12-21",
+    "verificationStatus": "verified",
+    "workflowStatus": "owner-review",
+    "brandType": "manufacturer",
+    "summary": "We recommend Flair for ducted homes with rooms that run too hot or too cold, because its Smart Vents redirect airflow room by room while Puck 2 handles mini-splits and window units. Budget for the required Bridge and a temperature sensor in every controlled room.",
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for room-by-room ducted zoning",
+      "summary": "Flair tackles uneven temperatures at the vent rather than the thermostat, balancing airflow across rooms and extending the same app to ductless mini-splits through Puck 2.",
+      "recommendation": "We would choose Flair where a central forced-air system leaves some rooms uncomfortable and replacing ductwork is off the table. Measure every vent and plan the Bridge plus per-room sensing before ordering.",
+      "bestFor": [
+        "Ducted homes with hot and cold rooms",
+        "Mini-split owners who want app and voice control via Puck 2",
+        "Households keeping an existing smart thermostat"
+      ],
+      "notFor": [
+        "Homes without ducted heating or cooling or a mini-split",
+        "Buyers who do not want a hub and per-room sensors"
+      ]
+    },
+    "strengths": [
+      "Smart Vents balance airflow without new ductwork",
+      "Puck 2 also controls mini-splits, window and portable air conditioners",
+      "Works with Alexa and Google Home for room voice control",
+      "Integrates with supported smart thermostats and room sensors"
+    ],
+    "considerations": [
+      "Every new Smart Vent system needs a Flair Bridge",
+      "Each Smart Vent room needs a Puck or supported temperature sensor",
+      "Vent sizes vary by room and must be measured before ordering"
+    ],
+    "history": "Flair began in early 2014 after its founder spent a Chicago winter adjusting vents by hand in a home that was hot upstairs and cold downstairs. The team moved to the Bay Area later that year, prototyped smart vents, and added the Puck after learning that temperature must be measured in the room, not at the vent.",
+    "countriesServed": [
+      "US",
+      "CA"
+    ],
+    "ecosystems": [
+      "wi-fi",
+      "alexa",
+      "google-home"
+    ],
+    "productTypeSlugs": [
+      "smart-controller",
+      "smart-sensor",
+      "smart-hub"
+    ],
+    "faqs": [
+      {
+        "_key": "flair-faq0",
+        "question": "Do I need a Flair Bridge?",
+        "answer": "Yes for Smart Vent zoning: Flair states every new home with Smart Vents needs a Bridge as its hub. For mini-splits a Bridge is recommended so Pucks can run wirelessly."
+      },
+      {
+        "_key": "flair-faq1",
+        "question": "Do I need a Puck in every room?",
+        "answer": "Every room with Smart Vents needs a temperature sensing device: a Flair Puck, an integrated smart thermostat or a supported room sensor."
+      },
+      {
+        "_key": "flair-faq2",
+        "question": "Does Flair work with Alexa and Google Home?",
+        "answer": "Yes. Flair states it works with Amazon Alexa and Google Home so you can set the temperature in any room by voice."
+      }
+    ],
+    "body": [
+      {
+        "_key": "flair-b0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "flair-b0c",
+            "_type": "span",
+            "text": "Zoning at the vent, not the thermostat",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "flair-b1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "flair-b1c",
+            "_type": "span",
+            "text": "A single thermostat cannot fix a house where one bedroom bakes and another freezes. Flair Smart Vents open and close to redirect conditioned air where it is needed, while Pucks or supported sensors report each room temperature. The same platform controls mini-splits through Puck 2.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "flair-b2",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "flair-b2c",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "flair-b3",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "flair-b3c",
+            "_type": "span",
+            "text": "Count the Bridge, a sensor per controlled room and the correct vent size for every duct opening. Flair sizes are measured from the duct opening, and sizes can change from room to room.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "_key": "flair-src0",
+        "title": "Flair product catalog",
+        "url": "https://flair.co/pages/catalog",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "flair-src1",
+        "title": "Flair Platform",
+        "url": "https://flair.co/pages/flair-platform",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "flair-src2",
+        "title": "Flair FAQ",
+        "url": "https://flair.co/pages/faq",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "flair-src3",
+        "title": "Flair: Flair in the Beginning",
+        "url": "https://flair.co/blogs/news/flair-in-the-beginning",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "officialWebsiteUrl": "https://flair.co",
+    "targetMarkets": [
+      "us"
+    ],
+    "seoTitle": "Flair Smart Vents: Brand Profile and Verdict",
+    "seoDescription": "Flair profile: Smart Vents and Puck 2 for room-by-room zoning, Bridge and sensor requirements, strengths and our recommendation.",
+    "relatedProductSlugs": [
+      "flair-smart-vent",
+      "flair-puck-2"
+    ],
+    "countryOfOrigin": "US"
+  },
+  {
+    "_id": "brand-profile-keen-home",
+    "_type": "brandProfile",
+    "title": "Keen Home",
+    "slug": {
+      "_type": "slug",
+      "current": "keen-home"
+    },
+    "listingTier": "detailed",
+    "lastVerifiedAt": "2026-12-21",
+    "verificationStatus": "verified",
+    "workflowStatus": "owner-review",
+    "brandType": "manufacturer",
+    "summary": "We would not choose Keen Home for a new smart vent system, because Keen Home has announced that cloud-based support and app services for its products conclude on 20 March 2026. Existing owners should read the official service announcement before relying on connected features.",
+    "verdict": {
+      "stance": "not-recommended",
+      "headline": "Legacy warning: cloud and app services ending",
+      "summary": "Keen Home pioneered residential smart vents, but its own service announcement ends the cloud and app support the connected features depend on, which removes the basis for recommending a new purchase.",
+      "recommendation": "We would not buy into Keen Home now. Existing owners should check the official announcement for what stops working and plan a replacement zoning approach rather than expanding the system.",
+      "bestFor": [
+        "Existing owners checking the service end date",
+        "Readers researching the history of smart vents"
+      ],
+      "notFor": [
+        "Anyone buying a new smart vent system",
+        "Homes that need long-term app and cloud support"
+      ]
+    },
+    "strengths": [
+      "Smart Vent, Temp Sensor and Smart Bridge formed an early room-zoning system",
+      "Zigbee vent-to-vent communication with embedded temperature and pressure sensors",
+      "Ecovent whole-home system was brought under Keen Home in 2019"
+    ],
+    "considerations": [
+      "Official announcement: cloud-based support and app services conclude on 20 March 2026",
+      "Connected and remote features depend on those services",
+      "Old integrations such as Lowe’s Iris are long discontinued, so check any platform claim carefully"
+    ],
+    "history": "Keen Home sold smart vents, temperature sensors and a smart bridge for room-by-room control of central HVAC systems, and in 2019 brought the Ecovent whole-home zoning system under the same roof. Keen Home has since announced the discontinuation of cloud-based support and app services for its products, concluding on 20 March 2026.",
+    "countriesServed": [
+      "US"
+    ],
+    "ecosystems": [
+      "zigbee",
+      "smartthings"
+    ],
+    "productTypeSlugs": [
+      "smart-controller",
+      "smart-sensor",
+      "smart-hub"
+    ],
+    "faqs": [
+      {
+        "_key": "keen-home-faq0",
+        "question": "Is Keen Home still supported?",
+        "answer": "Keen Home states it will discontinue cloud-based support and app services for Keen Home products, with access to connected features and remote functionality concluding on Friday 20 March 2026."
+      },
+      {
+        "_key": "keen-home-faq1",
+        "question": "Should I buy Keen Home Smart Vents now?",
+        "answer": "We would not recommend a new purchase while the cloud and app services the system depends on are being discontinued. Read the official service announcement first."
+      },
+      {
+        "_key": "keen-home-faq2",
+        "question": "What did the Keen Home system consist of?",
+        "answer": "Smart Vents with embedded temperature and pressure sensors, Temp Sensors for individual rooms and a Smart Bridge connecting the Zigbee system to the internet."
+      }
+    ],
+    "body": [
+      {
+        "_key": "keen-home-b0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "keen-home-b0c",
+            "_type": "span",
+            "text": "A pioneer whose services are ending",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "keen-home-b1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "keen-home-b1c",
+            "_type": "span",
+            "text": "Keen Home helped establish the smart vent category: motorised registers, room temperature sensors and a bridge that together redirected airflow room by room. That history matters for understanding the category, but it does not make a new system a sound purchase today.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "keen-home-b2",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "keen-home-b2c",
+            "_type": "span",
+            "text": "What existing owners should do",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "keen-home-b3",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "keen-home-b3c",
+            "_type": "span",
+            "text": "Read the official service announcement, note the 20 March 2026 conclusion date for cloud and app services, and plan how heating and cooling will be controlled once connected features stop. Do not expand the system on the assumption support will continue.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "_key": "keen-home-src0",
+        "title": "Keen Home products service announcement",
+        "url": "https://keenhome.io/pages/keen-home-products-service-announcement",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "keen-home-src1",
+        "title": "Keen Home zoning products",
+        "url": "https://keenhome.io/collections/products",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "keen-home-src2",
+        "title": "Keen Home Smart Vent",
+        "url": "https://keenhome.io/products/smart-vent",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "officialWebsiteUrl": "https://keenhome.io",
+    "targetMarkets": [
+      "us"
+    ],
+    "seoTitle": "Keen Home Smart Vents: Legacy Warning and Verdict",
+    "seoDescription": "Keen Home profile with a legacy warning: official cloud and app services conclude 20 March 2026. History, products and what owners should do.",
+    "relatedProductSlugs": [
+      "keen-home-smart-vent",
+      "keen-home-temp-sensor"
+    ],
+    "countryOfOrigin": "US"
+  },
+  {
+    "_id": "brand-profile-sensibo",
+    "_type": "brandProfile",
+    "title": "Sensibo",
+    "slug": {
+      "_type": "slug",
+      "current": "sensibo"
+    },
+    "listingTier": "detailed",
+    "lastVerifiedAt": "2026-12-21",
+    "verificationStatus": "verified",
+    "workflowStatus": "owner-review",
+    "brandType": "manufacturer",
+    "summary": "We recommend Sensibo for making an existing remote-controlled air conditioner or heat pump smart without replacing it, because its controllers mimic the infrared remote over Wi-Fi. Choose Air or Air PRO for Apple Home; the Sky does not support HomeKit.",
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for smartening an existing air conditioner",
+      "summary": "Sensibo focuses on one job: a small Wi-Fi controller with temperature and humidity sensing that speaks infrared to the air conditioner or heat pump you already own, with schedules, geofencing and Climate React in the app.",
+      "recommendation": "We would choose Sensibo Air where Apple Home matters, Air PRO where built-in air-quality sensing is wanted, and Sky as the simpler controller where HomeKit is not needed. One unit is needed per air conditioner.",
+      "bestFor": [
+        "Split, window and portable air conditioners with an infrared remote",
+        "Renters who cannot replace the air conditioner",
+        "Apple Home households choosing the Air or Air PRO"
+      ],
+      "notFor": [
+        "Air conditioners without a remote control",
+        "Buyers expecting one controller to run several separate units"
+      ]
+    },
+    "strengths": [
+      "Works with air conditioners and heat pumps that have a remote control",
+      "Schedules, timers, geofencing and Climate React automation",
+      "Air and Air PRO support Apple Home; Alexa, Google Home and SmartThings also supported",
+      "Temperature and humidity sensing built into the controllers"
+    ],
+    "considerations": [
+      "One Sensibo unit is needed per air conditioner or heat pump",
+      "The controller needs line of sight to the unit infrared receiver and a power outlet",
+      "Sensibo Sky does not support Apple HomeKit, unlike Air and Air PRO"
+    ],
+    "history": "Sensibo is an Israeli company based in Tel Aviv that built its name on Wi-Fi controllers for remote-controlled air conditioners and heat pumps. The range has grown from the Sky controller to the smaller Air and Air PRO with air-quality sensing, alongside air-quality monitoring devices.",
+    "countriesServed": [
+      "US",
+      "GB",
+      "IL"
+    ],
+    "ecosystems": [
+      "wi-fi",
+      "alexa",
+      "google-home",
+      "apple-home",
+      "smartthings"
+    ],
+    "productTypeSlugs": [
+      "smart-controller",
+      "smart-sensor"
+    ],
+    "faqs": [
+      {
+        "_key": "sensibo-faq0",
+        "question": "Does Sensibo work with my air conditioner?",
+        "answer": "Sensibo states its controllers work with any air conditioner or heat pump with a remote control, including mini-split, high-mount, window, portable and central systems with a wireless remote."
+      },
+      {
+        "_key": "sensibo-faq1",
+        "question": "Does Sensibo support Apple Home?",
+        "answer": "Sensibo Air supports Apple HomeKit. Sensibo Sky does not support Apple HomeKit."
+      },
+      {
+        "_key": "sensibo-faq2",
+        "question": "How many Sensibo units do I need?",
+        "answer": "One Sensibo unit per air conditioner or heat pump you want to control."
+      }
+    ],
+    "body": [
+      {
+        "_key": "sensibo-b0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "sensibo-b0c",
+            "_type": "span",
+            "text": "Keep the air conditioner, replace the remote",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "sensibo-b1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "sensibo-b1c",
+            "_type": "span",
+            "text": "Sensibo does not ask you to replace a working air conditioner. Its controller learns the infrared language of the existing remote and adds app control, schedules, geofencing and voice assistants, which is exactly the upgrade most split systems need.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "sensibo-b2",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "sensibo-b2c",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "sensibo-b3",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "sensibo-b3c",
+            "_type": "span",
+            "text": "Confirm your unit has an infrared remote, plan a powered spot with line of sight to the receiver, and pick the model by platform: Air or Air PRO for Apple Home, Sky where HomeKit does not matter.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "_key": "sensibo-src0",
+        "title": "Sensibo official website",
+        "url": "https://sensibo.com",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "sensibo-src1",
+        "title": "Sensibo Air product page",
+        "url": "https://sensibo.com/products/sensibo-air",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "sensibo-src2",
+        "title": "Sensibo Sky product page",
+        "url": "https://sensibo.com/products/sensibo-sky",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "officialWebsiteUrl": "https://sensibo.com",
+    "targetMarkets": [
+      "international"
+    ],
+    "seoTitle": "Sensibo Smart AC Controllers: Profile and Verdict",
+    "seoDescription": "Sensibo profile: Air, Air PRO and Sky controllers for existing air conditioners, Apple Home differences, strengths and our recommendation.",
+    "relatedProductSlugs": [
+      "sensibo-air",
+      "sensibo-sky"
+    ],
+    "headquarters": "Tel Aviv, Israel",
+    "headquartersCountry": "IL",
+    "countryOfOrigin": "IL"
+  },
+  {
+    "_id": "brand-profile-ambi-climate",
+    "_type": "brandProfile",
+    "title": "Ambi Climate",
+    "slug": {
+      "_type": "slug",
+      "current": "ambi-climate"
+    },
+    "listingTier": "detailed",
+    "lastVerifiedAt": "2026-12-21",
+    "verificationStatus": "pending",
+    "workflowStatus": "owner-review",
+    "brandType": "manufacturer",
+    "summary": "We recommend Ambi Climate only with conditions: its Comfort AI approach to air-conditioner control is distinctive, but buyers must first confirm current availability, app support and subscription terms, because the official website could not be verified as reachable when this profile was checked.",
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Comfort AI control, subject to support checks",
+      "summary": "Ambi Climate controllers use temperature, humidity, sunlight and weather inputs to auto-adjust an infrared air conditioner around learned comfort preferences, rather than holding a single set temperature.",
+      "recommendation": "We would consider the Ambi Climate Mini where its comfort-learning approach appeals, but only after confirming the official store, app support and any Comfort AI subscription terms are current in your country.",
+      "bestFor": [
+        "Air-conditioner owners who care about comfort beyond a set temperature",
+        "Homes with strong sunlight and humidity swings"
+      ],
+      "notFor": [
+        "Buyers who need verified current support before purchase",
+        "Apple Home households expecting official HomeKit support"
+      ]
+    },
+    "strengths": [
+      "Comfort AI learns from feedback plus humidity, sunlight and weather",
+      "Multiple onboard sensors including temperature, humidity and light",
+      "Alexa and Google Assistant support stated for the Mini"
+    ],
+    "considerations": [
+      "Official website could not be verified as reachable at last check, so confirm availability and support first",
+      "Comfort AI on the Mini moved to a subscription after a trial, so check current terms",
+      "No official HomeKit support was verified"
+    ],
+    "history": "Ambi Climate is the smart air-conditioner controller line from Hong Kong-based Ambi Labs. The Ambi Climate 2 added multi-sensor comfort learning, and the smaller Ambi Climate Mini followed in 2020 with the same sensor set in a compact body.",
+    "countriesServed": [
+      "HK",
+      "GB",
+      "US"
+    ],
+    "ecosystems": [
+      "wi-fi",
+      "alexa",
+      "google-home"
+    ],
+    "productTypeSlugs": [
+      "smart-controller"
+    ],
+    "faqs": [
+      {
+        "_key": "ambi-climate-faq0",
+        "question": "How does Ambi Climate differ from a normal AC controller?",
+        "answer": "It aims at learned comfort rather than a fixed temperature, combining feedback with temperature, humidity, sunlight and weather data to auto-adjust the air conditioner."
+      },
+      {
+        "_key": "ambi-climate-faq1",
+        "question": "Does Ambi Climate work with Alexa and Google Assistant?",
+        "answer": "Alexa and Google Assistant support has been stated for Ambi Climate models; confirm the current model and region before buying."
+      },
+      {
+        "_key": "ambi-climate-faq2",
+        "question": "Is Ambi Climate currently supported?",
+        "answer": "Confirm current store availability, app support and subscription terms with Ambi Labs before purchase; the official website could not be verified as reachable when this profile was last checked."
+      }
+    ],
+    "body": [
+      {
+        "_key": "ambi-climate-b0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "ambi-climate-b0c",
+            "_type": "span",
+            "text": "Comfort, not just temperature",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "ambi-climate-b1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "ambi-climate-b1c",
+            "_type": "span",
+            "text": "Ambi Climate was built on a fair point: how a room feels depends on humidity, sunlight and weather as much as the number on the remote. Its controllers sense those factors and adjust the air conditioner around a learned comfort profile.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "ambi-climate-b2",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "ambi-climate-b2c",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "ambi-climate-b3",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "ambi-climate-b3c",
+            "_type": "span",
+            "text": "Support comes first with this brand. Confirm the official store and app are active in your country, whether Comfort AI needs a subscription on the model you are buying, and that your air conditioner remote is supported.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "_key": "ambi-climate-src0",
+        "title": "Ambi Climate official website",
+        "url": "https://www.ambiclimate.com",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "officialWebsiteUrl": "https://www.ambiclimate.com",
+    "targetMarkets": [
+      "international"
+    ],
+    "seoTitle": "Ambi Climate AC Controllers: Profile and Verdict",
+    "seoDescription": "Ambi Climate profile: Comfort AI air-conditioner control, Mini and 2nd Edition models, and the support checks to make before buying.",
+    "relatedProductSlugs": [
+      "ambi-climate-2",
+      "ambi-climate-mini"
+    ],
+    "parentCompanyName": "Ambi Labs",
+    "headquarters": "Hong Kong",
+    "headquartersCountry": "HK",
+    "countryOfOrigin": "HK"
+  },
+  {
+    "_id": "brand-profile-bold",
+    "_type": "brandProfile",
+    "title": "Bold",
+    "slug": {
+      "_type": "slug",
+      "current": "bold"
+    },
+    "listingTier": "detailed",
+    "lastVerifiedAt": "2026-12-21",
+    "verificationStatus": "verified",
+    "workflowStatus": "owner-review",
+    "brandType": "manufacturer",
+    "summary": "We recommend Bold for European euro-profile doors where removing the keyhole entirely appeals, because its SKG*** certified cylinder replaces the old cylinder and turns a phone into the key. Add Bold Connect for remote access away from home.",
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for keyhole-free euro-profile doors",
+      "summary": "Bold replaces the euro-profile cylinder with a certified smart cylinder with no keyhole to drill or pick, managed from the app with backup PIN access and optional remote control through Bold Connect.",
+      "recommendation": "We would choose Bold Elite for a euro-profile door in its supported markets, adding Bold Connect where remote activation, alerts and live status matter. Measure your cylinder size before ordering.",
+      "bestFor": [
+        "Euro-profile cylinder doors in Europe and the UK",
+        "Homes and businesses wanting app-managed access without keys",
+        "Buyers who value SKG*** certified burglary protection"
+      ],
+      "notFor": [
+        "Doors without a euro-profile cylinder",
+        "Anyone who wants to keep using a physical key"
+      ]
+    },
+    "strengths": [
+      "SKG*** certified, the highest Dutch security grade stated by Bold",
+      "No keyhole, so nothing to drill, pick or pull",
+      "Cylinder swap installation with a screwdriver",
+      "Bold Connect adds remote access, alerts and live locked status"
+    ],
+    "considerations": [
+      "Only fits euro-profile cylinder doors, and the correct size must be measured",
+      "Remote features need the separate Bold Connect",
+      "No physical key fallback; backup is by PIN and app access"
+    ],
+    "history": "Bold was founded in Utrecht, Netherlands in 2016, starting with a secure parcel box before launching the Bold Smart Lock in 2019 as a plug-and-play replacement for euro-profile cylinders. The ecosystem has since grown to include Bold Connect for remote access, the Bold Clicker for phone-free entry and the Bold Elite lock.",
+    "countriesServed": [
+      "NL",
+      "GB",
+      "BE",
+      "DE"
+    ],
+    "ecosystems": [
+      "bluetooth",
+      "wi-fi",
+      "google-home",
+      "matter",
+      "thread"
+    ],
+    "productTypeSlugs": [
+      "smart-lock",
+      "smart-hub"
+    ],
+    "faqs": [
+      {
+        "_key": "bold-faq0",
+        "question": "Does Bold fit my door?",
+        "answer": "Bold locks replace a standard euro-profile cylinder. Measure your existing cylinder size and confirm your door type on the official site before ordering."
+      },
+      {
+        "_key": "bold-faq1",
+        "question": "Do I need Bold Connect?",
+        "answer": "The lock works by phone at the door without it. Bold Connect adds remote activation, smart alerts and live locked status over Wi-Fi."
+      },
+      {
+        "_key": "bold-faq2",
+        "question": "What if my phone battery dies?",
+        "answer": "Bold states a personal backup PIN can be used to enter without the phone, and the Bold Clicker offers button-press access without a smartphone."
+      }
+    ],
+    "body": [
+      {
+        "_key": "bold-b0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "bold-b0c",
+            "_type": "span",
+            "text": "Remove the keyhole, keep the door",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "bold-b1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "bold-b1c",
+            "_type": "span",
+            "text": "Bold takes the opposite approach to retrofit locks that turn your existing key. It replaces the cylinder itself with a certified smart cylinder that has no keyhole, so access is granted and revoked in the app and the outside of the door stays clean.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "bold-b2",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "bold-b2c",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "bold-b3",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "bold-b3c",
+            "_type": "span",
+            "text": "Confirm a euro-profile cylinder, measure its size, and decide whether you need Bold Connect for remote access. Households that must keep a physical key should look at retrofit locks instead.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "_key": "bold-src0",
+        "title": "Bold: About us",
+        "url": "https://boldsmartlock.com/about-us",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "bold-src1",
+        "title": "Bold official website",
+        "url": "https://www.bold.nl/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "bold-src2",
+        "title": "Bold Pro for business",
+        "url": "https://boldsmartlock.com/business",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "officialWebsiteUrl": "https://boldsmartlock.com",
+    "targetMarkets": [
+      "international"
+    ],
+    "seoTitle": "Bold Smart Locks: Brand Profile and Verdict",
+    "seoDescription": "Bold profile: SKG*** keyhole-free euro-profile smart cylinders, Bold Elite and Connect, strengths, checks and our recommendation.",
+    "relatedProductSlugs": [
+      "bold-elite",
+      "bold-connect"
+    ],
+    "legalName": "Bold Security Technology B.V.",
+    "foundationYear": 2016,
+    "headquarters": "Utrecht, Netherlands",
+    "headquartersCountry": "NL",
+    "countryOfOrigin": "NL"
+  },
+  {
+    "_id": "brand-profile-tedee",
+    "_type": "brandProfile",
+    "title": "Tedee",
+    "slug": {
+      "_type": "slug",
+      "current": "tedee"
+    },
+    "listingTier": "detailed",
+    "lastVerifiedAt": "2026-12-21",
+    "verificationStatus": "verified",
+    "workflowStatus": "owner-review",
+    "brandType": "manufacturer",
+    "summary": "We recommend Tedee for European doors where a compact motorised lock that turns the key from inside suits the home, because Tedee PRO and GO2 cover premium and do-it-yourself installs. Add the Bridge for remote control and voice assistants.",
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for compact European retrofit locks",
+      "summary": "Tedee makes small motorised smart locks for euro-profile doors: PRO for integrated smart homes and Apple Home, GO2 for simpler installation over the existing key, with a Bridge for internet control.",
+      "recommendation": "We would choose Tedee PRO where Apple Home and smart-home integrations matter, and GO2 where avoiding a cylinder change matters more. Budget for the Bridge if remote access and Alexa or Google Assistant control are required.",
+      "bestFor": [
+        "Euro-profile doors in Europe and the UK",
+        "Renters and owners wanting keyless entry without changing the outside of the door",
+        "Apple Home households choosing Tedee PRO"
+      ],
+      "notFor": [
+        "Doors without a compatible euro-profile cylinder",
+        "Buyers expecting remote control without the Bridge"
+      ]
+    },
+    "strengths": [
+      "Compact motorised locks made in Poland",
+      "Tedee PRO works with Apple Home without a bridge",
+      "Bridge adds remote control, voice assistants and 15+ smart-home integrations",
+      "Virtual keys, auto-locking and access sharing in the Tedee app"
+    ],
+    "considerations": [
+      "PRO needs a compatible cylinder or adapter; GO2 fits over the existing key",
+      "Remote control, notifications and voice assistants need the Tedee Bridge",
+      "Bridge should sit within Bluetooth range, ideally up to 2 metres from the lock"
+    ],
+    "history": "Tedee is a Polish smart-lock maker based in Warsaw, combining cloud software experience with door-hardware manufacturing roots through GERDA. Its motorised locks launched around 2020 and the range now spans Tedee PRO, the do-it-yourself GO2, a Wi-Fi Bridge and keypad accessories, sold across Europe and beyond.",
+    "countriesServed": [
+      "PL",
+      "GB",
+      "DE",
+      "US"
+    ],
+    "ecosystems": [
+      "bluetooth",
+      "wi-fi",
+      "alexa",
+      "google-home",
+      "apple-home",
+      "matter",
+      "thread"
+    ],
+    "productTypeSlugs": [
+      "smart-lock",
+      "smart-hub"
+    ],
+    "faqs": [
+      {
+        "_key": "tedee-faq0",
+        "question": "What is the difference between Tedee PRO and GO2?",
+        "answer": "PRO is the premium compact lock that needs a compatible cylinder or adapter and works with Apple Home directly. GO2 installs over the existing key without replacing the cylinder."
+      },
+      {
+        "_key": "tedee-faq1",
+        "question": "Do I need the Tedee Bridge?",
+        "answer": "Bluetooth unlocking and PIN access work without it. Remote control, push notifications, voice assistants and most integrations need the Bridge."
+      },
+      {
+        "_key": "tedee-faq2",
+        "question": "Can one Bridge serve several locks?",
+        "answer": "Yes. Tedee states one Bridge can connect to up to 10 Tedee devices within Bluetooth range."
+      }
+    ],
+    "body": [
+      {
+        "_key": "tedee-b0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "tedee-b0c",
+            "_type": "span",
+            "text": "A small motor on the inside of the door",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "tedee-b1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "tedee-b1c",
+            "_type": "span",
+            "text": "Tedee locks sit inside the home and turn the cylinder for you, so the outside of the door and the existing key arrangement stay familiar. That makes the range a strong fit for European doors where replacing the whole lockset is neither wanted nor allowed.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "tedee-b2",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "tedee-b2c",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "tedee-b3",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "tedee-b3c",
+            "_type": "span",
+            "text": "Decide between PRO and GO2 by installation: cylinder replacement or adapter for PRO, over-the-key fitting for GO2. Then decide whether the Bridge is needed for remote access and integrations.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "_key": "tedee-src0",
+        "title": "Tedee Bridge product information",
+        "url": "https://tedee.com/product-info/tedee-bridge/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "tedee-src1",
+        "title": "Tedee GO2 and PRO compared",
+        "url": "https://tedee.com/which-tedee-smart-lock-should-i-choose-tedee-go-and-tedee-pro-compared-2/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "tedee-src2",
+        "title": "Tedee official website",
+        "url": "https://tedee.com",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "officialWebsiteUrl": "https://tedee.com",
+    "targetMarkets": [
+      "international"
+    ],
+    "seoTitle": "Tedee Smart Locks: Brand Profile and Verdict",
+    "seoDescription": "Tedee profile: PRO and GO2 compact European smart locks, Bridge requirements, Apple Home support and our recommendation.",
+    "relatedProductSlugs": [
+      "tedee-pro",
+      "tedee-go2"
+    ],
+    "headquarters": "Warsaw, Poland",
+    "headquartersCountry": "PL",
+    "countryOfOrigin": "PL"
+  },
+  {
+    "_id": "brand-profile-glue",
+    "_type": "brandProfile",
+    "title": "Glue",
+    "slug": {
+      "_type": "slug",
+      "current": "glue"
+    },
+    "listingTier": "detailed",
+    "lastVerifiedAt": "2026-12-21",
+    "verificationStatus": "pending",
+    "workflowStatus": "owner-review",
+    "brandType": "manufacturer",
+    "summary": "We recommend Glue only with conditions for Swedish homes interested in in-home delivery access, because its retrofit lock and InHome platform are built around letting couriers and services in securely. Confirm current sales, app support and lock compatibility before buying.",
+    "verdict": {
+      "stance": "neutral",
+      "headline": "In-home delivery access, subject to checks",
+      "summary": "Glue pairs a motorised retrofit smart lock with an InHome platform for package and service deliveries, sharing digital keys and door activity through the app.",
+      "recommendation": "We would consider Glue where in-home delivery is the main goal and the service operates in your area, but only after confirming current product availability, app support and compatibility with your lock type.",
+      "bestFor": [
+        "Swedish homes wanting secure in-home package delivery",
+        "Households sharing temporary digital keys with services"
+      ],
+      "notFor": [
+        "Buyers outside Glue’s supported markets",
+        "Anyone needing verified current retail availability before purchase"
+      ]
+    },
+    "strengths": [
+      "Retrofit motorised lock mounted inside the door",
+      "Digital keys can be shared and revoked in the app",
+      "InHome platform designed for deliveries and home services"
+    ],
+    "considerations": [
+      "Confirm current sales, app support and service coverage before buying",
+      "Compatibility depends on your existing lock type",
+      "Official site is Swedish-language and delivery-focused, so check consumer terms carefully"
+    ],
+    "history": "Glue is a Stockholm smart-access company whose Glue Smart Door Lock and Wi-Fi Hub were built around controlled in-home access for people, packages and services. Its InHome platform extends the lock into an ecosystem for receiving deliveries and services at home.",
+    "countriesServed": [
+      "SE"
+    ],
+    "ecosystems": [
+      "bluetooth",
+      "wi-fi"
+    ],
+    "productTypeSlugs": [
+      "smart-lock",
+      "smart-hub"
+    ],
+    "faqs": [
+      {
+        "_key": "glue-faq0",
+        "question": "What does Glue do?",
+        "answer": "Glue combines a motorised retrofit smart lock with an app for digital keys and door activity, plus an InHome platform for package and service deliveries."
+      },
+      {
+        "_key": "glue-faq1",
+        "question": "Do I need the Glue Wi-Fi Hub?",
+        "answer": "The hub connects the lock for remote locking and unlocking away from home; confirm the current bundle and requirements before buying."
+      },
+      {
+        "_key": "glue-faq2",
+        "question": "Is Glue available in my country?",
+        "answer": "Confirm current sales and InHome service coverage with Glue before purchase, as availability is market-dependent."
+      }
+    ],
+    "body": [
+      {
+        "_key": "glue-b0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "glue-b0c",
+            "_type": "span",
+            "text": "Built around letting deliveries in",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "glue-b1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "glue-b1c",
+            "_type": "span",
+            "text": "Glue started from a different problem to most smart locks: not just replacing your key, but letting trusted couriers and services through the door while you are out. The retrofit lock, digital keys and InHome platform all serve that idea.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "glue-b2",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "glue-b2c",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "glue-b3",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "glue-b3c",
+            "_type": "span",
+            "text": "Confirm the lock fits your door type, that the app and InHome services are supported where you live, and what consumer support currently looks like. Treat availability as something to verify, not assume.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "_key": "glue-src0",
+        "title": "Glue official website",
+        "url": "https://www.gluehome.com",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "officialWebsiteUrl": "https://www.gluehome.com",
+    "targetMarkets": [
+      "international"
+    ],
+    "seoTitle": "Glue Smart Lock: Brand Profile and Verdict",
+    "seoDescription": "Glue profile: Swedish retrofit smart lock and InHome delivery access, strengths, and the availability checks to make before buying.",
+    "relatedProductSlugs": [
+      "glue-smart-door-lock",
+      "glue-wi-fi-hub"
+    ],
+    "headquarters": "Stockholm, Sweden",
+    "headquartersCountry": "SE",
+    "countryOfOrigin": "SE"
+  },
+  {
+    "_id": "brand-profile-igloohome",
+    "_type": "brandProfile",
+    "title": "igloohome",
+    "slug": {
+      "_type": "slug",
+      "current": "igloohome"
+    },
+    "listingTier": "detailed",
+    "lastVerifiedAt": "2026-12-21",
+    "verificationStatus": "verified",
+    "workflowStatus": "owner-review",
+    "brandType": "manufacturer",
+    "summary": "We recommend igloohome for rentals and properties that need keyless access without reliable Wi-Fi, because its algoPIN technology issues time-sensitive PIN codes that work offline. Choose the model by door type, from deadbolts to padlocks and lock boxes.",
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for offline PIN access and rentals",
+      "summary": "igloohome built its name on offline access: PIN codes and Bluetooth keys that work without Wi-Fi, across deadbolts, mortise locks, padlocks and key boxes managed in one app.",
+      "recommendation": "We would choose igloohome where guests, tenants or staff need time-limited access and connectivity at the door cannot be assumed. Confirm door thickness, backset and regional model before ordering.",
+      "bestFor": [
+        "Short-term rentals and landlords issuing time-sensitive PINs",
+        "Properties without reliable Wi-Fi at the door",
+        "Padlock and key-box access beyond the front door"
+      ],
+      "notFor": [
+        "Buyers who want deep voice-assistant and Matter integration",
+        "Doors outside the stated thickness and backset ranges"
+      ]
+    },
+    "strengths": [
+      "algoPIN offline PIN codes need no Wi-Fi at the lock",
+      "Wide range: deadbolts, mortise locks, padlocks, key boxes and gate locks",
+      "Time-sensitive, recurring and one-time access in the app",
+      "Singapore-headquartered with enterprise iglooworks platform alongside"
+    ],
+    "considerations": [
+      "Ecosystem integration is limited compared with Matter-first locks",
+      "Logs and battery status sync when the lock is in Bluetooth range",
+      "Model availability and door standards vary by region"
+    ],
+    "history": "Anthony Chow and Kelvin Ho founded igloohome in Singapore in July 2015 to remove physical key exchange, starting with smart locks and lock boxes for rental hosts. In October 2020 igloocompany was announced as the parent company of igloohome and the enterprise-focused iglooworks.",
+    "countriesServed": [
+      "SG",
+      "US",
+      "GB"
+    ],
+    "ecosystems": [
+      "bluetooth",
+      "wi-fi"
+    ],
+    "productTypeSlugs": [
+      "smart-lock"
+    ],
+    "faqs": [
+      {
+        "_key": "igloohome-faq0",
+        "question": "Does igloohome need Wi-Fi?",
+        "answer": "No. igloohome locks use offline access technology so PIN codes are validated at the lock without Wi-Fi or internet; a bridge adds remote features on supported models."
+      },
+      {
+        "_key": "igloohome-faq1",
+        "question": "Can I give guests time-limited access?",
+        "answer": "Yes. The app issues one-time, duration, recurring and permanent PIN codes and Bluetooth keys."
+      },
+      {
+        "_key": "igloohome-faq2",
+        "question": "What products does igloohome make?",
+        "answer": "Deadbolts, mortise and rim locks, padlocks, key boxes, gate and glass door locks, plus bridges and keypads."
+      }
+    ],
+    "body": [
+      {
+        "_key": "igloohome-b0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "igloohome-b0c",
+            "_type": "span",
+            "text": "Access that works when the internet does not",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "igloohome-b1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "igloohome-b1c",
+            "_type": "span",
+            "text": "Most smart locks assume a connected home. igloohome assumes the opposite: a rental door, a gate or a padlock where Wi-Fi may not reach. Offline PIN codes that expire on schedule solve the key-handover problem directly.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "igloohome-b2",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "igloohome-b2c",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "igloohome-b3",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "igloohome-b3c",
+            "_type": "span",
+            "text": "Measure door thickness and backset, confirm the regional model and app support, and decide whether a bridge is needed for remote management. If voice-assistant control is the priority, compare Matter locks first.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "_key": "igloohome-src0",
+        "title": "igloohome smart deadbolt range",
+        "url": "https://www.igloohome.co/products/deadbolts",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "igloohome-src1",
+        "title": "igloohome introduces igloocompany",
+        "url": "https://www.igloohome.co/blog/igloohome-introduces-igloocompany",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "igloohome-src2",
+        "title": "igloohome US store",
+        "url": "https://store-us.igloohome.co/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "officialWebsiteUrl": "https://www.igloohome.co",
+    "targetMarkets": [
+      "international"
+    ],
+    "seoTitle": "igloohome Smart Locks: Brand Profile and Verdict",
+    "seoDescription": "igloohome profile: offline algoPIN deadbolts, padlocks and key boxes for rentals, strengths, door checks and our recommendation.",
+    "relatedProductSlugs": [
+      "igloohome-deadbolt-2e",
+      "igloohome-padlock-2"
+    ],
+    "legalName": "igloocompany Pte. Ltd.",
+    "parentCompanyName": "igloocompany",
+    "foundationYear": 2015,
+    "headquarters": "Singapore",
+    "headquartersCountry": "SG",
+    "countryOfOrigin": "SG"
+  },
+  {
+    "_id": "brand-profile-ultraloq",
+    "_type": "brandProfile",
+    "title": "Ultraloq",
+    "slug": {
+      "_type": "slug",
+      "current": "ultraloq"
+    },
+    "listingTier": "detailed",
+    "lastVerifiedAt": "2026-12-21",
+    "verificationStatus": "verified",
+    "workflowStatus": "owner-review",
+    "brandType": "manufacturer",
+    "summary": "We recommend Ultraloq for US-standard doors where fingerprint entry is the priority, because its deadbolts combine fingerprint, keypad, app and backup key access. Check the exact variant carefully, as Wi-Fi, Z-Wave, Matter and Apple Home support differ by model.",
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for fingerprint-first US deadbolts",
+      "summary": "Ultraloq, the smart lock brand of U-tec, focuses on biometric deadbolts and lever locks for US doors, with model variants spanning built-in Wi-Fi, Z-Wave, Matter and Apple Home.",
+      "recommendation": "We would choose a built-in Wi-Fi or Matter variant for remote control without extra hardware, and treat Bluetooth-only variants as at-the-door locks unless a bridge is added. Confirm the variant name before ordering.",
+      "bestFor": [
+        "US-standard deadbolt doors",
+        "Households that want fingerprint entry with keypad and key backup",
+        "Rentals sharing codes and eKeys in the app"
+      ],
+      "notFor": [
+        "Euro-profile or mortise doors outside stated fit",
+        "Buyers who do not want to untangle similar model names"
+      ]
+    },
+    "strengths": [
+      "Fingerprint, code, app and mechanical key entry on flagship deadbolts",
+      "Variants with built-in Wi-Fi, Z-Wave, Matter or Apple Home support",
+      "Alexa, Google Home and SmartThings support on connected models",
+      "Official warranty stated as 18 months electronic and lifetime mechanical on U-Bolt Pro"
+    ],
+    "considerations": [
+      "Model names are confusingly similar; connectivity differs by variant",
+      "Bluetooth-only versions need a Wi-Fi adaptor for remote features",
+      "Designed for US-standard doors, so check borehole and thickness"
+    ],
+    "history": "Ultraloq is the smart lock brand of U-tec. The company states it introduced a biometric smart lock with fingerprint scanner in 2016 and now sells deadbolt and lever ranges including the U-Bolt Pro series and newer Bolt models, mainly for US-standard doors.",
+    "countriesServed": [
+      "US",
+      "CA"
+    ],
+    "ecosystems": [
+      "bluetooth",
+      "wi-fi",
+      "alexa",
+      "google-home",
+      "apple-home",
+      "smartthings",
+      "z-wave",
+      "matter",
+      "thread"
+    ],
+    "productTypeSlugs": [
+      "smart-lock"
+    ],
+    "faqs": [
+      {
+        "_key": "ultraloq-faq0",
+        "question": "Does Ultraloq need a hub?",
+        "answer": "Built-in Wi-Fi variants connect directly. Bluetooth versions need a Wi-Fi adaptor for remote control and voice assistants, and Z-Wave versions need a compatible hub."
+      },
+      {
+        "_key": "ultraloq-faq1",
+        "question": "Does Ultraloq work with Apple Home?",
+        "answer": "Some Bolt models support Apple Home; U-Bolt Pro specifications list Alexa, Google Assistant, SmartThings and IFTTT. Confirm the exact variant."
+      },
+      {
+        "_key": "ultraloq-faq2",
+        "question": "Will Ultraloq fit my door?",
+        "answer": "U-Bolt Pro fits US-standard doors with a 2-1/8 inch borehole and stated thickness range. Check the official fit details for your model."
+      }
+    ],
+    "body": [
+      {
+        "_key": "ultraloq-b0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "ultraloq-b0c",
+            "_type": "span",
+            "text": "Fingerprint first, everything else second",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "ultraloq-b1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "ultraloq-b1c",
+            "_type": "span",
+            "text": "Ultraloq locks are built around the fingerprint reader, with keypad codes, app access and a mechanical key as fallbacks. For a busy front door that combination is genuinely convenient, provided the connectivity variant matches how you want to control it.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "ultraloq-b2",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "ultraloq-b2c",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "ultraloq-b3",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "ultraloq-b3c",
+            "_type": "span",
+            "text": "Read the variant name twice. Wi-Fi, Z-Wave, Matter, Apple Home and Bluetooth-only versions sit side by side with similar names, and remote features depend entirely on which one you buy.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "_key": "ultraloq-src0",
+        "title": "Ultraloq official store",
+        "url": "https://www.ultraloq.com",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "ultraloq-src1",
+        "title": "U-tec: Ultraloq U-Bolt Pro series",
+        "url": "https://u-tec.com/products/ultraloq-u-bolt-pro-series",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "officialWebsiteUrl": "https://www.ultraloq.com",
+    "targetMarkets": [
+      "us"
+    ],
+    "seoTitle": "Ultraloq Smart Locks: Brand Profile and Verdict",
+    "seoDescription": "Ultraloq profile: fingerprint deadbolts for US doors, Wi-Fi, Z-Wave, Matter and Apple Home variants, checks and our recommendation.",
+    "relatedProductSlugs": [
+      "ultraloq-u-bolt-pro-wifi",
+      "ultraloq-bolt-fingerprint"
+    ],
+    "parentCompanyName": "U-tec",
+    "countryOfOrigin": "US"
+  },
+  {
+    "_id": "brand-profile-lockly",
+    "_type": "brandProfile",
+    "title": "Lockly",
+    "slug": {
+      "_type": "slug",
+      "current": "lockly"
+    },
+    "listingTier": "detailed",
+    "lastVerifiedAt": "2026-12-21",
+    "verificationStatus": "verified",
+    "workflowStatus": "owner-review",
+    "brandType": "manufacturer",
+    "summary": "We recommend Lockly for buyers worried about code guessing at the keypad, because its PIN Genie keypad shuffles digit positions and pairs with a 3D fingerprint sensor. Choose Secure Pro for Wi-Fi via the included hub, or Vision to add a video doorbell.",
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for peek-proof PIN entry",
+      "summary": "Lockly differentiates on entry security: a patented PIN Genie keypad that reshuffles numbers, 3D biometric fingerprint access, app control and, on Vision models, a built-in video doorbell with local recording.",
+      "recommendation": "We would choose Lockly Secure Pro for a fingerprint and PIN deadbolt with remote control, and Lockly Vision where combining the lock and video doorbell in one device matters. Check deadbolt versus latch fit and hub requirements by model.",
+      "bestFor": [
+        "Households concerned about shoulder-surfing and code guessing",
+        "Rentals issuing eKeys and offline access codes",
+        "Buyers wanting a lock and video doorbell in one device"
+      ],
+      "notFor": [
+        "Euro-profile doors outside stated fit",
+        "Buyers expecting Matter on every model without checking the version"
+      ]
+    },
+    "strengths": [
+      "PIN Genie keypad randomly shuffles digit positions",
+      "3D biometric fingerprint sensor with app management",
+      "Vision combines smart lock, HD video doorbell and local recording",
+      "Offline Access Codes work for guests without a network connection"
+    ],
+    "considerations": [
+      "Wi-Fi features depend on the Secure Link hub on Secure Pro",
+      "Matter and Siri support apply only to designated versions and hubs",
+      "Confirm deadbolt or latch version and door fit before ordering"
+    ],
+    "history": "Lockly is a US smart-lock brand built around its patented PIN Genie peek-proof keypad and 3D fingerprint access. The Secure series established the range, and Lockly Vision added a built-in video doorbell, which the company describes as the industry’s first video smart lock.",
+    "countriesServed": [
+      "US"
+    ],
+    "ecosystems": [
+      "bluetooth",
+      "wi-fi",
+      "alexa",
+      "google-home",
+      "matter"
+    ],
+    "productTypeSlugs": [
+      "smart-lock",
+      "security-camera"
+    ],
+    "faqs": [
+      {
+        "_key": "lockly-faq0",
+        "question": "What is PIN Genie?",
+        "answer": "Lockly’s patented keypad technology randomly shuffles the PIN number positions, so onlookers cannot guess a code from finger positions or smudges."
+      },
+      {
+        "_key": "lockly-faq1",
+        "question": "Does Lockly Secure Pro need a hub?",
+        "answer": "Secure Pro includes a Secure Link Wi-Fi Hub that enables remote control, monitoring and voice control. Secure Plus is Bluetooth-based."
+      },
+      {
+        "_key": "lockly-faq2",
+        "question": "Does Lockly work with Alexa and Google Assistant?",
+        "answer": "Yes, Lockly states compatibility with Amazon Alexa and Google Assistant on supported models; Matter and Siri apply to designated versions only."
+      }
+    ],
+    "body": [
+      {
+        "_key": "lockly-b0",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "lockly-b0c",
+            "_type": "span",
+            "text": "Security at the keypad itself",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "lockly-b1",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "lockly-b1c",
+            "_type": "span",
+            "text": "Most smart locks treat the keypad as a given. Lockly treats it as the attack surface: shuffling digit positions on every use, adding fingerprint entry, and keeping offline codes for guests. Vision extends the same thinking to the doorbell camera.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "lockly-b2",
+        "_type": "block",
+        "style": "h2",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "lockly-b2c",
+            "_type": "span",
+            "text": "What to check before you buy",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_key": "lockly-b3",
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_key": "lockly-b3c",
+            "_type": "span",
+            "text": "Confirm deadbolt versus latch, whether the hub is included, and whether the exact version supports Matter if that matters to you. Lockly is explicit that only designated versions are Matter compatible.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "_key": "lockly-src0",
+        "title": "Lockly Classics and Iconics",
+        "url": "https://lockly.com/collections/classics",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "lockly-src1",
+        "title": "Lockly Vision product page",
+        "url": "https://lockly.com/products/lockly-vision",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "lockly-src2",
+        "title": "Lockly Secure Pro product page",
+        "url": "https://lockly.com/products/lockly-secure-pro",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "officialWebsiteUrl": "https://lockly.com",
+    "targetMarkets": [
+      "us"
+    ],
+    "seoTitle": "Lockly Smart Locks: Brand Profile and Verdict",
+    "seoDescription": "Lockly profile: PIN Genie peek-proof keypads, fingerprint locks and Vision video doorbell lock, strengths and our recommendation.",
+    "relatedProductSlugs": [
+      "lockly-secure-pro",
+      "lockly-vision"
+    ],
+    "countryOfOrigin": "US"
+  }
+]

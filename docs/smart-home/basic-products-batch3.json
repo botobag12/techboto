@@ -1,0 +1,630 @@
+[
+  {
+    "entity_type": "product",
+    "identity_key": "product|adt|adt-base",
+    "name": "ADT Base",
+    "slug": "adt-base",
+    "brand_name": "ADT",
+    "brand_slug": "adt",
+    "model": "Base",
+    "summary": "Central hub with built-in keypad and siren connecting ADT sensors and automation devices.",
+    "product_type_slug": "smart-hub",
+    "ecosystems": [
+      "wi-fi",
+      "z-wave",
+      "google-home"
+    ],
+    "countries": [
+      "US"
+    ],
+    "official_website_url": "https://www.adt.com/blu/shop/adt-base",
+    "sources": [
+      {
+        "title": "ADT official source",
+        "url": "https://www.adt.com/blu/shop/adt-base",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "status": "basic-candidate",
+    "listingTier": "basic",
+    "lastVerifiedAt": "2026-12-21",
+    "workflowStatus": "owner-review"
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|adt|adt-door-window-sensor",
+    "name": "ADT Door/Window Sensor",
+    "slug": "adt-door-window-sensor",
+    "brand_name": "ADT",
+    "brand_slug": "adt",
+    "model": "Door/Window Sensor",
+    "summary": "Sensor for protecting doors and windows within an ADT+ system.",
+    "product_type_slug": "smart-sensor",
+    "ecosystems": [
+      "google-home"
+    ],
+    "countries": [
+      "US"
+    ],
+    "official_website_url": "https://news.adt.com/safety-trends/adt-security-system-intelligent-home-protection-made-easy",
+    "sources": [
+      {
+        "title": "ADT official source",
+        "url": "https://news.adt.com/safety-trends/adt-security-system-intelligent-home-protection-made-easy",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "status": "basic-candidate",
+    "listingTier": "basic",
+    "lastVerifiedAt": "2026-12-21",
+    "workflowStatus": "owner-review"
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|abode|abode-smart-security-kit",
+    "name": "Abode Smart Security Kit",
+    "slug": "abode-smart-security-kit",
+    "brand_name": "Abode",
+    "brand_slug": "abode",
+    "model": "Smart Security Kit",
+    "summary": "DIY security kit built around the Abode Security Hub with mini door/window sensor and key fob.",
+    "product_type_slug": "security-system",
+    "ecosystems": [
+      "wi-fi",
+      "zigbee",
+      "z-wave",
+      "alexa",
+      "google-home",
+      "apple-home"
+    ],
+    "countries": [
+      "US"
+    ],
+    "official_website_url": "https://goabode.com/product/smart-security-kit/",
+    "sources": [
+      {
+        "title": "Abode official source",
+        "url": "https://goabode.com/product/smart-security-kit/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "status": "basic-candidate",
+    "listingTier": "basic",
+    "lastVerifiedAt": "2026-12-21",
+    "workflowStatus": "owner-review"
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|abode|abode-iota-all-in-one-security-kit",
+    "name": "Abode Iota All-In-One Security Kit",
+    "slug": "abode-iota-all-in-one-security-kit",
+    "brand_name": "Abode",
+    "brand_slug": "abode",
+    "model": "Iota",
+    "summary": "All-in-one hub with built-in HD camera, motion sensor, siren and two-way voice.",
+    "product_type_slug": "security-system",
+    "ecosystems": [
+      "wi-fi",
+      "zigbee",
+      "z-wave",
+      "alexa",
+      "google-home",
+      "apple-home"
+    ],
+    "countries": [
+      "US"
+    ],
+    "official_website_url": "https://help.goabode.com/en/articles/9125765-iota-kit-overview",
+    "sources": [
+      {
+        "title": "Abode official source",
+        "url": "https://help.goabode.com/en/articles/9125765-iota-kit-overview",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "status": "basic-candidate",
+    "listingTier": "basic",
+    "lastVerifiedAt": "2026-12-21",
+    "workflowStatus": "owner-review"
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|cove|cove-alarm-panel-and-hub",
+    "name": "Cove Alarm Panel and Hub",
+    "slug": "cove-alarm-panel-and-hub",
+    "brand_name": "Cove",
+    "brand_slug": "cove",
+    "model": "Alarm Panel and Hub",
+    "summary": "Touchscreen alarm panel and hub connecting Cove sensors to professional monitoring.",
+    "product_type_slug": "security-system",
+    "ecosystems": [
+      "wi-fi"
+    ],
+    "countries": [
+      "US"
+    ],
+    "official_website_url": "https://www.covesmart.com/products/alarm-panel-hub/",
+    "sources": [
+      {
+        "title": "Cove official source",
+        "url": "https://www.covesmart.com/products/alarm-panel-hub/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "status": "basic-candidate",
+    "listingTier": "basic",
+    "lastVerifiedAt": "2026-12-21",
+    "workflowStatus": "owner-review"
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|cove|cove-doorbell-cam",
+    "name": "Cove Doorbell Cam",
+    "slug": "cove-doorbell-cam",
+    "brand_name": "Cove",
+    "brand_slug": "cove",
+    "model": "Doorbell Cam",
+    "summary": "Video doorbell camera for Cove home security systems.",
+    "product_type_slug": "video-doorbell",
+    "ecosystems": [
+      "wi-fi"
+    ],
+    "countries": [
+      "US"
+    ],
+    "official_website_url": "https://www.covesmart.com/packages/smart-doorbell-home-security-system/",
+    "sources": [
+      {
+        "title": "Cove official source",
+        "url": "https://www.covesmart.com/packages/smart-doorbell-home-security-system/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "status": "basic-candidate",
+    "listingTier": "basic",
+    "lastVerifiedAt": "2026-12-21",
+    "workflowStatus": "owner-review"
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|kangaroo|kangaroo-video-doorbell",
+    "name": "Kangaroo Video Doorbell",
+    "slug": "kangaroo-video-doorbell",
+    "brand_name": "Kangaroo",
+    "brand_slug": "kangaroo",
+    "model": "Video Doorbell",
+    "summary": "Livestreaming video doorbell with two-way talk, person detection and plug-in chime.",
+    "product_type_slug": "video-doorbell",
+    "ecosystems": [
+      "wi-fi",
+      "alexa",
+      "google-home"
+    ],
+    "countries": [
+      "US"
+    ],
+    "official_website_url": "https://heykangaroo.com/",
+    "sources": [
+      {
+        "title": "Kangaroo official source",
+        "url": "https://heykangaroo.com/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "status": "basic-candidate",
+    "listingTier": "basic",
+    "lastVerifiedAt": "2026-12-21",
+    "workflowStatus": "owner-review"
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|kangaroo|kangaroo-motion-entry-sensor",
+    "name": "Kangaroo Motion + Entry Sensor",
+    "slug": "kangaroo-motion-entry-sensor",
+    "brand_name": "Kangaroo",
+    "brand_slug": "kangaroo",
+    "model": "Motion + Entry Sensor",
+    "summary": "Peel-and-stick sensor detecting motion and door or window opening.",
+    "product_type_slug": "smart-sensor",
+    "ecosystems": [
+      "wi-fi",
+      "alexa",
+      "google-home"
+    ],
+    "countries": [
+      "US"
+    ],
+    "official_website_url": "https://heykangaroo.com/",
+    "sources": [
+      {
+        "title": "Kangaroo official source",
+        "url": "https://heykangaroo.com/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "status": "basic-candidate",
+    "listingTier": "basic",
+    "lastVerifiedAt": "2026-12-21",
+    "workflowStatus": "owner-review"
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|frontpoint|frontpoint-display-hub-plus",
+    "name": "Frontpoint Display Hub+",
+    "slug": "frontpoint-display-hub-plus",
+    "brand_name": "Frontpoint",
+    "brand_slug": "frontpoint",
+    "model": "Display Hub+",
+    "summary": "Touchscreen control panel for Frontpoint cameras, sensors, locks and alerts.",
+    "product_type_slug": "smart-hub",
+    "ecosystems": [
+      "wi-fi",
+      "z-wave",
+      "alexa",
+      "google-home"
+    ],
+    "countries": [
+      "US"
+    ],
+    "official_website_url": "https://www.frontpointsecurity.com/blog/frontpoint-display-hub-smarter-home-security-control",
+    "sources": [
+      {
+        "title": "Frontpoint official source",
+        "url": "https://www.frontpointsecurity.com/blog/frontpoint-display-hub-smarter-home-security-control",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "status": "basic-candidate",
+    "listingTier": "basic",
+    "lastVerifiedAt": "2026-12-21",
+    "workflowStatus": "owner-review"
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|frontpoint|frontpoint-wireless-outdoor-camera",
+    "name": "Frontpoint Wireless Outdoor Camera",
+    "slug": "frontpoint-wireless-outdoor-camera",
+    "brand_name": "Frontpoint",
+    "brand_slug": "frontpoint",
+    "model": "Wireless Outdoor Camera",
+    "summary": "Battery-powered outdoor camera for Frontpoint security systems.",
+    "product_type_slug": "security-camera",
+    "ecosystems": [
+      "wi-fi"
+    ],
+    "countries": [
+      "US"
+    ],
+    "official_website_url": "https://www.frontpointsecurity.com/shop/essential-home-security-system-7",
+    "sources": [
+      {
+        "title": "Frontpoint official source",
+        "url": "https://www.frontpointsecurity.com/shop/essential-home-security-system-7",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "status": "basic-candidate",
+    "listingTier": "basic",
+    "lastVerifiedAt": "2026-12-21",
+    "workflowStatus": "owner-review"
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|scout-alarm|scout-hub",
+    "name": "Scout Hub",
+    "slug": "scout-hub",
+    "brand_name": "Scout Alarm",
+    "brand_slug": "scout-alarm",
+    "model": "Scout Hub",
+    "summary": "Central hub with Zigbee and Z-Wave radios, siren, battery and 4G LTE backup.",
+    "product_type_slug": "smart-hub",
+    "ecosystems": [
+      "wi-fi",
+      "zigbee",
+      "z-wave",
+      "alexa",
+      "google-home"
+    ],
+    "countries": [
+      "US"
+    ],
+    "official_website_url": "https://www.scoutalarm.com/products/scout-hub",
+    "sources": [
+      {
+        "title": "Scout Alarm official source",
+        "url": "https://www.scoutalarm.com/products/scout-hub",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "status": "basic-candidate",
+    "listingTier": "basic",
+    "lastVerifiedAt": "2026-12-21",
+    "workflowStatus": "owner-review"
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|scout-alarm|scout-door-panel",
+    "name": "Scout Door Panel",
+    "slug": "scout-door-panel",
+    "brand_name": "Scout Alarm",
+    "brand_slug": "scout-alarm",
+    "model": "Door Panel",
+    "summary": "Entry sensor with siren and RFID reader for arming and disarming without a phone.",
+    "product_type_slug": "smart-sensor",
+    "ecosystems": [
+      "zigbee",
+      "z-wave"
+    ],
+    "countries": [
+      "US"
+    ],
+    "official_website_url": "https://www.scoutalarm.com/products/door-panel",
+    "sources": [
+      {
+        "title": "Scout Alarm official source",
+        "url": "https://www.scoutalarm.com/products/door-panel",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "status": "basic-candidate",
+    "listingTier": "basic",
+    "lastVerifiedAt": "2026-12-21",
+    "workflowStatus": "owner-review"
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|deep-sentinel|deep-sentinel-ds2-wireless-security-camera-system",
+    "name": "Deep Sentinel DS2 Wireless Security Camera System",
+    "slug": "deep-sentinel-ds2-wireless-security-camera-system",
+    "brand_name": "Deep Sentinel",
+    "brand_slug": "deep-sentinel",
+    "model": "DS2",
+    "summary": "Wireless camera system with AI hub and live guard monitoring service.",
+    "product_type_slug": "security-camera",
+    "ecosystems": [
+      "wi-fi"
+    ],
+    "countries": [
+      "US"
+    ],
+    "official_website_url": "https://www.deepsentinel.com/shop-wireless-home2/",
+    "sources": [
+      {
+        "title": "Deep Sentinel official source",
+        "url": "https://www.deepsentinel.com/shop-wireless-home2/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "status": "basic-candidate",
+    "listingTier": "basic",
+    "lastVerifiedAt": "2026-12-21",
+    "workflowStatus": "owner-review"
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|deep-sentinel|deep-sentinel-4k-poe-dome-camera",
+    "name": "Deep Sentinel 4K PoE Dome Camera",
+    "slug": "deep-sentinel-4k-poe-dome-camera",
+    "brand_name": "Deep Sentinel",
+    "brand_slug": "deep-sentinel",
+    "model": "DSPOE-8MP-D-C1",
+    "summary": "4K PoE dome camera for Deep Sentinel live guard surveillance systems.",
+    "product_type_slug": "security-camera",
+    "ecosystems": [
+      "wi-fi"
+    ],
+    "countries": [
+      "US"
+    ],
+    "official_website_url": "https://www.deepsentinel.com/4k-dome-camera-specs/",
+    "sources": [
+      {
+        "title": "Deep Sentinel official source",
+        "url": "https://www.deepsentinel.com/4k-dome-camera-specs/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "status": "basic-candidate",
+    "listingTier": "basic",
+    "lastVerifiedAt": "2026-12-21",
+    "workflowStatus": "owner-review"
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|ooma|ooma-telo-base-station",
+    "name": "Ooma Telo Base Station",
+    "slug": "ooma-telo-base-station",
+    "brand_name": "Ooma",
+    "brand_slug": "ooma",
+    "model": "Telo Base Station",
+    "summary": "Base station acting as the hub for Ooma Smart Security sensors.",
+    "product_type_slug": "smart-hub",
+    "ecosystems": [
+      "wi-fi"
+    ],
+    "countries": [
+      "US",
+      "CA"
+    ],
+    "official_website_url": "https://www.ooma.com/home-security/build-your-own-system/",
+    "sources": [
+      {
+        "title": "Ooma official source",
+        "url": "https://www.ooma.com/home-security/build-your-own-system/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "status": "basic-candidate",
+    "listingTier": "basic",
+    "lastVerifiedAt": "2026-12-21",
+    "workflowStatus": "owner-review"
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|ooma|ooma-door-and-window-sensor",
+    "name": "Ooma Door and Window Sensor",
+    "slug": "ooma-door-and-window-sensor",
+    "brand_name": "Ooma",
+    "brand_slug": "ooma",
+    "model": "Door and Window Sensor",
+    "summary": "Sensor alerting when a door or window opens or closes, paired to Ooma Telo.",
+    "product_type_slug": "smart-sensor",
+    "ecosystems": [],
+    "countries": [
+      "US",
+      "CA"
+    ],
+    "official_website_url": "https://www.ooma.com/home-security/resources/get-started/overview/",
+    "sources": [
+      {
+        "title": "Ooma official source",
+        "url": "https://www.ooma.com/home-security/resources/get-started/overview/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "status": "basic-candidate",
+    "listingTier": "basic",
+    "lastVerifiedAt": "2026-12-21",
+    "workflowStatus": "owner-review"
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|notion|notion-sensor",
+    "name": "Notion Sensor",
+    "slug": "notion-sensor",
+    "brand_name": "Notion",
+    "brand_slug": "notion",
+    "model": "Sensor",
+    "summary": "Multifunction sensor monitoring leaks, entry, sounding alarms and temperature.",
+    "product_type_slug": "smart-sensor",
+    "ecosystems": [
+      "wi-fi"
+    ],
+    "countries": [
+      "US"
+    ],
+    "official_website_url": "https://www.getnotion.com",
+    "sources": [
+      {
+        "title": "Notion official source",
+        "url": "https://www.getnotion.com",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "status": "basic-candidate",
+    "listingTier": "basic",
+    "lastVerifiedAt": "2026-12-21",
+    "workflowStatus": "owner-review"
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|notion|notion-bridge",
+    "name": "Notion Bridge",
+    "slug": "notion-bridge",
+    "brand_name": "Notion",
+    "brand_slug": "notion",
+    "model": "Bridge",
+    "summary": "Bridge connecting Notion sensors to Wi-Fi and the Notion app.",
+    "product_type_slug": "smart-hub",
+    "ecosystems": [
+      "wi-fi"
+    ],
+    "countries": [
+      "US"
+    ],
+    "official_website_url": "https://www.getnotion.com",
+    "sources": [
+      {
+        "title": "Notion official source",
+        "url": "https://www.getnotion.com",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "status": "basic-candidate",
+    "listingTier": "basic",
+    "lastVerifiedAt": "2026-12-21",
+    "workflowStatus": "owner-review"
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|yolink|yolink-hub",
+    "name": "YoLink Hub",
+    "slug": "yolink-hub",
+    "brand_name": "YoLink",
+    "brand_slug": "yolink",
+    "model": "YS1603",
+    "summary": "Hub connecting YoLink LoRa sensors and devices to the YoLink app.",
+    "product_type_slug": "smart-hub",
+    "ecosystems": [
+      "wi-fi",
+      "alexa",
+      "google-home",
+      "home-assistant"
+    ],
+    "countries": [
+      "US"
+    ],
+    "official_website_url": "https://shop.yosmart.com/pages/explore-home-page",
+    "sources": [
+      {
+        "title": "YoLink official source",
+        "url": "https://shop.yosmart.com/pages/explore-home-page",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "status": "basic-candidate",
+    "listingTier": "basic",
+    "lastVerifiedAt": "2026-12-21",
+    "workflowStatus": "owner-review"
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|yolink|yolink-water-leak-sensor-4",
+    "name": "YoLink Water Leak Sensor 4",
+    "slug": "yolink-water-leak-sensor-4",
+    "brand_name": "YoLink",
+    "brand_slug": "yolink",
+    "model": "YS7906",
+    "summary": "Long-range water leak sensor rated for 5+ years on two AAA batteries.",
+    "product_type_slug": "leak-detector",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "countries": [
+      "US"
+    ],
+    "official_website_url": "https://shop.yosmart.com/pages/explore-home-page",
+    "sources": [
+      {
+        "title": "YoLink official source",
+        "url": "https://shop.yosmart.com/pages/explore-home-page",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "status": "basic-candidate",
+    "listingTier": "basic",
+    "lastVerifiedAt": "2026-12-21",
+    "workflowStatus": "owner-review"
+  }
+]

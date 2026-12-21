@@ -69,3 +69,13 @@ Staging (free-API/manual) → quality gate → human-approved basic listing
 (noindex, out of sitemap) → researched detailed Sanity profile + Supabase
 specs/compatibility + logo/image provenance → publish. Missing
 compatibility stays Unknown; exact prices never public.
+
+## Completion update — 2026-12-21
+Batches 3–6 added 41 detailed Sanity brand profiles (ADT through Lockly),
+taking Sanity brandProfile documents to 72 and the detailed brand universe
+to 100 (29 catalogue brands + 30 graduated basic brands + 41 new; Aqara
+overlaps catalogue/Sanity). Official logos obtained for 35/41; missing:
+Notion, Sengled, JUNG, Legrand, Schneider Electric Wiser, Ambi Climate.
+Basic staging/listings SQL 06–13 adds 41 brands + 82 products (2 each),
+then 14 verification. Sengled and Keen Home carry legacy warnings.
+Next: products 15–20 per brand toward ~2,000 detailed products.
