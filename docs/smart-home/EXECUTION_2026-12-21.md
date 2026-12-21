@@ -60,3 +60,6 @@ not revert a later publish or primary image.
 - Migration 0020 media assignment; brand logo UI/API/provenance and illustrative labels wired, initial tile fallback until official logo terms verified.
 - Generated illustrative category images: smart-sensor-illustration.webp, smart-appliance-illustration.webp (not product photos).
 - Sanity: 6 questionGuide drafts, 0 published; brandProfile/productProfile schemas added.
+
+## Wave 1 real images and logos — 2026-12-21
+38 unique manufacturer product images and 19 unique official brand logos acquired, visually verified and optimised. Provenance manifest: `WAVE1_MEDIA_MANIFEST_2026-12-21.json`. Run `supabase/seed/smart-home-wave1/09_real_images_logos.sql` after 08; it replaces the shared illustrative primary image and assigns `brands.logo_media_id`. Basis recorded per row: owner editorial/nominative identification policy, official source page, attribution, remove immediately on brand objection. Strict licence research found only Bosch Controller II with an explicit free press-reproduction grant; other brands' public terms generally do not grant a commercial-directory licence, so permission requests remain the long-term route and any objection triggers removal.
