@@ -229,15 +229,30 @@ async function DirectoryContent({ searchParams }) {
 
       <div className="mt-6 grid gap-4 md:grid-cols-3">
         <Card title="Directory tiers">
+          {overview.listings ? (
+            <>
+              {countRow("Full published brands", overview.listings.detailedBrands)}
+              {countRow("Full published products", overview.listings.detailedProducts)}
+              {countRow("Basic listed brands (noindex)", overview.listings.basicBrandsVisible)}
+              {countRow("Basic listed products (noindex)", overview.listings.basicProductsVisible)}
+              {countRow("Total brands visible on site", overview.listings.totalBrandsVisible)}
+              {countRow("Total products visible on site", overview.listings.totalProductsVisible)}
+            </>
+          ) : null}
           {countRow("Staging (actionable)", overview.tiers.staging)}
-          {countRow("Basic approved (noindex)", overview.tiers.basicApproved)}
           {countRow("Detailed draft (research)", overview.tiers.detailedDraft)}
-          {countRow("Detailed published", overview.tiers.detailedPublished)}
           {countRow("Graduated from basic", overview.tiers.graduated)}
         </Card>
         <Card title="Queues">
           {countRow("Basic approvals waiting", overview.queues.basicApprovals)}
+          {countRow("Basic listings awaiting full profile", overview.listings?.awaitingGraduation ?? null)}
           {countRow("Graduation research", overview.queues.graduationResearch)}
+          {overview.graduationByEntity ? (
+            <>
+              {countRow("…brands in graduation queue", overview.graduationByEntity.brands)}
+              {countRow("…products in graduation queue", overview.graduationByEntity.products)}
+            </>
+          ) : null}
           {countRow("Quarantined", overview.queues.quarantined)}
           <p className="mt-2 text-sm text-muted">
             Approving a basic listing never publishes a detailed

@@ -29,6 +29,7 @@ import {
   markDetailedDraft,
   recordGraduation,
   setCandidateReviewStatus,
+  summarizeListingCounts,
 } from "../src/lib/admin/directory.js";
 import { FakeSupabase } from "./fake-supabase.js";
 
@@ -431,6 +432,61 @@ test("archive basic listing: audited, graduated is history", async () => {
 
   const again = await archiveBasicListing(fake, ADMIN_ID, approved.listing.id, {});
   assert.equal(again.ok, false);
+});
+
+test("listing counts: full vs basic split, visible totals deduped by slug", () => {
+  // Mirrors the live shape Rahat reported: 29 full brands /
+  // 58 full products, basic listings taking the visible UI to
+  // ~58 brands / 118 products.
+  const counts = summarizeListingCounts({
+    detailedBrandSlugs: Array.from({ length: 29 }, (_, i) => `brand-${i}`),
+    detailedProductSlugs: Array.from({ length: 58 }, (_, i) => `product-${i}`),
+    basicBrandSlugs: [
+      ...Array.from({ length: 29 }, (_, i) => `basic-brand-${i}`),
+      "brand-0", // already detailed: must not double count
+    ],
+    basicProductSlugs: Array.from({ length: 60 }, (_, i) => `basic-product-${i}`),
+  });
+  assert.equal(counts.detailedBrands, 29);
+  assert.equal(counts.detailedProducts, 58);
+  assert.equal(counts.basicBrands, 30);
+  assert.equal(counts.basicBrandsVisible, 29);
+  assert.equal(counts.basicProductsVisible, 60);
+  assert.equal(counts.totalBrandsVisible, 58);
+  assert.equal(counts.totalProductsVisible, 118);
+  assert.equal(counts.awaitingGraduation, 89);
+});
+
+test("overview listings: catalogue detailed vs basic-approved split", async () => {
+  const fake = seed();
+  fake.tables.categories = [{ id: "cat-sh", slug: "smart-home" }];
+  fake.tables.brands = [
+    { id: "b1", slug: "aqara" },
+    { id: "b2", slug: "hue" },
+    { id: "b3", slug: "draft-only" },
+  ];
+  fake.tables.products = [
+    { id: "p1", slug: "aqara-hub", status: "published", category_id: "cat-sh", brand_id: "b1" },
+    { id: "p2", slug: "aqara-sensor", status: "published", category_id: "cat-sh", brand_id: "b1" },
+    { id: "p3", slug: "hue-bulb", status: "published", category_id: "cat-sh", brand_id: "b2" },
+    { id: "p4", slug: "draft-thing", status: "draft", category_id: "cat-sh", brand_id: "b3" },
+    { id: "p5", slug: "camera", status: "published", category_id: "cat-photo", brand_id: "b3" },
+  ];
+  fake.tables.directory_basic_listings = [
+    { id: "l1", entity_type: "brand", slug: "hive", status: "basic-approved" },
+    { id: "l2", entity_type: "brand", slug: "aqara", status: "basic-approved" },
+    { id: "l3", entity_type: "product", slug: "hive-thermostat", status: "basic-approved" },
+    { id: "l4", entity_type: "product", slug: "old-thing", status: "archived" },
+  ];
+  const overview = await getDirectoryOverview(fake);
+  assert.equal(overview.listings.detailedBrands, 2);
+  assert.equal(overview.listings.detailedProducts, 3);
+  assert.equal(overview.listings.basicBrandsVisible, 1);
+  assert.equal(overview.listings.basicProductsVisible, 1);
+  assert.equal(overview.listings.totalBrandsVisible, 3);
+  assert.equal(overview.listings.totalProductsVisible, 4);
+  assert.equal(overview.listings.awaitingGraduation, 2);
+  assert.deepEqual(overview.graduationByEntity, { brands: 1, products: 0 });
 });
 
 test("staging list filters by status and entity type", async () => {

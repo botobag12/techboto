@@ -97,9 +97,9 @@ export default async function AdminDashboardPage({ searchParams }) {
           {countRow("Disputed", stats.byVerification.disputed)}
         </Card>
         <Card title="Catalogue">
-          {countRow("Categories", stats.catalogue.categories)}
-          {countRow("Product types", stats.catalogue.productTypes)}
-          {countRow("Brands", stats.catalogue.brands)}
+          {countRow("Site categories", stats.catalogue.categories)}
+          {countRow("Subcategories (product types)", stats.catalogue.productTypes)}
+          {countRow("Brands with full published products", stats.catalogue.brands)}
           {countRow("Media files", stats.mediaCount)}
           {countRow("Sources", stats.sourceCount)}
           <p className="mt-2 text-sm">
@@ -176,11 +176,26 @@ export default async function AdminDashboardPage({ searchParams }) {
         <Card title={`${site.name} directory`}>
           {directory ? (
             <>
+              {directory.listings ? (
+                <>
+                  {countRow("Full published brands", directory.listings.detailedBrands)}
+                  {countRow("Full published products", directory.listings.detailedProducts)}
+                  {countRow("Basic listed brands (noindex)", directory.listings.basicBrandsVisible)}
+                  {countRow("Basic listed products (noindex)", directory.listings.basicProductsVisible)}
+                  {countRow("Total brands visible on site", directory.listings.totalBrandsVisible)}
+                  {countRow("Total products visible on site", directory.listings.totalProductsVisible)}
+                  {countRow("Basic listings awaiting full profile", directory.listings.awaitingGraduation)}
+                </>
+              ) : null}
               {countRow("Staging (actionable)", directory.tiers.staging ?? "—")}
-              {countRow("Basic approved (noindex)", directory.tiers.basicApproved ?? "—")}
-              {countRow("Detailed published", directory.tiers.detailedPublished ?? "—")}
               {countRow("Basic approvals waiting", directory.queues.basicApprovals ?? "—")}
-              {countRow("Graduation research", directory.queues.graduationResearch ?? "—")}
+              {countRow("Graduation research queue", directory.queues.graduationResearch ?? "—")}
+              {directory.graduationByEntity ? (
+                <>
+                  {countRow("…brands in graduation queue", directory.graduationByEntity.brands)}
+                  {countRow("…products in graduation queue", directory.graduationByEntity.products)}
+                </>
+              ) : null}
               {!directory.stagingAvailable ? (
                 <p className="mt-2 text-sm text-muted">
                   Staging tables not applied yet (migration 0019) —

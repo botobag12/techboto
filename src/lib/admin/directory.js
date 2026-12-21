@@ -164,6 +164,118 @@ async function countRows(client, table, column, value) {
 }
 
 /**
+ * Fetch every row of a slim projection, paging past the PostgREST
+ * 1,000-row cap. Returns null when the table is absent.
+ * @param {object} client
+ * @param {string} table
+ * @param {string} columns
+ * @param {(query: object) => object} [apply] - Filter chain.
+ * @returns {Promise<object[]|null>}
+ */
+async function fetchAllRows(client, table, columns, apply) {
+  const rows = [];
+  const pageSize = 1000;
+  for (let from = 0; ; from += pageSize) {
+    let query = client.from(table).select(columns);
+    if (apply) query = apply(query);
+    const { data, error } = await query.range(from, from + pageSize - 1);
+    if (error) {
+      if (isMissingTableError(error)) return null;
+      throw error;
+    }
+    rows.push(...(data ?? []));
+    if (!data || data.length < pageSize) return rows;
+  }
+}
+
+/**
+ * Full-vs-basic listing counts exactly as the public UI merges
+ * them: detailed (full published profile) wins on a shared slug,
+ * so a basic listing underneath a detailed profile is not double
+ * counted in the visible total.
+ * @param {object} input
+ * @param {string[]} input.detailedBrandSlugs
+ * @param {string[]} input.detailedProductSlugs
+ * @param {string[]} input.basicBrandSlugs
+ * @param {string[]} input.basicProductSlugs
+ * @returns {object}
+ */
+export function summarizeListingCounts({
+  detailedBrandSlugs = [],
+  detailedProductSlugs = [],
+  basicBrandSlugs = [],
+  basicProductSlugs = [],
+} = {}) {
+  const detailedBrands = new Set(detailedBrandSlugs.filter(Boolean));
+  const detailedProducts = new Set(detailedProductSlugs.filter(Boolean));
+  const basicBrands = new Set(basicBrandSlugs.filter(Boolean));
+  const basicProducts = new Set(basicProductSlugs.filter(Boolean));
+  const visibleBasicBrands = [...basicBrands].filter((slug) => !detailedBrands.has(slug));
+  const visibleBasicProducts = [...basicProducts].filter((slug) => !detailedProducts.has(slug));
+  return {
+    detailedBrands: detailedBrands.size,
+    detailedProducts: detailedProducts.size,
+    basicBrands: basicBrands.size,
+    basicProducts: basicProducts.size,
+    basicBrandsVisible: visibleBasicBrands.length,
+    basicProductsVisible: visibleBasicProducts.length,
+    totalBrandsVisible: detailedBrands.size + visibleBasicBrands.length,
+    totalProductsVisible: detailedProducts.size + visibleBasicProducts.length,
+    // Basic listings still waiting to graduate to a full profile.
+    awaitingGraduation: visibleBasicBrands.length + visibleBasicProducts.length,
+  };
+}
+
+/**
+ * Smart Home listing counts for the admin dashboard: full
+ * published brands/products from the catalogue (a brand counts
+ * once it has a published Smart Home product, matching /brands)
+ * versus approved basic listings, with visible totals deduped by
+ * slug the same way the public listings merge them. Null fields
+ * when the basic-listings table is absent — never invented zeros
+ * for a tier that cannot be read.
+ * @param {object} client
+ * @returns {Promise<object|null>}
+ */
+async function getListingCounts(client) {
+  const basicRows = await fetchAllRows(
+    client,
+    "directory_basic_listings",
+    "entity_type, slug",
+    (query) => query.eq("status", "basic-approved"),
+  );
+  if (basicRows === null) return null;
+
+  const categories = await fetchAllRows(client, "categories", "id, slug");
+  const smartHome = (categories ?? []).find((row) => row.slug === "smart-home");
+  let detailedProductSlugs = [];
+  let detailedBrandSlugs = [];
+  if (smartHome) {
+    const products = await fetchAllRows(
+      client,
+      "products",
+      "slug, brand_id",
+      (query) => query.eq("status", "published").eq("category_id", smartHome.id),
+    );
+    detailedProductSlugs = (products ?? []).map((row) => row.slug);
+    const brandIds = new Set((products ?? []).map((row) => row.brand_id).filter(Boolean));
+    if (brandIds.size > 0) {
+      const brands = await fetchAllRows(client, "brands", "id, slug");
+      detailedBrandSlugs = (brands ?? [])
+        .filter((row) => brandIds.has(row.id))
+        .map((row) => row.slug);
+    }
+  }
+
+  return summarizeListingCounts({
+    detailedBrandSlugs,
+    detailedProductSlugs,
+    basicBrandSlugs: basicRows.filter((row) => row.entity_type === "brand").map((row) => row.slug),
+    basicProductSlugs: basicRows.filter((row) => row.entity_type === "product").map((row) => row.slug),
+  });
+}
+
+/**
  * Paginated staging candidates, newest first. Honest
  * { available: false } when migration 0019 is not applied.
  * @param {object} client - Service-role client.
@@ -455,8 +567,29 @@ export async function getDirectoryOverview(client) {
   }
 
   const analytics = await getAnalyticsStatus(client);
+  const listings = basicAvailable ? await getListingCounts(client) : null;
+
+  // Graduation queue split by entity, so the dashboard shows how
+  // many brands vs products are waiting for a full profile.
+  let graduationByEntity = null;
+  if (stagingAvailable) {
+    const rows = await fetchAllRows(
+      client,
+      "directory_staging_candidates",
+      "entity_type, status",
+      (query) => query.in("status", ["detailed-candidate", "detailed-draft"]),
+    );
+    if (rows !== null) {
+      graduationByEntity = {
+        brands: rows.filter((row) => row.entity_type === "brand").length,
+        products: rows.filter((row) => row.entity_type === "product").length,
+      };
+    }
+  }
 
   return {
+    listings,
+    graduationByEntity,
     stagingAvailable,
     basicAvailable,
     candidateCounts: stagingAvailable ? candidateCounts : null,
