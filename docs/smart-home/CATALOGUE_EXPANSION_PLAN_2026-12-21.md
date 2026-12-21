@@ -16,18 +16,28 @@ Registry evidence (accessed 2026-12-21):
 | Home Assistant | 1,000+ brands, ~1,480–1,600 integrations | Brands + services/protocols, not only device makers. |
 | Top-36 brand official catalogues (this research) | ~2,002 distinct current models (range 1,800–2,300) | Distinct consumer models, colours/packs/regional plugs collapsed. Hue ~240, Xiaomi global ~220, Tapo/Kasa ~140, Govee ~140, Shelly ~130, Aqara ~110, SONOFF ~110 are the long poles. |
 
-Planning estimate:
+Planning estimate (triangulated; no authoritative census exists):
 
-- **Meaningful active consumer brands: ~600–1,000** worldwide
-  (512 Matter companies and 633 Zigbee vendors overlap heavily;
-  Home Assistant's 1,000+ includes services).
-- **Detailed-profile target: 150–250 brands** — every brand a
-  UK/USA/international buyer plausibly searches for. The approved
-  93-brand pack is the first tranche, not the ceiling.
-- **Distinct current consumer models worldwide: ~15,000–25,000**;
-  with regional/electrical/radio variants and white-label clones,
-  40,000+ SKUs. Variants are records on one canonical product
-  page (migration 0021), never duplicate indexable pages.
+- **Meaningful active brands: ~1,500–3,000** worldwide (own
+  website/support, identifiable maker); all consumer labels incl.
+  white-label/Tuya long tail: 10,000–15,000+ (Alexa alone claimed
+  >9,500 brands in 2020). Concentration is extreme: <100 vendors
+  make ~94% of home IoT devices (Avast/Stanford).
+- **Three directory tiers:** ~300–600 major brands (the
+  SmartThings 430-brand / Matter-vendor tier — the approved
+  93-brand pack is the top slice, detailed-profile target
+  150–250); 1,500–3,000 meaningful brands with 15,000–25,000
+  verified mainstream models for a comprehensive directory; the
+  10,000+-brand / 40,000–90,000-product white-label long tail is
+  reachable only via staging ingestion + basic listings, never
+  hand-verified profiles.
+- **Distinct named consumer products: ~40,000–90,000** current/
+  recent; certified/mainstream subset 15,000–25,000 models;
+  variants/SKUs 200,000–500,000 active (Tuya alone reports
+  >1.2M cumulative SKUs developed). Variants are records on one
+  canonical product page (migration 0021), never duplicate
+  indexable pages. Matter lesson: same ledger = 5,397 devices or
+  13,646 product models depending on variant collapsing (2.5x).
 - Current state: 29 brands × 2 flagships = 58 products. That is
   ~3% of just the top-36 brands' current models. "Two per brand"
   was a seed pattern, not completeness — completeness is now
@@ -41,9 +51,14 @@ Planning estimate:
    time after terms check: Wikidata (CC0), CSA Matter DCL
    (terms verify first), Open Products Facts (ODbL, staging only),
    Home Assistant manifests, Zigbee2MQTT devices, ZHA handlers,
-   Tasmota templates (white-label quarantine), Z-Wave catalogue
-   (manual verification only), official manufacturer sites
-   (human-verified, never scraped).
+   Tasmota templates (white-label quarantine), ESPHome Devices,
+   Theengs/OpenMQTTGateway, EU EPREL (free API key, appliances),
+   FCC grantee data; Z-Wave catalogue (manual verification only),
+   official manufacturer sites (human-verified, never scraped).
+   Verification-only, never bulk-harvested: SmartThings catalogue,
+   Works with Alexa, Apple Home list, GS1, UPCitemdb. Staging
+   stores factual fields only (brand/model/IDs/protocol/source/
+   licence/date), never descriptions, photos or logos.
 2. **Quality gate recommends, humans approve.** Staging →
    source-labelled basic listing (always noindex, out of sitemap)
    → detailed profile. No auto-publish at any tier; DB CHECK

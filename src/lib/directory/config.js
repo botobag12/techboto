@@ -173,6 +173,68 @@ export const DISCOVERY_SOURCES = [
       "them as brands. Staging only.",
   },
   {
+    id: "esphome-devices",
+    name: "ESPHome Devices dataset",
+    kind: "dataset",
+    entityTypes: ["brand", "product"],
+    hosts: [],
+    licence: "devices repo GPL-3.0; extract facts only",
+    attributionRequired: true,
+    republish: "staging-only",
+    auth: "none for public repository",
+    maxRequestsPerMinute: 10,
+    notes:
+      "Brand/model/type facts only; never copy config YAML, descriptions " +
+      "or images into a published database. Overlaps Tasmota list.",
+  },
+  {
+    id: "theengs-decoder",
+    name: "Theengs Decoder / OpenMQTTGateway device list",
+    kind: "dataset",
+    entityTypes: ["brand", "product"],
+    hosts: [],
+    licence: "GPL-3.0; extract facts only",
+    attributionRequired: true,
+    republish: "staging-only",
+    auth: "none for public repositories",
+    maxRequestsPerMinute: 10,
+    notes:
+      "BLE sensor identity hints (Govee, Xiaomi, SwitchBot...). Facts " +
+      "only; decoder definitions are not republished.",
+  },
+  {
+    id: "eu-eprel",
+    name: "EU EPREL energy-label register",
+    kind: "api",
+    entityTypes: ["brand", "product"],
+    hosts: [],
+    licence: "public API terms: value-added redistribution permitted, raw dataset resale prohibited",
+    attributionRequired: true,
+    republish: "facts-with-provenance",
+    auth: "free public API key for search/list",
+    maxRequestsPerMinute: 10,
+    notes:
+      "Official EU source for smart appliances/AC/light sources: brand, " +
+      "model ID, energy class, GTIN where present. Publish value-added " +
+      "profiles with attribution; never offer raw EPREL dumps.",
+  },
+  {
+    id: "fcc-eas",
+    name: "FCC Equipment Authorization (grantee data)",
+    kind: "api",
+    entityTypes: ["brand", "product"],
+    hosts: [],
+    licence: "US government public records; exhibits/manuals remain applicant copyright",
+    attributionRequired: true,
+    republish: "facts-with-provenance",
+    auth: "none for official API/open data",
+    maxRequestsPerMinute: 10,
+    notes:
+      "Grantee/company + FCC ID + grant facts for US-market brand/model " +
+      "discovery. Link exhibits, never copy manuals/photos, never " +
+      "republish contact names/addresses. Noisy: many module/OEM records.",
+  },
+  {
     id: "zwave-catalogue",
     name: "Z-Wave Alliance Certified Product Guide",
     kind: "manual-reference",
