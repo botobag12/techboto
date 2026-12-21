@@ -1,4 +1,30 @@
-import Link from "next/link";import ProductCard from "@/components/products/ProductCard";import EmptyState from "@/components/ui/EmptyState";import {getCategoryBySlug,getPublishedProducts} from "@/lib/products/queries";import {SMART_HOME_TYPES} from "@/lib/smart-home";
-export const revalidate=3600;export const metadata={title:"Smart Home Products",description:"Verified smart home products worldwide: specifications, comparisons and compatibility.",alternates:{canonical:"/products"}};
-export default async function ProductsPage(){let products=[];try{const c=await getCategoryBySlug("smart-home");if(c)products=await getPublishedProducts({categoryId:c.id,limit:48,sort:"name-asc"});}catch{}
-return <div className="mx-auto max-w-6xl px-4 py-12"><p className="eyebrow">Smart home information centre</p><h1 className="mt-2 text-4xl font-bold">Smart home products</h1><p className="mt-3 max-w-3xl text-muted">We recommend checking compatibility before price or features: a product that cannot work with your home is not a bargain.</p><div className="mt-6 flex flex-wrap gap-2">{SMART_HOME_TYPES.map(([slug,name])=><Link key={slug} className="btn-secondary" href={`/categories/smart-home?type=${slug}`}>{name}</Link>)}</div>{products.length?<div className="mt-8 grid grid-cols-2 gap-4 lg:grid-cols-4">{products.map(p=><ProductCard key={p.id} product={p}/>)}</div>:<div className="mt-8"><EmptyState title="Products unavailable" description="The catalogue could not be loaded right now."/></div>}</div>;}
+import Link from "next/link";
+import Breadcrumbs from "@/components/layout/Breadcrumbs";
+import PageBanner from "@/components/PageBanner";
+import ProductCard from "@/components/products/ProductCard";
+import EmptyState from "@/components/ui/EmptyState";
+import { getCategoryBySlug, getProductTypes, getPublishedProducts } from "@/lib/products/queries";
+import { SMART_HOME_TYPES, matchesSmartHome } from "@/lib/smart-home";
+export const revalidate = 3600;
+export const metadata = { title:"Smart Home Products Worldwide", description:"Verified smart home products from every brand: specifications, comparisons and compatibility checks.", alternates:{canonical:"/products"} };
+/** All smart-home products, regardless of brand. @param {object} props @param {Promise<{type?:string,q?:string}>} props.searchParams @returns {Promise<import("react").ReactElement>} */
+export default async function ProductsPage({searchParams}){
+ const search=await searchParams; const typeSlug=typeof search?.type==="string"?search.type:""; const q=typeof search?.q==="string"?search.q:"";
+ let products=[]; let error=false;
+ try{
+  const category=await getCategoryBySlug("smart-home");
+  const types=category?await getProductTypes(category.id):[];
+  const type=types.find((t)=>t.slug===typeSlug);
+  products=await getPublishedProducts({productTypeId:type?.id,limit:500,sort:"name-asc"});
+  if(q) products=products.filter((p)=>matchesSmartHome(p,q));
+ }catch{ error=true; }
+ return <div>
+  <PageBanner title="TechBoto Smart Home Products" subtitle="Every verified smart home product in one place, regardless of brand. Brand is shown on every card; compatibility decides our recommendation." image="/images/banners/categories.webp" imageWidth={2352} imageHeight={1008}/>
+  <div className="mx-auto max-w-6xl px-4 py-12 md:py-16">
+   <Breadcrumbs items={[{label:"Home",href:"/"},{label:"Smart Home Products"}]}/>
+   <div className="mt-6 flex flex-wrap gap-2"><Link className="btn-secondary" href="/products">All smart home</Link>{SMART_HOME_TYPES.map(([slug,name])=><Link key={slug} className="btn-secondary" href={`/products?type=${slug}`}>{name}</Link>)}</div>
+   <p className="mt-6 border-t border-line pt-5 text-sm text-muted">{error?"Products unavailable right now.":`${products.length} smart home product${products.length===1?"":"s"} shown.`}</p>
+   {products.length?<div className="mt-4 grid grid-cols-2 gap-4 lg:grid-cols-4">{products.map((p)=><ProductCard key={p.id} product={p}/>)}</div>:
+   <div className="mt-8"><EmptyState title="No smart home products found" description="Try another category or search term. New brands and products are added only after official-source verification."/></div>}
+  </div></div>;
+}

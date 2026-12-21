@@ -50,7 +50,7 @@ export async function generateMetadata({ params }) {
     if (!brand) return { title: "Brand not found" };
     const description =
       brand.description ||
-      `Browse ${brand.name} products on TechBoto — compare specifications side by side.`;
+      `${brand.name} smart home brand profile: history, headquarters and verified products on TechBoto Smart Home.`;
     return {
       title: brand.name,
       description,
@@ -129,8 +129,8 @@ async function BrandProducts({ brand, searchParams }) {
       {itemListJsonLd ? <JsonLd data={itemListJsonLd} /> : null}
       <p className="mt-8 border-t border-line pt-5 text-sm text-muted" aria-live="polite">
         {total === 0
-          ? `No products from ${brand.name} listed yet.`
-          : `${total} product${total === 1 ? "" : "s"} from ${brand.name}.`}
+          ? `No verified smart home products from ${brand.name} listed yet.`
+          : `${total} verified smart home product${total === 1 ? "" : "s"} from ${brand.name}.`}
       </p>
 
       <div className="mt-4">
@@ -209,6 +209,7 @@ export default async function BrandPage({ params, searchParams }) {
       <Breadcrumbs
         items={[
           { label: "Home", href: "/" },
+          { label: "Smart Home Brands", href: "/brands" },
           { label: brand.name },
         ]}
       />
@@ -221,7 +222,7 @@ export default async function BrandPage({ params, searchParams }) {
           {brand.name.charAt(0).toUpperCase()}
         </span>
         <div>
-          <p className="eyebrow">Brand</p>
+          <p className="eyebrow">Smart Home brand profile</p>
           <h1 className="mt-2 text-3xl font-bold md:text-4xl">{brand.name}</h1>
           {brand.description ? <p className="mt-3 max-w-2xl leading-relaxed text-muted">{brand.description}</p> : null}
           {(brand.foundation_year || brand.headquarters || brand.history) ? <div className="mt-5 grid gap-3 sm:grid-cols-2">{brand.foundation_year?<p><strong>Founded:</strong> {brand.foundation_year}</p>:null}{brand.headquarters?<p><strong>Headquarters:</strong> {brand.headquarters}</p>:null}{brand.history?<p className="sm:col-span-2"><strong>History:</strong> {brand.history}</p>:null}</div> : null}

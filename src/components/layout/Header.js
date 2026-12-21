@@ -12,8 +12,6 @@ const NAV_LINKS = [
   { label: "Categories", href: "/categories" },
   { label: "Compare", href: "/compare" },
   { label: "Compatibility", href: "/compatibility" },
-  { label: "Guides", href: "/guides" },
-  { label: "Blog", href: "/blog" },
   { label: "About", href: "/about" },
 ];
 
@@ -34,9 +32,9 @@ export default function Header() {
     <header className="sticky top-0 z-40 bg-brand text-white shadow-md">
       <div className="mx-auto max-w-6xl px-4">
         <div className="flex items-center justify-between gap-4 py-3">
-          <Link href="/" className="flex items-center gap-2.5" aria-label="TechBoto home">
+          <Link href="/" className="flex items-center gap-2.5" aria-label="TechBoto Smart Home home">
             <LogoMark className="h-9 w-9" />
-            <span className="text-xl font-bold tracking-tight">TechBoto</span>
+            <span className="text-xl font-bold tracking-tight">TechBoto <span className="font-semibold text-white/80">Smart Home</span></span>
           </Link>
 
           <nav aria-label="Primary" className="hidden items-center gap-1 md:flex">

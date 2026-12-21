@@ -2,12 +2,15 @@ export const FOCUS_CATEGORY_SLUG = "smart-home";
 export const SMART_HOME_TYPES = [
   ["smart-hub","Controllers & hubs","Alexa, Apple Home, Google Home, SmartThings and bridges"],
   ["smart-lighting","Lighting","Bulbs, switches, strips and scenes"],
-  ["smart-security-accessory","Security & cameras","Cameras, doorbells and alarms"],
-  ["locks-access","Locks & access","Smart locks and entry control"],
-  ["climate","Climate","Thermostats, heating and air quality"],
+  ["security-camera","Security & cameras","Cameras, video doorbells and alarms"],
+  ["smart-lock","Locks & access","Smart locks and entry control"],
+  ["smart-thermostat","Climate","Thermostats, heating and air quality"],
   ["smart-sensor","Sensors","Motion, contact, leak and presence"],
-  ["smart-switch","Energy","Plugs, switches and monitoring"],
-  ["appliances","Appliances","Connected home appliances"],
+  ["smart-switch","Energy & switches","Plugs, switches, dimmers and monitoring"],
+  ["smart-controller","Controllers & remotes","Remotes and scene controllers"],
+  ["home-automation-device","Automation","Bridges and automation devices"],
+  ["smart-security-accessory","Security accessories","Locks, cameras and security sensors"],
+  ["smart-appliance","Appliances","Connected home appliances"],
 ];
 export const ECOSYSTEMS=["Alexa","Apple Home","Google Home","SmartThings","Matter","Thread","Zigbee","Z-Wave","Wi-Fi","Bluetooth"];
 export const normalizeSearch=(q="")=>q.toLowerCase().replace(/[^a-z0-9]+/g," ").trim();

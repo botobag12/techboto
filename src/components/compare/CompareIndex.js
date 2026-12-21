@@ -93,8 +93,7 @@ export default function CompareIndex() {
         </Button>
       </div>
       <p className="mt-4 text-sm text-muted">
-        Only products of the same type can be compared — a camera
-        against a camera, a dock against a dock. If the products do
+        Only smart home products of the same type can be compared — a lock against a lock, a hub against a hub. If the products do
         not match, the comparison page will explain why instead of
         showing a meaningless table.
       </p>

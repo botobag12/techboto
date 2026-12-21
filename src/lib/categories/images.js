@@ -19,22 +19,6 @@
 
 /** @type {{ [slug: string]: CategoryImage }} */
 export const CATEGORY_IMAGES = {
-  photography: {
-    src: "/images/categories/photography.jpg",
-    alt: "Camera lens on a wooden desk",
-  },
-  "computer-accessories": {
-    src: "/images/categories/computer-accessories.jpg",
-    alt: "Desk setup with a monitor, keyboard, mouse and headphones",
-  },
-  "nas-storage": {
-    src: "/images/categories/nas-storage.jpg",
-    alt: "Server room with rows of network and storage racks",
-  },
-  "assistive-technology": {
-    src: "/images/categories/assistive-technology.jpg",
-    alt: "A man in a wheelchair using a laptop",
-  },
   "smart-home": {
     src: "/images/categories/smart-home.jpg",
     alt: "A smart speaker on a coffee table in a living room",

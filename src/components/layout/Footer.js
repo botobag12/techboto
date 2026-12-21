@@ -8,19 +8,19 @@ const COLUMNS = [
       { label: "All categories", href: "/categories" },
       { label: "Compare products", href: "/compare" },
       { label: "Check compatibility", href: "/compatibility" },
-      { label: "Buying guides", href: "/guides" },
-      { label: "Blog", href: "/blog" },
+      { label: "Smart home products", href: "/products" },
+      { label: "Smart home brands", href: "/brands" },
       { label: "Search", href: "/search" },
     ],
   },
   {
     title: "Categories",
     links: [
-      { label: "Controllers & hubs", href: "/categories/smart-home?type=smart-hubs" },
-      { label: "Lighting", href: "/categories/smart-home" },
-      { label: "Security & cameras", href: "/categories/smart-home" },
-      { label: "Locks & access", href: "/categories/smart-home" },
-      { label: "Climate & sensors", href: "/categories/smart-home" },
+      { label: "Controllers & hubs", href: "/categories/smart-home?type=smart-hub" },
+      { label: "Lighting", href: "/categories/smart-home?type=smart-lighting" },
+      { label: "Security & cameras", href: "/categories/smart-home?type=security-camera" },
+      { label: "Locks & access", href: "/categories/smart-home?type=smart-lock" },
+      { label: "Climate & sensors", href: "/categories/smart-home?type=smart-thermostat" },
     ],
   },
   {
@@ -61,7 +61,7 @@ export default function Footer() {
           <div>
             <p className="flex items-center gap-2.5 text-lg font-bold">
               <LogoMark className="h-8 w-8" />
-              TechBoto
+              TechBoto Smart Home
             </p>
             <p className="mt-3 text-sm leading-relaxed text-white/70">
               The smart home information centre: brands, products, comparisons and compatibility. Not a store.

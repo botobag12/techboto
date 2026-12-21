@@ -282,8 +282,7 @@ export default function CompatibilityModal({
             </p>
             <p className="mt-1 text-sm text-muted">
               There is no compatibility check for this kind of product yet —
-              the rules cover computer accessories, NAS and storage,
-              photography, smart home and assistive technology products with
+              the rules cover smart home products with
               published rules. You can still open the full checker to see
               what is covered.
             </p>

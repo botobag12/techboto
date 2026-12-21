@@ -8,7 +8,7 @@ import PageBanner from "@/components/PageBanner";
 export const metadata = {
   title: "Compare products",
   description:
-    "Compare technology products side by side — specifications, biggest differences and per-area leaders.",
+    "Compare smart home products side by side — specifications, biggest differences and per-area leaders.",
   robots: {
     index: false,
     follow: true,
@@ -25,7 +25,7 @@ export default function ComparePage() {
   return (
     <div>
       <PageBanner
-        title="Compare products"
+        title="Compare smart home products"
         subtitle="Add up to four products of the same type to the tray, then compare them side by side. The comparison link is shareable — anyone opening it sees the same comparison."
         image="/images/banners/compare.webp"
         imageWidth={2352}

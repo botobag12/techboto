@@ -8,16 +8,16 @@ import "./globals.css";
 export const metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "TechBoto — Smart home information centre",
-    template: "%s | TechBoto",
+    default: "TechBoto Smart Home — Smart home information centre",
+    template: "%s | TechBoto Smart Home",
   },
   description:
     "Discover smart home brands and products worldwide, compare specifications, and check compatibility with the home you already have.",
   openGraph: {
     type: "website",
-    siteName: "TechBoto",
+    siteName: "TechBoto Smart Home",
     url: SITE_URL,
-    title: "TechBoto — Smart home information centre",
+    title: "TechBoto Smart Home — Smart home information centre",
     description:
       "Discover smart home brands and products worldwide, compare specifications, and check compatibility with the home you already have.",
     images: [DEFAULT_OG_IMAGE],

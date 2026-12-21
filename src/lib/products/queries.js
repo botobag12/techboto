@@ -149,6 +149,17 @@ const SPEC_DEFINITION_COLUMNS =
   "id, product_type_id, key, label, area, data_type, unit, enum_values, " +
   "list_element_type, is_comparable, is_key_spec, higher_is_better, " +
   "difference_threshold_pct, display_order, help_text";
+export const FOCUS_CATEGORY_SLUG = "smart-home";
+let smartHomeCategoryIdPromise = null;
+async function getSmartHomeCategoryId(supabase) {
+  if (!smartHomeCategoryIdPromise) {
+    smartHomeCategoryIdPromise = supabase.from("categories").select("id")
+      .eq("slug", FOCUS_CATEGORY_SLUG).eq("is_active", true).maybeSingle()
+      .then(({data,error})=>{ if(error) throw error; return data?.id ?? null; })
+      .catch((e)=>{ smartHomeCategoryIdPromise=null; throw e; });
+  }
+  return smartHomeCategoryIdPromise;
+}
 const PRODUCT_COLUMNS =
   "id, category_id, product_type_id, brand_id, name, model, slug, tagline, " +
   "description, release_date, status, verification_status, price_position, " +
@@ -164,7 +175,7 @@ export async function getCategories() {
   const { data, error } = await supabase
     .from("categories")
     .select(CATEGORY_COLUMNS)
-    .eq("is_active", true)
+    .eq("slug", FOCUS_CATEGORY_SLUG).eq("is_active", true)
     .order("sort_order", { ascending: true });
   if (error) throw error;
   return /** @type {Category[]} */ (data ?? []);
@@ -176,6 +187,7 @@ export async function getCategories() {
  * @returns {Promise<Category|null>}
  */
 export async function getCategoryBySlug(slug) {
+  if (slug !== FOCUS_CATEGORY_SLUG) return null;
   const supabase = getSupabasePublicClient();
   const { data, error } = await supabase
     .from("categories")
@@ -197,7 +209,7 @@ export async function getCategoryById(id) {
   const { data, error } = await supabase
     .from("categories")
     .select(CATEGORY_COLUMNS)
-    .eq("id", id)
+    .eq("id", id).eq("slug", FOCUS_CATEGORY_SLUG)
     .eq("is_active", true)
     .maybeSingle();
   if (error) throw error;
@@ -210,11 +222,15 @@ export async function getCategoryById(id) {
  */
 export async function getBrands() {
   const supabase = getSupabasePublicClient();
-  const { data, error } = await supabase
-    .from("brands")
-    .select(BRAND_COLUMNS)
-    .eq("is_active", true)
-    .order("name", { ascending: true });
+  const categoryId = await getSmartHomeCategoryId(supabase);
+  if (!categoryId) return [];
+  const { data: productRows, error: productError } = await supabase.from("products")
+    .select("brand_id").eq("status", "published").eq("category_id", categoryId).range(0, 999);
+  if (productError) throw productError;
+  const brandIds = [...new Set((productRows ?? []).map((r) => r.brand_id).filter(Boolean))];
+  if (!brandIds.length) return [];
+  const { data, error } = await supabase.from("brands").select(BRAND_COLUMNS)
+    .eq("is_active", true).in("id", brandIds).order("name", { ascending: true });
   if (error) throw error;
   return /** @type {Brand[]} */ (data ?? []);
 }
@@ -233,7 +249,13 @@ export async function getBrandBySlug(slug) {
     .eq("is_active", true)
     .maybeSingle();
   if (error) throw error;
-  return /** @type {Brand|null} */ (data);
+  if (!data) return null;
+  const categoryId = await getSmartHomeCategoryId(supabase);
+  if (!categoryId) return null;
+  const { data: rows, error: productError } = await supabase.from("products").select("id")
+    .eq("status", "published").eq("category_id", categoryId).eq("brand_id", data.id).limit(1);
+  if (productError) throw productError;
+  return rows?.length ? /** @type {Brand} */ (data) : null;
 }
 
 /**
@@ -243,6 +265,7 @@ export async function getBrandBySlug(slug) {
  */
 export async function getProductTypes(categoryId) {
   const supabase = getSupabasePublicClient();
+  if (categoryId !== await getSmartHomeCategoryId(supabase)) return [];
   const { data, error } = await supabase
     .from("product_types")
     .select(PRODUCT_TYPE_COLUMNS)
@@ -267,7 +290,8 @@ export async function getProductTypeById(id) {
     .eq("is_active", true)
     .maybeSingle();
   if (error) throw error;
-  return /** @type {ProductType|null} */ (data);
+  if (!data || data.category_id !== await getSmartHomeCategoryId(supabase)) return null;
+  return /** @type {ProductType} */ (data);
 }
 
 /**
@@ -308,11 +332,10 @@ export async function getPublishedProducts({
   sort = "newest",
 } = {}) {
   const supabase = getSupabasePublicClient();
-  let query = supabase
-    .from("products")
-    .select(PRODUCT_COLUMNS)
-    .eq("status", "published");
-  if (categoryId) query = query.eq("category_id", categoryId);
+  const focusId = await getSmartHomeCategoryId(supabase);
+  if (!focusId || (categoryId && categoryId !== focusId)) return [];
+  let query = supabase.from("products").select(PRODUCT_COLUMNS)
+    .eq("status", "published").eq("category_id", focusId);
   if (productTypeId) query = query.eq("product_type_id", productTypeId);
   if (brandId) query = query.eq("brand_id", brandId);
   if (sort === "name-asc") {
@@ -343,11 +366,10 @@ export async function getPublishedProductCount({
   brandId,
 } = {}) {
   const supabase = getSupabasePublicClient();
-  let query = supabase
-    .from("products")
-    .select("id", { count: "exact", head: true })
-    .eq("status", "published");
-  if (categoryId) query = query.eq("category_id", categoryId);
+  const focusId = await getSmartHomeCategoryId(supabase);
+  if (!focusId || (categoryId && categoryId !== focusId)) return 0;
+  let query = supabase.from("products").select("id", { count: "exact", head: true })
+    .eq("status", "published").eq("category_id", focusId);
   if (productTypeId) query = query.eq("product_type_id", productTypeId);
   if (brandId) query = query.eq("brand_id", brandId);
   const { count, error } = await query;
@@ -365,7 +387,7 @@ export async function getPublishedProductBySlug(slug) {
   const { data, error } = await supabase
     .from("products")
     .select(PRODUCT_COLUMNS)
-    .eq("slug", slug)
+    .eq("slug", slug).eq("category_id", await getSmartHomeCategoryId(supabase))
     .eq("status", "published")
     .maybeSingle();
   if (error) throw error;
@@ -383,7 +405,7 @@ export async function getPublishedProductSlugs() {
   const supabase = getSupabasePublicClient();
   const { data, error } = await supabase
     .from("products")
-    .select("slug")
+    .select("slug").eq("category_id", await getSmartHomeCategoryId(supabase))
     .eq("status", "published")
     .order("slug", { ascending: true })
     .range(0, 999);
@@ -400,7 +422,7 @@ export async function getPublishedProductSitemapEntries() {
   const supabase = getSupabasePublicClient();
   const { data, error } = await supabase
     .from("products")
-    .select("slug, updated_at")
+    .select("slug, updated_at").eq("category_id", await getSmartHomeCategoryId(supabase))
     .eq("status", "published")
     .order("slug", { ascending: true })
     .range(0, 999);
@@ -481,7 +503,7 @@ export async function getRelatedProducts(productId) {
   const { data: products, error: productsError } = await supabase
     .from("products")
     .select(PRODUCT_COLUMNS)
-    .in("id", ids)
+    .in("id", ids).eq("category_id", await getSmartHomeCategoryId(supabase))
     .eq("status", "published");
   if (productsError) throw productsError;
   const byId = new Map((products ?? []).map((product) => [product.id, product]));
@@ -511,7 +533,7 @@ export async function searchPublishedProducts({ q, limit = 12, offset = 0 }) {
   const supabase = getSupabasePublicClient();
   const { data, error } = await supabase
     .from("products")
-    .select(PRODUCT_COLUMNS)
+    .select(PRODUCT_COLUMNS).eq("category_id", await getSmartHomeCategoryId(supabase))
     .eq("status", "published")
     .textSearch("search_vector", q, { type: "websearch", config: "english" })
     .order("created_at", { ascending: false })
@@ -530,7 +552,7 @@ export async function searchPublishedProductCount(q) {
   const supabase = getSupabasePublicClient();
   const { count, error } = await supabase
     .from("products")
-    .select("id", { count: "exact", head: true })
+    .select("id", { count: "exact", head: true }).eq("category_id", await getSmartHomeCategoryId(supabase))
     .eq("status", "published")
     .textSearch("search_vector", q, { type: "websearch", config: "english" });
   if (error) throw error;

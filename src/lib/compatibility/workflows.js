@@ -339,5 +339,5 @@ export const COMPATIBILITY_WORKFLOWS = {
  * @returns {CategoryWorkflow|null}
  */
 export function getWorkflowForCategory(categorySlug) {
-  return COMPATIBILITY_WORKFLOWS[categorySlug] ?? null;
+  return categorySlug === "smart-home" ? COMPATIBILITY_WORKFLOWS[categorySlug] : null;
 }

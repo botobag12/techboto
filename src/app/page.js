@@ -3,7 +3,6 @@ import Card from "@/components/ui/Card";
 import EmptyState from "@/components/ui/EmptyState";
 import SearchBar from "@/components/layout/SearchBar";
 import JsonLd from "@/components/seo/JsonLd";
-import CategoryCard from "@/components/products/CategoryCard";
 import ProductCard from "@/components/products/ProductCard";
 import FeaturedComparisonCard from "@/components/compare/FeaturedComparisonCard";
 import Reveal from "@/components/Reveal";
@@ -16,7 +15,7 @@ import {
   getPublishedProductCount,
   getPublishedProducts,
 } from "@/lib/products/queries";
-import { getGuides } from "@/lib/sanity/queries";
+import { SMART_HOME_TYPES } from "@/lib/smart-home";
 
 // Public pages are static with revalidation (ARCHITECTURE.md §4);
 // on-demand revalidation on admin publish arrives in Phase 4.
@@ -34,7 +33,7 @@ export const metadata = {
     type: "website",
     images: [
       {
-        url: `${SITE_URL}/images/hero/home-banner.webp`,
+        url: `${SITE_URL}/images/categories/smart-home.jpg`,
         width: 2048,
         height: 1152,
         alt: "Smart home devices in a connected home",
@@ -75,9 +74,9 @@ const HOW_IT_WORKS = [
 
 /**
  * Homepage — the full version per PROJECT_REQUIREMENTS.md §6: hero,
- * the five categories (read live from Supabase), featured and recently
+ * smart-home subcategories, featured and recently
  * added products, featured comparisons, the compatibility entry point,
- * buying guides (Sanity) and how TechBoto works.
+ * brand profiles and how TechBoto Smart Home works.
  *
  * Sections that have no data yet render an honest empty state instead
  * of invented content: there is no editorial content yet, so there
@@ -111,7 +110,7 @@ export default async function Home() {
     stats = {
       products: productCount,
       brands: brands.length,
-      categories: categories ? categories.length : 0,
+      categories: SMART_HOME_TYPES.length,
     };
   } catch {
     stats = null;
@@ -124,34 +123,10 @@ export default async function Home() {
   let featuredProducts = [];
   let featuredError = false;
   try {
-    if (categories && categories.length > 0) {
-      const settled = await Promise.allSettled(
-        categories.filter((category) => category.slug === "smart-home").map((category) =>
-          getPublishedProducts({
-            categoryId: category.id,
-            limit: 8,
-            sort: "newest",
-          }),
-        ),
-      );
-      featuredError = settled.every(
-        (result) => result.status === "rejected",
-      );
-      featuredProducts = settled
-        .filter((result) => result.status === "fulfilled")
-        .map((result) =>
-          result.value.find(
-            (product) => product.verification_status === "verified",
-          ),
-        )
-        .filter(Boolean);
-    } else if (categoriesError) {
-      featuredError = true;
-    }
-  } catch {
-    featuredProducts = [];
-    featuredError = true;
-  }
+    featuredProducts = await getPublishedProducts({ limit: 8, sort: "newest" });
+  } catch { featuredError = true; }
+  let brands = [];
+  try { brands = await getBrands(); } catch { brands = []; }
 
   // Recently added — the newest published products in the catalogue,
   // whatever their category or verification state. A failed fetch
@@ -204,15 +179,6 @@ export default async function Home() {
     comparisonTypeNames = {};
   }
 
-  // Buying guides (Sanity, Phase 7 editorial). Unconfigured or no
-  // published guides: the section renders an empty state.
-  let guides = [];
-  try {
-    guides = (await getGuides()).filter((g) => !g.categorySlug || g.categorySlug === "smart-home").slice(0, 8);
-  } catch {
-    guides = [];
-  }
-
   return (
     <div>
       <JsonLd data={websiteJsonLd} />
@@ -225,7 +191,7 @@ export default async function Home() {
         <div className="absolute inset-0" aria-hidden="true">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/images/hero/home-banner.webp"
+            src="/images/categories/smart-home.jpg"
             alt=""
             className="h-full w-full object-cover"
             width={2048}
@@ -237,14 +203,14 @@ export default async function Home() {
         <div className="relative mx-auto max-w-6xl px-4 py-16 md:py-24">
           <p className="eyebrow">Smart home information centre — not a store</p>
           <h1 className="mt-3 max-w-3xl text-4xl font-bold leading-tight text-ink md:text-6xl md:leading-[1.05]">
-            Find the Right Smart Home.{" "}
+            TechBoto Smart Home.{" "}
             <span className="text-brand">Know It Will Work.</span>
           </h1>
           <p className="mt-4 text-xl font-semibold text-brand">
             Discover. Compare. Check Compatibility.
           </p>
           <p className="mt-5 max-w-2xl text-lg leading-relaxed text-muted">
-            Every smart home brand and product we can verify, worldwide: profiles, specifications, authoritative comparisons and deterministic compatibility checks.
+            Every smart home brand and product we can verify, worldwide: brand profiles, specifications, authoritative comparisons and deterministic compatibility checks.
           </p>
           <div className="mt-8 max-w-xl">
             <SearchBar />
@@ -261,9 +227,9 @@ export default async function Home() {
         <section className="border-b border-line bg-white" aria-label="Catalogue at a glance">
           <div className="mx-auto grid max-w-6xl grid-cols-3 divide-x divide-line px-4">
             {[
-              { value: stats.products, label: "Verified products" },
-              { value: stats.brands, label: "Brands" },
-              { value: stats.categories, label: "Categories" },
+              { value: stats.products, label: "Smart Home products" },
+              { value: stats.brands, label: "Smart Home brands" },
+              { value: stats.categories, label: "Smart Home categories" },
             ].map((stat) => (
               <div key={stat.label} className="px-2 py-6 text-center md:py-8">
                 <p className="tnum text-3xl font-bold text-brand md:text-4xl">
@@ -291,24 +257,12 @@ export default async function Home() {
           </Link>
         </div>
 
-        <div className="mt-8">
-          {categoriesError ? (
-            <EmptyState
-              title="Categories are unavailable right now"
-              description="The product catalogue could not be loaded. Please try again in a moment."
-            />
-          ) : categories && categories.length > 0 ? (
-            <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
-              {categories.map((category) => (
-                <CategoryCard key={category.id} category={category} />
-              ))}
-            </div>
-          ) : (
-            <EmptyState
-              title="No categories yet"
-              description="Categories will appear here once the catalogue is populated."
-            />
-          )}
+        <div className="mt-8 grid grid-cols-2 gap-4 lg:grid-cols-4">
+          {SMART_HOME_TYPES.slice(0,8).map(([slug,name,description]) => (
+            <Link key={slug} href={`/categories/smart-home?type=${slug}`} className="rounded-xl border border-line bg-white p-5 shadow-sm transition hover:border-brand hover:shadow-md">
+              <p className="eyebrow">Smart Home</p><h3 className="mt-2 text-lg font-bold">{name}</h3>
+              <p className="mt-2 text-sm text-muted">{description}</p>
+            </Link>))}
         </div>
       </section>
       </Reveal>
@@ -464,7 +418,7 @@ export default async function Home() {
             </p>
             <div className="mt-6">
               <Link
-                href="/compatibility/check"
+                href="/compatibility"
                 className="inline-flex items-center justify-center rounded-md bg-white px-5 py-2.5 font-medium text-brand shadow-sm transition-colors hover:bg-brand-soft"
               >
                 Check compatibility →
@@ -475,42 +429,14 @@ export default async function Home() {
       </section>
       </Reveal>
 
-      {/* Buying guides — editorial content (Sanity, Phase 7). */}
       <section className="mx-auto max-w-6xl px-4 py-14 md:py-16">
-        <div className="flex flex-wrap items-end justify-between gap-4">
-          <div>
-            <p className="eyebrow">Learn before you buy</p>
-            <h2 className="mt-2 text-2xl font-bold md:text-3xl">Buying guides</h2>
-          </div>
-          <Link href="/guides" className="text-sm font-medium text-brand hover:underline">
-            All guides →
-          </Link>
+        <p className="eyebrow">Worldwide brand profiles</p>
+        <h2 className="mt-2 text-2xl font-bold md:text-3xl">Smart home brands</h2>
+        <p className="mt-2 max-w-2xl text-muted">We recommend starting with the brand profile: history, headquarters, official website and every verified product inside it.</p>
+        <div className="mt-8 grid grid-cols-2 gap-4 lg:grid-cols-4">
+          {brands.slice(0,8).map((brand)=>(<Link key={brand.id} href={`/brands/${brand.slug}`} className="rounded-xl border border-line bg-white p-5 shadow-sm transition hover:border-brand hover:shadow-md"><span aria-hidden="true" className="flex h-12 w-12 items-center justify-center rounded-xl bg-brand-soft text-xl font-bold text-brand">{brand.name.charAt(0).toUpperCase()}</span><h3 className="mt-3 text-lg font-bold">{brand.name}</h3><p className="mt-1 line-clamp-3 text-sm text-muted">{brand.description || "Smart home brand profile and verified products."}</p></Link>))}
         </div>
-        <div className="mt-8">
-          {guides.length > 0 ? (
-            <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
-              {guides.map((guide, index) => (
-                <Reveal
-                  key={guide._id}
-                  delay={Math.min(index * 70, 350)}
-                  className="h-full"
-                >
-                  <Card
-                    className="h-full"
-                    title={guide.title}
-                    description={guide.excerpt}
-                    href={`/guides/${guide.slug}`}
-                  />
-                </Reveal>
-              ))}
-            </div>
-          ) : (
-            <EmptyState
-              title="Buying guides coming soon"
-              description="Our guides explain how to choose and how to check compatibility, written from official sources. The first guides will appear here once editorial content is published."
-            />
-          )}
-        </div>
+        <Link href="/brands" className="mt-6 inline-block text-sm font-medium text-brand hover:underline">All smart home brands →</Link>
       </section>
 
       {/* How it works */}
@@ -518,7 +444,7 @@ export default async function Home() {
       <section className="border-t border-line bg-surface">
         <div className="mx-auto max-w-6xl px-4 py-14 md:py-16">
           <p className="eyebrow">How it works</p>
-          <h2 className="mt-2 text-2xl font-bold md:text-3xl">How TechBoto works</h2>
+          <h2 className="mt-2 text-2xl font-bold md:text-3xl">How TechBoto Smart Home works</h2>
           <div className="mt-8 grid gap-6 md:grid-cols-3">
             {HOW_IT_WORKS.map((item) => (
               <Card key={item.step}>

@@ -7,14 +7,8 @@ import path from "node:path";
 
 const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 
-test("category images: one thumbnail per seeded category slug", () => {
-  const slugs = [
-    "photography",
-    "computer-accessories",
-    "nas-storage",
-    "assistive-technology",
-    "smart-home",
-  ];
+test("category images: Smart Home only thumbnail", () => {
+  const slugs = ["smart-home"];
   assert.deepEqual(Object.keys(CATEGORY_IMAGES).sort(), slugs.sort());
   for (const slug of slugs) {
     const image = categoryImage(slug);

@@ -16,8 +16,6 @@ import {
   getPublishedProducts,
   getPublishedProductCount,
 } from "@/lib/products/queries";
-import { getCategoryIntro } from "@/lib/sanity/queries";
-import { portableTextToParagraphs } from "@/lib/sanity/portableText";
 import { categoryImage } from "@/lib/categories/images";
 
 // Public pages are static with revalidation (ARCHITECTURE.md §4);
@@ -56,7 +54,7 @@ export async function generateMetadata({ params }) {
     if (!category) return { title: "Category not found" };
     const description =
       category.description ||
-      `Browse ${category.name} products on TechBoto — compare specifications side by side and check compatibility.`;
+      `Browse ${category.name} smart home products on TechBoto Smart Home — compare specifications and check compatibility.`;
     return {
       title: category.name,
       description,
@@ -233,7 +231,7 @@ async function CategoryProducts({ category, searchParams }) {
 }
 
 /**
- * Category page — description and optional editorial intro (Sanity)
+ * Category page — smart-home description
  * in the static shell, with the filtered product listing streamed in
  * behind Suspense. With no published products yet the grid is an
  * honest empty state, never placeholder products.
@@ -273,16 +271,6 @@ export default async function CategoryPage({ params, searchParams }) {
   }
   if (!category) notFound();
 
-  // Editorial intro (Sanity). Unconfigured or unpublished: skip
-  // silently — the category still renders from Supabase alone.
-  let introParagraphs = [];
-  try {
-    const intro = await getCategoryIntro(slug);
-    if (intro) introParagraphs = portableTextToParagraphs(intro.intro);
-  } catch {
-    introParagraphs = [];
-  }
-
   const breadcrumbJsonLd = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
@@ -318,16 +306,11 @@ export default async function CategoryPage({ params, searchParams }) {
 
       <div className="mt-6 grid items-start gap-8 lg:grid-cols-[1fr_320px]">
         <div>
-          <p className="eyebrow">Category</p>
+          <p className="eyebrow">TechBoto Smart Home</p>
           <h1 className="mt-2 text-3xl font-bold md:text-4xl">{category.name}</h1>
           {category.description ? (
             <p className="mt-3 max-w-2xl leading-relaxed text-muted">{category.description}</p>
           ) : null}
-          {introParagraphs.map((paragraph, i) => (
-            <p key={i} className="mt-3 max-w-2xl leading-relaxed text-muted">
-              {paragraph}
-            </p>
-          ))}
         </div>
         {thumbnail ? (
           <div className="overflow-hidden rounded-xl border border-line shadow-sm">

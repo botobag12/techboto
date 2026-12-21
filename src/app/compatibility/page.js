@@ -21,7 +21,7 @@ import { compatibilityProductView } from "@/lib/compatibility/picker";
 export const metadata = {
   title: "Check compatibility",
   description:
-    "Check whether a product will work with your laptop or machine — connection, power, storage and operating system, checked against verified specifications and published rules.",
+    "Check whether a smart home product will work with your home and ecosystem — Alexa, Apple Home, Google Home, SmartThings, Matter, Thread, Zigbee and Z-Wave.",
   robots: {
     index: false,
     follow: true,
@@ -86,7 +86,7 @@ export default async function CompatibilityPage({ searchParams }) {
       <div>
         <PageBanner
           title="Check compatibility"
-          subtitle="Will this product work with your laptop or machine? Pick a product, answer a few questions about your setup, and we check it against verified specifications and published rules — feature by feature. No AI decides the result, and anything we cannot verify is shown as Unknown, never as compatible."
+          subtitle="Will this smart home product work with your home? Pick a product, answer a few questions about your ecosystem and setup, and we check it against verified specifications and published rules — feature by feature. No AI decides the result, and anything we cannot verify is shown as Unknown, never as compatible."
           image="/images/banners/compatibility.webp"
           imageWidth={2352}
           imageHeight={1008}
@@ -129,7 +129,7 @@ export default async function CompatibilityPage({ searchParams }) {
     <div>
       <PageBanner
         title="Check compatibility"
-        subtitle="Will this product work with your laptop or machine? Pick a product, answer a few questions about your setup, and we check it against verified specifications and published rules — feature by feature. No AI decides the result, and anything we cannot verify is shown as Unknown, never as compatible."
+        subtitle="Will this smart home product work with your home? Pick a product, answer a few questions about your ecosystem and setup, and we check it against verified specifications and published rules — feature by feature. No AI decides the result, and anything we cannot verify is shown as Unknown, never as compatible."
         image="/images/banners/compatibility.webp"
         imageWidth={2352}
         imageHeight={1008}

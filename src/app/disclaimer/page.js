@@ -97,11 +97,11 @@ export default function DisclaimerPage() {
       </PolicySection>
       <PolicyParagraph>
         The{" "}
-        <Link href="/guides" className={linkClass}>
+        <Link href="/categories" className={linkClass}>
           buying guides
         </Link>{" "}
         and{" "}
-        <Link href="/blog" className={linkClass}>
+        <Link href="/products" className={linkClass}>
           blog articles
         </Link>{" "}
         are informational resources. A guide&apos;s recommendation is
@@ -125,7 +125,7 @@ export default function DisclaimerPage() {
       </PolicySection>
       <PolicyParagraph>
         Nothing on the site is professional advice. In particular,
-        assistive-technology content is general information, not
+        smart home content is general information, not
         medical or professional advice — if a choice affects your
         health, independence or access needs, please check it with a
         qualified professional. The full liability position is in the{" "}

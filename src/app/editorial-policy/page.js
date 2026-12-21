@@ -44,12 +44,12 @@ export default function EditorialPolicyPage() {
       <PolicySection id="what-we-publish">What we publish</PolicySection>
       <PolicyParagraph>
         Two kinds of articles. The{" "}
-        <Link href="/blog" className={linkClass}>
+        <Link href="/products" className={linkClass}>
           blog
         </Link>{" "}
         explains technology — what a standard is, how something works,
         what a specification means. The{" "}
-        <Link href="/guides" className={linkClass}>
+        <Link href="/categories" className={linkClass}>
           guides
         </Link>{" "}
         help with buying decisions — what to consider before choosing

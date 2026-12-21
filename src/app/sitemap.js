@@ -4,7 +4,6 @@ import {
   getCategories,
   getPublishedProductSitemapEntries,
 } from "@/lib/products/queries";
-import { getSitemapEntries } from "@/lib/sanity/queries";
 import { sitemapEntry } from "@/lib/seo/sitemap";
 
 // Sitemap — only routes that exist and are public. Category, brand and
@@ -28,8 +27,9 @@ export default async function sitemap() {
   const staticPaths = [
     "",
     "/categories",
-    "/blog",
-    "/guides",
+    "/products",
+    "/brands",
+    "/compare",
     "/about",
     "/methodology",
     "/contact",
@@ -45,8 +45,6 @@ export default async function sitemap() {
   let categories = [];
   let brands = [];
   let products = [];
-  let posts = [];
-  let guides = [];
   try {
     [categories, brands, products] = await Promise.all([
       getCategories(),
@@ -57,16 +55,6 @@ export default async function sitemap() {
     categories = [];
     brands = [];
     products = [];
-  }
-
-  // Editorial URLs (Sanity). If Sanity is not configured, only the
-  // /blog and /guides landing pages are listed — the sitemap must
-  // never fail for that.
-  try {
-    ({ posts, guides } = await getSitemapEntries());
-  } catch {
-    posts = [];
-    guides = [];
   }
 
   return [
@@ -87,15 +75,6 @@ export default async function sitemap() {
         `${SITE_URL}/products/${product.slug}`,
         product.updated_at,
       ),
-    ),
-    ...posts.map((post) =>
-      sitemapEntry(
-        `${SITE_URL}/blog/${post.slug}`,
-        post.updatedAt ?? post.publishedAt,
-      ),
-    ),
-    ...guides.map((guide) =>
-      sitemapEntry(`${SITE_URL}/guides/${guide.slug}`, guide.publishedAt),
     ),
   ];
 }

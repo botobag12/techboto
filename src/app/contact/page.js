@@ -162,7 +162,7 @@ export default function ContactPage() {
         </Link>
         , which explains what TechBoto covers and how to use it, or in
         the{" "}
-        <Link href="/guides" className={linkClass}>
+        <Link href="/categories" className={linkClass}>
           buying guides
         </Link>
         . How your message is handled is covered by the{" "}
