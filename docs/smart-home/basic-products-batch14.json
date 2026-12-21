@@ -1,0 +1,947 @@
+[
+  {
+    "entity_type": "product",
+    "identity_key": "product|schlage|schlage-encode-lever",
+    "name": "Schlage Encode Smart WiFi Lever",
+    "slug": "schlage-encode-lever",
+    "brand_name": "Schlage",
+    "brand_slug": "schlage",
+    "model": "Encode Lever",
+    "summary": "Smart Wi-Fi lever lock for single-bore doors without a deadbolt, with Schlage Home app control and Alexa and Google Assistant support; door fit must be checked.",
+    "product_type_slug": "smart-lock",
+    "ecosystems": [],
+    "countries": [
+      "US"
+    ],
+    "official_website_url": "https://www.schlage.com/en/home/smart-locks/get-help-deciding/results-all.html",
+    "sources": [
+      {
+        "_key": "schlage-encode-lever-src0",
+        "title": "Schlage official smart lock selector",
+        "url": "https://www.schlage.com/en/home/smart-locks/get-help-deciding/results-all.html",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|schlage|schlage-arrive",
+    "name": "Schlage Arrive Smart WiFi Deadbolt",
+    "slug": "schlage-arrive",
+    "brand_name": "Schlage",
+    "brand_slug": "schlage",
+    "model": "Arrive",
+    "summary": "Push-button keypad deadbolt with built-in Wi-Fi and Schlage Home app control; door thickness and backset fit must be checked before buying.",
+    "product_type_slug": "smart-lock",
+    "ecosystems": [],
+    "countries": [
+      "US"
+    ],
+    "official_website_url": "https://www.schlage.com/en/home/smart-locks/get-help-deciding/results-all.html",
+    "sources": [
+      {
+        "_key": "schlage-arrive-src0",
+        "title": "Schlage official smart lock selector",
+        "url": "https://www.schlage.com/en/home/smart-locks/get-help-deciding/results-all.html",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|schlage|schlage-sense-pro",
+    "name": "Schlage Sense Pro Smart Deadbolt",
+    "slug": "schlage-sense-pro",
+    "brand_name": "Schlage",
+    "brand_slug": "schlage",
+    "model": "Sense Pro",
+    "summary": "Smart deadbolt with hands-free unlocking, NFC tap-to-unlock and Matter-over-Thread; door fit and phone or wallet support must be checked.",
+    "product_type_slug": "smart-lock",
+    "ecosystems": [],
+    "countries": [
+      "US"
+    ],
+    "official_website_url": "https://www.schlage.com/en/home/smart-locks/get-help-deciding/results-all.html",
+    "sources": [
+      {
+        "_key": "schlage-sense-pro-src0",
+        "title": "Schlage official smart lock selector",
+        "url": "https://www.schlage.com/en/home/smart-locks/get-help-deciding/results-all.html",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|schlage|schlage-connect",
+    "name": "Schlage Connect Smart Deadbolt",
+    "slug": "schlage-connect",
+    "brand_name": "Schlage",
+    "brand_slug": "schlage",
+    "model": "Connect",
+    "summary": "Z-Wave Plus smart deadbolt requiring a compatible Z-Wave hub for smart features; door thickness and backset fit must be checked.",
+    "product_type_slug": "smart-lock",
+    "ecosystems": [],
+    "countries": [
+      "US"
+    ],
+    "official_website_url": "https://www.schlage.com/en/home/smart-locks/get-help-deciding/results-all.html",
+    "sources": [
+      {
+        "_key": "schlage-connect-src0",
+        "title": "Schlage official smart lock selector",
+        "url": "https://www.schlage.com/en/home/smart-locks/get-help-deciding/results-all.html",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|august|august-smart-lock",
+    "name": "August Smart Lock",
+    "slug": "august-smart-lock",
+    "brand_name": "August",
+    "brand_slug": "august",
+    "model": "Smart Lock (3rd generation)",
+    "summary": "Entry retrofit lock for compatible single-cylinder deadbolts with DoorSense; remote access and voice integrations require the Connect Wi-Fi Bridge.",
+    "product_type_slug": "smart-lock",
+    "ecosystems": [],
+    "countries": [
+      "US"
+    ],
+    "official_website_url": "https://august.com/pages/renters",
+    "sources": [
+      {
+        "_key": "august-smart-lock-src0",
+        "title": "August official smart locks page",
+        "url": "https://august.com/pages/renters",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|august|august-smart-keypad",
+    "name": "August Smart Keypad",
+    "slug": "august-smart-keypad",
+    "brand_name": "August",
+    "brand_slug": "august",
+    "model": "Smart Keypad",
+    "summary": "Keypad accessory giving code entry with a compatible August Smart Lock, managed through the August app.",
+    "product_type_slug": "smart-controller",
+    "ecosystems": [],
+    "countries": [
+      "US"
+    ],
+    "official_website_url": "https://august.com/pages/renters",
+    "sources": [
+      {
+        "_key": "august-smart-keypad-src0",
+        "title": "August official smart locks page",
+        "url": "https://august.com/pages/renters",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|august|august-connect-wi-fi-bridge",
+    "name": "August Connect Wi-Fi Bridge",
+    "slug": "august-connect-wi-fi-bridge",
+    "brand_name": "August",
+    "brand_slug": "august",
+    "model": "Connect",
+    "summary": "Wi-Fi bridge that adds remote access and voice integrations to August locks without built-in Wi-Fi; needs 2.4 GHz Wi-Fi near the lock.",
+    "product_type_slug": "smart-hub",
+    "ecosystems": [],
+    "countries": [
+      "US"
+    ],
+    "official_website_url": "https://support.august.com/setting-up-august-connect-rkZxevUy0_z",
+    "sources": [
+      {
+        "_key": "august-connect-wi-fi-bridge-src0",
+        "title": "August official Connect setup guide",
+        "url": "https://support.august.com/setting-up-august-connect-rkZxevUy0_z",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|nuki|nuki-smart-lock-go",
+    "name": "Nuki Smart Lock Go",
+    "slug": "nuki-smart-lock-go",
+    "brand_name": "Nuki",
+    "brand_slug": "nuki",
+    "model": "Smart Lock Go",
+    "summary": "Entry retrofit smart lock for Europrofile, Swiss round, UK oval and selected knob cylinders; remote access is enabled by a one-time purchase, cylinder fit must be checked.",
+    "product_type_slug": "smart-lock",
+    "ecosystems": [],
+    "countries": [],
+    "official_website_url": "https://nuki.io/en/products/smart-lock-go",
+    "sources": [
+      {
+        "_key": "nuki-smart-lock-go-src0",
+        "title": "Nuki Smart Lock Go official page",
+        "url": "https://nuki.io/en/products/smart-lock-go",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|nuki|nuki-opener",
+    "name": "Nuki Opener",
+    "slug": "nuki-opener",
+    "brand_name": "Nuki",
+    "brand_slug": "nuki",
+    "model": "Opener",
+    "summary": "Intercom upgrade that buzzes a building entrance open through the Nuki app; intercom compatibility must be checked and a Nuki Bridge is required.",
+    "product_type_slug": "smart-lock",
+    "ecosystems": [],
+    "countries": [],
+    "official_website_url": "https://nuki.io/products/opener",
+    "sources": [
+      {
+        "_key": "nuki-opener-src0",
+        "title": "Nuki Opener official page",
+        "url": "https://nuki.io/products/opener",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|nuki|nuki-keypad",
+    "name": "Nuki Keypad",
+    "slug": "nuki-keypad",
+    "brand_name": "Nuki",
+    "brand_slug": "nuki",
+    "model": "Keypad",
+    "summary": "Code-entry keypad accessory for Nuki Smart Locks and Opener, paired through the Nuki app.",
+    "product_type_slug": "smart-controller",
+    "ecosystems": [],
+    "countries": [],
+    "official_website_url": "https://nuki.io/en/products/smart-lock-go",
+    "sources": [
+      {
+        "_key": "nuki-keypad-src0",
+        "title": "Nuki Smart Lock Go official page",
+        "url": "https://nuki.io/en/products/smart-lock-go",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|nuki|nuki-keypad-2",
+    "name": "Nuki Keypad 2",
+    "slug": "nuki-keypad-2",
+    "brand_name": "Nuki",
+    "brand_slug": "nuki",
+    "model": "Keypad 2",
+    "summary": "Fingerprint and entry-code keypad accessory for Nuki Smart Locks.",
+    "product_type_slug": "smart-controller",
+    "ecosystems": [],
+    "countries": [],
+    "official_website_url": "https://nuki.io/en/company/press-releases/first-native-matter-smart-lock-3645f",
+    "sources": [
+      {
+        "_key": "nuki-keypad-2-src0",
+        "title": "Nuki official Keypad 2 Pro announcement",
+        "url": "https://nuki.io/en/company/press-releases/first-native-matter-smart-lock-3645f",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|nuki|nuki-keypad-2-pro",
+    "name": "Nuki Keypad 2 Pro",
+    "slug": "nuki-keypad-2-pro",
+    "brand_name": "Nuki",
+    "brand_slug": "nuki",
+    "model": "Keypad 2 Pro",
+    "summary": "Stainless-steel fingerprint and code keypad for flush or surface mounting with Nuki Smart Locks.",
+    "product_type_slug": "smart-controller",
+    "ecosystems": [],
+    "countries": [],
+    "official_website_url": "https://nuki.io/en/company/press-releases/first-native-matter-smart-lock-3645f",
+    "sources": [
+      {
+        "_key": "nuki-keypad-2-pro-src0",
+        "title": "Nuki official Keypad 2 Pro announcement",
+        "url": "https://nuki.io/en/company/press-releases/first-native-matter-smart-lock-3645f",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|nuki|nuki-keypad-2-nfc",
+    "name": "Nuki Keypad 2 NFC",
+    "slug": "nuki-keypad-2-nfc",
+    "brand_name": "Nuki",
+    "brand_slug": "nuki",
+    "model": "Keypad 2 NFC",
+    "summary": "Keypad with NFC tap-to-unlock alongside fingerprint and entry codes for Nuki Smart Locks.",
+    "product_type_slug": "smart-controller",
+    "ecosystems": [],
+    "countries": [],
+    "official_website_url": "https://nuki.io/en/company/press-releases/launch-smart-module-and-kp2nfc-white",
+    "sources": [
+      {
+        "_key": "nuki-keypad-2-nfc-src0",
+        "title": "Nuki official Smart Module and Keypad 2 NFC announcement",
+        "url": "https://nuki.io/en/company/press-releases/launch-smart-module-and-kp2nfc-white",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|nuki|nuki-fob",
+    "name": "Nuki Fob",
+    "slug": "nuki-fob",
+    "brand_name": "Nuki",
+    "brand_slug": "nuki",
+    "model": "Fob",
+    "summary": "Bluetooth push-button remote that locks and unlocks paired Nuki devices without a phone.",
+    "product_type_slug": "smart-controller",
+    "ecosystems": [],
+    "countries": [],
+    "official_website_url": "https://nuki.io/products/smart-lock-pro-5th-gen",
+    "sources": [
+      {
+        "_key": "nuki-fob-src0",
+        "title": "Nuki Smart Lock Pro official page",
+        "url": "https://nuki.io/products/smart-lock-pro-5th-gen",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|nuki|nuki-door-sensor",
+    "name": "Nuki Door Sensor",
+    "slug": "nuki-door-sensor",
+    "brand_name": "Nuki",
+    "brand_slug": "nuki",
+    "model": "Door Sensor",
+    "summary": "Door-status sensor accessory showing whether the door is open or closed in the Nuki system.",
+    "product_type_slug": "smart-sensor",
+    "ecosystems": [],
+    "countries": [],
+    "official_website_url": "https://nuki.io/en/products/smart-lock-go",
+    "sources": [
+      {
+        "_key": "nuki-door-sensor-src0",
+        "title": "Nuki Smart Lock Go official page",
+        "url": "https://nuki.io/en/products/smart-lock-go",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|nuki|nuki-bridge",
+    "name": "Nuki Bridge",
+    "slug": "nuki-bridge",
+    "brand_name": "Nuki",
+    "brand_slug": "nuki",
+    "model": "Bridge",
+    "summary": "Wi-Fi bridge bringing compatible Nuki Smart Locks and Opener online for remote access; not for Smart Lock Ultra.",
+    "product_type_slug": "smart-hub",
+    "ecosystems": [],
+    "countries": [],
+    "official_website_url": "https://nuki.io/products/opener",
+    "sources": [
+      {
+        "_key": "nuki-bridge-src0",
+        "title": "Nuki Opener official page",
+        "url": "https://nuki.io/products/opener",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|nuki|nuki-power-pack",
+    "name": "Nuki Power Pack",
+    "slug": "nuki-power-pack",
+    "brand_name": "Nuki",
+    "brand_slug": "nuki",
+    "model": "Power Pack",
+    "summary": "Rechargeable battery pack for compatible Nuki Smart Locks, charged in the lock or while removed.",
+    "product_type_slug": "home-automation-device",
+    "ecosystems": [],
+    "countries": [],
+    "official_website_url": "https://nuki.io/en/products/smart-lock-go",
+    "sources": [
+      {
+        "_key": "nuki-power-pack-src0",
+        "title": "Nuki Smart Lock Go official page",
+        "url": "https://nuki.io/en/products/smart-lock-go",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|nuki|nuki-universal-cylinder",
+    "name": "Nuki Universal Cylinder",
+    "slug": "nuki-universal-cylinder",
+    "brand_name": "Nuki",
+    "brand_slug": "nuki",
+    "model": "Universal Cylinder",
+    "summary": "Replacement lock cylinder designed for Nuki Smart Locks with emergency key function; door and cylinder dimensions must be checked.",
+    "product_type_slug": "smart-lock",
+    "ecosystems": [],
+    "countries": [],
+    "official_website_url": "https://nuki.io/en-at/products/smart-lock-ultra",
+    "sources": [
+      {
+        "_key": "nuki-universal-cylinder-src0",
+        "title": "Nuki Smart Lock Ultra official page",
+        "url": "https://nuki.io/en-at/products/smart-lock-ultra",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|nuki|nuki-smart-module",
+    "name": "Nuki Smart Module",
+    "slug": "nuki-smart-module",
+    "brand_name": "Nuki",
+    "brand_slug": "nuki",
+    "model": "Smart Module",
+    "summary": "Invisible module for motorised and electromechanical locks, fitted via professional installers or factory integration, with Matter support.",
+    "product_type_slug": "smart-lock",
+    "ecosystems": [],
+    "countries": [],
+    "official_website_url": "https://nuki.io/en/company/press-releases/launch-smart-module-and-kp2nfc-white",
+    "sources": [
+      {
+        "_key": "nuki-smart-module-src0",
+        "title": "Nuki official Smart Module announcement",
+        "url": "https://nuki.io/en/company/press-releases/launch-smart-module-and-kp2nfc-white",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|drayton-wiser|drayton-wiser-smart-room-thermostat",
+    "name": "Drayton Wiser Smart Room Thermostat",
+    "slug": "drayton-wiser-smart-room-thermostat",
+    "brand_name": "Drayton Wiser",
+    "brand_slug": "drayton-wiser",
+    "model": "Smart Room Thermostat",
+    "summary": "Add-on wireless room thermostat for extra Wiser heating zones; requires a Wiser hub.",
+    "product_type_slug": "smart-thermostat",
+    "ecosystems": [],
+    "countries": [
+      "GB"
+    ],
+    "official_website_url": "https://wiser.draytoncontrols.co.uk/collections/all-products-excluding-radiator-thermostats",
+    "sources": [
+      {
+        "_key": "drayton-wiser-smart-room-thermostat-src0",
+        "title": "Drayton Wiser official products collection",
+        "url": "https://wiser.draytoncontrols.co.uk/collections/all-products-excluding-radiator-thermostats",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|drayton-wiser|drayton-wiser-hubr-1-channel-2nd-generation",
+    "name": "Drayton Wiser HubR 1 Channel (2nd Generation)",
+    "slug": "drayton-wiser-hubr-1-channel-2nd-generation",
+    "brand_name": "Drayton Wiser",
+    "brand_slug": "drayton-wiser",
+    "model": "HubR 1 Channel 2nd Generation",
+    "summary": "One-channel Wiser hub receiver for combi boilers with 2nd Generation device and Matter bridge compatibility.",
+    "product_type_slug": "smart-hub",
+    "ecosystems": [],
+    "countries": [
+      "GB"
+    ],
+    "official_website_url": "https://wiser.draytoncontrols.co.uk/collections/all-products-excluding-radiator-thermostats",
+    "sources": [
+      {
+        "_key": "drayton-wiser-hubr-1-channel-2nd-generation-src0",
+        "title": "Drayton Wiser official products collection",
+        "url": "https://wiser.draytoncontrols.co.uk/collections/all-products-excluding-radiator-thermostats",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|drayton-wiser|drayton-wiser-hubr-2-channel-2nd-generation",
+    "name": "Drayton Wiser HubR 2 Channel (2nd Generation)",
+    "slug": "drayton-wiser-hubr-2-channel-2nd-generation",
+    "brand_name": "Drayton Wiser",
+    "brand_slug": "drayton-wiser",
+    "model": "HubR 2 Channel 2nd Generation",
+    "summary": "Two-channel Wiser hub receiver for heating plus separate hot-water control, with Matter bridge compatibility.",
+    "product_type_slug": "smart-hub",
+    "ecosystems": [],
+    "countries": [
+      "GB"
+    ],
+    "official_website_url": "https://wiser.draytoncontrols.co.uk/collections/all-products-excluding-radiator-thermostats",
+    "sources": [
+      {
+        "_key": "drayton-wiser-hubr-2-channel-2nd-generation-src0",
+        "title": "Drayton Wiser official products collection",
+        "url": "https://wiser.draytoncontrols.co.uk/collections/all-products-excluding-radiator-thermostats",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|drayton-wiser|drayton-wiser-hubr-3-channel-2nd-generation",
+    "name": "Drayton Wiser HubR 3 Channel (2nd Generation)",
+    "slug": "drayton-wiser-hubr-3-channel-2nd-generation",
+    "brand_name": "Drayton Wiser",
+    "brand_slug": "drayton-wiser",
+    "model": "HubR 3 Channel 2nd Generation",
+    "summary": "Three-channel Wiser hub receiver for two heating circuits plus optional hot water, with Matter bridge compatibility.",
+    "product_type_slug": "smart-hub",
+    "ecosystems": [],
+    "countries": [
+      "GB"
+    ],
+    "official_website_url": "https://wiser.draytoncontrols.co.uk/collections/all-products-excluding-radiator-thermostats",
+    "sources": [
+      {
+        "_key": "drayton-wiser-hubr-3-channel-2nd-generation-src0",
+        "title": "Drayton Wiser official products collection",
+        "url": "https://wiser.draytoncontrols.co.uk/collections/all-products-excluding-radiator-thermostats",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|drayton-wiser|drayton-wiser-non-relay-hub-2nd-generation",
+    "name": "Drayton Wiser Non-relay Smart Home Hub (2nd Generation)",
+    "slug": "drayton-wiser-non-relay-hub-2nd-generation",
+    "brand_name": "Drayton Wiser",
+    "brand_slug": "drayton-wiser",
+    "model": "Non-relay Hub 2nd Generation",
+    "summary": "Wiser hub for shared heat sources or homes keeping existing boiler controls, enabling Wiser device automation without boiler relays.",
+    "product_type_slug": "smart-hub",
+    "ecosystems": [],
+    "countries": [
+      "GB"
+    ],
+    "official_website_url": "https://wiser.draytoncontrols.co.uk/collections/all-products-excluding-radiator-thermostats",
+    "sources": [
+      {
+        "_key": "drayton-wiser-non-relay-hub-2nd-generation-src0",
+        "title": "Drayton Wiser official products collection",
+        "url": "https://wiser.draytoncontrols.co.uk/collections/all-products-excluding-radiator-thermostats",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|drayton-wiser|drayton-wiser-smart-plug",
+    "name": "Drayton Wiser Smart Plug",
+    "slug": "drayton-wiser-smart-plug",
+    "brand_name": "Drayton Wiser",
+    "brand_slug": "drayton-wiser",
+    "model": "Smart Plug",
+    "summary": "Smart plug for app control and scheduling of electrical devices within a Wiser system, also boosting signal.",
+    "product_type_slug": "smart-plug",
+    "ecosystems": [],
+    "countries": [
+      "GB"
+    ],
+    "official_website_url": "https://wiser.draytoncontrols.co.uk/collections/all-products-excluding-radiator-thermostats",
+    "sources": [
+      {
+        "_key": "drayton-wiser-smart-plug-src0",
+        "title": "Drayton Wiser official products collection",
+        "url": "https://wiser.draytoncontrols.co.uk/collections/all-products-excluding-radiator-thermostats",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|drayton-wiser|drayton-wiser-electrical-heat-switch",
+    "name": "Drayton Wiser Electrical Heat Switch",
+    "slug": "drayton-wiser-electrical-heat-switch",
+    "brand_name": "Drayton Wiser",
+    "brand_slug": "drayton-wiser",
+    "model": "Electrical Heat Switch",
+    "summary": "Switch enabling Wiser app control of electric heaters and one zone of electric underfloor heating.",
+    "product_type_slug": "smart-switch",
+    "ecosystems": [],
+    "countries": [
+      "GB"
+    ],
+    "official_website_url": "https://wiser.draytoncontrols.co.uk/collections/all-products-excluding-radiator-thermostats",
+    "sources": [
+      {
+        "_key": "drayton-wiser-electrical-heat-switch-src0",
+        "title": "Drayton Wiser official products collection",
+        "url": "https://wiser.draytoncontrols.co.uk/collections/all-products-excluding-radiator-thermostats",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|drayton-wiser|drayton-wiser-underfloor-heating-controller",
+    "name": "Drayton Wiser Smart Underfloor Heating Controller",
+    "slug": "drayton-wiser-underfloor-heating-controller",
+    "brand_name": "Drayton Wiser",
+    "brand_slug": "drayton-wiser",
+    "model": "Underfloor Heating Controller",
+    "summary": "Controller enabling Wiser app control of water-based underfloor heating zones.",
+    "product_type_slug": "smart-thermostat",
+    "ecosystems": [],
+    "countries": [
+      "GB"
+    ],
+    "official_website_url": "https://wiser.draytoncontrols.co.uk/collections/all-products-excluding-radiator-thermostats",
+    "sources": [
+      {
+        "_key": "drayton-wiser-underfloor-heating-controller-src0",
+        "title": "Drayton Wiser official products collection",
+        "url": "https://wiser.draytoncontrols.co.uk/collections/all-products-excluding-radiator-thermostats",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|drayton-wiser|drayton-wiser-temperature-humidity-sensor",
+    "name": "Drayton Wiser Temperature and Humidity Sensor",
+    "slug": "drayton-wiser-temperature-humidity-sensor",
+    "brand_name": "Drayton Wiser",
+    "brand_slug": "drayton-wiser",
+    "model": "Temperature & Humidity Sensor",
+    "summary": "Battery sensor for remote temperature and humidity monitoring and Wiser automations; requires a 2nd Generation hub.",
+    "product_type_slug": "smart-sensor",
+    "ecosystems": [],
+    "countries": [
+      "GB"
+    ],
+    "official_website_url": "https://wiser.draytoncontrols.co.uk/collections/all-products-excluding-radiator-thermostats",
+    "sources": [
+      {
+        "_key": "drayton-wiser-temperature-humidity-sensor-src0",
+        "title": "Drayton Wiser official products collection",
+        "url": "https://wiser.draytoncontrols.co.uk/collections/all-products-excluding-radiator-thermostats",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|drayton-wiser|drayton-wiser-motion-sensor",
+    "name": "Drayton Wiser Motion Sensor",
+    "slug": "drayton-wiser-motion-sensor",
+    "brand_name": "Drayton Wiser",
+    "brand_slug": "drayton-wiser",
+    "model": "Motion Sensor",
+    "summary": "Motion sensor for Wiser security and lighting automations with compatible Wiser devices.",
+    "product_type_slug": "smart-sensor",
+    "ecosystems": [],
+    "countries": [
+      "GB"
+    ],
+    "official_website_url": "https://wiser.draytoncontrols.co.uk/collections/all-products-excluding-radiator-thermostats",
+    "sources": [
+      {
+        "_key": "drayton-wiser-motion-sensor-src0",
+        "title": "Drayton Wiser official products collection",
+        "url": "https://wiser.draytoncontrols.co.uk/collections/all-products-excluding-radiator-thermostats",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|drayton-wiser|drayton-wiser-window-door-sensor",
+    "name": "Drayton Wiser Window and Door Sensor",
+    "slug": "drayton-wiser-window-door-sensor",
+    "brand_name": "Drayton Wiser",
+    "brand_slug": "drayton-wiser",
+    "model": "Window & Door Sensor",
+    "summary": "Contact sensor for Wiser security and heating automations such as pausing heating when a window opens.",
+    "product_type_slug": "smart-sensor",
+    "ecosystems": [],
+    "countries": [
+      "GB"
+    ],
+    "official_website_url": "https://wiser.draytoncontrols.co.uk/collections/all-products-excluding-radiator-thermostats",
+    "sources": [
+      {
+        "_key": "drayton-wiser-window-door-sensor-src0",
+        "title": "Drayton Wiser official products collection",
+        "url": "https://wiser.draytoncontrols.co.uk/collections/all-products-excluding-radiator-thermostats",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|drayton-wiser|drayton-wiser-water-leakage-sensor",
+    "name": "Drayton Wiser Water Leakage Sensor",
+    "slug": "drayton-wiser-water-leakage-sensor",
+    "brand_name": "Drayton Wiser",
+    "brand_slug": "drayton-wiser",
+    "model": "Water Leakage Sensor",
+    "summary": "Leak sensor for Wiser safety monitoring and automations.",
+    "product_type_slug": "leak-detector",
+    "ecosystems": [],
+    "countries": [
+      "GB"
+    ],
+    "official_website_url": "https://wiser.draytoncontrols.co.uk/collections/all-products-excluding-radiator-thermostats",
+    "sources": [
+      {
+        "_key": "drayton-wiser-water-leakage-sensor-src0",
+        "title": "Drayton Wiser official products collection",
+        "url": "https://wiser.draytoncontrols.co.uk/collections/all-products-excluding-radiator-thermostats",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|drayton-wiser|drayton-wiser-battery-smoke-alarm",
+    "name": "Drayton Wiser Battery Smoke Alarm",
+    "slug": "drayton-wiser-battery-smoke-alarm",
+    "brand_name": "Drayton Wiser",
+    "brand_slug": "drayton-wiser",
+    "model": "Battery Smoke Alarm",
+    "summary": "Battery smoke alarm integrated with the Wiser system for safety monitoring.",
+    "product_type_slug": "security-system",
+    "ecosystems": [],
+    "countries": [
+      "GB"
+    ],
+    "official_website_url": "https://wiser.draytoncontrols.co.uk/collections/all-products-excluding-radiator-thermostats",
+    "sources": [
+      {
+        "_key": "drayton-wiser-battery-smoke-alarm-src0",
+        "title": "Drayton Wiser official products collection",
+        "url": "https://wiser.draytoncontrols.co.uk/collections/all-products-excluding-radiator-thermostats",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|drayton-wiser|drayton-wiser-power-micro-module",
+    "name": "Drayton Wiser Power Micro Module",
+    "slug": "drayton-wiser-power-micro-module",
+    "brand_name": "Drayton Wiser",
+    "brand_slug": "drayton-wiser",
+    "model": "Power Micro Module",
+    "summary": "In-wall module for smart control, scheduling, automation and energy monitoring of loads up to 3000W via a 2nd Generation hub.",
+    "product_type_slug": "smart-switch",
+    "ecosystems": [],
+    "countries": [
+      "GB"
+    ],
+    "official_website_url": "https://wiser.draytoncontrols.co.uk/collections/all-products-excluding-radiator-thermostats",
+    "sources": [
+      {
+        "_key": "drayton-wiser-power-micro-module-src0",
+        "title": "Drayton Wiser official products collection",
+        "url": "https://wiser.draytoncontrols.co.uk/collections/all-products-excluding-radiator-thermostats",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|drayton-wiser|drayton-wiser-dimmer-micro-module",
+    "name": "Drayton Wiser Dimmer Micro Module",
+    "slug": "drayton-wiser-dimmer-micro-module",
+    "brand_name": "Drayton Wiser",
+    "brand_slug": "drayton-wiser",
+    "model": "Dimmer Micro Module",
+    "summary": "In-wall module for smart dimming control of dimmable LED lighting via a 2nd Generation hub.",
+    "product_type_slug": "smart-dimmer",
+    "ecosystems": [],
+    "countries": [
+      "GB"
+    ],
+    "official_website_url": "https://wiser.draytoncontrols.co.uk/collections/all-products-excluding-radiator-thermostats",
+    "sources": [
+      {
+        "_key": "drayton-wiser-dimmer-micro-module-src0",
+        "title": "Drayton Wiser official products collection",
+        "url": "https://wiser.draytoncontrols.co.uk/collections/all-products-excluding-radiator-thermostats",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|drayton-wiser|drayton-wiser-shades-control-micro-module",
+    "name": "Drayton Wiser Shades Control Micro Module",
+    "slug": "drayton-wiser-shades-control-micro-module",
+    "brand_name": "Drayton Wiser",
+    "brand_slug": "drayton-wiser",
+    "model": "Shades Control Micro Module",
+    "summary": "In-wall module for smart control of motorised blinds, curtains, shutters and awnings via a 2nd Generation hub.",
+    "product_type_slug": "smart-controller",
+    "ecosystems": [],
+    "countries": [
+      "GB"
+    ],
+    "official_website_url": "https://wiser.draytoncontrols.co.uk/collections/all-products-excluding-radiator-thermostats",
+    "sources": [
+      {
+        "_key": "drayton-wiser-shades-control-micro-module-src0",
+        "title": "Drayton Wiser official products collection",
+        "url": "https://wiser.draytoncontrols.co.uk/collections/all-products-excluding-radiator-thermostats",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|drayton-wiser|drayton-wiser-remote-floor-sensor",
+    "name": "Drayton Wiser Remote Floor Sensor",
+    "slug": "drayton-wiser-remote-floor-sensor",
+    "brand_name": "Drayton Wiser",
+    "brand_slug": "drayton-wiser",
+    "model": "Remote Floor Sensor",
+    "summary": "Floor sensor used with the Wiser Electrical Heat Switch for one zone of electric underfloor heating.",
+    "product_type_slug": "smart-sensor",
+    "ecosystems": [],
+    "countries": [
+      "GB"
+    ],
+    "official_website_url": "https://wiser.draytoncontrols.co.uk/collections/all-products-excluding-radiator-thermostats",
+    "sources": [
+      {
+        "_key": "drayton-wiser-remote-floor-sensor-src0",
+        "title": "Drayton Wiser official products collection",
+        "url": "https://wiser.draytoncontrols.co.uk/collections/all-products-excluding-radiator-thermostats",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|homey|homey-pro-mini",
+    "name": "Homey Pro mini",
+    "slug": "homey-pro-mini",
+    "brand_name": "Homey",
+    "brand_slug": "homey",
+    "model": "Homey Pro mini",
+    "summary": "Compact local hub with built-in Ethernet, Zigbee, Thread and Matter; Homey Bridge adds Z-Wave, Bluetooth, 433 MHz and infrared.",
+    "product_type_slug": "smart-hub",
+    "ecosystems": [],
+    "countries": [],
+    "official_website_url": "https://homey.app/homey-pro-mini/",
+    "sources": [
+      {
+        "_key": "homey-pro-mini-src0",
+        "title": "Homey Pro mini official page",
+        "url": "https://homey.app/homey-pro-mini/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|homey|homey-energy-dongle",
+    "name": "Homey Energy Dongle",
+    "slug": "homey-energy-dongle",
+    "brand_name": "Homey",
+    "brand_slug": "homey",
+    "model": "Homey Energy Dongle",
+    "summary": "Dongle for real-time energy metering via a smart meter P1 port; meter and port compatibility must be checked.",
+    "product_type_slug": "energy-monitor",
+    "ecosystems": [],
+    "countries": [],
+    "official_website_url": "https://homey.app/homey-energy-dongle/",
+    "sources": [
+      {
+        "_key": "homey-energy-dongle-src0",
+        "title": "Homey Energy Dongle official page",
+        "url": "https://homey.app/homey-energy-dongle/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "entity_type": "product",
+    "identity_key": "product|homey|homey-pro-ethernet-adapter",
+    "name": "Homey Pro Ethernet Adapter",
+    "slug": "homey-pro-ethernet-adapter",
+    "brand_name": "Homey",
+    "brand_slug": "homey",
+    "model": "Homey Pro Ethernet Adapter",
+    "summary": "Adapter giving Homey Pro a wired Ethernet network connection.",
+    "product_type_slug": "home-automation-device",
+    "ecosystems": [],
+    "countries": [],
+    "official_website_url": "https://homey.app/homey-pro-ethernet-adapter/",
+    "sources": [
+      {
+        "_key": "homey-pro-ethernet-adapter-src0",
+        "title": "Homey Pro Ethernet Adapter official page",
+        "url": "https://homey.app/homey-pro-ethernet-adapter/",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ]
+  }
+]

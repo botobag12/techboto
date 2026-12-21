@@ -1,0 +1,1567 @@
+[
+ {
+  "_id": "product-profile-apple-homepod-2nd-generation",
+  "_type": "productProfile",
+  "title": "Apple HomePod (2nd generation)",
+  "slug": {
+   "_type": "slug",
+   "current": "apple-homepod-2nd-generation"
+  },
+  "brandSlug": "apple-homepod",
+  "productTypeSlug": "smart-hub",
+  "modelNumber": "HomePod (2nd generation)",
+  "summary": "Full-size Apple smart speaker and Apple Home hub with Siri, Thread, Matter and HomeKit accessory control, temperature and humidity sensing and Sound Recognition.",
+  "body": [
+   {
+    "_key": "apple-homepod-2nd-generation-h0",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "apple-homepod-2nd-generation-h0s",
+      "_type": "span",
+      "text": "Our assessment",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "apple-homepod-2nd-generation-p0",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "apple-homepod-2nd-generation-p0s",
+      "_type": "span",
+      "text": "We recommend the HomePod (2nd generation) as our pick for an Apple Home household that wants one device to be both the main room speaker and the home hub. Apple lists a high-excursion woofer, a five-tweeter beamforming array, room sensing and Spatial Audio, and as a hub it enables automations, remote access in the Home app, Matter and HomeKit accessory control and Thread networking. Built-in temperature and humidity sensing and Sound Recognition for smoke and carbon monoxide alarms add genuine smart-home value beyond music.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "apple-homepod-2nd-generation-h1",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "apple-homepod-2nd-generation-h1s",
+      "_type": "span",
+      "text": "What to check before you buy",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "apple-homepod-2nd-generation-p1",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "apple-homepod-2nd-generation-p1s",
+      "_type": "span",
+      "text": "Check that you are committed to Apple Home and Siri, because this is not an Alexa or Google Home hub, and that you have mains power and Wi-Fi where it will sit. Stereo pairing and Apple TV home-theatre use need additional compatible Apple hardware, and accessory control depends on each accessory supporting HomeKit or Matter. Confirm current regional availability and Siri language support before buying.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "ecosystems": [
+   "apple-home",
+   "matter",
+   "thread"
+  ],
+  "protocols": [
+   "Wi-Fi",
+   "Thread",
+   "Bluetooth",
+   "AirPlay"
+  ],
+  "compatibilityNotes": "Apple Home hub for HomeKit and Matter accessories, with Thread for compatible Thread accessories; Siri voice control subject to language and region. It does not act as an Alexa, Google Home or SmartThings hub. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible, and this profile does not override the checker.",
+  "setupRequirements": [
+   "Mains power",
+   "Wi-Fi network",
+   "iPhone or iPad for setup in the Home app",
+   "HomeKit or Matter accessories for smart-home control"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the HomePod (2nd generation) for Apple Home users who want high-fidelity audio and a Thread/Matter home hub in one mains-powered speaker, provided the household is centred on Siri and Apple devices.",
+   "bestFor": [
+    "Apple Home hub with Thread and Matter",
+    "Full-size speaker with room sensing and Spatial Audio",
+    "Temperature, humidity and Sound Recognition built in"
+   ],
+   "notFor": [
+    "Apple Home and Siri only, not Alexa or Google Home",
+    "Mains powered, not portable",
+    "Stereo and home-theatre setups need extra Apple hardware"
+   ]
+  },
+  "strengths": [
+   "Apple Home hub with Thread and Matter",
+   "Full-size speaker with room sensing and Spatial Audio",
+   "Temperature, humidity and Sound Recognition built in"
+  ],
+  "considerations": [
+   "Apple Home and Siri only, not Alexa or Google Home",
+   "Mains powered, not portable",
+   "Stereo and home-theatre setups need extra Apple hardware"
+  ],
+  "faqs": [
+   {
+    "_key": "apple-homepod-2nd-generation-faq0",
+    "question": "Does HomePod (2nd generation) work as a smart-home hub?",
+    "answer": "Yes. Apple lists it as a smart home hub for automations and remote access, with Matter compatibility and Thread for compatible accessories."
+   },
+   {
+    "_key": "apple-homepod-2nd-generation-faq1",
+    "question": "Does it have temperature and humidity sensing?",
+    "answer": "Yes, Apple lists a built-in temperature and humidity sensor that can also be used in automations."
+   },
+   {
+    "_key": "apple-homepod-2nd-generation-faq2",
+    "question": "Can it work with Alexa or Google Home?",
+    "answer": "No. Voice control is Siri and smart-home control is through Apple Home; it is not an Alexa or Google Home hub."
+   }
+  ],
+  "seoTitle": "Apple HomePod (2nd generation): Our Recommendation and Compatibility Checks",
+  "seoDescription": "Our verdict on the Apple HomePod (2nd generation): Apple Home hub, Thread and Matter control, sensing, setup requirements and checks before buying.",
+  "verificationStatus": "verified",
+  "lastVerifiedAt": "2026-12-21",
+  "listingTier": "detailed",
+  "workflowStatus": "approved",
+  "targetMarkets": [
+   "UK",
+   "US",
+   "international"
+  ],
+  "sources": [
+   {
+    "_key": "apple-homepod-2nd-generation-src0",
+    "title": "Apple HomePod (2nd generation) official product page",
+    "url": "https://www.apple.com/homepod-2nd-generation/",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "_id": "product-profile-apple-homepod-mini",
+  "_type": "productProfile",
+  "title": "Apple HomePod mini",
+  "slug": {
+   "_type": "slug",
+   "current": "apple-homepod-mini"
+  },
+  "brandSlug": "apple-homepod",
+  "productTypeSlug": "smart-hub",
+  "modelNumber": "HomePod mini",
+  "summary": "Compact Apple smart speaker and Apple Home hub with Siri, Thread networking for HomeKit and Matter accessories, AirPlay and stereo-pair support.",
+  "body": [
+   {
+    "_key": "apple-homepod-mini-h0",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "apple-homepod-mini-h0s",
+      "_type": "span",
+      "text": "Our assessment",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "apple-homepod-mini-p0",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "apple-homepod-mini-p0s",
+      "_type": "span",
+      "text": "We recommend the HomePod mini as a compact Apple Home hub for a bedroom, kitchen or desk, and it remains a sensible way to add Thread coverage and Siri control room by room. Apple specifies Thread networking for HomeKit- or Matter-enabled Thread accessories, AirPlay multiroom audio and stereo-pair capability. Our honest caveat for new buyers in late 2026 is that Apple has since launched HomePod mini 2, so we would choose the newer model where it is available at a similar price and treat the original mini as the pick only when it is discounted or already owned.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "apple-homepod-mini-h1",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "apple-homepod-mini-h1s",
+      "_type": "span",
+      "text": "What to check before you buy",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "apple-homepod-mini-p1",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "apple-homepod-mini-p1s",
+      "_type": "span",
+      "text": "Check which generation you are actually buying, because the original mini and HomePod mini 2 are different products, and confirm Siri language, mains power and Wi-Fi at the location. It is an Apple Home and Siri device, not an Alexa or Google Home hub, and Thread accessory support requires HomeKit- or Matter-enabled Thread accessories.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "ecosystems": [
+   "apple-home",
+   "matter",
+   "thread"
+  ],
+  "protocols": [
+   "Wi-Fi",
+   "Thread",
+   "Bluetooth 5.0",
+   "AirPlay"
+  ],
+  "compatibilityNotes": "Apple Home hub with Thread for HomeKit- or Matter-enabled Thread accessories only, per Apple Support; Siri and AirPlay for Apple devices. Not an Alexa or Google Home hub. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible, and this profile does not override the checker.",
+  "setupRequirements": [
+   "Mains power with the 20W adapter",
+   "Wi-Fi network",
+   "iPhone or iPad for setup",
+   "HomeKit or Matter accessories for smart-home control"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the HomePod mini as a compact Apple Home and Thread hub, with the condition that new buyers should compare it against the newer HomePod mini 2 before choosing.",
+   "bestFor": [
+    "Compact Apple Home hub with Thread",
+    "Siri control and AirPlay multiroom audio",
+    "Stereo-pair capable"
+   ],
+   "notFor": [
+    "Superseded by HomePod mini 2 for new buyers",
+    "Apple Home and Siri only",
+    "Mains powered, not portable"
+   ]
+  },
+  "strengths": [
+   "Compact Apple Home hub with Thread",
+   "Siri control and AirPlay multiroom audio",
+   "Stereo-pair capable"
+  ],
+  "considerations": [
+   "Superseded by HomePod mini 2 for new buyers",
+   "Apple Home and Siri only",
+   "Mains powered, not portable"
+  ],
+  "faqs": [
+   {
+    "_key": "apple-homepod-mini-faq0",
+    "question": "Is HomePod mini a Thread border router?",
+    "answer": "Apple lists Thread networking technology and states Thread accessories require a Thread-enabled home hub such as HomePod mini, for HomeKit- or Matter-enabled Thread accessories."
+   },
+   {
+    "_key": "apple-homepod-mini-faq1",
+    "question": "Should I buy the original mini or HomePod mini 2?",
+    "answer": "For a new purchase we would choose HomePod mini 2 where available; the original mini makes sense mainly at a discount or as an additional room hub."
+   },
+   {
+    "_key": "apple-homepod-mini-faq2",
+    "question": "Does it work with Alexa?",
+    "answer": "No. Voice control is Siri and smart-home control is through Apple Home."
+   }
+  ],
+  "seoTitle": "Apple HomePod mini: Our Recommendation and Compatibility Checks",
+  "seoDescription": "Our verdict on the Apple HomePod mini: compact Apple Home and Thread hub, how it compares with HomePod mini 2, and checks before buying.",
+  "verificationStatus": "verified",
+  "lastVerifiedAt": "2026-12-21",
+  "listingTier": "detailed",
+  "workflowStatus": "approved",
+  "targetMarkets": [
+   "UK",
+   "US",
+   "international"
+  ],
+  "sources": [
+   {
+    "_key": "apple-homepod-mini-src0",
+    "title": "Apple HomePod mini tech specs (Apple Support)",
+    "url": "https://support.apple.com/en-us/111914",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   },
+   {
+    "_key": "apple-homepod-mini-src1",
+    "title": "Apple HomePod official page",
+    "url": "https://www.apple.com/homepod-2nd-generation/",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "_id": "product-profile-samsung-smartthings-station",
+  "_type": "productProfile",
+  "title": "Samsung SmartThings Station",
+  "slug": {
+   "_type": "slug",
+   "current": "samsung-smartthings-station"
+  },
+  "brandSlug": "samsung-smartthings",
+  "productTypeSlug": "smart-hub",
+  "modelNumber": "EP-P9500",
+  "summary": "SmartThings hub with Matter, Thread and Zigbee support, a built-in Smart Button for routines and up to 15W wireless charging with a suitable adapter.",
+  "body": [
+   {
+    "_key": "samsung-smartthings-station-h0",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "samsung-smartthings-station-h0s",
+      "_type": "span",
+      "text": "Our assessment",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "samsung-smartthings-station-p0",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "samsung-smartthings-station-p0s",
+      "_type": "span",
+      "text": "We recommend the SmartThings Station as our pick for starting or extending a SmartThings home without a Samsung TV or appliance acting as hub. Samsung describes it as a hub supporting Matter and Thread alongside Wi-Fi and Zigbee devices, with a Smart Button that triggers routines by short, double or long press and SmartThings Find integration. The wireless charging pad makes it a device you keep on a bedside table or desk rather than hiding away, which suits a hub that also needs a sensible radio position.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "samsung-smartthings-station-h1",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "samsung-smartthings-station-h1s",
+      "_type": "span",
+      "text": "What to check before you buy",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "samsung-smartthings-station-p1",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "samsung-smartthings-station-p1s",
+      "_type": "span",
+      "text": "Check regional availability first, because Samsung launched the Station in selected markets including the US and Korea, and confirm whether the box includes a wall charger, since Samsung notes the charger may be sold separately and 15W fast charging needs a suitable Samsung or 25W-or-higher USB-C PD adapter. Samsung lists Matter and Zigbee device connection; if you own Z-Wave devices, verify support for your exact devices rather than assuming this hub covers them.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "ecosystems": [
+   "smartthings",
+   "matter",
+   "thread"
+  ],
+  "protocols": [
+   "Wi-Fi",
+   "Thread",
+   "Zigbee",
+   "Matter",
+   "Bluetooth"
+  ],
+  "compatibilityNotes": "SmartThings hub for Matter, Thread, Wi-Fi and Zigbee devices registered in the SmartThings app with a Samsung account; device connection availability varies by model, per Samsung. Z-Wave support is not listed by Samsung for this model. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible, and this profile does not override the checker.",
+  "setupRequirements": [
+   "USB-C power, with a suitable adapter for 15W charging",
+   "Wi-Fi network",
+   "SmartThings app and Samsung account",
+   "Matter, Thread, Zigbee or Wi-Fi devices to connect"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the SmartThings Station for SmartThings households wanting Matter, Thread and Zigbee in one hub with a physical routine button, provided it is sold in your region and your devices match its listed radios.",
+   "bestFor": [
+    "Matter, Thread, Zigbee and Wi-Fi hub in one",
+    "Smart Button triggers three routine types",
+    "Wireless charging up to 15W with suitable adapter"
+   ],
+   "notFor": [
+    "Regional availability is limited; check before buying",
+    "Wall charger may be sold separately",
+    "Z-Wave support not listed by Samsung"
+   ]
+  },
+  "strengths": [
+   "Matter, Thread, Zigbee and Wi-Fi hub in one",
+   "Smart Button triggers three routine types",
+   "Wireless charging up to 15W with suitable adapter"
+  ],
+  "considerations": [
+   "Regional availability is limited; check before buying",
+   "Wall charger may be sold separately",
+   "Z-Wave support not listed by Samsung"
+  ],
+  "faqs": [
+   {
+    "_key": "samsung-smartthings-station-faq0",
+    "question": "What radios does the SmartThings Station support?",
+    "answer": "Samsung lists Matter and Thread support alongside Wi-Fi and Zigbee devices, connected through the SmartThings app."
+   },
+   {
+    "_key": "samsung-smartthings-station-faq1",
+    "question": "Does it include a charger?",
+    "answer": "Samsung's manual notes the charger may be sold separately depending on the product purchased, and 15W charging needs a suitable adapter."
+   },
+   {
+    "_key": "samsung-smartthings-station-faq2",
+    "question": "What does the Smart Button do?",
+    "answer": "It activates SmartThings routines, with different actions for a short press, double press and long press."
+   }
+  ],
+  "seoTitle": "Samsung SmartThings Station: Our Recommendation and Compatibility Checks",
+  "seoDescription": "Our verdict on the Samsung SmartThings Station hub: Matter, Thread and Zigbee support, Smart Button, charging and regional checks before buying.",
+  "verificationStatus": "verified",
+  "lastVerifiedAt": "2026-12-21",
+  "listingTier": "detailed",
+  "workflowStatus": "approved",
+  "targetMarkets": [
+   "UK",
+   "US",
+   "international"
+  ],
+  "sources": [
+   {
+    "_key": "samsung-smartthings-station-src0",
+    "title": "Samsung Newsroom: SmartThings Station launch",
+    "url": "https://news.samsung.com/uk/samsung-unveils-smartthings-station-at-ces-2023-making-smarter-homes-accessible-for-everyone",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   },
+   {
+    "_key": "samsung-smartthings-station-src1",
+    "title": "Samsung SmartThings Station user manual EP-P9500",
+    "url": "https://downloadcenter.samsung.com/content/UM/202301/20230126114319458/EP-P9500_UM_GLOBAL_Type_Rev.1.0_230117.pdf",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "_id": "product-profile-samsung-smartthings-dongle-vg-stdb10a",
+  "_type": "productProfile",
+  "title": "Samsung SmartThings Dongle",
+  "slug": {
+   "_type": "slug",
+   "current": "samsung-smartthings-dongle-vg-stdb10a"
+  },
+  "brandSlug": "samsung-smartthings",
+  "productTypeSlug": "home-automation-device",
+  "modelNumber": "VG-STDB10A",
+  "summary": "USB dongle that lets a compatible Samsung TV act as a SmartThings hub for Zigbee and Thread devices, set up through the SmartThings app.",
+  "body": [
+   {
+    "_key": "samsung-smartthings-dongle-vg-stdb10a-h0",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "samsung-smartthings-dongle-vg-stdb10a-h0s",
+      "_type": "span",
+      "text": "Our assessment",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "samsung-smartthings-dongle-vg-stdb10a-p0",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "samsung-smartthings-dongle-vg-stdb10a-p0s",
+      "_type": "span",
+      "text": "We recommend the SmartThings Dongle only for owners of a compatible Samsung TV who want that TV to become their SmartThings hub without buying a separate hub. Samsung states it connects Zigbee devices from Works With SmartThings devices through the TV, with Thread support listed on Samsung's US product page, using the included USB cable. For everyone else, our pick is a standalone hub such as the SmartThings Station, because this dongle does nothing without the right television.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "samsung-smartthings-dongle-vg-stdb10a-h1",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "samsung-smartthings-dongle-vg-stdb10a-h1s",
+      "_type": "span",
+      "text": "What to check before you buy",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "samsung-smartthings-dongle-vg-stdb10a-p1",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "samsung-smartthings-dongle-vg-stdb10a-p1s",
+      "_type": "span",
+      "text": "Check your exact TV model and year against Samsung's compatibility list before buying; Samsung lists examples such as 2022 BU8000 and above and specified later ranges, varying by region. You also need the SmartThings app, a Samsung account and network connection, and hub availability depends on the TV, so consider whether the TV stays powered and in place.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "ecosystems": [
+   "smartthings",
+   "thread"
+  ],
+  "protocols": [
+   "Zigbee",
+   "Thread",
+   "USB"
+  ],
+  "compatibilityNotes": "Works only with compatible Samsung TV models listed by Samsung for your region, with the SmartThings app and a Samsung account; connects compatible Zigbee and Thread devices through the TV as hub. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible, and this profile does not override the checker.",
+  "setupRequirements": [
+   "Compatible Samsung TV model",
+   "Included USB cable connection to the TV",
+   "SmartThings app and Samsung account",
+   "Wi-Fi or network connection for the TV"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the SmartThings Dongle only if you already own a Samsung TV on Samsung's compatibility list and want it to act as your SmartThings hub; otherwise choose a standalone hub.",
+   "bestFor": [
+    "Turns a compatible Samsung TV into a SmartThings hub",
+    "Zigbee and Thread device support via the TV",
+    "USB cable included"
+   ],
+   "notFor": [
+    "Useless without a compatible Samsung TV model",
+    "Compatibility varies by TV year, range and region",
+    "Hub depends on the TV staying in place and powered"
+   ]
+  },
+  "strengths": [
+   "Turns a compatible Samsung TV into a SmartThings hub",
+   "Zigbee and Thread device support via the TV",
+   "USB cable included"
+  ],
+  "considerations": [
+   "Useless without a compatible Samsung TV model",
+   "Compatibility varies by TV year, range and region",
+   "Hub depends on the TV staying in place and powered"
+  ],
+  "faqs": [
+   {
+    "_key": "samsung-smartthings-dongle-vg-stdb10a-faq0",
+    "question": "Which TVs work with the SmartThings Dongle?",
+    "answer": "Only compatible Samsung models listed by Samsung for your region, for example 2022 BU8000 and above in Samsung's Australian listing; check your exact model."
+   },
+   {
+    "_key": "samsung-smartthings-dongle-vg-stdb10a-faq1",
+    "question": "Do I need a separate hub as well?",
+    "answer": "No, the point of the dongle is that the compatible TV acts as the SmartThings hub for Zigbee and Thread devices."
+   },
+   {
+    "_key": "samsung-smartthings-dongle-vg-stdb10a-faq2",
+    "question": "What else do I need?",
+    "answer": "The SmartThings app, a Samsung account and a network connection, per Samsung."
+   }
+  ],
+  "seoTitle": "Samsung SmartThings Dongle: Our Recommendation and Compatibility Checks",
+  "seoDescription": "Our verdict on the Samsung SmartThings Dongle VG-STDB10A: which TVs it works with, Zigbee and Thread support, and checks before buying.",
+  "verificationStatus": "verified",
+  "lastVerifiedAt": "2026-12-21",
+  "listingTier": "detailed",
+  "workflowStatus": "approved",
+  "targetMarkets": [
+   "UK",
+   "US",
+   "international"
+  ],
+  "sources": [
+   {
+    "_key": "samsung-smartthings-dongle-vg-stdb10a-src0",
+    "title": "Samsung Australia SmartThings Dongle VG-STDB10A",
+    "url": "https://www.samsung.com/au/tv-accessories/smartthings-dongle-vg-stdb10a-xy/",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   },
+   {
+    "_key": "samsung-smartthings-dongle-vg-stdb10a-src1",
+    "title": "Samsung Singapore SmartThings Dongle VG-STDB10A",
+    "url": "https://www.samsung.com/sg/tv-accessories/smartthings-dongle-vg-stdb10a-xy/",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "_id": "product-profile-ecobee-smart-thermostat-premium",
+  "_type": "productProfile",
+  "title": "ecobee Smart Thermostat Premium",
+  "slug": {
+   "_type": "slug",
+   "current": "ecobee-smart-thermostat-premium"
+  },
+  "brandSlug": "ecobee",
+  "productTypeSlug": "smart-thermostat",
+  "modelNumber": "Smart Thermostat Premium",
+  "summary": "Flagship ecobee thermostat for 24V North American HVAC systems, with radar occupancy sensing, indoor air quality monitoring, a SmartSensor in the box and Siri or Alexa built in.",
+  "body": [
+   {
+    "_key": "ecobee-smart-thermostat-premium-h0",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "ecobee-smart-thermostat-premium-h0s",
+      "_type": "span",
+      "text": "Our assessment",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "ecobee-smart-thermostat-premium-p0",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "ecobee-smart-thermostat-premium-p0s",
+      "_type": "span",
+      "text": "We recommend the Smart Thermostat Premium as our pick for a North American 24V heating and cooling system when you want the thermostat to do more than hold a schedule. ecobee positions it as its most advanced thermostat, with a SmartSensor included, a built-in indoor air quality monitor, radar occupancy sensing and a choice of Siri or Alexa built in. It is the ecobee we would choose for homes with rooms that run hot or cold, because the included room sensor addresses that directly.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "ecobee-smart-thermostat-premium-h1",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "ecobee-smart-thermostat-premium-h1s",
+      "_type": "span",
+      "text": "What to check before you buy",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "ecobee-smart-thermostat-premium-p1",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "ecobee-smart-thermostat-premium-p1s",
+      "_type": "span",
+      "text": "Check that your system is a compatible 24V system and not line-voltage electric baseboard, whether you have a C wire or will use the included Power Extender Kit, and your accessory wiring, because Premium supports one 1-wire or one 2-wire accessory. Built-in Siri needs a compatible Apple home hub such as a HomePod, and ecobee is a North American product, so UK and European boiler homes should look at a thermostat made for their heating system instead.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "ecosystems": [
+   "alexa",
+   "apple-home",
+   "google-home",
+   "smartthings"
+  ],
+  "protocols": [
+   "Wi-Fi"
+  ],
+  "compatibilityNotes": "ecobee lists Apple HomeKit, Amazon Alexa, Google Assistant and Samsung SmartThings integrations; built-in voice is a choice of Siri (requiring a compatible Apple home hub) or Alexa. For compatible 24V HVAC systems only, not line-voltage heating. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible, and this profile does not override the checker.",
+  "setupRequirements": [
+   "Compatible 24V HVAC system",
+   "C wire or included Power Extender Kit",
+   "Wi-Fi network and ecobee app",
+   "Apple home hub if using built-in Siri"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the ecobee Smart Thermostat Premium for compatible North American 24V systems where the included SmartSensor, air quality monitoring and built-in voice justify choosing it over the Enhanced.",
+   "bestFor": [
+    "SmartSensor included for hot and cold rooms",
+    "Air quality monitor and radar occupancy sensing",
+    "Siri or Alexa built in"
+   ],
+   "notFor": [
+    "North American 24V systems only, not UK/EU boilers",
+    "Not for line-voltage electric baseboard heating",
+    "Built-in Siri needs an Apple home hub"
+   ]
+  },
+  "strengths": [
+   "SmartSensor included for hot and cold rooms",
+   "Air quality monitor and radar occupancy sensing",
+   "Siri or Alexa built in"
+  ],
+  "considerations": [
+   "North American 24V systems only, not UK/EU boilers",
+   "Not for line-voltage electric baseboard heating",
+   "Built-in Siri needs an Apple home hub"
+  ],
+  "faqs": [
+   {
+    "_key": "ecobee-smart-thermostat-premium-faq0",
+    "question": "Does the Premium include a room sensor?",
+    "answer": "Yes, ecobee lists a SmartSensor included in the box with the Smart Thermostat Premium."
+   },
+   {
+    "_key": "ecobee-smart-thermostat-premium-faq1",
+    "question": "Do I need a C wire?",
+    "answer": "It is powered at 24V through the C wire, or the included Power Extender Kit can be used in most homes without one; check your wiring first."
+   },
+   {
+    "_key": "ecobee-smart-thermostat-premium-faq2",
+    "question": "Can I use it with a UK boiler?",
+    "answer": "No. ecobee thermostats are made for North American 24V HVAC systems; UK and European homes need a thermostat designed for their boiler system."
+   }
+  ],
+  "seoTitle": "ecobee Smart Thermostat Premium: Our Recommendation and Compatibility Checks",
+  "seoDescription": "Our verdict on the ecobee Smart Thermostat Premium: SmartSensor, air quality monitoring, built-in Siri or Alexa, wiring and regional checks.",
+  "verificationStatus": "verified",
+  "lastVerifiedAt": "2026-12-21",
+  "listingTier": "detailed",
+  "workflowStatus": "approved",
+  "targetMarkets": [
+   "UK",
+   "US",
+   "international"
+  ],
+  "sources": [
+   {
+    "_key": "ecobee-smart-thermostat-premium-src0",
+    "title": "ecobee all products official page",
+    "url": "https://www.ecobee.com/en-us/all-products/",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   },
+   {
+    "_key": "ecobee-smart-thermostat-premium-src1",
+    "title": "ecobee smart thermostats official page",
+    "url": "https://www.ecobee.com/en-us/smart-thermostats/",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "_id": "product-profile-ecobee-smart-thermostat-enhanced",
+  "_type": "productProfile",
+  "title": "ecobee Smart Thermostat Enhanced",
+  "slug": {
+   "_type": "slug",
+   "current": "ecobee-smart-thermostat-enhanced"
+  },
+  "brandSlug": "ecobee",
+  "productTypeSlug": "smart-thermostat",
+  "modelNumber": "Smart Thermostat Enhanced",
+  "summary": "ecobee thermostat for 24V North American HVAC systems with radar occupancy sensing, a large touchscreen and Power Extender Kit included, without built-in voice or air quality monitoring.",
+  "body": [
+   {
+    "_key": "ecobee-smart-thermostat-enhanced-h0",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "ecobee-smart-thermostat-enhanced-h0s",
+      "_type": "span",
+      "text": "Our assessment",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "ecobee-smart-thermostat-enhanced-p0",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "ecobee-smart-thermostat-enhanced-p0s",
+      "_type": "span",
+      "text": "We recommend the Smart Thermostat Enhanced as our pick for a compatible North American 24V system when you want ecobee's occupancy-aware scheduling without paying for features you will not use. It keeps the Premium's radar occupancy sensing and large touchscreen and includes the Power Extender Kit for homes without a C wire, while dropping the air quality monitor, built-in speaker and included SmartSensor. If you already control heating by voice through a separate speaker, that trade-off is the right one.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "ecobee-smart-thermostat-enhanced-h1",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "ecobee-smart-thermostat-enhanced-h1s",
+      "_type": "span",
+      "text": "What to check before you buy",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "ecobee-smart-thermostat-enhanced-p1",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "ecobee-smart-thermostat-enhanced-p1s",
+      "_type": "span",
+      "text": "Check 24V system and wiring compatibility, including that Enhanced supports one 1-wire HVAC accessory and fewer auxiliary heat stages than the Premium on heat pumps, and whether you have a C wire or will fit the included Power Extender Kit. There is no built-in voice assistant, and ecobee is not made for UK or European boiler systems.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "ecosystems": [
+   "alexa",
+   "apple-home",
+   "google-home",
+   "smartthings"
+  ],
+  "protocols": [
+   "Wi-Fi"
+  ],
+  "compatibilityNotes": "ecobee lists Apple HomeKit, Amazon Alexa, Google Assistant and Samsung SmartThings integrations, controlled by voice through a separate speaker because there is no built-in voice assistant. For compatible 24V HVAC systems only. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible, and this profile does not override the checker.",
+  "setupRequirements": [
+   "Compatible 24V HVAC system",
+   "C wire or included Power Extender Kit",
+   "Wi-Fi network and ecobee app",
+   "Optional SmartSensor sold separately"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the ecobee Smart Thermostat Enhanced for compatible North American 24V systems where radar occupancy sensing matters more than built-in voice, air quality monitoring or an included room sensor.",
+   "bestFor": [
+    "Radar occupancy sensing without the Premium extras",
+    "Power Extender Kit included for no-C-wire homes",
+    "Works with major voice ecosystems via separate speakers"
+   ],
+   "notFor": [
+    "No built-in voice assistant or air quality monitor",
+    "SmartSensor sold separately",
+    "North American 24V systems only"
+   ]
+  },
+  "strengths": [
+   "Radar occupancy sensing without the Premium extras",
+   "Power Extender Kit included for no-C-wire homes",
+   "Works with major voice ecosystems via separate speakers"
+  ],
+  "considerations": [
+   "No built-in voice assistant or air quality monitor",
+   "SmartSensor sold separately",
+   "North American 24V systems only"
+  ],
+  "faqs": [
+   {
+    "_key": "ecobee-smart-thermostat-enhanced-faq0",
+    "question": "What do I give up versus the Premium?",
+    "answer": "The built-in air quality monitor, built-in Siri or Alexa speaker and the included SmartSensor; radar occupancy sensing remains."
+   },
+   {
+    "_key": "ecobee-smart-thermostat-enhanced-faq1",
+    "question": "Does it work without a C wire?",
+    "answer": "The included Power Extender Kit covers most homes without a C wire; check your existing wiring against ecobee's requirements first."
+   },
+   {
+    "_key": "ecobee-smart-thermostat-enhanced-faq2",
+    "question": "Does it have a microphone?",
+    "answer": "No built-in voice assistant is listed; use Alexa, Google Assistant or Siri through a separate device."
+   }
+  ],
+  "seoTitle": "ecobee Smart Thermostat Enhanced: Our Recommendation and Compatibility Checks",
+  "seoDescription": "Our verdict on the ecobee Smart Thermostat Enhanced: radar occupancy sensing, wiring, what it drops versus Premium, and checks before buying.",
+  "verificationStatus": "verified",
+  "lastVerifiedAt": "2026-12-21",
+  "listingTier": "detailed",
+  "workflowStatus": "approved",
+  "targetMarkets": [
+   "UK",
+   "US",
+   "international"
+  ],
+  "sources": [
+   {
+    "_key": "ecobee-smart-thermostat-enhanced-src0",
+    "title": "ecobee all products official page",
+    "url": "https://www.ecobee.com/en-us/all-products/",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   },
+   {
+    "_key": "ecobee-smart-thermostat-enhanced-src1",
+    "title": "ecobee smart thermostats official page",
+    "url": "https://www.ecobee.com/en-us/smart-thermostats/",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "_id": "product-profile-tado-smart-thermostat-x-2nd-gen",
+  "_type": "productProfile",
+  "title": "tado Smart Thermostat X (2nd gen)",
+  "slug": {
+   "_type": "slug",
+   "current": "tado-smart-thermostat-x-2nd-gen"
+  },
+  "brandSlug": "tado",
+  "productTypeSlug": "smart-thermostat",
+  "modelNumber": "Smart Thermostat X (2nd gen)",
+  "summary": "Wired Matter-over-Thread room thermostat for boilers, heat pumps and water-based underfloor heating, using relay or OpenTherm control via a Thread border router.",
+  "body": [
+   {
+    "_key": "tado-smart-thermostat-x-2nd-gen-h0",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "tado-smart-thermostat-x-2nd-gen-h0s",
+      "_type": "span",
+      "text": "Our assessment",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "tado-smart-thermostat-x-2nd-gen-p0",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "tado-smart-thermostat-x-2nd-gen-p0s",
+      "_type": "span",
+      "text": "We recommend the Smart Thermostat X (2nd gen) as our pick for a UK or European home with a wired room thermostat that wants Matter over Thread rather than a closed radio system. tado states the X range works with most boilers and heat pumps via relay or OpenTherm and with water-based underfloor heating, and Matter support means it can sit alongside Apple Home, Google Home and Alexa rather than only in the tado app. It is the thermostat we would build a tado X radiator system around.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "tado-smart-thermostat-x-2nd-gen-h1",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "tado-smart-thermostat-x-2nd-gen-h1s",
+      "_type": "span",
+      "text": "What to check before you buy",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "tado-smart-thermostat-x-2nd-gen-p1",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "tado-smart-thermostat-x-2nd-gen-p1s",
+      "_type": "span",
+      "text": "Check your boiler or heat pump interface and existing thermostat wiring with tado's compatibility tools, and plan your Thread border router: the wired thermostat needs a Bridge X or another compatible Thread border router for app communication. tado X devices are not compatible with tado V3+ devices, and some app features sit in the optional AI Assist subscription, so check which features are free before buying.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "ecosystems": [
+   "matter",
+   "thread",
+   "apple-home",
+   "google-home",
+   "alexa"
+  ],
+  "protocols": [
+   "Matter",
+   "Thread"
+  ],
+  "compatibilityNotes": "Matter over Thread device requiring a Bridge X or other compatible Thread border router for app communication; tado X is not compatible with tado V3+ devices. Heating interface is relay or OpenTherm depending on system. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible, and this profile does not override the checker.",
+  "setupRequirements": [
+   "Compatible boiler, heat pump or underfloor heating system",
+   "Bridge X or compatible Thread border router",
+   "Wi-Fi network and tado app",
+   "Existing wired thermostat position or suitable wiring"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the tado Smart Thermostat X (2nd gen) for compatible UK and European wired-thermostat homes that want Matter over Thread heating control, provided a Thread border router is planned and no V3+ devices need to work with it.",
+   "bestFor": [
+    "Matter over Thread, not a closed radio",
+    "Relay and OpenTherm boiler control",
+    "Works as the centre of a tado X radiator system"
+   ],
+   "notFor": [
+    "Needs Bridge X or another Thread border router",
+    "Not compatible with tado V3+ devices",
+    "Some app features need the AI Assist subscription"
+   ]
+  },
+  "strengths": [
+   "Matter over Thread, not a closed radio",
+   "Relay and OpenTherm boiler control",
+   "Works as the centre of a tado X radiator system"
+  ],
+  "considerations": [
+   "Needs Bridge X or another Thread border router",
+   "Not compatible with tado V3+ devices",
+   "Some app features need the AI Assist subscription"
+  ],
+  "faqs": [
+   {
+    "_key": "tado-smart-thermostat-x-2nd-gen-faq0",
+    "question": "Does it need a Bridge X?",
+    "answer": "It needs a Bridge X or another compatible Thread border router for app communication; starter kits include the Bridge X."
+   },
+   {
+    "_key": "tado-smart-thermostat-x-2nd-gen-faq1",
+    "question": "Will it work with my tado V3+ devices?",
+    "answer": "No. tado states tado X devices do not work directly with V3+ devices."
+   },
+   {
+    "_key": "tado-smart-thermostat-x-2nd-gen-faq2",
+    "question": "Which heating systems does it support?",
+    "answer": "tado lists most boilers and heat pumps via relay or OpenTherm, plus water-based underfloor heating; check your exact system with tado before buying."
+   }
+  ],
+  "seoTitle": "tado Smart Thermostat X (2nd gen): Our Recommendation and Compatibility Checks",
+  "seoDescription": "Our verdict on the tado Smart Thermostat X (2nd gen): Matter over Thread, boiler compatibility, Bridge X requirement and checks before buying.",
+  "verificationStatus": "verified",
+  "lastVerifiedAt": "2026-12-21",
+  "listingTier": "detailed",
+  "workflowStatus": "approved",
+  "targetMarkets": [
+   "UK",
+   "US",
+   "international"
+  ],
+  "sources": [
+   {
+    "_key": "tado-smart-thermostat-x-2nd-gen-src0",
+    "title": "tado official UK shop",
+    "url": "https://shop.tado.com/en-gb",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   },
+   {
+    "_key": "tado-smart-thermostat-x-2nd-gen-src1",
+    "title": "tado X range official press release",
+    "url": "https://www.tado.com/en/press/tado-x-drive-future-of-intelligent-energy-management",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "_id": "product-profile-tado-smart-radiator-thermostat-x",
+  "_type": "productProfile",
+  "title": "tado Smart Radiator Thermostat X",
+  "slug": {
+   "_type": "slug",
+   "current": "tado-smart-radiator-thermostat-x"
+  },
+  "brandSlug": "tado",
+  "productTypeSlug": "smart-thermostat",
+  "modelNumber": "Smart Radiator Thermostat X",
+  "summary": "Battery Matter-over-Thread thermostatic radiator valve head with a rechargeable USB-C battery pack, controlled in the tado app via a Thread border router.",
+  "body": [
+   {
+    "_key": "tado-smart-radiator-thermostat-x-h0",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "tado-smart-radiator-thermostat-x-h0s",
+      "_type": "span",
+      "text": "Our assessment",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "tado-smart-radiator-thermostat-x-p0",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "tado-smart-radiator-thermostat-x-p0s",
+      "_type": "span",
+      "text": "We recommend the Smart Radiator Thermostat X as our pick for room-by-room radiator control in a tado X home, because it brings each radiator into the same Matter-over-Thread system as the main thermostat instead of leaving rooms to a manual valve. tado lists a removable rechargeable battery pack charged by USB-C, so there are no disposable batteries to keep replacing, and app control with schedules per room. It earns its place most in homes where some rooms overheat while others stay cold.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "tado-smart-radiator-thermostat-x-h1",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "tado-smart-radiator-thermostat-x-h1s",
+      "_type": "span",
+      "text": "What to check before you buy",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "tado-smart-radiator-thermostat-x-p1",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "tado-smart-radiator-thermostat-x-p1s",
+      "_type": "span",
+      "text": "Check that your radiator valves are thermostatic valves the X head can fit, using tado's compatibility guidance and adapters, and that you have a Bridge X or another compatible Thread border router within range. It belongs to the tado X system and is not compatible with V3+ devices, and full boiler demand control depends on the rest of your tado X setup.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "ecosystems": [
+   "matter",
+   "thread",
+   "apple-home",
+   "google-home",
+   "alexa"
+  ],
+  "protocols": [
+   "Matter",
+   "Thread"
+  ],
+  "compatibilityNotes": "Matter over Thread radiator thermostat requiring a Bridge X or other compatible Thread border router; part of tado X and not compatible with tado V3+ devices. Valve fit depends on the existing thermostatic radiator valve and adapter. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible, and this profile does not override the checker.",
+  "setupRequirements": [
+   "Thermostatic radiator valve it can fit, with adapter if needed",
+   "Bridge X or compatible Thread border router",
+   "tado app and Wi-Fi network",
+   "USB-C cable for charging the battery pack"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the tado Smart Radiator Thermostat X for room-by-room control in a tado X system, provided your radiator valves fit and a Thread border router is in range.",
+   "bestFor": [
+    "Room-by-room schedules in the tado app",
+    "Rechargeable USB-C battery pack",
+    "Matter over Thread within tado X"
+   ],
+   "notFor": [
+    "Valve fit must be checked per radiator",
+    "Needs a Thread border router in range",
+    "Not compatible with tado V3+ devices"
+   ]
+  },
+  "strengths": [
+   "Room-by-room schedules in the tado app",
+   "Rechargeable USB-C battery pack",
+   "Matter over Thread within tado X"
+  ],
+  "considerations": [
+   "Valve fit must be checked per radiator",
+   "Needs a Thread border router in range",
+   "Not compatible with tado V3+ devices"
+  ],
+  "faqs": [
+   {
+    "_key": "tado-smart-radiator-thermostat-x-faq0",
+    "question": "Does it need disposable batteries?",
+    "answer": "No. tado lists a removable rechargeable battery pack charged with a USB-C cable."
+   },
+   {
+    "_key": "tado-smart-radiator-thermostat-x-faq1",
+    "question": "Does it work without a Bridge X?",
+    "answer": "It requires a Bridge X or another compatible Thread border router."
+   },
+   {
+    "_key": "tado-smart-radiator-thermostat-x-faq2",
+    "question": "Will it fit my radiator?",
+    "answer": "Only if the existing thermostatic valve matches tado's supported fittings or adapters; check each radiator before ordering."
+   }
+  ],
+  "seoTitle": "tado Smart Radiator Thermostat X: Our Recommendation and Compatibility Checks",
+  "seoDescription": "Our verdict on the tado Smart Radiator Thermostat X: Matter over Thread room control, valve fit, charging and checks before buying.",
+  "verificationStatus": "verified",
+  "lastVerifiedAt": "2026-12-21",
+  "listingTier": "detailed",
+  "workflowStatus": "approved",
+  "targetMarkets": [
+   "UK",
+   "US",
+   "international"
+  ],
+  "sources": [
+   {
+    "_key": "tado-smart-radiator-thermostat-x-src0",
+    "title": "tado Smart Radiator Thermostat X official UK product page",
+    "url": "https://shop.tado.com/en-gb/products/smart-radiator-thermostat-x",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   },
+   {
+    "_key": "tado-smart-radiator-thermostat-x-src1",
+    "title": "tado official UK shop",
+    "url": "https://shop.tado.com/en-gb",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "_id": "product-profile-netatmo-wireless-thermostat-original",
+  "_type": "productProfile",
+  "title": "Netatmo Wireless Thermostat ORIGINAL",
+  "slug": {
+   "_type": "slug",
+   "current": "netatmo-wireless-thermostat-original"
+  },
+  "brandSlug": "netatmo",
+  "productTypeSlug": "smart-thermostat",
+  "modelNumber": "Wireless Thermostat ORIGINAL",
+  "summary": "Wireless thermostat with Thermo Link receiver and Thermo Hub gateway for individual boilers and air-water heat pumps, with Matter compatibility via the certified Thermo Hub.",
+  "body": [
+   {
+    "_key": "netatmo-wireless-thermostat-original-h0",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "netatmo-wireless-thermostat-original-h0s",
+      "_type": "span",
+      "text": "Our assessment",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "netatmo-wireless-thermostat-original-p0",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "netatmo-wireless-thermostat-original-p0s",
+      "_type": "span",
+      "text": "We recommend the Wireless Thermostat ORIGINAL as our pick for a European home with an individual boiler where running a thermostat cable is impractical. Netatmo lists compatibility with most individual boilers and air-water heat pumps, a Thermo Link wireless receiver at the boiler and a Thermo Hub gateway included in the pack, with Matter compatibility via that certified hub so heating can join Apple Home, Google Home, Alexa or SmartThings. Scheduling, anticipation and Eco-Assist geolocation alerts are handled in the Home + Control app.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "netatmo-wireless-thermostat-original-h1",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "netatmo-wireless-thermostat-original-h1s",
+      "_type": "span",
+      "text": "What to check before you buy",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "netatmo-wireless-thermostat-original-p1",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "netatmo-wireless-thermostat-original-p1s",
+      "_type": "span",
+      "text": "Check your heating system against Netatmo's compatibility checker, including the 2-wire dry-contact switching limits Netatmo publishes, and where the Thermo Hub and Thermo Link will sit for power and radio range. Matter features come through the Thermo Hub rather than the thermostat alone, and regional availability of the ORIGINAL range should be confirmed before ordering.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "ecosystems": [
+   "matter",
+   "apple-home",
+   "google-home",
+   "alexa",
+   "smartthings"
+  ],
+  "protocols": [
+   "Wi-Fi",
+   "Matter"
+  ],
+  "compatibilityNotes": "Matter compatibility is via the certified Thermo Hub included in the pack, integrating with Apple Home, Google Home, Alexa and SmartThings per Netatmo; the thermostat itself connects through the Thermo Link receiver. Heating compatibility is 2-wire dry-contact within Netatmo's published switching limits. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible, and this profile does not override the checker.",
+  "setupRequirements": [
+   "Compatible individual boiler or air-water heat pump",
+   "Thermo Link receiver wired at the heating system",
+   "Thermo Hub plugged in for gateway and Matter",
+   "Wi-Fi network and Home + Control app"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the Netatmo Wireless Thermostat ORIGINAL for compatible European individual-boiler homes that need wireless placement and want Matter through the included Thermo Hub, subject to Netatmo's compatibility check.",
+   "bestFor": [
+    "Wireless placement with Thermo Link receiver",
+    "Matter via the included Thermo Hub",
+    "Scheduling and Eco-Assist in Home + Control"
+   ],
+   "notFor": [
+    "Matter depends on the Thermo Hub, not the thermostat alone",
+    "Dry-contact switching limits must be checked",
+    "Regional availability varies"
+   ]
+  },
+  "strengths": [
+   "Wireless placement with Thermo Link receiver",
+   "Matter via the included Thermo Hub",
+   "Scheduling and Eco-Assist in Home + Control"
+  ],
+  "considerations": [
+   "Matter depends on the Thermo Hub, not the thermostat alone",
+   "Dry-contact switching limits must be checked",
+   "Regional availability varies"
+  ],
+  "faqs": [
+   {
+    "_key": "netatmo-wireless-thermostat-original-faq0",
+    "question": "Does it support Matter?",
+    "answer": "Yes, via the certified Thermo Hub included in the pack, per Netatmo; the hub bridges the thermostat into Matter ecosystems."
+   },
+   {
+    "_key": "netatmo-wireless-thermostat-original-faq1",
+    "question": "Which boilers does it work with?",
+    "answer": "Netatmo lists most individual boilers and air-water heat pumps with 2-wire dry-contact switching within its published limits; use Netatmo's compatibility checker."
+   },
+   {
+    "_key": "netatmo-wireless-thermostat-original-faq2",
+    "question": "What is the Thermo Link?",
+    "answer": "It is the wireless receiver connected to the boiler or heat pump so the thermostat does not need a cable run to it."
+   }
+  ],
+  "seoTitle": "Netatmo Wireless Thermostat ORIGINAL: Our Recommendation and Compatibility Checks",
+  "seoDescription": "Our verdict on the Netatmo Wireless Thermostat ORIGINAL: Thermo Hub Matter support, boiler compatibility, wireless setup and checks before buying.",
+  "verificationStatus": "verified",
+  "lastVerifiedAt": "2026-12-21",
+  "listingTier": "detailed",
+  "workflowStatus": "approved",
+  "targetMarkets": [
+   "UK",
+   "US",
+   "international"
+  ],
+  "sources": [
+   {
+    "_key": "netatmo-wireless-thermostat-original-src0",
+    "title": "Netatmo Wireless Thermostat ORIGINAL official product page",
+    "url": "https://www.netatmo.com/wireless-thermostat-original",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   },
+   {
+    "_key": "netatmo-wireless-thermostat-original-src1",
+    "title": "Netatmo Thermostat and Radiator Valve ORIGINAL official announcement",
+    "url": "https://www.netatmo.com/blog/new-thermostat-and-smart-radiator-valve-original",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "_id": "product-profile-netatmo-smart-outdoor-camera-with-siren",
+  "_type": "productProfile",
+  "title": "Netatmo Smart Outdoor Camera with Siren",
+  "slug": {
+   "_type": "slug",
+   "current": "netatmo-smart-outdoor-camera-with-siren"
+  },
+  "brandSlug": "netatmo",
+  "productTypeSlug": "security-camera",
+  "modelNumber": "Smart Outdoor Camera with Siren",
+  "summary": "Mains-powered outdoor camera with floodlight, 105 dB siren, motion detection and local microSD storage, controlled in the Home + Security app.",
+  "body": [
+   {
+    "_key": "netatmo-smart-outdoor-camera-with-siren-h0",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "netatmo-smart-outdoor-camera-with-siren-h0s",
+      "_type": "span",
+      "text": "Our assessment",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "netatmo-smart-outdoor-camera-with-siren-p0",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "netatmo-smart-outdoor-camera-with-siren-p0s",
+      "_type": "span",
+      "text": "We recommend the Smart Outdoor Camera with Siren as our pick where an existing outdoor light fitting can become a camera, floodlight and siren in one mains-powered unit. Netatmo's range combines detection and deterrence outdoors with local microSD storage rather than making recording depend on a cloud subscription, and it sits in the same Home + Security app as Netatmo's indoor cameras and alarms. Our caveat is that Netatmo has since launched the Outdoor Camera ORIGINAL, so compare the two before buying new.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "netatmo-smart-outdoor-camera-with-siren-h1",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "netatmo-smart-outdoor-camera-with-siren-h1s",
+      "_type": "span",
+      "text": "What to check before you buy",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "netatmo-smart-outdoor-camera-with-siren-p1",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "netatmo-smart-outdoor-camera-with-siren-p1s",
+      "_type": "span",
+      "text": "Check that you have a suitable mains outdoor light position and wiring, Wi-Fi coverage at the mounting point, and that a 105 dB siren is appropriate for the location and neighbours. Confirm which generation you are buying, because the Smart Outdoor Camera with Siren and the newer Outdoor Camera ORIGINAL are different products with different specifications.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "ecosystems": [
+   "apple-home",
+   "google-home",
+   "alexa"
+  ],
+  "protocols": [
+   "Wi-Fi"
+  ],
+  "compatibilityNotes": "Netatmo lists its Smart Outdoor Camera among products compatible with Apple HomeKit, Google Assistant and Alexa in its voice-recognition guide; exact features vary by model and region. Recording is local on microSD per Netatmo. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is never treated as compatible, and this profile does not override the checker.",
+  "setupRequirements": [
+   "Mains outdoor light position and wiring",
+   "Wi-Fi coverage at the mounting point",
+   "Home + Security app",
+   "microSD card for local storage"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the Netatmo Smart Outdoor Camera with Siren for a mains outdoor-light position where floodlight, siren and local recording in one unit suit the home, after comparing it with the newer Outdoor Camera ORIGINAL.",
+   "bestFor": [
+    "Camera, floodlight and 105 dB siren in one unit",
+    "Local microSD storage, not cloud-dependent recording",
+    "Works within Netatmo Home + Security"
+   ],
+   "notFor": [
+    "Needs a mains outdoor light position",
+    "Newer Outdoor Camera ORIGINAL should be compared first",
+    "Siren volume must suit the location"
+   ]
+  },
+  "strengths": [
+   "Camera, floodlight and 105 dB siren in one unit",
+   "Local microSD storage, not cloud-dependent recording",
+   "Works within Netatmo Home + Security"
+  ],
+  "considerations": [
+   "Needs a mains outdoor light position",
+   "Newer Outdoor Camera ORIGINAL should be compared first",
+   "Siren volume must suit the location"
+  ],
+  "faqs": [
+   {
+    "_key": "netatmo-smart-outdoor-camera-with-siren-faq0",
+    "question": "Does it need a subscription to record?",
+    "answer": "Netatmo stores video locally on microSD for this camera range, so recording does not depend on a cloud subscription."
+   },
+   {
+    "_key": "netatmo-smart-outdoor-camera-with-siren-faq1",
+    "question": "How is it powered?",
+    "answer": "It is mains powered and designed to replace an outdoor light fitting, which also provides the floodlight function."
+   },
+   {
+    "_key": "netatmo-smart-outdoor-camera-with-siren-faq2",
+    "question": "Is this the same as the Outdoor Camera ORIGINAL?",
+    "answer": "No. The ORIGINAL is Netatmo's newer outdoor camera; check which model a listing is selling before ordering."
+   }
+  ],
+  "seoTitle": "Netatmo Smart Outdoor Camera with Siren: Our Recommendation and Compatibility Checks",
+  "seoDescription": "Our verdict on the Netatmo Smart Outdoor Camera with Siren: floodlight, 105 dB siren, local storage, installation and checks before buying.",
+  "verificationStatus": "verified",
+  "lastVerifiedAt": "2026-12-21",
+  "listingTier": "detailed",
+  "workflowStatus": "approved",
+  "targetMarkets": [
+   "UK",
+   "US",
+   "international"
+  ],
+  "sources": [
+   {
+    "_key": "netatmo-smart-outdoor-camera-with-siren-src0",
+    "title": "Netatmo official UK all-products page",
+    "url": "https://www.netatmo.com/en-gb/all-products",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   },
+   {
+    "_key": "netatmo-smart-outdoor-camera-with-siren-src1",
+    "title": "Netatmo voice-recognition compatibility guide",
+    "url": "https://www.netatmo.com/smart-home-guide/voice-recognition-how-to-understand-and-use-it",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ }
+]
