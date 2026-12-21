@@ -138,7 +138,7 @@ export default async function GuidesPage() {
                   </Link>
                 ) : null}
               </div>
-              <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+              <div className="mt-6 grid grid-cols-2 gap-4 lg:grid-cols-4">
                 {groupGuides.map((guide) => (
                   <EditorialCard
                     key={guide._id}

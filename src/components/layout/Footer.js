@@ -16,11 +16,11 @@ const COLUMNS = [
   {
     title: "Categories",
     links: [
-      { label: "Photography", href: "/categories/photography" },
-      { label: "Computer accessories", href: "/categories/computer-accessories" },
-      { label: "NAS & storage", href: "/categories/nas-storage" },
-      { label: "Assistive technology", href: "/categories/assistive-technology" },
-      { label: "Smart home", href: "/categories/smart-home" },
+      { label: "Controllers & hubs", href: "/categories/smart-home?type=smart-hubs" },
+      { label: "Lighting", href: "/categories/smart-home" },
+      { label: "Security & cameras", href: "/categories/smart-home" },
+      { label: "Locks & access", href: "/categories/smart-home" },
+      { label: "Climate & sensors", href: "/categories/smart-home" },
     ],
   },
   {
@@ -64,8 +64,7 @@ export default function Footer() {
               TechBoto
             </p>
             <p className="mt-3 text-sm leading-relaxed text-white/70">
-              Independent technology product discovery, comparison and
-              compatibility. Not a store.
+              The smart home information centre: brands, products, comparisons and compatibility. Not a store.
             </p>
           </div>
           {COLUMNS.map((column) => (
@@ -87,7 +86,7 @@ export default function Footer() {
         </div>
         <div className="mt-10 flex flex-col gap-2 border-t border-white/20 pt-5 text-xs text-white/60 md:flex-row md:items-center md:justify-between">
           <p>
-            TechBoto is an independent product intelligence platform. Product
+            TechBoto is an independent smart home information centre. Product
             data is verified against manufacturer specifications; compatibility
             results are computed from explicit rules, never guessed.
           </p>

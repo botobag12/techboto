@@ -108,7 +108,7 @@ export default defineType({
       name: "countryTargeting",
       title: "Country targeting",
       description:
-        "Which market this guide is written for. International serves both the US and UK; use a country value only when the guide has genuinely localised content for that market.",
+        "Backend editorial targeting only; never rendered as a public claim. Which market this guide is written for. International serves both the US and UK; use a country value only when the guide has genuinely localised content for that market.",
       type: "string",
       options: {
         list: [

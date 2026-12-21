@@ -205,7 +205,7 @@ async function CategoryProducts({ category, searchParams }) {
 
       <div className="mt-4">
         {products.length > 0 ? (
-          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
             {products.map((product, index) => (
               <Reveal
                 key={product.id}

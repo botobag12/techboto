@@ -12,14 +12,14 @@ export const revalidate = 3600;
 export const metadata = {
   title: "Categories",
   description:
-    "Browse technology products by category: photography, computer accessories, NAS and storage, assistive technology and smart home.",
+    "Browse smart home categories: controllers, lighting, security, locks, climate, sensors and energy.",
   alternates: {
     canonical: "/categories",
   },
   openGraph: {
     title: "Categories | TechBoto",
     description:
-      "Browse technology products by category: photography, computer accessories, NAS and storage, assistive technology and smart home.",
+      "Browse smart home categories: controllers, lighting, security, locks, climate, sensors and energy.",
     url: "/categories",
     type: "website",
     images: [DEFAULT_OG_IMAGE],
@@ -46,7 +46,7 @@ export default async function CategoriesPage() {
   let categories = null;
   let categoriesError = false;
   try {
-    categories = await getCategories();
+    categories = (await getCategories()).filter((c) => c.slug === "smart-home");
   } catch {
     categoriesError = true;
   }
@@ -69,8 +69,8 @@ export default async function CategoriesPage() {
     <div>
       <JsonLd data={breadcrumbJsonLd} />
       <PageBanner
-        title="Categories"
-        subtitle="Five categories of technology, each with its own specification structure — so a camera is never compared like a NAS, and a USB-C dock is never compared like a smart switch."
+        title="Smart Home Categories"
+        subtitle="One focus, done properly: smart home categories with compatibility-first specifications, so a lock is never compared like a light bulb."
         image="/images/banners/categories.webp"
         imageWidth={2352}
         imageHeight={1008}
@@ -85,7 +85,7 @@ export default async function CategoriesPage() {
             description="The product catalogue could not be loaded. Please try again in a moment."
           />
         ) : categories && categories.length > 0 ? (
-          <div className="grid gap-6 md:grid-cols-2">
+          <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
             {categories.map((category) => {
               const types = typesByCategory[category.id] || [];
               return (

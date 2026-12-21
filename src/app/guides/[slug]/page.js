@@ -303,7 +303,7 @@ export default async function GuidePage({ params }) {
         <section className="mt-16 border-t border-line pt-10">
           <p className="eyebrow">Products mentioned in this guide</p>
           <h2 className="mt-2 text-2xl font-bold">Related products</h2>
-          <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-6 grid grid-cols-2 gap-4 lg:grid-cols-4">
             {relatedProducts.map((product) => (
               <ProductCard key={product.id} product={product} />
             ))}
@@ -315,7 +315,7 @@ export default async function GuidePage({ params }) {
         <section className="mt-16 border-t border-line pt-10">
           <p className="eyebrow">Keep reading</p>
           <h2 className="mt-2 text-2xl font-bold">Related guides</h2>
-          <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-6 grid grid-cols-2 gap-4 lg:grid-cols-4">
             {relatedGuides.map((relatedGuide) => (
               <EditorialCard
                 key={relatedGuide._id}
@@ -331,7 +331,7 @@ export default async function GuidePage({ params }) {
         <section className="mt-16 border-t border-line pt-10">
           <p className="eyebrow">Learn more</p>
           <h2 className="mt-2 text-2xl font-bold">Related blogs</h2>
-          <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-6 grid grid-cols-2 gap-4 lg:grid-cols-4">
             {relatedBlogs.map((relatedBlog) => (
               <EditorialCard
                 key={relatedBlog._id}

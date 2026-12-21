@@ -1,0 +1,2 @@
+import {GET as productsGET} from "../products/route";import {GET as brandsGET} from "../brands/route";
+export async function GET(req){const [p,b]=await Promise.all([productsGET(req),brandsGET()]);const [products,brands]=await Promise.all([p.json(),b.json()]);const q=(new URL(req.url).searchParams.get("q")||"").toLowerCase();return Response.json({products:products.products||[],brands:(brands.brands||[]).filter(x=>!q||x.name.toLowerCase().includes(q))});}

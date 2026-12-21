@@ -27,9 +27,9 @@ export const metadata = {
     canonical: "/",
   },
   openGraph: {
-    title: "TechBoto — Find the Right Technology. Understand Every Detail.",
+    title: "TechBoto — Smart Home Information Centre",
     description:
-      "Independent technology product discovery, comparison and compatibility for shoppers in the US and UK.",
+      "Smart home brands and products worldwide: specifications, comparisons and compatibility checks.",
     url: SITE_URL,
     type: "website",
     images: [
@@ -37,7 +37,7 @@ export const metadata = {
         url: `${SITE_URL}/images/hero/home-banner.webp`,
         width: 2048,
         height: 1152,
-        alt: "Camera, laptop, headphones, smart speaker and storage device on a bright desk",
+        alt: "Smart home devices in a connected home",
       },
     ],
   },
@@ -49,7 +49,7 @@ const websiteJsonLd = {
   name: "TechBoto",
   url: SITE_URL,
   description:
-    "Independent technology product discovery, comparison and compatibility for shoppers in the US and UK.",
+    "Smart home brands and products worldwide: specifications, comparisons and compatibility checks.",
 };
 
 const HOW_IT_WORKS = [
@@ -57,7 +57,7 @@ const HOW_IT_WORKS = [
     step: "01",
     title: "Discover",
     description:
-      "Search and browse verified products across five categories. Every specification is traced to its source.",
+      "Search and browse verified smart home products and brands worldwide. Every specification is traced to its source.",
   },
   {
     step: "02",
@@ -126,10 +126,10 @@ export default async function Home() {
   try {
     if (categories && categories.length > 0) {
       const settled = await Promise.allSettled(
-        categories.map((category) =>
+        categories.filter((category) => category.slug === "smart-home").map((category) =>
           getPublishedProducts({
             categoryId: category.id,
-            limit: 6,
+            limit: 8,
             sort: "newest",
           }),
         ),
@@ -159,7 +159,8 @@ export default async function Home() {
   let recentlyAdded = [];
   let recentlyAddedError = false;
   try {
-    recentlyAdded = await getPublishedProducts({ limit: 6, sort: "newest" });
+    const smartCategory = categories?.find((c) => c.slug === "smart-home");
+    recentlyAdded = smartCategory ? await getPublishedProducts({ categoryId: smartCategory.id, limit: 8, sort: "newest" }) : [];
   } catch {
     recentlyAdded = [];
     recentlyAddedError = true;
@@ -173,10 +174,12 @@ export default async function Home() {
   let featuredComparisonsError = false;
   let comparisonTypeNames = {};
   try {
-    const allProducts = await getPublishedProducts({
+    const smartCategory = categories?.find((c) => c.slug === "smart-home");
+    const allProducts = smartCategory ? await getPublishedProducts({
+      categoryId: smartCategory.id,
       limit: 500,
       sort: "name-asc",
-    });
+    }) : [];
     featuredComparisons = pickFeaturedComparisons(allProducts, {
       limit: 3,
     });
@@ -205,7 +208,7 @@ export default async function Home() {
   // published guides: the section renders an empty state.
   let guides = [];
   try {
-    guides = await getGuides();
+    guides = (await getGuides()).filter((g) => !g.categorySlug || g.categorySlug === "smart-home").slice(0, 8);
   } catch {
     guides = [];
   }
@@ -232,18 +235,16 @@ export default async function Home() {
           <div className="absolute inset-0 bg-gradient-to-r from-white/90 via-white/70 to-white/45" />
         </div>
         <div className="relative mx-auto max-w-6xl px-4 py-16 md:py-24">
-          <p className="eyebrow">Independent tech intelligence — not a store</p>
+          <p className="eyebrow">Smart home information centre — not a store</p>
           <h1 className="mt-3 max-w-3xl text-4xl font-bold leading-tight text-ink md:text-6xl md:leading-[1.05]">
-            Find the Right Technology.{" "}
-            <span className="text-brand">Understand Every Detail.</span>
+            Find the Right Smart Home.{" "}
+            <span className="text-brand">Know It Will Work.</span>
           </h1>
           <p className="mt-4 text-xl font-semibold text-brand">
             Discover. Compare. Check Compatibility.
           </p>
           <p className="mt-5 max-w-2xl text-lg leading-relaxed text-muted">
-            Independent product discovery, side-by-side comparisons and
-            deterministic compatibility checks — across photography, computer
-            accessories, NAS and storage, assistive technology and smart home.
+            Every smart home brand and product we can verify, worldwide: profiles, specifications, authoritative comparisons and deterministic compatibility checks.
           </p>
           <div className="mt-8 max-w-xl">
             <SearchBar />
@@ -283,7 +284,7 @@ export default async function Home() {
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
             <p className="eyebrow">Browse the catalogue</p>
-            <h2 className="mt-2 text-2xl font-bold md:text-3xl">Browse by category</h2>
+            <h2 className="mt-2 text-2xl font-bold md:text-3xl">Browse smart home categories</h2>
           </div>
           <Link href="/categories" className="text-sm font-medium text-brand hover:underline">
             All categories →
@@ -297,7 +298,7 @@ export default async function Home() {
               description="The product catalogue could not be loaded. Please try again in a moment."
             />
           ) : categories && categories.length > 0 ? (
-            <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
               {categories.map((category) => (
                 <CategoryCard key={category.id} category={category} />
               ))}
@@ -320,8 +321,7 @@ export default async function Home() {
           <p className="eyebrow">Featured</p>
           <h2 className="mt-2 text-2xl font-bold md:text-3xl">Featured products</h2>
           <p className="mt-2 max-w-2xl text-muted">
-            One standout from each category — the newest verified product
-            in each.
+            We recommend starting with verified smart home products whose specifications and compatibility are clear.
           </p>
           <div className="mt-8">
             {featuredError ? (
@@ -330,7 +330,7 @@ export default async function Home() {
                 description="The product catalogue could not be loaded. Please try again in a moment."
               />
             ) : featuredProducts.length > 0 ? (
-              <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+              <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
                 {featuredProducts.map((product, index) => (
                   <Reveal
                     key={product.id}
@@ -344,7 +344,7 @@ export default async function Home() {
             ) : (
               <EmptyState
                 title="No featured products yet"
-                description="Featured products appear here once products are verified and published — one standout from each category."
+                description="Featured smart home products appear here once verified and published."
                 action={
                   <Link href="/categories" className="btn-primary">
                     Browse categories
@@ -371,7 +371,7 @@ export default async function Home() {
               description="The product catalogue could not be loaded. Please try again in a moment."
             />
           ) : recentlyAdded.length > 0 ? (
-            <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
               {recentlyAdded.map((product, index) => (
                 <Reveal
                   key={product.id}
@@ -422,7 +422,7 @@ export default async function Home() {
             />
           ) : featuredComparisons.length > 0 ? (
             <Reveal>
-            <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
               {featuredComparisons.map((pair) => (
                 <FeaturedComparisonCard
                   key={pair.key}
@@ -488,7 +488,7 @@ export default async function Home() {
         </div>
         <div className="mt-8">
           {guides.length > 0 ? (
-            <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
               {guides.map((guide, index) => (
                 <Reveal
                   key={guide._id}

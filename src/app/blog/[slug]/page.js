@@ -216,7 +216,7 @@ export default async function BlogArticlePage({ params }) {
         <section className="mt-16 border-t border-line pt-10">
           <p className="eyebrow">Keep reading</p>
           <h2 className="mt-2 text-2xl font-bold">Related articles</h2>
-          <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-6 grid grid-cols-2 gap-4 lg:grid-cols-4">
             {related.map((relatedPost) => (
               <EditorialCard
                 key={relatedPost._id}
@@ -237,7 +237,7 @@ export default async function BlogArticlePage({ params }) {
         <section className="mt-16 border-t border-line pt-10">
           <p className="eyebrow">Buying guides</p>
           <h2 className="mt-2 text-2xl font-bold">Related guides</h2>
-          <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-6 grid grid-cols-2 gap-4 lg:grid-cols-4">
             {relatedGuides.map((relatedGuide) => (
               <EditorialCard
                 key={relatedGuide._id}

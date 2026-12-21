@@ -18,7 +18,7 @@ import {
 export const metadata = {
   title: "Search",
   description:
-    "Search TechBoto products by name, brand, model number or description.",
+    "Search smart home products, brands and models.",
   alternates: {
     canonical: "/search",
   },
@@ -50,7 +50,7 @@ async function SearchResults({ searchParams }) {
       <div className="mt-8">
         <EmptyState
           title="Type something to search"
-          description="Search by product name, brand or model number — for example, a camera, a dock or a NAS drive."
+          description="Search by product name, brand or model number — for example, a doorbell, lock, hub or thermostat."
         />
       </div>
     );
@@ -100,7 +100,7 @@ async function SearchResults({ searchParams }) {
       </p>
 
       {products.length > 0 ? (
-        <div className="mt-4 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-4 grid grid-cols-2 gap-4 lg:grid-cols-4">
           {products.map((product) => (
             <ProductCard key={product.id} product={product} />
           ))}
@@ -147,10 +147,10 @@ export default async function SearchPage({ searchParams }) {
         items={[{ label: "Home", href: "/" }, { label: "Search" }]}
       />
       <p className="eyebrow mt-6">Search the catalogue</p>
-      <h1 className="mt-2 text-3xl font-bold md:text-4xl">Search products</h1>
+      <h1 className="mt-2 text-3xl font-bold md:text-4xl">Search smart home</h1>
       <div className="mt-6 max-w-2xl">
         <SearchBar
-          placeholder="Search products, brands and models…"
+          placeholder="Search smart home, brands and models…"
           defaultValue={query}
           autoFocus
           id="search-page-search"

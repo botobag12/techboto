@@ -12,6 +12,7 @@ import {
   getBrands,
   getPublishedProductCount,
   getPublishedProducts,
+  getBrandProfileExtras,
 } from "@/lib/products/queries";
 
 // Public pages are static with revalidation (ARCHITECTURE.md §4);
@@ -134,7 +135,7 @@ async function BrandProducts({ brand, searchParams }) {
 
       <div className="mt-4">
         {products.length > 0 ? (
-          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
             {products.map((product) => (
               <ProductCard key={product.id} product={product} />
             ))}
@@ -168,6 +169,7 @@ export default async function BrandPage({ params, searchParams }) {
   let loadError = false;
   try {
     brand = await getBrandBySlug(slug);
+    brand = brand ? { ...brand, ...(await getBrandProfileExtras(slug)) } : brand;
   } catch {
     loadError = true;
   }
@@ -221,9 +223,8 @@ export default async function BrandPage({ params, searchParams }) {
         <div>
           <p className="eyebrow">Brand</p>
           <h1 className="mt-2 text-3xl font-bold md:text-4xl">{brand.name}</h1>
-          {brand.description ? (
-            <p className="mt-3 max-w-2xl leading-relaxed text-muted">{brand.description}</p>
-          ) : null}
+          {brand.description ? <p className="mt-3 max-w-2xl leading-relaxed text-muted">{brand.description}</p> : null}
+          {(brand.foundation_year || brand.headquarters || brand.history) ? <div className="mt-5 grid gap-3 sm:grid-cols-2">{brand.foundation_year?<p><strong>Founded:</strong> {brand.foundation_year}</p>:null}{brand.headquarters?<p><strong>Headquarters:</strong> {brand.headquarters}</p>:null}{brand.history?<p className="sm:col-span-2"><strong>History:</strong> {brand.history}</p>:null}</div> : null}
           <div className="mt-4 flex flex-wrap items-center gap-3 text-sm">
             {brand.country_of_origin ? (
               <span className="inline-flex items-center rounded-full border border-line bg-surface px-2.5 py-0.5 text-xs font-medium text-ink">

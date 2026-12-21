@@ -7,6 +7,8 @@ import SearchBar from "./SearchBar";
 import LogoMark from "@/components/LogoMark";
 
 const NAV_LINKS = [
+  { label: "Products", href: "/products" },
+  { label: "Brands", href: "/brands" },
   { label: "Categories", href: "/categories" },
   { label: "Compare", href: "/compare" },
   { label: "Compatibility", href: "/compatibility" },
@@ -53,7 +55,7 @@ export default function Header() {
           </nav>
 
           <div className="hidden w-72 lg:block">
-            <SearchBar placeholder="Search products…" />
+            <SearchBar placeholder="Search smart home…" />
           </div>
 
           <button
@@ -68,7 +70,7 @@ export default function Header() {
         </div>
 
         <div className="pb-3 lg:hidden">
-          <SearchBar placeholder="Search products…" />
+          <SearchBar placeholder="Search smart home…" />
         </div>
       </div>
 

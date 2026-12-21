@@ -8,18 +8,18 @@ import "./globals.css";
 export const metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "TechBoto — Independent technology product discovery",
+    default: "TechBoto — Smart home information centre",
     template: "%s | TechBoto",
   },
   description:
-    "Discover technology products, compare specifications side by side, and check compatibility with the devices you already own. For shoppers in the US and UK.",
+    "Discover smart home brands and products worldwide, compare specifications, and check compatibility with the home you already have.",
   openGraph: {
     type: "website",
     siteName: "TechBoto",
     url: SITE_URL,
-    title: "TechBoto — Independent technology product discovery",
+    title: "TechBoto — Smart home information centre",
     description:
-      "Discover technology products, compare specifications side by side, and check compatibility with the devices you already own. For shoppers in the US and UK.",
+      "Discover smart home brands and products worldwide, compare specifications, and check compatibility with the home you already have.",
     images: [DEFAULT_OG_IMAGE],
   },
   robots: {

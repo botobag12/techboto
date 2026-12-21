@@ -1,0 +1,2 @@
+import {getBrands,getCategoryBySlug,getPublishedProducts} from "@/lib/products/queries";import {brandSummary} from "@/lib/smart-home";
+export async function GET(){try{const c=await getCategoryBySlug("smart-home");const [brands,products]=await Promise.all([getBrands(),c?getPublishedProducts({categoryId:c.id,limit:500,sort:"name-asc"}):[]]);const slugs=new Set(products.map(p=>p.brands?.slug).filter(Boolean));return Response.json({brands:brands.filter(b=>slugs.has(b.slug)).map(brandSummary)});}catch{return Response.json({error:"Catalogue unavailable"},{status:503});}}

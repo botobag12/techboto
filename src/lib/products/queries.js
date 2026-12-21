@@ -536,3 +536,16 @@ export async function searchPublishedProductCount(q) {
   if (error) throw error;
   return count ?? 0;
 }
+
+/** Optional brand-profile fields added by migration 0017. Returns null
+ * before that migration is applied, so existing pages keep working. */
+export async function getBrandProfileExtras(slug) {
+  try {
+    const supabase = getSupabasePublicClient();
+    const { data, error } = await supabase.from("brands")
+      .select("foundation_year, headquarters, history, profile_summary, source_urls, last_verified_at")
+      .eq("slug", slug).eq("is_active", true).maybeSingle();
+    if (error) return null;
+    return data;
+  } catch { return null; }
+}

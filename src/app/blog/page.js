@@ -136,7 +136,7 @@ async function BlogList({ searchParams }) {
       </p>
 
       <Reveal>
-      <div className="mt-4 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      <div className="mt-4 grid grid-cols-2 gap-4 lg:grid-cols-4">
         {posts.map((post) => (
           <EditorialCard
             key={post._id}

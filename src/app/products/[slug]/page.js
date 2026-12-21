@@ -376,7 +376,7 @@ export default async function ProductPage({ params }) {
             in the catalogue. Add any of them to a comparison — every card
             has the same add-to-compare action.
           </p>
-          <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-6 grid grid-cols-2 gap-4 lg:grid-cols-4">
             {compareWith.map((other) => (
               <ProductCard key={other.id} product={other} />
             ))}
@@ -434,7 +434,7 @@ export default async function ProductPage({ params }) {
           <h2 id="related-heading" className="text-2xl font-bold">
             Related products
           </h2>
-          <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-6 grid grid-cols-2 gap-4 lg:grid-cols-4">
             {related.map(({ product: relatedProduct }) => (
               <ProductCard key={relatedProduct.id} product={relatedProduct} />
             ))}

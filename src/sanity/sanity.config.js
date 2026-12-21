@@ -22,6 +22,7 @@ import post from "./schemas/post";
 import categoryIntro from "./schemas/categoryIntro";
 import methodologyPage from "./schemas/methodologyPage";
 import helpPage from "./schemas/helpPage";
+import questionGuide from "./schemas/questionGuide";
 
 export default defineConfig({
   name: "techboto-studio",
@@ -31,6 +32,6 @@ export default defineConfig({
   dataset,
   plugins: [structureTool()],
   schema: {
-    types: [guide, post, categoryIntro, methodologyPage, helpPage],
+    types: [guide, post, questionGuide, categoryIntro, methodologyPage, helpPage],
   },
 });
