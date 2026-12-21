@@ -1,0 +1,1491 @@
+[
+ {
+  "_id": "product-profile-aqara-hub-m3",
+  "_type": "productProfile",
+  "title": "Aqara Hub M3",
+  "slug": {
+   "_type": "slug",
+   "current": "aqara-hub-m3"
+  },
+  "brandSlug": "aqara",
+  "productTypeSlug": "smart-hub",
+  "modelNumber": "HM-G01E",
+  "summary": "We recommend the Aqara Hub M3 as the starting hub for an Aqara-led home, because it bridges Zigbee and Thread devices into Matter while running automations locally. Check your existing Aqara devices are on its supported list before assuming every older model bridges.",
+  "body": [
+   {
+    "_key": "aqara-hub-m3-h0",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "aqara-hub-m3-h0s",
+      "_type": "span",
+      "text": "Our assessment",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "aqara-hub-m3-p0",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "aqara-hub-m3-p0s",
+      "_type": "span",
+      "text": "We recommend the Aqara Hub M3 as the starting hub for an Aqara-led home, because it bridges Zigbee and Thread devices into Matter while running automations locally. Check your existing Aqara devices are on its supported list before assuming every older model bridges.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "aqara-hub-m3-h1",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "aqara-hub-m3-h1s",
+      "_type": "span",
+      "text": "What to check before you buy",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "aqara-hub-m3-p1",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "aqara-hub-m3-p1s",
+      "_type": "span",
+      "text": "Confirm ecosystem and protocol support against the verified specifications on this page, and check regional model, voltage and fitting variants before ordering. Missing compatibility information stays Unknown in our checker, never assumed compatible.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "ecosystems": [
+   "matter",
+   "apple-home",
+   "alexa",
+   "google-home",
+   "smartthings"
+  ],
+  "protocols": [
+   "Zigbee",
+   "Thread",
+   "Wi-Fi",
+   "Matter"
+  ],
+  "compatibilityNotes": "Matter bridging covers supported Aqara Zigbee and Thread devices; support is model-specific, so confirm each device against Aqara's compatibility list. The deterministic checker decides verdicts from verified specs.",
+  "setupRequirements": [
+   "Dual-band Wi-Fi or Ethernet/PoE",
+   "Aqara Home app account",
+   "Supported Aqara Zigbee or Thread devices to bridge"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the Aqara Hub M3 as the starting hub for an Aqara-led home, because it bridges Zigbee and Thread devices into Matter while running automations locally. Check your existing Aqara devices are on its supported list before assuming every older model bridges.",
+   "bestFor": [
+    "Matter bridge and Thread border router in one hub",
+    "Local automations continue without cloud dependence",
+    "PoE and USB-C power options"
+   ],
+   "notFor": [
+    "Bridging is limited to supported Aqara models",
+    "Infrared blaster range depends on placement"
+   ]
+  },
+  "strengths": [
+   "Matter bridge and Thread border router in one hub",
+   "Local automations continue without cloud dependence",
+   "PoE and USB-C power options"
+  ],
+  "considerations": [
+   "Bridging is limited to supported Aqara models",
+   "Infrared blaster range depends on placement"
+  ],
+  "faqs": [
+   {
+    "_key": "aqara-hub-m3-faq0",
+    "question": "Does the Hub M3 replace a Thread border router?",
+    "answer": "Yes, it acts as a Thread border router as well as a Matter bridge for supported Aqara devices."
+   },
+   {
+    "_key": "aqara-hub-m3-faq1",
+    "question": "Do automations need the internet?",
+    "answer": "Aqara states automations run locally on the hub, so core routines continue during an internet outage."
+   },
+   {
+    "_key": "aqara-hub-m3-faq2",
+    "question": "Will it bridge my older Aqara sensors?",
+    "answer": "Only models on Aqara's supported list bridge to Matter; check each model before buying."
+   }
+  ],
+  "seoTitle": "Aqara Hub M3 \u2014 specs, compatibility and our verdict | TechBoto",
+  "seoDescription": "We recommend the Aqara Hub M3 as the starting hub for an Aqara-led home, because it bridges Zigbee and Thread devices into Matter while running automations",
+  "verificationStatus": "verified",
+  "lastVerifiedAt": "2026-12-21",
+  "listingTier": "detailed",
+  "workflowStatus": "approved",
+  "targetMarkets": [
+   "UK",
+   "US",
+   "international"
+  ],
+  "sources": [
+   {
+    "_key": "aqara-hub-m3-src0",
+    "title": "Aqara Hub M3 official product page",
+    "url": "https://us.aqara.com/products/hub-m3",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "_id": "product-profile-aqara-door-window-sensor-p2",
+  "_type": "productProfile",
+  "title": "Aqara Door and Window Sensor P2",
+  "slug": {
+   "_type": "slug",
+   "current": "aqara-door-window-sensor-p2"
+  },
+  "brandSlug": "aqara",
+  "productTypeSlug": "smart-sensor",
+  "modelNumber": "DW-S02E/DW-S02D",
+  "summary": "We recommend the Door and Window Sensor P2 for Matter homes that want contact sensing without a proprietary hub, because it runs Matter over Thread. You need a Thread border router in the home first.",
+  "body": [
+   {
+    "_key": "aqara-door-window-sensor-p2-h0",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "aqara-door-window-sensor-p2-h0s",
+      "_type": "span",
+      "text": "Our assessment",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "aqara-door-window-sensor-p2-p0",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "aqara-door-window-sensor-p2-p0s",
+      "_type": "span",
+      "text": "We recommend the Door and Window Sensor P2 for Matter homes that want contact sensing without a proprietary hub, because it runs Matter over Thread. You need a Thread border router in the home first.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "aqara-door-window-sensor-p2-h1",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "aqara-door-window-sensor-p2-h1s",
+      "_type": "span",
+      "text": "What to check before you buy",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "aqara-door-window-sensor-p2-p1",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "aqara-door-window-sensor-p2-p1s",
+      "_type": "span",
+      "text": "Confirm ecosystem and protocol support against the verified specifications on this page, and check regional model, voltage and fitting variants before ordering. Missing compatibility information stays Unknown in our checker, never assumed compatible.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "ecosystems": [
+   "matter",
+   "apple-home",
+   "alexa",
+   "google-home",
+   "smartthings"
+  ],
+  "protocols": [
+   "Thread",
+   "Matter",
+   "Bluetooth LE"
+  ],
+  "compatibilityNotes": "Requires a Matter controller with a Thread border router. Without one it cannot join your smart home; the checker verifies this from specs.",
+  "setupRequirements": [
+   "Matter controller",
+   "Thread border router",
+   "CR123A battery (included)"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the Door and Window Sensor P2 for Matter homes that want contact sensing without a proprietary hub, because it runs Matter over Thread. You need a Thread border router in the home first.",
+   "bestFor": [
+    "Matter over Thread, no Aqara hub required",
+    "Adjustable detection sensitivity",
+    "Hall sensor for precise open/closed reporting"
+   ],
+   "notFor": [
+    "Useless without a Thread border router",
+    "Battery replacement is a manual job"
+   ]
+  },
+  "strengths": [
+   "Matter over Thread, no Aqara hub required",
+   "Adjustable detection sensitivity",
+   "Hall sensor for precise open/closed reporting"
+  ],
+  "considerations": [
+   "Useless without a Thread border router",
+   "Battery replacement is a manual job"
+  ],
+  "faqs": [
+   {
+    "_key": "aqara-door-window-sensor-p2-faq0",
+    "question": "Do I need an Aqara hub?",
+    "answer": "No. It joins a Matter controller over Thread; a Thread border router is required."
+   },
+   {
+    "_key": "aqara-door-window-sensor-p2-faq1",
+    "question": "What battery does it use?",
+    "answer": "A CR123A battery, per Aqara's official specifications."
+   },
+   {
+    "_key": "aqara-door-window-sensor-p2-faq2",
+    "question": "Can it monitor drawers as well as doors?",
+    "answer": "Yes, Aqara positions it for doors, windows and drawers."
+   }
+  ],
+  "seoTitle": "Aqara Door and Window Sensor P2 \u2014 specs, compatibility and our verdict | TechBoto",
+  "seoDescription": "We recommend the Door and Window Sensor P2 for Matter homes that want contact sensing without a proprietary hub, because it runs Matter over Thread. You ne",
+  "verificationStatus": "verified",
+  "lastVerifiedAt": "2026-12-21",
+  "listingTier": "detailed",
+  "workflowStatus": "approved",
+  "targetMarkets": [
+   "UK",
+   "US",
+   "international"
+  ],
+  "sources": [
+   {
+    "_key": "aqara-door-window-sensor-p2-src0",
+    "title": "Aqara Door and Window Sensor P2 official page",
+    "url": "https://us.aqara.com/products/door-and-window-sensor-p2",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   },
+   {
+    "_key": "aqara-door-window-sensor-p2-src1",
+    "title": "Aqara P2 specifications",
+    "url": "https://www.aqara.com/us/product/door-and-window-sensor-p2/specs/",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "_id": "product-profile-philips-hue-bridge",
+  "_type": "productProfile",
+  "title": "Philips Hue Bridge",
+  "slug": {
+   "_type": "slug",
+   "current": "philips-hue-bridge"
+  },
+  "brandSlug": "philips-hue",
+  "productTypeSlug": "smart-hub",
+  "modelNumber": "Hue Bridge",
+  "summary": "We recommend the Hue Bridge for any home with more than a room or two of Hue lighting, because it unlocks automations, remote control and Matter for up to 50 lights. Bluetooth-only control is fine for a single lamp, not a house.",
+  "body": [
+   {
+    "_key": "philips-hue-bridge-h0",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "philips-hue-bridge-h0s",
+      "_type": "span",
+      "text": "Our assessment",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "philips-hue-bridge-p0",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "philips-hue-bridge-p0s",
+      "_type": "span",
+      "text": "We recommend the Hue Bridge for any home with more than a room or two of Hue lighting, because it unlocks automations, remote control and Matter for up to 50 lights. Bluetooth-only control is fine for a single lamp, not a house.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "philips-hue-bridge-h1",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "philips-hue-bridge-h1s",
+      "_type": "span",
+      "text": "What to check before you buy",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "philips-hue-bridge-p1",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "philips-hue-bridge-p1s",
+      "_type": "span",
+      "text": "Confirm ecosystem and protocol support against the verified specifications on this page, and check regional model, voltage and fitting variants before ordering. Missing compatibility information stays Unknown in our checker, never assumed compatible.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "ecosystems": [
+   "matter",
+   "apple-home",
+   "alexa",
+   "google-home",
+   "smartthings"
+  ],
+  "protocols": [
+   "Zigbee",
+   "Matter",
+   "Ethernet"
+  ],
+  "compatibilityNotes": "Controls Hue lights and accessories over Zigbee and exposes them to Matter controllers. Non-Hue Zigbee bulbs are not officially supported through the Bridge.",
+  "setupRequirements": [
+   "Wired Ethernet connection to your router",
+   "Hue app account",
+   "Hue lights or accessories"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the Hue Bridge for any home with more than a room or two of Hue lighting, because it unlocks automations, remote control and Matter for up to 50 lights. Bluetooth-only control is fine for a single lamp, not a house.",
+   "bestFor": [
+    "Up to 50 lights and 12 accessories",
+    "Matter support brings Hue into other ecosystems",
+    "Automations and remote access"
+   ],
+   "notFor": [
+    "Needs a wired Ethernet port",
+    "Large homes may need a second Bridge"
+   ]
+  },
+  "strengths": [
+   "Up to 50 lights and 12 accessories",
+   "Matter support brings Hue into other ecosystems",
+   "Automations and remote access"
+  ],
+  "considerations": [
+   "Needs a wired Ethernet port",
+   "Large homes may need a second Bridge"
+  ],
+  "faqs": [
+   {
+    "_key": "philips-hue-bridge-faq0",
+    "question": "How many lights can one Bridge control?",
+    "answer": "Philips Hue states up to 50 lights and 12 accessories."
+   },
+   {
+    "_key": "philips-hue-bridge-faq1",
+    "question": "Does the Bridge support Matter?",
+    "answer": "Yes, the Bridge exposes Hue devices to Matter controllers."
+   },
+   {
+    "_key": "philips-hue-bridge-faq2",
+    "question": "Can I use Hue without the Bridge?",
+    "answer": "Yes over Bluetooth for basic control, but automations and Matter need the Bridge."
+   }
+  ],
+  "seoTitle": "Philips Hue Bridge \u2014 specs, compatibility and our verdict | TechBoto",
+  "seoDescription": "We recommend the Hue Bridge for any home with more than a room or two of Hue lighting, because it unlocks automations, remote control and Matter for up to ",
+  "verificationStatus": "verified",
+  "lastVerifiedAt": "2026-12-21",
+  "listingTier": "detailed",
+  "workflowStatus": "approved",
+  "targetMarkets": [
+   "UK",
+   "US",
+   "international"
+  ],
+  "sources": [
+   {
+    "_key": "philips-hue-bridge-src0",
+    "title": "Philips Hue Bridge official page",
+    "url": "https://www.philips-hue.com/en-us/p/hue-bridge/046677458478",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "_id": "product-profile-philips-hue-white-color-ambiance-a19-75w",
+  "_type": "productProfile",
+  "title": "Philips Hue White and Color Ambiance A19 75W",
+  "slug": {
+   "_type": "slug",
+   "current": "philips-hue-white-color-ambiance-a19-75w"
+  },
+  "brandSlug": "philips-hue",
+  "productTypeSlug": "smart-lighting",
+  "modelNumber": "Hue White and color ambiance 75W A19 E26",
+  "summary": "We recommend this bulb as the default colour Hue lamp for US E26 fittings, because 1100 lumens and dimming to 0.2% cover both bright task light and low evening scenes. UK buyers need the E27/B22 regional variant instead.",
+  "body": [
+   {
+    "_key": "philips-hue-white-color-ambiance-a19-75w-h0",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "philips-hue-white-color-ambiance-a19-75w-h0s",
+      "_type": "span",
+      "text": "Our assessment",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "philips-hue-white-color-ambiance-a19-75w-p0",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "philips-hue-white-color-ambiance-a19-75w-p0s",
+      "_type": "span",
+      "text": "We recommend this bulb as the default colour Hue lamp for US E26 fittings, because 1100 lumens and dimming to 0.2% cover both bright task light and low evening scenes. UK buyers need the E27/B22 regional variant instead.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "philips-hue-white-color-ambiance-a19-75w-h1",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "philips-hue-white-color-ambiance-a19-75w-h1s",
+      "_type": "span",
+      "text": "What to check before you buy",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "philips-hue-white-color-ambiance-a19-75w-p1",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "philips-hue-white-color-ambiance-a19-75w-p1s",
+      "_type": "span",
+      "text": "Confirm ecosystem and protocol support against the verified specifications on this page, and check regional model, voltage and fitting variants before ordering. Missing compatibility information stays Unknown in our checker, never assumed compatible.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "ecosystems": [
+   "matter",
+   "apple-home",
+   "alexa",
+   "google-home",
+   "smartthings"
+  ],
+  "protocols": [
+   "Zigbee",
+   "Bluetooth"
+  ],
+  "compatibilityNotes": "Full features need a Hue Bridge; Bluetooth gives basic app control. Fitting is E26, so check your lamp holder and region before ordering.",
+  "setupRequirements": [
+   "E26 screw fitting",
+   "Hue Bridge for full features, or Bluetooth for basic control",
+   "Hue app"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend this bulb as the default colour Hue lamp for US E26 fittings, because 1100 lumens and dimming to 0.2% cover both bright task light and low evening scenes. UK buyers need the E27/B22 regional variant instead.",
+   "bestFor": [
+    "1100 lumens, brighter than standard 60W-equivalent bulbs",
+    "Colour plus full white spectrum",
+    "Dims to 0.2% for night scenes"
+   ],
+   "notFor": [
+    "E26 fitting suits North America, not UK bayonet/screw fittings",
+    "Best features need the Bridge"
+   ]
+  },
+  "strengths": [
+   "1100 lumens, brighter than standard 60W-equivalent bulbs",
+   "Colour plus full white spectrum",
+   "Dims to 0.2% for night scenes"
+  ],
+  "considerations": [
+   "E26 fitting suits North America, not UK bayonet/screw fittings",
+   "Best features need the Bridge"
+  ],
+  "faqs": [
+   {
+    "_key": "philips-hue-white-color-ambiance-a19-75w-faq0",
+    "question": "Do I need a Hue Bridge?",
+    "answer": "Not for basic Bluetooth control; automations, remote access and Matter need the Bridge."
+   },
+   {
+    "_key": "philips-hue-white-color-ambiance-a19-75w-faq1",
+    "question": "How bright is it?",
+    "answer": "Philips Hue rates it at 1100 lumens, a 75W equivalent."
+   },
+   {
+    "_key": "philips-hue-white-color-ambiance-a19-75w-faq2",
+    "question": "Will it fit a UK lamp?",
+    "answer": "This variant is E26. UK homes should choose the E27 or B22 variant."
+   }
+  ],
+  "seoTitle": "Philips Hue White and Color Ambiance A19 75W \u2014 specs, compatibility and our verdict | TechBoto",
+  "seoDescription": "We recommend this bulb as the default colour Hue lamp for US E26 fittings, because 1100 lumens and dimming to 0.2% cover both bright task light and low eve",
+  "verificationStatus": "verified",
+  "lastVerifiedAt": "2026-12-21",
+  "listingTier": "detailed",
+  "workflowStatus": "approved",
+  "targetMarkets": [
+   "UK",
+   "US",
+   "international"
+  ],
+  "sources": [
+   {
+    "_key": "philips-hue-white-color-ambiance-a19-75w-src0",
+    "title": "Philips Hue White and Color Ambiance official page",
+    "url": "https://www.philips-hue.com/en-us/p/hue-white-and-color-ambiance-1-pack-a19-e26/046677563424",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "_id": "product-profile-ring-battery-doorbell-2k-plus",
+  "_type": "productProfile",
+  "title": "Ring Battery Doorbell 2K Plus",
+  "slug": {
+   "_type": "slug",
+   "current": "ring-battery-doorbell-2k-plus"
+  },
+  "brandSlug": "ring",
+  "productTypeSlug": "security-camera",
+  "modelNumber": "Battery Doorbell 2K Plus (2nd Gen)",
+  "summary": "We recommend the Battery Doorbell 2K Plus for homes without doorbell wiring that still want head-to-toe video, because the quick-release battery keeps charging simple. Budget for a Ring plan if you want recorded video history.",
+  "body": [
+   {
+    "_key": "ring-battery-doorbell-2k-plus-h0",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "ring-battery-doorbell-2k-plus-h0s",
+      "_type": "span",
+      "text": "Our assessment",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "ring-battery-doorbell-2k-plus-p0",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "ring-battery-doorbell-2k-plus-p0s",
+      "_type": "span",
+      "text": "We recommend the Battery Doorbell 2K Plus for homes without doorbell wiring that still want head-to-toe video, because the quick-release battery keeps charging simple. Budget for a Ring plan if you want recorded video history.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "ring-battery-doorbell-2k-plus-h1",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "ring-battery-doorbell-2k-plus-h1s",
+      "_type": "span",
+      "text": "What to check before you buy",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "ring-battery-doorbell-2k-plus-p1",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "ring-battery-doorbell-2k-plus-p1s",
+      "_type": "span",
+      "text": "Confirm ecosystem and protocol support against the verified specifications on this page, and check regional model, voltage and fitting variants before ordering. Missing compatibility information stays Unknown in our checker, never assumed compatible.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "ecosystems": [
+   "alexa"
+  ],
+  "protocols": [
+   "Wi-Fi"
+  ],
+  "compatibilityNotes": "Works with Alexa devices for announcements and live view. It does not support Apple Home or Google Home; the checker states this from verified specs.",
+  "setupRequirements": [
+   "Wi-Fi coverage at the door",
+   "Ring app account",
+   "Quick-release battery pack"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the Battery Doorbell 2K Plus for homes without doorbell wiring that still want head-to-toe video, because the quick-release battery keeps charging simple. Budget for a Ring plan if you want recorded video history.",
+   "bestFor": [
+    "Retinal 2K head-to-toe field of view",
+    "Quick-release battery, optional wired charging",
+    "Up to 6x enhanced zoom"
+   ],
+   "notFor": [
+    "Recorded history needs a Ring subscription",
+    "No Apple Home or Google Home support"
+   ]
+  },
+  "strengths": [
+   "Retinal 2K head-to-toe field of view",
+   "Quick-release battery, optional wired charging",
+   "Up to 6x enhanced zoom"
+  ],
+  "considerations": [
+   "Recorded history needs a Ring subscription",
+   "No Apple Home or Google Home support"
+  ],
+  "faqs": [
+   {
+    "_key": "ring-battery-doorbell-2k-plus-faq0",
+    "question": "Does it need doorbell wiring?",
+    "answer": "No, it runs on a removable battery pack, with optional wired charging."
+   },
+   {
+    "_key": "ring-battery-doorbell-2k-plus-faq1",
+    "question": "Does it work with Apple Home?",
+    "answer": "No. Ring doorbells work with Alexa, not Apple Home or Google Home."
+   },
+   {
+    "_key": "ring-battery-doorbell-2k-plus-faq2",
+    "question": "Do I need a subscription?",
+    "answer": "Live view and alerts work without one; recorded video history needs a Ring plan."
+   }
+  ],
+  "seoTitle": "Ring Battery Doorbell 2K Plus \u2014 specs, compatibility and our verdict | TechBoto",
+  "seoDescription": "We recommend the Battery Doorbell 2K Plus for homes without doorbell wiring that still want head-to-toe video, because the quick-release battery keeps char",
+  "verificationStatus": "verified",
+  "lastVerifiedAt": "2026-12-21",
+  "listingTier": "detailed",
+  "workflowStatus": "approved",
+  "targetMarkets": [
+   "UK",
+   "US",
+   "international"
+  ],
+  "sources": [
+   {
+    "_key": "ring-battery-doorbell-2k-plus-src0",
+    "title": "Ring Battery Doorbell official page",
+    "url": "https://ring.com/products/battery-doorbell",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "_id": "product-profile-ring-chime-plus",
+  "_type": "productProfile",
+  "title": "Ring Chime Plus",
+  "slug": {
+   "_type": "slug",
+   "current": "ring-chime-plus"
+  },
+  "brandSlug": "ring",
+  "productTypeSlug": "home-automation-device",
+  "modelNumber": "Chime Plus",
+  "summary": "We recommend the Chime Plus where phone alerts are not enough and the household needs an audible doorbell indoors, because it adds custom tones and a night-light in one plug-in unit. It only makes sense inside a Ring system.",
+  "body": [
+   {
+    "_key": "ring-chime-plus-h0",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "ring-chime-plus-h0s",
+      "_type": "span",
+      "text": "Our assessment",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "ring-chime-plus-p0",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "ring-chime-plus-p0s",
+      "_type": "span",
+      "text": "We recommend the Chime Plus where phone alerts are not enough and the household needs an audible doorbell indoors, because it adds custom tones and a night-light in one plug-in unit. It only makes sense inside a Ring system.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "ring-chime-plus-h1",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "ring-chime-plus-h1s",
+      "_type": "span",
+      "text": "What to check before you buy",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "ring-chime-plus-p1",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "ring-chime-plus-p1s",
+      "_type": "span",
+      "text": "Confirm ecosystem and protocol support against the verified specifications on this page, and check regional model, voltage and fitting variants before ordering. Missing compatibility information stays Unknown in our checker, never assumed compatible.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "ecosystems": [
+   "alexa"
+  ],
+  "protocols": [
+   "Wi-Fi",
+   "Bluetooth"
+  ],
+  "compatibilityNotes": "Pairs with Ring doorbells, cameras and Sidewalk sensors. It has no function outside the Ring ecosystem.",
+  "setupRequirements": [
+   "Ring doorbell or camera",
+   "Wi-Fi coverage",
+   "Free wall socket"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the Chime Plus where phone alerts are not enough and the household needs an audible doorbell indoors, because it adds custom tones and a night-light in one plug-in unit. It only makes sense inside a Ring system.",
+   "bestFor": [
+    "Custom chime tones for Ring devices",
+    "Built-in schedulable night-light",
+    "Sidewalk sensor alerts"
+   ],
+   "notFor": [
+    "Ring-only accessory",
+    "Occupies a wall socket permanently"
+   ]
+  },
+  "strengths": [
+   "Custom chime tones for Ring devices",
+   "Built-in schedulable night-light",
+   "Sidewalk sensor alerts"
+  ],
+  "considerations": [
+   "Ring-only accessory",
+   "Occupies a wall socket permanently"
+  ],
+  "faqs": [
+   {
+    "_key": "ring-chime-plus-faq0",
+    "question": "Does the Chime Plus work without Ring devices?",
+    "answer": "No, it announces Ring doorbells, cameras and sensors only."
+   },
+   {
+    "_key": "ring-chime-plus-faq1",
+    "question": "Can it act as a night-light?",
+    "answer": "Yes, it has a built-in night-light with scheduling."
+   },
+   {
+    "_key": "ring-chime-plus-faq2",
+    "question": "How does it connect?",
+    "answer": "Over Wi-Fi, set up through the Ring app with Bluetooth assistance."
+   }
+  ],
+  "seoTitle": "Ring Chime Plus \u2014 specs, compatibility and our verdict | TechBoto",
+  "seoDescription": "We recommend the Chime Plus where phone alerts are not enough and the household needs an audible doorbell indoors, because it adds custom tones and a night",
+  "verificationStatus": "verified",
+  "lastVerifiedAt": "2026-12-21",
+  "listingTier": "detailed",
+  "workflowStatus": "approved",
+  "targetMarkets": [
+   "UK",
+   "US",
+   "international"
+  ],
+  "sources": [
+   {
+    "_key": "ring-chime-plus-src0",
+    "title": "Ring Chime official page",
+    "url": "https://ring.com/products/chime",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "_id": "product-profile-google-nest-doorbell-battery",
+  "_type": "productProfile",
+  "title": "Google Nest Doorbell (battery)",
+  "slug": {
+   "_type": "slug",
+   "current": "google-nest-doorbell-battery"
+  },
+  "brandSlug": "google-nest",
+  "productTypeSlug": "security-camera",
+  "modelNumber": "Nest Doorbell (battery)",
+  "summary": "We recommend the Nest Doorbell (battery) for Google Home households that want intelligent alerts without wiring, because people, package, animal and vehicle detection is built in. Longer event history needs Nest Aware.",
+  "body": [
+   {
+    "_key": "google-nest-doorbell-battery-h0",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "google-nest-doorbell-battery-h0s",
+      "_type": "span",
+      "text": "Our assessment",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "google-nest-doorbell-battery-p0",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "google-nest-doorbell-battery-p0s",
+      "_type": "span",
+      "text": "We recommend the Nest Doorbell (battery) for Google Home households that want intelligent alerts without wiring, because people, package, animal and vehicle detection is built in. Longer event history needs Nest Aware.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "google-nest-doorbell-battery-h1",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "google-nest-doorbell-battery-h1s",
+      "_type": "span",
+      "text": "What to check before you buy",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "google-nest-doorbell-battery-p1",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "google-nest-doorbell-battery-p1s",
+      "_type": "span",
+      "text": "Confirm ecosystem and protocol support against the verified specifications on this page, and check regional model, voltage and fitting variants before ordering. Missing compatibility information stays Unknown in our checker, never assumed compatible.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "ecosystems": [
+   "google-home"
+  ],
+  "protocols": [
+   "Wi-Fi"
+  ],
+  "compatibilityNotes": "Requires the Google Home app and a Google Account. It does not work with Alexa or Apple Home.",
+  "setupRequirements": [
+   "Google Home app and Google Account",
+   "Wi-Fi coverage at the door",
+   "Rechargeable battery or 8-24 VAC doorbell wires"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the Nest Doorbell (battery) for Google Home households that want intelligent alerts without wiring, because people, package, animal and vehicle detection is built in. Longer event history needs Nest Aware.",
+   "bestFor": [
+    "Intelligent alerts for people, packages, animals and vehicles",
+    "3 hours of included event history",
+    "Wire-free battery installation"
+   ],
+   "notFor": [
+    "Extended history needs Nest Aware",
+    "Google Home only, no Alexa or Apple Home"
+   ]
+  },
+  "strengths": [
+   "Intelligent alerts for people, packages, animals and vehicles",
+   "3 hours of included event history",
+   "Wire-free battery installation"
+  ],
+  "considerations": [
+   "Extended history needs Nest Aware",
+   "Google Home only, no Alexa or Apple Home"
+  ],
+  "faqs": [
+   {
+    "_key": "google-nest-doorbell-battery-faq0",
+    "question": "Does it need wiring?",
+    "answer": "No, it has a built-in rechargeable battery; existing 8-24 VAC wires can also power it."
+   },
+   {
+    "_key": "google-nest-doorbell-battery-faq1",
+    "question": "How much history is included?",
+    "answer": "Google includes 3 hours of event history; Nest Aware extends it."
+   },
+   {
+    "_key": "google-nest-doorbell-battery-faq2",
+    "question": "Does it work with Alexa?",
+    "answer": "No, it is a Google Home device."
+   }
+  ],
+  "seoTitle": "Google Nest Doorbell (battery) \u2014 specs, compatibility and our verdict | TechBoto",
+  "seoDescription": "We recommend the Nest Doorbell (battery) for Google Home households that want intelligent alerts without wiring, because people, package, animal and vehicl",
+  "verificationStatus": "verified",
+  "lastVerifiedAt": "2026-12-21",
+  "listingTier": "detailed",
+  "workflowStatus": "approved",
+  "targetMarkets": [
+   "UK",
+   "US",
+   "international"
+  ],
+  "sources": [
+   {
+    "_key": "google-nest-doorbell-battery-src0",
+    "title": "Google Nest Doorbell official page",
+    "url": "https://store.google.com/us/product/nest_doorbell?hl=en-US&pli=1",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   },
+   {
+    "_key": "google-nest-doorbell-battery-src1",
+    "title": "Nest Doorbell tech specs",
+    "url": "https://store.google.com/product/nest_doorbell_specs?hl=en-US",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "_id": "product-profile-google-nest-learning-thermostat-4th-gen",
+  "_type": "productProfile",
+  "title": "Google Nest Learning Thermostat (4th gen)",
+  "slug": {
+   "_type": "slug",
+   "current": "google-nest-learning-thermostat-4th-gen"
+  },
+  "brandSlug": "google-nest",
+  "productTypeSlug": "smart-thermostat",
+  "modelNumber": "Nest Learning Thermostat (4th gen)",
+  "summary": "We recommend the Nest Learning Thermostat (4th gen) for North American HVAC homes that want a thermostat which programmes itself, because learning plus Matter support covers both comfort and ecosystem choice. UK boiler homes should check regional compatibility first.",
+  "body": [
+   {
+    "_key": "google-nest-learning-thermostat-4th-gen-h0",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "google-nest-learning-thermostat-4th-gen-h0s",
+      "_type": "span",
+      "text": "Our assessment",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "google-nest-learning-thermostat-4th-gen-p0",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "google-nest-learning-thermostat-4th-gen-p0s",
+      "_type": "span",
+      "text": "We recommend the Nest Learning Thermostat (4th gen) for North American HVAC homes that want a thermostat which programmes itself, because learning plus Matter support covers both comfort and ecosystem choice. UK boiler homes should check regional compatibility first.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "google-nest-learning-thermostat-4th-gen-h1",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "google-nest-learning-thermostat-4th-gen-h1s",
+      "_type": "span",
+      "text": "What to check before you buy",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "google-nest-learning-thermostat-4th-gen-p1",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "google-nest-learning-thermostat-4th-gen-p1s",
+      "_type": "span",
+      "text": "Confirm ecosystem and protocol support against the verified specifications on this page, and check regional model, voltage and fitting variants before ordering. Missing compatibility information stays Unknown in our checker, never assumed compatible.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "ecosystems": [
+   "google-home",
+   "matter"
+  ],
+  "protocols": [
+   "Wi-Fi",
+   "Matter"
+  ],
+  "compatibilityNotes": "Designed for North American HVAC wiring; check Google's compatibility checker for your system. UK combi-boiler homes generally need the regional Nest model with Heat Link.",
+  "setupRequirements": [
+   "Compatible HVAC wiring",
+   "Google Home app",
+   "Included temperature sensor placement"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the Nest Learning Thermostat (4th gen) for North American HVAC homes that want a thermostat which programmes itself, because learning plus Matter support covers both comfort and ecosystem choice. UK boiler homes should check regional compatibility first.",
+   "bestFor": [
+    "Learns a schedule from your routine",
+    "Room-by-room sensing with included sensor",
+    "Matter support beyond Google Home"
+   ],
+   "notFor": [
+    "North American HVAC focus",
+    "Premium positioning versus simpler smart thermostats"
+   ]
+  },
+  "strengths": [
+   "Learns a schedule from your routine",
+   "Room-by-room sensing with included sensor",
+   "Matter support beyond Google Home"
+  ],
+  "considerations": [
+   "North American HVAC focus",
+   "Premium positioning versus simpler smart thermostats"
+  ],
+  "faqs": [
+   {
+    "_key": "google-nest-learning-thermostat-4th-gen-faq0",
+    "question": "Does it work with Matter?",
+    "answer": "Yes, Google states Matter support for control from compatible apps."
+   },
+   {
+    "_key": "google-nest-learning-thermostat-4th-gen-faq1",
+    "question": "Is a sensor included?",
+    "answer": "Yes, a temperature sensor is included for room-by-room comfort."
+   },
+   {
+    "_key": "google-nest-learning-thermostat-4th-gen-faq2",
+    "question": "Will it suit a UK boiler?",
+    "answer": "Check Google's regional compatibility guidance; UK systems usually use the Heat Link model."
+   }
+  ],
+  "seoTitle": "Google Nest Learning Thermostat (4th gen) \u2014 specs, compatibility and our verdict | TechBoto",
+  "seoDescription": "We recommend the Nest Learning Thermostat (4th gen) for North American HVAC homes that want a thermostat which programmes itself, because learning plus Mat",
+  "verificationStatus": "verified",
+  "lastVerifiedAt": "2026-12-21",
+  "listingTier": "detailed",
+  "workflowStatus": "approved",
+  "targetMarkets": [
+   "UK",
+   "US",
+   "international"
+  ],
+  "sources": [
+   {
+    "_key": "google-nest-learning-thermostat-4th-gen-src0",
+    "title": "Nest Learning Thermostat official page",
+    "url": "https://store.google.com/us/product/nest_learning_thermostat_4th_gen?hl=en-US",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   },
+   {
+    "_key": "google-nest-learning-thermostat-4th-gen-src1",
+    "title": "Nest Learning Thermostat tech specs",
+    "url": "https://store.google.com/product/nest_learning_thermostat_4th_gen_specs?hl=en-US",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "_id": "product-profile-tapo-h100",
+  "_type": "productProfile",
+  "title": "Tapo H100 Smart Hub",
+  "slug": {
+   "_type": "slug",
+   "current": "tapo-h100"
+  },
+  "brandSlug": "tapo",
+  "productTypeSlug": "smart-hub",
+  "modelNumber": "Tapo H100",
+  "summary": "We recommend the Tapo H100 as the hub to pair with Tapo sensors and switches, because it connects up to 64 sub-devices and doubles as a chime and alarm. Tapo cameras and plugs do not need it.",
+  "body": [
+   {
+    "_key": "tapo-h100-h0",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "tapo-h100-h0s",
+      "_type": "span",
+      "text": "Our assessment",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "tapo-h100-p0",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "tapo-h100-p0s",
+      "_type": "span",
+      "text": "We recommend the Tapo H100 as the hub to pair with Tapo sensors and switches, because it connects up to 64 sub-devices and doubles as a chime and alarm. Tapo cameras and plugs do not need it.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "tapo-h100-h1",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "tapo-h100-h1s",
+      "_type": "span",
+      "text": "What to check before you buy",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "tapo-h100-p1",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "tapo-h100-p1s",
+      "_type": "span",
+      "text": "Confirm ecosystem and protocol support against the verified specifications on this page, and check regional model, voltage and fitting variants before ordering. Missing compatibility information stays Unknown in our checker, never assumed compatible.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "ecosystems": [
+   "matter",
+   "alexa",
+   "google-home",
+   "apple-home",
+   "smartthings"
+  ],
+  "protocols": [
+   "Sub-GHz",
+   "Wi-Fi",
+   "Matter"
+  ],
+  "compatibilityNotes": "Bridges compatible Tapo sub-devices and exposes them via Matter. Only Tapo sub-GHz devices join; it is not a general Zigbee or Thread hub.",
+  "setupRequirements": [
+   "Tapo app account",
+   "Wi-Fi coverage",
+   "Compatible Tapo sensors, switches or buttons"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the Tapo H100 as the hub to pair with Tapo sensors and switches, because it connects up to 64 sub-devices and doubles as a chime and alarm. Tapo cameras and plugs do not need it.",
+   "bestFor": [
+    "Up to 64 Tapo sub-devices",
+    "Built-in chime, doorbell and alarm sounds",
+    "Matter bridging for connected sub-devices"
+   ],
+   "notFor": [
+    "Tapo sub-devices only",
+    "Cameras and plugs connect directly, not through the hub"
+   ]
+  },
+  "strengths": [
+   "Up to 64 Tapo sub-devices",
+   "Built-in chime, doorbell and alarm sounds",
+   "Matter bridging for connected sub-devices"
+  ],
+  "considerations": [
+   "Tapo sub-devices only",
+   "Cameras and plugs connect directly, not through the hub"
+  ],
+  "faqs": [
+   {
+    "_key": "tapo-h100-faq0",
+    "question": "How many devices can it connect?",
+    "answer": "TP-Link states up to 64 Tapo sub-devices."
+   },
+   {
+    "_key": "tapo-h100-faq1",
+    "question": "Do Tapo cameras need the H100?",
+    "answer": "No, Tapo cameras and plugs connect directly to Wi-Fi."
+   },
+   {
+    "_key": "tapo-h100-faq2",
+    "question": "Does it support Matter?",
+    "answer": "Yes, it bridges connected sub-devices to Matter controllers."
+   }
+  ],
+  "seoTitle": "Tapo H100 Smart Hub \u2014 specs, compatibility and our verdict | TechBoto",
+  "seoDescription": "We recommend the Tapo H100 as the hub to pair with Tapo sensors and switches, because it connects up to 64 sub-devices and doubles as a chime and alarm. Ta",
+  "verificationStatus": "verified",
+  "lastVerifiedAt": "2026-12-21",
+  "listingTier": "detailed",
+  "workflowStatus": "approved",
+  "targetMarkets": [
+   "UK",
+   "US",
+   "international"
+  ],
+  "sources": [
+   {
+    "_key": "tapo-h100-src0",
+    "title": "Tapo H100 official page",
+    "url": "https://www.tapo.com/en/product/smart-hub/tapo-h100/",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "_id": "product-profile-tapo-p110m",
+  "_type": "productProfile",
+  "title": "Tapo P110M Smart Plug",
+  "slug": {
+   "_type": "slug",
+   "current": "tapo-p110m"
+  },
+  "brandSlug": "tapo",
+  "productTypeSlug": "home-automation-device",
+  "modelNumber": "Tapo P110M",
+  "summary": "We recommend the Tapo P110M as a first Matter plug, because energy monitoring and direct Matter pairing remove the need for a hub. Check the plug variant matches your country's socket and voltage.",
+  "body": [
+   {
+    "_key": "tapo-p110m-h0",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "tapo-p110m-h0s",
+      "_type": "span",
+      "text": "Our assessment",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "tapo-p110m-p0",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "tapo-p110m-p0s",
+      "_type": "span",
+      "text": "We recommend the Tapo P110M as a first Matter plug, because energy monitoring and direct Matter pairing remove the need for a hub. Check the plug variant matches your country's socket and voltage.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "tapo-p110m-h1",
+    "_type": "block",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "tapo-p110m-h1s",
+      "_type": "span",
+      "text": "What to check before you buy",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_key": "tapo-p110m-p1",
+    "_type": "block",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_key": "tapo-p110m-p1s",
+      "_type": "span",
+      "text": "Confirm ecosystem and protocol support against the verified specifications on this page, and check regional model, voltage and fitting variants before ordering. Missing compatibility information stays Unknown in our checker, never assumed compatible.",
+      "marks": []
+     }
+    ]
+   }
+  ],
+  "ecosystems": [
+   "matter",
+   "alexa",
+   "google-home",
+   "apple-home",
+   "smartthings"
+  ],
+  "protocols": [
+   "Wi-Fi",
+   "Matter"
+  ],
+  "compatibilityNotes": "Pairs directly over Matter with compatible controllers; a Matter controller is required for ecosystem control. Regional plug variants differ.",
+  "setupRequirements": [
+   "Matter controller for ecosystem control, or Tapo app",
+   "Wi-Fi coverage",
+   "Correct regional plug variant"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the Tapo P110M as a first Matter plug, because energy monitoring and direct Matter pairing remove the need for a hub. Check the plug variant matches your country's socket and voltage.",
+   "bestFor": [
+    "Energy monitoring in the Tapo app",
+    "Matter pairing with no hub",
+    "Compact mini design"
+   ],
+   "notFor": [
+    "Regional variants are not interchangeable",
+    "Matter control needs a compatible controller"
+   ]
+  },
+  "strengths": [
+   "Energy monitoring in the Tapo app",
+   "Matter pairing with no hub",
+   "Compact mini design"
+  ],
+  "considerations": [
+   "Regional variants are not interchangeable",
+   "Matter control needs a compatible controller"
+  ],
+  "faqs": [
+   {
+    "_key": "tapo-p110m-faq0",
+    "question": "Do I need a Tapo hub?",
+    "answer": "No. It pairs over Matter directly, or works through the Tapo app."
+   },
+   {
+    "_key": "tapo-p110m-faq1",
+    "question": "Does it monitor energy?",
+    "answer": "Yes, it reports live energy use in the Tapo app."
+   },
+   {
+    "_key": "tapo-p110m-faq2",
+    "question": "Which ecosystems does it support?",
+    "answer": "Alexa, Google Home, Apple Home and SmartThings over Matter, per TP-Link."
+   }
+  ],
+  "seoTitle": "Tapo P110M Smart Plug \u2014 specs, compatibility and our verdict | TechBoto",
+  "seoDescription": "We recommend the Tapo P110M as a first Matter plug, because energy monitoring and direct Matter pairing remove the need for a hub. Check the plug variant m",
+  "verificationStatus": "verified",
+  "lastVerifiedAt": "2026-12-21",
+  "listingTier": "detailed",
+  "workflowStatus": "approved",
+  "targetMarkets": [
+   "UK",
+   "US",
+   "international"
+  ],
+  "sources": [
+   {
+    "_key": "tapo-p110m-src0",
+    "title": "Tapo P110M official page",
+    "url": "https://www.tapo.com/en/product/smart-plug/tapo-p110m/",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ }
+]

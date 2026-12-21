@@ -1,0 +1,2651 @@
+[
+ {
+  "entity_type": "product",
+  "identity_key": "product|aqara|aqara-hub-m100",
+  "name": "Aqara Hub M100",
+  "slug": "aqara-hub-m100",
+  "brand_name": "Aqara",
+  "brand_slug": "aqara",
+  "model": null,
+  "summary": "Compact Matter hub and bridge with Thread Border Router, Zigbee and Wi-Fi 6, powered via USB-A.",
+  "product_type_slug": "smart-hub",
+  "ecosystems": [
+   "matter",
+   "apple-home",
+   "alexa",
+   "google-home",
+   "smartthings"
+  ],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "official_website_url": "https://us.aqara.com/products/hub-m100",
+  "sources": [
+   {
+    "_key": "aqara-hub-m100-src0",
+    "title": "Aqara Hub M100 official page",
+    "url": "https://us.aqara.com/products/hub-m100",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|aqara|aqara-presence-sensor-fp2",
+  "name": "Aqara Presence Sensor FP2",
+  "slug": "aqara-presence-sensor-fp2",
+  "brand_name": "Aqara",
+  "brand_slug": "aqara",
+  "model": null,
+  "summary": "mmWave presence sensor with zone-based, multi-person detection for room-level automation.",
+  "product_type_slug": "smart-sensor",
+  "ecosystems": [
+   "apple-home",
+   "alexa",
+   "google-home"
+  ],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "official_website_url": "https://us.aqara.com/collections/all-products/products/presence-sensor-fp2",
+  "sources": [
+   {
+    "_key": "aqara-presence-sensor-fp2-src0",
+    "title": "Aqara Presence Sensor FP2 official page",
+    "url": "https://us.aqara.com/collections/all-products/products/presence-sensor-fp2",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|aqara|aqara-presence-multi-sensor-fp300",
+  "name": "Aqara Presence Multi-Sensor FP300",
+  "slug": "aqara-presence-multi-sensor-fp300",
+  "brand_name": "Aqara",
+  "brand_slug": "aqara",
+  "model": null,
+  "summary": "Battery PIR and mmWave presence sensor measuring light, temperature and humidity over Zigbee or Matter over Thread.",
+  "product_type_slug": "smart-sensor",
+  "ecosystems": [
+   "matter",
+   "apple-home",
+   "alexa",
+   "google-home",
+   "smartthings"
+  ],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "official_website_url": "https://us.aqara.com/products/presence-multi-sensor-fp300",
+  "sources": [
+   {
+    "_key": "aqara-presence-multi-sensor-fp300-src0",
+    "title": "Aqara Presence Multi-Sensor FP300 official page",
+    "url": "https://us.aqara.com/products/presence-multi-sensor-fp300",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|aqara|aqara-doorbell-camera-hub-g410",
+  "name": "Aqara Doorbell Camera Hub G410",
+  "slug": "aqara-doorbell-camera-hub-g410",
+  "brand_name": "Aqara",
+  "brand_slug": "aqara",
+  "model": null,
+  "summary": "2K video doorbell with mmWave presence detection, on-device face recognition and an indoor chime hub.",
+  "product_type_slug": "security-camera",
+  "ecosystems": [
+   "matter",
+   "apple-home",
+   "alexa",
+   "google-home",
+   "smartthings"
+  ],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "official_website_url": "https://www.aqara.com/product/doorbell-camera-hub-g410/",
+  "sources": [
+   {
+    "_key": "aqara-doorbell-camera-hub-g410-src0",
+    "title": "Aqara Doorbell Camera Hub G410 official page",
+    "url": "https://www.aqara.com/product/doorbell-camera-hub-g410/",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|aqara|aqara-camera-hub-g5-pro",
+  "name": "Aqara Camera Hub G5 Pro",
+  "slug": "aqara-camera-hub-g5-pro",
+  "brand_name": "Aqara",
+  "brand_slug": "aqara",
+  "model": null,
+  "summary": "IP65 outdoor camera hub with AI detection, colour night vision and Zigbee and Thread hub functions.",
+  "product_type_slug": "security-camera",
+  "ecosystems": [
+   "matter",
+   "apple-home",
+   "alexa",
+   "google-home",
+   "smartthings"
+  ],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "official_website_url": "https://us.aqara.com/products/camera-hub-g5-pro",
+  "sources": [
+   {
+    "_key": "aqara-camera-hub-g5-pro-src0",
+    "title": "Aqara Camera Hub G5 Pro official page",
+    "url": "https://us.aqara.com/products/camera-hub-g5-pro",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|aqara|aqara-smart-lock-u100",
+  "name": "Aqara Smart Lock U100",
+  "slug": "aqara-smart-lock-u100",
+  "brand_name": "Aqara",
+  "brand_slug": "aqara",
+  "model": null,
+  "summary": "Deadbolt smart lock with fingerprint reader, keypad and Apple Home Key, via Zigbee and Matter through an Aqara hub.",
+  "product_type_slug": "smart-lock",
+  "ecosystems": [
+   "matter",
+   "apple-home",
+   "alexa",
+   "google-home"
+  ],
+  "countries": [
+   "US"
+  ],
+  "official_website_url": "https://www.aqara.com/us/product/smart-lock-u100",
+  "sources": [
+   {
+    "_key": "aqara-smart-lock-u100-src0",
+    "title": "Aqara Smart Lock U100 official page",
+    "url": "https://www.aqara.com/us/product/smart-lock-u100",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|aqara|aqara-smart-lock-u200",
+  "name": "Aqara Smart Lock U200",
+  "slug": "aqara-smart-lock-u200",
+  "brand_name": "Aqara",
+  "brand_slug": "aqara",
+  "model": null,
+  "summary": "Retrofit smart lock over compatible cylinders and deadbolts, fingerprint keypad, Apple Home Key, Matter over Thread.",
+  "product_type_slug": "smart-lock",
+  "ecosystems": [
+   "matter",
+   "apple-home",
+   "alexa",
+   "google-home",
+   "smartthings"
+  ],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "official_website_url": "https://us.aqara.com/products/smart-lock-u200",
+  "sources": [
+   {
+    "_key": "aqara-smart-lock-u200-src0",
+    "title": "Aqara Smart Lock U200 official page",
+    "url": "https://us.aqara.com/products/smart-lock-u200",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|aqara|aqara-smart-lock-u300",
+  "name": "Aqara Smart Lock U300",
+  "slug": "aqara-smart-lock-u300",
+  "brand_name": "Aqara",
+  "brand_slug": "aqara",
+  "model": null,
+  "summary": "Lever smart lock with fingerprint reader in the handle, keypad, Apple Home Key and Matter over Thread.",
+  "product_type_slug": "smart-lock",
+  "ecosystems": [
+   "matter",
+   "apple-home",
+   "alexa",
+   "google-home",
+   "smartthings"
+  ],
+  "countries": [
+   "US"
+  ],
+  "official_website_url": "https://us.aqara.com/products/smart-lock-u300",
+  "sources": [
+   {
+    "_key": "aqara-smart-lock-u300-src0",
+    "title": "Aqara Smart Lock U300 official page",
+    "url": "https://us.aqara.com/products/smart-lock-u300",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|aqara|aqara-smart-lock-u400",
+  "name": "Aqara Smart Lock U400",
+  "slug": "aqara-smart-lock-u400",
+  "brand_name": "Aqara",
+  "brand_slug": "aqara",
+  "model": null,
+  "summary": "Deadbolt smart lock with UWB hands-free unlocking, fingerprint reader, Apple Home Key and Matter over Thread.",
+  "product_type_slug": "smart-lock",
+  "ecosystems": [
+   "matter",
+   "apple-home",
+   "alexa",
+   "google-home",
+   "smartthings"
+  ],
+  "countries": [
+   "US"
+  ],
+  "official_website_url": "https://www.aqara.com/us/product/smart-lock-u400/",
+  "sources": [
+   {
+    "_key": "aqara-smart-lock-u400-src0",
+    "title": "Aqara Smart Lock U400 official page",
+    "url": "https://www.aqara.com/us/product/smart-lock-u400/",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|aqara|aqara-motion-and-light-sensor-p2",
+  "name": "Aqara Motion and Light Sensor P2",
+  "slug": "aqara-motion-and-light-sensor-p2",
+  "brand_name": "Aqara",
+  "brand_slug": "aqara",
+  "model": null,
+  "summary": "PIR motion sensor with independent light sensor and native Matter over Thread.",
+  "product_type_slug": "smart-sensor",
+  "ecosystems": [
+   "matter",
+   "apple-home",
+   "alexa",
+   "google-home",
+   "smartthings"
+  ],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "official_website_url": "https://eu.aqara.com/products/aqara-motion-and-light-sensor-p2",
+  "sources": [
+   {
+    "_key": "aqara-motion-and-light-sensor-p2-src0",
+    "title": "Aqara Motion and Light Sensor P2 official page",
+    "url": "https://eu.aqara.com/products/aqara-motion-and-light-sensor-p2",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|aqara|aqara-water-leak-sensor",
+  "name": "Aqara Water Leak Sensor",
+  "slug": "aqara-water-leak-sensor",
+  "brand_name": "Aqara",
+  "brand_slug": "aqara",
+  "model": null,
+  "summary": "IP67 Zigbee leak sensor requiring an Aqara hub, with hub alarm and push notification.",
+  "product_type_slug": "leak-detector",
+  "ecosystems": [
+   "apple-home",
+   "alexa"
+  ],
+  "countries": [
+   "GB"
+  ],
+  "official_website_url": "https://eu.aqara.com/en-eu/products/aqara-water-leak-sensor",
+  "sources": [
+   {
+    "_key": "aqara-water-leak-sensor-src0",
+    "title": "Aqara Water Leak Sensor official page",
+    "url": "https://eu.aqara.com/en-eu/products/aqara-water-leak-sensor",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|aqara|aqara-temperature-and-humidity-sensor",
+  "name": "Aqara Temperature and Humidity Sensor",
+  "slug": "aqara-temperature-and-humidity-sensor",
+  "brand_name": "Aqara",
+  "brand_slug": "aqara",
+  "model": null,
+  "summary": "Zigbee sensor monitoring temperature, humidity and atmospheric pressure through an Aqara hub.",
+  "product_type_slug": "smart-sensor",
+  "ecosystems": [
+   "apple-home",
+   "alexa"
+  ],
+  "countries": [
+   "GB"
+  ],
+  "official_website_url": "https://eu.aqara.com/products/aqara-temperature-and-humidity-sensor",
+  "sources": [
+   {
+    "_key": "aqara-temperature-and-humidity-sensor-src0",
+    "title": "Aqara Temperature and Humidity Sensor official page",
+    "url": "https://eu.aqara.com/products/aqara-temperature-and-humidity-sensor",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|aqara|aqara-led-bulb-t2-e27",
+  "name": "Aqara LED Bulb T2 E27",
+  "slug": "aqara-led-bulb-t2-e27",
+  "brand_name": "Aqara",
+  "brand_slug": "aqara",
+  "model": null,
+  "summary": "E27 smart bulb with dual Thread and Zigbee connectivity in tunable white and RGB versions.",
+  "product_type_slug": "smart-lighting",
+  "ecosystems": [
+   "matter",
+   "apple-home",
+   "alexa",
+   "google-home",
+   "smartthings"
+  ],
+  "countries": [
+   "GB"
+  ],
+  "official_website_url": "https://eu.aqara.com/en-eu/products/aqara-led-bulb-t2-e27",
+  "sources": [
+   {
+    "_key": "aqara-led-bulb-t2-e27-src0",
+    "title": "Aqara LED Bulb T2 E27 official page",
+    "url": "https://eu.aqara.com/en-eu/products/aqara-led-bulb-t2-e27",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|aqara|aqara-led-strip-t2",
+  "name": "Aqara LED Strip T2",
+  "slug": "aqara-led-strip-t2",
+  "brand_name": "Aqara",
+  "brand_slug": "aqara",
+  "model": null,
+  "summary": "Segmented colour and tunable-white LED strip supporting Matter over Thread and Zigbee.",
+  "product_type_slug": "smart-lighting",
+  "ecosystems": [
+   "matter",
+   "apple-home",
+   "alexa",
+   "google-home",
+   "smartthings"
+  ],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "official_website_url": "https://us.aqara.com/products/led-strip-t2",
+  "sources": [
+   {
+    "_key": "aqara-led-strip-t2-src0",
+    "title": "Aqara LED Strip T2 official page",
+    "url": "https://us.aqara.com/products/led-strip-t2",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|aqara|aqara-light-switch-h2-eu",
+  "name": "Aqara Light Switch H2 EU",
+  "slug": "aqara-light-switch-h2-eu",
+  "brand_name": "Aqara",
+  "brand_slug": "aqara",
+  "model": null,
+  "summary": "European wall light switch with Matter over Thread and Zigbee, neutral and no-neutral options.",
+  "product_type_slug": "smart-switch",
+  "ecosystems": [
+   "matter",
+   "apple-home",
+   "alexa",
+   "google-home",
+   "smartthings"
+  ],
+  "countries": [
+   "GB"
+  ],
+  "official_website_url": "https://eu.aqara.com/en-eu/products/aqara-light-switch-h2",
+  "sources": [
+   {
+    "_key": "aqara-light-switch-h2-eu-src0",
+    "title": "Aqara Light Switch H2 EU official page",
+    "url": "https://eu.aqara.com/en-eu/products/aqara-light-switch-h2",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|aqara|aqara-wireless-mini-switch",
+  "name": "Aqara Wireless Mini Switch",
+  "slug": "aqara-wireless-mini-switch",
+  "brand_name": "Aqara",
+  "brand_slug": "aqara",
+  "model": null,
+  "summary": "One-button Zigbee wireless remote with single, double and long press actions through an Aqara hub.",
+  "product_type_slug": "smart-controller",
+  "ecosystems": [
+   "apple-home",
+   "alexa"
+  ],
+  "countries": [
+   "GB"
+  ],
+  "official_website_url": "https://eu.aqara.com/en-eu/products/aqara-wireless-mini-switch",
+  "sources": [
+   {
+    "_key": "aqara-wireless-mini-switch-src0",
+    "title": "Aqara Wireless Mini Switch official page",
+    "url": "https://eu.aqara.com/en-eu/products/aqara-wireless-mini-switch",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|aqara|aqara-smart-plug",
+  "name": "Aqara Smart Plug",
+  "slug": "aqara-smart-plug",
+  "brand_name": "Aqara",
+  "brand_slug": "aqara",
+  "model": null,
+  "summary": "US Zigbee smart plug for remote control and energy monitoring through an Aqara hub.",
+  "product_type_slug": "home-automation-device",
+  "ecosystems": [
+   "apple-home",
+   "alexa",
+   "google-home"
+  ],
+  "countries": [
+   "US"
+  ],
+  "official_website_url": "https://us.aqara.com/collections/all-products/products/smart-plug",
+  "sources": [
+   {
+    "_key": "aqara-smart-plug-src0",
+    "title": "Aqara Smart Plug official page",
+    "url": "https://us.aqara.com/collections/all-products/products/smart-plug",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|aqara|aqara-climate-sensor-w100",
+  "name": "Aqara Climate Sensor W100",
+  "slug": "aqara-climate-sensor-w100",
+  "brand_name": "Aqara",
+  "brand_slug": "aqara",
+  "model": null,
+  "summary": "Temperature and humidity sensor with LCD display and three programmable buttons, Thread, Zigbee and Matter.",
+  "product_type_slug": "smart-sensor",
+  "ecosystems": [
+   "matter",
+   "apple-home",
+   "alexa",
+   "google-home",
+   "smartthings"
+  ],
+  "countries": [
+   "GB"
+  ],
+  "official_website_url": "https://eu.aqara.com/products/aqara-climate-sensor-w100",
+  "sources": [
+   {
+    "_key": "aqara-climate-sensor-w100-src0",
+    "title": "Aqara Climate Sensor W100 official page",
+    "url": "https://eu.aqara.com/products/aqara-climate-sensor-w100",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|philips-hue|philips-hue-bridge-pro",
+  "name": "Philips Hue Bridge Pro",
+  "slug": "philips-hue-bridge-pro",
+  "brand_name": "Philips Hue",
+  "brand_slug": "philips-hue",
+  "model": null,
+  "summary": "Lighting hub for 150+ lights and 50 accessories with MotionAware, Hue Sync and security integration.",
+  "product_type_slug": "smart-hub",
+  "ecosystems": [
+   "matter",
+   "apple-home",
+   "alexa",
+   "google-home",
+   "smartthings"
+  ],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "official_website_url": "https://www.philips-hue.com/en-gb/p/hue-bridge-pro/8720169155091",
+  "sources": [
+   {
+    "_key": "philips-hue-bridge-pro-src0",
+    "title": "Philips Hue Bridge Pro official page",
+    "url": "https://www.philips-hue.com/en-gb/p/hue-bridge-pro/8720169155091",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|philips-hue|philips-hue-play-gradient-lightstrip-65-inch",
+  "name": "Philips Hue Play Gradient Lightstrip 65 inch",
+  "slug": "philips-hue-play-gradient-lightstrip-65-inch",
+  "brand_name": "Philips Hue",
+  "brand_slug": "philips-hue",
+  "model": null,
+  "summary": "Gradient TV lightstrip for 65-inch televisions with wall-washing colour effects and Hue Sync.",
+  "product_type_slug": "smart-lighting",
+  "ecosystems": [
+   "matter",
+   "apple-home",
+   "alexa",
+   "google-home",
+   "smartthings"
+  ],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "official_website_url": "https://www.philips-hue.com/en-gb/p/lightstrips-philips-hue-play-gradient-lightstrip-65/8721103168320",
+  "sources": [
+   {
+    "_key": "philips-hue-play-gradient-lightstrip-65-inch-src0",
+    "title": "Philips Hue Play Gradient Lightstrip 65 inch official page",
+    "url": "https://www.philips-hue.com/en-gb/p/lightstrips-philips-hue-play-gradient-lightstrip-65/8721103168320",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|philips-hue|philips-hue-lightstrip-plus",
+  "name": "Philips Hue Lightstrip Plus",
+  "slug": "philips-hue-lightstrip-plus",
+  "brand_name": "Philips Hue",
+  "brand_slug": "philips-hue",
+  "model": null,
+  "summary": "Flexible extendable indoor colour lightstrip, Bluetooth or Hue Bridge control.",
+  "product_type_slug": "smart-lighting",
+  "ecosystems": [
+   "matter",
+   "apple-home",
+   "alexa",
+   "google-home",
+   "smartthings"
+  ],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "official_website_url": "https://www.philips-hue.com/en-gb/p/hue-white-and-colour-ambiance-lightstrip-plus/8718699703585",
+  "sources": [
+   {
+    "_key": "philips-hue-lightstrip-plus-src0",
+    "title": "Philips Hue Lightstrip Plus official page",
+    "url": "https://www.philips-hue.com/en-gb/p/hue-white-and-colour-ambiance-lightstrip-plus/8718699703585",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|philips-hue|philips-hue-go-portable-table-lamp",
+  "name": "Philips Hue Go Portable Table Lamp",
+  "slug": "philips-hue-go-portable-table-lamp",
+  "brand_name": "Philips Hue",
+  "brand_slug": "philips-hue",
+  "model": null,
+  "summary": "Rechargeable portable white-and-colour table lamp for indoor and outdoor use.",
+  "product_type_slug": "smart-lighting",
+  "ecosystems": [
+   "matter",
+   "apple-home",
+   "alexa",
+   "google-home",
+   "smartthings"
+  ],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "official_website_url": "https://www.philips-hue.com/en-us/p/hue-white-and-color-ambiance-go-portable-table-lamp/046677576448",
+  "sources": [
+   {
+    "_key": "philips-hue-go-portable-table-lamp-src0",
+    "title": "Philips Hue Go Portable Table Lamp official page",
+    "url": "https://www.philips-hue.com/en-us/p/hue-white-and-color-ambiance-go-portable-table-lamp/046677576448",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|philips-hue|philips-hue-signe-gradient-floor-lamp",
+  "name": "Philips Hue Signe Gradient Floor Lamp",
+  "slug": "philips-hue-signe-gradient-floor-lamp",
+  "brand_name": "Philips Hue",
+  "brand_slug": "philips-hue",
+  "model": null,
+  "summary": "Slim floor lamp blending multiple colours into a gradient, Bluetooth and Bridge control.",
+  "product_type_slug": "smart-lighting",
+  "ecosystems": [
+   "matter",
+   "apple-home",
+   "alexa",
+   "google-home",
+   "smartthings"
+  ],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "official_website_url": "https://www.philips-hue.com/en-gb/p/hue-white-and-colour-ambiance-signe-gradient-floor-lamp/8718696176283",
+  "sources": [
+   {
+    "_key": "philips-hue-signe-gradient-floor-lamp-src0",
+    "title": "Philips Hue Signe Gradient Floor Lamp official page",
+    "url": "https://www.philips-hue.com/en-gb/p/hue-white-and-colour-ambiance-signe-gradient-floor-lamp/8718696176283",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|philips-hue|philips-hue-bloom-table-lamp",
+  "name": "Philips Hue Bloom Table Lamp",
+  "slug": "philips-hue-bloom-table-lamp",
+  "brand_name": "Philips Hue",
+  "brand_slug": "philips-hue",
+  "model": null,
+  "summary": "Compact plug-in accent lamp with white and coloured light.",
+  "product_type_slug": "smart-lighting",
+  "ecosystems": [
+   "matter",
+   "apple-home",
+   "alexa",
+   "google-home",
+   "smartthings"
+  ],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "official_website_url": "https://www.philips-hue.com/en-gb/p/hue-white-and-colour-ambiance-bloom-table-lamp/8718699770983",
+  "sources": [
+   {
+    "_key": "philips-hue-bloom-table-lamp-src0",
+    "title": "Philips Hue Bloom Table Lamp official page",
+    "url": "https://www.philips-hue.com/en-gb/p/hue-white-and-colour-ambiance-bloom-table-lamp/8718699770983",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|philips-hue|philips-hue-play-light-bar",
+  "name": "Philips Hue Play Light Bar",
+  "slug": "philips-hue-play-light-bar",
+  "brand_name": "Philips Hue",
+  "brand_slug": "philips-hue",
+  "model": null,
+  "summary": "Colour light bar for upright, horizontal or behind-TV placement, Hue Bridge required.",
+  "product_type_slug": "smart-lighting",
+  "ecosystems": [
+   "matter",
+   "apple-home",
+   "alexa",
+   "google-home",
+   "smartthings"
+  ],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "official_website_url": "https://www.philips-hue.com/en-us/p/hue-white-and-color-ambiance-play-light-bar-single-pack/7820130U7",
+  "sources": [
+   {
+    "_key": "philips-hue-play-light-bar-src0",
+    "title": "Philips Hue Play Light Bar official page",
+    "url": "https://www.philips-hue.com/en-us/p/hue-white-and-color-ambiance-play-light-bar-single-pack/7820130U7",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|philips-hue|philips-hue-dimmer-switch",
+  "name": "Philips Hue Dimmer Switch",
+  "slug": "philips-hue-dimmer-switch",
+  "brand_name": "Philips Hue",
+  "brand_slug": "philips-hue",
+  "model": null,
+  "summary": "Battery wireless dimmer remote for walls or magnetic surfaces, with scene toggling.",
+  "product_type_slug": "smart-dimmer",
+  "ecosystems": [
+   "matter",
+   "apple-home",
+   "alexa",
+   "google-home",
+   "smartthings"
+  ],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "official_website_url": "https://www.philips-hue.com/en-gb/p/hue-dimmer-switch-latest-model/8719514274617",
+  "sources": [
+   {
+    "_key": "philips-hue-dimmer-switch-src0",
+    "title": "Philips Hue Dimmer Switch official page",
+    "url": "https://www.philips-hue.com/en-gb/p/hue-dimmer-switch-latest-model/8719514274617",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|philips-hue|philips-hue-tap-dial-switch",
+  "name": "Philips Hue Tap Dial Switch",
+  "slug": "philips-hue-tap-dial-switch",
+  "brand_name": "Philips Hue",
+  "brand_slug": "philips-hue",
+  "model": null,
+  "summary": "Battery controller with room buttons and a rotating dimmer dial, Hue Bridge required.",
+  "product_type_slug": "smart-controller",
+  "ecosystems": [
+   "matter",
+   "apple-home",
+   "alexa",
+   "google-home",
+   "smartthings"
+  ],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "official_website_url": "https://www.philips-hue.com/en-gb/p/hue-tap-dial-switch/8719514440937",
+  "sources": [
+   {
+    "_key": "philips-hue-tap-dial-switch-src0",
+    "title": "Philips Hue Tap Dial Switch official page",
+    "url": "https://www.philips-hue.com/en-gb/p/hue-tap-dial-switch/8719514440937",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|philips-hue|philips-hue-motion-sensor",
+  "name": "Philips Hue Motion Sensor",
+  "slug": "philips-hue-motion-sensor",
+  "brand_name": "Philips Hue",
+  "brand_slug": "philips-hue",
+  "model": null,
+  "summary": "Battery indoor motion sensor with daylight sensing, triggers Hue lights via Bridge.",
+  "product_type_slug": "smart-sensor",
+  "ecosystems": [
+   "matter",
+   "apple-home",
+   "alexa",
+   "google-home",
+   "smartthings"
+  ],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "official_website_url": "https://www.philips-hue.com/en-gb/p/hue-motion-sensor/8719514342149",
+  "sources": [
+   {
+    "_key": "philips-hue-motion-sensor-src0",
+    "title": "Philips Hue Motion Sensor official page",
+    "url": "https://www.philips-hue.com/en-gb/p/hue-motion-sensor/8719514342149",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|philips-hue|philips-hue-outdoor-sensor",
+  "name": "Philips Hue Outdoor Sensor",
+  "slug": "philips-hue-outdoor-sensor",
+  "brand_name": "Philips Hue",
+  "brand_slug": "philips-hue",
+  "model": null,
+  "summary": "Weatherproof battery outdoor motion sensor that triggers Hue lights.",
+  "product_type_slug": "smart-sensor",
+  "ecosystems": [
+   "matter",
+   "apple-home",
+   "alexa",
+   "google-home",
+   "smartthings"
+  ],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "official_website_url": "https://www.philips-hue.com/en-gb/p/-/8719514342262",
+  "sources": [
+   {
+    "_key": "philips-hue-outdoor-sensor-src0",
+    "title": "Philips Hue Outdoor Sensor official page",
+    "url": "https://www.philips-hue.com/en-gb/p/-/8719514342262",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|philips-hue|philips-hue-smart-button",
+  "name": "Philips Hue Smart Button",
+  "slug": "philips-hue-smart-button",
+  "brand_name": "Philips Hue",
+  "brand_slug": "philips-hue",
+  "model": null,
+  "summary": "Battery button triggering scenes and automations, press-and-hold dimming.",
+  "product_type_slug": "smart-controller",
+  "ecosystems": [
+   "matter",
+   "apple-home",
+   "alexa",
+   "google-home",
+   "smartthings"
+  ],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "official_website_url": "https://www.philips-hue.com/en-gb/p/smart-button-smart-button/8721103038616",
+  "sources": [
+   {
+    "_key": "philips-hue-smart-button-src0",
+    "title": "Philips Hue Smart Button official page",
+    "url": "https://www.philips-hue.com/en-gb/p/smart-button-smart-button/8721103038616",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|philips-hue|philips-hue-secure-wired-camera",
+  "name": "Philips Hue Secure Wired Camera",
+  "slug": "philips-hue-secure-wired-camera",
+  "brand_name": "Philips Hue",
+  "brand_slug": "philips-hue",
+  "model": null,
+  "summary": "Wired security camera, 1080p live streaming, motion alerts, end-to-end encryption, Hue light integration.",
+  "product_type_slug": "security-camera",
+  "ecosystems": [
+   "apple-home",
+   "alexa",
+   "google-home"
+  ],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "official_website_url": "https://www.philips-hue.com/en-gb/p/hue-secure-wired-camera/8719514492875",
+  "sources": [
+   {
+    "_key": "philips-hue-secure-wired-camera-src0",
+    "title": "Philips Hue Secure Wired Camera official page",
+    "url": "https://www.philips-hue.com/en-gb/p/hue-secure-wired-camera/8719514492875",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|philips-hue|philips-hue-secure-contact-sensor",
+  "name": "Philips Hue Secure Contact Sensor",
+  "slug": "philips-hue-secure-contact-sensor",
+  "brand_name": "Philips Hue",
+  "brand_slug": "philips-hue",
+  "model": null,
+  "summary": "Battery contact sensor for doors, windows, cabinets and safes, Hue Bridge required.",
+  "product_type_slug": "smart-sensor",
+  "ecosystems": [],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "official_website_url": "https://www.philips-hue.com/en-us/p/hue-secure-contact-sensor/046677580995",
+  "sources": [
+   {
+    "_key": "philips-hue-secure-contact-sensor-src0",
+    "title": "Philips Hue Secure Contact Sensor official page",
+    "url": "https://www.philips-hue.com/en-us/p/hue-secure-contact-sensor/046677580995",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|philips-hue|philips-hue-play-hdmi-sync-box-8k",
+  "name": "Philips Hue Play HDMI Sync Box 8K",
+  "slug": "philips-hue-play-hdmi-sync-box-8k",
+  "brand_name": "Philips Hue",
+  "brand_slug": "philips-hue",
+  "model": null,
+  "summary": "HDMI 2.1 sync box matching up to 10 Hue lights to on-screen content at 8K 60Hz and 4K 120Hz.",
+  "product_type_slug": "home-automation-device",
+  "ecosystems": [
+   "alexa",
+   "google-home"
+  ],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "official_website_url": "https://www.philips-hue.com/en-us/p/hue-play-hdmi-sync-box-8k/046677579753",
+  "sources": [
+   {
+    "_key": "philips-hue-play-hdmi-sync-box-8k-src0",
+    "title": "Philips Hue Play HDMI Sync Box 8K official page",
+    "url": "https://www.philips-hue.com/en-us/p/hue-play-hdmi-sync-box-8k/046677579753",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|philips-hue|philips-hue-white-ambiance-a19-60w",
+  "name": "Philips Hue White Ambiance A19 60W",
+  "slug": "philips-hue-white-ambiance-a19-60w",
+  "brand_name": "Philips Hue",
+  "brand_slug": "philips-hue",
+  "model": null,
+  "summary": "A19 E26 warm-to-cool white smart bulb, Bluetooth or Hue Bridge.",
+  "product_type_slug": "smart-lighting",
+  "ecosystems": [
+   "matter",
+   "apple-home",
+   "alexa",
+   "google-home",
+   "smartthings"
+  ],
+  "countries": [
+   "US"
+  ],
+  "official_website_url": "https://www.philips-hue.com/en-us/p/hue-white-ambiance-a19-e26-smart-bulb-60-w/046677549602",
+  "sources": [
+   {
+    "_key": "philips-hue-white-ambiance-a19-60w-src0",
+    "title": "Philips Hue White Ambiance A19 60W official page",
+    "url": "https://www.philips-hue.com/en-us/p/hue-white-ambiance-a19-e26-smart-bulb-60-w/046677549602",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|philips-hue|philips-hue-white-and-colour-ambiance-gu10",
+  "name": "Philips Hue White and Colour Ambiance GU10",
+  "slug": "philips-hue-white-and-colour-ambiance-gu10",
+  "brand_name": "Philips Hue",
+  "brand_slug": "philips-hue",
+  "model": null,
+  "summary": "GU10 smart spotlight with white and colour light and ultra-low dimming.",
+  "product_type_slug": "smart-lighting",
+  "ecosystems": [
+   "matter",
+   "apple-home",
+   "alexa",
+   "google-home",
+   "smartthings"
+  ],
+  "countries": [
+   "GB"
+  ],
+  "official_website_url": "https://www.philips-hue.com/en-gb/p/hue-white-and-colour-ambiance-gu10-smart-spotlight/8720169229754",
+  "sources": [
+   {
+    "_key": "philips-hue-white-and-colour-ambiance-gu10-src0",
+    "title": "Philips Hue White and Colour Ambiance GU10 official page",
+    "url": "https://www.philips-hue.com/en-gb/p/hue-white-and-colour-ambiance-gu10-smart-spotlight/8720169229754",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|philips-hue|philips-hue-twilight-sleep-and-wake-up-light",
+  "name": "Philips Hue Twilight Sleep and Wake-Up Light",
+  "slug": "philips-hue-twilight-sleep-and-wake-up-light",
+  "brand_name": "Philips Hue",
+  "brand_slug": "philips-hue",
+  "model": null,
+  "summary": "Bedside lamp with dual light sources, gradient projection and wake-up and sleep automations.",
+  "product_type_slug": "smart-lighting",
+  "ecosystems": [
+   "matter",
+   "apple-home",
+   "alexa",
+   "google-home",
+   "smartthings"
+  ],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "official_website_url": "https://www.philips-hue.com/en-us/p/sleep-and-wake-up-light-twilight-sleep-and-wake-up-light-white/046677585600",
+  "sources": [
+   {
+    "_key": "philips-hue-twilight-sleep-and-wake-up-light-src0",
+    "title": "Philips Hue Twilight Sleep and Wake-Up Light official page",
+    "url": "https://www.philips-hue.com/en-us/p/sleep-and-wake-up-light-twilight-sleep-and-wake-up-light-white/046677585600",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|ring|ring-battery-doorbell-4k-pro",
+  "name": "Ring Battery Doorbell 4K Pro",
+  "slug": "ring-battery-doorbell-4k-pro",
+  "brand_name": "Ring",
+  "brand_slug": "ring",
+  "model": null,
+  "summary": "Battery video doorbell with Retinal 4K video, motion alerts, Live View and Two-Way Talk.",
+  "product_type_slug": "security-camera",
+  "ecosystems": [
+   "alexa"
+  ],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "official_website_url": "https://ring.com/ca/en/products/battery-doorbell-pro-2nd-gen",
+  "sources": [
+   {
+    "_key": "ring-battery-doorbell-4k-pro-src0",
+    "title": "Ring Battery Doorbell 4K Pro official page",
+    "url": "https://ring.com/ca/en/products/battery-doorbell-pro-2nd-gen",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|ring|ring-wired-doorbell-2k-plus",
+  "name": "Ring Wired Doorbell 2K Plus",
+  "slug": "ring-wired-doorbell-2k-plus",
+  "brand_name": "Ring",
+  "brand_slug": "ring",
+  "model": null,
+  "summary": "Hardwired video doorbell with Retinal 2K video, motion alerts, Live View and Two-Way Talk.",
+  "product_type_slug": "security-camera",
+  "ecosystems": [
+   "alexa"
+  ],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "official_website_url": "https://ring.com/products/wired-doorbell-plus",
+  "sources": [
+   {
+    "_key": "ring-wired-doorbell-2k-plus-src0",
+    "title": "Ring Wired Doorbell 2K Plus official page",
+    "url": "https://ring.com/products/wired-doorbell-plus",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|ring|ring-wired-doorbell-4k-pro",
+  "name": "Ring Wired Doorbell 4K Pro",
+  "slug": "ring-wired-doorbell-4k-pro",
+  "brand_name": "Ring",
+  "brand_slug": "ring",
+  "model": null,
+  "summary": "Hardwired video doorbell with Retinal 4K video, motion alerts, Live View and Two-Way Talk.",
+  "product_type_slug": "security-camera",
+  "ecosystems": [
+   "alexa"
+  ],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "official_website_url": "https://ring.com/ca/en/products/wired-doorbell-pro",
+  "sources": [
+   {
+    "_key": "ring-wired-doorbell-4k-pro-src0",
+    "title": "Ring Wired Doorbell 4K Pro official page",
+    "url": "https://ring.com/ca/en/products/wired-doorbell-pro",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|ring|ring-peephole-cam-2k",
+  "name": "Ring Peephole Cam 2K",
+  "slug": "ring-peephole-cam-2k",
+  "brand_name": "Ring",
+  "brand_slug": "ring",
+  "model": null,
+  "summary": "Peephole-mounted video doorbell camera with 2K video, motion alerts and Two-Way Talk.",
+  "product_type_slug": "security-camera",
+  "ecosystems": [
+   "alexa"
+  ],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "official_website_url": "https://ring.com/ca/en/products/peephole-cam-2k",
+  "sources": [
+   {
+    "_key": "ring-peephole-cam-2k-src0",
+    "title": "Ring Peephole Cam 2K official page",
+    "url": "https://ring.com/ca/en/products/peephole-cam-2k",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|ring|ring-indoor-cam-2k",
+  "name": "Ring Indoor Cam 2K",
+  "slug": "ring-indoor-cam-2k",
+  "brand_name": "Ring",
+  "brand_slug": "ring",
+  "model": null,
+  "summary": "Plug-in indoor security camera with Retinal 2K video, motion alerts and Two-Way Talk.",
+  "product_type_slug": "security-camera",
+  "ecosystems": [
+   "alexa"
+  ],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "official_website_url": "https://ring.com/products/indoor-cam-plus",
+  "sources": [
+   {
+    "_key": "ring-indoor-cam-2k-src0",
+    "title": "Ring Indoor Cam 2K official page",
+    "url": "https://ring.com/products/indoor-cam-plus",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|ring|ring-indoor-cam-4k",
+  "name": "Ring Indoor Cam 4K",
+  "slug": "ring-indoor-cam-4k",
+  "brand_name": "Ring",
+  "brand_slug": "ring",
+  "model": null,
+  "summary": "Plug-in indoor security camera with Retinal 4K video, motion alerts and Two-Way Talk.",
+  "product_type_slug": "security-camera",
+  "ecosystems": [
+   "alexa"
+  ],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "official_website_url": "https://ring.com/products/indoor-cam-4k",
+  "sources": [
+   {
+    "_key": "ring-indoor-cam-4k-src0",
+    "title": "Ring Indoor Cam 4K official page",
+    "url": "https://ring.com/products/indoor-cam-4k",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|ring|ring-pan-tilt-indoor-cam-2k",
+  "name": "Ring Pan-Tilt Indoor Cam 2K",
+  "slug": "ring-pan-tilt-indoor-cam-2k",
+  "brand_name": "Ring",
+  "brand_slug": "ring",
+  "model": null,
+  "summary": "Pan-and-tilt indoor camera, 2K video, 360-degree pan, auto-tracking and privacy shutter.",
+  "product_type_slug": "security-camera",
+  "ecosystems": [
+   "alexa"
+  ],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "official_website_url": "https://ring.com/ca/en/products/pan-tilt-indoor-cam-2k",
+  "sources": [
+   {
+    "_key": "ring-pan-tilt-indoor-cam-2k-src0",
+    "title": "Ring Pan-Tilt Indoor Cam 2K official page",
+    "url": "https://ring.com/ca/en/products/pan-tilt-indoor-cam-2k",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|ring|ring-outdoor-cam-plus",
+  "name": "Ring Outdoor Cam Plus",
+  "slug": "ring-outdoor-cam-plus",
+  "brand_name": "Ring",
+  "brand_slug": "ring",
+  "model": null,
+  "summary": "Outdoor security camera with motion alerts, Live View and Two-Way Talk.",
+  "product_type_slug": "security-camera",
+  "ecosystems": [
+   "alexa"
+  ],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "official_website_url": "https://ring.com/products/outdoor-cam-plus",
+  "sources": [
+   {
+    "_key": "ring-outdoor-cam-plus-src0",
+    "title": "Ring Outdoor Cam Plus official page",
+    "url": "https://ring.com/products/outdoor-cam-plus",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|ring|ring-outdoor-cam-4k-pro",
+  "name": "Ring Outdoor Cam 4K Pro",
+  "slug": "ring-outdoor-cam-4k-pro",
+  "brand_name": "Ring",
+  "brand_slug": "ring",
+  "model": null,
+  "summary": "Outdoor security camera with Retinal 4K video, motion alerts and Two-Way Talk.",
+  "product_type_slug": "security-camera",
+  "ecosystems": [
+   "alexa"
+  ],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "official_website_url": "https://ring.com/ca/en/products/outdoor-cam-pro-4k",
+  "sources": [
+   {
+    "_key": "ring-outdoor-cam-4k-pro-src0",
+    "title": "Ring Outdoor Cam 4K Pro official page",
+    "url": "https://ring.com/ca/en/products/outdoor-cam-pro-4k",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|ring|ring-spotlight-cam-2k",
+  "name": "Ring Spotlight Cam 2K",
+  "slug": "ring-spotlight-cam-2k",
+  "brand_name": "Ring",
+  "brand_slug": "ring",
+  "model": null,
+  "summary": "Outdoor camera with 2K video and motion-activated spotlights.",
+  "product_type_slug": "security-camera",
+  "ecosystems": [
+   "alexa"
+  ],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "official_website_url": "https://ring.com/products/spotlight-cam-2nd-gen",
+  "sources": [
+   {
+    "_key": "ring-spotlight-cam-2k-src0",
+    "title": "Ring Spotlight Cam 2K official page",
+    "url": "https://ring.com/products/spotlight-cam-2nd-gen",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|ring|ring-spotlight-cam-4k-pro",
+  "name": "Ring Spotlight Cam 4K Pro",
+  "slug": "ring-spotlight-cam-4k-pro",
+  "brand_name": "Ring",
+  "brand_slug": "ring",
+  "model": null,
+  "summary": "Outdoor camera with Retinal 4K video and motion-activated spotlights.",
+  "product_type_slug": "security-camera",
+  "ecosystems": [
+   "alexa"
+  ],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "official_website_url": "https://ring.com/products/spotlight-cam-pro-2nd-gen/color/white/power/wired/multipack/1-pack",
+  "sources": [
+   {
+    "_key": "ring-spotlight-cam-4k-pro-src0",
+    "title": "Ring Spotlight Cam 4K Pro official page",
+    "url": "https://ring.com/products/spotlight-cam-pro-2nd-gen/color/white/power/wired/multipack/1-pack",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|ring|ring-floodlight-cam-2k",
+  "name": "Ring Floodlight Cam 2K",
+  "slug": "ring-floodlight-cam-2k",
+  "brand_name": "Ring",
+  "brand_slug": "ring",
+  "model": null,
+  "summary": "Hardwired outdoor camera with 2K video and motion-activated floodlights.",
+  "product_type_slug": "security-camera",
+  "ecosystems": [
+   "alexa"
+  ],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "official_website_url": "https://ring.com/products/floodlight-cam-2nd-gen",
+  "sources": [
+   {
+    "_key": "ring-floodlight-cam-2k-src0",
+    "title": "Ring Floodlight Cam 2K official page",
+    "url": "https://ring.com/products/floodlight-cam-2nd-gen",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|ring|ring-floodlight-cam-4k-pro",
+  "name": "Ring Floodlight Cam 4K Pro",
+  "slug": "ring-floodlight-cam-4k-pro",
+  "brand_name": "Ring",
+  "brand_slug": "ring",
+  "model": null,
+  "summary": "Hardwired outdoor camera with Retinal 4K video and motion-activated floodlights.",
+  "product_type_slug": "security-camera",
+  "ecosystems": [
+   "alexa"
+  ],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "official_website_url": "https://ring.com/products/floodlight-cam-pro-2nd-gen",
+  "sources": [
+   {
+    "_key": "ring-floodlight-cam-4k-pro-src0",
+    "title": "Ring Floodlight Cam 4K Pro official page",
+    "url": "https://ring.com/products/floodlight-cam-pro-2nd-gen",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|ring|ring-chime-3rd-gen",
+  "name": "Ring Chime (3rd Gen)",
+  "slug": "ring-chime-3rd-gen",
+  "brand_name": "Ring",
+  "brand_slug": "ring",
+  "model": null,
+  "summary": "Plug-in chime playing audible alerts for compatible Ring doorbells and cameras.",
+  "product_type_slug": "home-automation-device",
+  "ecosystems": [
+   "alexa"
+  ],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "official_website_url": "https://en-uk.ring.com/products/smart-security-chime-3rd-gen",
+  "sources": [
+   {
+    "_key": "ring-chime-3rd-gen-src0",
+    "title": "Ring Chime (3rd Gen) official page",
+    "url": "https://en-uk.ring.com/products/smart-security-chime-3rd-gen",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|ring|ring-alarm-base-station-2nd-gen",
+  "name": "Ring Alarm Base Station (2nd Gen)",
+  "slug": "ring-alarm-base-station-2nd-gen",
+  "brand_name": "Ring",
+  "brand_slug": "ring",
+  "model": null,
+  "summary": "Ring Alarm hub with built-in siren and backup battery for Ring Alarm sensors.",
+  "product_type_slug": "smart-hub",
+  "ecosystems": [
+   "alexa"
+  ],
+  "countries": [
+   "US"
+  ],
+  "official_website_url": "https://ring.com/products/alarm-base-station-v2",
+  "sources": [
+   {
+    "_key": "ring-alarm-base-station-2nd-gen-src0",
+    "title": "Ring Alarm Base Station (2nd Gen) official page",
+    "url": "https://ring.com/products/alarm-base-station-v2",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|ring|ring-alarm-motion-detector-2nd-gen",
+  "name": "Ring Alarm Motion Detector (2nd Gen)",
+  "slug": "ring-alarm-motion-detector-2nd-gen",
+  "brand_name": "Ring",
+  "brand_slug": "ring",
+  "model": null,
+  "summary": "Wireless motion sensor for Ring Alarm, requires Alarm Base Station.",
+  "product_type_slug": "smart-sensor",
+  "ecosystems": [
+   "alexa"
+  ],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "official_website_url": "https://ring.com/eu/en/products/alarm-security-motion-detector-gen-2",
+  "sources": [
+   {
+    "_key": "ring-alarm-motion-detector-2nd-gen-src0",
+    "title": "Ring Alarm Motion Detector (2nd Gen) official page",
+    "url": "https://ring.com/eu/en/products/alarm-security-motion-detector-gen-2",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|ring|ring-alarm-contact-sensor-2nd-gen",
+  "name": "Ring Alarm Contact Sensor (2nd Gen)",
+  "slug": "ring-alarm-contact-sensor-2nd-gen",
+  "brand_name": "Ring",
+  "brand_slug": "ring",
+  "model": null,
+  "summary": "Door and window contact sensor with slim removable magnet, Z-Wave, requires Ring Alarm Base Station.",
+  "product_type_slug": "smart-sensor",
+  "ecosystems": [
+   "alexa"
+  ],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "official_website_url": "https://en-uk.ring.com/products/alarm-security-contact-sensor-gen-2",
+  "sources": [
+   {
+    "_key": "ring-alarm-contact-sensor-2nd-gen-src0",
+    "title": "Ring Alarm Contact Sensor (2nd Gen) official page",
+    "url": "https://en-uk.ring.com/products/alarm-security-contact-sensor-gen-2",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|ring|ring-alarm-keypad-2nd-gen",
+  "name": "Ring Alarm Keypad (2nd Gen)",
+  "slug": "ring-alarm-keypad-2nd-gen",
+  "brand_name": "Ring",
+  "brand_slug": "ring",
+  "model": null,
+  "summary": "Z-Wave keypad for arming and disarming Ring Alarm, requires Alarm Base Station.",
+  "product_type_slug": "smart-controller",
+  "ecosystems": [
+   "alexa"
+  ],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "official_website_url": "https://ae-en.ring.com/products/alarm-pack",
+  "sources": [
+   {
+    "_key": "ring-alarm-keypad-2nd-gen-src0",
+    "title": "Ring Alarm Keypad (2nd Gen) official page",
+    "url": "https://ae-en.ring.com/products/alarm-pack",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|google-nest|google-nest-home-speaker",
+  "name": "Google Home Speaker",
+  "slug": "google-nest-home-speaker",
+  "brand_name": "Google Nest",
+  "brand_slug": "google-nest",
+  "model": null,
+  "summary": "Smart speaker with Gemini for Home, Matter hub and Thread border router.",
+  "product_type_slug": "smart-hub",
+  "ecosystems": [
+   "google-home",
+   "matter"
+  ],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "official_website_url": "https://store.google.com/ie/product/google_home_speaker?hl=en-GB",
+  "sources": [
+   {
+    "_key": "google-nest-home-speaker-src0",
+    "title": "Google Home Speaker official page",
+    "url": "https://store.google.com/ie/product/google_home_speaker?hl=en-GB",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|google-nest|google-nest-hub-2nd-gen",
+  "name": "Google Nest Hub (2nd gen)",
+  "slug": "google-nest-hub-2nd-gen",
+  "brand_name": "Google Nest",
+  "brand_slug": "google-nest",
+  "model": null,
+  "summary": "7-inch smart display with Sleep Sensing and built-in Thread border router.",
+  "product_type_slug": "smart-hub",
+  "ecosystems": [
+   "google-home",
+   "matter"
+  ],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "official_website_url": "https://store.google.com/ca/product/nest_hub_2nd_gen?hl=en-GB",
+  "sources": [
+   {
+    "_key": "google-nest-hub-2nd-gen-src0",
+    "title": "Google Nest Hub (2nd gen) official page",
+    "url": "https://store.google.com/ca/product/nest_hub_2nd_gen?hl=en-GB",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|google-nest|google-nest-hub-max",
+  "name": "Google Nest Hub Max",
+  "slug": "google-nest-hub-max",
+  "brand_name": "Google Nest",
+  "brand_slug": "google-nest",
+  "model": null,
+  "summary": "10-inch smart display with built-in Nest Cam for video calls and home monitoring.",
+  "product_type_slug": "smart-hub",
+  "ecosystems": [
+   "google-home",
+   "matter"
+  ],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "official_website_url": "https://store.google.com/gb/product/google_nest_hub_max?hl=en-GB",
+  "sources": [
+   {
+    "_key": "google-nest-hub-max-src0",
+    "title": "Google Nest Hub Max official page",
+    "url": "https://store.google.com/gb/product/google_nest_hub_max?hl=en-GB",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|google-nest|google-nest-tv-streamer-4k",
+  "name": "Google TV Streamer (4K)",
+  "slug": "google-nest-tv-streamer-4k",
+  "brand_name": "Google Nest",
+  "brand_slug": "google-nest",
+  "model": null,
+  "summary": "4K Google TV streaming device that also works as a smart home hub.",
+  "product_type_slug": "smart-hub",
+  "ecosystems": [
+   "google-home",
+   "matter"
+  ],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "official_website_url": "https://store.google.com/gb/product/google_tv_streamer?hl=en-GB",
+  "sources": [
+   {
+    "_key": "google-nest-tv-streamer-4k-src0",
+    "title": "Google TV Streamer (4K) official page",
+    "url": "https://store.google.com/gb/product/google_tv_streamer?hl=en-GB",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|google-nest|google-nest-wifi-pro",
+  "name": "Google Nest Wifi Pro",
+  "slug": "google-nest-wifi-pro",
+  "brand_name": "Google Nest",
+  "brand_slug": "google-nest",
+  "model": null,
+  "summary": "Wi-Fi 6E mesh router with Thread border router and Google Home hub functions.",
+  "product_type_slug": "smart-hub",
+  "ecosystems": [
+   "google-home",
+   "matter"
+  ],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "official_website_url": "https://store.google.com/gb/product/nest_wifi_pro?hl=en-GB",
+  "sources": [
+   {
+    "_key": "google-nest-wifi-pro-src0",
+    "title": "Google Nest Wifi Pro official page",
+    "url": "https://store.google.com/gb/product/nest_wifi_pro?hl=en-GB",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|google-nest|google-nest-wifi",
+  "name": "Google Nest Wifi",
+  "slug": "google-nest-wifi",
+  "brand_name": "Google Nest",
+  "brand_slug": "google-nest",
+  "model": null,
+  "summary": "Dual-band mesh Wi-Fi router managed in the Google Home app.",
+  "product_type_slug": "smart-hub",
+  "ecosystems": [
+   "google-home"
+  ],
+  "countries": [
+   "US"
+  ],
+  "official_website_url": "https://store.google.com/magazine/compare_routers?hl=en-US",
+  "sources": [
+   {
+    "_key": "google-nest-wifi-src0",
+    "title": "Google Nest Wifi official page",
+    "url": "https://store.google.com/magazine/compare_routers?hl=en-US",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|google-nest|google-nest-cam-indoor-wired-3rd-gen",
+  "name": "Google Nest Cam Indoor (wired, 3rd gen)",
+  "slug": "google-nest-cam-indoor-wired-3rd-gen",
+  "brand_name": "Google Nest",
+  "brand_slug": "google-nest",
+  "model": null,
+  "summary": "Wired indoor security camera with intelligent alerts and Talk and Listen.",
+  "product_type_slug": "security-camera",
+  "ecosystems": [
+   "google-home"
+  ],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "official_website_url": "https://store.google.com/product/nest_cam_indoor_wired_3rd_gen?hl=en-US",
+  "sources": [
+   {
+    "_key": "google-nest-cam-indoor-wired-3rd-gen-src0",
+    "title": "Google Nest Cam Indoor (wired, 3rd gen) official page",
+    "url": "https://store.google.com/product/nest_cam_indoor_wired_3rd_gen?hl=en-US",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|google-nest|google-nest-cam-outdoor-wired-2nd-gen",
+  "name": "Google Nest Cam Outdoor (wired, 2nd gen)",
+  "slug": "google-nest-cam-outdoor-wired-2nd-gen",
+  "brand_name": "Google Nest",
+  "brand_slug": "google-nest",
+  "model": null,
+  "summary": "Wired outdoor security camera with 2K HDR video and intelligent alerts.",
+  "product_type_slug": "security-camera",
+  "ecosystems": [
+   "google-home"
+  ],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "official_website_url": "https://store.google.com/gb/product/nest_cam_outdoor_wired_2nd_gen?hl=en-GB",
+  "sources": [
+   {
+    "_key": "google-nest-cam-outdoor-wired-2nd-gen-src0",
+    "title": "Google Nest Cam Outdoor (wired, 2nd gen) official page",
+    "url": "https://store.google.com/gb/product/nest_cam_outdoor_wired_2nd_gen?hl=en-GB",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|google-nest|google-nest-cam-battery",
+  "name": "Google Nest Cam (battery)",
+  "slug": "google-nest-cam-battery",
+  "brand_name": "Google Nest",
+  "brand_slug": "google-nest",
+  "model": null,
+  "summary": "Battery security camera for indoor or outdoor use with intelligent alerts.",
+  "product_type_slug": "security-camera",
+  "ecosystems": [
+   "google-home"
+  ],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "official_website_url": "https://store.google.com/gb/product/nest_cam_battery?hl=en-GB",
+  "sources": [
+   {
+    "_key": "google-nest-cam-battery-src0",
+    "title": "Google Nest Cam (battery) official page",
+    "url": "https://store.google.com/gb/product/nest_cam_battery?hl=en-GB",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|google-nest|google-nest-cam-floodlight-wired",
+  "name": "Google Nest Cam with floodlight",
+  "slug": "google-nest-cam-floodlight-wired",
+  "brand_name": "Google Nest",
+  "brand_slug": "google-nest",
+  "model": null,
+  "summary": "Wired outdoor security camera with built-in floodlights and intelligent alerts.",
+  "product_type_slug": "security-camera",
+  "ecosystems": [
+   "google-home"
+  ],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "official_website_url": "https://store.google.com/gb/product/nest_cam_floodlight?hl=en-GB",
+  "sources": [
+   {
+    "_key": "google-nest-cam-floodlight-wired-src0",
+    "title": "Google Nest Cam with floodlight official page",
+    "url": "https://store.google.com/gb/product/nest_cam_floodlight?hl=en-GB",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|google-nest|google-nest-doorbell-wired-3rd-gen",
+  "name": "Google Nest Doorbell (wired, 3rd gen)",
+  "slug": "google-nest-doorbell-wired-3rd-gen",
+  "brand_name": "Google Nest",
+  "brand_slug": "google-nest",
+  "model": null,
+  "summary": "Hardwired video doorbell with 2K HDR video and 166-degree diagonal field of view.",
+  "product_type_slug": "security-camera",
+  "ecosystems": [
+   "google-home"
+  ],
+  "countries": [
+   "US"
+  ],
+  "official_website_url": "https://store.google.com/us/category/nest_doorbells?hl=en-US",
+  "sources": [
+   {
+    "_key": "google-nest-doorbell-wired-3rd-gen-src0",
+    "title": "Google Nest Doorbell (wired, 3rd gen) official page",
+    "url": "https://store.google.com/us/category/nest_doorbells?hl=en-US",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|google-nest|google-nest-thermostat",
+  "name": "Google Nest Thermostat",
+  "slug": "google-nest-thermostat",
+  "brand_name": "Google Nest",
+  "brand_slug": "google-nest",
+  "model": null,
+  "summary": "Smart thermostat for most 24V heating and cooling systems, Google Home app control.",
+  "product_type_slug": "smart-thermostat",
+  "ecosystems": [
+   "google-home"
+  ],
+  "countries": [
+   "US"
+  ],
+  "official_website_url": "https://store.google.com/ca/product/nest_thermostat?hl=en-GB",
+  "sources": [
+   {
+    "_key": "google-nest-thermostat-src0",
+    "title": "Google Nest Thermostat official page",
+    "url": "https://store.google.com/ca/product/nest_thermostat?hl=en-GB",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|google-nest|google-nest-temperature-sensor-2nd-gen",
+  "name": "Google Nest Temperature Sensor (2nd gen)",
+  "slug": "google-nest-temperature-sensor-2nd-gen",
+  "brand_name": "Google Nest",
+  "brand_slug": "google-nest",
+  "model": null,
+  "summary": "Wireless room temperature sensor for compatible Nest thermostats.",
+  "product_type_slug": "smart-sensor",
+  "ecosystems": [
+   "google-home"
+  ],
+  "countries": [
+   "US"
+  ],
+  "official_website_url": "https://store.google.com/ca/product/nest_temperature_sensor_2nd_gen?hl=en-GB",
+  "sources": [
+   {
+    "_key": "google-nest-temperature-sensor-2nd-gen-src0",
+    "title": "Google Nest Temperature Sensor (2nd gen) official page",
+    "url": "https://store.google.com/ca/product/nest_temperature_sensor_2nd_gen?hl=en-GB",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|google-nest|google-nest-learning-thermostat-3rd-gen",
+  "name": "Google Nest Learning Thermostat (3rd gen)",
+  "slug": "google-nest-learning-thermostat-3rd-gen",
+  "brand_name": "Google Nest",
+  "brand_slug": "google-nest",
+  "model": null,
+  "summary": "Learning thermostat for UK central heating with Heat Link.",
+  "product_type_slug": "smart-thermostat",
+  "ecosystems": [
+   "google-home"
+  ],
+  "countries": [
+   "GB"
+  ],
+  "official_website_url": "https://store.google.com/gb/product/nest_learning_thermostat_3rd_gen?hl=en-GB",
+  "sources": [
+   {
+    "_key": "google-nest-learning-thermostat-3rd-gen-src0",
+    "title": "Google Nest Learning Thermostat (3rd gen) official page",
+    "url": "https://store.google.com/gb/product/nest_learning_thermostat_3rd_gen?hl=en-GB",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|google-nest|google-nest-thermostat-e",
+  "name": "Google Nest Thermostat E",
+  "slug": "google-nest-thermostat-e",
+  "brand_name": "Google Nest",
+  "brand_slug": "google-nest",
+  "model": null,
+  "summary": "Smart thermostat for UK central heating with Heat Link E.",
+  "product_type_slug": "smart-thermostat",
+  "ecosystems": [
+   "google-home"
+  ],
+  "countries": [
+   "GB"
+  ],
+  "official_website_url": "https://store.google.com/gb/product/nest_thermostat_e?hl=en-GB",
+  "sources": [
+   {
+    "_key": "google-nest-thermostat-e-src0",
+    "title": "Google Nest Thermostat E official page",
+    "url": "https://store.google.com/gb/product/nest_thermostat_e?hl=en-GB",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|google-nest|google-nest-protect-2nd-gen",
+  "name": "Google Nest Protect (2nd gen)",
+  "slug": "google-nest-protect-2nd-gen",
+  "brand_name": "Google Nest",
+  "brand_slug": "google-nest",
+  "model": null,
+  "summary": "Smoke and carbon monoxide alarm with Split-Spectrum sensor and voice alerts.",
+  "product_type_slug": "smart-sensor",
+  "ecosystems": [
+   "google-home"
+  ],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "official_website_url": "https://store.google.com/ca/product/nest_protect_2nd_gen?hl=en-GB",
+  "sources": [
+   {
+    "_key": "google-nest-protect-2nd-gen-src0",
+    "title": "Google Nest Protect (2nd gen) official page",
+    "url": "https://store.google.com/ca/product/nest_protect_2nd_gen?hl=en-GB",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|google-nest|google-nest-audio",
+  "name": "Google Nest Audio",
+  "slug": "google-nest-audio",
+  "brand_name": "Google Nest",
+  "brand_slug": "google-nest",
+  "model": null,
+  "summary": "Smart speaker for music, voice control and multi-room audio.",
+  "product_type_slug": "smart-hub",
+  "ecosystems": [
+   "google-home",
+   "matter"
+  ],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "official_website_url": "https://support.google.com/googlehome/answer/7072284",
+  "sources": [
+   {
+    "_key": "google-nest-audio-src0",
+    "title": "Google Nest Audio official page",
+    "url": "https://support.google.com/googlehome/answer/7072284",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|google-nest|google-nest-mini-2nd-gen",
+  "name": "Google Nest Mini (2nd gen)",
+  "slug": "google-nest-mini-2nd-gen",
+  "brand_name": "Google Nest",
+  "brand_slug": "google-nest",
+  "model": null,
+  "summary": "Compact smart speaker for voice control, music and timers.",
+  "product_type_slug": "smart-hub",
+  "ecosystems": [
+   "google-home",
+   "matter"
+  ],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "official_website_url": "https://support.google.com/googlehome/answer/7072284",
+  "sources": [
+   {
+    "_key": "google-nest-mini-2nd-gen-src0",
+    "title": "Google Nest Mini (2nd gen) official page",
+    "url": "https://support.google.com/googlehome/answer/7072284",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|tapo|tapo-c220",
+  "name": "Tapo C220 Pan/Tilt Indoor Camera",
+  "slug": "tapo-c220",
+  "brand_name": "Tapo",
+  "brand_slug": "tapo",
+  "model": null,
+  "summary": "2K QHD indoor pan-and-tilt Wi-Fi camera with AI detection and microSD storage.",
+  "product_type_slug": "security-camera",
+  "ecosystems": [
+   "alexa",
+   "google-home"
+  ],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "official_website_url": "https://uk.store.tapo.com/products/pan-tilt-ai-home-security-wi-fi-camera-tapo-c220",
+  "sources": [
+   {
+    "_key": "tapo-c220-src0",
+    "title": "Tapo C220 Pan/Tilt Indoor Camera official page",
+    "url": "https://uk.store.tapo.com/products/pan-tilt-ai-home-security-wi-fi-camera-tapo-c220",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|tapo|tapo-c325wb",
+  "name": "Tapo C325WB Outdoor Camera",
+  "slug": "tapo-c325wb",
+  "brand_name": "Tapo",
+  "brand_slug": "tapo",
+  "model": null,
+  "summary": "2K QHD wired outdoor camera with ColorPro night vision and IP66 weatherproofing.",
+  "product_type_slug": "security-camera",
+  "ecosystems": [
+   "alexa",
+   "google-home"
+  ],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "official_website_url": "https://www.tp-link.com/ph/home-networking/cloud-camera/tapo-c325wb/v1/",
+  "sources": [
+   {
+    "_key": "tapo-c325wb-src0",
+    "title": "Tapo C325WB Outdoor Camera official page",
+    "url": "https://www.tp-link.com/ph/home-networking/cloud-camera/tapo-c325wb/v1/",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|tapo|tapo-c520ws",
+  "name": "Tapo C520WS Outdoor Pan/Tilt Camera",
+  "slug": "tapo-c520ws",
+  "brand_name": "Tapo",
+  "brand_slug": "tapo",
+  "model": null,
+  "summary": "2K QHD outdoor pan-and-tilt camera with motion tracking and IP66 weatherproofing.",
+  "product_type_slug": "security-camera",
+  "ecosystems": [
+   "alexa",
+   "google-home"
+  ],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "official_website_url": "https://www.tapo.com/us/product/tapo-c520ws-security-camera/v2/1-pack",
+  "sources": [
+   {
+    "_key": "tapo-c520ws-src0",
+    "title": "Tapo C520WS Outdoor Pan/Tilt Camera official page",
+    "url": "https://www.tapo.com/us/product/tapo-c520ws-security-camera/v2/1-pack",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|tapo|tapo-c530ws",
+  "name": "Tapo C530WS Outdoor Pan/Tilt Camera",
+  "slug": "tapo-c530ws",
+  "brand_name": "Tapo",
+  "brand_slug": "tapo",
+  "model": null,
+  "summary": "3K 5MP outdoor pan-and-tilt camera with colour night vision and IP66 weatherproofing.",
+  "product_type_slug": "security-camera",
+  "ecosystems": [
+   "alexa",
+   "google-home"
+  ],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "official_website_url": "https://uk.store.tapo.com/products/3k-clarity-outdoor-pan-tilt-security-wi-fi-cam-colour-night-vision-tapo-c530ws",
+  "sources": [
+   {
+    "_key": "tapo-c530ws-src0",
+    "title": "Tapo C530WS Outdoor Pan/Tilt Camera official page",
+    "url": "https://uk.store.tapo.com/products/3k-clarity-outdoor-pan-tilt-security-wi-fi-cam-colour-night-vision-tapo-c530ws",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|tapo|tapo-c460",
+  "name": "Tapo C460 4K Outdoor Battery Camera",
+  "slug": "tapo-c460",
+  "brand_name": "Tapo",
+  "brand_slug": "tapo",
+  "model": null,
+  "summary": "4K battery outdoor camera with colour night vision, AI detection and IP66 weatherproofing.",
+  "product_type_slug": "security-camera",
+  "ecosystems": [
+   "alexa",
+   "google-home"
+  ],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "official_website_url": "https://ca.store.tapo.com/products/tapo-c460",
+  "sources": [
+   {
+    "_key": "tapo-c460-src0",
+    "title": "Tapo C460 4K Outdoor Battery Camera official page",
+    "url": "https://ca.store.tapo.com/products/tapo-c460",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|tapo|tapo-d235",
+  "name": "Tapo D235 Video Doorbell",
+  "slug": "tapo-d235",
+  "brand_name": "Tapo",
+  "brand_slug": "tapo",
+  "model": null,
+  "summary": "2K 5MP video doorbell, battery or hardwired, 180-degree head-to-toe view, chime included.",
+  "product_type_slug": "security-camera",
+  "ecosystems": [
+   "alexa",
+   "google-home"
+  ],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "official_website_url": "https://uk.store.tapo.com/products/video-doorbell-wired-and-battery-tapo-d235",
+  "sources": [
+   {
+    "_key": "tapo-d235-src0",
+    "title": "Tapo D235 Video Doorbell official page",
+    "url": "https://uk.store.tapo.com/products/video-doorbell-wired-and-battery-tapo-d235",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|tapo|tapo-p304m",
+  "name": "Tapo P304M Smart Power Strip",
+  "slug": "tapo-p304m",
+  "brand_name": "Tapo",
+  "brand_slug": "tapo",
+  "model": null,
+  "summary": "Matter power strip with four individually controlled outlets and energy monitoring.",
+  "product_type_slug": "home-automation-device",
+  "ecosystems": [
+   "matter",
+   "alexa",
+   "google-home",
+   "apple-home",
+   "smartthings"
+  ],
+  "countries": [
+   "GB"
+  ],
+  "official_website_url": "https://www.tp-link.com/en/home-networking/smart-plug/tapo-p304m/",
+  "sources": [
+   {
+    "_key": "tapo-p304m-src0",
+    "title": "Tapo P304M Smart Power Strip official page",
+    "url": "https://www.tp-link.com/en/home-networking/smart-plug/tapo-p304m/",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|tapo|tapo-l530e",
+  "name": "Tapo L530E Smart Bulb Multicolour",
+  "slug": "tapo-l530e",
+  "brand_name": "Tapo",
+  "brand_slug": "tapo",
+  "model": null,
+  "summary": "Hub-free multicolour smart bulb, 806 lumens, tunable white, app dimming.",
+  "product_type_slug": "smart-lighting",
+  "ecosystems": [
+   "alexa",
+   "google-home"
+  ],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "official_website_url": "https://www.tp-link.com/baltic/home-networking/smart-bulb/tapo-l530e/",
+  "sources": [
+   {
+    "_key": "tapo-l530e-src0",
+    "title": "Tapo L530E Smart Bulb Multicolour official page",
+    "url": "https://www.tp-link.com/baltic/home-networking/smart-bulb/tapo-l530e/",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|tapo|tapo-l535e",
+  "name": "Tapo L535E Smart Bulb Multicolour",
+  "slug": "tapo-l535e",
+  "brand_name": "Tapo",
+  "brand_slug": "tapo",
+  "model": null,
+  "summary": "Matter-certified extra-bright multicolour smart bulb, no hub required.",
+  "product_type_slug": "smart-lighting",
+  "ecosystems": [
+   "matter",
+   "alexa",
+   "google-home",
+   "apple-home",
+   "smartthings"
+  ],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "official_website_url": "https://tapo.com/us/product/tapo-l535e-smart-light-bulb",
+  "sources": [
+   {
+    "_key": "tapo-l535e-src0",
+    "title": "Tapo L535E Smart Bulb Multicolour official page",
+    "url": "https://tapo.com/us/product/tapo-l535e-smart-light-bulb",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|tapo|tapo-l920-5",
+  "name": "Tapo L920-5 Smart Light Strip",
+  "slug": "tapo-l920-5",
+  "brand_name": "Tapo",
+  "brand_slug": "tapo",
+  "model": null,
+  "summary": "5-metre multicolour light strip with individually controllable colour zones.",
+  "product_type_slug": "smart-lighting",
+  "ecosystems": [
+   "alexa",
+   "google-home"
+  ],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "official_website_url": "https://www.tp-link.com/ca/home-networking/smart-bulb/tapo-l920-5/",
+  "sources": [
+   {
+    "_key": "tapo-l920-5-src0",
+    "title": "Tapo L920-5 Smart Light Strip official page",
+    "url": "https://www.tp-link.com/ca/home-networking/smart-bulb/tapo-l920-5/",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|tapo|tapo-h500",
+  "name": "Tapo H500 CentralHub",
+  "slug": "tapo-h500",
+  "brand_name": "Tapo",
+  "brand_slug": "tapo",
+  "model": null,
+  "summary": "Central hub for up to 16 cameras and 64 sensors with local storage and Matter support.",
+  "product_type_slug": "smart-hub",
+  "ecosystems": [
+   "matter"
+  ],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "official_website_url": "https://uk.store.tapo.com/products/tapo-h500-smart-homebase",
+  "sources": [
+   {
+    "_key": "tapo-h500-src0",
+    "title": "Tapo H500 CentralHub official page",
+    "url": "https://uk.store.tapo.com/products/tapo-h500-smart-homebase",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|tapo|tapo-t100",
+  "name": "Tapo T100 Smart Motion Sensor",
+  "slug": "tapo-t100",
+  "brand_name": "Tapo",
+  "brand_slug": "tapo",
+  "model": null,
+  "summary": "Battery motion sensor with app alerts via a compatible Tapo hub.",
+  "product_type_slug": "smart-sensor",
+  "ecosystems": [
+   "alexa",
+   "google-home"
+  ],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "official_website_url": "https://www.tapo.com/ph/product/smart-sensor/tapo-t100/",
+  "sources": [
+   {
+    "_key": "tapo-t100-src0",
+    "title": "Tapo T100 Smart Motion Sensor official page",
+    "url": "https://www.tapo.com/ph/product/smart-sensor/tapo-t100/",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|tapo|tapo-t110",
+  "name": "Tapo T110 Smart Contact Sensor",
+  "slug": "tapo-t110",
+  "brand_name": "Tapo",
+  "brand_slug": "tapo",
+  "model": null,
+  "summary": "Battery door and window contact sensor via a compatible Tapo hub.",
+  "product_type_slug": "smart-sensor",
+  "ecosystems": [
+   "alexa",
+   "google-home"
+  ],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "official_website_url": "https://www.tapo.com/in/product/smart-sensor/tapo-t110/",
+  "sources": [
+   {
+    "_key": "tapo-t110-src0",
+    "title": "Tapo T110 Smart Contact Sensor official page",
+    "url": "https://www.tapo.com/in/product/smart-sensor/tapo-t110/",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|tapo|tapo-t300",
+  "name": "Tapo T300 Smart Water Leak Sensor",
+  "slug": "tapo-t300",
+  "brand_name": "Tapo",
+  "brand_slug": "tapo",
+  "model": null,
+  "summary": "IP67 water leak sensor with 90 dB alarm via a compatible Tapo hub.",
+  "product_type_slug": "leak-detector",
+  "ecosystems": [
+   "alexa",
+   "google-home"
+  ],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "official_website_url": "https://www.tp-link.com/ae/smart-home/smart-sensor/tapo-t300/",
+  "sources": [
+   {
+    "_key": "tapo-t300-src0",
+    "title": "Tapo T300 Smart Water Leak Sensor official page",
+    "url": "https://www.tp-link.com/ae/smart-home/smart-sensor/tapo-t300/",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|tapo|tapo-t310",
+  "name": "Tapo T310 Temperature and Humidity Sensor",
+  "slug": "tapo-t310",
+  "brand_name": "Tapo",
+  "brand_slug": "tapo",
+  "model": null,
+  "summary": "High-accuracy temperature and humidity sensor via a compatible Tapo hub.",
+  "product_type_slug": "smart-sensor",
+  "ecosystems": [
+   "alexa",
+   "google-home"
+  ],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "official_website_url": "https://www.tp-link.com/ca/smart-home/smart-sensor/tapo-t310/",
+  "sources": [
+   {
+    "_key": "tapo-t310-src0",
+    "title": "Tapo T310 Temperature and Humidity Sensor official page",
+    "url": "https://www.tp-link.com/ca/smart-home/smart-sensor/tapo-t310/",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|tapo|tapo-dl110",
+  "name": "Tapo DL110 Smart Door Lock",
+  "slug": "tapo-dl110",
+  "brand_name": "Tapo",
+  "brand_slug": "tapo",
+  "model": null,
+  "summary": "Fingerprint smart deadbolt with keypad, Wi-Fi app control and auto-lock.",
+  "product_type_slug": "smart-lock",
+  "ecosystems": [
+   "alexa",
+   "google-home",
+   "smartthings"
+  ],
+  "countries": [
+   "US"
+  ],
+  "official_website_url": "https://www.tapo.com/us/product/tapo-dl110-smart-lock",
+  "sources": [
+   {
+    "_key": "tapo-dl110-src0",
+    "title": "Tapo DL110 Smart Door Lock official page",
+    "url": "https://www.tapo.com/us/product/tapo-dl110-smart-lock",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|tapo|tapo-c210",
+  "name": "Tapo C210 Pan/Tilt Indoor Camera",
+  "slug": "tapo-c210",
+  "brand_name": "Tapo",
+  "brand_slug": "tapo",
+  "model": null,
+  "summary": "2K 3MP indoor pan-and-tilt camera with 360-degree horizontal range and microSD storage.",
+  "product_type_slug": "security-camera",
+  "ecosystems": [
+   "alexa",
+   "google-home"
+  ],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "official_website_url": "https://www.tapo.com/za/product/tapo-c210-security-camera/v1/1-pack",
+  "sources": [
+   {
+    "_key": "tapo-c210-src0",
+    "title": "Tapo C210 Pan/Tilt Indoor Camera official page",
+    "url": "https://www.tapo.com/za/product/tapo-c210-security-camera/v1/1-pack",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "entity_type": "product",
+  "identity_key": "product|tapo|tapo-c100",
+  "name": "Tapo C100 Indoor Camera",
+  "slug": "tapo-c100",
+  "brand_name": "Tapo",
+  "brand_slug": "tapo",
+  "model": null,
+  "summary": "Indoor Wi-Fi security camera listed in Tapo's official compatible-devices guide.",
+  "product_type_slug": "security-camera",
+  "ecosystems": [
+   "alexa",
+   "google-home"
+  ],
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "official_website_url": "https://tapo.com/us/faqs/tapo-h600w-compatible-devices",
+  "sources": [
+   {
+    "_key": "tapo-c100-src0",
+    "title": "Tapo C100 Indoor Camera official page",
+    "url": "https://tapo.com/us/faqs/tapo-h600w-compatible-devices",
+    "official": true,
+    "accessedAt": "2026-12-21"
+   }
+  ]
+ }
+]
