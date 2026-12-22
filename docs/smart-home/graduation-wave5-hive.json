@@ -1,0 +1,877 @@
+[
+  {
+    "slug": "hive-thermostat-mini",
+    "title": "Hive Thermostat Mini",
+    "brandSlug": "hive",
+    "productTypeSlug": "smart-thermostat",
+    "modelNumber": "SLT6",
+    "summary": "We recommend the Hive Thermostat Mini if you want Hive heating control in its smallest form and your boiler checks out, because it keeps schedules, boost, geolocation alerts and frost protection in the Hive app without the dial of the standard thermostat. Choose the standard Hive Thermostat instead if you want manual dial control on the wall, and do not order either until boiler and receiver type are confirmed.",
+    "ecosystems": [
+      "apple-home",
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Zigbee (via Hive Hub)"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Hive states its thermostats work with most UK gas and LPG central heating systems and most oil boilers, with electric boilers only where they work with a standard room thermostat or programmer; storage heaters and plug-in electric room heaters are not supported. App and voice control need a Hive Hub and broadband, the receiver must match single-channel combi or dual-channel conventional systems, and only Hive devices pair with the Hive Hub. No Matter support is claimed on the official pages checked. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and is never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible UK boiler and heating system checked with Hive",
+      "Correct receiver type: single-channel for combi, dual-channel for conventional with hot water",
+      "Hive Hub and home broadband for app and voice control",
+      "Receiver wired to the heating system by a competent installer",
+      "Hive app account"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for compact Hive heating control, boiler permitting",
+      "recommendation": "We recommend the Hive Thermostat Mini if you want Hive heating control in its smallest form and your boiler checks out, because it keeps schedules, boost, geolocation alerts and frost protection in the Hive app without the dial of the standard thermostat. Choose the standard Hive Thermostat instead if you want manual dial control on the wall, and do not order either until boiler and receiver type are confirmed.",
+      "bestFor": [
+        "UK homes wanting app-first heating control",
+        "Combi and conventional boiler systems that pass Hive checks",
+        "Hive households adding radiator valves later"
+      ],
+      "notFor": [
+        "Storage heaters and plug-in electric room heaters",
+        "Anyone wanting a physical temperature dial",
+        "Homes without broadband for app control"
+      ]
+    },
+    "strengths": [
+      "Compact design with controls in the Hive app",
+      "Schedules, heating boost and geolocation alerts",
+      "Frost protection and holiday mode",
+      "Alexa and Google Assistant voice control listed by Hive"
+    ],
+    "considerations": [
+      "Boiler and receiver compatibility must be checked first",
+      "Hive Hub and broadband required for app control",
+      "Heat-pump and solid-fuel compatibility is not guaranteed by Hive"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a Hive Hub?",
+        "answer": "Yes for app and voice control; Hive's system is thermostat, receiver wired to the boiler, and Hub connected to broadband."
+      },
+      {
+        "question": "Which boilers does it suit?",
+        "answer": "Hive lists most UK gas and LPG systems and most oil boilers, with electric boilers only where they work with a standard room thermostat or programmer; storage heaters are not supported."
+      },
+      {
+        "question": "How is it different from the Hive Thermostat?",
+        "answer": "Hive positions the Mini as the smaller model with the central dial removed, so control moves into the Hive app."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "SLT6"
+      },
+      {
+        "label": "Control",
+        "value": "Hive app schedules, boost, geolocation alerts, frost protection, holiday mode"
+      },
+      {
+        "label": "Hub",
+        "value": "Hive Hub and broadband required for app and voice control"
+      },
+      {
+        "label": "Receiver",
+        "value": "Single-channel (combi) or dual-channel (conventional with hot water)"
+      },
+      {
+        "label": "Voice control",
+        "value": "Amazon Alexa and Google Assistant listed by Hive"
+      },
+      {
+        "label": "Signal range",
+        "value": "About 10 m to Hub and receiver for optimal connection"
+      },
+      {
+        "label": "Heating systems",
+        "value": "Most UK gas/LPG and most oil boilers; not storage heaters"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hive Thermostat Mini official product page",
+        "url": "https://www.hivehome.com/shop/smart-heating/hive-thermostat-mini",
+        "official": true
+      },
+      {
+        "title": "Hive thermostat model identification (official support)",
+        "url": "https://support.hivehome.com/portal/app/portlets/results/viewsolution.jsp?solutionid=250214153515493&page=1&position=5&q=Thermostat&isfavorite=false",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://images.ctfassets.net/mijf9lz5yt3u/category-thermostatmini/49ae13a4e49fbc0b79b757f3c5533114/category-thermostatmini.png",
+      "alt": "Hive Thermostat Mini",
+      "sourceUrl": "https://www.hivehome.com/shop/smart-heating/hive-thermostat-mini"
+    }
+  },
+  {
+    "slug": "hive-radiator-valve",
+    "title": "Hive Radiator Valve",
+    "brandSlug": "hive",
+    "productTypeSlug": "smart-thermostat",
+    "modelNumber": "TRV003",
+    "summary": "We recommend the Hive Radiator Valve as our first room-by-room heating upgrade to check in a Hive home, because it replaces an existing TRV head to give each radiator its own schedule and temperature. Choose a different route if your radiators are electric or have no TRV body, and confirm your hub generation first because the original Hive Hub 1 does not support these valves.",
+    "ecosystems": [
+      "apple-home",
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Zigbee (via Hive Hub)"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Hive states Radiator Valves require the current Hive Hub or Hub 360, do not work with electric heating systems or electric radiators, and suit most water-based radiators on gas or oil boilers where an existing TRV head can be replaced. Heat on Demand needs the valve linked to a Hive heating zone. Only Hive devices pair with the Hive Hub and no Matter support is claimed on the official pages checked. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and is never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Current Hive Hub or Hub 360 (not original Hub 1)",
+      "Water-based radiator with existing TRV body",
+      "Correct valve-body adaptor (two common adaptors included)",
+      "Two alkaline AA batteries",
+      "Hive app for installation guidance and schedules"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for room-by-room Hive heating control",
+      "recommendation": "We recommend the Hive Radiator Valve as our first room-by-room heating upgrade to check in a Hive home, because it replaces an existing TRV head to give each radiator its own schedule and temperature. Choose a different route if your radiators are electric or have no TRV body, and confirm your hub generation first because the original Hive Hub 1 does not support these valves.",
+      "bestFor": [
+        "Rooms that overheat while others stay cold",
+        "Hive homes extending heating control per room",
+        "Water-based radiators with existing TRVs"
+      ],
+      "notFor": [
+        "Electric radiators and electric heating systems",
+        "Original Hive Hub 1 households",
+        "Radiators with no compatible TRV body"
+      ]
+    },
+    "strengths": [
+      "Per-room schedules and temperatures in the Hive app",
+      "Self-install by replacing the existing TRV head",
+      "Heat on Demand when linked to a Hive heating zone",
+      "Fails partly open at critical battery level so the room still gets warmth"
+    ],
+    "considerations": [
+      "Hub generation must be current",
+      "App changes can take minutes, longer in schedule mode",
+      "Calibration can take up to 24 hours with heating in use"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a Hive thermostat?",
+        "answer": "No. Hive states valves need a Hive Hub or Hub 360 and the Hive app, though Heat on Demand needs linking to a Hive heating zone."
+      },
+      {
+        "question": "Will it fit my radiator?",
+        "answer": "It suits most water-based radiators where you can unscrew an existing TRV head; Hive includes two common adaptors and offers others, but electric radiators are not supported."
+      },
+      {
+        "question": "What batteries does it use?",
+        "answer": "Two alkaline AA batteries; Hive advises avoiding lithium or rechargeable batteries."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "TRV003"
+      },
+      {
+        "label": "Power",
+        "value": "Two alkaline AA batteries"
+      },
+      {
+        "label": "Hub",
+        "value": "Current Hive Hub or Hub 360 required; Hub 1 not supported"
+      },
+      {
+        "label": "Radiators",
+        "value": "Most water-based radiators with existing TRV body; not electric radiators"
+      },
+      {
+        "label": "Installation",
+        "value": "Self-install replacing TRV head; Hive estimates 10-20 minutes"
+      },
+      {
+        "label": "Response time",
+        "value": "App changes may take minutes; 15-25 minutes in schedule mode"
+      },
+      {
+        "label": "Water resistance",
+        "value": "Not waterproof; do not submerge or splash"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hive Radiator Valve official product page",
+        "url": "https://www.hivehome.com/shop/smart-heating/hive-radiator-valve",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://images.ctfassets.net/mijf9lz5yt3u/category-trv/71ebdb62540774368b799b35f663411d/category-trv.png",
+      "alt": "Hive Radiator Valve",
+      "sourceUrl": "https://www.hivehome.com/shop/smart-heating/hive-radiator-valve"
+    }
+  },
+  {
+    "slug": "hive-plug",
+    "title": "Hive Plug",
+    "brandSlug": "hive",
+    "productTypeSlug": "smart-plug",
+    "modelNumber": "Plug",
+    "summary": "We recommend the Hive Plug as our first Hive plug to check, because it adds app and schedule control and doubles as a signal booster for other Hive devices. Choose a different plug if you need outdoor use or want to power a critical appliance, because Hive gives it no IP rating and advises against fridges, freezers, heaters and safety or medical equipment.",
+    "ecosystems": [
+      "apple-home",
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Zigbee (via Hive Hub)"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Hive states a Hive Hub is required if this is your first Hive product, existing users can use their current hub, and voice control works with Alexa, Google Assistant, Apple HomeKit and Siri Shortcuts. Only Hive devices pair with the Hive Hub, load rating for the exact appliance must be checked, and no Matter support is claimed on the official pages checked. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and is never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Hive Hub (required for first Hive product)",
+      "UK indoor socket",
+      "Appliance within the plug load rating",
+      "Hive app account",
+      "Socket left switched on for schedules and signal boosting"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for Hive app control that also boosts the Hive signal",
+      "recommendation": "We recommend the Hive Plug as our first Hive plug to check, because it adds app and schedule control and doubles as a signal booster for other Hive devices. Choose a different plug if you need outdoor use or want to power a critical appliance, because Hive gives it no IP rating and advises against fridges, freezers, heaters and safety or medical equipment.",
+      "bestFor": [
+        "Lamps and appliances on schedules",
+        "Hive homes with devices dropping offline",
+        "Voice control through Alexa, Google or Apple Home"
+      ],
+      "notFor": [
+        "Outdoor use (no IP rating)",
+        "Critical appliances such as fridges and medical equipment",
+        "Homes with no Hive Hub and no plan to add one"
+      ]
+    },
+    "strengths": [
+      "Remote on/off and schedules in the Hive app",
+      "Manual switch on top of the plug",
+      "Boosts signal to other Hive devices",
+      "Voice control listed by Hive"
+    ],
+    "considerations": [
+      "Hive Hub required",
+      "Indoor use only, no IP rating",
+      "Not recommended for critical appliances"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a Hive Hub?",
+        "answer": "Yes if it is your first Hive product; existing Hive users can set it up on their current hub."
+      },
+      {
+        "question": "Can it be used outdoors?",
+        "answer": "No. Hive states it has no IP rating and should only be used internally."
+      },
+      {
+        "question": "What should it not power?",
+        "answer": "Hive advises against critical appliances like fridges, freezers, fish tanks, heaters and safety or medical equipment."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Control",
+        "value": "Hive app, online dashboard, schedules and manual top switch"
+      },
+      {
+        "label": "Hub",
+        "value": "Hive Hub required for first Hive product"
+      },
+      {
+        "label": "Voice control",
+        "value": "Alexa, Google Assistant, Apple HomeKit and Siri Shortcuts listed by Hive"
+      },
+      {
+        "label": "Use",
+        "value": "Indoor only; no IP rating"
+      },
+      {
+        "label": "Signal",
+        "value": "Boosts connection for other Hive devices"
+      },
+      {
+        "label": "Installation",
+        "value": "Self-install only"
+      },
+      {
+        "label": "Warranty",
+        "value": "1-year standard Hive warranty"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hive Plug official product page",
+        "url": "https://www.hivehome.com/shop/smart-home/hive-plug",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://images.ctfassets.net/mijf9lz5yt3u/plug2/c571eb615a9a0eee3162d0b89e60590f/plug2.jpg",
+      "alt": "Hive Plug",
+      "sourceUrl": "https://www.hivehome.com/shop/smart-home/hive-plug"
+    }
+  },
+  {
+    "slug": "hive-window-and-door-sensor",
+    "title": "Hive Window and Door Sensor",
+    "brandSlug": "hive",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "Window and Door Sensor",
+    "summary": "We recommend the Hive Window and Door Sensor for Hive homes that want open/closed alerts and heating or lighting actions tied to a door or window, because it needs no subscription and sticks on with adhesive pads. Choose a different sensor if you need outdoor use or voice-assistant control, because Hive lists it as indoor-only with no voice control.",
+    "ecosystems": [],
+    "protocols": [
+      "Zigbee (via Hive Hub)"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Hive states a Hive Hub is required for a first Hive product, the sensor is indoor-only, no subscription is needed, and it cannot be used with voice control such as Alexa, Google Assistant, Apple HomeKit or Siri Shortcuts. Hive Actions can link it to Hive lights, plugs and heating. Only Hive devices pair with the Hive Hub. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and is never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Hive Hub (required for first Hive product)",
+      "Indoor door or window with room for sensor and magnet",
+      "Adhesive pads included in the box",
+      "Hive app and internet connection (1.5 Mbps or higher recommended)"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for Hive open/closed alerts and actions",
+      "recommendation": "We recommend the Hive Window and Door Sensor for Hive homes that want open/closed alerts and heating or lighting actions tied to a door or window, because it needs no subscription and sticks on with adhesive pads. Choose a different sensor if you need outdoor use or voice-assistant control, because Hive lists it as indoor-only with no voice control.",
+      "bestFor": [
+        "Front doors and windows left open",
+        "Heating-off actions when a window opens",
+        "Hive homes wanting alerts without a subscription"
+      ],
+      "notFor": [
+        "Outdoor gates and exposed doors",
+        "Anyone expecting voice-assistant control",
+        "Homes with no Hive Hub"
+      ]
+    },
+    "strengths": [
+      "Open/closed notifications in the Hive app",
+      "Hive Actions for lights, plugs and heating",
+      "No subscription required",
+      "Adhesive-pad self-install"
+    ],
+    "considerations": [
+      "Hive Hub required",
+      "Indoor use only",
+      "No voice control support"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a subscription?",
+        "answer": "No. Hive states it does not need a subscription."
+      },
+      {
+        "question": "Does it work with Alexa or Apple Home?",
+        "answer": "Hive states this product cannot be used with voice control such as Alexa, Google Assistant, Apple HomeKit or Siri Shortcuts; control is through the Hive app and Actions."
+      },
+      {
+        "question": "Can it go outdoors?",
+        "answer": "No, Hive lists it for indoor use only."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Sensor size",
+        "value": "23 x 70 x 24 mm; 19 g"
+      },
+      {
+        "label": "Magnet size",
+        "value": "11 x 69 x 15 mm; 12 g"
+      },
+      {
+        "label": "Battery",
+        "value": "1 x CR123A lithium battery (included)"
+      },
+      {
+        "label": "Hub",
+        "value": "Hive Hub required"
+      },
+      {
+        "label": "System requirements",
+        "value": "Internet 1.5 Mbps or higher recommended; iOS or Android device"
+      },
+      {
+        "label": "Use",
+        "value": "Indoor only"
+      },
+      {
+        "label": "Subscription",
+        "value": "None required"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hive Window and Door Sensor official product page",
+        "url": "https://www.hivehome.com/shop/smart-home/hive-contact-sensor",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://images.ctfassets.net/mijf9lz5yt3u/1YaEtdUSRYfe8B0VMiHQwb/dc8a25bee523540c8810ceadc913bf1e/offers-25-contact-1.webp",
+      "alt": "Hive Window and Door Sensor",
+      "sourceUrl": "https://www.hivehome.com/shop/smart-home/hive-contact-sensor"
+    }
+  },
+  {
+    "slug": "hive-motion-sensor",
+    "title": "Hive Motion Sensor",
+    "brandSlug": "hive",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "Motion Sensor",
+    "summary": "We recommend the Hive Motion Sensor for Hive homes that want motion alerts and light or heating actions without a subscription, provided you place it carefully to avoid false triggers. Choose a different sensor if you need pet immunity or voice-assistant control, because Hive sells a separate pet-friendly model and lists this sensor as having no voice control.",
+    "ecosystems": [],
+    "protocols": [
+      "Zigbee (via Hive Hub)"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Hive states a Hive Hub is required for a first Hive product, no subscription is needed, and the sensor cannot be used with voice control such as Alexa, Google Assistant, Apple HomeKit or Siri Shortcuts. Hive Actions can link motion to Hive lights, plugs and heating. Placement facing windows, direct sunlight or heat sources can cause false alerts. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and is never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Hive Hub (required for first Hive product)",
+      "Indoor position about 2-3 m from the floor with a clear view",
+      "Adhesive stickers included in the box",
+      "Hive app for alerts, schedules and Actions"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for Hive motion alerts and actions, placement permitting",
+      "recommendation": "We recommend the Hive Motion Sensor for Hive homes that want motion alerts and light or heating actions without a subscription, provided you place it carefully to avoid false triggers. Choose a different sensor if you need pet immunity or voice-assistant control, because Hive sells a separate pet-friendly model and lists this sensor as having no voice control.",
+      "bestFor": [
+        "Hallways and entrances in Hive homes",
+        "Lights-on actions when motion is detected",
+        "Alerts scheduled for when you are away"
+      ],
+      "notFor": [
+        "Homes needing pet-immune detection",
+        "Anyone expecting voice-assistant control",
+        "Positions facing windows, sunlight or heat sources"
+      ]
+    },
+    "strengths": [
+      "Motion alerts to phone, tablet or Apple Watch",
+      "Hive Actions for lights and heating",
+      "No subscription required",
+      "Detection up to 5 m with wide field of view"
+    ],
+    "considerations": [
+      "Hive Hub required",
+      "False alerts from sunlight, windows and heat sources",
+      "No voice control support"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a subscription?",
+        "answer": "No. Hive states it does not need a subscription."
+      },
+      {
+        "question": "How far does it detect motion?",
+        "answer": "Hive guidance states up to 5 metres, with 82-degree vertical and 94-degree horizontal fields of view, best placed 2-3 m from the floor."
+      },
+      {
+        "question": "Does it work with voice assistants?",
+        "answer": "Hive states this product cannot be used with voice control such as Alexa, Google Assistant, Apple HomeKit or Siri Shortcuts."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Detection range",
+        "value": "Up to 5 m"
+      },
+      {
+        "label": "Field of view",
+        "value": "82 degrees vertical, 94 degrees horizontal"
+      },
+      {
+        "label": "Placement",
+        "value": "About 2-3 m from the floor"
+      },
+      {
+        "label": "Hub",
+        "value": "Hive Hub required"
+      },
+      {
+        "label": "Alerts",
+        "value": "Smartphone, tablet or Apple Watch notifications with schedules"
+      },
+      {
+        "label": "Installation",
+        "value": "Adhesive stickers; self-install only"
+      },
+      {
+        "label": "Subscription",
+        "value": "None required"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hive Motion Sensor official product page",
+        "url": "https://www.hivehome.com/shop/smart-home/hive-motion-sensor",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://images.ctfassets.net/mijf9lz5yt3u/smarthome-range-motionsensors/4226388a769e863e43c19ebe4a7e3ecc/smarthome-range-motionsensors.png",
+      "alt": "Hive Motion Sensor",
+      "sourceUrl": "https://www.hivehome.com/shop/smart-home/hive-motion-sensor"
+    }
+  },
+  {
+    "slug": "hive-e27-b22-smart-light-bulb",
+    "title": "Hive E27/B22 Smart Light Bulb",
+    "brandSlug": "hive",
+    "productTypeSlug": "smart-bulb",
+    "modelNumber": "E27/B22 Smart Light Bulb",
+    "summary": "We recommend the Hive E27/B22 Smart Light Bulb as our first Hive bulb to check for standard lamps and pendants, because its 806 lumens match a conventional 60W-class bulb and it comes in dimmable, cool-to-warm and colour versions. Choose a different fitting if your lamp is not E27 screw or B22 bayonet, and pick the exact version before ordering because features differ.",
+    "ecosystems": [
+      "apple-home",
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Zigbee (via Hive Hub)"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Hive bulbs are controlled through a Hive Hub and the Hive app, with voice control listed by Hive for its lighting range; only Hive devices pair with the Hive Hub and no Matter support is claimed on the official pages checked. Exact fitting and dimmable, cool-to-warm or colour version must be checked before ordering, and the wall switch must stay on for app control. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and is never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Hive Hub",
+      "Correct fitting for the exact bulb version",
+      "Indoor light fitting with shade clearance",
+      "Hive app account",
+      "Wall switch left on for smart control"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for standard Hive lamp and pendant fittings",
+      "recommendation": "We recommend the Hive E27/B22 Smart Light Bulb as our first Hive bulb to check for standard lamps and pendants, because its 806 lumens match a conventional 60W-class bulb and it comes in dimmable, cool-to-warm and colour versions. Choose a different fitting if your lamp is not E27 screw or B22 bayonet, and pick the exact version before ordering because features differ.",
+      "bestFor": [
+        "Table lamps and pendants with E27 or B22 fittings",
+        "Hive homes adding app and voice lighting control",
+        "Rooms wanting dimming, tone or colour options"
+      ],
+      "notFor": [
+        "Fittings that are not E27 or B22",
+        "Outdoor or enclosed fittings beyond indoor rating",
+        "Homes with no Hive Hub"
+      ]
+    },
+    "strengths": [
+      "806 lumens brightness",
+      "Dimmable, cool-to-warm and colour versions",
+      "25,000-hour rated lifetime",
+      "Hive app and voice control"
+    ],
+    "considerations": [
+      "Hive Hub required",
+      "Version and fitting must be checked exactly",
+      "Indoor use only"
+    ],
+    "faqs": [
+      {
+        "question": "Which fitting do I need?",
+        "answer": "Hive offers E27 Edison screw or B22 bayonet versions; match the fitting printed on your existing bulb or lamp."
+      },
+      {
+        "question": "What versions are there?",
+        "answer": "Hive lists dimmable, cool-to-warm and colour-changing versions, all at 806 lumens."
+      },
+      {
+        "question": "Does it need a hub?",
+        "answer": "Yes, Hive lighting is controlled through a Hive Hub and the Hive app."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Fitting",
+        "value": "E27 (Edison screw) or B22 (bayonet)"
+      },
+      {
+        "label": "Brightness",
+        "value": "806 lumens"
+      },
+      {
+        "label": "Wattage",
+        "value": "9W (dimmable version)"
+      },
+      {
+        "label": "Colour temperature",
+        "value": "2700K (dimmable version)"
+      },
+      {
+        "label": "Beam angle",
+        "value": "240 degrees"
+      },
+      {
+        "label": "Size",
+        "value": "60 mm wide x 120 mm high; 80 g"
+      },
+      {
+        "label": "Lifetime",
+        "value": "25,000 hours"
+      },
+      {
+        "label": "Use",
+        "value": "Indoor only"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hive smart light bulb official product page",
+        "url": "https://www.hivehome.com/shop/smart-home/hive-smart-light-bulb-e27-b22",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://images.ctfassets.net/mijf9lz5yt3u/pdp-light-standard/13da6202828756ff65a1959441b20bec/pdp-light-standard.webp",
+      "alt": "Hive E27/B22 Smart Light Bulb",
+      "sourceUrl": "https://www.hivehome.com/shop/smart-home/hive-smart-light-bulb-e27-b22"
+    }
+  },
+  {
+    "slug": "hive-gu10-spotlight-bulb",
+    "title": "Hive GU10 Spotlight Bulb",
+    "brandSlug": "hive",
+    "productTypeSlug": "smart-bulb",
+    "modelNumber": "GU10 Spotlight Bulb",
+    "summary": "We recommend the Hive GU10 Spotlight Bulb for Hive homes with GU10 downlights that want app and voice control per spot, accepting its modest 350 lumens per bulb. Choose a brighter non-smart GU10 or a different fitting if a single spot must light a large room, and check dimmable versus cool-to-warm version before ordering.",
+    "ecosystems": [
+      "apple-home",
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Zigbee (via Hive Hub)"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Hive bulbs are controlled through a Hive Hub and the Hive app, with voice control listed by Hive for its lighting range; only Hive devices pair with the Hive Hub and no Matter support is claimed on the official pages checked. Exact fitting and dimmable, cool-to-warm or colour version must be checked before ordering, and the wall switch must stay on for app control. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and is never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Hive Hub",
+      "Correct fitting for the exact bulb version",
+      "Indoor light fitting with shade clearance",
+      "Hive app account",
+      "Wall switch left on for smart control"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for Hive GU10 downlight control",
+      "recommendation": "We recommend the Hive GU10 Spotlight Bulb for Hive homes with GU10 downlights that want app and voice control per spot, accepting its modest 350 lumens per bulb. Choose a brighter non-smart GU10 or a different fitting if a single spot must light a large room, and check dimmable versus cool-to-warm version before ordering.",
+      "bestFor": [
+        "Kitchen and hallway GU10 downlights",
+        "Hive homes grouping spots in the app",
+        "Rooms wanting dimming or tone control per spot"
+      ],
+      "notFor": [
+        "Fittings that are not GU10",
+        "Single-spot rooms needing high brightness",
+        "Homes with no Hive Hub"
+      ]
+    },
+    "strengths": [
+      "GU10 spotlight format for downlights",
+      "Dimmable and cool-to-warm versions",
+      "25,000-hour rated lifetime",
+      "Hive app and voice control"
+    ],
+    "considerations": [
+      "350 lumens per bulb is modest",
+      "Hive Hub required",
+      "Version must be checked exactly"
+    ],
+    "faqs": [
+      {
+        "question": "How bright is it?",
+        "answer": "Hive lists 350 lumens for both dimmable and cool-to-warm GU10 versions."
+      },
+      {
+        "question": "What fitting does it need?",
+        "answer": "A GU10 fitting; check your existing downlight bulb marking before ordering."
+      },
+      {
+        "question": "Does it need a hub?",
+        "answer": "Yes, Hive lighting is controlled through a Hive Hub and the Hive app."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Fitting",
+        "value": "GU10"
+      },
+      {
+        "label": "Brightness",
+        "value": "350 lumens"
+      },
+      {
+        "label": "Wattage",
+        "value": "4.8W dimmable; 5.4W cool-to-warm"
+      },
+      {
+        "label": "Colour temperature",
+        "value": "2700K (dimmable version)"
+      },
+      {
+        "label": "Operating voltage",
+        "value": "230V"
+      },
+      {
+        "label": "Size",
+        "value": "50 mm wide x 54 mm high; 52 g"
+      },
+      {
+        "label": "Lifetime",
+        "value": "25,000 hours"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hive smart light bulb official product page",
+        "url": "https://www.hivehome.com/shop/smart-home/hive-smart-light-bulb-gu10",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://images.ctfassets.net/mijf9lz5yt3u/spotlight-model/120a113ad1681b598bd5054e87cca3ec/spotlight-model.webp",
+      "alt": "Hive GU10 Spotlight Bulb",
+      "sourceUrl": "https://www.hivehome.com/shop/smart-home/hive-smart-light-bulb-gu10"
+    }
+  },
+  {
+    "slug": "hive-e14-candle-bulb",
+    "title": "Hive E14 Candle Bulb",
+    "brandSlug": "hive",
+    "productTypeSlug": "smart-bulb",
+    "modelNumber": "E14 Candle Bulb",
+    "summary": "We recommend the Hive E14 Candle Bulb for chandeliers and wall lights with small Edison screw fittings, because its candle shape and 470 lumens suit decorative fittings while adding Hive app control. Choose a different bulb if your fitting is not E14 or the shade cannot clear its 110 mm height, and check dimmable versus cool-to-warm version first.",
+    "ecosystems": [
+      "apple-home",
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Zigbee (via Hive Hub)"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Hive bulbs are controlled through a Hive Hub and the Hive app, with voice control listed by Hive for its lighting range; only Hive devices pair with the Hive Hub and no Matter support is claimed on the official pages checked. Exact fitting and dimmable, cool-to-warm or colour version must be checked before ordering, and the wall switch must stay on for app control. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and is never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Hive Hub",
+      "Correct fitting for the exact bulb version",
+      "Indoor light fitting with shade clearance",
+      "Hive app account",
+      "Wall switch left on for smart control"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for Hive candle and chandelier fittings",
+      "recommendation": "We recommend the Hive E14 Candle Bulb for chandeliers and wall lights with small Edison screw fittings, because its candle shape and 470 lumens suit decorative fittings while adding Hive app control. Choose a different bulb if your fitting is not E14 or the shade cannot clear its 110 mm height, and check dimmable versus cool-to-warm version first.",
+      "bestFor": [
+        "Chandeliers and wall lights with E14 fittings",
+        "Decorative lamps wanting app dimming",
+        "Hive homes standardising on one lighting app"
+      ],
+      "notFor": [
+        "Fittings that are not E14",
+        "Shades without clearance for a 110 mm bulb",
+        "Homes with no Hive Hub"
+      ]
+    },
+    "strengths": [
+      "Candle shape for decorative fittings",
+      "470 lumens with 300-degree beam angle",
+      "Dimmable and cool-to-warm versions",
+      "25,000-hour rated lifetime"
+    ],
+    "considerations": [
+      "Hive Hub required",
+      "Shade clearance must be checked",
+      "Version must be checked exactly"
+    ],
+    "faqs": [
+      {
+        "question": "What fitting does it need?",
+        "answer": "An E14 small Edison screw fitting; check the marking on your existing candle bulb."
+      },
+      {
+        "question": "How big is it?",
+        "answer": "Hive lists 38 mm wide by 110 mm high, so check shade clearance before ordering."
+      },
+      {
+        "question": "Does it need a hub?",
+        "answer": "Yes, Hive lighting is controlled through a Hive Hub and the Hive app."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Fitting",
+        "value": "E14 (small Edison screw)"
+      },
+      {
+        "label": "Brightness",
+        "value": "470 lumens"
+      },
+      {
+        "label": "Wattage",
+        "value": "5.3W dimmable; 5.8W cool-to-warm"
+      },
+      {
+        "label": "Colour temperature",
+        "value": "2700K (dimmable version)"
+      },
+      {
+        "label": "Beam angle",
+        "value": "300 degrees"
+      },
+      {
+        "label": "Operating voltage",
+        "value": "230V"
+      },
+      {
+        "label": "Size",
+        "value": "38 mm wide x 110 mm high; 40-41 g"
+      },
+      {
+        "label": "Lifetime",
+        "value": "25,000 hours"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hive smart light bulb official product page",
+        "url": "https://www.hivehome.com/shop/smart-home/hive-smart-light-bulb-e14",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://images.ctfassets.net/mijf9lz5yt3u/pdp-light-candle/9de642a9c06d990eafbefc2d4b643a46/pdp-light-candle.webp",
+      "alt": "Hive E14 Candle Bulb",
+      "sourceUrl": "https://www.hivehome.com/shop/smart-home/hive-smart-light-bulb-e14"
+    }
+  }
+]

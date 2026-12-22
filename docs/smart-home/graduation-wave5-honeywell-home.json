@@ -1,0 +1,1879 @@
+[
+  {
+    "slug": "honeywell-home-x8s",
+    "title": "Honeywell Home X8S Smart Thermostat",
+    "brandSlug": "honeywell-home",
+    "productTypeSlug": "smart-thermostat",
+    "modelNumber": "X8S",
+    "summary": "We recommend the Honeywell Home X8S as our first Honeywell Home thermostat to check for a US home that wants a large display, occupancy sensing, indoor-air-quality control and doorbell viewing in one unit. We would choose a simpler model if you do not need doorbell video or IAQ control, and only after HVAC stage and C-wire checks pass.",
+    "ecosystems": [
+      "matter",
+      "alexa",
+      "google-home",
+      "apple-home"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Matter"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Honeywell Home lists Matter certification plus Amazon Alexa, Google Assistant and Apple Home, and video-doorbell viewing only with First Alert VX1 and Ring streaming doorbells. IAQ humidity and ventilation control may require additional HVAC equipment or accessories, room sensors are sold separately, and Auto-Away must be enabled for occupancy savings. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible HVAC system checked for stages and wiring; C-wire required (hardwired)",
+      "2.4 or 5 GHz Wi-Fi and the Resideo Connect app",
+      "Optional wireless room sensors and compatible First Alert VX1 or Ring doorbell, sold separately"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for a feature-led US smart thermostat, wiring permitting",
+      "recommendation": "We recommend the Honeywell Home X8S as our first Honeywell Home thermostat to check for a US home that wants a large display, occupancy sensing, indoor-air-quality control and doorbell viewing in one unit. We would choose a simpler model if you do not need doorbell video or IAQ control, and only after HVAC stage and C-wire checks pass.",
+      "bestFor": [
+        "Large 5-inch customisable touchscreen",
+        "Matter plus Alexa, Google Assistant and Apple Home listed",
+        "Occupancy sensing, IAQ tools and doorbell viewing"
+      ],
+      "notFor": [
+        "Homes without a C-wire or compatible HVAC stages",
+        "Anyone expecting doorbell or sensors in the box",
+        "UK/EU heating systems; this is a US model"
+      ]
+    },
+    "strengths": [
+      "5-inch display with customisable idle screen",
+      "Advanced occupancy and presence detection",
+      "Humidity and ventilation IAQ control route",
+      "ENERGY STAR certified with monthly energy reports"
+    ],
+    "considerations": [
+      "C-wire is required",
+      "IAQ and doorbell features depend on extra equipment",
+      "Exact SKU determines colour and whether a room sensor is included"
+    ],
+    "faqs": [
+      {
+        "question": "Does the X8S need a C-wire?",
+        "answer": "Yes. Honeywell Home lists it as hardwired with a C-wire required."
+      },
+      {
+        "question": "Which doorbells can it show?",
+        "answer": "Honeywell Home lists First Alert VX1 and Ring streaming doorbells; the doorbell is not included."
+      },
+      {
+        "question": "Does it support Matter?",
+        "answer": "Yes. Honeywell Home describes it as Matter certified and also compatible with Alexa, Google Assistant and Apple Home."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Display",
+        "value": "5-inch customisable touchscreen"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "2.4 or 5.0 GHz, 802.11ax/ac/a/b/g/n"
+      },
+      {
+        "label": "Stages",
+        "value": "Up to 4 heat/2 cool heat pump; up to 3 heat/4 cool conventional"
+      },
+      {
+        "label": "Power",
+        "value": "Hardwired; C-wire required"
+      },
+      {
+        "label": "Dimensions",
+        "value": "133 x 90 x 24 mm (W x H x D)"
+      },
+      {
+        "label": "Certification",
+        "value": "ENERGY STAR certified"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Honeywell Home X8S Smart Thermostat official product page",
+        "url": "https://www.honeywellhome.com/products/x8s-smart-thermostat",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.honeywellhome.com/cdn/shop/files/X8S-Smart-Thermostat.jpg?v=1783433314&width=700",
+      "alt": "Honeywell Home X8S Smart Thermostat",
+      "sourceUrl": "https://www.honeywellhome.com/pages/smart-thermostats"
+    }
+  },
+  {
+    "slug": "honeywell-home-x7s",
+    "title": "Honeywell Home X7S Smart Thermostat",
+    "brandSlug": "honeywell-home",
+    "productTypeSlug": "smart-thermostat",
+    "modelNumber": "X7S",
+    "summary": "We recommend the Honeywell Home X7S as our pick for US homes that want occupancy sensing and optional room sensors without stepping up to the X8S doorbell and IAQ feature set. We would choose the X7B instead if you will never add room sensors, and the X8S if doorbell viewing matters.",
+    "ecosystems": [
+      "matter"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Matter",
+      "RedLINK 3.0"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Honeywell Home documentation lists Matter setup and up to 20 XRSENSOR wireless indoor sensors (temperature, humidity and PIR) over RedLINK 3.0 with a 200-foot range; it cannot pair with other Honeywell Home wireless products. Voice-platform exposure beyond Matter is not stated on the pages checked, so treat it as Unknown until the checker confirms your exact setup. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible HVAC system and wiring checked before ordering, including C-wire needs",
+      "Wi-Fi network and the Resideo Connect app",
+      "Optional XRSENSOR room sensors, sold separately, placed within range"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for occupancy sensing with room-sensor priority",
+      "recommendation": "We recommend the Honeywell Home X7S as our pick for US homes that want occupancy sensing and optional room sensors without stepping up to the X8S doorbell and IAQ feature set. We would choose the X7B instead if you will never add room sensors, and the X8S if doorbell viewing matters.",
+      "bestFor": [
+        "Built-in occupancy and presence detection",
+        "Up to 20 wireless room sensors for priority comfort",
+        "4.3-inch customisable display and Matter setup"
+      ],
+      "notFor": [
+        "Homes that will never use room sensors (see X7B)",
+        "Anyone needing doorbell viewing (see X8S)",
+        "Unverified HVAC wiring or stage compatibility"
+      ]
+    },
+    "strengths": [
+      "Radar occupancy sensing in the thermostat",
+      "Selected Rooms and Active Rooms priority modes",
+      "Location-based, smart and time-based scheduling",
+      "ENERGY STAR certified"
+    ],
+    "considerations": [
+      "Room sensors are sold separately and model-specific",
+      "Platform features beyond Matter are Unknown from official pages checked",
+      "Professional help may be needed to confirm HVAC compatibility"
+    ],
+    "faqs": [
+      {
+        "question": "How many room sensors can the X7S use?",
+        "answer": "Honeywell Home documentation says up to 20 wireless indoor sensors with a 200-foot range."
+      },
+      {
+        "question": "Can the X7B use the same sensors?",
+        "answer": "No. Honeywell Home states the X7B cannot be paired with wireless sensors."
+      },
+      {
+        "question": "Does it support Matter?",
+        "answer": "Yes. The official X7S/X7B documentation includes Matter setup by scanning a QR code shown on the thermostat."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Display",
+        "value": "4.3-inch customisable screen"
+      },
+      {
+        "label": "Room sensors",
+        "value": "Up to 20 XRSENSOR wireless indoor sensors, 200-foot range"
+      },
+      {
+        "label": "Sensor link",
+        "value": "RedLINK 3.0"
+      },
+      {
+        "label": "Scheduling",
+        "value": "Location-based (Auto Away), smart and time-based"
+      },
+      {
+        "label": "App",
+        "value": "Resideo Connect app"
+      },
+      {
+        "label": "Certification",
+        "value": "ENERGY STAR certified"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Honeywell Home smart thermostats official page",
+        "url": "https://www.honeywellhome.com/pages/smart-thermostats",
+        "official": true
+      },
+      {
+        "title": "Honeywell Home X7S/X7B official documentation",
+        "url": "https://docs.honeywellhome.com/x7-iug/Features.htm",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.honeywellhome.com/cdn/shop/files/X7S-Smart-Thermostat.jpg?v=1783433355&width=700",
+      "alt": "Honeywell Home X7S Smart Thermostat",
+      "sourceUrl": "https://www.honeywellhome.com/pages/smart-thermostats"
+    }
+  },
+  {
+    "slug": "honeywell-home-x7b",
+    "title": "Honeywell Home X7B Smart Thermostat",
+    "brandSlug": "honeywell-home",
+    "productTypeSlug": "smart-thermostat",
+    "modelNumber": "X7B",
+    "summary": "We recommend the Honeywell Home X7B only for US homes that want the X-series look and scheduling in a single zone and are certain they will not add room sensors. We would choose the X7S instead for most uneven homes, because the X7B cannot be paired with wireless sensors at all.",
+    "ecosystems": [
+      "matter"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Matter"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Honeywell Home documentation lists Matter setup for the X7S/X7B family and states plainly that the X7B cannot be paired with wireless sensors. Voice-platform exposure beyond Matter is not stated on the pages checked, so treat it as Unknown until the checker confirms your exact setup. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible HVAC system and wiring checked before ordering, including C-wire needs",
+      "Wi-Fi network and the Resideo Connect app",
+      "Single-zone use; no wireless room sensors"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our conditional pick for single-zone style over sensors",
+      "recommendation": "We recommend the Honeywell Home X7B only for US homes that want the X-series look and scheduling in a single zone and are certain they will not add room sensors. We would choose the X7S instead for most uneven homes, because the X7B cannot be paired with wireless sensors at all.",
+      "bestFor": [
+        "4.3-inch customisable display",
+        "Matter setup documented by Honeywell Home",
+        "ENERGY STAR certified scheduling"
+      ],
+      "notFor": [
+        "Uneven homes needing room-sensor priority",
+        "Anyone planning to add sensors later",
+        "Unverified HVAC wiring or stage compatibility"
+      ]
+    },
+    "strengths": [
+      "Personalised idle screen and colour",
+      "Location-based, smart and time-based scheduling",
+      "Smart alerts for filter changes and extreme temperatures",
+      "Adaptive Recovery and auto heat/cool changeover"
+    ],
+    "considerations": [
+      "No wireless sensor pairing, unlike the X7S",
+      "No built-in radar occupancy route stated for this model",
+      "Platform features beyond Matter are Unknown from official pages checked"
+    ],
+    "faqs": [
+      {
+        "question": "Can I add room sensors later?",
+        "answer": "No. Honeywell Home states the X7B cannot be paired with wireless sensors; choose the X7S for that route."
+      },
+      {
+        "question": "Does it support Matter?",
+        "answer": "Yes. The official X7S/X7B documentation includes Matter setup."
+      },
+      {
+        "question": "Who should choose it over the X7S?",
+        "answer": "Only a single-zone home that values the display and scheduling and will not use room sensors or occupancy priority."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Display",
+        "value": "4.3-inch customisable screen"
+      },
+      {
+        "label": "Room sensors",
+        "value": "Not supported; X7B cannot pair with wireless sensors"
+      },
+      {
+        "label": "Scheduling",
+        "value": "Location-based (Auto Away), smart and time-based"
+      },
+      {
+        "label": "App",
+        "value": "Resideo Connect app"
+      },
+      {
+        "label": "Alerts",
+        "value": "Filter change and extreme indoor temperature"
+      },
+      {
+        "label": "Certification",
+        "value": "ENERGY STAR certified"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Honeywell Home smart thermostats official page",
+        "url": "https://www.honeywellhome.com/pages/smart-thermostats",
+        "official": true
+      },
+      {
+        "title": "Honeywell Home X7S/X7B official FAQ",
+        "url": "https://docs.honeywellhome.com/x7-iug/FAQ%27s.htm",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.honeywellhome.com/cdn/shop/files/X7B-Smart-Thermostat.jpg?v=1783433386&width=700",
+      "alt": "Honeywell Home X7B Smart Thermostat",
+      "sourceUrl": "https://www.honeywellhome.com/pages/smart-thermostats"
+    }
+  },
+  {
+    "slug": "honeywell-home-x2s",
+    "title": "Honeywell Home X2S Smart Thermostat",
+    "brandSlug": "honeywell-home",
+    "productTypeSlug": "smart-thermostat",
+    "modelNumber": "X2S",
+    "summary": "We recommend the Honeywell Home X2S as our entry pick for a US home that wants straightforward app scheduling and voice control with a traditional button interface. We would choose an X7S or X8S instead if you want a colour touchscreen, occupancy sensing or room sensors.",
+    "ecosystems": [
+      "matter",
+      "alexa",
+      "google-home",
+      "apple-home"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Matter"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Honeywell Home lists Resideo Connect app control plus Google Assistant, Apple Home and Amazon Alexa, with Matter certification noted. It works with up to 2 heat/2 cool conventional or 2 heat/1 cool heat pump with electric backup, hot water and forced air, and does not work with electric baseboard heat (120-240V). A C-wire is required. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "C-wire required (24 VAC); HVAC stages checked before ordering",
+      "2.4 or 5 GHz Wi-Fi (802.11 b/g/n) and the Resideo Connect app",
+      "Not for electric baseboard heat (120-240V)"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our entry pick for simple US smart scheduling",
+      "recommendation": "We recommend the Honeywell Home X2S as our entry pick for a US home that wants straightforward app scheduling and voice control with a traditional button interface. We would choose an X7S or X8S instead if you want a colour touchscreen, occupancy sensing or room sensors.",
+      "bestFor": [
+        "Traditional digital interface with buttons",
+        "Alexa, Google Assistant, Apple Home and Matter listed",
+        "Flexible 5-1-1, 5-2, 7-day or 1-week scheduling"
+      ],
+      "notFor": [
+        "Electric baseboard heating",
+        "Homes needing more stages or room sensors",
+        "Anyone wanting a colour touchscreen"
+      ]
+    },
+    "strengths": [
+      "ENERGY STAR certified with auto-away",
+      "UWP wall plate for simpler upgrades",
+      "Filter-change reminders and utility-rewards route",
+      "Large screen for daily use"
+    ],
+    "considerations": [
+      "C-wire is required",
+      "Stage limits are lower than X7/X8 models",
+      "No room-sensor or occupancy route stated"
+    ],
+    "faqs": [
+      {
+        "question": "Does the X2S need a C-wire?",
+        "answer": "Yes. Honeywell Home lists C-wire required (24 VAC)."
+      },
+      {
+        "question": "What systems does it support?",
+        "answer": "Up to 2 heat/2 cool conventional, up to 2 heat/1 cool heat pump with electric backup, hot water heat and forced air; not electric baseboard heat."
+      },
+      {
+        "question": "Which platforms are listed?",
+        "answer": "Resideo Connect app, Google Assistant, Apple Home and Amazon Alexa, with Matter certification noted."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Wi-Fi",
+        "value": "2.4 or 5 GHz, 802.11 b/g/n"
+      },
+      {
+        "label": "Stages",
+        "value": "Up to 2 heat/2 cool conventional; up to 2 heat/1 cool heat pump"
+      },
+      {
+        "label": "Power",
+        "value": "C-wire required (24 VAC)"
+      },
+      {
+        "label": "Programming",
+        "value": "5-1-1, 5-2, 7-day, 1-week or scheduling off"
+      },
+      {
+        "label": "Dimensions",
+        "value": "130 x 87 x 29.5 mm (W x H x D)"
+      },
+      {
+        "label": "Certification",
+        "value": "ENERGY STAR certified"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Honeywell Home X2S Smart Thermostat official product page",
+        "url": "https://www.honeywellhome.com/products/x2s-smart-thermostat",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.honeywellhome.com/cdn/shop/files/X2S-Smart-Thermostat.jpg?v=1783433421&width=700",
+      "alt": "Honeywell Home X2S Smart Thermostat",
+      "sourceUrl": "https://www.honeywellhome.com/pages/smart-thermostats"
+    }
+  },
+  {
+    "slug": "honeywell-home-t10-plus-pro",
+    "title": "Honeywell Home T10+ Pro Smart Thermostat",
+    "brandSlug": "honeywell-home",
+    "productTypeSlug": "smart-thermostat",
+    "modelNumber": "T10+ Pro",
+    "summary": "We recommend the Honeywell Home T10+ Pro for US homes that want professional installation and RedLINK room-sensor averaging and prioritisation across several rooms. We would choose a current X-series model instead for a straightforward DIY replacement, and only order the T10+ Pro after confirming the exact SKU and installer route.",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "apple-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "RedLINK"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Honeywell Home lists Amazon Alexa, Google Assistant, IFTTT, Samsung SmartThings and Apple HomeKit as Works With platforms, with RedLINK room sensors for priority scheduling. Variants differ: some include a room sensor and some do not, and the official page routes buying through a Pro. No Matter support is claimed on the page checked. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Professional installer route and exact SKU confirmed before ordering",
+      "Compatible HVAC stages and hardwired power checked by the installer",
+      "Wi-Fi (2.4 and 5 GHz) and RedLINK room sensors as specified for the SKU"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pro-install pick for multi-room priority",
+      "recommendation": "We recommend the Honeywell Home T10+ Pro for US homes that want professional installation and RedLINK room-sensor averaging and prioritisation across several rooms. We would choose a current X-series model instead for a straightforward DIY replacement, and only order the T10+ Pro after confirming the exact SKU and installer route.",
+      "bestFor": [
+        "Room-sensor averaging and prioritisation",
+        "Humidification, dehumidification and ventilation control",
+        "Alexa, Google Assistant, SmartThings and Apple HomeKit listed"
+      ],
+      "notFor": [
+        "DIY buyers wanting a retail thermostat",
+        "Anyone assuming a sensor is included in every SKU",
+        "Homes wanting Matter, which is not claimed here"
+      ]
+    },
+    "strengths": [
+      "Multi-room temperature and humidity display",
+      "Geofencing and Smart Response",
+      "Monthly home energy reports",
+      "Can be used with an equipment interface module (EIM)"
+    ],
+    "considerations": [
+      "Pro channel and exact-SKU checks are essential",
+      "Sensor inclusion varies by variant",
+      "No Matter claim on the official page checked"
+    ],
+    "faqs": [
+      {
+        "question": "Is a room sensor included?",
+        "answer": "It depends on the SKU. Honeywell Home lists variants with and without a room sensor, so check the exact model number."
+      },
+      {
+        "question": "Can I install it myself?",
+        "answer": "Honeywell Home routes this model through a Pro; we recommend professional installation and HVAC checks."
+      },
+      {
+        "question": "Does it support Matter?",
+        "answer": "No Matter support is claimed on the official product page checked."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Wi-Fi",
+        "value": "802.11b/g/n, 2.4 and 5 GHz"
+      },
+      {
+        "label": "Stages",
+        "value": "Up to 3 heat/2 cool heat pump; up to 2 heat/2 cool conventional"
+      },
+      {
+        "label": "Sensor link",
+        "value": "RedLINK"
+      },
+      {
+        "label": "Power",
+        "value": "Hardwired"
+      },
+      {
+        "label": "Dimensions",
+        "value": "94 x 125 x 24 mm (W x H x D)"
+      },
+      {
+        "label": "Warranty",
+        "value": "5 years"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Honeywell Home T10+ Pro official product page",
+        "url": "https://www.honeywellhome.com/products/t10-smart-thermostats?variant=43065182257254",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.honeywellhome.com/cdn/shop/files/THX321WF3003W-c2-6.jpg?v=1797559807&width=460",
+      "alt": "Honeywell Home T10+ Pro Smart Thermostat",
+      "sourceUrl": "https://www.honeywellhome.com/products/t10-smart-thermostats?variant=43065182257254"
+    }
+  },
+  {
+    "slug": "honeywell-home-t6-pro",
+    "title": "Honeywell Home T6 Pro Smart Thermostat",
+    "brandSlug": "honeywell-home",
+    "productTypeSlug": "smart-thermostat",
+    "modelNumber": "T6 Pro",
+    "summary": "We recommend the Honeywell Home T6 Pro only where a US installer is already specifying it for a multi-stage system and you do not need room-sensor priority. For most new purchases we would choose a current X-series model instead, after checking HVAC stages and wiring.",
+    "ecosystems": [
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Wi-Fi"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Honeywell Home lists Apple Home and Amazon Echo integration in the product copy, with Alexa, Google Assistant, IFTTT, SmartThings and Apple HomeKit shown as Works With platforms. It has no RedLINK, cannot prioritise multiple rooms, and stage capability depends on the exact variant, so the SKU must be checked. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Professional installation and exact variant confirmed",
+      "HVAC stages and wiring checked by the installer",
+      "2.4 GHz Wi-Fi only and the Resideo app"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our conditional pick where an installer specifies it",
+      "recommendation": "We recommend the Honeywell Home T6 Pro only where a US installer is already specifying it for a multi-stage system and you do not need room-sensor priority. For most new purchases we would choose a current X-series model instead, after checking HVAC stages and wiring.",
+      "bestFor": [
+        "Multi-stage Wi-Fi control with geofencing",
+        "Apple Home and Amazon Echo integration listed",
+        "7-day scheduling with auto-away"
+      ],
+      "notFor": [
+        "Homes wanting room-sensor priority",
+        "Anyone wanting 5 GHz Wi-Fi or Matter",
+        "DIY buyers; this is a Pro-channel model"
+      ]
+    },
+    "strengths": [
+      "ENERGY STAR certified",
+      "Smart Response location-based adjustment",
+      "Touchscreen display",
+      "Utility-rewards route"
+    ],
+    "considerations": [
+      "No RedLINK and no multi-room priority",
+      "2.4 GHz Wi-Fi only",
+      "Stage capability varies by variant"
+    ],
+    "faqs": [
+      {
+        "question": "Does the T6 Pro support room sensors?",
+        "answer": "It has no RedLINK and Honeywell Home states it cannot prioritise multiple rooms."
+      },
+      {
+        "question": "Which Wi-Fi does it use?",
+        "answer": "2.4 GHz only (802.11b/g/n)."
+      },
+      {
+        "question": "Who should buy it?",
+        "answer": "A home whose installer specifies this exact variant for its HVAC stages; otherwise check current X-series models first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Wi-Fi",
+        "value": "802.11b/g/n, 2.4 GHz"
+      },
+      {
+        "label": "Stages",
+        "value": "Variant-dependent; up to 2 heat/2 cool conventional listed for TH6220WF2006/U"
+      },
+      {
+        "label": "RedLINK",
+        "value": "No"
+      },
+      {
+        "label": "Display",
+        "value": "Touch screen"
+      },
+      {
+        "label": "Dimensions",
+        "value": "104 x 104 x 28 mm"
+      },
+      {
+        "label": "Warranty",
+        "value": "5 years"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Honeywell Home T6 Pro Smart Thermostat official product page",
+        "url": "https://www.honeywellhome.com/products/t6-pro-smart-thermostat",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.honeywellhome.com/cdn/shop/files/TH6320WF-c17-6_69d7431f-faf9-496e-8d59-7474094ea5fa.jpg?v=1797559824&width=460",
+      "alt": "Honeywell Home T6 Pro Smart Thermostat",
+      "sourceUrl": "https://www.honeywellhome.com/products/t6-pro-smart-thermostat"
+    }
+  },
+  {
+    "slug": "honeywell-home-elitepro-s1000",
+    "title": "Honeywell Home ElitePRO S1000 Smart Thermostat",
+    "brandSlug": "honeywell-home",
+    "productTypeSlug": "smart-thermostat",
+    "modelNumber": "ElitePRO S1000",
+    "summary": "We recommend the Honeywell Home ElitePRO S1000 for US residential or light-commercial systems where an installer needs RedLINK 3.0 sensors, IAQ outputs and broad HVAC application coverage. We would choose a retail X-series model for a simple DIY home replacement.",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "apple-home"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "RedLINK 3.0"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Honeywell Home lists Google Home, Amazon Alexa and Apple Home as Works With platforms. It controls up to two IAQ devices with configurable outputs, works with dual-fuel, fan-coil, PTAC and radiant systems, and connects to RedLINK 3.0 room and outdoor sensors; additional equipment or accessories may be required and sensors are sold separately. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Professional installer and exact SKU confirmed",
+      "HVAC application, stages and hardwired power checked",
+      "2.4 and 5 GHz Wi-Fi, Resideo Connect app, optional RedLINK 3.0 sensors"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pro pick for IAQ outputs and RedLINK 3.0 sensors",
+      "recommendation": "We recommend the Honeywell Home ElitePRO S1000 for US residential or light-commercial systems where an installer needs RedLINK 3.0 sensors, IAQ outputs and broad HVAC application coverage. We would choose a retail X-series model for a simple DIY home replacement.",
+      "bestFor": [
+        "Up to two IAQ devices with configurable outputs",
+        "RedLINK 3.0 room and outdoor sensor support",
+        "Dual-fuel, fan-coil, PTAC and radiant compatibility listed"
+      ],
+      "notFor": [
+        "Simple DIY replacements",
+        "Anyone assuming sensors or IAQ equipment are included",
+        "Unverified commercial HVAC applications"
+      ]
+    },
+    "strengths": [
+      "4.3-inch customisable touchscreen",
+      "Advanced occupancy detection with Auto-Away",
+      "Indoor humidity monitoring",
+      "ENERGY STAR certified, 5-year warranty"
+    ],
+    "considerations": [
+      "Pro-channel purchase and configuration",
+      "IAQ control needs compatible extra equipment",
+      "Occupancy savings require Auto-Away enablement"
+    ],
+    "faqs": [
+      {
+        "question": "What can the S1000 control besides heating and cooling?",
+        "answer": "Up to two IAQ devices, such as a humidifier, dehumidifier or ventilator, with configurable outputs and compatible equipment."
+      },
+      {
+        "question": "Which sensors does it support?",
+        "answer": "RedLINK 3.0 room sensors (temperature, humidity and motion) and outdoor sensors (temperature and humidity), sold separately."
+      },
+      {
+        "question": "Is it for DIY installation?",
+        "answer": "We recommend a professional installer, because application coverage and IAQ configuration need checking."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Display",
+        "value": "4.3-inch customisable touchscreen"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "2.4 and 5 GHz"
+      },
+      {
+        "label": "Stages",
+        "value": "Up to 4 heat/2 cool heat pump; up to 2 heat/3 cool conventional listed"
+      },
+      {
+        "label": "Sensor link",
+        "value": "RedLINK 3.0"
+      },
+      {
+        "label": "Dimensions",
+        "value": "133 x 90 x 24 mm (W x H x D)"
+      },
+      {
+        "label": "Warranty",
+        "value": "5 years"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Honeywell Home ElitePRO S1000 official product page",
+        "url": "https://www.honeywellhome.com/products/elitepro%E2%84%A2-s1000-smart-thermostat?variant=43192292114534",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.honeywellhome.com/cdn/shop/files/THX1000B2-Celsuis-c1-6.jpg?v=1794362971&width=1500",
+      "alt": "Honeywell Home ElitePRO S1000 Smart Thermostat",
+      "sourceUrl": "https://www.honeywellhome.com/products/elitepro%E2%84%A2-s1000-smart-thermostat"
+    }
+  },
+  {
+    "slug": "honeywell-home-elitepro-s1200",
+    "title": "Honeywell Home ElitePRO S1200 Smart Thermostat",
+    "brandSlug": "honeywell-home",
+    "productTypeSlug": "smart-thermostat",
+    "modelNumber": "ElitePRO S1200",
+    "summary": "We recommend the Honeywell Home ElitePRO S1200 as our flagship pro-channel pick where an installer needs a 5-inch display, advanced IAQ control, RedLINK 3.0 sensors and doorbell viewing. We would choose the S1000 or a retail X8S instead if those pro features are not required, and only after exact-SKU checks.",
+    "ecosystems": [
+      "matter"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth",
+      "Matter",
+      "RedLINK 3.0"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Official ElitePRO documentation lists dual-band Wi-Fi, Bluetooth, Matter and RedLINK 3.0 (900 MHz) for the S1200, with radar occupancy sensing and IAQ control; some S1200 variants must be used with an equipment interface module (EIM). Doorbell streaming is listed for First Alert and Ring doorbells in Resideo material. Voice-platform exposure beyond Matter should be treated as Unknown until checked. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Professional installer and exact S1200 SKU confirmed, including whether an EIM is required",
+      "HVAC stages, IAQ equipment and 24 VAC wiring checked",
+      "Wi-Fi, Resideo Connect app and optional RedLINK 3.0 sensors"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our flagship pro pick, exact SKU permitting",
+      "recommendation": "We recommend the Honeywell Home ElitePRO S1200 as our flagship pro-channel pick where an installer needs a 5-inch display, advanced IAQ control, RedLINK 3.0 sensors and doorbell viewing. We would choose the S1000 or a retail X8S instead if those pro features are not required, and only after exact-SKU checks.",
+      "bestFor": [
+        "5-inch customisable touchscreen",
+        "Advanced IAQ control and radar occupancy sensing",
+        "RedLINK 3.0 sensors and doorbell-viewing route"
+      ],
+      "notFor": [
+        "DIY retail replacements",
+        "Variants that require an EIM you do not have",
+        "Anyone assuming every SKU includes a sensor or EIM"
+      ]
+    },
+    "strengths": [
+      "Matter, Wi-Fi and Bluetooth connectivity listed",
+      "Up to 20 wireless indoor sensors in ElitePRO documentation",
+      "Humidity, VOC and estimated CO2 IAQ sensing route in Resideo material",
+      "5-year warranty in Resideo material"
+    ],
+    "considerations": [
+      "Exact SKU decides EIM and sensor inclusion",
+      "Pro-IQ services may require membership and the Resideo Pro app",
+      "Platform features beyond Matter are Unknown from pages checked"
+    ],
+    "faqs": [
+      {
+        "question": "Do all S1200 variants work the same way?",
+        "answer": "No. Some variants include a room sensor, some include an EIM, and THX1200W7S/THX1200B8S models must be used with an EIM."
+      },
+      {
+        "question": "Which sensors does it support?",
+        "answer": "ElitePRO documentation lists wireless indoor sensors for temperature, humidity and PIR, up to 20 per thermostat."
+      },
+      {
+        "question": "Is professional installation needed?",
+        "answer": "Yes, we recommend it: HVAC stages, IAQ outputs, EIM needs and Pro-IQ setup must be checked."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Display",
+        "value": "5-inch customisable touchscreen"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Dual-band Wi-Fi, Bluetooth, Matter, RedLINK 3.0 900 MHz"
+      },
+      {
+        "label": "Stages",
+        "value": "Up to 4 heat/2 cool heat pump; up to 3 heat/3 cool conventional in Resideo material"
+      },
+      {
+        "label": "Dimensions",
+        "value": "133 x 90 x 24 mm (W x H x D)"
+      },
+      {
+        "label": "Occupancy",
+        "value": "Onboard radar sensor"
+      },
+      {
+        "label": "IAQ",
+        "value": "Up to two IAQ devices without EIM in official documentation"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Honeywell Home ElitePRO official specifications",
+        "url": "https://docs.honeywellhome.com/elitepro-im/Specifications.htm",
+        "official": true
+      },
+      {
+        "title": "Honeywell Home ElitePRO official documentation",
+        "url": "https://docs.honeywellhome.com/elitepro-im/Getting%20the%20Most%20from%20the%20Thermostat.htm",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://digitalassets.resideo.com/damroot/RDEDesktop/10013/S1200_Black_celsius_c15-6.jpg",
+      "alt": "Honeywell Home ElitePRO S1200 Smart Thermostat",
+      "sourceUrl": "https://docs.honeywellhome.com/elitepro-im/Specifications.htm"
+    }
+  },
+  {
+    "slug": "honeywell-home-wireless-room-sensor",
+    "title": "Honeywell Home Wireless Room Sensor",
+    "brandSlug": "honeywell-home",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "XRSENSOR-1PK",
+    "summary": "We recommend the Honeywell Home Wireless Room Sensor (XRSENSOR-1PK) as the room sensor to buy with a compatible X-series thermostat such as the X7S, so comfort can follow the room you are in. We would not buy it for an X7B, which cannot pair with wireless sensors, or for ElitePRO models that use a different sensor.",
+    "ecosystems": [],
+    "protocols": [
+      "RedLINK 3.0"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Honeywell Home documentation says the XRSENSOR is designed for X7S thermostats, detects temperature, humidity and PIR motion, and communicates via RedLINK 3.0; up to 20 sensors can pair with an X7S. Compatibility with other thermostats is model-specific and otherwise Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible X7S thermostat (check exact model before ordering)",
+      "Placement on an inside wall away from direct sunlight and vents",
+      "Batteries as specified in the sensor compartment and thermostat pairing"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick with an X7S, and only with a compatible model",
+      "recommendation": "We recommend the Honeywell Home Wireless Room Sensor (XRSENSOR-1PK) as the room sensor to buy with a compatible X-series thermostat such as the X7S, so comfort can follow the room you are in. We would not buy it for an X7B, which cannot pair with wireless sensors, or for ElitePRO models that use a different sensor.",
+      "bestFor": [
+        "Temperature, humidity and motion sensing",
+        "Enables Selected Rooms and Active Rooms priority",
+        "Up to 20 sensors per X7S thermostat"
+      ],
+      "notFor": [
+        "X7B owners; it cannot pair",
+        "ElitePRO owners who need the C7189R3010 instead",
+        "Placement behind furniture or in direct sunlight"
+      ]
+    },
+    "strengths": [
+      "PIR motion detection for active-room priority",
+      "200-foot sensor range in X7S documentation",
+      "Direct RedLINK 3.0 link to the thermostat"
+    ],
+    "considerations": [
+      "Strictly model-specific compatibility",
+      "Battery replacement is part of ownership",
+      "Motion range is limited, so placement matters"
+    ],
+    "faqs": [
+      {
+        "question": "Which thermostat is it for?",
+        "answer": "Honeywell Home documentation describes the XRSENSOR as designed for use with X7S thermostats."
+      },
+      {
+        "question": "What does it measure?",
+        "answer": "Temperature, humidity and PIR motion."
+      },
+      {
+        "question": "How many can I add?",
+        "answer": "Up to 20 wireless indoor sensors per X7S thermostat, with a 200-foot range stated."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "XRSENSOR-1PK (single pack)"
+      },
+      {
+        "label": "Measures",
+        "value": "Temperature, humidity and PIR motion"
+      },
+      {
+        "label": "Link",
+        "value": "RedLINK 3.0 to the thermostat"
+      },
+      {
+        "label": "Maximum per thermostat",
+        "value": "20 with X7S"
+      },
+      {
+        "label": "Range",
+        "value": "200 feet stated in X7S documentation"
+      },
+      {
+        "label": "Motion range",
+        "value": "Typical PIR range up to 20 feet stated"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Honeywell Home X7S/X7B official FAQ",
+        "url": "https://docs.honeywellhome.com/x7-iug/FAQ%27s.htm",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.honeywellhome.com/cdn/shop/files/XRSENSOR-1PK_c2-6.jpg?v=1791943929&width=675",
+      "alt": "Honeywell Home Wireless Room Sensor",
+      "sourceUrl": "https://www.honeywellhome.com/products/smart-thermostat-compatible-wireless-room-sensor?variant=44075910955110"
+    }
+  },
+  {
+    "slug": "honeywell-home-redlink-3-room-sensor",
+    "title": "Honeywell Home RedLINK 3.0 Room Sensor",
+    "brandSlug": "honeywell-home",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "C7189R3010",
+    "summary": "We recommend the Honeywell Home RedLINK 3.0 Room Sensor (C7189R3010) for compatible ElitePRO and other listed thermostats that need room temperature, humidity and motion for priority comfort. We would not buy it for an X7S, which uses the XRSENSOR, without a checker-confirmed match.",
+    "ecosystems": [],
+    "protocols": [
+      "RedLINK 3.0"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Official ElitePRO documentation lists the C7189R3010 as a wireless indoor temperature, humidity and motion sensor, up to 20 per thermostat, powered by two AAA alkaline batteries. Compatibility is model-specific; unlisted thermostats are Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible ElitePRO or other listed thermostat confirmed before ordering",
+      "Two AAA alkaline batteries",
+      "Placement about 5 feet above the floor on an inside wall, away from sunlight and vents"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our ElitePRO room-sensor pick, model match permitting",
+      "recommendation": "We recommend the Honeywell Home RedLINK 3.0 Room Sensor (C7189R3010) for compatible ElitePRO and other listed thermostats that need room temperature, humidity and motion for priority comfort. We would not buy it for an X7S, which uses the XRSENSOR, without a checker-confirmed match.",
+      "bestFor": [
+        "Temperature, humidity and motion in one sensor",
+        "Up to 20 sensors per compatible thermostat",
+        "Command-strip wall mounting"
+      ],
+      "notFor": [
+        "X7S owners who need XRSENSOR instead",
+        "Placement behind furniture, doors or above vents",
+        "Unlisted thermostat models"
+      ]
+    },
+    "strengths": [
+      "Priority comfort by selected or active rooms",
+      "Installer or later pairing via Devices & Sensors",
+      "Compact square design"
+    ],
+    "considerations": [
+      "Strictly model-specific compatibility",
+      "AAA batteries need replacing",
+      "Placement strongly affects readings"
+    ],
+    "faqs": [
+      {
+        "question": "Which thermostats use the C7189R3010?",
+        "answer": "Compatible ElitePRO and other listed RedLINK 3.0 thermostats; check the exact model before ordering."
+      },
+      {
+        "question": "What batteries does it take?",
+        "answer": "Two AAA alkaline batteries, per the official installation documentation."
+      },
+      {
+        "question": "Where should it go?",
+        "answer": "About 5 feet above the floor on an inside wall, not behind furniture or doors, in direct sunlight or above air vents."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "C7189R3010"
+      },
+      {
+        "label": "Measures",
+        "value": "Temperature, humidity and motion"
+      },
+      {
+        "label": "Power",
+        "value": "2 x AAA alkaline batteries"
+      },
+      {
+        "label": "Maximum per thermostat",
+        "value": "20 in ElitePRO documentation"
+      },
+      {
+        "label": "Operating range",
+        "value": "0 to 120 F (-17.8 to 48.9 C) in official manual table"
+      },
+      {
+        "label": "Dimensions",
+        "value": "61 x 61 x 19.6 mm"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Honeywell Home ElitePRO sensor installation documentation",
+        "url": "https://docs.honeywellhome.com/elitepro-im/Sensor%20Installation.htm",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.honeywellhome.com/cdn/shop/files/C7189R3010-c6-6.jpg?v=1794535828&width=675",
+      "alt": "Honeywell Home RedLINK 3.0 Room Sensor",
+      "sourceUrl": "https://www.honeywellhome.com/products/redlink%C2%AE-3-0-indoor-temperature-humidity-and-motion-sensor-for-elitepro-thermostats?variant=44391048970342"
+    }
+  },
+  {
+    "slug": "honeywell-home-wireless-outdoor-sensor",
+    "title": "Honeywell Home Wireless Outdoor Sensor",
+    "brandSlug": "honeywell-home",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "C7089R3013",
+    "summary": "We recommend the Honeywell Home Wireless Outdoor Sensor (C7089R3013) where a compatible ElitePRO system needs real outdoor temperature and humidity for lockouts and frost protection rather than internet weather. We would skip it if your installer confirms internet weather or a wired sensor already covers those functions.",
+    "ecosystems": [],
+    "protocols": [
+      "RedLINK 3.0"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Official documentation says the C7089R3013 measures outdoor temperature and humidity, can be used with up to eight ElitePRO thermostats, and supports heat-pump compressor lockouts, auxiliary-heat lockouts, humidity frost protection and ventilation lockouts. Compatibility with unlisted thermostats is Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible ElitePRO thermostat confirmed before ordering",
+      "Vertical exterior wall at least 6 inches below any overhang, protected from direct sunlight",
+      "Installer configuration of lockout and frost-protection functions"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for measured outdoor lockouts, not internet weather",
+      "recommendation": "We recommend the Honeywell Home Wireless Outdoor Sensor (C7089R3013) where a compatible ElitePRO system needs real outdoor temperature and humidity for lockouts and frost protection rather than internet weather. We would skip it if your installer confirms internet weather or a wired sensor already covers those functions.",
+      "bestFor": [
+        "Outdoor temperature and humidity measurement",
+        "Supports compressor, aux-heat, frost and ventilation lockouts",
+        "Can serve up to eight ElitePRO thermostats"
+      ],
+      "notFor": [
+        "Systems already covered by internet weather or a wired sensor",
+        "Sun-exposed or sheltered mounting spots",
+        "Unlisted thermostat models"
+      ]
+    },
+    "strengths": [
+      "Purpose-built for ElitePRO lockout functions",
+      "Wireless RedLINK 3.0 link",
+      "Bracket mounting facing away from the wall"
+    ],
+    "considerations": [
+      "Installer configuration is required for lockouts",
+      "Mounting position affects accuracy",
+      "Model-specific compatibility"
+    ],
+    "faqs": [
+      {
+        "question": "What is it used for?",
+        "answer": "Heat-pump compressor lockouts, auxiliary-heat lockouts, humidity frost protection and ventilation lockouts on compatible ElitePRO systems."
+      },
+      {
+        "question": "How many thermostats can it serve?",
+        "answer": "Official documentation says it can be used with up to eight ElitePRO thermostats."
+      },
+      {
+        "question": "Where should it be mounted?",
+        "answer": "On a vertical exterior wall at least 6 inches below any overhang, protected from direct sunlight."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "C7089R3013"
+      },
+      {
+        "label": "Measures",
+        "value": "Outdoor temperature and humidity"
+      },
+      {
+        "label": "Link",
+        "value": "RedLINK 3.0"
+      },
+      {
+        "label": "Thermostats served",
+        "value": "Up to eight ElitePRO thermostats"
+      },
+      {
+        "label": "Operating range",
+        "value": "-40 to 140 F (-40 to 60 C) in official manual table"
+      },
+      {
+        "label": "Dimensions",
+        "value": "127 x 89 x 43 mm"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Honeywell Home ElitePRO sensor installation documentation",
+        "url": "https://docs.honeywellhome.com/elitepro-im/Sensor%20Installation.htm",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://docs.honeywellhome.com/elitepro-im/Resources/Images/.SVG/M28847.svg",
+      "alt": "Honeywell Home Wireless Outdoor Sensor",
+      "sourceUrl": "https://docs.honeywellhome.com/elitepro-im/Sensor%20Installation.htm"
+    }
+  },
+  {
+    "slug": "honeywell-home-l1-leak-detector",
+    "title": "Honeywell Home L1 Wi-Fi Water Leak and Freeze Detector",
+    "brandSlug": "honeywell-home",
+    "productTypeSlug": "leak-detector",
+    "modelNumber": "L1",
+    "summary": "We recommend the Honeywell Home L1 as our first leak detector to check for US homes that want app alerts plus a loud on-site alarm, with a sensing cable that covers more than one spot. We would pair it with an L5 shutoff valve if you want water stopped automatically rather than only being alerted.",
+    "ecosystems": [],
+    "protocols": [
+      "Wi-Fi"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Resideo material lists smartphone notifications, LED lights and a 100 dBA alarm, a 5-foot sensing cable extendable to 500 feet, two AA batteries and pairing with the L5 shutoff valve. No Alexa, Google Home, Apple Home or Matter support is claimed on the official pages checked, so treat platform integration as Unknown. Note the legacy-detector certificate notice does not affect newer L1 series models. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Wi-Fi network and the Resideo Connect or First Alert app as directed for the exact SKU",
+      "Placement near a water heater, washing machine, sink or sump pump",
+      "Two AA batteries; optional L5 valve for automatic shutoff"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our first leak detector to check, shutoff pairing permitting",
+      "recommendation": "We recommend the Honeywell Home L1 as our first leak detector to check for US homes that want app alerts plus a loud on-site alarm, with a sensing cable that covers more than one spot. We would pair it with an L5 shutoff valve if you want water stopped automatically rather than only being alerted.",
+      "bestFor": [
+        "5-foot sensing cable, extendable to 500 feet",
+        "100 dBA on-site alarm plus app notifications",
+        "Can trigger an L5 shutoff valve"
+      ],
+      "notFor": [
+        "Anyone wanting automatic shutoff from the detector alone",
+        "Homes expecting Alexa, Google or Matter integration",
+        "Legacy square detectors, which have a separate support notice"
+      ]
+    },
+    "strengths": [
+      "Leak, freeze and humidity alerting",
+      "Reusable sensor cord after drying",
+      "Battery operated, no hub route stated",
+      "Daily temperature and humidity reporting in Resideo material"
+    ],
+    "considerations": [
+      "Alerts depend on Wi-Fi and app account",
+      "Batteries need replacing",
+      "Exact app generation varies by SKU"
+    ],
+    "faqs": [
+      {
+        "question": "Does the L1 shut off water by itself?",
+        "answer": "No. It detects and alerts; pair it with an L5 shutoff valve for automatic shutoff."
+      },
+      {
+        "question": "How much area can the cable cover?",
+        "answer": "The included 5-foot cable senses along its length and can be extended to 500 feet with accessory cables."
+      },
+      {
+        "question": "Is the legacy certificate notice about this model?",
+        "answer": "No. Resideo states newer L1 series models use updated authentication and are not impacted."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Alarm",
+        "value": "100 dBA with LED lights"
+      },
+      {
+        "label": "Sensor cable",
+        "value": "5 ft included; extendable to 500 ft"
+      },
+      {
+        "label": "Power",
+        "value": "2 x AA batteries"
+      },
+      {
+        "label": "Temperature sensing",
+        "value": "32 to 131 F (0 to 55 C) in Resideo material"
+      },
+      {
+        "label": "Humidity sensing",
+        "value": "0-95% RH non-condensing in Resideo material"
+      },
+      {
+        "label": "Ingress protection",
+        "value": "IP44 in Resideo material"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Honeywell Home First Alert app official support page",
+        "url": "https://www.honeywellhome.com/blogs/support/how-do-i-operate-the-first-alert-app",
+        "official": true
+      },
+      {
+        "title": "Resideo L Series official brochure",
+        "url": "https://digitalassets.resideo.com/damroot/Original/10001/L Series Brochure_EU.pdf",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://digitalassets.resideo.com/damroot/RDEDesktop/10001/RWLD3001-c2-6.jpg",
+      "alt": "Honeywell Home L1 Wi-Fi Water Leak and Freeze Detector",
+      "sourceUrl": "https://www.honeywellhome.com/blogs/support/how-do-i-operate-the-first-alert-app"
+    }
+  },
+  {
+    "slug": "honeywell-home-l2-water-sensor-switch",
+    "title": "Honeywell Home L2 Wi-Fi Water Sensor Switch",
+    "brandSlug": "honeywell-home",
+    "productTypeSlug": "leak-detector",
+    "modelNumber": "L2",
+    "summary": "We recommend the Honeywell Home L2 only for US HVAC condensate protection where a professional will hardwire it to 24-volt equipment so overflow can switch that equipment off or on. For general household leak alerts we would choose the battery-powered L1 instead.",
+    "ecosystems": [],
+    "protocols": [
+      "Wi-Fi"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Resideo and First Alert describe the L2 as professionally hardwired to a furnace, air conditioner, dehumidifier or other 24-volt HVAC equipment, with dry-contact switching, LED and 100 dBA alerts and app notifications. It is not a battery detector, and platform integration beyond the Resideo app is Unknown from official pages checked. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Professional hardwiring to compatible 24-volt HVAC equipment",
+      "Wi-Fi network and the Resideo app for notifications",
+      "Condensate pan, pump or equipment arrangement confirmed by the installer"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our condensate-overflow pick, professional wiring required",
+      "recommendation": "We recommend the Honeywell Home L2 only for US HVAC condensate protection where a professional will hardwire it to 24-volt equipment so overflow can switch that equipment off or on. For general household leak alerts we would choose the battery-powered L1 instead.",
+      "bestFor": [
+        "Switches 24-volt HVAC equipment on overflow",
+        "No batteries to change",
+        "LED, 100 dBA siren and app alerts"
+      ],
+      "notFor": [
+        "General-purpose room leak detection (see L1)",
+        "DIY installation",
+        "Equipment that is not 24-volt compatible"
+      ]
+    },
+    "strengths": [
+      "Works with or without a condensate pan or pump",
+      "Vertical or horizontal installation",
+      "Temperature and humidity spike monitoring in the app",
+      "Reusable sensor cable once dried"
+    ],
+    "considerations": [
+      "Professional installation is part of the product",
+      "Caution is needed if locking out heating where pipes could freeze",
+      "Exact switching arrangement must be designed by the installer"
+    ],
+    "faqs": [
+      {
+        "question": "What does the L2 switch?",
+        "answer": "It can turn designated 24-volt HVAC equipment off or on when condensate overflow is sensed, via dry contacts."
+      },
+      {
+        "question": "Does it use batteries?",
+        "answer": "No. It is hardwired, so there are no batteries to change."
+      },
+      {
+        "question": "Who should install it?",
+        "answer": "A professional, because it wires directly into HVAC equipment."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "TWLD3005-001"
+      },
+      {
+        "label": "Supply voltage",
+        "value": "24 VAC/VDC"
+      },
+      {
+        "label": "Alarm",
+        "value": "100 dBA"
+      },
+      {
+        "label": "Dimensions",
+        "value": "99.4 x 52.4 x 28.6 mm"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "32 to 140 F (0 to 60 C)"
+      },
+      {
+        "label": "Weatherproofing",
+        "value": "IP44 in official installation material"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Resideo L2 WiFi Water Sensor and Switch official product page",
+        "url": "https://www.resideo.com/us/en/pro/products/water/potable-water-solutions/leak-detection/l2-wifi-water-sensor-and-switch-twld3005-001-u/",
+        "official": true
+      },
+      {
+        "title": "Honeywell Home First Alert app official support page",
+        "url": "https://www.honeywellhome.com/blogs/support/how-do-i-operate-the-first-alert-app",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://digitalassets.resideo.com/damroot/RDEDesktop/10004/L2-TWLD3005-c4-6.jpg",
+      "alt": "Honeywell Home L2 Wi-Fi Water Sensor Switch",
+      "sourceUrl": "https://www.resideo.com/us/en/pro/products/water/potable-water-solutions/leak-detection/l2-wifi-water-sensor-and-switch-twld3005-001-u/"
+    }
+  },
+  {
+    "slug": "honeywell-home-l5-shutoff-valve",
+    "title": "Honeywell Home L5 Wi-Fi Water Leak Shutoff Valve",
+    "brandSlug": "honeywell-home",
+    "productTypeSlug": "home-automation-device",
+    "modelNumber": "L5",
+    "summary": "We recommend the Honeywell Home L5 where a US home wants automatic water shutoff, ideally paired with L1 detectors in the rooms most at risk. We would not order it until a plumber confirms pipe size, valve variant and installation space, because this is a plumbing job, not a gadget swap.",
+    "ecosystems": [],
+    "protocols": [
+      "Wi-Fi"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Resideo material lists 1/2, 3/4, 1 and 1-1/4 inch ball-valve variants, a lead-free valve that can be installed in any orientation, a 10-foot power adapter, a 5-foot sensing cable and pairing with Resideo Wi-Fi leak detectors. Some variants include an L1 detector and some do not, so the exact SKU matters. Platform integration beyond the Resideo app is Unknown from official pages checked. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Licensed plumber to confirm pipe size, variant and installation",
+      "Mains power within reach of the 10-foot adapter",
+      "Wi-Fi network, Resideo app and optional paired L1 detectors"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our automatic-shutoff pick, plumber and pipe size permitting",
+      "recommendation": "We recommend the Honeywell Home L5 where a US home wants automatic water shutoff, ideally paired with L1 detectors in the rooms most at risk. We would not order it until a plumber confirms pipe size, valve variant and installation space, because this is a plumbing job, not a gadget swap.",
+      "bestFor": [
+        "Automatic shutoff on detected leaks",
+        "Pairs with L1 detectors for wider coverage",
+        "Manual override and remote app control in Resideo material"
+      ],
+      "notFor": [
+        "Homes unwilling to cut into pipework",
+        "Unconfirmed pipe size or valve variant",
+        "Anyone expecting detector-only pricing or installation"
+      ]
+    },
+    "strengths": [
+      "Lead-free ball valve, any orientation",
+      "5-foot sensing cable included",
+      "Notifications for leak and shutoff events",
+      "Pre-set shutoff locations in the app"
+    ],
+    "considerations": [
+      "Plumbing installation cost and disruption",
+      "Variant decides whether an L1 is included",
+      "Power adapter placement must be planned"
+    ],
+    "faqs": [
+      {
+        "question": "Which pipe sizes are offered?",
+        "answer": "Resideo material lists 1/2, 3/4, 1 and 1-1/4 inch ball-valve variants; a plumber should confirm yours."
+      },
+      {
+        "question": "Does it include a leak detector?",
+        "answer": "Some variants include an L1 detector and some do not, so check the exact SKU."
+      },
+      {
+        "question": "Can it work with detectors in other rooms?",
+        "answer": "Yes. It can pair wirelessly with Resideo Wi-Fi water leak and freeze detectors."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Valve sizes",
+        "value": "1/2, 3/4, 1 and 1-1/4 inch ball valve variants"
+      },
+      {
+        "label": "Valve",
+        "value": "Lead-free; any orientation"
+      },
+      {
+        "label": "Power",
+        "value": "10 ft power adapter for the actuator"
+      },
+      {
+        "label": "Sensor cable",
+        "value": "5 ft included; extendable in Resideo material"
+      },
+      {
+        "label": "Pairing",
+        "value": "Resideo Wi-Fi water leak and freeze detectors"
+      },
+      {
+        "label": "Control",
+        "value": "Resideo app notifications and shutoff"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Resideo L5 official product page",
+        "url": "https://www.resideo.com/us/en/pro/products/water/potable-water-solutions/leak-detection/vws02y-1-l5-wifi-actuator-with-1-in-npt-ball-valve-vws02y-1/",
+        "official": true
+      },
+      {
+        "title": "Resideo L Series official brochure",
+        "url": "https://digitalassets.resideo.com/damroot/Original/10001/L Series Brochure_EU.pdf",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.resideo.com/us/en/-/media/Resideo/Product%20Magic%20360%20Images/V/W/S/VWS02Y1/VWS02Y_360_05.jpg/?rv=7459d0f4c6b5453eaae85be117758574",
+      "alt": "Honeywell Home L5 Wi-Fi Water Leak Shutoff Valve",
+      "sourceUrl": "https://www.resideo.com/us/en/pro/products/water/potable-water-solutions/leak-detection/vws02y-1-l5-wifi-actuator-with-1-in-npt-ball-valve-vws02y-1/"
+    }
+  },
+  {
+    "slug": "honeywell-home-evohome-controller",
+    "title": "Honeywell Home evohome Controller",
+    "brandSlug": "honeywell-home",
+    "productTypeSlug": "smart-thermostat",
+    "modelNumber": "evohome",
+    "summary": "We recommend the Honeywell Home evohome Controller as our UK multi-zone pick for homes that genuinely heat room by room and will fit compatible radiator controllers or relays in each zone. We would choose a single T6R instead for a simpler one-zone home, and only proceed after an installer designs the system.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Resideo UK material lists control of up to 12 heating zones plus hot water, app control, and integration with Google Assistant, Amazon Alexa and IFTTT on the evohome pack page. It needs compatible radiator controllers, relays or underfloor controls per zone, and boiler or heat-pump compatibility, including OpenTherm versus on/off control, must be checked. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Installer-designed system: boiler, receiver/relay and zone devices confirmed",
+      "Compatible radiator controllers, relays or HCC100 underfloor control per zone",
+      "Wi-Fi and the Resideo app for remote control"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our UK multi-zone pick, system design permitting",
+      "recommendation": "We recommend the Honeywell Home evohome Controller as our UK multi-zone pick for homes that genuinely heat room by room and will fit compatible radiator controllers or relays in each zone. We would choose a single T6R instead for a simpler one-zone home, and only proceed after an installer designs the system.",
+      "bestFor": [
+        "Up to 12 heating zones plus hot water",
+        "Room-by-room schedules up to six periods a day in Resideo material",
+        "Alexa, Google Assistant and IFTTT listed"
+      ],
+      "notFor": [
+        "Single-zone homes that do not need zoning",
+        "Homes without compatible TRVs or relays",
+        "Anyone expecting the controller alone to zone radiators"
+      ]
+    },
+    "strengths": [
+      "Full-colour touchscreen controller",
+      "Scalable from single zone to 12 zones",
+      "Can also control underfloor heating via HCC100",
+      "Wall-mounted or table-stand options in Resideo material"
+    ],
+    "considerations": [
+      "Total system cost depends on zone devices",
+      "Installer design and binding are essential",
+      "Exact pack contents vary by SKU"
+    ],
+    "faqs": [
+      {
+        "question": "How many zones can evohome control?",
+        "answer": "Up to 12 heating zones plus hot water, with compatible zone devices."
+      },
+      {
+        "question": "Does the controller alone zone my radiators?",
+        "answer": "No. Each zone needs a compatible radiator controller, relay or underfloor control."
+      },
+      {
+        "question": "Which voice platforms are listed?",
+        "answer": "Resideo lists Google Assistant, Amazon Alexa and IFTTT integration on the evohome pack page."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Zones",
+        "value": "Up to 12 heating zones plus hot water"
+      },
+      {
+        "label": "Scheduling",
+        "value": "7 and 5/2 day, up to 6 periods a day in Resideo material"
+      },
+      {
+        "label": "Display",
+        "value": "Large full-colour touchscreen"
+      },
+      {
+        "label": "Appliance control",
+        "value": "24-230V on/off and OpenTherm appliances listed"
+      },
+      {
+        "label": "App",
+        "value": "Resideo app remote control"
+      },
+      {
+        "label": "Mounting",
+        "value": "Wall mounted or table stand"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Resideo UK evohome official page",
+        "url": "https://www.resideo.com/gb/en/solutions/home-comfort/evohome/",
+        "official": true
+      },
+      {
+        "title": "Resideo UK product brochure (official PDF)",
+        "url": "https://www.resideo.com/gb/en/-/media/EMEA%20Site%20Cluster/Mastersite/Documents/Sales%20Literature/Resideo%20Product%20Brochure.pdf?rv=a294c717d27641949e7c7ae792102641",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://evohome.resideo.com/app/uploads/2023/05/evohomecntrl.png",
+      "alt": "Honeywell Home evohome Controller",
+      "sourceUrl": "https://www.resideo.com/gb/en/solutions/home-comfort/evohome/"
+    }
+  },
+  {
+    "slug": "honeywell-home-hr91",
+    "title": "Honeywell Home HR91 Radiator Controller",
+    "brandSlug": "honeywell-home",
+    "productTypeSlug": "smart-thermostat",
+    "modelNumber": "HR91",
+    "summary": "We recommend the Honeywell Home HR91 as the screen-free radiator controller to pair with evohome where you want discreet room control, such as behind radiator cabinets. We would choose a screened controller instead where occupants need to adjust temperature at the radiator itself.",
+    "ecosystems": [],
+    "protocols": [
+      "Wireless (evohome)"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Resideo material describes the HR91 as a wireless electronic radiator controller for evohome, fitting most standard TRV bodies including M30 x 1.5, with two-way communication, open-window detection, child lock and two-year battery life. It does not work as a standalone smart thermostat, and valve-body fit must be checked per radiator. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "evohome controller for pairing and scheduling",
+      "Compatible TRV valve bodies checked per radiator (M30 x 1.5 listed)",
+      "Batteries and child-lock setting as needed"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our screen-free evohome radiator pick, valve fit permitting",
+      "recommendation": "We recommend the Honeywell Home HR91 as the screen-free radiator controller to pair with evohome where you want discreet room control, such as behind radiator cabinets. We would choose a screened controller instead where occupants need to adjust temperature at the radiator itself.",
+      "bestFor": [
+        "Discreet design with no screen",
+        "Open-window detection closes the valve on temperature drop",
+        "Two-year battery life in Resideo material"
+      ],
+      "notFor": [
+        "Rooms where occupants adjust at the radiator",
+        "Homes without evohome",
+        "Incompatible valve bodies"
+      ]
+    },
+    "strengths": [
+      "Continuous two-way communication with evohome",
+      "Frost and open-window energy-saving functions",
+      "Child lock mechanism",
+      "Slim design for radiator cabinets"
+    ],
+    "considerations": [
+      "No local display or temperature readout",
+      "Battery replacement across many radiators",
+      "Exact SKU and pack size must be checked"
+    ],
+    "faqs": [
+      {
+        "question": "Does the HR91 work without evohome?",
+        "answer": "No. It is an evohome radiator controller and needs the evohome system for smart control."
+      },
+      {
+        "question": "Which valves does it fit?",
+        "answer": "Resideo states it fits most common radiator valves of the type M30 x 1.5; check each radiator."
+      },
+      {
+        "question": "How long do the batteries last?",
+        "answer": "Resideo material states a two-year battery life."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "System",
+        "value": "evohome multi-zone heating"
+      },
+      {
+        "label": "Valve fit",
+        "value": "Most standard TRV bodies; M30 x 1.5 listed"
+      },
+      {
+        "label": "Communication",
+        "value": "Continuous two-way wireless with evohome"
+      },
+      {
+        "label": "Battery life",
+        "value": "Two years in Resideo material"
+      },
+      {
+        "label": "Features",
+        "value": "Open-window detection, child lock"
+      },
+      {
+        "label": "Display",
+        "value": "None (screen-free)"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Resideo HR91 official product page",
+        "url": "https://www.resideo.com/gb/en/products/comfort/radiator-valves-and-thermostats/radiator-thermostats/hr91-wireless-evohome-radiator-controller-no-screen-hr91/",
+        "official": true
+      },
+      {
+        "title": "Resideo UK product brochure (official PDF)",
+        "url": "https://www.resideo.com/gb/en/-/media/EMEA%20Site%20Cluster/Mastersite/Documents/Sales%20Literature/Resideo%20Product%20Brochure.pdf?rv=a294c717d27641949e7c7ae792102641",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://digitalassets.resideo.com/damroot/RDEDesktop/10018/hr91-ge23cohres.jpg",
+      "alt": "Honeywell Home HR91 Radiator Controller",
+      "sourceUrl": "https://www.resideo.com/gb/en/products/comfort/radiator-valves-and-thermostats/radiator-thermostats/hr91-wireless-evohome-radiator-controller-no-screen-hr91/"
+    }
+  },
+  {
+    "slug": "honeywell-home-t6r",
+    "title": "Honeywell Home T6R Smart Thermostat",
+    "brandSlug": "honeywell-home",
+    "productTypeSlug": "smart-thermostat",
+    "modelNumber": "T6R",
+    "summary": "We recommend the Honeywell Home T6R as our UK single-zone pick for combi and stored-hot-water systems that want geofencing and app scheduling without full multi-zone complexity. We would choose evohome instead if room-by-room zoning is the goal, and only after boiler and receiver checks.",
+    "ecosystems": [
+      "apple-home",
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Resideo UK lists Apple HomeKit, Amazon Echo, Google Home and IFTTT integration, geofencing, and compatibility with 24-230V on/off and OpenTherm appliances such as gas boilers, combi boilers and heat pumps, but not electric heating (240V). Wall-mounted and table-stand variants differ, and hot-water control depends on the exact T6R-HW SKU and system plan. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Boiler or heat-pump compatibility and receiver wiring checked by an installer",
+      "Exact variant confirmed: wall-mounted or table stand, heating only or hot water",
+      "Wi-Fi and the Resideo app for geofencing and remote control"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our UK single-zone pick, boiler compatibility permitting",
+      "recommendation": "We recommend the Honeywell Home T6R as our UK single-zone pick for combi and stored-hot-water systems that want geofencing and app scheduling without full multi-zone complexity. We would choose evohome instead if room-by-room zoning is the goal, and only after boiler and receiver checks.",
+      "bestFor": [
+        "Geofencing location-based control",
+        "Apple Home, Alexa, Google Home and IFTTT listed",
+        "OpenTherm and on/off boiler compatibility listed"
+      ],
+      "notFor": [
+        "Homes wanting room-by-room zoning (see evohome)",
+        "Electric heating (240V)",
+        "Unconfirmed stored-hot-water system plan"
+      ]
+    },
+    "strengths": [
+      "7-day programme with up to six periods a day",
+      "Large touchscreen interface",
+      "No subscription required in Resideo material",
+      "Frost protection minimum setting"
+    ],
+    "considerations": [
+      "Exact SKU decides hot-water control and mounting",
+      "Installer wiring and binding are required",
+      "Geofencing depends on smartphone location sharing"
+    ],
+    "faqs": [
+      {
+        "question": "Does the T6R control hot water?",
+        "answer": "The T6R-HW variants control central heating and stored hot water; check the exact SKU and your system plan."
+      },
+      {
+        "question": "Which boilers does it suit?",
+        "answer": "Resideo lists 24-230V on/off and OpenTherm appliances such as gas boilers, combi boilers and heat pumps, but not electric heating (240V)."
+      },
+      {
+        "question": "Is there a subscription?",
+        "answer": "Resideo states no subscription is required for full feature access."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Channels",
+        "value": "Heating, plus hot water on T6R-HW variants"
+      },
+      {
+        "label": "Scheduling",
+        "value": "7 and 5/2 day, up to 6 periods a day"
+      },
+      {
+        "label": "Control",
+        "value": "Geofencing, app and touchscreen"
+      },
+      {
+        "label": "Appliance compatibility",
+        "value": "24-230V on/off and OpenTherm listed"
+      },
+      {
+        "label": "Platforms",
+        "value": "Apple HomeKit, Amazon Echo, Google Home, IFTTT listed"
+      },
+      {
+        "label": "Subscription",
+        "value": "None required in Resideo material"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Resideo UK T6R official page",
+        "url": "https://www.resideo.com/gb/en/solutions/home-comfort/T6R/",
+        "official": true
+      },
+      {
+        "title": "Resideo T6R-HW official product page",
+        "url": "https://www.resideo.com/gb/en/products/energy/smart-thermostats/y6h920rw5031-t6r-hw-smart-programmable-thermostat-hot-water-wall-mounted-y6h920rw5031/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://digitalassets.resideo.com/damroot/RDEDesktop/10019/t6r-stand-uk07cohres.jpg",
+      "alt": "Honeywell Home T6R Smart Thermostat",
+      "sourceUrl": "https://www.resideo.com/gb/en/solutions/home-comfort/T6R/"
+    }
+  },
+  {
+    "slug": "honeywell-home-hcc100",
+    "title": "Honeywell Home HCC100 Underfloor Multi-Zone Controller",
+    "brandSlug": "honeywell-home",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "HCC100",
+    "summary": "We recommend the Honeywell Home HCC100 only as part of a professionally designed UK underfloor-heating system that needs multi-zone balancing with wired or wireless thermostats. We would not buy it as a standalone smart gadget, and we would choose evohome radiator zoning instead for radiator-only homes.",
+    "ecosystems": [],
+    "protocols": [
+      "Wired",
+      "Wireless (evohome)"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Resideo material lists up to eight temperature zones, up to six of them wired, 20 selectable outputs for thermal actuators, Bluetooth-enabled configuration via the Resideo Pro app and combination with evohome for wider control. Manifold, actuator, pump and boiler interlock design are installer responsibilities, and Resideo recommends training before installation. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Professional underfloor-heating design: manifold, actuators, pump and boiler interlock",
+      "Compatible wired or wireless Honeywell Home thermostats per zone",
+      "Resideo Pro app configuration by the installer; optional evohome integration"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our underfloor multi-zone controller, professional design required",
+      "recommendation": "We recommend the Honeywell Home HCC100 only as part of a professionally designed UK underfloor-heating system that needs multi-zone balancing with wired or wireless thermostats. We would not buy it as a standalone smart gadget, and we would choose evohome radiator zoning instead for radiator-only homes.",
+      "bestFor": [
+        "Up to eight zones, six wired",
+        "20 selectable outputs for thermal actuators",
+        "Works with evohome for whole-home control"
+      ],
+      "notFor": [
+        "Radiator-only homes",
+        "DIY installation",
+        "Systems without compatible thermostats or actuators"
+      ]
+    },
+    "strengths": [
+      "Balances a whole-home underfloor system",
+      "Wired or wireless thermostat options",
+      "Bluetooth configuration via Resideo Pro app",
+      "Heating and cooling multi-zone route in Resideo material"
+    ],
+    "considerations": [
+      "Professional design and configuration are essential",
+      "Total cost depends on actuators and thermostats",
+      "Resideo recommends installer training"
+    ],
+    "faqs": [
+      {
+        "question": "How many zones can the HCC100 control?",
+        "answer": "Up to eight individually controlled temperature zones, up to six of which can be wired."
+      },
+      {
+        "question": "Does it work with evohome?",
+        "answer": "Yes. Resideo states that in combination with evohome it offers wider whole-home control."
+      },
+      {
+        "question": "Can I install it myself?",
+        "answer": "We recommend a trained professional; Resideo offers academy training and Pro app configuration for installers."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Zones",
+        "value": "Up to 8, of which up to 6 can be wired"
+      },
+      {
+        "label": "Outputs",
+        "value": "20 selectable outputs for thermal actuators"
+      },
+      {
+        "label": "Thermostats",
+        "value": "Wired or wireless Honeywell Home thermostats"
+      },
+      {
+        "label": "Configuration",
+        "value": "Bluetooth via Resideo Pro app"
+      },
+      {
+        "label": "Integration",
+        "value": "evohome combination listed"
+      },
+      {
+        "label": "Application",
+        "value": "Underfloor heating and cooling multi-zone control"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Resideo UK HCC100 official page",
+        "url": "https://www.resideo.com/gb/en/solutions/home-comfort/multi-zoning/",
+        "official": true
+      },
+      {
+        "title": "Resideo UK product brochure (official PDF)",
+        "url": "https://www.resideo.com/gb/en/-/media/EMEA%20Site%20Cluster/Mastersite/Documents/Sales%20Literature/Resideo%20Product%20Brochure.pdf?rv=a294c717d27641949e7c7ae792102641",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://digitalassets.resideo.com/damroot/RDEDesktop/10014/HCC100-ge23cohres.jpg",
+      "alt": "Honeywell Home HCC100 Underfloor Multi-Zone Controller",
+      "sourceUrl": "https://www.resideo.com/gb/en/solutions/home-comfort/multi-zoning/"
+    }
+  }
+]

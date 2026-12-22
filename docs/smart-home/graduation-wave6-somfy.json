@@ -1,0 +1,1804 @@
+[
+  {
+    "slug": "somfy-amy-1-io",
+    "title": "Somfy Amy 1 io",
+    "brandSlug": "somfy",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "Amy 1 io",
+    "summary": "We recommend the Somfy Amy 1 io as a one-channel wall control for a single io sun-protection product or group, especially with TaHoma to activate its indoor temperature sensor. Without TaHoma it is simply a control point, so we would not buy it expecting standalone temperature automation.",
+    "ecosystems": [],
+    "protocols": [
+      "io-homecontrol"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "io-homecontrol is Somfy's two-way radio with feedback and encryption; it is not interchangeable with RTS. App, scenario and voice control normally need a regional TaHoma hub, with Apple Home only for select products and Matter Unknown. The built-in temperature sensor is activated via TaHoma. Battery type, dimensions and radio range are Unknown from the official overview checked. The TechBoto compatibility checker decides from the exact model, region, radio, hub and firmware; missing information is Unknown and is never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible io-homecontrol motor or receiver",
+      "TaHoma hub to activate the temperature sensor and app control",
+      "Square wall-mount or round mobile version chosen for the room",
+      "Pairing and limit checks with the controlled product"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our one-channel io wall control pick, best with TaHoma",
+      "recommendation": "We recommend the Somfy Amy 1 io as a one-channel wall control for a single io sun-protection product or group, especially with TaHoma to activate its indoor temperature sensor. Without TaHoma it is simply a control point, so we would not buy it expecting standalone temperature automation.",
+      "bestFor": [
+        "One io awning, blind or shutter group",
+        "Wall control that stays in one place",
+        "Temperature-aware control through TaHoma"
+      ],
+      "notFor": [
+        "RTS products",
+        "Standalone temperature automation without TaHoma",
+        "Multi-room control from one switch"
+      ]
+    },
+    "strengths": [
+      "One-channel Up, Down and Stop (my) control",
+      "Built-in indoor temperature sensor via TaHoma",
+      "Square wall or round mobile versions"
+    ],
+    "considerations": [
+      "Temperature automation needs TaHoma",
+      "io only, not RTS",
+      "Battery and range details Unknown from the overview"
+    ],
+    "faqs": [
+      {
+        "question": "Does the Amy 1 io need TaHoma?",
+        "answer": "For basic io control, no. For its temperature sensor, app control and scenarios, yes: Somfy states the sensor is activated via TaHoma."
+      },
+      {
+        "question": "Will it work with my existing smart home platform?",
+        "answer": "Somfy io and RTS products normally reach apps and voice assistants through a regional TaHoma hub, and Apple Home covers only select TaHoma-connected products; Matter is Unknown. Run the exact model, radio and hub through the compatibility checker before buying."
+      },
+      {
+        "question": "Can it control RTS motors?",
+        "answer": "No. Amy io is an io-homecontrol control; RTS products need RTS controls or a compatible regional TaHoma setup."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Channels",
+        "value": "1"
+      },
+      {
+        "label": "Radio",
+        "value": "io-homecontrol"
+      },
+      {
+        "label": "Controls",
+        "value": "Up, Down, Stop (my)"
+      },
+      {
+        "label": "Sensor",
+        "value": "Built-in indoor temperature, activated via TaHoma"
+      },
+      {
+        "label": "Versions",
+        "value": "Square wall-mount or round mobile"
+      },
+      {
+        "label": "Battery and range",
+        "value": "Unknown from official overview"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Somfy Amy io official UK overview",
+        "url": "https://www.somfy.co.uk/products/smart-home-with-tahoma/controls-and-sensors/amy-io-overview",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://asset.somfy.com/Image/bded71f0-22df-49c0-9160-e9dccca49f8d_Amy%201%20RS100%20io_zoom.jpg",
+      "alt": "Somfy Amy 1 io wall control (Amy 1 RS100 io variant shown)",
+      "sourceUrl": "https://www.somfy.co.uk/products/1871097/amy-1-channel-rs100-io"
+    }
+  },
+  {
+    "slug": "somfy-amy-4-modes-io",
+    "title": "Somfy Amy 4 modes io",
+    "brandSlug": "somfy",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "Amy 4 modes io",
+    "summary": "We recommend the Somfy Amy 4 modes io where four io awnings or product groups need one wall control. It is the Amy variant without a temperature sensor, so we would choose a different Amy if temperature automation is the point.",
+    "ecosystems": [],
+    "protocols": [
+      "io-homecontrol"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "io-homecontrol is Somfy's two-way radio with feedback and encryption; it is not interchangeable with RTS. App, scenario and voice control normally need a regional TaHoma hub, with Apple Home only for select products and Matter Unknown. Somfy explicitly excepts this model from the Amy temperature sensor. Battery type, dimensions and radio range are Unknown from the official overview checked. The TechBoto compatibility checker decides from the exact model, region, radio, hub and firmware; missing information is Unknown and is never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible io-homecontrol motors or receivers",
+      "Four channels assigned to products or groups",
+      "TaHoma hub for app, scenario and voice control",
+      "Square wall-mount or round mobile version chosen for the room"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our four-group io wall control, with no temperature sensor",
+      "recommendation": "We recommend the Somfy Amy 4 modes io where four io awnings or product groups need one wall control. It is the Amy variant without a temperature sensor, so we would choose a different Amy if temperature automation is the point.",
+      "bestFor": [
+        "Four io awnings or groups from one point",
+        "Homes standardising on io-homecontrol",
+        "Wall control without relying on a phone"
+      ],
+      "notFor": [
+        "Temperature automation",
+        "RTS products",
+        "Single-product rooms where Amy 1 io suffices"
+      ]
+    },
+    "strengths": [
+      "Four channels for products or groups",
+      "Up, Down and Stop (my) control",
+      "Square wall or round mobile versions"
+    ],
+    "considerations": [
+      "No temperature sensor, unlike other Amy models",
+      "io only, not RTS",
+      "App and voice need regional TaHoma"
+    ],
+    "faqs": [
+      {
+        "question": "Does the Amy 4 modes io measure temperature?",
+        "answer": "No. Somfy states this is the exception in the Amy range: it has no temperature sensor."
+      },
+      {
+        "question": "Will it work with my existing smart home platform?",
+        "answer": "Somfy io and RTS products normally reach apps and voice assistants through a regional TaHoma hub, and Apple Home covers only select TaHoma-connected products; Matter is Unknown. Run the exact model, radio and hub through the compatibility checker before buying."
+      },
+      {
+        "question": "How many products can it control?",
+        "answer": "Four channels, each for an io product or group, subject to the exact motors and receivers paired."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Channels",
+        "value": "4"
+      },
+      {
+        "label": "Radio",
+        "value": "io-homecontrol"
+      },
+      {
+        "label": "Controls",
+        "value": "Up, Down, Stop (my)"
+      },
+      {
+        "label": "Sensor",
+        "value": "None; no temperature sensor"
+      },
+      {
+        "label": "Versions",
+        "value": "Square wall-mount or round mobile"
+      },
+      {
+        "label": "Battery and range",
+        "value": "Unknown from official overview"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Somfy Amy io official UK overview",
+        "url": "https://www.somfy.co.uk/products/smart-home-with-tahoma/controls-and-sensors/amy-io-overview",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://asset.somfy.com/350x350/Image/cf73912e-39ae-4881-b003-b83013eeac02_Amy%204%20Modes%20io_Square_3-4.jpg",
+      "alt": "Somfy Amy 4 modes io",
+      "sourceUrl": "https://www.somfy.com.tr/urunler/panjurlar-ve-dis-goelgelikler/dis-goelgelikler"
+    }
+  },
+  {
+    "slug": "somfy-amy-scene-player-io",
+    "title": "Somfy Amy scene player io",
+    "brandSlug": "somfy",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "Amy scene player io",
+    "summary": "We recommend the Somfy Amy scene player io only in a TaHoma home that will actually use two programmed scenarios from the wall. Without TaHoma its scene keys have nothing to play, so we would not buy it as a standalone switch.",
+    "ecosystems": [],
+    "protocols": [
+      "io-homecontrol"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "io-homecontrol is Somfy's two-way radio with feedback and encryption; it is not interchangeable with RTS. App, scenario and voice control normally need a regional TaHoma hub, with Apple Home only for select products and Matter Unknown. The two scene keys trigger TaHoma scenarios, and the built-in temperature sensor is activated via TaHoma. Battery type, dimensions and radio range are Unknown from the official overview checked. The TechBoto compatibility checker decides from the exact model, region, radio, hub and firmware; missing information is Unknown and is never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Regional TaHoma hub with two programmed scenarios",
+      "Compatible io-homecontrol products in those scenarios",
+      "Square wall-mount or round mobile version chosen for the room",
+      "Scenario testing after pairing"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "A TaHoma scene switch we recommend only with TaHoma",
+      "recommendation": "We recommend the Somfy Amy scene player io only in a TaHoma home that will actually use two programmed scenarios from the wall. Without TaHoma its scene keys have nothing to play, so we would not buy it as a standalone switch.",
+      "bestFor": [
+        "TaHoma homes wanting wall-triggered routines",
+        "Morning and evening sun-protection scenes",
+        "Temperature-aware control through TaHoma"
+      ],
+      "notFor": [
+        "Homes without TaHoma",
+        "Direct single-motor control needs",
+        "RTS-only installations without a compatible hub"
+      ]
+    },
+    "strengths": [
+      "Keys for two TaHoma scenarios",
+      "Built-in indoor temperature sensor via TaHoma",
+      "Square wall or round mobile versions"
+    ],
+    "considerations": [
+      "Useless for scenes without TaHoma",
+      "io ecosystem commitment",
+      "Battery and range details Unknown"
+    ],
+    "faqs": [
+      {
+        "question": "Does the scene player work without TaHoma?",
+        "answer": "No. Its keys play scenarios programmed in TaHoma, so the hub is a requirement, not an accessory."
+      },
+      {
+        "question": "Will it work with my existing smart home platform?",
+        "answer": "Somfy io and RTS products normally reach apps and voice assistants through a regional TaHoma hub, and Apple Home covers only select TaHoma-connected products; Matter is Unknown. Run the exact model, radio and hub through the compatibility checker before buying."
+      },
+      {
+        "question": "How many scenes can it trigger?",
+        "answer": "Two programmed TaHoma scenarios from its keys, per Somfy's official overview."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Scene keys",
+        "value": "2 TaHoma scenarios"
+      },
+      {
+        "label": "Radio",
+        "value": "io-homecontrol"
+      },
+      {
+        "label": "Sensor",
+        "value": "Built-in indoor temperature, activated via TaHoma"
+      },
+      {
+        "label": "Hub requirement",
+        "value": "TaHoma required for scenes"
+      },
+      {
+        "label": "Versions",
+        "value": "Square wall-mount or round mobile"
+      },
+      {
+        "label": "Battery and range",
+        "value": "Unknown from official overview"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Somfy Amy io official UK overview",
+        "url": "https://www.somfy.co.uk/products/smart-home-with-tahoma/controls-and-sensors/amy-io-overview",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://asset.somfy.com/Image/9d3f0584-e423-4a50-b41c-6041531751f6_Amy%20Scene%20Player%20io_Round_3-4.jpg?width=200",
+      "alt": "Somfy Amy scene player io",
+      "sourceUrl": "https://www.samarkis.shop/products/somfy-amy-scene-player-io-rund-ram"
+    }
+  },
+  {
+    "slug": "somfy-amy-sun-protect-io",
+    "title": "Somfy Amy Sun Protect io",
+    "brandSlug": "somfy",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "Amy Sun Protect io",
+    "summary": "We recommend the Somfy Amy Sun Protect io for a single io sun-protection product where standalone temperature automation without a TaHoma box is wanted. The io motor match still decides suitability, and app or voice control remains a TaHoma question.",
+    "ecosystems": [],
+    "protocols": [
+      "io-homecontrol"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "io-homecontrol is Somfy's two-way radio with feedback and encryption; it is not interchangeable with RTS. App, scenario and voice control normally need a regional TaHoma hub, with Apple Home only for select products and Matter Unknown. Unusually in the Amy range, its on/off temperature sensor can automate directly with the motor receiver without TaHoma. Battery type, dimensions and radio range are Unknown from the official overview checked. The TechBoto compatibility checker decides from the exact model, region, radio, hub and firmware; missing information is Unknown and is never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible io-homecontrol motor or receiver",
+      "Maximum temperature set once during setup",
+      "Square wall-mount or round mobile version chosen for the room",
+      "TaHoma only if app, scenario or voice control is wanted"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our standalone temperature-automation Amy for one io product",
+      "recommendation": "We recommend the Somfy Amy Sun Protect io for a single io sun-protection product where standalone temperature automation without a TaHoma box is wanted. The io motor match still decides suitability, and app or voice control remains a TaHoma question.",
+      "bestFor": [
+        "One io awning or screen needing heat protection",
+        "Homes avoiding a hub for basic automation",
+        "Set-and-forget maximum-temperature control"
+      ],
+      "notFor": [
+        "Multi-product scene control",
+        "RTS products",
+        "App-first control without TaHoma"
+      ]
+    },
+    "strengths": [
+      "Standalone temperature automation without TaHoma",
+      "One-channel Up, Down and Stop (my) control",
+      "Sensor connects directly to the motor receiver"
+    ],
+    "considerations": [
+      "Single channel only",
+      "io motor compatibility still decisive",
+      "Battery and range details Unknown"
+    ],
+    "faqs": [
+      {
+        "question": "Does Amy Sun Protect io need TaHoma?",
+        "answer": "Not for its temperature automation: Somfy states the sensor connects directly to the motor receiver. TaHoma is still needed for app and voice features."
+      },
+      {
+        "question": "Will it work with my existing smart home platform?",
+        "answer": "Somfy io and RTS products normally reach apps and voice assistants through a regional TaHoma hub, and Apple Home covers only select TaHoma-connected products; Matter is Unknown. Run the exact model, radio and hub through the compatibility checker before buying."
+      },
+      {
+        "question": "How is the temperature set?",
+        "answer": "You set the maximum temperature once, and the sensor then automates the connected io product around that threshold."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Channels",
+        "value": "1"
+      },
+      {
+        "label": "Radio",
+        "value": "io-homecontrol"
+      },
+      {
+        "label": "Sensor",
+        "value": "Built-in on/off temperature sensor"
+      },
+      {
+        "label": "Hub requirement",
+        "value": "No TaHoma needed for temperature automation"
+      },
+      {
+        "label": "Controls",
+        "value": "Up, Down, Stop (my)"
+      },
+      {
+        "label": "Versions",
+        "value": "Square wall-mount or round mobile"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Somfy Amy io official UK overview",
+        "url": "https://www.somfy.co.uk/products/smart-home-with-tahoma/controls-and-sensors/amy-io-overview",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://asset.somfy.com/Image/536ff31f-d806-4b12-90a9-98bf9937bab2_Amy%20sun%20protect%20io_Square_Temp_off_3%204.jpg",
+      "alt": "Somfy Amy Sun Protect io",
+      "sourceUrl": "https://www.somfy.fr/produits/1871600/amy-sun-protect-io"
+    }
+  },
+  {
+    "slug": "somfy-sunteis-io",
+    "title": "Somfy Sunteis io",
+    "brandSlug": "somfy",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "Sunteis io",
+    "summary": "We recommend the Somfy Sunteis io where an outdoor io sun and temperature sensor feeding TaHoma automation is wanted, rather than a sun-only sensor. Its value depends on correct facade placement and compatible io products, so dealer placement advice matters.",
+    "ecosystems": [],
+    "protocols": [
+      "io-homecontrol"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "io-homecontrol is Somfy's two-way radio with feedback and encryption; it is not interchangeable with RTS. App, scenario and voice control normally need a regional TaHoma hub, with Apple Home only for select products and Matter Unknown. Somfy positions Sunteis with Amy io and TaHoma for combined temperature and sunlight control. Exact thresholds and motor exclusions for the supplied reference are Unknown and must be confirmed by the dealer. The TechBoto compatibility checker decides from the exact model, region, radio, hub and firmware; missing information is Unknown and is never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Outdoor facade placement agreed with a Somfy dealer",
+      "Compatible io-homecontrol sun-protection products",
+      "TaHoma hub for combined sun and temperature automation",
+      "Solar panel exposure checked at the mounting position"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our outdoor sun-plus-temperature sensor for TaHoma homes",
+      "recommendation": "We recommend the Somfy Sunteis io where an outdoor io sun and temperature sensor feeding TaHoma automation is wanted, rather than a sun-only sensor. Its value depends on correct facade placement and compatible io products, so dealer placement advice matters.",
+      "bestFor": [
+        "Awnings and screens automated by sun and heat",
+        "TaHoma thermal-comfort scenarios",
+        "Solar-powered outdoor sensing"
+      ],
+      "notFor": [
+        "Indoor temperature sensing",
+        "RTS-only products",
+        "Shaded facades where placement cannot represent conditions"
+      ]
+    },
+    "strengths": [
+      "Measures sunlight and outdoor temperature",
+      "Solar powered, no sensor wiring",
+      "Works with TaHoma automation"
+    ],
+    "considerations": [
+      "Placement quality decides usefulness",
+      "Exact thresholds Unknown for the reference supplied",
+      "io and TaHoma ecosystem commitment"
+    ],
+    "faqs": [
+      {
+        "question": "How is Sunteis different from Sunis?",
+        "answer": "Sunteis measures both sunlight and outdoor temperature; Sunis is a sun sensor. Choose Sunteis when temperature should influence automation."
+      },
+      {
+        "question": "Will it work with my existing smart home platform?",
+        "answer": "Somfy io and RTS products normally reach apps and voice assistants through a regional TaHoma hub, and Apple Home covers only select TaHoma-connected products; Matter is Unknown. Run the exact model, radio and hub through the compatibility checker before buying."
+      },
+      {
+        "question": "Does Sunteis need TaHoma?",
+        "answer": "Somfy presents Sunteis working with TaHoma for combined control. Confirm the exact automation path for your motors before buying."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Measures",
+        "value": "Sunlight and outdoor temperature"
+      },
+      {
+        "label": "Power",
+        "value": "Solar powered"
+      },
+      {
+        "label": "Radio",
+        "value": "io-homecontrol"
+      },
+      {
+        "label": "Placement",
+        "value": "Outdoor facade"
+      },
+      {
+        "label": "Automation",
+        "value": "Extends or retracts sunshades via TaHoma"
+      },
+      {
+        "label": "Thresholds",
+        "value": "Unknown for exact reference"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Somfy official UK energy savings page",
+        "url": "https://www.somfy.co.uk/products/smart-home-with-tahoma/energy-savings",
+        "official": true
+      },
+      {
+        "title": "Somfy Amy io official UK overview",
+        "url": "https://www.somfy.co.uk/products/smart-home-with-tahoma/controls-and-sensors/amy-io-overview",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://asset.somfy.com/350x350/Image/f6f71fc2-21f0-4f9c-8c29-0b8e2900c081_SUNTEIS%20IO_3_4.jpg",
+      "alt": "Somfy Sunteis io",
+      "sourceUrl": "https://www.somfy.co.uk/products/smart-home-with-tahoma/energy-savings"
+    }
+  },
+  {
+    "slug": "somfy-sunis-io",
+    "title": "Somfy Sunis io",
+    "brandSlug": "somfy",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "Sunis io",
+    "summary": "We recommend the Somfy Sunis io as a wireless outdoor sun sensor for io shutters, screens, awnings and pergolas where sunlight thresholds should drive automation. Confirm whether the supplied reference is Sunis io or Sunis WireFree II io, and never substitute RTS sensor specifications.",
+    "ecosystems": [],
+    "protocols": [
+      "io-homecontrol"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "io-homecontrol is Somfy's two-way radio with feedback and encryption; it is not interchangeable with RTS. App, scenario and voice control normally need a regional TaHoma hub, with Apple Home only for select products and Matter Unknown. Somfy's UK product page lists IP34, 2× AA batteries and about two years battery life for Sunis sun sensor io; Sunis WireFree II io packs and controls differ. Sunis RTS is a different radio product and its specifications must not be used. The TechBoto compatibility checker decides from the exact model, region, radio, hub and firmware; missing information is Unknown and is never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Outdoor facade placement representing the controlled glazing",
+      "Compatible io control point such as Smoove or Situo Auto/Manu, or regional TaHoma",
+      "2× AA batteries and access for replacement",
+      "Threshold setting and testing with the dealer or installer"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our io sun sensor pick, reference confirmed",
+      "recommendation": "We recommend the Somfy Sunis io as a wireless outdoor sun sensor for io shutters, screens, awnings and pergolas where sunlight thresholds should drive automation. Confirm whether the supplied reference is Sunis io or Sunis WireFree II io, and never substitute RTS sensor specifications.",
+      "bestFor": [
+        "Sun-driven io awning, screen and shutter automation",
+        "Facade sensing without sensor wiring",
+        "TaHoma or Auto/Manu control setups"
+      ],
+      "notFor": [
+        "Temperature-based automation (choose Sunteis)",
+        "RTS products",
+        "Facades where the sensor cannot see representative sun"
+      ]
+    },
+    "strengths": [
+      "Wireless io sunlight sensing",
+      "About two years battery life on the UK product page",
+      "Compatible with rolling shutters, screens, awnings, pergolas and exterior venetian blinds"
+    ],
+    "considerations": [
+      "Sunis io and WireFree II io references differ",
+      "IP34 is modest for exposed positions",
+      "Thresholds need on-site setting"
+    ],
+    "faqs": [
+      {
+        "question": "Is Sunis io the same as Sunis RTS?",
+        "answer": "No. They use different radios. This profile is the io version; RTS specifications and controls do not apply."
+      },
+      {
+        "question": "Will it work with my existing smart home platform?",
+        "answer": "Somfy io and RTS products normally reach apps and voice assistants through a regional TaHoma hub, and Apple Home covers only select TaHoma-connected products; Matter is Unknown. Run the exact model, radio and hub through the compatibility checker before buying."
+      },
+      {
+        "question": "How is Sunis io powered?",
+        "answer": "Somfy's UK page lists 2× AA (LR6) batteries with generally two years of service life for Sunis sun sensor io."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Measures",
+        "value": "Sunlight intensity"
+      },
+      {
+        "label": "Radio",
+        "value": "io-homecontrol, 868.250/868.950/869.850 MHz"
+      },
+      {
+        "label": "Battery",
+        "value": "2× AA (LR6), generally 2 years"
+      },
+      {
+        "label": "Protection index",
+        "value": "IP34"
+      },
+      {
+        "label": "Compatible equipment",
+        "value": "Rolling shutter, vertical screen, terrace awning, pergola, exterior venetian blind"
+      },
+      {
+        "label": "Controls",
+        "value": "Smoove or Situo Auto/Manu io, or TaHoma"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Somfy Sunis sun sensor io official UK product page",
+        "url": "https://www.somfy.co.uk/products/2401219/sunis-sun-sensor-io",
+        "official": true
+      },
+      {
+        "title": "Somfy Sunis WireFree II io official product sheet",
+        "url": "https://service.somfy.com/downloads/bc_v5/sunisii_io_en.pdf",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://asset.somfy.com/Image/f7ec5f8d-ef7e-4a87-a986-c94971f41082_Sunis_Wirefree_io_STAR_web.jpg",
+      "alt": "Somfy Sunis WireFree io sun sensor",
+      "sourceUrl": "https://www.somfypro.es/producto/1818285-sunis-wirefree-ii-io"
+    }
+  },
+  {
+    "slug": "somfy-sunea-io",
+    "title": "Somfy Sunea io",
+    "brandSlug": "somfy",
+    "productTypeSlug": "home-automation-device",
+    "modelNumber": "Sunea io",
+    "summary": "We recommend the Somfy Sunea io family for cassette and non-cassette awnings where io feedback, obstacle detection and soft closure matter, specified and fitted by a Somfy dealer. Torque, tube and voltage belong to the exact reference, so we would never buy it as a generic motor.",
+    "ecosystems": [],
+    "protocols": [
+      "io-homecontrol"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "io-homecontrol is Somfy's two-way radio with feedback and encryption; it is not interchangeable with RTS. App, scenario and voice control normally need a regional TaHoma hub, with Apple Home only for select products and Matter Unknown. Sunea 50 and 60 io and Screen or Solar variants differ; the exact reference, torque, speed, tube diameter and voltage are Unknown until a dealer sizes the awning. Somfy's UK guide says dealer advice is indispensable for motor choice. The TechBoto compatibility checker decides from the exact model, region, radio, hub and firmware; missing information is Unknown and is never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Authorised Somfy dealer or professional installer to specify and fit the exact reference",
+      "Motor sized to the awning weight, size and tube or track",
+      "Compatible io or RTS control point or regional TaHoma hub",
+      "Power supply and limit setting confirmed during commissioning"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our dealer-specified io awning motor family",
+      "recommendation": "We recommend the Somfy Sunea io family for cassette and non-cassette awnings where io feedback, obstacle detection and soft closure matter, specified and fitted by a Somfy dealer. Torque, tube and voltage belong to the exact reference, so we would never buy it as a generic motor.",
+      "bestFor": [
+        "Cassette and non-cassette awnings",
+        "Homes wanting io position feedback",
+        "Soft, controlled awning closure"
+      ],
+      "notFor": [
+        "DIY motor swaps",
+        "RTS control setups",
+        "Awnings not yet measured and weighed"
+      ]
+    },
+    "strengths": [
+      "Bi-directional io feedback",
+      "Obstacle and crown-stop detection themes",
+      "Remote limit setting and favourite position"
+    ],
+    "considerations": [
+      "Exact reference decides torque and fit",
+      "Professional specification and installation required",
+      "Screen and Solar variants must not be confused"
+    ],
+    "faqs": [
+      {
+        "question": "Can I fit a Sunea io myself?",
+        "answer": "We recommend against it. Somfy's UK motor guide treats dealer advice as indispensable, because awning size, weight, cassette and tube decide the reference."
+      },
+      {
+        "question": "Will it work with my existing smart home platform?",
+        "answer": "Somfy io and RTS products normally reach apps and voice assistants through a regional TaHoma hub, and Apple Home covers only select TaHoma-connected products; Matter is Unknown. Run the exact model, radio and hub through the compatibility checker before buying."
+      },
+      {
+        "question": "Does Sunea io report its position?",
+        "answer": "Yes, io-homecontrol provides two-way feedback, unlike one-way RTS. App and voice routes still depend on the regional TaHoma setup."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Application",
+        "value": "Awnings with or without cassette"
+      },
+      {
+        "label": "Radio",
+        "value": "io-homecontrol with feedback"
+      },
+      {
+        "label": "Variants",
+        "value": "Sunea 50 and 60 io; Screen and Solar variants separate"
+      },
+      {
+        "label": "Torque, tube and voltage",
+        "value": "Unknown until exact reference is specified"
+      },
+      {
+        "label": "Features",
+        "value": "Obstacle detection, soft closure, favourite position"
+      },
+      {
+        "label": "Installation",
+        "value": "Somfy dealer specified and fitted"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Somfy official UK motor guide",
+        "url": "https://www.somfy.co.uk/help-me-choose/somfy-motor",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://asset.somfy.com/Image/86b11f3b-47b9-401a-8701-d43875c31fd9_1114304-Sunea.jpg",
+      "alt": "Somfy Sunea awning motor (RTS variant shown)",
+      "sourceUrl": "https://www.somfy.co.uk/products/1115202/sunea-rts"
+    }
+  },
+  {
+    "slug": "somfy-maestria-io",
+    "title": "Somfy Maestria io",
+    "brandSlug": "somfy",
+    "productTypeSlug": "home-automation-device",
+    "modelNumber": "Maestria io",
+    "summary": "We recommend the Somfy Maestria io family only where a dealer confirms whether the exact variant serves a vertical screen, Zip application or awning. That application ambiguity makes generic buying unsafe; correctly specified, it brings io feedback to demanding outdoor shading.",
+    "ecosystems": [],
+    "protocols": [
+      "io-homecontrol"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "io-homecontrol is Somfy's two-way radio with feedback and encryption; it is not interchangeable with RTS. App, scenario and voice control normally need a regional TaHoma hub, with Apple Home only for select products and Matter Unknown. Maestria variants cover screen and awning applications, so application, torque, tube and voltage are Unknown until the exact reference is specified. Dealer sizing by size, weight and guide type is mandatory. The TechBoto compatibility checker decides from the exact model, region, radio, hub and firmware; missing information is Unknown and is never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Authorised Somfy dealer or professional installer to specify and fit the exact reference",
+      "Motor sized to the screen or awning weight, size and tube or track",
+      "Compatible io or RTS control point or regional TaHoma hub",
+      "Power supply and limit setting confirmed during commissioning"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "A dealer-specified io motor, application confirmed first",
+      "recommendation": "We recommend the Somfy Maestria io family only where a dealer confirms whether the exact variant serves a vertical screen, Zip application or awning. That application ambiguity makes generic buying unsafe; correctly specified, it brings io feedback to demanding outdoor shading.",
+      "bestFor": [
+        "Vertical and Zip screens specified by a dealer",
+        "Outdoor shading needing io feedback",
+        "Fabric-protection conscious installations"
+      ],
+      "notFor": [
+        "Generic DIY motor purchases",
+        "RTS control setups",
+        "Unmeasured screens or awnings"
+      ]
+    },
+    "strengths": [
+      "io-homecontrol feedback",
+      "Variants for demanding screen applications",
+      "Dealer-matched fabric and guide protection themes"
+    ],
+    "considerations": [
+      "Screen versus awning application varies by variant",
+      "Exact torque and tube Unknown without reference",
+      "Professional installation required"
+    ],
+    "faqs": [
+      {
+        "question": "Is Maestria io for screens or awnings?",
+        "answer": "Both appear across Maestria variants. The dealer must confirm the exact reference against your screen, Zip guides or awning before ordering."
+      },
+      {
+        "question": "Will it work with my existing smart home platform?",
+        "answer": "Somfy io and RTS products normally reach apps and voice assistants through a regional TaHoma hub, and Apple Home covers only select TaHoma-connected products; Matter is Unknown. Run the exact model, radio and hub through the compatibility checker before buying."
+      },
+      {
+        "question": "Can I choose Maestria by name alone?",
+        "answer": "No. Torque, tube, voltage and application belong to the exact reference, not the family name."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Application",
+        "value": "Vertical screen, Zip or awning by exact variant"
+      },
+      {
+        "label": "Radio",
+        "value": "io-homecontrol with feedback"
+      },
+      {
+        "label": "Torque, tube and voltage",
+        "value": "Unknown until exact reference is specified"
+      },
+      {
+        "label": "Sizing",
+        "value": "Dealer sized by size, weight and guide type"
+      },
+      {
+        "label": "Installation",
+        "value": "Somfy dealer specified and fitted"
+      },
+      {
+        "label": "Control",
+        "value": "io control point or regional TaHoma"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Somfy official UK motor guide",
+        "url": "https://www.somfy.co.uk/help-me-choose/somfy-motor",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://asset.somfy.com/Image/b3767f24-3d3b-4e74-84b2-3612a7af3ebc_Maestria%2050%20io.jpg",
+      "alt": "Somfy Maestria 50 io motor",
+      "sourceUrl": "https://www.somfypro.co.uk/catalog/external-vertical-screens"
+    }
+  },
+  {
+    "slug": "somfy-sunilus-io",
+    "title": "Somfy Sunilus io",
+    "brandSlug": "somfy",
+    "productTypeSlug": "home-automation-device",
+    "modelNumber": "Sunilus io",
+    "summary": "We recommend the Somfy Sunilus io family for dealer-specified awnings, pergolas and vertical screens where io feedback and sun or wind automatisms are wanted. Check which features the exact Sunilus reference includes rather than assuming Sunea-level cassette functions.",
+    "ecosystems": [],
+    "protocols": [
+      "io-homecontrol"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "io-homecontrol is Somfy's two-way radio with feedback and encryption; it is not interchangeable with RTS. App, scenario and voice control normally need a regional TaHoma hub, with Apple Home only for select products and Matter Unknown. Sunilus 50 and 60 io and Sunilus Screen io are separate variants; torque, tube, voltage and included features are Unknown until the reference is specified. Compatible sensors are needed for sun and wind automatisms. The TechBoto compatibility checker decides from the exact model, region, radio, hub and firmware; missing information is Unknown and is never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Authorised Somfy dealer or professional installer to specify and fit the exact reference",
+      "Motor sized to the awning, pergola or screen weight, size and tube or track",
+      "Compatible io or RTS control point or regional TaHoma hub",
+      "Power supply and limit setting confirmed during commissioning"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our io awning and screen family, features checked per reference",
+      "recommendation": "We recommend the Somfy Sunilus io family for dealer-specified awnings, pergolas and vertical screens where io feedback and sun or wind automatisms are wanted. Check which features the exact Sunilus reference includes rather than assuming Sunea-level cassette functions.",
+      "bestFor": [
+        "Awnings, pergolas and vertical screens",
+        "Sun and wind automatisms with compatible sensors",
+        "io feedback without RTS limitations"
+      ],
+      "notFor": [
+        "DIY generic motor buying",
+        "RTS setups",
+        "Buyers assuming every advanced cassette feature"
+      ]
+    },
+    "strengths": [
+      "io-homecontrol feedback",
+      "Sun and wind automatism support with sensors",
+      "Group and threshold customisation from compatible controls"
+    ],
+    "considerations": [
+      "Feature set varies by reference",
+      "Exact torque and tube Unknown without specification",
+      "Professional installation required"
+    ],
+    "faqs": [
+      {
+        "question": "How does Sunilus io differ from Sunea io?",
+        "answer": "Both are io families, but applications and included features differ by reference. Ask the dealer which cassette, closure and protection features your exact Sunilus includes."
+      },
+      {
+        "question": "Will it work with my existing smart home platform?",
+        "answer": "Somfy io and RTS products normally reach apps and voice assistants through a regional TaHoma hub, and Apple Home covers only select TaHoma-connected products; Matter is Unknown. Run the exact model, radio and hub through the compatibility checker before buying."
+      },
+      {
+        "question": "Does Sunilus io need sensors for automation?",
+        "answer": "Sun and wind automatisms need compatible sensors; the motor alone does not measure weather."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Application",
+        "value": "Awning, pergola and vertical screen by variant"
+      },
+      {
+        "label": "Radio",
+        "value": "io-homecontrol with feedback"
+      },
+      {
+        "label": "Variants",
+        "value": "Sunilus 50 and 60 io; Sunilus Screen io separate"
+      },
+      {
+        "label": "Torque, tube and voltage",
+        "value": "Unknown until exact reference is specified"
+      },
+      {
+        "label": "Automatisms",
+        "value": "Sun and wind with compatible sensors"
+      },
+      {
+        "label": "Installation",
+        "value": "Somfy dealer specified and fitted"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Somfy official UK motor guide",
+        "url": "https://www.somfy.co.uk/help-me-choose/somfy-motor",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://asset.somfy.com/350x350/Image/dc03af69-856f-44c2-92dd-ebfdbf91a868_Sunilus_Screen_50_IO_Star.jpg",
+      "alt": "Somfy Sunilus Screen 50 io motor",
+      "sourceUrl": "https://www.somfy.nl/keuzehulp/raamzonwering"
+    }
+  },
+  {
+    "slug": "somfy-rs100-io",
+    "title": "Somfy RS100 io",
+    "brandSlug": "somfy",
+    "productTypeSlug": "home-automation-device",
+    "modelNumber": "RS100 io",
+    "summary": "We recommend the Somfy RS100 io as the premium io roller-shutter motor choice where quiet soft movement, obstacle and frost detection and real-time feedback justify dealer specification. Exact power variant and shutter fit must be confirmed, including solar or hybrid versions.",
+    "ecosystems": [],
+    "protocols": [
+      "io-homecontrol"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "io-homecontrol is Somfy's two-way radio with feedback and encryption; it is not interchangeable with RTS. App, scenario and voice control normally need a regional TaHoma hub, with Apple Home only for select products and Matter Unknown. RS100 solar and hybrid variants exist, so power source is Unknown until the reference is specified. Dealer fit by shutter weight, tube and links is mandatory, including checks for outward-opening windows and doors. The TechBoto compatibility checker decides from the exact model, region, radio, hub and firmware; missing information is Unknown and is never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Authorised Somfy dealer or professional installer to specify and fit the exact reference",
+      "Motor sized to the roller shutter weight, size and tube or track",
+      "Compatible io or RTS control point or regional TaHoma hub",
+      "Power supply and limit setting confirmed during commissioning"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our premium io roller-shutter motor, dealer specified",
+      "recommendation": "We recommend the Somfy RS100 io as the premium io roller-shutter motor choice where quiet soft movement, obstacle and frost detection and real-time feedback justify dealer specification. Exact power variant and shutter fit must be confirmed, including solar or hybrid versions.",
+      "bestFor": [
+        "Roller shutters needing quiet soft movement",
+        "Obstacle and frost protection",
+        "Installer diagnostics and real-time feedback"
+      ],
+      "notFor": [
+        "DIY shutter motor swaps",
+        "RTS setups",
+        "Shutters not yet weighed and measured"
+      ]
+    },
+    "strengths": [
+      "Soft start and soft stop with two-speed movement",
+      "Obstacle detection with instant stop and frost detection",
+      "Real-time io feedback and remote diagnostics themes"
+    ],
+    "considerations": [
+      "Premium positioning within the range",
+      "Power variant varies, including solar or hybrid",
+      "Professional specification and installation required"
+    ],
+    "faqs": [
+      {
+        "question": "Why choose RS100 io over a basic shutter motor?",
+        "answer": "For controlled quiet movement, obstacle and frost detection, feedback and installer diagnostics. If none of that matters, a simpler io motor may suffice."
+      },
+      {
+        "question": "Will it work with my existing smart home platform?",
+        "answer": "Somfy io and RTS products normally reach apps and voice assistants through a regional TaHoma hub, and Apple Home covers only select TaHoma-connected products; Matter is Unknown. Run the exact model, radio and hub through the compatibility checker before buying."
+      },
+      {
+        "question": "Is RS100 io solar powered?",
+        "answer": "Some variants are solar or hybrid and others are not. The exact reference decides, so confirm power before ordering."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Application",
+        "value": "Roller shutters"
+      },
+      {
+        "label": "Radio",
+        "value": "io-homecontrol with real-time feedback"
+      },
+      {
+        "label": "Movement",
+        "value": "Soft start, soft stop, two-speed"
+      },
+      {
+        "label": "Protection",
+        "value": "Obstacle and frost detection"
+      },
+      {
+        "label": "Power",
+        "value": "Variant dependent, including solar or hybrid"
+      },
+      {
+        "label": "Installation",
+        "value": "Somfy dealer specified and fitted"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Somfy official UK motor guide",
+        "url": "https://www.somfy.co.uk/help-me-choose/somfy-motor",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://asset.somfy.com/Image/719a32b4-ebe5-4d90-8050-5f5f21e8df9f_1244692_RS100%20SOLAR%20IO%20315%20KIT%20MPBS%201.jpg",
+      "alt": "Somfy RS100 Solar io roller-shutter motor kit",
+      "sourceUrl": "https://www.somfy.fr/produits/1244693/moteur-de-volet-roulant-solaire-rs100-solar-io"
+    }
+  },
+  {
+    "slug": "somfy-oximo-io",
+    "title": "Somfy Oximo io",
+    "brandSlug": "somfy",
+    "productTypeSlug": "home-automation-device",
+    "modelNumber": "Oximo io",
+    "summary": "We recommend the Somfy Oximo io family for dealer-specified roller shutters where io position feedback is wanted without necessarily choosing the premium RS100. Obstacle, frost and retrofit-kit details are variant and region dependent, so we would confirm them on the exact reference.",
+    "ecosystems": [],
+    "protocols": [
+      "io-homecontrol"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "io-homecontrol is Somfy's two-way radio with feedback and encryption; it is not interchangeable with RTS. App, scenario and voice control normally need a regional TaHoma hub, with Apple Home only for select products and Matter Unknown. Oximo obstacle and frost features and any retrofit kit availability are Unknown for the exact UK reference until a dealer confirms them. Torque, tube and voltage are likewise reference-specific. The TechBoto compatibility checker decides from the exact model, region, radio, hub and firmware; missing information is Unknown and is never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Authorised Somfy dealer or professional installer to specify and fit the exact reference",
+      "Motor sized to the roller shutter weight, size and tube or track",
+      "Compatible io or RTS control point or regional TaHoma hub",
+      "Power supply and limit setting confirmed during commissioning"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our io roller-shutter family below the premium RS100",
+      "recommendation": "We recommend the Somfy Oximo io family for dealer-specified roller shutters where io position feedback is wanted without necessarily choosing the premium RS100. Obstacle, frost and retrofit-kit details are variant and region dependent, so we would confirm them on the exact reference.",
+      "bestFor": [
+        "Roller shutters needing io feedback",
+        "Dealer retrofits where the kit is confirmed",
+        "TaHoma shutter scenarios"
+      ],
+      "notFor": [
+        "DIY generic motor buying",
+        "RTS setups",
+        "Buyers assuming RS100 features"
+      ]
+    },
+    "strengths": [
+      "io position feedback",
+      "Roller-shutter specific family",
+      "TaHoma scenario control route"
+    ],
+    "considerations": [
+      "Protection features variant dependent",
+      "Exact torque and tube Unknown without reference",
+      "Professional installation required"
+    ],
+    "faqs": [
+      {
+        "question": "How does Oximo io differ from RS100 io?",
+        "answer": "RS100 is Somfy's premium shutter motor with evidenced soft movement, obstacle and frost detection and diagnostics. Confirm which of those your exact Oximo reference includes."
+      },
+      {
+        "question": "Will it work with my existing smart home platform?",
+        "answer": "Somfy io and RTS products normally reach apps and voice assistants through a regional TaHoma hub, and Apple Home covers only select TaHoma-connected products; Matter is Unknown. Run the exact model, radio and hub through the compatibility checker before buying."
+      },
+      {
+        "question": "Can Oximo io retrofit my shutter?",
+        "answer": "Possibly, but kit availability is region and shutter dependent. A dealer must inspect weight, tube and links first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Application",
+        "value": "Roller shutters"
+      },
+      {
+        "label": "Radio",
+        "value": "io-homecontrol with position feedback"
+      },
+      {
+        "label": "Torque, tube and voltage",
+        "value": "Unknown until exact reference is specified"
+      },
+      {
+        "label": "Protection features",
+        "value": "Variant dependent; confirm on reference"
+      },
+      {
+        "label": "Retrofit kits",
+        "value": "Region dependent; Unknown for exact UK reference"
+      },
+      {
+        "label": "Installation",
+        "value": "Somfy dealer specified and fitted"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Somfy official UK motor guide",
+        "url": "https://www.somfy.co.uk/help-me-choose/somfy-motor",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://asset.somfy.com/1200x1200/Image/3d8133b9-3595-42f7-b8de-63e187b10d2b_Somfy_3321.jpg",
+      "alt": "Somfy roller-shutter motorisation application for Oximo io (LT50 shown)",
+      "sourceUrl": "https://www.somfy.me/en-gc/products/1240402/lt50-motorization-for-roller-shutters"
+    }
+  },
+  {
+    "slug": "somfy-sonesse-rts",
+    "title": "Somfy Sonesse RTS",
+    "brandSlug": "somfy",
+    "productTypeSlug": "home-automation-device",
+    "modelNumber": "Sonesse RTS",
+    "summary": "We recommend the Somfy Sonesse RTS family for quiet mains-powered interior blinds where RTS control is already the plan and position feedback is not required. Tube diameter, voltage and blind type belong to the exact variant, so dealer or blind-maker specification is essential.",
+    "ecosystems": [],
+    "protocols": [
+      "RTS"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "RTS is Somfy's older one-way radio, so position feedback should not be assumed; it is not interchangeable with io-homecontrol. App and voice control normally need a regional TaHoma hub that supports RTS, with Apple Home only for select products and Matter Unknown. Sonesse 40 and 50 RTS variants differ in tube requirements and applications; exact voltage is regional and Unknown until the reference is confirmed. Quiet operation is the defining feature, but exact sound level by reference is Unknown. The TechBoto compatibility checker decides from the exact model, region, radio, hub and firmware; missing information is Unknown and is never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Authorised Somfy dealer or professional installer to specify and fit the exact reference",
+      "Motor sized to the interior blind weight, size and tube or track",
+      "Compatible io or RTS control point or regional TaHoma hub",
+      "Power supply and limit setting confirmed during commissioning"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our quiet RTS interior-blind motor family, variant specified",
+      "recommendation": "We recommend the Somfy Sonesse RTS family for quiet mains-powered interior blinds where RTS control is already the plan and position feedback is not required. Tube diameter, voltage and blind type belong to the exact variant, so dealer or blind-maker specification is essential.",
+      "bestFor": [
+        "Bedrooms and living rooms wanting quiet blinds",
+        "Roller, roman and other interior blinds by variant",
+        "Existing RTS control setups"
+      ],
+      "notFor": [
+        "Homes needing position feedback",
+        "io-only control setups",
+        "Blinds with unconfirmed tube diameter"
+      ]
+    },
+    "strengths": [
+      "Quiet operation is the defining feature",
+      "Remote limit setting and favourite position",
+      "Interior blind applications across variants"
+    ],
+    "considerations": [
+      "RTS gives no position feedback",
+      "Tube and voltage vary by variant and region",
+      "Professional blind-maker specification required"
+    ],
+    "faqs": [
+      {
+        "question": "Does Sonesse RTS report blind position?",
+        "answer": "No. RTS is one-way, so do not expect io-style position feedback in an app."
+      },
+      {
+        "question": "Will it work with my existing smart home platform?",
+        "answer": "Somfy io and RTS products normally reach apps and voice assistants through a regional TaHoma hub, and Apple Home covers only select TaHoma-connected products; Matter is Unknown. Run the exact model, radio and hub through the compatibility checker before buying."
+      },
+      {
+        "question": "Which Sonesse RTS variant do I need?",
+        "answer": "The blind maker must match variant to blind type, tube diameter, weight and regional voltage. The family name alone is not enough."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Application",
+        "value": "Interior blinds by variant"
+      },
+      {
+        "label": "Radio",
+        "value": "RTS 433.42 MHz, one-way"
+      },
+      {
+        "label": "Variants",
+        "value": "Sonesse 40 RTS, 50 RTS and related references"
+      },
+      {
+        "label": "Tube and voltage",
+        "value": "Variant and region dependent; Unknown without reference"
+      },
+      {
+        "label": "Use",
+        "value": "Indoor, IP44 on specification sheets"
+      },
+      {
+        "label": "Installation",
+        "value": "Dealer or blind-maker specified and fitted"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Somfy official UK motor guide",
+        "url": "https://www.somfy.co.uk/help-me-choose/somfy-motor",
+        "official": true
+      },
+      {
+        "title": "Somfy official UK electric blinds page",
+        "url": "https://www.somfy.co.uk/products/electric-blinds",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://asset.somfy.com/Image/8a797886-ac62-4f82-b0ae-c8c86f628db3_SONESSE_40_STAR1.jpg",
+      "alt": "Somfy Sonesse 40 WireFree RTS Li-ion motor",
+      "sourceUrl": "https://www.somfysystems.com/en-us/products/1240485/sonesse-40-wirefree-rts-li-ion"
+    }
+  },
+  {
+    "slug": "somfy-glydea-rts",
+    "title": "Somfy Glydea RTS",
+    "brandSlug": "somfy",
+    "productTypeSlug": "home-automation-device",
+    "modelNumber": "Glydea RTS",
+    "summary": "We recommend the Somfy Glydea RTS family for heavier curtains where track length, bends and fabric weight have been professionally measured. The 35 kg and 60 kg classes are different variants, and RTS means no position feedback, so specification decides suitability.",
+    "ecosystems": [],
+    "protocols": [
+      "RTS"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "RTS is Somfy's older one-way radio, so position feedback should not be assumed; it is not interchangeable with io-homecontrol. App and voice control normally need a regional TaHoma hub that supports RTS, with Apple Home only for select products and Matter Unknown. Glydea Ultra 35e and 60e RTS classes differ in curtain weight and track length; exact UK reference and voltage are Unknown until specified. Track bends, curves and fabric weight are decisive. The TechBoto compatibility checker decides from the exact model, region, radio, hub and firmware; missing information is Unknown and is never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Authorised Somfy dealer or professional installer to specify and fit the exact reference",
+      "Motor sized to the curtain track weight, size and tube or track",
+      "Compatible io or RTS control point or regional TaHoma hub",
+      "Power supply and limit setting confirmed during commissioning"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our heavier-curtain RTS track family, professionally measured",
+      "recommendation": "We recommend the Somfy Glydea RTS family for heavier curtains where track length, bends and fabric weight have been professionally measured. The 35 kg and 60 kg classes are different variants, and RTS means no position feedback, so specification decides suitability.",
+      "bestFor": [
+        "Heavy curtains up to the confirmed variant class",
+        "Long tracks within the variant limit",
+        "Touch-motion and soft-stop curtain control"
+      ],
+      "notFor": [
+        "Light curtains better served by smaller motors",
+        "Homes needing position feedback",
+        "Unmeasured tracks with bends or curves"
+      ]
+    },
+    "strengths": [
+      "35 kg and 60 kg classes by variant",
+      "Touch motion and soft stop on Ultra RTS themes",
+      "Adjustable limits and speeds on Ultra RTS"
+    ],
+    "considerations": [
+      "RTS gives no position feedback",
+      "Track geometry is decisive",
+      "Professional track installation required"
+    ],
+    "faqs": [
+      {
+        "question": "How much curtain weight can Glydea RTS carry?",
+        "answer": "It depends on class: around 35 kg or 60 kg variants exist. Weigh the fabric and confirm the exact reference."
+      },
+      {
+        "question": "Will it work with my existing smart home platform?",
+        "answer": "Somfy io and RTS products normally reach apps and voice assistants through a regional TaHoma hub, and Apple Home covers only select TaHoma-connected products; Matter is Unknown. Run the exact model, radio and hub through the compatibility checker before buying."
+      },
+      {
+        "question": "Can Glydea RTS handle curved tracks?",
+        "answer": "Track bends and curves must be specified professionally; do not assume a straight-track kit fits a curved layout."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Application",
+        "value": "Motorised curtain tracks"
+      },
+      {
+        "label": "Radio",
+        "value": "RTS 433.42 MHz, one-way"
+      },
+      {
+        "label": "Weight classes",
+        "value": "35 kg and 60 kg by variant"
+      },
+      {
+        "label": "Track length",
+        "value": "Up to about 10 m or 12 m by variant"
+      },
+      {
+        "label": "Use",
+        "value": "Indoor, IP30"
+      },
+      {
+        "label": "Installation",
+        "value": "Professional track specification and fitting"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Somfy official UK motor guide",
+        "url": "https://www.somfy.co.uk/help-me-choose/somfy-motor",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://asset.somfy.com/Image/158c2262-4ac8-4e87-bd84-1d7adc47f5ca_Motor_Front_View_HQ.jpg",
+      "alt": "Somfy Glydea curtain motor (Glydea Ultra variant shown)",
+      "sourceUrl": "https://www.somfy.co.uk/products/1246595/glydea2-ultra-50-wf-zigbee"
+    }
+  },
+  {
+    "slug": "somfy-irismo-rts",
+    "title": "Somfy Irismo RTS",
+    "brandSlug": "somfy",
+    "productTypeSlug": "home-automation-device",
+    "modelNumber": "Irismo RTS",
+    "summary": "We recommend the Somfy Irismo RTS family only after confirming whether the UK reference is battery WireFree or low-voltage DC, because power and curtain-weight class change the installation completely. Correctly specified, it suits curtains wanting touch motion and soft movement.",
+    "ecosystems": [],
+    "protocols": [
+      "RTS"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "RTS is Somfy's older one-way radio, so position feedback should not be assumed; it is not interchangeable with io-homecontrol. App and voice control normally need a regional TaHoma hub that supports RTS, with Apple Home only for select products and Matter Unknown. Irismo 45 WireFree RTS battery and Irismo 35 Mini DC RTS variants exist in some markets; the exact UK variant, power and weight class are Unknown until specified. Battery charging access and track fit are decisive for WireFree versions. The TechBoto compatibility checker decides from the exact model, region, radio, hub and firmware; missing information is Unknown and is never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Authorised Somfy dealer or professional installer to specify and fit the exact reference",
+      "Motor sized to the curtain track weight, size and tube or track",
+      "Compatible io or RTS control point or regional TaHoma hub",
+      "Power supply and limit setting confirmed during commissioning"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "A curtain motor family where the power variant decides",
+      "recommendation": "We recommend the Somfy Irismo RTS family only after confirming whether the UK reference is battery WireFree or low-voltage DC, because power and curtain-weight class change the installation completely. Correctly specified, it suits curtains wanting touch motion and soft movement.",
+      "bestFor": [
+        "Curtains wanting touch motion and soft start/stop",
+        "WireFree installs where battery access is easy",
+        "Tracks professionally measured for weight and geometry"
+      ],
+      "notFor": [
+        "Buyers who cannot confirm battery versus DC power",
+        "Homes needing position feedback",
+        "Heavy curtains beyond the confirmed class"
+      ]
+    },
+    "strengths": [
+      "Touch motion and soft movement themes",
+      "Battery WireFree variant exists in some markets",
+      "Adjustable limits on WireFree RTS themes"
+    ],
+    "considerations": [
+      "Power variant ambiguity is the headline risk",
+      "RTS gives no position feedback",
+      "Charging access matters on battery versions"
+    ],
+    "faqs": [
+      {
+        "question": "Is Irismo RTS battery or mains powered?",
+        "answer": "It depends on variant: Irismo 45 WireFree RTS is battery powered, while Irismo 35 Mini DC RTS is low-voltage DC. Confirm the exact UK reference."
+      },
+      {
+        "question": "Will it work with my existing smart home platform?",
+        "answer": "Somfy io and RTS products normally reach apps and voice assistants through a regional TaHoma hub, and Apple Home covers only select TaHoma-connected products; Matter is Unknown. Run the exact model, radio and hub through the compatibility checker before buying."
+      },
+      {
+        "question": "How much weight can Irismo carry?",
+        "answer": "Weight class follows the variant, around 35 kg or 45 kg in the versions seen. Confirm fabric weight against the specified reference."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Application",
+        "value": "Motorised curtains"
+      },
+      {
+        "label": "Radio",
+        "value": "RTS, one-way"
+      },
+      {
+        "label": "Power variants",
+        "value": "Battery WireFree or 24V DC by variant; UK reference Unknown"
+      },
+      {
+        "label": "Weight class",
+        "value": "About 35 kg or 45 kg by variant"
+      },
+      {
+        "label": "Features",
+        "value": "Touch motion, soft start and stop themes"
+      },
+      {
+        "label": "Installation",
+        "value": "Professional track specification and fitting"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Somfy official UK motor guide",
+        "url": "https://www.somfy.co.uk/help-me-choose/somfy-motor",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://asset.somfy.com/Image/aa145040-04e9-4f22-9922-5e43528309e0_IRISMO-WIREFREEandMINI_Rail_STAR_02.png",
+      "alt": "Somfy Irismo WireFree RTS curtain rail",
+      "sourceUrl": "https://www.somfy.es/productos/1002353/irismo-wirefree-45-rts"
+    }
+  },
+  {
+    "slug": "somfy-movelite-rts",
+    "title": "Somfy Movelite RTS",
+    "brandSlug": "somfy",
+    "productTypeSlug": "home-automation-device",
+    "modelNumber": "Movelite RTS",
+    "summary": "We recommend the Somfy Movelite RTS for lighter curtains within its confirmed weight class where RTS control and soft movement are enough. For heavier or longer tracks we would step up to Glydea, and exact UK reference details must be dealer-confirmed.",
+    "ecosystems": [],
+    "protocols": [
+      "RTS"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "RTS is Somfy's older one-way radio, so position feedback should not be assumed; it is not interchangeable with io-homecontrol. App and voice control normally need a regional TaHoma hub that supports RTS, with Apple Home only for select products and Matter Unknown. Movelite is a lighter-duty curtain motor than Glydea 60 kg class; exact UK reference, voltage, track length and curve capability are Unknown until specified. The TechBoto compatibility checker decides from the exact model, region, radio, hub and firmware; missing information is Unknown and is never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Authorised Somfy dealer or professional installer to specify and fit the exact reference",
+      "Motor sized to the curtain track weight, size and tube or track",
+      "Compatible io or RTS control point or regional TaHoma hub",
+      "Power supply and limit setting confirmed during commissioning"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our lighter-curtain RTS option, Glydea for heavier tracks",
+      "recommendation": "We recommend the Somfy Movelite RTS for lighter curtains within its confirmed weight class where RTS control and soft movement are enough. For heavier or longer tracks we would step up to Glydea, and exact UK reference details must be dealer-confirmed.",
+      "bestFor": [
+        "Lighter curtains within the confirmed class",
+        "Soft start/stop and pull-to-start control",
+        "Existing RTS setups"
+      ],
+      "notFor": [
+        "Heavy or very long curtains",
+        "Homes needing position feedback",
+        "Unmeasured curved tracks"
+      ]
+    },
+    "strengths": [
+      "Soft start and stop themes",
+      "Pull-to-start convenience",
+      "Adjustable limits on the RTS version"
+    ],
+    "considerations": [
+      "Lighter duty than Glydea 60 kg class",
+      "RTS gives no position feedback",
+      "Exact UK reference details Unknown"
+    ],
+    "faqs": [
+      {
+        "question": "Movelite RTS or Glydea RTS?",
+        "answer": "Choose Movelite for lighter curtains within its class and Glydea where fabric weight or track length demands the heavier classes. A dealer measurement decides."
+      },
+      {
+        "question": "Will it work with my existing smart home platform?",
+        "answer": "Somfy io and RTS products normally reach apps and voice assistants through a regional TaHoma hub, and Apple Home covers only select TaHoma-connected products; Matter is Unknown. Run the exact model, radio and hub through the compatibility checker before buying."
+      },
+      {
+        "question": "Does Movelite RTS report position?",
+        "answer": "No. RTS is one-way, so app position feedback should not be expected."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Application",
+        "value": "Motorised curtains, lighter duty"
+      },
+      {
+        "label": "Radio",
+        "value": "RTS, one-way"
+      },
+      {
+        "label": "Weight class",
+        "value": "About 35 kg class; confirm exact reference"
+      },
+      {
+        "label": "Use",
+        "value": "Indoor, IP30"
+      },
+      {
+        "label": "Features",
+        "value": "Soft start/stop, pull-to-start, adjustable limits"
+      },
+      {
+        "label": "Installation",
+        "value": "Professional track specification and fitting"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Somfy official UK motor guide",
+        "url": "https://www.somfy.co.uk/help-me-choose/somfy-motor",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://asset.somfy.com/Image/09bee6ca-c23e-451a-9862-8c1709404478_BATTERIE_MOVELITE_WIREFREE_inSITU_1-jpeg300.jpg",
+      "alt": "Somfy Movelite WireFree 35 RTS in situ",
+      "sourceUrl": "https://www.somfy.co.za/products/1240365/movelite-wirefree-35-rts"
+    }
+  },
+  {
+    "slug": "somfy-indoor-camera",
+    "title": "Somfy Indoor Camera",
+    "brandSlug": "somfy",
+    "productTypeSlug": "security-camera",
+    "modelNumber": "Indoor Camera",
+    "summary": "We recommend the Somfy Indoor Camera only for buyers already committed to Somfy Protect who value its motorised privacy shutter and accept 1080p and cloud-clip storage. Current availability, app terms and subscription details must be checked, because the official sales sheet is dated.",
+    "ecosystems": [],
+    "protocols": [
+      "Wi-Fi"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Reference 2401507 on the official sales sheet. Alexa, Google Home, Apple Home and Matter are Unknown for this camera. Free clip and optional recording terms on the sheet may not reflect current plans, so subscription status is Unknown. Region availability is Unknown. The TechBoto compatibility checker decides from the exact model, region, radio, hub and firmware; missing information is Unknown and is never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Somfy Protect app account",
+      "2.4 GHz Wi-Fi",
+      "Mains power via 5V/1.5A adapter",
+      "Placement respecting the privacy shutter and pet-immune zoning"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "A Protect-ecosystem indoor camera with a real privacy shutter",
+      "recommendation": "We recommend the Somfy Indoor Camera only for buyers already committed to Somfy Protect who value its motorised privacy shutter and accept 1080p and cloud-clip storage. Current availability, app terms and subscription details must be checked, because the official sales sheet is dated.",
+      "bestFor": [
+        "Somfy Protect households",
+        "Rooms wanting a motorised privacy shutter",
+        "Pet-immune motion zoning"
+      ],
+      "notFor": [
+        "Buyers wanting local storage first",
+        "4K or pan-and-tilt expectations",
+        "Anyone unable to confirm current availability and terms"
+      ]
+    },
+    "strengths": [
+      "Motorised privacy shutter",
+      "1080p/30 fps with 130° diagonal view",
+      "Two-way audio and pet-immune zoning"
+    ],
+    "considerations": [
+      "Dated sales sheet; current terms Unknown",
+      "Cloud-clip model with subscription caveats",
+      "No evidenced voice-platform support"
+    ],
+    "faqs": [
+      {
+        "question": "Does the Indoor Camera store video locally?",
+        "answer": "The official sheet describes cloud clips, with longer recording optional. No local-storage claim is evidenced, so treat local recording as Unknown."
+      },
+      {
+        "question": "Will it work with my existing smart home platform?",
+        "answer": "Somfy io and RTS products normally reach apps and voice assistants through a regional TaHoma hub, and Apple Home covers only select TaHoma-connected products; Matter is Unknown. Run the exact model, radio and hub through the compatibility checker before buying."
+      },
+      {
+        "question": "Can it work without Somfy Protect?",
+        "answer": "Somfy describes use alone or with Protect and Home Alarm, and TaHoma operation for up to five cameras in catalogue material. Confirm current app support before buying."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Reference",
+        "value": "2401507"
+      },
+      {
+        "label": "Resolution",
+        "value": "Full HD 1080p, 30 fps"
+      },
+      {
+        "label": "Lens",
+        "value": "130° diagonal, 8× digital zoom"
+      },
+      {
+        "label": "Night vision",
+        "value": "Up to 6 m"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "802.11b/g/n 2.4 GHz"
+      },
+      {
+        "label": "Power",
+        "value": "5V/1.5A adapter"
+      },
+      {
+        "label": "Privacy",
+        "value": "Motorised shutter"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Somfy Indoor Camera official sales sheet",
+        "url": "https://service.somfy.com/downloads/bui_v4/2401507--somfy-indoor-camera--sales-sheet--en.pdf",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://asset.somfy.com/429x429/Image/05a4d940-9d0e-46cf-8590-24a9bd4733b3_Somfy_Indoor_Camera_2-pack_600x600.jpg",
+      "alt": "Somfy Indoor Camera (two-pack shown)",
+      "sourceUrl": "https://www.somfy.nl/producten/1870469/somfy-indoor-camera-2-pack"
+    }
+  },
+  {
+    "slug": "somfy-outdoor-camera",
+    "title": "Somfy Outdoor Camera",
+    "brandSlug": "somfy",
+    "productTypeSlug": "security-camera",
+    "modelNumber": "Outdoor Camera",
+    "summary": "We recommend the Somfy Outdoor Camera only for Somfy Protect households who accept 1080p, cloud clips and mains or light-circuit power. Installation and current subscription terms decide suitability, and we would confirm both before choosing it over newer outdoor cameras.",
+    "ecosystems": [],
+    "protocols": [
+      "Wi-Fi"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "References 2401560 white and 2401563 grey on the official sales sheet. Alexa, Google Home, Apple Home and Matter are Unknown. Longer recording terms are subscription dependent and current status is Unknown. No local-storage claim is evidenced. Region availability is Unknown. The TechBoto compatibility checker decides from the exact model, region, radio, hub and firmware; missing information is Unknown and is never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Somfy Protect app account",
+      "Wi-Fi coverage at the mounting point",
+      "Mains socket, existing light fitting or light power supply; cable not included",
+      "Electrician for light-circuit connection"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "A Protect outdoor camera where power and terms are confirmed",
+      "recommendation": "We recommend the Somfy Outdoor Camera only for Somfy Protect households who accept 1080p, cloud clips and mains or light-circuit power. Installation and current subscription terms decide suitability, and we would confirm both before choosing it over newer outdoor cameras.",
+      "bestFor": [
+        "Somfy Protect households",
+        "Entrances wanting a built-in siren",
+        "Connected-light switching on detection"
+      ],
+      "notFor": [
+        "Battery or wire-free installations",
+        "Local-storage-first buyers",
+        "Anyone unable to confirm current terms"
+      ]
+    },
+    "strengths": [
+      "1080p/30 fps with 130° diagonal view",
+      "Built-in 110 dB siren via the Protect app",
+      "SomfyVision motion detection up to 8 m"
+    ],
+    "considerations": [
+      "1080p only with cloud-clip storage",
+      "Power installation can need an electrician",
+      "Current subscription terms Unknown"
+    ],
+    "faqs": [
+      {
+        "question": "Is the Outdoor Camera battery powered?",
+        "answer": "No. It is mains powered via a socket, existing light fitting or light power supply, and the cable is not included."
+      },
+      {
+        "question": "Will it work with my existing smart home platform?",
+        "answer": "Somfy io and RTS products normally reach apps and voice assistants through a regional TaHoma hub, and Apple Home covers only select TaHoma-connected products; Matter is Unknown. Run the exact model, radio and hub through the compatibility checker before buying."
+      },
+      {
+        "question": "Does it record locally?",
+        "answer": "The official sheet describes free short cloud clips with longer recording optional. Local storage is not evidenced, so treat it as Unknown."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "References",
+        "value": "2401560 white, 2401563 grey"
+      },
+      {
+        "label": "Resolution",
+        "value": "Full HD 1080p, 30 fps"
+      },
+      {
+        "label": "Lens",
+        "value": "130° diagonal, 8× digital zoom"
+      },
+      {
+        "label": "Night vision",
+        "value": "Up to 8 m"
+      },
+      {
+        "label": "Siren",
+        "value": "Built-in 110 dB, app triggered"
+      },
+      {
+        "label": "Power",
+        "value": "Mains or light circuit; cable not included"
+      },
+      {
+        "label": "Dimensions",
+        "value": "150 × 150 × 85 mm"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Somfy Outdoor Camera official sales sheet",
+        "url": "https://service.somfy.com/downloads/bui_v4/2401560-and-2401563--somfy-outdoor-camera--sales-sheet--en2-rd2.pdf",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://asset.somfy.com/Image/7fa06185-ac45-4b93-aacf-1316be38a39f_visuel-produit-securite-outdoor-camera-somfy-protect-app01.jpg",
+      "alt": "Somfy Outdoor Camera",
+      "sourceUrl": "https://www.somfy.fr/produits/2401560/somfy-outdoor-camera-blanche"
+    }
+  },
+  {
+    "slug": "somfy-home-alarm-essential",
+    "title": "Somfy Home Alarm Essential",
+    "brandSlug": "somfy",
+    "productTypeSlug": "security-system",
+    "modelNumber": "Home Alarm Essential",
+    "summary": "We recommend the Somfy Home Alarm Essential as a subscription-free wireless alarm starting point for households who will expand it with the sensors their home actually needs. Exact GB kit contents and current optional-service terms must be checked, and it is not professionally monitored on the evidence gathered.",
+    "ecosystems": [],
+    "protocols": [
+      "Wi-Fi",
+      "Somfy Protect radio"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Somfy UK describes a wireless, plug-and-play Protect system with no subscription required, expandable with motion sensors, IntelliTAG detectors, cameras, smoke detectors and siren. Exact kit contents, siren output and expansion limits for the current GB pack are Unknown. Alexa, Google Home, Apple Home and Matter are Unknown; no professional monitoring claim is evidenced. The TechBoto compatibility checker decides from the exact model, region, radio, hub and firmware; missing information is Unknown and is never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Somfy Protect app account",
+      "Home internet connection for the Link hub",
+      "Exact GB kit contents confirmed before ordering",
+      "Sensor placement plan for doors, windows and rooms"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our subscription-free wireless alarm starting point, kit confirmed",
+      "recommendation": "We recommend the Somfy Home Alarm Essential as a subscription-free wireless alarm starting point for households who will expand it with the sensors their home actually needs. Exact GB kit contents and current optional-service terms must be checked, and it is not professionally monitored on the evidence gathered.",
+      "bestFor": [
+        "Households wanting wireless plug-and-play security",
+        "Homes that will expand sensors over time",
+        "Buyers avoiding a required subscription"
+      ],
+      "notFor": [
+        "Professionally monitored alarm expectations",
+        "Homes needing evidenced voice-platform control",
+        "Buyers who cannot confirm current kit contents"
+      ]
+    },
+    "strengths": [
+      "No subscription required per Somfy UK",
+      "Expandable with sensors, cameras, smoke detectors and siren",
+      "Plug-and-play wireless installation"
+    ],
+    "considerations": [
+      "Exact current kit contents Unknown",
+      "No professional monitoring evidenced",
+      "Optional service terms need checking"
+    ],
+    "faqs": [
+      {
+        "question": "Does Home Alarm Essential need a subscription?",
+        "answer": "Somfy UK states no subscription is required for the Protect system. Optional services and current terms should still be checked before buying."
+      },
+      {
+        "question": "Will it work with my existing smart home platform?",
+        "answer": "Somfy io and RTS products normally reach apps and voice assistants through a regional TaHoma hub, and Apple Home covers only select TaHoma-connected products; Matter is Unknown. Run the exact model, radio and hub through the compatibility checker before buying."
+      },
+      {
+        "question": "What is in the box?",
+        "answer": "Confirm the exact GB pack before ordering. Somfy describes Essential as the basic package expandable with additional components, but contents vary by pack."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "System",
+        "value": "Wireless Somfy Protect alarm"
+      },
+      {
+        "label": "Hub",
+        "value": "Link Essential hub with badge arm/disarm themes"
+      },
+      {
+        "label": "Expansion",
+        "value": "Motion, IntelliTAG, camera, smoke and siren accessories"
+      },
+      {
+        "label": "Subscription",
+        "value": "None required per Somfy UK; optional terms Unknown"
+      },
+      {
+        "label": "Installation",
+        "value": "Plug-and-play wireless"
+      },
+      {
+        "label": "Monitoring",
+        "value": "No professional monitoring evidenced"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Somfy official UK Protect article",
+        "url": "https://www.somfy.co.uk/news/post/travel-with-peace-of-mind-somfy-protect-keeps-your-home-safe",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://asset.somfy.com/Image/76758320-7439-49a0-8f5d-5d7458dbd401_visuel-produit-securite-alarme-1875280-detail-app.jpg",
+      "alt": "Somfy Home Alarm Essential system",
+      "sourceUrl": "https://www.somfy.fr/produits/alarme-connectee/choisir-votre-systeme-d-alarme"
+    }
+  }
+]

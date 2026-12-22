@@ -1,0 +1,1923 @@
+[
+  {
+    "slug": "kasa-smart-wifi-plug-mini-hs103",
+    "title": "Kasa Smart Wi-Fi Plug Mini HS103",
+    "brandSlug": "kasa",
+    "productTypeSlug": "smart-plug",
+    "modelNumber": "HS103",
+    "summary": "We recommend the Kasa HS103 for simple indoor plug scheduling and Alexa or Google voice control, but only after checking the rating label, because HS103 versions differ between 10A and 15A maximum load. We would not choose an unconfirmed unit for heaters or other heavy loads, or for Matter and Apple Home.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi 2.4 GHz"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "No Matter or Apple Home support is evidenced for HS103; Kasa lists Alexa and Google Assistant. Version caveat is decisive: TP-Link lists an HS103 Lite at 10A/1200W and a newer HS103 version at 15A/1800W, so the rating on the exact unit governs. US 100-120V version evidenced; other regions and plug types are Unknown here. Indoor use; energy monitoring is Unknown and should not be assumed. Compatibility is decided by the TechBoto deterministic checker from the exact model, edition, region, wiring, hub/controller and firmware entered; missing information is Unknown and is never treated as compatible, and compatibility with unlisted platforms and devices is Unknown and should not be assumed.",
+    "setupRequirements": [
+      "Indoor US outlet, 100-120V",
+      "Load within the exact unit rating label",
+      "2.4 GHz Wi-Fi and Kasa Smart app"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for basic indoor plug control, rating label permitting",
+      "recommendation": "We recommend the Kasa HS103 for simple indoor plug scheduling and Alexa or Google voice control, but only after checking the rating label, because HS103 versions differ between 10A and 15A maximum load. We would not choose an unconfirmed unit for heaters or other heavy loads, or for Matter and Apple Home.",
+      "bestFor": [
+        "Lamps, fans and light-duty appliances",
+        "Schedules and away routines",
+        "Alexa and Google voice control"
+      ],
+      "notFor": [
+        "Heavy loads on an unconfirmed version",
+        "Matter or Apple Home homes",
+        "Outdoor use"
+      ]
+    },
+    "strengths": [
+      "Compact mini design",
+      "App schedules and timers",
+      "Alexa and Google Assistant support",
+      "No hub required on 2.4 GHz Wi-Fi"
+    ],
+    "considerations": [
+      "10A versus 15A versions must be distinguished",
+      "No Matter or Apple Home evidenced",
+      "Energy monitoring Unknown"
+    ],
+    "faqs": [
+      {
+        "question": "What is the maximum load?",
+        "answer": "It depends on version: TP-Link lists 10A/1200W for HS103 Lite and 15A/1800W for the newer HS103. Check the rating label."
+      },
+      {
+        "question": "Does it support Matter or Apple Home?",
+        "answer": "Neither is evidenced for HS103; Alexa and Google Assistant are listed."
+      },
+      {
+        "question": "Does it need a hub?",
+        "answer": "No. It connects to secured 2.4 GHz Wi-Fi and the Kasa app."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Outlets",
+        "value": "1 controlled outlet"
+      },
+      {
+        "label": "Maximum load",
+        "value": "Version-dependent: 10A/1200W (Lite) or 15A/1800W (newer version)"
+      },
+      {
+        "label": "Input",
+        "value": "100-120VAC 60Hz (US version)"
+      },
+      {
+        "label": "Dimensions",
+        "value": "2.62 x 1.57 x 1.50 in"
+      },
+      {
+        "label": "Weight",
+        "value": "0.25 lb"
+      },
+      {
+        "label": "Use",
+        "value": "Indoor"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Wi-Fi 2.4 GHz; Alexa and Google Assistant"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Kasa HS103 official product page",
+        "url": "https://www.kasasmart.com/us/products/smart-plugs/kasa-smart-wifi-plug-mini-hs103",
+        "official": true
+      },
+      {
+        "title": "TP-Link HS103 official product page",
+        "url": "https://www.tp-link.com/us/home-networking/smart-plug/hs103/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://images.prismic.io/kasasmart/f14719d51911dc976236c3f2bc4c1faf6d6acecc_hs103p2-product-image.png?auto=compress,format",
+      "alt": "Kasa Smart Wi-Fi Plug Mini HS103",
+      "sourceUrl": "https://www.kasasmart.com/us/products/smart-plugs/kasa-smart-wifi-plug-mini-hs103"
+    }
+  },
+  {
+    "slug": "kasa-smart-wifi-outdoor-plug-ep40a",
+    "title": "Kasa Smart Wi-Fi Outdoor Plug EP40A",
+    "brandSlug": "kasa",
+    "productTypeSlug": "smart-plug",
+    "modelNumber": "EP40A",
+    "summary": "We recommend the Kasa EP40A as our pick for two individually controlled outdoor outlets with Apple Home, because IP64 sealing and a 15A total load suit garden and patio equipment. We would not choose it without a GFCI receptacle outdoors, or for loads beyond 1875W combined.",
+    "ecosystems": [
+      "apple-home",
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi 2.4 GHz"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Apple HomeKit, Alexa and Google Assistant are listed; Matter and SmartThings are Unknown and should not be assumed. Two outlets share a 15A/1875W combined maximum. US 125V 60Hz version; other regions Unknown. Outdoor use requires GFCI receptacle and capped sockets when not in use. Compatibility is decided by the TechBoto deterministic checker from the exact model, edition, region, wiring, hub/controller and firmware entered; missing information is Unknown and is never treated as compatible, and compatibility with unlisted platforms and devices is Unknown and should not be assumed.",
+    "setupRequirements": [
+      "GFCI receptacle for outdoor or wet locations",
+      "Combined load within 15A/1875W",
+      "Secured 2.4 GHz Wi-Fi and Kasa or Apple Home app"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for Apple Home outdoor plug control",
+      "recommendation": "We recommend the Kasa EP40A as our pick for two individually controlled outdoor outlets with Apple Home, because IP64 sealing and a 15A total load suit garden and patio equipment. We would not choose it without a GFCI receptacle outdoors, or for loads beyond 1875W combined.",
+      "bestFor": [
+        "Two garden devices controlled separately",
+        "Apple Home and Siri households",
+        "Holiday lights and patio equipment"
+      ],
+      "notFor": [
+        "Non-GFCI outdoor receptacles",
+        "Combined loads over 1875W",
+        "Matter-essential homes: Matter is Unknown here"
+      ]
+    },
+    "strengths": [
+      "Two independent outlets",
+      "IP64 weatherproofing",
+      "Apple Home, Alexa and Google support",
+      "Long-range dual-antenna Wi-Fi stated by Kasa"
+    ],
+    "considerations": [
+      "Combined load limit across both outlets",
+      "Sockets must stay capped when unused",
+      "No Matter evidenced"
+    ],
+    "faqs": [
+      {
+        "question": "Does it support Apple Home?",
+        "answer": "Yes, Kasa lists Apple HomeKit support with Siri control."
+      },
+      {
+        "question": "What is the load limit?",
+        "answer": "15A and 1875W maximum in total across both outlets, 1/2 HP motor."
+      },
+      {
+        "question": "What does outdoor installation require?",
+        "answer": "A GFCI receptacle in outdoor or wet locations and capped sockets when not in use."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Outlets",
+        "value": "2 independently controlled"
+      },
+      {
+        "label": "Maximum load",
+        "value": "15A / 1875W total; 1/2 HP motor"
+      },
+      {
+        "label": "Input",
+        "value": "125V 60Hz (US version)"
+      },
+      {
+        "label": "Weather rating",
+        "value": "IP64"
+      },
+      {
+        "label": "Dimensions",
+        "value": "4.3 x 1.5 x 3.2 in"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "-20C to 50C"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Wi-Fi 2.4 GHz; Apple Home, Alexa, Google Assistant"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Kasa EP40A official product page",
+        "url": "https://www.kasasmart.com/us/products/smart-plugs/smart-wifi-outdoor-plug-ep40a",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://images.prismic.io/kasasmart/b08840d6-0f0c-4a4e-8686-43af82e1ea10_1.jpg?auto=compress,format&rect=0,0,1000,1000&w=1040&h=1040",
+      "alt": "Kasa Smart Wi-Fi Outdoor Plug EP40A",
+      "sourceUrl": "https://www.kasasmart.com/us/products/smart-plugs/smart-wifi-outdoor-plug-ep40a"
+    }
+  },
+  {
+    "slug": "kasa-smart-wifi-outdoor-plug-kp400",
+    "title": "Kasa Smart Wi-Fi Outdoor Plug KP400",
+    "brandSlug": "kasa",
+    "productTypeSlug": "smart-plug",
+    "modelNumber": "KP400",
+    "summary": "We recommend the Kasa KP400 for two outdoor outlets in Alexa, Google or SmartThings homes, because IP64 sealing and individual outlet control cover landscape lighting and holiday setups. We would not choose it for Apple Home or Matter, neither of which is evidenced, or beyond its 1875W combined limit.",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Wi-Fi 2.4 GHz"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Kasa lists Alexa, Google Assistant and SmartThings; Apple Home and Matter are Unknown for KP400 and should not be assumed (the EP40A is the Apple Home sibling). Two outlets share 15A/1875W. US 125V 60Hz version; capped sockets when unused. Compatibility is decided by the TechBoto deterministic checker from the exact model, edition, region, wiring, hub/controller and firmware entered; missing information is Unknown and is never treated as compatible, and compatibility with unlisted platforms and devices is Unknown and should not be assumed.",
+    "setupRequirements": [
+      "Outdoor receptacle suitable for wet locations",
+      "Combined load within 15A/1875W",
+      "Secured 2.4 GHz Wi-Fi and Kasa Smart app"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for SmartThings-friendly outdoor outlets",
+      "recommendation": "We recommend the Kasa KP400 for two outdoor outlets in Alexa, Google or SmartThings homes, because IP64 sealing and individual outlet control cover landscape lighting and holiday setups. We would not choose it for Apple Home or Matter, neither of which is evidenced, or beyond its 1875W combined limit.",
+      "bestFor": [
+        "Landscape and holiday lighting",
+        "Two devices controlled separately",
+        "Alexa, Google and SmartThings homes"
+      ],
+      "notFor": [
+        "Apple Home or Matter requirements",
+        "Combined loads over 1875W",
+        "Indoor-only expectations: this is a bulky outdoor unit"
+      ]
+    },
+    "strengths": [
+      "Two independent outlets",
+      "IP64 with weather cover",
+      "SmartThings support listed",
+      "Schedules, timers and away mode"
+    ],
+    "considerations": [
+      "No Apple Home or Matter evidenced",
+      "Combined load limit",
+      "Cable and cover management outdoors"
+    ],
+    "faqs": [
+      {
+        "question": "Which platforms does it support?",
+        "answer": "Kasa lists Alexa, Google Assistant and SmartThings; Apple Home and Matter are Unknown for KP400."
+      },
+      {
+        "question": "What is the load limit?",
+        "answer": "15A and 1875W maximum in total, 1/2 HP motor."
+      },
+      {
+        "question": "Does it need a hub?",
+        "answer": "No. It connects to secured 2.4 GHz Wi-Fi."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Outlets",
+        "value": "2 independently controlled"
+      },
+      {
+        "label": "Maximum load",
+        "value": "15A / 1875W total; 1/2 HP motor"
+      },
+      {
+        "label": "Input",
+        "value": "125V 60Hz (US version)"
+      },
+      {
+        "label": "Weather rating",
+        "value": "IP64"
+      },
+      {
+        "label": "Dimensions",
+        "value": "4.9 x 2.38 x 2.29 in"
+      },
+      {
+        "label": "Cable length",
+        "value": "6.5 inches"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Wi-Fi 2.4 GHz; Alexa, Google Assistant, SmartThings"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Kasa KP400 official product page",
+        "url": "https://www.kasasmart.com/us/products/smart-plugs/kasa-smart-wifi-outdoor-plug-kp400",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://images.prismic.io/kasasmart/fb29ea4c-4985-4da7-9344-099daed45194_EP40_US_1.0-Set-up-Images_08.png?auto=compress,format&rect=0,0,1000,1000&w=1040&h=1040",
+      "alt": "Kasa Smart Wi-Fi Outdoor Plug KP400",
+      "sourceUrl": "https://www.kasasmart.com/us/products/smart-plugs/kasa-smart-wifi-outdoor-plug-kp400"
+    }
+  },
+  {
+    "slug": "kasa-smart-wifi-outdoor-plug-kp401m",
+    "title": "Kasa Smart Wi-Fi Outdoor Plug KP401M",
+    "brandSlug": "kasa",
+    "productTypeSlug": "smart-plug",
+    "modelNumber": "KP401M",
+    "summary": "We recommend the Kasa KP401M as our pick for a Matter outdoor plug, because Matter certification plus IP64 sealing bring garden equipment into a Matter platform without a Kasa hub. We would not choose it until outlet count, load rating and voltage for the exact regional unit are confirmed, as TP-Link's page does not state them.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Matter over Wi-Fi",
+      "Wi-Fi 2.4 GHz"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Matter certified; TP-Link lists voice control via Alexa, Siri and Google Assistant. A Matter controller is required for platform control, while the Kasa app works over 2.4 GHz Wi-Fi. Outlet count, maximum load, dimensions and voltage are Unknown from the official page fetched and must be confirmed for the exact regional version before connecting heavy loads. Compatibility is decided by the TechBoto deterministic checker from the exact model, edition, region, wiring, hub/controller and firmware entered; missing information is Unknown and is never treated as compatible, and compatibility with unlisted platforms and devices is Unknown and should not be assumed.",
+    "setupRequirements": [
+      "Outdoor receptacle suitable for wet locations",
+      "Matter controller for Matter platform control",
+      "Secured 2.4 GHz Wi-Fi and Kasa Smart app"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for Matter outdoor plug control, specs to confirm",
+      "recommendation": "We recommend the Kasa KP401M as our pick for a Matter outdoor plug, because Matter certification plus IP64 sealing bring garden equipment into a Matter platform without a Kasa hub. We would not choose it until outlet count, load rating and voltage for the exact regional unit are confirmed, as TP-Link's page does not state them.",
+      "bestFor": [
+        "Matter homes adding garden equipment",
+        "Schedules and away mode outdoors",
+        "IP64 weatherproofing"
+      ],
+      "notFor": [
+        "Heavy loads without a confirmed rating",
+        "Homes without a Matter controller wanting platform control",
+        "Anyone needing confirmed outlet count before buying: Unknown here"
+      ]
+    },
+    "strengths": [
+      "Matter certified",
+      "IP64 weatherproof",
+      "No hub required for Kasa app control",
+      "Schedules, groups and away mode"
+    ],
+    "considerations": [
+      "Load, outlets and voltage Unknown from official page",
+      "Matter controller required for platform control",
+      "Regional versions may differ"
+    ],
+    "faqs": [
+      {
+        "question": "Does it support Matter?",
+        "answer": "Yes, TP-Link lists KP401M as Matter certified; a Matter controller is required for platform control."
+      },
+      {
+        "question": "What is the maximum load?",
+        "answer": "Unknown from the official page fetched; confirm the rating on the exact regional unit before heavy loads."
+      },
+      {
+        "question": "Does it need a hub for the Kasa app?",
+        "answer": "No. TP-Link states it connects directly to secured 2.4 GHz Wi-Fi."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Weather rating",
+        "value": "IP64"
+      },
+      {
+        "label": "Outlets",
+        "value": "Unknown"
+      },
+      {
+        "label": "Maximum load",
+        "value": "Unknown"
+      },
+      {
+        "label": "Voltage",
+        "value": "Unknown"
+      },
+      {
+        "label": "Dimensions",
+        "value": "Unknown"
+      },
+      {
+        "label": "Control",
+        "value": "Kasa app, schedules, groups, away mode"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Matter over Wi-Fi 2.4 GHz; Alexa, Siri, Google Assistant voice"
+      }
+    ],
+    "sources": [
+      {
+        "title": "TP-Link KP401M official product page",
+        "url": "https://www.tp-link.com/us/home-networking/smart-plug/kp401m/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://static.tp-link.com/upload/image-line/KP401M_US_1.0_L_large_20221228062533b.jpg",
+      "alt": "Kasa Smart Wi-Fi Outdoor Plug KP401M",
+      "sourceUrl": "https://www.tp-link.com/us/home-networking/smart-plug/kp401m/"
+    }
+  },
+  {
+    "slug": "kasa-smart-wifi-dimmer-switch-es20m",
+    "title": "Kasa Smart Wi-Fi Dimmer Switch Motion-Activated ES20M",
+    "brandSlug": "kasa",
+    "productTypeSlug": "smart-dimmer",
+    "modelNumber": "ES20M",
+    "summary": "We recommend the Kasa ES20M for hallways, bathrooms and bedrooms where motion plus ambient-light sensing should bring lights on only when needed, provided the circuit is single-pole with a neutral. We would not choose it for 3-way wiring, non-dimmable loads, or Apple Home and Matter homes.",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Wi-Fi 2.4 GHz"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Kasa lists Alexa, Google Assistant and SmartThings; Apple Home and Matter are Unknown. Neutral wire required, single-pole only, not compatible with 3-way or multi-way wiring. US 120VAC 60Hz version; leading-edge TRIAC dimming, so bulb dimming-type compatibility must be checked. Compatibility is decided by the TechBoto deterministic checker from the exact model, edition, region, wiring, hub/controller and firmware entered; missing information is Unknown and is never treated as compatible, and compatibility with unlisted platforms and devices is Unknown and should not be assumed.",
+    "setupRequirements": [
+      "Single-pole circuit with neutral wire",
+      "Standard wall box at least 2 inches deep",
+      "Dimmable LED within 150W or incandescent within 300W",
+      "2.4 GHz Wi-Fi and Kasa Smart app"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for motion-activated dimming, wiring permitting",
+      "recommendation": "We recommend the Kasa ES20M for hallways, bathrooms and bedrooms where motion plus ambient-light sensing should bring lights on only when needed, provided the circuit is single-pole with a neutral. We would not choose it for 3-way wiring, non-dimmable loads, or Apple Home and Matter homes.",
+      "bestFor": [
+        "Hallways and night-time routes",
+        "Rooms where lights are left on",
+        "Ambient-light-aware automation"
+      ],
+      "notFor": [
+        "3-way or multi-way circuits",
+        "Wall boxes without neutral",
+        "Apple Home or Matter requirements"
+      ]
+    },
+    "strengths": [
+      "Motion and ambient-light sensing to 25 ft",
+      "Alexa, Google and SmartThings support",
+      "Schedules, timers and fade-off",
+      "Guided in-app wiring"
+    ],
+    "considerations": [
+      "Neutral and single-pole only",
+      "TRIAC dimming compatibility varies by bulb",
+      "No Apple Home or Matter evidenced"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a neutral wire?",
+        "answer": "Yes. Kasa states a neutral wire connection is required."
+      },
+      {
+        "question": "Can it replace a 3-way switch?",
+        "answer": "No. It is single-pole only and not compatible with 3-way or multi-way wiring."
+      },
+      {
+        "question": "What loads can it dim?",
+        "answer": "Dimmable LED to 150W and incandescent to 300W, with leading-edge TRIAC dimming."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Sensing",
+        "value": "Motion to 25 ft plus ambient light"
+      },
+      {
+        "label": "Load",
+        "value": "150W dimmable LED / 300W incandescent"
+      },
+      {
+        "label": "Wiring",
+        "value": "Single-pole only; neutral required"
+      },
+      {
+        "label": "Input",
+        "value": "120VAC 60Hz (US version)"
+      },
+      {
+        "label": "Dimensions",
+        "value": "5.06 x 3.33 x 1.84 in"
+      },
+      {
+        "label": "Dimming type",
+        "value": "Leading-edge TRIAC phase cut"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Wi-Fi 2.4 GHz; Alexa, Google Assistant, SmartThings"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Kasa ES20M official product page",
+        "url": "https://www.kasasmart.com/us/products/smart-switches/productks220m",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://images.prismic.io/kasasmart/f7443949-b58f-455b-99dd-0c3300ba2098_Kasa+ES20M_US_1.0.png?auto=compress,format&rect=0,0,1000,1000&w=1040&h=1040",
+      "alt": "Kasa Smart Wi-Fi Dimmer Switch Motion-Activated ES20M",
+      "sourceUrl": "https://www.kasasmart.com/us/products/smart-switches/productks220m"
+    }
+  },
+  {
+    "slug": "kasa-smart-wifi-light-switch-dimmer-hs220",
+    "title": "Kasa Smart Wi-Fi Light Switch Dimmer HS220",
+    "brandSlug": "kasa",
+    "productTypeSlug": "smart-dimmer",
+    "modelNumber": "HS220",
+    "summary": "We recommend the Kasa HS220 as a straightforward Wi-Fi wall dimmer for Alexa and Google homes where a neutral wire is present and loads are dimmable. We would not choose it for 3-way circuits without confirmation, non-dimmable bulbs, or Apple Home, Matter and SmartThings requirements.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi 2.4 GHz"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Kasa lists Alexa and Google Assistant; Apple Home, Matter and SmartThings are Unknown for HS220. Neutral wire required; 100-120VAC 60Hz US version. Leading-edge TRIAC dimming; check bulb compatibility. Multi-way suitability is Unknown from the official page fetched. Compatibility is decided by the TechBoto deterministic checker from the exact model, edition, region, wiring, hub/controller and firmware entered; missing information is Unknown and is never treated as compatible, and compatibility with unlisted platforms and devices is Unknown and should not be assumed.",
+    "setupRequirements": [
+      "Wall box with neutral wire",
+      "Dimmable load within 150W LED, 300W incandescent or 150W CFL",
+      "Secured 2.4 GHz Wi-Fi and Kasa Smart app"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for simple Wi-Fi wall dimming, neutral permitting",
+      "recommendation": "We recommend the Kasa HS220 as a straightforward Wi-Fi wall dimmer for Alexa and Google homes where a neutral wire is present and loads are dimmable. We would not choose it for 3-way circuits without confirmation, non-dimmable bulbs, or Apple Home, Matter and SmartThings requirements.",
+      "bestFor": [
+        "Bedrooms wanting gentle fade-off",
+        "Alexa and Google voice dimming",
+        "Schedules without smart bulbs"
+      ],
+      "notFor": [
+        "Wall boxes without neutral",
+        "Non-dimmable bulbs",
+        "Apple Home or Matter requirements"
+      ]
+    },
+    "strengths": [
+      "No hub required",
+      "App and voice dimming",
+      "Gentle-off fade",
+      "Guided installation in app"
+    ],
+    "considerations": [
+      "Neutral required",
+      "TRIAC compatibility varies by bulb",
+      "Platform support narrower than ES20M"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a neutral wire?",
+        "answer": "Yes. Kasa lists neutral wire required for HS220."
+      },
+      {
+        "question": "Which platforms does it support?",
+        "answer": "Alexa and Google Assistant are listed; Apple Home, Matter and SmartThings are Unknown."
+      },
+      {
+        "question": "What loads can it dim?",
+        "answer": "150W LED, 300W incandescent or 150W CFL maximum, leading-edge TRIAC."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Load",
+        "value": "150W LED / 300W incandescent / 150W CFL"
+      },
+      {
+        "label": "Wiring",
+        "value": "Neutral required"
+      },
+      {
+        "label": "Input",
+        "value": "100-120VAC 60Hz (US version)"
+      },
+      {
+        "label": "Dimensions",
+        "value": "5.06 x 3.33 x 1.74 in with panel"
+      },
+      {
+        "label": "Dimming type",
+        "value": "Leading-edge TRIAC phase cut"
+      },
+      {
+        "label": "Use",
+        "value": "Indoor only"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Wi-Fi 2.4 GHz; Alexa and Google Assistant"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Kasa HS220 official product page",
+        "url": "https://www.kasasmart.com/us/products/smart-switches/kasa-smart-wi-fi-light-switch-dimmer-hs220?app=decoa",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://images.prismic.io/kasasmart/9e2de402ba39590ed0bcc7c7e7858dd8758a6077_hs220us1.0-171x118x65mm-02.jpg?auto=compress,format",
+      "alt": "Kasa Smart Wi-Fi Light Switch Dimmer HS220",
+      "sourceUrl": "https://www.kasasmart.com/us/products/smart-switches/kasa-smart-wi-fi-light-switch-dimmer-hs220?app=decoa"
+    }
+  },
+  {
+    "slug": "kasa-smart-wifi-light-switch-hs200",
+    "title": "Kasa Smart Wi-Fi Light Switch HS200",
+    "brandSlug": "kasa",
+    "productTypeSlug": "smart-switch",
+    "modelNumber": "HS200",
+    "summary": "We recommend the Kasa HS200 for on/off wall control of lights and ceiling fans in Alexa and Google homes where a neutral wire is present. We would not choose it where dimming is needed, without a neutral, or for Apple Home and Matter control.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi 2.4 GHz"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Kasa lists Alexa and Google Assistant; Apple Home, Matter and SmartThings are Unknown for HS200. Neutral wire required; 100-120VAC US version. It is an on/off switch, not a dimmer. Multi-way suitability is Unknown from the official page fetched, so confirm circuit type before buying. Compatibility is decided by the TechBoto deterministic checker from the exact model, edition, region, wiring, hub/controller and firmware entered; missing information is Unknown and is never treated as compatible, and compatibility with unlisted platforms and devices is Unknown and should not be assumed.",
+    "setupRequirements": [
+      "Wall box with neutral wire",
+      "Load within 15A general use, 600W incandescent or 1/6 HP motor",
+      "Secured 2.4 GHz Wi-Fi and Kasa Smart app"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for simple Wi-Fi on/off wall control, neutral permitting",
+      "recommendation": "We recommend the Kasa HS200 for on/off wall control of lights and ceiling fans in Alexa and Google homes where a neutral wire is present. We would not choose it where dimming is needed, without a neutral, or for Apple Home and Matter control.",
+      "bestFor": [
+        "Lights and ceiling fans on one switch",
+        "Schedules and away mode",
+        "Alexa and Google voice control"
+      ],
+      "notFor": [
+        "Dimming requirements",
+        "Wall boxes without neutral",
+        "Apple Home or Matter requirements"
+      ]
+    },
+    "strengths": [
+      "No hub required",
+      "LED indicator for dark rooms",
+      "Schedules and grouping with Kasa devices",
+      "Guided installation in app"
+    ],
+    "considerations": [
+      "Neutral required",
+      "On/off only, no dimming",
+      "Platform support is Alexa and Google only as evidenced"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a neutral wire?",
+        "answer": "Yes. Kasa lists neutral wire required for HS200."
+      },
+      {
+        "question": "Can it dim lights?",
+        "answer": "No. HS200 is an on/off switch; choose HS220 or ES20M for dimming."
+      },
+      {
+        "question": "What load can it switch?",
+        "answer": "15A general use, 600W maximum incandescent, 1/6 HP motor."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Switching",
+        "value": "On/off, no dimming"
+      },
+      {
+        "label": "Maximum load",
+        "value": "15A general use; 600W incandescent; 1/6 HP motor"
+      },
+      {
+        "label": "Wiring",
+        "value": "Neutral required"
+      },
+      {
+        "label": "Input",
+        "value": "100-120VAC 50/60Hz (US version)"
+      },
+      {
+        "label": "Dimensions",
+        "value": "5.06 x 3.33 x 1.74 in with panel"
+      },
+      {
+        "label": "Use",
+        "value": "Indoor only"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Wi-Fi 2.4 GHz; Alexa and Google Assistant"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Kasa official products overview",
+        "url": "https://www.kasasmart.com/us/products",
+        "official": true
+      },
+      {
+        "title": "Kasa HS200 official product page",
+        "url": "https://staging.kasasmart.com/us/products/smart-switches/kasa-smart-wi-fi-light-switch-hs200",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://images.prismic.io/kasasmart/ZqyjqR5LeNNTxwGZ_HS200-US-5.26-137.5x91.5x58mm-7026500693-01.jpg?auto=format,compress&rect=0,0,2000,2000&w=1040&h=1040",
+      "alt": "Kasa Smart Wi-Fi Light Switch HS200",
+      "sourceUrl": "https://www.kasasmart.com/us/products"
+    }
+  },
+  {
+    "slug": "kasa-smart-light-bulb-multicolor-kl125",
+    "title": "Kasa Smart Light Bulb Multicolor KL125",
+    "brandSlug": "kasa",
+    "productTypeSlug": "smart-bulb",
+    "modelNumber": "KL125",
+    "summary": "We recommend the Kasa KL125 as a hub-free colour bulb for Alexa, Google and SmartThings homes that do not need Matter, because 800 lumens and 90-plus CRI cover everyday rooms. We would not choose it for Apple Home or Matter, enclosed or damp fixtures without confirmation, or wall-dimmer circuits.",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Wi-Fi 2.4 GHz"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Kasa lists Alexa, Google Assistant and SmartThings; Apple Home and Matter are Unknown for KL125. E26 base, 120V 60Hz US version; other regions and fittings are Unknown. Colour, tunable white and dimming are via app and cloud per Kasa. Fixture enclosure and damp-location suitability are Unknown from the page fetched. Compatibility is decided by the TechBoto deterministic checker from the exact model, edition, region, wiring, hub/controller and firmware entered; missing information is Unknown and is never treated as compatible, and compatibility with unlisted platforms and devices is Unknown and should not be assumed.",
+    "setupRequirements": [
+      "E26 socket, 120V supply for US version",
+      "Secured 2.4 GHz Wi-Fi",
+      "Kasa Smart app account"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for hub-free colour without Matter",
+      "recommendation": "We recommend the Kasa KL125 as a hub-free colour bulb for Alexa, Google and SmartThings homes that do not need Matter, because 800 lumens and 90-plus CRI cover everyday rooms. We would not choose it for Apple Home or Matter, enclosed or damp fixtures without confirmation, or wall-dimmer circuits.",
+      "bestFor": [
+        "Everyday colour and tunable white",
+        "Alexa, Google and SmartThings voice control",
+        "Schedules and grouping with Kasa devices"
+      ],
+      "notFor": [
+        "Apple Home or Matter requirements",
+        "Non-E26 fittings or non-US voltage for this version",
+        "Anyone needing local-only control: features are app and cloud based"
+      ]
+    },
+    "strengths": [
+      "800 lumens, CRI 90 or above",
+      "2500K-6500K tunable whites",
+      "16 million colours",
+      "No hub required"
+    ],
+    "considerations": [
+      "No Matter or Apple Home evidenced",
+      "App and cloud dependence for colour features",
+      "White range narrower than LIFX SuperColor"
+    ],
+    "faqs": [
+      {
+        "question": "Does it support Matter or Apple Home?",
+        "answer": "Neither is evidenced for KL125; Alexa, Google Assistant and SmartThings are listed."
+      },
+      {
+        "question": "Does it need a hub?",
+        "answer": "No. It connects to secured home Wi-Fi on 2.4 GHz."
+      },
+      {
+        "question": "What fitting and voltage?",
+        "answer": "E26 base, rated 120V 60Hz for the US version."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Brightness",
+        "value": "800 lumens; 9W"
+      },
+      {
+        "label": "Fitting",
+        "value": "E26"
+      },
+      {
+        "label": "Colour and whites",
+        "value": "16M colours; 2500K-6500K"
+      },
+      {
+        "label": "CRI",
+        "value": "90 or above"
+      },
+      {
+        "label": "Dimensions",
+        "value": "2.36 x 4.41 in"
+      },
+      {
+        "label": "Power",
+        "value": "120V 60Hz (US version)"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Wi-Fi 2.4 GHz; Alexa, Google Assistant, SmartThings"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Kasa KL125 official product page",
+        "url": "https://www.kasasmart.com/us/products/smart-lighting/kasa-smart-light-bulb-multicolor-kl125?app=decoLike",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://images.prismic.io/kasasmart/4f7316cc-253a-4603-8e52-527c2c05dbfa_KL125_Setup+image_01.jpg?auto=compress,format&rect=0,0,1000,1000&w=1040&h=1040",
+      "alt": "Kasa Smart Light Bulb Multicolor KL125",
+      "sourceUrl": "https://www.kasasmart.com/us/products/smart-lighting/kasa-smart-light-bulb-multicolor-kl125?app=decoLike"
+    }
+  },
+  {
+    "slug": "kasa-smart-led-light-strip-kl430",
+    "title": "Kasa Smart LED Light Strip KL430",
+    "brandSlug": "kasa",
+    "productTypeSlug": "smart-lighting",
+    "modelNumber": "KL430",
+    "summary": "We recommend the Kasa KL430 for TV, shelf and bedroom accent lighting where 16 addressable zones and animated effects matter, in Alexa and Google homes. We would not choose it for Apple Home or Matter, outdoor use without confirmation, or runs that must be cut and later rejoined.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi 2.4 GHz"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Kasa lists Alexa and Google Assistant; Apple Home, Matter and SmartThings are Unknown for KL430. Base strip is 6.6 ft, extendable to 33 ft with KL430E extensions; cut sections cannot be reattached and power must be removed before cutting. 120VAC 60Hz US adapter version; outdoor suitability is Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, edition, region, wiring, hub/controller and firmware entered; missing information is Unknown and is never treated as compatible, and compatibility with unlisted platforms and devices is Unknown and should not be assumed.",
+    "setupRequirements": [
+      "Indoor mounting surface for adhesive strip",
+      "120V outlet for adapter (US version)",
+      "Secured 2.4 GHz Wi-Fi and Kasa Smart app"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for zoned indoor strip effects",
+      "recommendation": "We recommend the Kasa KL430 for TV, shelf and bedroom accent lighting where 16 addressable zones and animated effects matter, in Alexa and Google homes. We would not choose it for Apple Home or Matter, outdoor use without confirmation, or runs that must be cut and later rejoined.",
+      "bestFor": [
+        "TV backlighting and shelves",
+        "16-zone animated effects",
+        "Extendable runs to 33 ft"
+      ],
+      "notFor": [
+        "Apple Home or Matter requirements",
+        "Outdoor installations",
+        "Cut-and-rejoin plans"
+      ]
+    },
+    "strengths": [
+      "1400 lumens on 6.6 ft base strip",
+      "16 addressable colour zones",
+      "2500K-9000K whites",
+      "Cuttable every 5 inches"
+    ],
+    "considerations": [
+      "Extensions sold separately",
+      "Cut sections cannot be reattached",
+      "No Matter or Apple Home evidenced"
+    ],
+    "faqs": [
+      {
+        "question": "How long is it and can it extend?",
+        "answer": "6.6 ft base strip, extendable to 33 ft total with KL430E extensions."
+      },
+      {
+        "question": "Can it be cut?",
+        "answer": "Yes, every 5 inches with power removed; cut sections cannot be reattached."
+      },
+      {
+        "question": "Which platforms does it support?",
+        "answer": "Alexa and Google Assistant are listed; Apple Home and Matter are Unknown."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Length",
+        "value": "6.6 ft base; extendable to 33 ft"
+      },
+      {
+        "label": "Brightness",
+        "value": "1400 lumens (base strip)"
+      },
+      {
+        "label": "Colour zones",
+        "value": "16 addressable zones"
+      },
+      {
+        "label": "Whites",
+        "value": "2500K-9000K"
+      },
+      {
+        "label": "Power",
+        "value": "120VAC 60Hz adapter; 17W at 2 m"
+      },
+      {
+        "label": "Cutting",
+        "value": "Every 5 in; cannot reattach"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Wi-Fi 2.4 GHz; Alexa and Google Assistant"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Kasa KL430 official product page",
+        "url": "https://www.kasasmart.com/us/products/smart-lighting/kasa-smart-led-light-strip-kl430?option=2",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://images.prismic.io/kasasmart/da0b10bba56ddf9598f4800d3f3714730514c3fb_kl430_setup_images_final_01.png?auto=compress,format",
+      "alt": "Kasa Smart LED Light Strip KL430",
+      "sourceUrl": "https://www.kasasmart.com/us/products/smart-lighting/kasa-smart-led-light-strip-kl430?option=2"
+    }
+  },
+  {
+    "slug": "kasa-spot-pan-tilt-ec71",
+    "title": "Kasa Spot Pan Tilt EC71",
+    "brandSlug": "kasa",
+    "productTypeSlug": "security-camera",
+    "modelNumber": "EC71",
+    "summary": "We recommend the Kasa EC71 for indoor rooms where pan, tilt and motion tracking matter more than resolution, because local microSD recording avoids depending on a cloud plan. We would not choose it where 2K detail, outdoor use or Apple Home and Matter integration are required.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi 2.4 GHz"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Kasa lists live streaming to Alexa and Google Assistant displays; that is display streaming, not full platform automation. Apple Home and Matter are Unknown. Indoor operating range 0-40C. microSD card up to 256GB sold separately; cloud storage is a separate Kasa Care plan. Compatibility is decided by the TechBoto deterministic checker from the exact model, edition, region, wiring, hub/controller and firmware entered; missing information is Unknown and is never treated as compatible, and compatibility with unlisted platforms and devices is Unknown and should not be assumed.",
+    "setupRequirements": [
+      "Indoor placement with mains outlet for adapter",
+      "Secured 2.4 GHz Wi-Fi and Kasa Smart app",
+      "microSD card up to 256GB for local recording"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for indoor pan-tilt tracking with local recording",
+      "recommendation": "We recommend the Kasa EC71 for indoor rooms where pan, tilt and motion tracking matter more than resolution, because local microSD recording avoids depending on a cloud plan. We would not choose it where 2K detail, outdoor use or Apple Home and Matter integration are required.",
+      "bestFor": [
+        "Living rooms and open-plan spaces",
+        "Motion tracking and patrol viewpoints",
+        "24/7 local recording to microSD"
+      ],
+      "notFor": [
+        "Outdoor use",
+        "2K detail requirements",
+        "Apple Home or Matter requirements"
+      ]
+    },
+    "strengths": [
+      "360-degree horizontal and 113-degree vertical view",
+      "Motion tracking and patrol mode",
+      "Local recording up to 256GB",
+      "Two-way audio"
+    ],
+    "considerations": [
+      "1080p at 15 fps only",
+      "microSD not included",
+      "No Apple Home or Matter evidenced"
+    ],
+    "faqs": [
+      {
+        "question": "Does it record without a cloud plan?",
+        "answer": "Yes, continuously to a microSD card up to 256GB, sold separately."
+      },
+      {
+        "question": "Can it stream to a smart display?",
+        "answer": "Kasa lists streaming to Alexa and Google Assistant supported displays."
+      },
+      {
+        "question": "Is it suitable outdoors?",
+        "answer": "No weather rating is stated and operating range is 0-40C; treat it as indoor."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Resolution",
+        "value": "1080p Full HD, 15 fps"
+      },
+      {
+        "label": "View",
+        "value": "360-degree horizontal, 113-degree vertical"
+      },
+      {
+        "label": "Night vision",
+        "value": "850nm IR up to 30 ft"
+      },
+      {
+        "label": "Storage",
+        "value": "microSD up to 256GB, not included"
+      },
+      {
+        "label": "Audio",
+        "value": "Two-way, built-in mic and speaker"
+      },
+      {
+        "label": "Power",
+        "value": "Adapter 100-240VAC in, 5VDC 1.0A out"
+      },
+      {
+        "label": "Dimensions",
+        "value": "3.2 x 3.2 x 4.4 in"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Kasa EC71 official product page",
+        "url": "https://www.kasasmart.com/us/products/security-cameras/kasa-spot-pan-tilt-ec71",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://images.prismic.io/kasasmart/2183246a-9b7a-420e-ab33-d548ce7320b3_EC71_Setup+Images.png?auto=compress,format&rect=0,0,1000,1000&w=1040&h=1040",
+      "alt": "Kasa Spot Pan Tilt EC71",
+      "sourceUrl": "https://www.kasasmart.com/us/products/security-cameras/kasa-spot-pan-tilt-ec71"
+    }
+  },
+  {
+    "slug": "kasa-cam-outdoor-kc420ws",
+    "title": "Kasa Cam Outdoor KC420WS",
+    "brandSlug": "kasa",
+    "productTypeSlug": "security-camera",
+    "modelNumber": "KC420WS",
+    "summary": "We recommend the Kasa KC420WS as our pick for a wired outdoor camera in this range, because 2K video, colour night vision with spotlights, IP65 sealing and local recording cover the essentials. We would not choose it without a weatherproof outdoor outlet, or for battery and Apple Home requirements.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi 2.4 GHz"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Kasa lists live streaming to Alexa and Google Assistant displays; Apple Home and Matter are Unknown. Mains powered via adapter and 10 ft USB cable, weatherproof outlet needed outdoors. microSD up to 256GB not included; Kasa Care cloud is optional and separate. Compatibility is decided by the TechBoto deterministic checker from the exact model, edition, region, wiring, hub/controller and firmware entered; missing information is Unknown and is never treated as compatible, and compatibility with unlisted platforms and devices is Unknown and should not be assumed.",
+    "setupRequirements": [
+      "Weatherproof outdoor outlet within cable reach",
+      "Secured 2.4 GHz Wi-Fi reaching the mounting point",
+      "microSD card up to 256GB for local recording"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for wired 2K outdoor recording",
+      "recommendation": "We recommend the Kasa KC420WS as our pick for a wired outdoor camera in this range, because 2K video, colour night vision with spotlights, IP65 sealing and local recording cover the essentials. We would not choose it without a weatherproof outdoor outlet, or for battery and Apple Home requirements.",
+      "bestFor": [
+        "Driveways, gardens and entrances",
+        "Colour night vision with spotlights",
+        "24/7 local recording"
+      ],
+      "notFor": [
+        "Battery or wire-free requirements",
+        "Mounting points without outdoor power",
+        "Apple Home or Matter requirements"
+      ]
+    },
+    "strengths": [
+      "2K 4MP video, 110-degree field of view",
+      "IP65 weatherproofing",
+      "Person, motion and sound detection",
+      "Local plus optional cloud storage"
+    ],
+    "considerations": [
+      "Mains power and cable routing required",
+      "microSD not included",
+      "No Apple Home or Matter evidenced"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a cloud plan to record?",
+        "answer": "No. It records continuously to microSD up to 256GB; Kasa Care cloud is optional."
+      },
+      {
+        "question": "How is it powered?",
+        "answer": "By adapter and 10 ft USB cable; a weatherproof outlet is needed outdoors."
+      },
+      {
+        "question": "What is the weather rating?",
+        "answer": "IP65, per Kasa."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Resolution",
+        "value": "2K 4MP, 2560 x 1440"
+      },
+      {
+        "label": "Field of view",
+        "value": "110 degrees"
+      },
+      {
+        "label": "Night vision",
+        "value": "IR and 3000K white LED up to 98 ft"
+      },
+      {
+        "label": "Weather rating",
+        "value": "IP65"
+      },
+      {
+        "label": "Storage",
+        "value": "microSD up to 256GB, not included"
+      },
+      {
+        "label": "Audio",
+        "value": "Two-way talk"
+      },
+      {
+        "label": "Power",
+        "value": "Adapter with 10 ft USB cable; weatherproof outlet outdoors"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Kasa KC420WS official product page",
+        "url": "https://www.kasasmart.com/us/products/security-cameras/kasa-cam-product-kc420ws",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://images.prismic.io/kasasmart/0c80ab65-14c4-4d19-b697-b775eab41d55_Kasa+KC420WS_US_1.0.png?auto=compress,format&rect=0,0,1000,1000&w=1040&h=1040",
+      "alt": "Kasa Cam Outdoor KC420WS",
+      "sourceUrl": "https://www.kasasmart.com/us/products/security-cameras/kasa-cam-product-kc420ws"
+    }
+  },
+  {
+    "slug": "kasa-smart-doorbell-kd110",
+    "title": "Kasa Smart Doorbell KD110",
+    "brandSlug": "kasa",
+    "productTypeSlug": "video-doorbell",
+    "modelNumber": "KD110",
+    "summary": "We recommend the Kasa KD110 where existing doorbell wiring and transformer already meet its requirements, because 3MP video, a 160-degree diagonal view, included indoor chime and local recording cover the doorstep well. We would not choose it for battery-only doors or unconfirmed transformer ratings.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi 2.4 GHz"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Kasa lists streaming to Alexa and Google supported displays; Apple Home and Matter are Unknown. Existing doorbell wires required with 16-24VAC transformer, 10VA minimum, not included. microSD up to 256GB not included, with version 1 limited to 128GB, so hardware version matters. IP64 weatherproofing. Compatibility is decided by the TechBoto deterministic checker from the exact model, edition, region, wiring, hub/controller and firmware entered; missing information is Unknown and is never treated as compatible, and compatibility with unlisted platforms and devices is Unknown and should not be assumed.",
+    "setupRequirements": [
+      "Existing doorbell wires",
+      "16-24VAC transformer, 10VA minimum",
+      "Secured 2.4 GHz Wi-Fi and Kasa Smart app",
+      "microSD card for local recording"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for wired doorbells with local recording, transformer permitting",
+      "recommendation": "We recommend the Kasa KD110 where existing doorbell wiring and transformer already meet its requirements, because 3MP video, a 160-degree diagonal view, included indoor chime and local recording cover the doorstep well. We would not choose it for battery-only doors or unconfirmed transformer ratings.",
+      "bestFor": [
+        "Homes with compliant doorbell wiring",
+        "Included indoor chime",
+        "Local recording without cloud dependence"
+      ],
+      "notFor": [
+        "Battery-only installations",
+        "Transformers below 16VAC or 10VA",
+        "Apple Home or Matter requirements"
+      ]
+    },
+    "strengths": [
+      "3MP video, 160-degree diagonal view",
+      "IP64 weatherproofing",
+      "Indoor chime included",
+      "Person and motion notifications"
+    ],
+    "considerations": [
+      "Transformer not included and must be checked",
+      "microSD limit depends on hardware version",
+      "Night vision only to 15 ft"
+    ],
+    "faqs": [
+      {
+        "question": "Does it work without doorbell wiring?",
+        "answer": "No. Existing doorbell wires and a 16-24VAC, 10VA minimum transformer are required."
+      },
+      {
+        "question": "Is a chime included?",
+        "answer": "Yes, an indoor chime with 8 ringtones is included."
+      },
+      {
+        "question": "What storage does it support?",
+        "answer": "microSD up to 256GB, but version 1 only supports 128GB; card not included."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Resolution",
+        "value": "3MP, 2304 x 1296, 15 fps"
+      },
+      {
+        "label": "Field of view",
+        "value": "160-degree diagonal"
+      },
+      {
+        "label": "Night vision",
+        "value": "850nm IR up to 15 ft"
+      },
+      {
+        "label": "Weather rating",
+        "value": "IP64"
+      },
+      {
+        "label": "Storage",
+        "value": "microSD up to 256GB (v1: 128GB), not included"
+      },
+      {
+        "label": "Power",
+        "value": "16-24VAC, 10VA minimum transformer, not included"
+      },
+      {
+        "label": "Dimensions",
+        "value": "Doorbell 1.78 x 1.08 x 5.12 in; chime included"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Kasa KD110 official product page",
+        "url": "https://www.kasasmart.com/us/products/security-cameras/kasa-smart-doorbell-kd110",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://images.prismic.io/kasasmart/6d58f5d2-dc6e-4b4b-8d5e-e18eb34a272a_KD110_US_1.0_Product+images_02.jpg?auto=compress,format&rect=0,0,1000,1000&w=1040&h=1040",
+      "alt": "Kasa Smart Doorbell KD110",
+      "sourceUrl": "https://www.kasasmart.com/us/products/security-cameras/kasa-smart-doorbell-kd110"
+    }
+  },
+  {
+    "slug": "kasa-spot-pan-tilt-kc410s",
+    "title": "Kasa Spot Pan Tilt KC410S",
+    "brandSlug": "kasa",
+    "productTypeSlug": "security-camera",
+    "modelNumber": "KC410S",
+    "summary": "We recommend the Kasa KC410S over the 1080p pan-tilt models where detail matters, because 2K video, starlight night vision, tracking and local recording make it the stronger indoor choice. We would not choose it for outdoor use or where Apple Home, Matter or smart-display streaming must be guaranteed.",
+    "ecosystems": [],
+    "protocols": [
+      "Wi-Fi 2.4 GHz"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Platform integration beyond the Kasa app is Unknown from the official KC410S page fetched: Alexa, Google, Apple Home and Matter should not be assumed for this listing. Indoor operating range 0-40C. microSD up to 256GB for local recording; Kasa Care cloud is optional and separate. Compatibility is decided by the TechBoto deterministic checker from the exact model, edition, region, wiring, hub/controller and firmware entered; missing information is Unknown and is never treated as compatible, and compatibility with unlisted platforms and devices is Unknown and should not be assumed.",
+    "setupRequirements": [
+      "Indoor placement with mains outlet for adapter",
+      "Secured 2.4 GHz Wi-Fi and Kasa Smart app",
+      "microSD card up to 256GB for local recording"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for 2K indoor pan-tilt recording",
+      "recommendation": "We recommend the Kasa KC410S over the 1080p pan-tilt models where detail matters, because 2K video, starlight night vision, tracking and local recording make it the stronger indoor choice. We would not choose it for outdoor use or where Apple Home, Matter or smart-display streaming must be guaranteed.",
+      "bestFor": [
+        "Rooms needing identifiable detail",
+        "Motion tracking and patrol mode",
+        "Local recording with activity zones"
+      ],
+      "notFor": [
+        "Outdoor use",
+        "Guaranteed smart-display or Matter integration",
+        "Battery operation"
+      ]
+    },
+    "strengths": [
+      "2K 4MP video with starlight sensor",
+      "360-degree horizontal, 113-degree vertical view",
+      "Up to 16 activity zones",
+      "Local plus optional cloud storage"
+    ],
+    "considerations": [
+      "Platform support Unknown from page fetched",
+      "15 fps frame rate",
+      "microSD not included"
+    ],
+    "faqs": [
+      {
+        "question": "Does it record locally?",
+        "answer": "Yes, continuously to microSD up to 256GB; cloud is an optional Kasa Care plan."
+      },
+      {
+        "question": "Does it support Alexa or Google displays?",
+        "answer": "Unknown from the official page fetched; do not assume it for this listing."
+      },
+      {
+        "question": "Is it an outdoor camera?",
+        "answer": "No weather rating is stated and operating range is 0-40C; treat it as indoor."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Resolution",
+        "value": "2K 4MP, 2560 x 1440, 15 fps"
+      },
+      {
+        "label": "View",
+        "value": "360-degree horizontal, 113-degree vertical"
+      },
+      {
+        "label": "Night vision",
+        "value": "Starlight sensor; 850nm IR up to 30 ft"
+      },
+      {
+        "label": "Storage",
+        "value": "microSD up to 256GB"
+      },
+      {
+        "label": "Audio",
+        "value": "Two-way, built-in mic and speaker"
+      },
+      {
+        "label": "Power",
+        "value": "Adapter 100-240VAC in, 5VDC 1.0A out"
+      },
+      {
+        "label": "Dimensions",
+        "value": "3.2 x 3.2 x 4.4 in"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Kasa KC410S official product page",
+        "url": "https://www.kasasmart.com/us/products/security-cameras/kasa-spot-pan-tilt-24-7-recording",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://images.prismic.io/kasasmart/b5b99032-87d4-44da-88eb-3bca3b758f5f_KC410S1.0-Kasa+smart-Hero+Image-English-final-01.png?auto=compress,format&rect=0,0,1000,1000&w=1040&h=1040",
+      "alt": "Kasa Spot Pan Tilt KC410S",
+      "sourceUrl": "https://www.kasasmart.com/us/products/security-cameras/kasa-spot-pan-tilt-24-7-recording"
+    }
+  },
+  {
+    "slug": "kasa-spot-kc400",
+    "title": "Kasa Spot KC400",
+    "brandSlug": "kasa",
+    "productTypeSlug": "security-camera",
+    "modelNumber": "KC400",
+    "summary": "We recommend the Kasa KC400 as a fixed indoor 2K camera where pan and tilt are unnecessary, because person detection, local recording and smart-display streaming cover a single room well. We would not choose it for wide rooms needing tracking, outdoor use, or Apple Home and Matter homes.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi 2.4 GHz"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Kasa lists live streaming to Alexa and Google Assistant displays; Apple Home and Matter are Unknown. Indoor operating range 0-40C. microSD up to 256GB not included; Kasa Care cloud is optional and separate. Compatibility is decided by the TechBoto deterministic checker from the exact model, edition, region, wiring, hub/controller and firmware entered; missing information is Unknown and is never treated as compatible, and compatibility with unlisted platforms and devices is Unknown and should not be assumed.",
+    "setupRequirements": [
+      "Indoor placement with mains outlet",
+      "Secured 2.4 GHz Wi-Fi and Kasa Smart app",
+      "microSD card up to 256GB for local recording"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for fixed indoor 2K monitoring",
+      "recommendation": "We recommend the Kasa KC400 as a fixed indoor 2K camera where pan and tilt are unnecessary, because person detection, local recording and smart-display streaming cover a single room well. We would not choose it for wide rooms needing tracking, outdoor use, or Apple Home and Matter homes.",
+      "bestFor": [
+        "Single rooms and entrances indoors",
+        "Person detection with activity zones",
+        "Alexa and Google display streaming"
+      ],
+      "notFor": [
+        "Rooms needing pan, tilt or tracking",
+        "Outdoor use",
+        "Apple Home or Matter requirements"
+      ]
+    },
+    "strengths": [
+      "2K video, 106-degree field of view",
+      "Person, motion and sound detection",
+      "24/7 local recording",
+      "Two-way audio"
+    ],
+    "considerations": [
+      "Fixed lens, no tracking",
+      "15 fps frame rate",
+      "microSD not included"
+    ],
+    "faqs": [
+      {
+        "question": "Does it record without cloud?",
+        "answer": "Yes, to microSD up to 256GB; Kasa Care cloud is optional."
+      },
+      {
+        "question": "Can it stream to a smart display?",
+        "answer": "Kasa lists Alexa and Google Assistant supported displays."
+      },
+      {
+        "question": "Does it pan or tilt?",
+        "answer": "No. KC400 is a fixed camera; choose a Pan Tilt model for movement."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Resolution",
+        "value": "2K, 2560 x 1440, 15 fps"
+      },
+      {
+        "label": "Field of view",
+        "value": "106 degrees"
+      },
+      {
+        "label": "Night vision",
+        "value": "850nm IR up to 30 ft"
+      },
+      {
+        "label": "Storage",
+        "value": "microSD up to 256GB, not included"
+      },
+      {
+        "label": "Audio",
+        "value": "Two-way, built-in mic and speaker"
+      },
+      {
+        "label": "Power",
+        "value": "Adapter 100-240VAC in, 5VDC 1.0A out"
+      },
+      {
+        "label": "Dimensions",
+        "value": "2.32 x 1.95 x 3.50 in"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Kasa KC400 official product page",
+        "url": "https://www.kasasmart.com/us/products/security-cameras/kasa-spot-kc400",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://images.prismic.io/kasasmart/f42bbe42-83cf-42fa-b7a3-a7f07187421a_KC400_Product01.jpg?auto=compress,format&rect=0,0,1000,1000&w=1040&h=1040",
+      "alt": "Kasa Spot KC400",
+      "sourceUrl": "https://www.kasasmart.com/us/products/security-cameras/kasa-spot-kc400"
+    }
+  },
+  {
+    "slug": "kasa-ec70",
+    "title": "Kasa EC70",
+    "brandSlug": "kasa",
+    "productTypeSlug": "security-camera",
+    "modelNumber": "EC70",
+    "summary": "We recommend the Kasa EC70 only where its 1080p pan-tilt feature set is enough and local recording is the priority, because the KC410S offers stronger 2K detail in the same form. We would not choose it for outdoor use, identifiable detail at distance, or Apple Home and Matter integration.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi 2.4 GHz"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Kasa lists streaming to Alexa and Google Assistant displays; Apple Home and Matter are Unknown. Indoor operating range 0-40C. Adapter output is 9.0V 0.6A on this model, different from EC71, so do not swap adapters without checking. microSD up to 256GB sold separately. Compatibility is decided by the TechBoto deterministic checker from the exact model, edition, region, wiring, hub/controller and firmware entered; missing information is Unknown and is never treated as compatible, and compatibility with unlisted platforms and devices is Unknown and should not be assumed.",
+    "setupRequirements": [
+      "Indoor placement with mains outlet",
+      "Secured 2.4 GHz Wi-Fi and Kasa Smart app",
+      "microSD card up to 256GB for local recording"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our conditional pick for basic 1080p pan-tilt recording",
+      "recommendation": "We recommend the Kasa EC70 only where its 1080p pan-tilt feature set is enough and local recording is the priority, because the KC410S offers stronger 2K detail in the same form. We would not choose it for outdoor use, identifiable detail at distance, or Apple Home and Matter integration.",
+      "bestFor": [
+        "Budget-conscious indoor monitoring",
+        "Motion tracking and patrol mode",
+        "Local recording to microSD"
+      ],
+      "notFor": [
+        "Detail-critical monitoring: choose KC410S",
+        "Outdoor use",
+        "Apple Home or Matter requirements"
+      ]
+    },
+    "strengths": [
+      "360-degree horizontal, 113-degree vertical view",
+      "Motion tracking and patrol",
+      "Local recording up to 256GB",
+      "Two-way audio"
+    ],
+    "considerations": [
+      "1080p at 15 fps",
+      "Adapter differs from EC71: 9.0V output",
+      "microSD sold separately"
+    ],
+    "faqs": [
+      {
+        "question": "How does EC70 differ from KC410S?",
+        "answer": "EC70 is 1080p; KC410S is 2K with starlight night vision in a similar pan-tilt body."
+      },
+      {
+        "question": "Does it record locally?",
+        "answer": "Yes, to microSD up to 256GB, sold separately."
+      },
+      {
+        "question": "Can it stream to smart displays?",
+        "answer": "Kasa lists Alexa and Google Assistant supported displays."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Resolution",
+        "value": "1080p Full HD, 15 fps"
+      },
+      {
+        "label": "View",
+        "value": "360-degree horizontal, 113-degree vertical"
+      },
+      {
+        "label": "Night vision",
+        "value": "850nm IR up to 30 ft"
+      },
+      {
+        "label": "Storage",
+        "value": "microSD up to 256GB, sold separately"
+      },
+      {
+        "label": "Audio",
+        "value": "Two-way, built-in mic and speaker"
+      },
+      {
+        "label": "Power",
+        "value": "Adapter 100-240VAC in, 9.0V 0.6A out"
+      },
+      {
+        "label": "Dimensions",
+        "value": "3.2 x 3.2 x 4.4 in"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Kasa EC70 official product page",
+        "url": "https://www.kasasmart.com/us/products/security-cameras/kasa-spot-pan-tilt-ec70",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://images.prismic.io/kasasmart/f5be2924-c803-4e07-a9e9-4e77828b660e_KC115%28US%29-package.jpg?auto=compress,format&rect=0,0,1040,1040&w=1040&h=1040",
+      "alt": "Kasa EC70",
+      "sourceUrl": "https://www.kasasmart.com/us/products/security-cameras/kasa-spot-pan-tilt-ec70"
+    }
+  },
+  {
+    "slug": "kasa-ec60",
+    "title": "Kasa EC60",
+    "brandSlug": "kasa",
+    "productTypeSlug": "security-camera",
+    "modelNumber": "EC60",
+    "summary": "We recommend the Kasa EC60 as a simple fixed indoor camera where 1080p, a wide 113-degree view and local recording are sufficient. We would not choose it where 2K detail, person detection, outdoor use or Apple Home and Matter integration are required.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi 2.4 GHz"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Kasa lists streaming to Alexa and Google Assistant displays including Fire TV, Echo Show and Chromecast; Apple Home and Matter are Unknown. Indoor operating range 0-40C. microSD up to 256GB on V4.0 per Kasa, so hardware version matters; card not included. Compatibility is decided by the TechBoto deterministic checker from the exact model, edition, region, wiring, hub/controller and firmware entered; missing information is Unknown and is never treated as compatible, and compatibility with unlisted platforms and devices is Unknown and should not be assumed.",
+    "setupRequirements": [
+      "Indoor placement with mains outlet",
+      "Secured 2.4 GHz Wi-Fi and Kasa Smart app",
+      "microSD card for local recording, capacity by version"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our conditional pick for basic fixed indoor monitoring",
+      "recommendation": "We recommend the Kasa EC60 as a simple fixed indoor camera where 1080p, a wide 113-degree view and local recording are sufficient. We would not choose it where 2K detail, person detection, outdoor use or Apple Home and Matter integration are required.",
+      "bestFor": [
+        "Single-room monitoring on a budget-conscious brief",
+        "Wide 113-degree fixed view",
+        "Local recording and display streaming"
+      ],
+      "notFor": [
+        "2K detail or person detection requirements",
+        "Outdoor use",
+        "Apple Home or Matter requirements"
+      ]
+    },
+    "strengths": [
+      "113-degree field of view",
+      "24/7 local recording",
+      "Alexa and Google display streaming",
+      "Two-way audio"
+    ],
+    "considerations": [
+      "1080p at 15 fps",
+      "microSD capacity depends on hardware version",
+      "No person detection evidenced"
+    ],
+    "faqs": [
+      {
+        "question": "Does it record locally?",
+        "answer": "Yes, to microSD; Kasa states up to 256GB on V4.0, card not included."
+      },
+      {
+        "question": "Can it stream to a TV or display?",
+        "answer": "Kasa lists Alexa and Google Assistant displays such as Fire TV, Echo Show and Chromecast."
+      },
+      {
+        "question": "Does it detect people specifically?",
+        "answer": "Person detection is not evidenced for EC60; motion and sound detection are listed."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Resolution",
+        "value": "1080p Full HD, 15 fps"
+      },
+      {
+        "label": "Field of view",
+        "value": "113 degrees"
+      },
+      {
+        "label": "Night vision",
+        "value": "850nm IR up to 30 ft"
+      },
+      {
+        "label": "Storage",
+        "value": "microSD up to 256GB on V4.0, not included"
+      },
+      {
+        "label": "Audio",
+        "value": "Two-way, built-in mic and speaker"
+      },
+      {
+        "label": "Power",
+        "value": "Adapter 100-240VAC in, 5VDC 1.0A out"
+      },
+      {
+        "label": "Dimensions",
+        "value": "2.32 x 1.95 x 3.50 in"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Kasa EC60 official product page",
+        "url": "https://www.kasasmart.com/us/products/security-cameras/kasa-spot-ec60",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://images.prismic.io/kasasmart/68473017-749f-45e7-9bc8-bfe8ca472b6a_01.png?auto=compress,format&rect=0,0,1000,1000&w=1040&h=1040",
+      "alt": "Kasa EC60",
+      "sourceUrl": "https://www.kasasmart.com/us/products/security-cameras/kasa-spot-ec60"
+    }
+  },
+  {
+    "slug": "kasa-kc411s",
+    "title": "Kasa KC411S",
+    "brandSlug": "kasa",
+    "productTypeSlug": "security-camera",
+    "modelNumber": "KC411S",
+    "summary": "We recommend the Kasa KC411S as a 2K indoor pan-tilt camera where tracking, starlight night vision and local recording matter, provided platform integration is confirmed for the exact unit. We would not choose it for outdoor use or on the assumption that KC410S and KC411S specifications are identical in every version.",
+    "ecosystems": [],
+    "protocols": [
+      "Wi-Fi 2.4 GHz"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Platform integration beyond the Kasa app is Unknown from the official KC411S page fetched. Specification caveat: the Kasa US page lists microSD up to 256GB and a 4mm lens, while TP-Link comparison data lists up to 512GB and 4.3mm for KC411S, so exact hardware version governs and storage capacity should be treated as version-dependent. Indoor operating range 0-40C. Compatibility is decided by the TechBoto deterministic checker from the exact model, edition, region, wiring, hub/controller and firmware entered; missing information is Unknown and is never treated as compatible, and compatibility with unlisted platforms and devices is Unknown and should not be assumed.",
+    "setupRequirements": [
+      "Indoor placement with mains outlet for adapter",
+      "Secured 2.4 GHz Wi-Fi and Kasa Smart app",
+      "microSD card, capacity confirmed for hardware version"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for 2K pan-tilt recording, version specs to confirm",
+      "recommendation": "We recommend the Kasa KC411S as a 2K indoor pan-tilt camera where tracking, starlight night vision and local recording matter, provided platform integration is confirmed for the exact unit. We would not choose it for outdoor use or on the assumption that KC410S and KC411S specifications are identical in every version.",
+      "bestFor": [
+        "Detail-conscious indoor monitoring",
+        "Motion tracking and patrol mode",
+        "Local recording with activity zones"
+      ],
+      "notFor": [
+        "Outdoor use",
+        "Guaranteed Matter or Apple Home integration",
+        "Buying on assumed storage capacity without version check"
+      ]
+    },
+    "strengths": [
+      "2K 4MP video with starlight sensor",
+      "360-degree horizontal, 113-degree vertical view",
+      "Person, motion and sound detection",
+      "Local plus optional cloud storage"
+    ],
+    "considerations": [
+      "Storage and lens specs differ between official listings by version",
+      "Platform support Unknown from page fetched",
+      "15 fps frame rate"
+    ],
+    "faqs": [
+      {
+        "question": "What microSD capacity does it support?",
+        "answer": "Version-dependent: Kasa US page lists up to 256GB while TP-Link comparison lists up to 512GB. Confirm the exact unit."
+      },
+      {
+        "question": "Does it support Matter or Apple Home?",
+        "answer": "Unknown from the official page fetched; do not assume either."
+      },
+      {
+        "question": "Is it suitable outdoors?",
+        "answer": "No weather rating is stated and operating range is 0-40C; treat it as indoor."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Resolution",
+        "value": "2K 4MP, 2560 x 1440, 15 fps"
+      },
+      {
+        "label": "View",
+        "value": "360-degree horizontal, 113-degree vertical"
+      },
+      {
+        "label": "Night vision",
+        "value": "Starlight sensor; 850nm IR up to 30 ft"
+      },
+      {
+        "label": "Storage",
+        "value": "microSD, capacity version-dependent (256GB vs 512GB listings)"
+      },
+      {
+        "label": "Audio",
+        "value": "Two-way, built-in mic and speaker"
+      },
+      {
+        "label": "Power",
+        "value": "Adapter 100-240VAC in, 5VDC 1.0A out"
+      },
+      {
+        "label": "Dimensions",
+        "value": "3.2 x 3.2 x 4.4 in"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Kasa KC411S official product page",
+        "url": "https://www.kasasmart.com/us/products/security-cameras/kasa-spot-pan-tilt-kc411s",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://images.prismic.io/kasasmart/b5b99032-87d4-44da-88eb-3bca3b758f5f_KC410S1.0-Kasa+smart-Hero+Image-English-final-01.png?auto=compress,format&rect=0,0,1000,1000&w=1040&h=1040",
+      "alt": "Kasa KC411S",
+      "sourceUrl": "https://www.kasasmart.com/us/products/security-cameras/kasa-spot-pan-tilt-kc411s"
+    }
+  },
+  {
+    "slug": "kasa-kc401",
+    "title": "Kasa KC401",
+    "brandSlug": "kasa",
+    "productTypeSlug": "security-camera",
+    "modelNumber": "KC401",
+    "summary": "We recommend the Kasa KC401 as a fixed indoor 2K camera with person detection and local recording where a single viewpoint is enough. We would not choose it for pan-tilt coverage, outdoor use, or Apple Home and Matter integration, and we would confirm how it differs from KC400 before paying any premium for either.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi 2.4 GHz"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Kasa lists live streaming to Alexa and Google Assistant displays; Apple Home and Matter are Unknown. Official KC401 and KC400 pages state near-identical headline specifications, so any difference between the models is Unknown from the sources fetched. Indoor operating range 0-40C; microSD up to 256GB not included. Compatibility is decided by the TechBoto deterministic checker from the exact model, edition, region, wiring, hub/controller and firmware entered; missing information is Unknown and is never treated as compatible, and compatibility with unlisted platforms and devices is Unknown and should not be assumed.",
+    "setupRequirements": [
+      "Indoor placement with mains outlet",
+      "Secured 2.4 GHz Wi-Fi and Kasa Smart app",
+      "microSD card up to 256GB for local recording"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for fixed indoor 2K monitoring, model difference to confirm",
+      "recommendation": "We recommend the Kasa KC401 as a fixed indoor 2K camera with person detection and local recording where a single viewpoint is enough. We would not choose it for pan-tilt coverage, outdoor use, or Apple Home and Matter integration, and we would confirm how it differs from KC400 before paying any premium for either.",
+      "bestFor": [
+        "Single-room indoor monitoring",
+        "Person detection and activity zones",
+        "Local recording plus display streaming"
+      ],
+      "notFor": [
+        "Pan-tilt or tracking requirements",
+        "Outdoor use",
+        "Apple Home or Matter requirements"
+      ]
+    },
+    "strengths": [
+      "2K video, 106-degree field of view",
+      "Person, motion and sound detection",
+      "24/7 local recording",
+      "Two-way audio"
+    ],
+    "considerations": [
+      "Difference from KC400 is Unknown from official pages",
+      "Fixed lens, 15 fps",
+      "microSD not included"
+    ],
+    "faqs": [
+      {
+        "question": "How does KC401 differ from KC400?",
+        "answer": "Unknown from the official pages fetched, which state near-identical headline specifications. Confirm before choosing on model number alone."
+      },
+      {
+        "question": "Does it record locally?",
+        "answer": "Yes, to microSD up to 256GB, not included; cloud is optional."
+      },
+      {
+        "question": "Can it stream to smart displays?",
+        "answer": "Kasa lists Alexa and Google Assistant supported displays."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Resolution",
+        "value": "2K, 2560 x 1440, 15 fps"
+      },
+      {
+        "label": "Field of view",
+        "value": "106 degrees"
+      },
+      {
+        "label": "Night vision",
+        "value": "850nm IR up to 30 ft"
+      },
+      {
+        "label": "Storage",
+        "value": "microSD up to 256GB, not included"
+      },
+      {
+        "label": "Audio",
+        "value": "Two-way, built-in mic and speaker"
+      },
+      {
+        "label": "Power",
+        "value": "Adapter 100-240VAC in, 5VDC 1.0A out"
+      },
+      {
+        "label": "Dimensions",
+        "value": "2.32 x 1.95 x 3.50 in"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Kasa KC401 official product page",
+        "url": "https://www.kasasmart.com/us/products/security-cameras/kasa-cam-spot-kc401",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://images.prismic.io/kasasmart/f42bbe42-83cf-42fa-b7a3-a7f07187421a_KC400_Product01.jpg?auto=compress,format&rect=0,0,1000,1000&w=1040&h=1040",
+      "alt": "Kasa KC401",
+      "sourceUrl": "https://www.kasasmart.com/us/products/security-cameras/kasa-cam-spot-kc401"
+    }
+  }
+]
