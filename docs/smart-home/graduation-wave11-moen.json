@@ -1,0 +1,647 @@
+[
+  {
+    "slug": "moen-flo-detector",
+    "title": "Moen Flo Detector",
+    "brandSlug": "moen",
+    "productTypeSlug": "leak-detector",
+    "modelNumber": "Flo Detector",
+    "summary": "We recommend the Moen Flo Detector as our pick for standalone spot leak, humidity and temperature alerts, provided you have 2.4 GHz Wi-Fi reaching the detector location and the Moen Flo app. We would choose the SimpliSafe Water Sensor instead if you want leak alerts integrated into a SimpliSafe alarm system rather than a separate app.",
+    "ecosystems": [],
+    "protocols": [
+      "Wi-Fi 2.4 GHz"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Moen states a 2.4 GHz Wi-Fi network and the Moen Flo app are required, and automatic shutoff depends on a separately installed Flo Shutoff. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "2.4 GHz Wi-Fi reaching the detector",
+      "Moen Flo app and account",
+      "Leak-prone placement near sinks or appliances"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our standalone spot leak detector pick",
+      "recommendation": "We recommend the Moen Flo Detector as our pick for standalone spot leak, humidity and temperature alerts, provided you have 2.4 GHz Wi-Fi reaching the detector location and the Moen Flo app. We would choose the SimpliSafe Water Sensor instead if you want leak alerts integrated into a SimpliSafe alarm system rather than a separate app.",
+      "bestFor": [
+        "Sinks, appliances and water heaters",
+        "Humidity and temperature alerts too",
+        "Optional pairing with a Flo Shutoff"
+      ],
+      "notFor": [
+        "5 GHz-only Wi-Fi",
+        "Shutting off water with no Flo Shutoff installed",
+        "Leaks far from the detector spot"
+      ]
+    },
+    "strengths": [
+      "Moisture, humidity, room temperature and battery monitoring",
+      "Customisable alert thresholds in the Moen Flo app",
+      "Can trigger a paired Moen Flo Shutoff to close the water",
+      "About two years battery life depending on alert settings"
+    ],
+    "considerations": [
+      "2.4 GHz Wi-Fi required; it does not support 5 GHz",
+      "Automatic shutoff only if a Flo Shutoff is installed on the main line",
+      "One detector covers one spot"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a hub or shutoff?",
+        "answer": "No. It pairs directly to 2.4 GHz Wi-Fi through the Moen Flo app; a Flo Shutoff is only needed for automatic water shutoff."
+      },
+      {
+        "question": "What battery does it use?",
+        "answer": "One CR123A lithium battery, approximately two years depending on temperature and humidity alert settings."
+      },
+      {
+        "question": "What else does it monitor?",
+        "answer": "Humidity, room temperature and battery level, with customisable alert thresholds."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Wi-Fi",
+        "value": "2.4 GHz required; 5 GHz not supported"
+      },
+      {
+        "label": "Battery",
+        "value": "1x CR123A lithium; approximately 2 years depending on settings"
+      },
+      {
+        "label": "Monitoring",
+        "value": "Moisture, humidity, room temperature, battery level"
+      },
+      {
+        "label": "Alerts",
+        "value": "Moen Flo app notifications at chosen thresholds"
+      },
+      {
+        "label": "Shutoff pairing",
+        "value": "Can trigger a paired Moen Flo Shutoff"
+      },
+      {
+        "label": "App",
+        "value": "Moen Flo app account required"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Moen Flo Detector pairing guide",
+        "url": "https://solutions.moen.com/Moen_Flo_Detector/Internet_Connectivity/Pairing_Your_Smart_Leak_Detector",
+        "official": true
+      },
+      {
+        "title": "Moen Flo Detector battery information",
+        "url": "https://solutions.moen.com/Moen_Flo_Detector/Get_to_know_your_Product/Moen_Flo_Detector_Battery_Information",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://flo.moen.com/cdn/shop/files/5d25889bbe06aa6189d277a966f9ffcb4f11a6f2_700x.jpg?v=1776796649",
+      "alt": "Moen Flo Detector",
+      "sourceUrl": "https://flo.moen.com/products/leak-protection-service-pay-in-full"
+    }
+  },
+  {
+    "slug": "moen-smart-sump-pump-monitor",
+    "title": "Moen Smart Sump Pump Monitor",
+    "brandSlug": "moen",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "Smart Sump Pump Monitor",
+    "summary": "We recommend the Moen Smart Sump Pump Monitor as our pick for turning an existing sump pump into a monitored system, provided the pump plugs directly into the monitor, Wi-Fi reaches the basin, and the 10 ft water-level sensor can be positioned above the highest safe water level. We would choose a backup pump system instead if your main risk is power loss stopping pumping rather than not knowing the pump has failed.",
+    "ecosystems": [],
+    "protocols": [
+      "Wi-Fi"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Moen states the pump must plug directly into the monitor and the level sensor must sit as low as possible above the highest safe water level, aimed only at the water surface. Exact pump rating limits were not verified from an official page for this profile, so treat pump compatibility as Unknown until checked against the manual. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Existing sump pump plugged directly into monitor",
+      "Wi-Fi reaching the basin",
+      "Moen Flo app",
+      "Discharge tube position for the 10 ft level sensor"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our sump pump health-monitoring pick",
+      "recommendation": "We recommend the Moen Smart Sump Pump Monitor as our pick for turning an existing sump pump into a monitored system, provided the pump plugs directly into the monitor, Wi-Fi reaches the basin, and the 10 ft water-level sensor can be positioned above the highest safe water level. We would choose a backup pump system instead if your main risk is power loss stopping pumping rather than not knowing the pump has failed.",
+      "bestFor": [
+        "Real-time basin water-level tracking",
+        "Leak, temperature and humidity alerts",
+        "Backup pump test feature"
+      ],
+      "notFor": [
+        "Pumps that cannot plug directly into the monitor",
+        "Basins with no Wi-Fi coverage",
+        "Replacing a backup pump or battery backup system"
+      ]
+    },
+    "strengths": [
+      "10 ft Smart Water Level Sensor reads basin level continuously",
+      "Alerts by push, email, SMS or phone call depending on setup",
+      "9V battery backup sounds the alarm during power outage",
+      "Periodic backup pump test described by Moen"
+    ],
+    "considerations": [
+      "On 9V backup it will not connect to Wi-Fi or the app",
+      "Intermediary controllers between pump and monitor can cause excessive alerts",
+      "Sensor placement above the highest safe water level is critical"
+    ],
+    "faqs": [
+      {
+        "question": "Does it replace the pump?",
+        "answer": "No. It monitors an existing sump pump system; the pump must plug directly into the monitor."
+      },
+      {
+        "question": "What happens in a power outage?",
+        "answer": "The supplied 9V battery backup keeps level tracking and audible alarm working, but Wi-Fi and app communication stop."
+      },
+      {
+        "question": "How does it sense water level?",
+        "answer": "A 10 ft Smart Water Level Sensor fastened to the discharge tube reads the basin water surface."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Water-level sensor",
+        "value": "10 ft Smart Water Level Sensor"
+      },
+      {
+        "label": "Backup power",
+        "value": "Supplied 9V battery backup for tracking and audible alarm"
+      },
+      {
+        "label": "Alerts",
+        "value": "Push, email, SMS or phone call; siren can be silenced in app"
+      },
+      {
+        "label": "App",
+        "value": "Moen Flo app"
+      },
+      {
+        "label": "Pump connection",
+        "value": "Pump plugged directly into the monitor; no intermediary controller"
+      },
+      {
+        "label": "Backup pump test",
+        "value": "Periodically disables primary pump and watches for level drop"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Smart Water Level Sensor installation",
+        "url": "https://solutions.moen.com/Smart_Sump_Pump_Monitor/Sump_Pump_Monitor%3A_Installation/How_do_I_install_the_Smart_Water_Level_Sensor%3F",
+        "official": true
+      },
+      {
+        "title": "Managing alerts",
+        "url": "https://solutions.moen.com/Smart_Sump_Pump_Monitor/Sump_Pump_Monitor%3A_Tips/Managing_Alerts",
+        "official": true
+      },
+      {
+        "title": "Backup pump test",
+        "url": "https://solutions.moen.com/Smart_Sump_Pump_Monitor/Sump_Pump_Monitor%3A_Tips/Backup_Pump_Test",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.moen.com/cdn/shop/files/s2000es_glam02.webp?v=1793950763&width=1200",
+      "alt": "Moen Smart Sump Pump Monitor",
+      "sourceUrl": "https://fr.moen.ca/dmoen-com/products/Moen/Moen-Smart-Sump-Pump-Monitor/S2000ESUSA"
+    }
+  },
+  {
+    "slug": "moen-smart-faucet",
+    "title": "Moen Smart Faucet",
+    "brandSlug": "moen",
+    "productTypeSlug": "home-automation-device",
+    "modelNumber": "Smart Faucet",
+    "summary": "We recommend the Moen Smart Faucet as our pick for measured, temperature-specific kitchen dispensing by voice, app, sensor or handle, provided you have 2.4 GHz Wi-Fi, the Moen Flo app and a compatible Alexa or Google Assistant setup for voice control. We would choose the Moen Smart Faucet with Motion Control instead if gesture control of temperature and flow matters more than the wider style range.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi 2.4 GHz"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Moen states the Moen Flo app is required to set up voice activation and connect the faucet to Wi-Fi. Faucet styles and finishes are configuration variants counted once in this profile; exact model dimensions and hole fit must be checked per variant. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Kitchen sink and plumbing fit checked for the exact style",
+      "Under-sink control box space",
+      "2.4 GHz Wi-Fi",
+      "Moen Flo app; Alexa or Google Assistant for voice"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our measured-dispensing smart faucet pick",
+      "recommendation": "We recommend the Moen Smart Faucet as our pick for measured, temperature-specific kitchen dispensing by voice, app, sensor or handle, provided you have 2.4 GHz Wi-Fi, the Moen Flo app and a compatible Alexa or Google Assistant setup for voice control. We would choose the Moen Smart Faucet with Motion Control instead if gesture control of temperature and flow matters more than the wider style range.",
+      "bestFor": [
+        "Exact volumes and temperatures by voice",
+        "App presets for repeated tasks",
+        "Handle control remains available"
+      ],
+      "notFor": [
+        "Homes without 2.4 GHz Wi-Fi for smart features",
+        "Anyone wanting a purely mechanical faucet",
+        "Bathroom rather than kitchen use"
+      ]
+    },
+    "strengths": [
+      "Four control methods: voice, app, touchless sensor and handle",
+      "Presets with specified temperature and amount in the app",
+      "Works as a standard faucet without the app",
+      "Six D-cell batteries included, up to 2 years per Moen"
+    ],
+    "considerations": [
+      "Voice and connected features need the app, Wi-Fi and a linked assistant",
+      "Styles and finishes vary; this profile counts the range once, so check the exact model",
+      "Under-sink control box and plumbing fit must be checked before installation"
+    ],
+    "faqs": [
+      {
+        "question": "Does it work without the app?",
+        "answer": "The handle still controls normal flow, but voice and connected smart features need the Moen Flo app and Wi-Fi."
+      },
+      {
+        "question": "Which voice assistants work?",
+        "answer": "Amazon Alexa and Google Assistant, linked through the Moen Flo app."
+      },
+      {
+        "question": "How is it powered?",
+        "answer": "Six D-cell batteries are included and last up to 2 years per Moen."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Control",
+        "value": "Voice, Moen Flo app, touchless sensor, handle"
+      },
+      {
+        "label": "Voice assistants",
+        "value": "Amazon Alexa, Google Assistant"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "2.4 GHz required for smart features"
+      },
+      {
+        "label": "Power",
+        "value": "6x D-cell batteries included; up to 2 years"
+      },
+      {
+        "label": "Presets",
+        "value": "App presets with temperature and amount"
+      },
+      {
+        "label": "Dispensing",
+        "value": "Specific amounts at hot, warm or cold preset temperatures by voice"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Connect Smart Faucet to Moen Flo app",
+        "url": "https://solutions.moen.com/Smart_Faucet-Voice_Activated/Installation/Connect_Smart_Faucet_to_Moen_Flo_app",
+        "official": true
+      },
+      {
+        "title": "Do I need the Moen Flo app?",
+        "url": "https://solutions.moen.com/Smart_Faucet-Voice_Activated/Before_I_Buy/Do_I_Need_the_Moen_Flo_App%3F",
+        "official": true
+      },
+      {
+        "title": "Moen product FAQs",
+        "url": "https://www.moen.com/pages/faqs",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://solutions.moen.com/@api/deki/files/177938/Snag_1095ed0.png?revision=1",
+      "alt": "Moen Smart Faucet",
+      "sourceUrl": "https://solutions.moen.com/Smart_Faucet-Voice_Activated"
+    }
+  },
+  {
+    "slug": "moen-smart-faucet-motion-control",
+    "title": "Moen Smart Faucet with Motion Control",
+    "brandSlug": "moen",
+    "productTypeSlug": "home-automation-device",
+    "modelNumber": "Smart Faucet with Motion Control",
+    "summary": "We recommend the Moen Smart Faucet with Motion Control as our pick for fully touchless temperature and flow control at the kitchen sink, provided you will connect it to the Moen Flo app and home Wi-Fi so the motion sensor is enabled and fine-tuned. We would choose the standard Moen Smart Faucet instead if a simple wave on/off sensor plus voice and app control is enough.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi 2.4 GHz"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Moen states motion control is enabled after app and Wi-Fi connection and fine tuning. Handle-free and handled styles are configuration variants counted once; check exact model plumbing and mounting fit. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Kitchen sink and plumbing fit checked for the exact style",
+      "Moen Flo app and home Wi-Fi for motion enablement",
+      "Under-sink space for control box and batteries or adapter"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our gesture-controlled smart faucet pick",
+      "recommendation": "We recommend the Moen Smart Faucet with Motion Control as our pick for fully touchless temperature and flow control at the kitchen sink, provided you will connect it to the Moen Flo app and home Wi-Fi so the motion sensor is enabled and fine-tuned. We would choose the standard Moen Smart Faucet instead if a simple wave on/off sensor plus voice and app control is enough.",
+      "bestFor": [
+        "Gesture control of hot, warm, cold and off",
+        "Handled and handle-free styles",
+        "Voice and app control on handled versions"
+      ],
+      "notFor": [
+        "Homes unwilling to connect the faucet to Wi-Fi",
+        "Anyone preferring only a manual handle",
+        "Bathroom rather than kitchen use"
+      ]
+    },
+    "strengths": [
+      "Swipe left for hot, right for cold, down for warm, push toward sensor for off",
+      "Handled version adds voice, app and handle control",
+      "Battery powered with six D cells and AC adapter included",
+      "Two handle-free models and four handled styles stated by Moen"
+    ],
+    "considerations": [
+      "Motion sensor cannot initiate flow until connected to app and Wi-Fi and fine-tuned",
+      "Styles counted once here; exact model fit must be checked",
+      "Gesture control needs deliberate hand movements near the sensor"
+    ],
+    "faqs": [
+      {
+        "question": "What are the gestures?",
+        "answer": "Swipe left for hot, right for cold, down for warm, and push toward the sensor to turn water off."
+      },
+      {
+        "question": "Does motion control need Wi-Fi?",
+        "answer": "Yes. Moen states the sensor is enabled once the faucet is connected to the Moen Flo app and home Wi-Fi and runs fine tuning."
+      },
+      {
+        "question": "How is it powered?",
+        "answer": "Six D-cell batteries are included and an AC adapter is also included; no electrical work is required per Moen."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Gestures",
+        "value": "Left hot, right cold, down warm, push toward sensor off"
+      },
+      {
+        "label": "Styles",
+        "value": "Two handle-free models and four styles with a handle"
+      },
+      {
+        "label": "Control",
+        "value": "Motion, plus voice, app and handle on handled version"
+      },
+      {
+        "label": "Power",
+        "value": "6x D-cell batteries included; AC adapter included"
+      },
+      {
+        "label": "Voice assistants",
+        "value": "Amazon Alexa, Google Assistant on handled version"
+      },
+      {
+        "label": "App",
+        "value": "Moen Flo app and Wi-Fi required to enable motion control"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Smart Faucet with Motion Control",
+        "url": "https://solutions.moen.com/Smart_Faucet-Voice_Activated/FAQ's/Smart_Faucet_with_Motion_Control",
+        "official": true
+      },
+      {
+        "title": "Do I need the Moen Flo app?",
+        "url": "https://solutions.moen.com/Smart_Faucet-Voice_Activated/Before_I_Buy/Do_I_Need_the_Moen_Flo_App%3F",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.moen.com/cdn/shop/files/s7235evc_831db358-e05b-4308-8a9b-c39a7f194424.webp?v=1796117258&width=1200",
+      "alt": "Moen Smart Faucet with Motion Control",
+      "sourceUrl": "https://fr.moen.ca/dmoen-com/products/Sinema/Sinema-Chrome-Motion-Control-Smart-Kitchen-One-Handle-High-Arc-Pulldown-Faucet/S7235EV2C"
+    }
+  },
+  {
+    "slug": "moen-smart-shower",
+    "title": "Moen Smart Shower",
+    "brandSlug": "moen",
+    "productTypeSlug": "home-automation-device",
+    "modelNumber": "Smart Shower",
+    "summary": "We recommend the Moen Smart Shower as our pick for precise digital shower temperature and outlet control, provided your remodel can take the matching two-outlet S3102 or four-outlet S3104 valve, AC power on a GFCI circuit, and professional plumbing installation. We would choose a conventional thermostatic shower valve instead if you cannot open walls for the digital valve and data cable.",
+    "ecosystems": [
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Moen states the valve works with one controller, controller and valve outlet counts must match, and the system is approved for US and Canada use. Professional plumbing and electrical checks are required before specifying it. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Matching S3102 or S3104 digital valve",
+      "AC power on GFCI circuit",
+      "Wall access for valve and 30 ft data cable",
+      "Professional plumber",
+      "App and Wi-Fi for remote and voice features"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our digital temperature-control shower pick",
+      "recommendation": "We recommend the Moen Smart Shower as our pick for precise digital shower temperature and outlet control, provided your remodel can take the matching two-outlet S3102 or four-outlet S3104 valve, AC power on a GFCI circuit, and professional plumbing installation. We would choose a conventional thermostatic shower valve instead if you cannot open walls for the digital valve and data cable.",
+      "bestFor": [
+        "Exact temperature presets",
+        "Two or four outlet configurations",
+        "App, voice and in-shower controller"
+      ],
+      "notFor": [
+        "Retrofits with no wall access for the valve",
+        "Homes outside approved US and Canada use",
+        "Multiple wall controllers on one valve"
+      ]
+    },
+    "strengths": [
+      "Thermostatic digital valve maintains chosen temperature",
+      "Two controller presets plus up to 10 more in the app",
+      "Warm-up mode pauses flow at preset temperature",
+      "30 ft data cable between valve and controller"
+    ],
+    "considerations": [
+      "Valve, controller and shower fixtures are separate parts of one system; outlet configurations counted once here",
+      "AC power required; battery backup is a separate kit",
+      "Approved for US and Canada use per Moen; other regions Unknown"
+    ],
+    "faqs": [
+      {
+        "question": "How many outlets can it control?",
+        "answer": "Two with the S3102 valve or four with the S3104 valve; the controller must match the valve."
+      },
+      {
+        "question": "What temperature range does it allow?",
+        "answer": "60-120 F, factory maximum 115 F adjustable to 120 F in the app."
+      },
+      {
+        "question": "Does it need mains power?",
+        "answer": "Yes. Standard operation is AC, plugged into a 110V GFCI circuit; a battery backup kit is optional."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Valves",
+        "value": "S3102 two-outlet (9 gpm at 45 psi) or S3104 four-outlet (14 gpm at 45 psi)"
+      },
+      {
+        "label": "Outlet size",
+        "value": "1/2 inch on both valves"
+      },
+      {
+        "label": "Temperature",
+        "value": "60-120 F; factory max 115 F, adjustable to 120 F in app"
+      },
+      {
+        "label": "Controller",
+        "value": "5-inch non-touch LCD with tactile buttons; one controller per valve"
+      },
+      {
+        "label": "Cable",
+        "value": "30 ft data cable valve to controller"
+      },
+      {
+        "label": "Power",
+        "value": "AC on GFCI circuit; optional battery backup kit 179573"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Moen product FAQs",
+        "url": "https://www.moen.com/pages/faqs",
+        "official": true
+      },
+      {
+        "title": "Smart Shower FAQs",
+        "url": "https://solutions.moen.com/Article_Library/FAQ's",
+        "official": true
+      },
+      {
+        "title": "Using the controller",
+        "url": "https://solutions.moen.com/Article_Library/Using_the_Controller",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.moen.com/cdn/shop/files/ts3302bl_preset1.webp?v=1792651119&width=2000",
+      "alt": "Moen Smart Shower",
+      "sourceUrl": "https://fr.moen.ca/dmoen-com/products/Moen/Moen-Matte-Black-Smart-Shower-2-Outlet-Shower-Controller-In/TS3302BL"
+    }
+  },
+  {
+    "slug": "moen-smart-wireless-soil-sensor",
+    "title": "Moen Smart Wireless Soil Sensor",
+    "brandSlug": "moen",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "Smart Wireless Soil Sensor",
+    "summary": "We recommend the Moen Smart Wireless Soil Sensor as our pick for zone-level soil moisture adjustment on a Moen Smart Sprinkler Controller, provided you place at least one sensor per zone within the recommended 245 feet of the controller and bury it flush with the ground. We would choose the Rachio Smart Hose Timer Valve instead if you water by hose and have no in-ground sprinkler controller.",
+    "ecosystems": [],
+    "protocols": [
+      "Wireless (to Smart Sprinkler Controller)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Moen states the sensor pairs with the Smart Sprinkler Controller and is added per zone in the Moen Flo app. Controller power or Wi-Fi loss stops sensor communication. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Moen Smart Sprinkler Controller",
+      "Moen Flo app",
+      "One sensor per zone recommended",
+      "Position within 245 ft of controller where possible"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our zone soil-moisture pick for Moen sprinkler systems",
+      "recommendation": "We recommend the Moen Smart Wireless Soil Sensor as our pick for zone-level soil moisture adjustment on a Moen Smart Sprinkler Controller, provided you place at least one sensor per zone within the recommended 245 feet of the controller and bury it flush with the ground. We would choose the Rachio Smart Hose Timer Valve instead if you water by hose and have no in-ground sprinkler controller.",
+      "bestFor": [
+        "Moisture readings at three depths",
+        "No buried sensor cables",
+        "Automatic zone watering adjustment"
+      ],
+      "notFor": [
+        "Use without a Moen Smart Sprinkler Controller",
+        "Sensors beyond reliable controller range",
+        "Standalone soil readings with no irrigation system"
+      ]
+    },
+    "strengths": [
+      "Measures soil moisture and temperature at 1, 3 and 5 inch depths",
+      "Inserted flush with the ground for mower clearance",
+      "Threshold control adjusts watering by zone",
+      "Six-year battery life stated in Moen material"
+    ],
+    "considerations": [
+      "Requires the Moen Smart Sprinkler Controller; it is not a standalone sensor",
+      "Walls, cement and trees weaken signal; below-grade controllers reduce range",
+      "At least one sensor per zone is recommended, so multi-zone yards need several"
+    ],
+    "faqs": [
+      {
+        "question": "Does it work without the controller?",
+        "answer": "No. It pairs with the Moen Smart Sprinkler Controller, which adjusts zone watering from its readings."
+      },
+      {
+        "question": "What does it measure?",
+        "answer": "Soil moisture and temperature at 1, 3 and 5 inch depths."
+      },
+      {
+        "question": "How far can it be from the controller?",
+        "answer": "Moen recommends no further than 245 feet for optimal performance; obstructions weaken the signal."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Measurement depths",
+        "value": "1, 3 and 5 inches"
+      },
+      {
+        "label": "Measures",
+        "value": "Soil moisture and temperature"
+      },
+      {
+        "label": "Installation",
+        "value": "Inserted flush with the ground; no buried cables"
+      },
+      {
+        "label": "Recommended range",
+        "value": "Within 245 ft of controller"
+      },
+      {
+        "label": "Battery",
+        "value": "Six-year battery life stated in Moen material"
+      },
+      {
+        "label": "Pairing",
+        "value": "Tap to controller magnet, then add in Moen Flo app Sensors tab"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Pairing the Smart Wireless Soil Sensor",
+        "url": "https://solutions.moen.com/Smart_Sprinkler/Installation/How_do_I_pair_my_Smart_Wireless_Soil_Sensor%3F",
+        "official": true
+      },
+      {
+        "title": "Zone configuration",
+        "url": "https://solutions.moen.com/Smart_Sprinkler/Tips/Zone_Configuration",
+        "official": true
+      },
+      {
+        "title": "Moen smart home overview",
+        "url": "https://www.moen.ca/inspiration/smart-home/build-your-dream-smart-home",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.moen.com/cdn/shop/files/WISNS002G1_bundle.webp?v=1792651910&width=1200",
+      "alt": "Moen Smart Wireless Soil Sensor",
+      "sourceUrl": "https://shop.moen.com/products/wisns002g1usa"
+    }
+  }
+]

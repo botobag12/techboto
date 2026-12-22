@@ -1,0 +1,2017 @@
+[
+  {
+    "slug": "ge-cync-paddle-dimmer-smart-switch",
+    "title": "Cync Paddle Dimmer Smart Switch",
+    "brandSlug": "ge-cync",
+    "productTypeSlug": "smart-dimmer",
+    "modelNumber": "Paddle Dimmer",
+    "summary": "We recommend the Cync Paddle Dimmer Smart Switch as our pick for making a traditional dimmable circuit smart with Matter, provided your wall box has the required neutral and ground wires, your load stays within GE's stated limit, and your bulbs are on GE's compatibility guidance. We would choose the Cync Keypad Dimmer Smart Switch instead if you want built-in scene buttons at the wall.",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "apple-home",
+      "smartthings",
+      "matter"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth",
+      "Matter"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "GE states this Matter switch connects to Amazon Alexa, Google Assistant, Apple Home and Samsung SmartThings with no hub, and works in single-pole, 3-way and 4-way circuits using the included traveler wire or virtual multi-way links between Cync switches. A neutral wire and a ground wire are mandatory, so older wiring without a neutral is not a fit; bulb compatibility must be checked before purchase, and dimming behaviour with unlisted bulbs is Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Neutral and ground wires in the wall box",
+      "2.4 GHz Wi-Fi network",
+      "Cync app for setup, schedules and scenes",
+      "Dimmable LED or incandescent bulbs checked against GE guidance"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our Matter paddle dimmer pick for wired circuits",
+      "recommendation": "We recommend the Cync Paddle Dimmer Smart Switch as our pick for making a traditional dimmable circuit smart with Matter, provided your wall box has the required neutral and ground wires, your load stays within GE's stated limit, and your bulbs are on GE's compatibility guidance. We would choose the Cync Keypad Dimmer Smart Switch instead if you want built-in scene buttons at the wall.",
+      "bestFor": [
+        "Matter control across the four major platforms",
+        "One switch makes a whole multi-way circuit smart",
+        "Keeping schedules alive with Cync smart bulbs on the circuit"
+      ],
+      "notFor": [
+        "Homes without a neutral wire",
+        "Loads above GE's stated 450W / 3.75A limit",
+        "Anyone wanting scene buttons on the switch itself"
+      ]
+    },
+    "strengths": [
+      "Smooth dimming for most dimmable LED and incandescent bulbs, per GE",
+      "Single-pole, 3-way and 4-way support from one smart switch",
+      "Matter plus Alexa, Google, Apple Home and SmartThings, hub-free",
+      "Schedules, scenes and out-of-home control in the Cync app"
+    ],
+    "considerations": [
+      "Neutral and ground wires are both required",
+      "Exact bulb pairing matters; check GE compatibility first",
+      "Indoor, dry-location use only"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a hub?",
+        "answer": "No. GE states the built-in Wi-Fi and Matter connection work without a hub."
+      },
+      {
+        "question": "Can one switch control a 3-way circuit?",
+        "answer": "Yes. GE states one Paddle Dimmer makes an entire single-pole, 3-way or 4-way circuit smart, using the included traveler wire or virtual links."
+      },
+      {
+        "question": "What wiring is mandatory?",
+        "answer": "A neutral wire and a ground wire are required, and smart control needs 2.4 GHz Wi-Fi."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Load capacity",
+        "value": "450W, 3.75A (GE stated)"
+      },
+      {
+        "label": "Voltage",
+        "value": "120V"
+      },
+      {
+        "label": "Install type",
+        "value": "5-wire, neutral and ground required"
+      },
+      {
+        "label": "Circuits",
+        "value": "Single-pole, 3-way, 4-way"
+      },
+      {
+        "label": "Wireless",
+        "value": "Wi-Fi, Bluetooth, Matter"
+      },
+      {
+        "label": "Warranty",
+        "value": "2-year Cync warranty"
+      },
+      {
+        "label": "GE SKU",
+        "value": "93131905"
+      }
+    ],
+    "sources": [
+      {
+        "title": "GE Lighting Store product page",
+        "url": "https://shop.gelighting.com/products/ge-cync-paddle-dimmer-smart-switch-neutral-traveler-wire-1-pack",
+        "official": true
+      },
+      {
+        "title": "GE Lighting Matter smart switches press release",
+        "url": "https://www.gelighting.com/pressroom/new-matter-compatible-smart-switches",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://shop.gelighting.com/cdn/shop/files/93131905_Bulb.jpg?v=1771963150",
+      "alt": "Cync Paddle Dimmer Smart Switch",
+      "sourceUrl": "https://shop.gelighting.com/products/ge-cync-paddle-dimmer-smart-switch-neutral-traveler-wire-1-pack"
+    }
+  },
+  {
+    "slug": "ge-cync-smart-thermostat",
+    "title": "Cync Smart Thermostat",
+    "brandSlug": "ge-cync",
+    "productTypeSlug": "smart-thermostat",
+    "modelNumber": "Smart Thermostat",
+    "summary": "We recommend the Cync Smart Thermostat as our pick for a hub-free Alexa or Google Home thermostat with room-sensor scheduling, provided your HVAC system is a conventional or heat-pump system within GE's stated stage limits and you can power it from a C-wire or the included Power Extender Kit. We would choose the Google Nest Learning Thermostat instead if Matter or learning features matter more than Cync room sensors.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "GE states compatibility with most residential heating and cooling systems, conventional 2H/2C and heat pump 4H/2C on its specification sheet, with Alexa and Google Assistant voice control and no hub. Humidifiers, dehumidifiers and vents are not supported. Matter, Apple Home and SmartThings control are not stated on the current GE product page, so they are Unknown and must not be assumed; exact HVAC wiring must be verified before installation. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "C-wire, or included Power Extender Kit for 3- and 4-wire installs",
+      "2.4 GHz Wi-Fi network",
+      "Cync app for schedules and eco mode",
+      "HVAC system within GE's stated stage limits"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our Cync thermostat pick, with a C-wire condition",
+      "recommendation": "We recommend the Cync Smart Thermostat as our pick for a hub-free Alexa or Google Home thermostat with room-sensor scheduling, provided your HVAC system is a conventional or heat-pump system within GE's stated stage limits and you can power it from a C-wire or the included Power Extender Kit. We would choose the Google Nest Learning Thermostat instead if Matter or learning features matter more than Cync room sensors.",
+      "bestFor": [
+        "Alexa and Google Home homes already using Cync",
+        "Room-by-room schedules with optional Cync sensors",
+        "Homes without a C-wire that can use the included kit"
+      ],
+      "notFor": [
+        "Systems needing humidifier, dehumidifier or vent control",
+        "Anyone requiring stated Matter or Apple Home support",
+        "HVAC stages beyond GE's stated limits"
+      ]
+    },
+    "strengths": [
+      "ENERGY STAR certified with eco mode and usage history",
+      "Up to 10 program periods per day",
+      "Included Power Extender Kit for no-C-wire installs",
+      "Supports up to six optional room temperature sensors"
+    ],
+    "considerations": [
+      "No humidifier, dehumidifier or vent support",
+      "Matter is not stated on the current GE page: Unknown",
+      "Power Extender Kit may need fitting inside the HVAC system"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a C-wire?",
+        "answer": "The thermostat needs C-wire power, but GE includes a Power Extender Kit for 3- and 4-wire installations without one."
+      },
+      {
+        "question": "Which voice platforms are stated?",
+        "answer": "GE states Amazon Alexa and Google Assistant. Matter and Apple Home are not stated, so treat them as Unknown."
+      },
+      {
+        "question": "How many room sensors can it use?",
+        "answer": "GE states up to six wireless room temperature sensors can be configured with one thermostat."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "System support",
+        "value": "Conventional 2H/2C, heat pump 4H/2C (GE specification sheet)"
+      },
+      {
+        "label": "Power",
+        "value": "24V AC, C-wire or included Power Extender Kit"
+      },
+      {
+        "label": "Display",
+        "value": "Always-on backlit LCD, buttons and app control"
+      },
+      {
+        "label": "Program periods",
+        "value": "Up to 10 per day"
+      },
+      {
+        "label": "Wireless",
+        "value": "Wi-Fi (2.4 GHz only) and Bluetooth"
+      },
+      {
+        "label": "Certification",
+        "value": "ENERGY STAR certified"
+      },
+      {
+        "label": "Warranty",
+        "value": "2-year Cync warranty"
+      }
+    ],
+    "sources": [
+      {
+        "title": "GE Lighting Store product page",
+        "url": "https://shop.gelighting.com/products/ge-cync-smart-thermostat-1-pack",
+        "official": true
+      },
+      {
+        "title": "GE Lighting thermostat specification sheet",
+        "url": "https://fr-ca.gelighting.com/sites/default/files/products/qvicoir42hhtsddm0nvf.pdf",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://shop.gelighting.com/cdn/shop/files/93129894_Bulb_3.jpg?v=1734442966",
+      "alt": "Cync Smart Thermostat",
+      "sourceUrl": "https://shop.gelighting.com/products/ge-cync-smart-thermostat-1-pack"
+    }
+  },
+  {
+    "slug": "ge-cync-room-temperature-sensor",
+    "title": "Cync Room Temperature Sensor",
+    "brandSlug": "ge-cync",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "Room Temperature Sensor",
+    "summary": "We recommend the Cync Room Temperature Sensor as our pick for fixing hot and cold spots in a Cync thermostat home, provided you already own or are buying the Cync Smart Thermostat it exclusively pairs with and can place it within GE's stated Bluetooth range. We would choose relying on the thermostat's built-in sensor instead if your rooms already hold an even temperature.",
+    "ecosystems": [],
+    "protocols": [
+      "Bluetooth"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "GE states this sensor is only compatible with the Cync Smart Thermostat, sold separately, communicating by Bluetooth with a recommended placement within 25-30 ft of the thermostat and up to 40 ft in open air. Standalone use, other thermostat brands and voice-platform control of the sensor itself are not stated, so they are Unknown; up to six sensors can be configured per thermostat. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Cync Smart Thermostat (sold separately)",
+      "Placement within 25-30 ft of the thermostat recommended",
+      "Cync app for sensor schedules",
+      "Included screw or adhesive mounting"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our add-on pick for Cync thermostat hot spots",
+      "recommendation": "We recommend the Cync Room Temperature Sensor as our pick for fixing hot and cold spots in a Cync thermostat home, provided you already own or are buying the Cync Smart Thermostat it exclusively pairs with and can place it within GE's stated Bluetooth range. We would choose relying on the thermostat's built-in sensor instead if your rooms already hold an even temperature.",
+      "bestFor": [
+        "Bedrooms and offices that run hotter or colder than the hallway",
+        "Sensor-based schedules by time of day",
+        "Homes already committed to the Cync thermostat"
+      ],
+      "notFor": [
+        "Anyone without a Cync Smart Thermostat",
+        "Outdoor temperature sensing",
+        "Rooms far beyond Bluetooth range of the thermostat"
+      ]
+    },
+    "strengths": [
+      "Measures temperature and humidity in real time",
+      "Sensor schedules can drive heating and cooling by room",
+      "Screw or adhesive mounting included",
+      "Up to six sensors per thermostat"
+    ],
+    "considerations": [
+      "Works only with the Cync Smart Thermostat",
+      "Bluetooth range limits placement",
+      "Battery powered, so replacements are part of ownership"
+    ],
+    "faqs": [
+      {
+        "question": "Does it work on its own?",
+        "answer": "No. GE states it is only compatible with the Cync Smart Thermostat, sold separately."
+      },
+      {
+        "question": "How far can it be from the thermostat?",
+        "answer": "GE recommends 25-30 ft, supporting up to 40 ft in open air; walls and interference reduce range."
+      },
+      {
+        "question": "What battery does it use?",
+        "answer": "GE lists a CR2032 battery, included."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Compatibility",
+        "value": "Cync Smart Thermostat only"
+      },
+      {
+        "label": "Measures",
+        "value": "Temperature and humidity"
+      },
+      {
+        "label": "Wireless",
+        "value": "Bluetooth"
+      },
+      {
+        "label": "Battery",
+        "value": "CR2032, included"
+      },
+      {
+        "label": "Mounting",
+        "value": "Screw or adhesive tape included"
+      },
+      {
+        "label": "Maximum sensors",
+        "value": "6 per thermostat"
+      },
+      {
+        "label": "Warranty",
+        "value": "2-year Cync warranty"
+      }
+    ],
+    "sources": [
+      {
+        "title": "GE Lighting Store product page",
+        "url": "https://shop.gelighting.com/products/ge-cync-room-temperature-sensor-1-pack",
+        "official": true
+      },
+      {
+        "title": "GE Lighting product page",
+        "url": "https://www.gelighting.com/led-lights/bulbs/ge-cync-smart-temperature-sensors-smart-wifi-thermostat-sensors-humidity-sensor",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://shop.gelighting.com/cdn/shop/files/93129901_Bulb.jpg?v=1734443022",
+      "alt": "Cync Room Temperature Sensor",
+      "sourceUrl": "https://shop.gelighting.com/products/ge-cync-room-temperature-sensor-1-pack"
+    }
+  },
+  {
+    "slug": "ge-cync-indoor-smart-camera",
+    "title": "Cync Indoor Smart Camera",
+    "brandSlug": "ge-cync",
+    "productTypeSlug": "security-camera",
+    "modelNumber": "Indoor Smart Camera",
+    "summary": "We recommend the Cync Indoor Smart Camera as our pick for a plug-in indoor camera with a physical privacy shutter, provided you accept cloud or microSD clip recording rather than included storage and only need Alexa or Google voice pairing. We would choose the Cync Outdoor Smart Camera instead if the camera must live outside.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "GE states 1080p video, night vision, two-way audio and motion, sound and people detection alerts in the Cync app, with Alexa and Google Assistant pairing. Clip recording needs a Cam Cync subscription or a microSD card up to 128GB sold separately; without either, GE states live view, two-way talk and alert filtering still work. Matter, Apple Home and SmartThings are not stated, so they are Unknown, and the camera is not outdoor rated. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Indoor power outlet within the 9 ft cord reach",
+      "Wi-Fi network and Cync app",
+      "microSD card up to 128GB or Cam Cync subscription for clip recording"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our privacy-shutter pick for indoor monitoring",
+      "recommendation": "We recommend the Cync Indoor Smart Camera as our pick for a plug-in indoor camera with a physical privacy shutter, provided you accept cloud or microSD clip recording rather than included storage and only need Alexa or Google voice pairing. We would choose the Cync Outdoor Smart Camera instead if the camera must live outside.",
+      "bestFor": [
+        "Rooms where a physical privacy shutter matters",
+        "Continuous plug-in power with no battery charging",
+        "Local microSD recording without a subscription"
+      ],
+      "notFor": [
+        "Outdoor mounting",
+        "Anyone expecting included clip storage",
+        "Homes requiring stated Apple Home or Matter camera support"
+      ]
+    },
+    "strengths": [
+      "Built-in privacy shutter disables camera and microphone",
+      "1080p HD with night vision and two-way audio",
+      "Cloud or local microSD storage options",
+      "Motion, sound and people detection alerts"
+    ],
+    "considerations": [
+      "Clip recording needs a subscription or separate microSD card",
+      "Indoor use only, not outdoor rated",
+      "Corded power limits placement"
+    ],
+    "faqs": [
+      {
+        "question": "Can it record without a subscription?",
+        "answer": "Yes, with a microSD card up to 128GB sold separately; GE states live view and alerts work without either option."
+      },
+      {
+        "question": "What does the privacy shutter do?",
+        "answer": "GE states it disables both the microphone and the camera."
+      },
+      {
+        "question": "Is it suitable outdoors?",
+        "answer": "No. GE lists it as not outdoor rated; choose the outdoor model instead."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Resolution",
+        "value": "1080p HD"
+      },
+      {
+        "label": "Night vision range",
+        "value": "26 ft (GE stated)"
+      },
+      {
+        "label": "Motion detection distance",
+        "value": "Max 25 ft (GE stated)"
+      },
+      {
+        "label": "Storage",
+        "value": "Cloud or microSD up to 128GB, card sold separately"
+      },
+      {
+        "label": "Power",
+        "value": "Plug-in AC adapter, 9 ft cord, 5W, 120V"
+      },
+      {
+        "label": "Audio",
+        "value": "Two-way"
+      },
+      {
+        "label": "Warranty",
+        "value": "2-year Cync warranty"
+      }
+    ],
+    "sources": [
+      {
+        "title": "GE Lighting Store product page",
+        "url": "https://shop.gelighting.com/products/cync-indoor-smart-wired-camera-ge-lighting-store",
+        "official": true
+      },
+      {
+        "title": "GE Lighting cameras range page",
+        "url": "https://www.gelighting.com/smart-home/cameras",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://shop.gelighting.com/cdn/shop/files/93128850_3D_Packaging.jpg?v=1734701527",
+      "alt": "Cync Indoor Smart Camera",
+      "sourceUrl": "https://shop.gelighting.com/products/cync-indoor-smart-wired-camera-ge-lighting-store"
+    }
+  },
+  {
+    "slug": "ge-cync-outdoor-smart-camera",
+    "title": "Cync Outdoor Smart Camera",
+    "brandSlug": "ge-cync",
+    "productTypeSlug": "security-camera",
+    "modelNumber": "Outdoor Smart Camera",
+    "summary": "We recommend the Cync Outdoor Smart Camera as our pick for a weather-resistant Cync camera with person detection, provided you choose deliberately between the wired and battery versions and accept cloud or microSD clip recording. We would choose the Cync Indoor Smart Camera instead if a physical privacy shutter matters more than outdoor class.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "GE sells wired and battery versions under this name, so the exact version must be checked: the wired model plugs in continuously, while the battery model uses a rechargeable pack and an optional solar panel accessory sold separately that only fits the battery camera. GE states 2K video, night vision, two-way audio and motion/person detection with Alexa and Google Assistant pairing. Matter, Apple Home and SmartThings are not stated, so they are Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Wired or battery version chosen for your mounting point",
+      "Wi-Fi coverage at the mounting point and Cync app",
+      "microSD card up to 128GB or cloud plan for clip recording",
+      "Optional solar panel only for the battery version"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our outdoor Cync camera pick, version choice first",
+      "recommendation": "We recommend the Cync Outdoor Smart Camera as our pick for a weather-resistant Cync camera with person detection, provided you choose deliberately between the wired and battery versions and accept cloud or microSD clip recording. We would choose the Cync Indoor Smart Camera instead if a physical privacy shutter matters more than outdoor class.",
+      "bestFor": [
+        "Driveways and doors needing person detection alerts",
+        "Homes wanting wired continuous power outdoors",
+        "Battery placement where wiring is impractical"
+      ],
+      "notFor": [
+        "Anyone needing a physical privacy shutter",
+        "Buyers who will not check wired versus battery version",
+        "Homes requiring stated Matter or Apple Home support"
+      ]
+    },
+    "strengths": [
+      "2K resolution with night vision and two-way audio",
+      "Weather-resistant outdoor class, IP65 on GE's specification sheet",
+      "Wired and battery versions to suit the mounting point",
+      "Cloud or local microSD storage options"
+    ],
+    "considerations": [
+      "Two versions share one name; exact model check is mandatory",
+      "Clip recording needs a subscription or separate microSD card",
+      "Solar panel is a separate accessory for the battery version only"
+    ],
+    "faqs": [
+      {
+        "question": "Wired or battery: which should I choose?",
+        "answer": "Choose wired for continuous power where an outlet is reachable, and battery where it is not; GE states the optional solar panel only fits the battery camera."
+      },
+      {
+        "question": "What storage does it support?",
+        "answer": "GE states cloud storage or a microSD card up to 128GB, sold separately."
+      },
+      {
+        "question": "Does it support Matter?",
+        "answer": "Matter is not stated by GE for this camera, so treat it as Unknown."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Resolution",
+        "value": "2K (2304 x 1296 main stream on GE specification sheet)"
+      },
+      {
+        "label": "Viewing angle",
+        "value": "140 degrees diagonal (GE specification sheet)"
+      },
+      {
+        "label": "Night vision range",
+        "value": "25 ft (GE stated)"
+      },
+      {
+        "label": "Weather class",
+        "value": "IP65, indoor/outdoor (GE specification sheet)"
+      },
+      {
+        "label": "Storage",
+        "value": "Cloud or microSD up to 128GB, card sold separately"
+      },
+      {
+        "label": "Versions",
+        "value": "Wired plug-in or rechargeable battery"
+      },
+      {
+        "label": "Warranty",
+        "value": "2-year Cync warranty"
+      }
+    ],
+    "sources": [
+      {
+        "title": "GE Lighting Store product page",
+        "url": "https://shop.gelighting.com/products/ge-cync-outdoor-smart-camera-1-pack",
+        "official": true
+      },
+      {
+        "title": "GE Lighting camera specification sheet",
+        "url": "https://fr-ca.gelighting.com/sites/default/files/products/sjwwhqe12g263pqyovnc.pdf",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://shop.gelighting.com/cdn/shop/files/93129825_3D_Packaging.jpg?v=1734701574",
+      "alt": "Cync Outdoor Smart Camera",
+      "sourceUrl": "https://shop.gelighting.com/products/ge-cync-outdoor-smart-camera-1-pack"
+    }
+  },
+  {
+    "slug": "ge-cync-indoor-smart-plug",
+    "title": "Cync Indoor Smart Plug",
+    "brandSlug": "ge-cync",
+    "productTypeSlug": "smart-plug",
+    "modelNumber": "Indoor Smart Plug",
+    "summary": "We recommend the current Matter version of the Cync Indoor Smart Plug as our pick for hub-free on/off control across Alexa, Google Home, Apple Home and SmartThings, provided the exact unit carries the Matter badge and your load stays within GE's 15A limit. We would choose the Cync Outdoor Smart Plug instead if you need two independently controlled outdoor outlets.",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "apple-home",
+      "smartthings",
+      "matter"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth",
+      "Matter"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "GE's current store listing states Matter compatibility with direct connection to Amazon Alexa, Google Assistant, Samsung SmartThings and Apple Home, plus Cync app scheduling and out-of-home control with no hub. Older non-Matter versions exist and GE has stated previously produced Cync products were not planned to receive retroactive Matter updates, so the exact model and Matter badge must be checked; an unbadged unit's Matter support is Unknown. It is on/off only and does not dim. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Standard 3-prong indoor socket",
+      "2.4 GHz Wi-Fi network",
+      "Load within GE's stated 15A / 1800W limit",
+      "Matter-badge version if Matter control is required"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our Matter indoor plug pick, badge check required",
+      "recommendation": "We recommend the current Matter version of the Cync Indoor Smart Plug as our pick for hub-free on/off control across Alexa, Google Home, Apple Home and SmartThings, provided the exact unit carries the Matter badge and your load stays within GE's 15A limit. We would choose the Cync Outdoor Smart Plug instead if you need two independently controlled outdoor outlets.",
+      "bestFor": [
+        "Matter homes wanting one plug for four platforms",
+        "Scheduling lamps, fans and small appliances",
+        "Fixtures where smart bulbs do not fit"
+      ],
+      "notFor": [
+        "Outdoor use",
+        "Dimming control of any kind",
+        "Loads above GE's stated limit"
+      ]
+    },
+    "strengths": [
+      "Matter connection to Alexa, Google, Apple Home and SmartThings",
+      "Schedules, scenes and out-of-home control, hub-free",
+      "Compact single-outlet design with on/off button",
+      "Defaults to off after power is restored, per GE"
+    ],
+    "considerations": [
+      "Older versions lack Matter with no retroactive update planned",
+      "On/off only, never dimming",
+      "Indoor, dry-location use only"
+    ],
+    "faqs": [
+      {
+        "question": "How do I know I have the Matter version?",
+        "answer": "Check the exact model and Matter badge on the unit or packaging; GE states older Cync products were not planned to receive retroactive Matter updates."
+      },
+      {
+        "question": "Can it dim a lamp?",
+        "answer": "No. GE states the plug only turns devices on and off."
+      },
+      {
+        "question": "What happens after a power cut?",
+        "answer": "GE states devices default to off after power is restored."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Outlets",
+        "value": "1, individually controlled"
+      },
+      {
+        "label": "Capacity",
+        "value": "15A, 1800W, 120V (GE stated)"
+      },
+      {
+        "label": "Dimming",
+        "value": "No, on/off only"
+      },
+      {
+        "label": "Wireless",
+        "value": "Wi-Fi (2.4 GHz), Bluetooth, Matter on current version"
+      },
+      {
+        "label": "Outdoor rated",
+        "value": "No"
+      },
+      {
+        "label": "Warranty",
+        "value": "2-year Cync warranty"
+      },
+      {
+        "label": "GE SKU",
+        "value": "93131804 (1-pack)"
+      }
+    ],
+    "sources": [
+      {
+        "title": "GE Lighting Store product page",
+        "url": "https://shop.gelighting.com/products/ge-cync-indoor-smart-plug-smart-outlet-control-wifi-outlet-works-with-alexa-and-google-home",
+        "official": true
+      },
+      {
+        "title": "GE Lighting Matter transition press release",
+        "url": "https://www.gelighting.com/pressroom/new-entertainment-additions-cynctm-smart-home-family-ces-2023",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://shop.gelighting.com/cdn/shop/files/93131804_Bulb.jpg?v=1726497904",
+      "alt": "Cync Indoor Smart Plug",
+      "sourceUrl": "https://shop.gelighting.com/products/ge-cync-indoor-smart-plug-smart-outlet-control-wifi-outlet-works-with-alexa-and-google-home"
+    }
+  },
+  {
+    "slug": "ge-cync-outdoor-smart-plug",
+    "title": "Cync Outdoor Smart Plug",
+    "brandSlug": "ge-cync",
+    "productTypeSlug": "smart-plug",
+    "modelNumber": "Outdoor Smart Plug",
+    "summary": "We recommend the Cync Outdoor Smart Plug as our pick for two independently controlled outdoor outlets in the Cync app, provided you verify whether the exact unit is the Matter version or the earlier Alexa and Google only version before relying on Matter. We would choose the Cync Indoor Smart Plug instead for a single indoor outlet with stated Matter support.",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "apple-home",
+      "smartthings",
+      "matter"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth",
+      "Matter"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "GE states two individually controllable, wet-rated outlets with schedules, out-of-home control and Alexa and Google voice control, hub-free in the Cync app. A Matter version has been announced by GE, but the GE store specification for SKU 93128846 lists Bluetooth and Wi-Fi with Alexa and Google only, so Matter, Apple Home and SmartThings depend entirely on the exact model and badge and are Unknown for an unbadged unit. It is on/off only and does not dim. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Outdoor 3-prong socket with weather cover clearance",
+      "2.4 GHz Wi-Fi coverage outdoors",
+      "Combined load within GE's stated 15A limit",
+      "Exact model and Matter badge checked if Matter is required"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our dual-outlet outdoor plug pick, version check first",
+      "recommendation": "We recommend the Cync Outdoor Smart Plug as our pick for two independently controlled outdoor outlets in the Cync app, provided you verify whether the exact unit is the Matter version or the earlier Alexa and Google only version before relying on Matter. We would choose the Cync Indoor Smart Plug instead for a single indoor outlet with stated Matter support.",
+      "bestFor": [
+        "String lights and a fountain controlled independently",
+        "Holiday lighting on dusk schedules",
+        "Two outdoor devices from one socket"
+      ],
+      "notFor": [
+        "Dimming control of any kind",
+        "Buyers assuming every unit has Matter",
+        "Combined loads above GE's stated limit"
+      ]
+    },
+    "strengths": [
+      "Two outlets controlled independently in the app",
+      "Wet-rated outdoor design with outlet cover",
+      "Schedules and out-of-home control, hub-free",
+      "Design allows two plugs in one duplex outlet, per GE"
+    ],
+    "considerations": [
+      "Matter depends on exact version; store SKU lists Alexa and Google only",
+      "On/off only, never dimming",
+      "Outdoor Wi-Fi coverage must reach the socket"
+    ],
+    "faqs": [
+      {
+        "question": "Does every version support Matter?",
+        "answer": "No. GE has announced a Matter version, but its store specification for SKU 93128846 lists Alexa and Google only, so check the exact model and badge."
+      },
+      {
+        "question": "Can the outlets be controlled separately?",
+        "answer": "Yes. GE states each outlet is individually controllable."
+      },
+      {
+        "question": "Can it dim outdoor lights?",
+        "answer": "No. GE states the plug only turns devices on and off."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Outlets",
+        "value": "2, individually controllable"
+      },
+      {
+        "label": "Capacity",
+        "value": "15A, 1800W, 120V (GE stated)"
+      },
+      {
+        "label": "Weather class",
+        "value": "Outdoor, wet-rated"
+      },
+      {
+        "label": "Dimming",
+        "value": "No, on/off only"
+      },
+      {
+        "label": "Wireless",
+        "value": "Wi-Fi (2.4 GHz) and Bluetooth; Matter on Matter-badge version only"
+      },
+      {
+        "label": "Warranty",
+        "value": "2-year Cync warranty"
+      },
+      {
+        "label": "GE SKU",
+        "value": "93128846 (store listing)"
+      }
+    ],
+    "sources": [
+      {
+        "title": "GE Lighting Store product page",
+        "url": "https://shop.gelighting.com/products/ge-cync-outdoor-smart-plug-matter-compatible-works-with-alexa-and-google-assistant-bluetooth-and-wi-fi-enabled-1-pack",
+        "official": true
+      },
+      {
+        "title": "GE Lighting product page",
+        "url": "https://www.gelighting.com/led-lights/bulbs/ge-cync-smart-outdoor-plug-smart-outlet-control-works-alexa-and-google-home",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://shop.gelighting.com/cdn/shop/files/93128846_3D_Packaging.jpg?v=1733752590",
+      "alt": "Cync Outdoor Smart Plug",
+      "sourceUrl": "https://shop.gelighting.com/products/ge-cync-outdoor-smart-plug-matter-compatible-works-with-alexa-and-google-assistant-bluetooth-and-wi-fi-enabled-1-pack"
+    }
+  },
+  {
+    "slug": "ge-cync-dynamic-effects-a19-smart-bulb",
+    "title": "Cync Dynamic Effects A19 Smart Bulb",
+    "brandSlug": "ge-cync",
+    "productTypeSlug": "smart-bulb",
+    "modelNumber": "Dynamic Effects A19",
+    "summary": "We recommend the Cync Dynamic Effects A19 Smart Bulb as our pick for segmented colour effects in a standard lamp, provided you use an open indoor fixture and accept Alexa and Google control without stated Matter. We would choose the Cync Full Color A19 Smart Bulb instead if Matter control matters more than multi-colour segments.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "GE states segmented control displaying up to four colours at once, millions of colours, white tones from 2000K to 7000K, light shows and music sync, hub-free over 2.4 GHz Wi-Fi with Alexa and Google Assistant. Matter, Apple Home and SmartThings are not stated for the Dynamic Effects version, so they are Unknown; do not confuse it with the Direct Connect Full Color A19. GE does not recommend enclosed fixtures or outdoor use for this bulb. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Medium-base (E26/24) open indoor fixture",
+      "2.4 GHz Wi-Fi network",
+      "Cync app for segment control and light shows"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our segmented-colour A19 pick for lamps",
+      "recommendation": "We recommend the Cync Dynamic Effects A19 Smart Bulb as our pick for segmented colour effects in a standard lamp, provided you use an open indoor fixture and accept Alexa and Google control without stated Matter. We would choose the Cync Full Color A19 Smart Bulb instead if Matter control matters more than multi-colour segments.",
+      "bestFor": [
+        "Multi-colour effects from a single bulb",
+        "Music sync and preset light shows",
+        "Hub-free Alexa and Google control"
+      ],
+      "notFor": [
+        "Enclosed fixtures",
+        "Outdoor sockets",
+        "Homes requiring stated Matter support"
+      ]
+    },
+    "strengths": [
+      "Up to four colours displayed at once",
+      "2000K-7000K white tones plus millions of colours",
+      "Music sync with sound recognition, per GE",
+      "800 lumens, 60W replacement, per GE"
+    ],
+    "considerations": [
+      "No stated Matter on the Dynamic Effects version: Unknown",
+      "Not recommended for enclosed fixtures",
+      "Indoor use only"
+    ],
+    "faqs": [
+      {
+        "question": "Does it support Matter?",
+        "answer": "Matter is not stated by GE for the Dynamic Effects A19, so treat it as Unknown; the Direct Connect Full Color A19 is the Matter line."
+      },
+      {
+        "question": "Can it go in an enclosed fixture?",
+        "answer": "GE does not recommend Cync smart bulbs in enclosed fixtures because of heat."
+      },
+      {
+        "question": "Does it need a hub?",
+        "answer": "No. GE states it connects directly to 2.4 GHz Wi-Fi."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Shape and base",
+        "value": "A19, medium base (E26/24)"
+      },
+      {
+        "label": "Brightness",
+        "value": "800 lumens, 9.5W, 60W replacement (GE stated)"
+      },
+      {
+        "label": "Colour",
+        "value": "Millions of colours, whites 2000K-7000K, up to 4 colours at once"
+      },
+      {
+        "label": "Wireless",
+        "value": "Wi-Fi (2.4 GHz) and Bluetooth"
+      },
+      {
+        "label": "Enclosed rated",
+        "value": "No"
+      },
+      {
+        "label": "Warranty",
+        "value": "3-year Cync warranty"
+      },
+      {
+        "label": "GE SKU",
+        "value": "93131629 (2-pack)"
+      }
+    ],
+    "sources": [
+      {
+        "title": "GE Lighting Store product page",
+        "url": "https://shop.gelighting.com/products/ge-cync-dynamic-effects-a19-smart-led-light-bulb-color-changing-smart-wifi-light-works-with-alexa-and-google-home-2-pack",
+        "official": true
+      },
+      {
+        "title": "GE Lighting product page",
+        "url": "https://www.gelighting.com/led-lights/bulbs/medium-base/ge-cync-dynamic-effects-a19-smart-led-light-bulb-color-changing-smart",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://shop.gelighting.com/cdn/shop/files/93131629_Bulb.jpg?v=1726254386",
+      "alt": "Cync Dynamic Effects A19 Smart Bulb",
+      "sourceUrl": "https://shop.gelighting.com/products/ge-cync-dynamic-effects-a19-smart-led-light-bulb-color-changing-smart-wifi-light-works-with-alexa-and-google-home-2-pack"
+    }
+  },
+  {
+    "slug": "ge-cync-dynamic-effects-br30-smart-bulb",
+    "title": "Cync Dynamic Effects BR30 Smart Bulb",
+    "brandSlug": "ge-cync",
+    "productTypeSlug": "smart-bulb",
+    "modelNumber": "Dynamic Effects BR30",
+    "summary": "We recommend the Cync Dynamic Effects BR30 Smart Bulb as our pick for segmented colour effects in an indoor floodlight fitting, provided your fixture takes a BR30 medium-base bulb and you accept Alexa and Google control without stated Matter. We would choose the Cync Dynamic Effects A19 Smart Bulb instead for a standard lamp socket.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "GE states the same Dynamic Effects feature set as the A19 version: segment control with up to four colours at once, millions of colours, white tones from 2000K to 7000K, light shows and music sync, hub-free over 2.4 GHz Wi-Fi with Alexa and Google Assistant. Matter, Apple Home and SmartThings are not stated for this version, so they are Unknown. It is an indoor floodlight format, so fitting shape and clearance must be checked. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "BR30 medium-base indoor floodlight fitting",
+      "2.4 GHz Wi-Fi network",
+      "Cync app for segment control and light shows"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our segmented-colour floodlight pick",
+      "recommendation": "We recommend the Cync Dynamic Effects BR30 Smart Bulb as our pick for segmented colour effects in an indoor floodlight fitting, provided your fixture takes a BR30 medium-base bulb and you accept Alexa and Google control without stated Matter. We would choose the Cync Dynamic Effects A19 Smart Bulb instead for a standard lamp socket.",
+      "bestFor": [
+        "Recessed and track floodlight fittings",
+        "Multi-colour effects and music sync",
+        "Hub-free Alexa and Google control"
+      ],
+      "notFor": [
+        "Standard lamp sockets shaped for A19 bulbs",
+        "Outdoor fittings",
+        "Homes requiring stated Matter support"
+      ]
+    },
+    "strengths": [
+      "Segment control with up to four colours at once",
+      "2000K-7000K whites plus millions of colours",
+      "65W replacement floodlight format, per GE",
+      "CRI 90 stated by GE"
+    ],
+    "considerations": [
+      "No stated Matter on this version: Unknown",
+      "BR30 shape must match the fitting",
+      "Indoor use only"
+    ],
+    "faqs": [
+      {
+        "question": "Does it support Matter?",
+        "answer": "Matter is not stated by GE for the Dynamic Effects BR30, so treat it as Unknown."
+      },
+      {
+        "question": "What fitting does it need?",
+        "answer": "A medium-base fitting with clearance for the BR30 floodlight shape; GE lists a 5.24 in length."
+      },
+      {
+        "question": "Does it need a hub?",
+        "answer": "No. GE states it connects directly to 2.4 GHz Wi-Fi."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Shape and base",
+        "value": "BR30, medium base"
+      },
+      {
+        "label": "Replacement watts",
+        "value": "65W (GE stated)"
+      },
+      {
+        "label": "Colour",
+        "value": "Millions of colours, whites 2000K-7000K, up to 4 colours at once"
+      },
+      {
+        "label": "CRI",
+        "value": "90 (GE stated)"
+      },
+      {
+        "label": "Length",
+        "value": "5.24 in (GE stated)"
+      },
+      {
+        "label": "Wireless",
+        "value": "Wi-Fi (2.4 GHz) and Bluetooth"
+      },
+      {
+        "label": "Warranty",
+        "value": "3-year Cync warranty"
+      }
+    ],
+    "sources": [
+      {
+        "title": "GE Lighting product page",
+        "url": "https://www.gelighting.com/led-lights/bulbs/medium-base/ge-cync-dynamic-effects-color-changing-br30-smart-led-light-bulb-works",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.gelighting.com/sites/default/files/styles/small/public/products/b9b01e68b894fdb62d41bc3bf212f7fa2ad85cc4.jpg.webp?itok=RD7D9SDr",
+      "alt": "Cync Dynamic Effects BR30 Smart Bulb",
+      "sourceUrl": "https://www.gelighting.com/led-lights/bulbs/medium-base/ge-cync-dynamic-effects-color-changing-br30-smart-led-light-bulb-works"
+    }
+  },
+  {
+    "slug": "ge-cync-dynamic-effects-indoor-light-strip",
+    "title": "Cync Dynamic Effects Indoor Light Strip",
+    "brandSlug": "ge-cync",
+    "productTypeSlug": "smart-lighting",
+    "modelNumber": "Dynamic Effects Indoor Light Strip",
+    "summary": "We recommend the Cync Dynamic Effects Indoor Light Strip as our pick for segmented gradient accent lighting indoors, provided you measure for the 16 ft or 32 ft version and accept Alexa and Google control without relying on Matter. We would choose the Cync Dynamic Effects Outdoor Light Strip instead for any exterior run.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "GE states segment control, gradients, light shows, music sync, millions of colours and whites from 2000K to 7000K, hub-free over 2.4 GHz Wi-Fi with Alexa and Google Assistant, in cuttable 16 ft and 32 ft versions. Despite a store URL mentioning Matter, GE's specification for this strip lists Bluetooth and Wi-Fi with Alexa and Google only and the official Cync Matter list does not include Dynamic Effects strips, so Matter, Apple Home and SmartThings are Unknown for this version. Indoor use only. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Indoor mounting surface and included clips or adhesive",
+      "2.4 GHz Wi-Fi network",
+      "Cync app for segment control",
+      "Length measured before cutting"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our indoor gradient strip pick",
+      "recommendation": "We recommend the Cync Dynamic Effects Indoor Light Strip as our pick for segmented gradient accent lighting indoors, provided you measure for the 16 ft or 32 ft version and accept Alexa and Google control without relying on Matter. We would choose the Cync Dynamic Effects Outdoor Light Strip instead for any exterior run.",
+      "bestFor": [
+        "Segmented gradients behind desks and shelves",
+        "Music sync and light shows",
+        "Cuttable lengths for exact runs"
+      ],
+      "notFor": [
+        "Outdoor or wet locations",
+        "Homes requiring stated Matter support",
+        "Runs longer than the chosen version without extensions"
+      ]
+    },
+    "strengths": [
+      "Segment control with gradients and light shows",
+      "1600 lumens and 18W listed by GE for the store versions",
+      "Cuttable, flexible thin profile",
+      "Schedules and out-of-home control, hub-free"
+    ],
+    "considerations": [
+      "Matter is not stated in GE's specification: Unknown",
+      "Indoor use only, not outdoor rated",
+      "Cutting is permanent, so measure first"
+    ],
+    "faqs": [
+      {
+        "question": "Does it support Matter?",
+        "answer": "GE's specification lists Alexa and Google with Bluetooth and Wi-Fi, and the official Cync Matter list omits Dynamic Effects strips, so treat Matter as Unknown."
+      },
+      {
+        "question": "Can it be cut to size?",
+        "answer": "Yes. GE states the strip can be cut to fit your space."
+      },
+      {
+        "question": "Can it be used outdoors?",
+        "answer": "No. GE states indoor strips are not recommended for outdoor use."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Lengths",
+        "value": "16 ft and 32 ft versions"
+      },
+      {
+        "label": "Brightness",
+        "value": "1600 lumens, 18W (GE store listing)"
+      },
+      {
+        "label": "Colour",
+        "value": "Millions of colours, whites 2000K-7000K, segment control"
+      },
+      {
+        "label": "Wireless",
+        "value": "Wi-Fi (2.4 GHz) and Bluetooth"
+      },
+      {
+        "label": "Outdoor rated",
+        "value": "No"
+      },
+      {
+        "label": "Warranty",
+        "value": "2-year Cync warranty (store listing)"
+      },
+      {
+        "label": "GE SKU",
+        "value": "93131897 / 93131901"
+      }
+    ],
+    "sources": [
+      {
+        "title": "GE Lighting Store product page",
+        "url": "https://shop.gelighting.com/products/ge-cync-dynamic-effects-smart-light-strip-with-music-sync-color-changing-wifi-lights-indoor-light-strip-works-with-matter-alexa-and-google-home",
+        "official": true
+      },
+      {
+        "title": "GE Lighting product page",
+        "url": "https://www.gelighting.com/led-lights/bulbs/ge-cync-dynamic-effects-smart-led-light-strip-music-sync-color-changing-wifi",
+        "official": true
+      },
+      {
+        "title": "Cync Matter compatibility support article",
+        "url": "https://cyncsupport.gelighting.com/s/article/Cync-Products-with-Matter-Compatibility",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://shop.gelighting.com/cdn/shop/files/93131897_Bulb.jpg?v=1726510122",
+      "alt": "Cync Dynamic Effects Indoor Light Strip",
+      "sourceUrl": "https://shop.gelighting.com/products/ge-cync-dynamic-effects-smart-light-strip-with-music-sync-color-changing-wifi-lights-indoor-light-strip-works-with-matter-alexa-and-google-home"
+    }
+  },
+  {
+    "slug": "ge-cync-dynamic-effects-outdoor-light-strip",
+    "title": "Cync Dynamic Effects Outdoor Light Strip",
+    "brandSlug": "ge-cync",
+    "productTypeSlug": "smart-lighting",
+    "modelNumber": "Dynamic Effects Outdoor Light Strip",
+    "summary": "We recommend the Cync Dynamic Effects Outdoor Light Strip as our pick for shapeable segmented colour lighting outdoors, provided your Wi-Fi reaches the run and you accept Alexa and Google control without stated Matter. We would choose the Cync Dynamic Effects Café Lights instead if you want a classic string-light look.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "GE states a flexible, shapeable outdoor strip with segment control including a lights-off option, light shows, music sync, millions of colours and whites from 2000K to 7000K, hub-free over 2.4 GHz Wi-Fi with Alexa and Google Home, in 16 ft and 32 ft versions with stakes, clips and a layout grid. Matter, Apple Home and SmartThings are not stated, so they are Unknown. Exact weather class and extension limits vary by version, so check the exact model. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Outdoor power point and mounting surface or lawn stakes",
+      "2.4 GHz Wi-Fi coverage outdoors",
+      "Cync app for segment control",
+      "Length measured before cutting"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our shapeable outdoor strip pick",
+      "recommendation": "We recommend the Cync Dynamic Effects Outdoor Light Strip as our pick for shapeable segmented colour lighting outdoors, provided your Wi-Fi reaches the run and you accept Alexa and Google control without stated Matter. We would choose the Cync Dynamic Effects Café Lights instead if you want a classic string-light look.",
+      "bestFor": [
+        "Wall and lawn art with segment control",
+        "Porches, patios and railings",
+        "Music sync and holiday light shows"
+      ],
+      "notFor": [
+        "Homes requiring stated Matter support",
+        "Runs beyond outdoor Wi-Fi coverage",
+        "Anyone wanting a string-light silhouette"
+      ]
+    },
+    "strengths": [
+      "Flexible strip bends into shapes and designs",
+      "Wet-rated outdoor design, per GE",
+      "Segment control with lights-off spacing option",
+      "Stakes, clips and layout grid included"
+    ],
+    "considerations": [
+      "Matter is not stated by GE: Unknown",
+      "Outdoor Wi-Fi coverage is the practical limit",
+      "Cutting is permanent, so plan the layout first"
+    ],
+    "faqs": [
+      {
+        "question": "Does it support Matter?",
+        "answer": "Matter is not stated by GE for this strip, so treat it as Unknown."
+      },
+      {
+        "question": "What lengths are offered?",
+        "answer": "GE lists 16 ft and 32 ft versions."
+      },
+      {
+        "question": "What is included for shaping?",
+        "answer": "GE states a power cord, plug, grid layout, ground stakes and mounting clips are included."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Lengths",
+        "value": "16 ft and 32 ft versions"
+      },
+      {
+        "label": "Power",
+        "value": "18W (GE store listing)"
+      },
+      {
+        "label": "Colour",
+        "value": "Millions of colours, whites 2000K-7000K, segment control"
+      },
+      {
+        "label": "Weather class",
+        "value": "Outdoor, wet-rated"
+      },
+      {
+        "label": "Wireless",
+        "value": "Wi-Fi (2.4 GHz) and Bluetooth"
+      },
+      {
+        "label": "Warranty",
+        "value": "2-year Cync warranty (store listing)"
+      },
+      {
+        "label": "GE SKU",
+        "value": "93131898 / 93131899"
+      }
+    ],
+    "sources": [
+      {
+        "title": "GE Lighting Store product page",
+        "url": "https://shop.gelighting.com/products/ge-cync-dynamic-effects-smart-led-outdoor-flexible-profile-light-strip",
+        "official": true
+      },
+      {
+        "title": "GE Lighting outdoor refresh press release",
+        "url": "https://www.gelighting.com/pressroom/cyncr-outdoor-light-refresh-unleashes-year-round-dynamic-and-flexible-creative-lighting",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://shop.gelighting.com/cdn/shop/files/93131898_Bulb.jpg?v=1738004188",
+      "alt": "Cync Dynamic Effects Outdoor Light Strip",
+      "sourceUrl": "https://shop.gelighting.com/products/ge-cync-dynamic-effects-smart-led-outdoor-flexible-profile-light-strip"
+    }
+  },
+  {
+    "slug": "ge-cync-dynamic-effects-hexagon-panels",
+    "title": "Cync Dynamic Effects Hexagon Panels",
+    "brandSlug": "ge-cync",
+    "productTypeSlug": "smart-lighting",
+    "modelNumber": "Dynamic Effects Hexagon Panels",
+    "summary": "We recommend the Cync Dynamic Effects Hexagon Panels as our pick for tiled wall art with per-segment colour control, provided the wall is indoors and dry and you plan the layout within GE's 20-panel single-adapter limit. We would choose the Cync Dynamic Effects Neon-Shape Light instead for freeform shapes and words.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "GE states each panel has individually controlled segments for multi-colour shows, music sync, millions of colours and whites from 2000K to 7000K, hub-free over 2.4 GHz Wi-Fi with Alexa and Google Home. Packs of 7 and 10 panels plus a 5-panel extension are listed, with a maximum of 20 panels on one power adapter. Matter, Apple Home and SmartThings are not stated, so they are Unknown, and the panels are not outdoor rated. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Indoor dry wall for adhesive strips or screws",
+      "2.4 GHz Wi-Fi network",
+      "Cync app for layout and segment control",
+      "Layout planned within 20 panels per power adapter"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our tiled wall-art pick with segment control",
+      "recommendation": "We recommend the Cync Dynamic Effects Hexagon Panels as our pick for tiled wall art with per-segment colour control, provided the wall is indoors and dry and you plan the layout within GE's 20-panel single-adapter limit. We would choose the Cync Dynamic Effects Neon-Shape Light instead for freeform shapes and words.",
+      "bestFor": [
+        "Gaming and entertainment wall designs",
+        "Per-panel segment effects and presets",
+        "Expandable layouts up to GE's stated limit"
+      ],
+      "notFor": [
+        "Outdoor or damp walls",
+        "Homes requiring stated Matter support",
+        "Layouts beyond 20 panels on one adapter"
+      ]
+    },
+    "strengths": [
+      "Six individually controlled segments per panel, per GE",
+      "Music sync, presets and light shows",
+      "Adhesive strips, traceless nails and screws included",
+      "7-pack, 10-pack and 5-panel extension options"
+    ],
+    "considerations": [
+      "Matter is not stated by GE: Unknown",
+      "Indoor, dry-location use only",
+      "Wall layout is semi-permanent once mounted"
+    ],
+    "faqs": [
+      {
+        "question": "How many panels can one adapter run?",
+        "answer": "GE states a total of 20 hexagon panels can be used on a single power adapter."
+      },
+      {
+        "question": "How big is each panel?",
+        "answer": "GE states 180 mm wide and 17.5 mm thick."
+      },
+      {
+        "question": "Does it support Matter?",
+        "answer": "Matter is not stated by GE for these panels, so treat it as Unknown."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Panel size",
+        "value": "7 in class; 180 mm wide, 17.5 mm thick (GE stated)"
+      },
+      {
+        "label": "Packs",
+        "value": "7-pack, 10-pack, 5-panel extension"
+      },
+      {
+        "label": "Maximum",
+        "value": "20 panels per power adapter"
+      },
+      {
+        "label": "Colour",
+        "value": "Millions of colours, whites 2000K-7000K"
+      },
+      {
+        "label": "Wireless",
+        "value": "Wi-Fi (2.4 GHz) and Bluetooth"
+      },
+      {
+        "label": "Outdoor rated",
+        "value": "No"
+      },
+      {
+        "label": "Warranty",
+        "value": "2-year Cync warranty"
+      }
+    ],
+    "sources": [
+      {
+        "title": "GE Lighting Store product page",
+        "url": "https://shop.gelighting.com/products/ge-cync-dynamic-effects-smart-led-hexagon-panels-smart-color-changing-decor-tile-lights-works-with-alexa-and-google-home",
+        "official": true
+      },
+      {
+        "title": "GE Lighting hexagon panels press release",
+        "url": "https://www.gelighting.com/pressroom/available-now-new-cynctm-smart-hexagon-panels",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://shop.gelighting.com/cdn/shop/files/93130981_3D_Packaging.jpg?v=1736192499",
+      "alt": "Cync Dynamic Effects Hexagon Panels",
+      "sourceUrl": "https://shop.gelighting.com/products/ge-cync-dynamic-effects-smart-led-hexagon-panels-smart-color-changing-decor-tile-lights-works-with-alexa-and-google-home"
+    }
+  },
+  {
+    "slug": "ge-cync-dynamic-effects-neon-shape-light",
+    "title": "Cync Dynamic Effects Neon-Shape Light",
+    "brandSlug": "ge-cync",
+    "productTypeSlug": "smart-lighting",
+    "modelNumber": "Dynamic Effects Neon-Shape Light",
+    "summary": "We recommend the Cync Dynamic Effects Neon-Shape Light as our pick for bendable neon-style wall art, provided you design within the 10 ft or 16 ft non-extendable length and keep it indoors. We would choose the Cync Dynamic Effects Hexagon Panels instead for a tiled geometric layout.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "GE states a bendable neon-like tube with individual segment control including a lights-off spacing option, light shows, music sync, millions of colours and whites from 2000K to 7000K, hub-free over 2.4 GHz Wi-Fi with Alexa and Google Home. It can be trimmed at marked points every 2.8 inches, has a 2 in minimum bending distance, and is not extendable. Matter, Apple Home and SmartThings are not stated, so they are Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Indoor dry wall and mounting clips",
+      "2.4 GHz Wi-Fi network",
+      "Cync app and layout templates",
+      "Design measured within the chosen length"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our freeform neon wall-art pick",
+      "recommendation": "We recommend the Cync Dynamic Effects Neon-Shape Light as our pick for bendable neon-style wall art, provided you design within the 10 ft or 16 ft non-extendable length and keep it indoors. We would choose the Cync Dynamic Effects Hexagon Panels instead for a tiled geometric layout.",
+      "bestFor": [
+        "Shapes, designs and words on a wall",
+        "Segment control with lights-off spacing",
+        "Music sync and light shows"
+      ],
+      "notFor": [
+        "Outdoor use",
+        "Designs needing extension beyond the strip length",
+        "Homes requiring stated Matter support"
+      ]
+    },
+    "strengths": [
+      "Bendable tube with templates for layouts",
+      "Segment control including lights-off option",
+      "Trimmable at marked points, per GE",
+      "Power cord, control box and clips included"
+    ],
+    "considerations": [
+      "Not extendable, so length choice is final",
+      "Matter is not stated by GE: Unknown",
+      "Indoor use only"
+    ],
+    "faqs": [
+      {
+        "question": "Can it be extended?",
+        "answer": "No. GE states these lights are not extendable; choose the 10 ft or 16 ft version."
+      },
+      {
+        "question": "Can it be trimmed?",
+        "answer": "Yes. GE states it can be trimmed where indicated, every 2.8 inches, with a 2 in minimum bending distance."
+      },
+      {
+        "question": "Does it support Matter?",
+        "answer": "Matter is not stated by GE for this light, so treat it as Unknown."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Lengths",
+        "value": "10 ft and 16 ft versions, not extendable"
+      },
+      {
+        "label": "Power",
+        "value": "22W (GE store listing)"
+      },
+      {
+        "label": "Colour",
+        "value": "Millions of colours, whites 2000K-7000K, segment control"
+      },
+      {
+        "label": "Trimming",
+        "value": "At marked points every 2.8 in; 2 in minimum bend"
+      },
+      {
+        "label": "Wireless",
+        "value": "Wi-Fi (2.4 GHz) and Bluetooth"
+      },
+      {
+        "label": "Outdoor rated",
+        "value": "No"
+      },
+      {
+        "label": "Warranty",
+        "value": "3-year Cync warranty"
+      }
+    ],
+    "sources": [
+      {
+        "title": "GE Lighting Store product page",
+        "url": "https://shop.gelighting.com/products/ge-cync-dynamic-effects-smart-led-neon-shape-light-color-changing-light-strip-2-4ghz-wi-fi-enabled-works-with-alexa-and-google-home",
+        "official": true
+      },
+      {
+        "title": "GE Lighting product page",
+        "url": "https://www.gelighting.com/led-lights/bulbs/ge-cync-dynamic-effects-smart-led-shapeable-light-color-changing-light-strip-24ghz",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://shop.gelighting.com/cdn/shop/files/93131631_16ft_DE_shape_light_3D_Pack_1.png?v=1745524664",
+      "alt": "Cync Dynamic Effects Neon-Shape Light",
+      "sourceUrl": "https://shop.gelighting.com/products/ge-cync-dynamic-effects-smart-led-neon-shape-light-color-changing-light-strip-2-4ghz-wi-fi-enabled-works-with-alexa-and-google-home"
+    }
+  },
+  {
+    "slug": "ge-cync-reveal-hd-plus-wafer-downlight",
+    "title": "Cync Reveal HD+ Wafer Downlight",
+    "brandSlug": "ge-cync",
+    "productTypeSlug": "smart-lighting",
+    "modelNumber": "Reveal HD+ Wafer Downlight",
+    "summary": "We recommend the Matter version of the Cync Reveal HD+ Wafer Downlight as our pick for flush ceiling colour lighting without a recessed can, provided you choose the exact 2 in, 4 in or 6 in size and output for your ceiling cutout and wiring. We would choose a Cync smart bulb instead if you want colour lighting with no ceiling work at all.",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "apple-home",
+      "smartthings",
+      "matter"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth",
+      "Matter"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "GE states millions of colours, whites from 2000K to 7000K, app dimming and Matter voice control through Amazon Alexa, Google Assistant, Samsung SmartThings and Apple Home, with no recessed can housing needed and 2.4 GHz Wi-Fi required. Exact size, lumen output and Matter badge vary by SKU, so the precise model must be checked; traditional dimmer switches are not the control method, and installation requires knowledge of luminaire electrical systems. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Ceiling cutout matched to the exact wafer size",
+      "Line-voltage wiring and junction box access",
+      "2.4 GHz Wi-Fi network",
+      "Electrician if unsure about luminaire wiring"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our flush Matter downlight pick, size check first",
+      "recommendation": "We recommend the Matter version of the Cync Reveal HD+ Wafer Downlight as our pick for flush ceiling colour lighting without a recessed can, provided you choose the exact 2 in, 4 in or 6 in size and output for your ceiling cutout and wiring. We would choose a Cync smart bulb instead if you want colour lighting with no ceiling work at all.",
+      "bestFor": [
+        "Kitchens and bathrooms wanting flush colour light",
+        "Matter homes across the four major platforms",
+        "Ceilings without recessed can housings"
+      ],
+      "notFor": [
+        "Anyone avoiding ceiling wiring work",
+        "Traditional dimmer switch control",
+        "Buyers who will not check exact size and output"
+      ]
+    },
+    "strengths": [
+      "No recessed can housing needed, per GE",
+      "Matter plus Alexa, Google, Apple Home and SmartThings",
+      "2000K-7000K whites and millions of colours",
+      "Sizes from 2 in to 6 in with high-output options"
+    ],
+    "considerations": [
+      "Exact SKU decides size, output and badge; check before ordering",
+      "Wired installation, not a screw-in bulb",
+      "App dimming rather than traditional dimmer switches"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a recessed can?",
+        "answer": "No. GE states no recessed can housing is needed."
+      },
+      {
+        "question": "Which sizes are offered?",
+        "answer": "GE lists 2 in, 4 in and 6 in versions, including higher-output options; check the exact SKU for lumens."
+      },
+      {
+        "question": "Does it support Matter?",
+        "answer": "GE states Matter voice control through Alexa, Google Assistant, SmartThings and Apple Home on the current version; verify the exact model badge."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Sizes",
+        "value": "2 in, 4 in, 6 in versions"
+      },
+      {
+        "label": "Output examples",
+        "value": "760 to 2300 lumens depending on exact SKU (GE store listing)"
+      },
+      {
+        "label": "Colour",
+        "value": "Millions of colours, whites 2000K-7000K"
+      },
+      {
+        "label": "Voltage",
+        "value": "120V, wired fixture"
+      },
+      {
+        "label": "Wireless",
+        "value": "Wi-Fi (2.4 GHz), Bluetooth, Matter"
+      },
+      {
+        "label": "Humidity class",
+        "value": "Wet-rated listing; not outdoor rated"
+      },
+      {
+        "label": "Warranty",
+        "value": "5-year Cync warranty"
+      }
+    ],
+    "sources": [
+      {
+        "title": "GE Lighting Store product page",
+        "url": "https://shop.gelighting.com/products/ge-cync-reveal-smart-led-wafer-downlight-color-changing-wifi-light-matter-compatible",
+        "official": true
+      },
+      {
+        "title": "GE Lighting wafer downlights page",
+        "url": "https://www.gelighting.com/smart-home/fixtures/wafer-smart-downlights",
+        "official": true
+      },
+      {
+        "title": "Cync Matter compatibility support article",
+        "url": "https://cyncsupport.gelighting.com/s/article/Cync-Products-with-Matter-Compatibility",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://shop.gelighting.com/cdn/shop/files/93131646_3D_Packaging.png?v=1748870606",
+      "alt": "Cync Reveal HD+ Wafer Downlight",
+      "sourceUrl": "https://shop.gelighting.com/products/ge-cync-reveal-smart-led-wafer-downlight-color-changing-wifi-light-matter-compatible"
+    }
+  },
+  {
+    "slug": "ge-cync-reveal-hd-plus-undercabinet-fixture",
+    "title": "Cync Reveal HD+ Undercabinet Fixture",
+    "brandSlug": "ge-cync",
+    "productTypeSlug": "smart-lighting",
+    "modelNumber": "Reveal HD+ Undercabinet Fixture",
+    "summary": "We recommend the Cync Reveal HD+ Undercabinet Fixture as our pick for continuous diffused countertop light with Matter control, provided you choose the 12 in, 18 in or 24 in bar for your cabinet run and stay within GE's linking limits. We would choose the Cync Reveal HD+ Undercabinet Puck instead for targeted pools of light.",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "apple-home",
+      "smartthings",
+      "matter"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth",
+      "Matter"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "GE states an ultra-thin edge-lit bar with diffused light, millions of colours and tunable whites, Matter control through Amazon Alexa, Google Assistant, Samsung SmartThings and Apple Home, and plug-in or direct-wire installation with captive screws. Up to 10 bars can link, or 10 bars and pucks combined up to 220W, per GE. Exact length and output vary by SKU, so the precise model must be checked before ordering. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Cabinet run measured for 12 in, 18 in or 24 in bar",
+      "Plug-in outlet or direct-wire access",
+      "Wi-Fi network and Cync app",
+      "Linking plan within GE's stated limits"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our continuous countertop Matter bar pick",
+      "recommendation": "We recommend the Cync Reveal HD+ Undercabinet Fixture as our pick for continuous diffused countertop light with Matter control, provided you choose the 12 in, 18 in or 24 in bar for your cabinet run and stay within GE's linking limits. We would choose the Cync Reveal HD+ Undercabinet Puck instead for targeted pools of light.",
+      "bestFor": [
+        "Kitchens wanting even, diffused task light",
+        "Matter control across four platforms",
+        "Linked runs along a whole cabinet wall"
+      ],
+      "notFor": [
+        "Targeted spot lighting",
+        "Outdoor use",
+        "Runs beyond GE's linking or wattage limits"
+      ]
+    },
+    "strengths": [
+      "Edge-lit diffused light minimises hotspots, per GE",
+      "Plug-in or direct-wire installation",
+      "Up to 10 fixtures linked for whole-room syncing",
+      "Millions of colours plus tunable whites"
+    ],
+    "considerations": [
+      "Exact length and lumens vary by SKU",
+      "Direct-wire option needs electrical competence",
+      "Indoor use only, damp-rated listing"
+    ],
+    "faqs": [
+      {
+        "question": "What lengths are offered?",
+        "answer": "GE lists 12 in, 18 in and 24 in bars, at 750, 1150 and 1500 lumens respectively in its store listing."
+      },
+      {
+        "question": "How many can link together?",
+        "answer": "GE states up to 10 bars, or 10 bars and pucks combined up to 220W."
+      },
+      {
+        "question": "Does it support Matter?",
+        "answer": "Yes. GE states Matter control through Alexa, Google Assistant, SmartThings and Apple Home on the current version."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Lengths and output",
+        "value": "12 in / 750 lm, 18 in / 1150 lm, 24 in / 1500 lm (GE store listing)"
+      },
+      {
+        "label": "Install",
+        "value": "Plug-in or direct wire, captive screws"
+      },
+      {
+        "label": "Linking",
+        "value": "Up to 10 bars; 10 bars and pucks combined up to 220W"
+      },
+      {
+        "label": "Colour",
+        "value": "Millions of colours, tunable whites, Reveal HD+"
+      },
+      {
+        "label": "Wireless",
+        "value": "Wi-Fi, Bluetooth, Matter"
+      },
+      {
+        "label": "Voltage",
+        "value": "120V"
+      },
+      {
+        "label": "Warranty",
+        "value": "5-year Cync warranty"
+      }
+    ],
+    "sources": [
+      {
+        "title": "GE Lighting Store product page",
+        "url": "https://shop.gelighting.com/products/ge-cync-reveal%C2%AE-smart-led-undercabinet-bar-light-fixture-color-changing-undercab-light-works-with-alexa-and-google-home",
+        "official": true
+      },
+      {
+        "title": "GE Lighting undercabinet press release",
+        "url": "https://www.gelighting.com/pressroom/ge-lighting-savant-company-launch-industry-leading-full-color-smart-undercabinet-fixtures",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://shop.gelighting.com/cdn/shop/files/93131249_3D_Packaging_1.jpg?v=1734109047",
+      "alt": "Cync Reveal HD+ Undercabinet Fixture",
+      "sourceUrl": "https://shop.gelighting.com/products/ge-cync-reveal%C2%AE-smart-led-undercabinet-bar-light-fixture-color-changing-undercab-light-works-with-alexa-and-google-home"
+    }
+  },
+  {
+    "slug": "ge-cync-reveal-hd-plus-undercabinet-puck",
+    "title": "Cync Reveal HD+ Undercabinet Puck",
+    "brandSlug": "ge-cync",
+    "productTypeSlug": "smart-lighting",
+    "modelNumber": "Reveal HD+ Undercabinet Puck",
+    "summary": "We recommend the Cync Reveal HD+ Undercabinet Puck as our pick for targeted undercabinet pools of colour light with Matter control, provided three 3 in pucks suit your cabinet layout and you respect GE's linking limits. We would choose the Cync Reveal HD+ Undercabinet Fixture instead for one continuous diffused run.",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "apple-home",
+      "smartthings",
+      "matter"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth",
+      "Matter"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "GE states 3 in full-colour pucks with tunable whites, Matter control through Amazon Alexa, Google Assistant, Samsung SmartThings and Apple Home, flush or recessed mounting, and plug-in or direct-wire installation, with a junction-box accessory needed for direct wiring and not included. A total of 3 pucks can link together, or 10 bars and pucks combined up to 220W, per GE. Exact kit contents must be checked before ordering. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Cabinet layout planned for three 3 in pucks",
+      "Plug-in outlet, or junction-box accessory for direct wire",
+      "Wi-Fi network and Cync app",
+      "Linking plan within GE's stated limits"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our targeted undercabinet Matter puck pick",
+      "recommendation": "We recommend the Cync Reveal HD+ Undercabinet Puck as our pick for targeted undercabinet pools of colour light with Matter control, provided three 3 in pucks suit your cabinet layout and you respect GE's linking limits. We would choose the Cync Reveal HD+ Undercabinet Fixture instead for one continuous diffused run.",
+      "bestFor": [
+        "Display shelves and targeted task spots",
+        "Flush or recessed mounting options",
+        "Matter control across four platforms"
+      ],
+      "notFor": [
+        "Continuous even countertop light",
+        "Outdoor use",
+        "Layouts needing more than GE's puck linking limit"
+      ]
+    },
+    "strengths": [
+      "Full colour and tunable whites in a 3 in puck",
+      "Flush or recessed mounting",
+      "Plug-in or direct-wire installation",
+      "Three pucks, power cord and linking cable in the store kit"
+    ],
+    "considerations": [
+      "Only 3 pucks link together, per GE",
+      "Direct wire needs a junction-box accessory not included",
+      "Indoor use only, damp-rated listing"
+    ],
+    "faqs": [
+      {
+        "question": "How many pucks link together?",
+        "answer": "GE states a total of 3 undercabinet pucks can be linked, or 10 bars and pucks combined up to 220W."
+      },
+      {
+        "question": "What is in the store kit?",
+        "answer": "GE lists three 3 in puck fixtures, a power cord, linking cable, mounting accessories and a reference template."
+      },
+      {
+        "question": "Does it support Matter?",
+        "answer": "Yes. GE states Matter control through Alexa, Google Assistant, SmartThings and Apple Home on the current version."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Size",
+        "value": "3 in puck, 3-pack store kit"
+      },
+      {
+        "label": "Output",
+        "value": "300 lumens, 5W listed by GE"
+      },
+      {
+        "label": "Install",
+        "value": "Plug-in or direct wire; junction-box accessory not included"
+      },
+      {
+        "label": "Linking",
+        "value": "Up to 3 pucks; 10 bars and pucks combined up to 220W"
+      },
+      {
+        "label": "Colour",
+        "value": "Millions of colours, tunable whites, Reveal HD+"
+      },
+      {
+        "label": "Wireless",
+        "value": "Wi-Fi, Bluetooth, Matter"
+      },
+      {
+        "label": "Warranty",
+        "value": "5-year Cync warranty"
+      }
+    ],
+    "sources": [
+      {
+        "title": "GE Lighting Store product page",
+        "url": "https://shop.gelighting.com/products/ge-cync-reveal%c2%ae-smart-led-undercabinet-puck-lights-color-changing-undercab-lights-works-with-alexa-and-google-home-3in-3-pack",
+        "official": true
+      },
+      {
+        "title": "GE Lighting undercabinet press release",
+        "url": "https://www.gelighting.com/pressroom/ge-lighting-savant-company-launch-industry-leading-full-color-smart-undercabinet-fixtures",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://shop.gelighting.com/cdn/shop/files/93131317_3D_Packaging.jpg?v=1734701493",
+      "alt": "Cync Reveal HD+ Undercabinet Puck",
+      "sourceUrl": "https://shop.gelighting.com/products/ge-cync-reveal%c2%ae-smart-led-undercabinet-puck-lights-color-changing-undercab-lights-works-with-alexa-and-google-home-3in-3-pack"
+    }
+  },
+  {
+    "slug": "ge-cync-dynamic-effects-cafe-lights",
+    "title": "Cync Dynamic Effects Café Lights",
+    "brandSlug": "ge-cync",
+    "productTypeSlug": "smart-lighting",
+    "modelNumber": "Dynamic Effects Café Lights",
+    "summary": "We recommend the Cync Dynamic Effects Café Lights as our pick for individually controlled colour string lighting outdoors, provided your run fits the 24 ft or 48 ft strings extendable to GE's stated 96 ft limit and Wi-Fi reaches the patio. We would choose the Cync Dynamic Effects Outdoor Light Strip instead for shapeable accent lines rather than hanging bulbs.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "GE states corkscrew-filament outdoor string lights with each bulb individually controlled, millions of colours and white tones, adjustable brightness, schedules and music sync, with Alexa and Google Assistant voice control. The store listing is IP65 outdoor and wet rated, with 24 ft strings connectable up to 96 ft. Matter, Apple Home and SmartThings are not stated, so they are Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Outdoor hanging points with hooks, wire or fence",
+      "Wi-Fi coverage at the patio",
+      "Cync app for per-bulb control",
+      "Run measured within GE's 96 ft connection limit"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our per-bulb colour café string pick",
+      "recommendation": "We recommend the Cync Dynamic Effects Café Lights as our pick for individually controlled colour string lighting outdoors, provided your run fits the 24 ft or 48 ft strings extendable to GE's stated 96 ft limit and Wi-Fi reaches the patio. We would choose the Cync Dynamic Effects Outdoor Light Strip instead for shapeable accent lines rather than hanging bulbs.",
+      "bestFor": [
+        "Patios and decks wanting colour per bulb",
+        "Music sync and light shows outdoors",
+        "Extendable runs up to GE's stated limit"
+      ],
+      "notFor": [
+        "Homes requiring stated Matter support",
+        "Runs beyond outdoor Wi-Fi coverage",
+        "Anyone wanting a hidden strip instead of visible bulbs"
+      ]
+    },
+    "strengths": [
+      "Each bulb individually controlled in the app",
+      "IP65 outdoor and wet rated, per GE",
+      "Connectable up to 96 ft, per GE",
+      "Schedules, scenes and music sync"
+    ],
+    "considerations": [
+      "Matter is not stated by GE: Unknown",
+      "Outdoor Wi-Fi coverage is the practical limit",
+      "Visible string format will not suit every space"
+    ],
+    "faqs": [
+      {
+        "question": "Can each bulb be a different colour?",
+        "answer": "Yes. GE states each bulb can be set individually, with millions of colours and white tones."
+      },
+      {
+        "question": "How far can strings connect?",
+        "answer": "GE states café light strings can connect up to 96 ft."
+      },
+      {
+        "question": "Are they weather rated?",
+        "answer": "GE lists the store version as IP65 outdoor and wet rated for year-round use."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Length",
+        "value": "24 ft store version; 48 ft also offered by GE"
+      },
+      {
+        "label": "Bulbs",
+        "value": "12 bulbs on the 24 ft store version"
+      },
+      {
+        "label": "Weather class",
+        "value": "IP65 outdoor, wet rated"
+      },
+      {
+        "label": "Extension limit",
+        "value": "Connectable up to 96 ft"
+      },
+      {
+        "label": "Colour",
+        "value": "Millions of colours and white tones, per-bulb control"
+      },
+      {
+        "label": "Wireless",
+        "value": "Wi-Fi and Bluetooth"
+      },
+      {
+        "label": "Warranty",
+        "value": "2-year Cync warranty (store listing)"
+      }
+    ],
+    "sources": [
+      {
+        "title": "GE Lighting Store product page",
+        "url": "https://shop.gelighting.com/products/ge-cync-dynamic-effects-smart-cafe-lights-color-changing-patio-string-lights-works-with-alexa-and-google-24ft",
+        "official": true
+      },
+      {
+        "title": "GE Lighting café lights product page",
+        "url": "https://www.gelighting.com/led-lights/bulbs/ge-cync-dynamic-effects-smart-cafe-lights-color-changing-patio-string-lights-0",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://shop.gelighting.com/cdn/shop/files/93132122_3DPackaging.jpg?v=1763436254",
+      "alt": "Cync Dynamic Effects Café Lights",
+      "sourceUrl": "https://shop.gelighting.com/products/ge-cync-dynamic-effects-smart-cafe-lights-color-changing-patio-string-lights-works-with-alexa-and-google-24ft"
+    }
+  },
+  {
+    "slug": "ge-cync-motion-sensor",
+    "title": "Cync Motion Sensor",
+    "brandSlug": "ge-cync",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "Motion Sensor",
+    "summary": "We recommend the Cync Motion Sensor as our pick for hands-free motion lighting inside a Cync system, provided the lights, plugs or switches it triggers are Cync or C by GE devices within Bluetooth reach. We would choose a Cync camera with person detection instead if you need alerts and video rather than automatic light control.",
+    "ecosystems": [],
+    "protocols": [
+      "Bluetooth"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "GE states the wire-free Bluetooth sensor triggers Cync and C by GE smart bulbs, plugs and switches, with programmable schedules, night-time soft-on behaviour and ambient light detection so lights stay off when natural light fills the room. Other brands, voice-platform control of the sensor itself, Matter, Apple Home and SmartThings are not stated, so they are Unknown. It is indoor use, battery powered with a replaceable battery rated over two years. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Cync or C by GE bulbs, plugs or switches to trigger",
+      "Bluetooth reach to the controlled devices",
+      "Cync app for motion and ambient-light settings",
+      "Shelf, table or bracket mounting indoors"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our in-system motion lighting pick",
+      "recommendation": "We recommend the Cync Motion Sensor as our pick for hands-free motion lighting inside a Cync system, provided the lights, plugs or switches it triggers are Cync or C by GE devices within Bluetooth reach. We would choose a Cync camera with person detection instead if you need alerts and video rather than automatic light control.",
+      "bestFor": [
+        "Hallways and rooms wanting automatic light",
+        "Turning plugs off when a room empties",
+        "Ambient-light-aware triggering"
+      ],
+      "notFor": [
+        "Controlling other brands' devices",
+        "Security alerts or video evidence",
+        "Outdoor motion sensing"
+      ]
+    },
+    "strengths": [
+      "Programmable motion, schedules and deactivation times",
+      "Ambient light detection avoids daytime triggering",
+      "Replaceable battery rated over two years, per GE",
+      "Shelf, table or bracket mounting options"
+    ],
+    "considerations": [
+      "Only Cync and C by GE devices are stated as triggers",
+      "Bluetooth range limits placement",
+      "Indoor use only"
+    ],
+    "faqs": [
+      {
+        "question": "What can it trigger?",
+        "answer": "GE states Cync and C by GE smart bulbs, smart plugs and smart switches."
+      },
+      {
+        "question": "Does it work with other brands?",
+        "answer": "Other brands are not stated by GE, so treat that as Unknown."
+      },
+      {
+        "question": "How long does the battery last?",
+        "answer": "GE rates the replaceable battery at over two years; the specification lists AAA alkaline cells."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Sensor type",
+        "value": "Wire-free motion sensor with ambient light detection"
+      },
+      {
+        "label": "Triggers",
+        "value": "Cync and C by GE bulbs, plugs and switches"
+      },
+      {
+        "label": "Wireless",
+        "value": "Bluetooth (BLE)"
+      },
+      {
+        "label": "Battery",
+        "value": "AAA alkaline, replaceable, rated over 2 years"
+      },
+      {
+        "label": "Mounting",
+        "value": "Shelf, table or included brackets"
+      },
+      {
+        "label": "Indoor/outdoor",
+        "value": "Indoor"
+      },
+      {
+        "label": "Warranty",
+        "value": "3-year warranty listed by GE"
+      }
+    ],
+    "sources": [
+      {
+        "title": "GE Lighting product page",
+        "url": "https://www.gelighting.com/led-lights/bulbs/ge-cync-smart-wire-free-motion-sensor-bluetooth-enabled",
+        "official": true
+      },
+      {
+        "title": "Cync motion settings support article",
+        "url": "https://cyncsupport.gelighting.com/s/article/motion-settings?language=en_US",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.gelighting.com/sites/default/files/styles/small/public/products/qx9cbr9u538rtrnj7ru9.jpg?itok=AQwB8Ry-",
+      "alt": "Cync Motion Sensor",
+      "sourceUrl": "https://www.gelighting.com/led-lights/bulbs/ge-cync-smart-wire-free-motion-sensor-bluetooth-enabled"
+    }
+  }
+]

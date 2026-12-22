@@ -1,0 +1,1706 @@
+[
+  {
+    "slug": "abode-security-kit",
+    "title": "Abode Security Kit",
+    "brandSlug": "abode",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "Security Kit",
+    "summary": "We recommend the Abode Security Kit as our pick for a simple AbodeRF starter system with Alexa and Google Assistant, provided you do not need Apple HomeKit, Z-Wave or Zigbee, because Abode states the Security Hub supports none of those directly. We would choose the Abode Smart Security Kit or Iota Kit instead if HomeKit or Z-Wave and Zigbee devices matter.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "AbodeRF 433MHz",
+      "Wi-Fi 2.4GHz",
+      "Ethernet",
+      "4G cellular (plan required)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Abode states the Security Hub works with all AbodeRF security devices and Alexa and Google integrations, is not HomeKit compatible, and does not support Z-Wave or Zigbee devices directly. CUE automations can be created on the free plan but will not run without a Standard or Pro plan, per Abode. Professional monitoring and cellular backup need the Pro plan. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Ethernet connection for initial hub setup",
+      "Router nearby for hub placement",
+      "Abode app account",
+      "Battery backup switch turned on"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our simple Abode starter pick, without HomeKit or Z-Wave",
+      "recommendation": "We recommend the Abode Security Kit as our pick for a simple AbodeRF starter system with Alexa and Google Assistant, provided you do not need Apple HomeKit, Z-Wave or Zigbee, because Abode states the Security Hub supports none of those directly. We would choose the Abode Smart Security Kit or Iota Kit instead if HomeKit or Z-Wave and Zigbee devices matter.",
+      "bestFor": [
+        "First Abode system built on AbodeRF sensors",
+        "Alexa and Google Assistant homes",
+        "Renters wanting DIY setup and free self-monitoring"
+      ],
+      "notFor": [
+        "Apple HomeKit homes",
+        "Anyone planning Z-Wave or Zigbee devices",
+        "Users expecting cellular backup without the Pro plan"
+      ]
+    },
+    "strengths": [
+      "Includes Security Hub, Mini Door/Window Sensor and Key Fob",
+      "Built-in 93 dB hub siren, per Abode",
+      "Battery backup up to 24 hours",
+      "Free self-monitoring with optional professional monitoring"
+    ],
+    "considerations": [
+      "No HomeKit, Z-Wave or Zigbee support on this hub",
+      "Cellular backup and professional monitoring require the Pro plan",
+      "CUE automations need Standard or Pro to run"
+    ],
+    "faqs": [
+      {
+        "question": "Is the Security Hub HomeKit compatible?",
+        "answer": "No. Abode states HomeKit needs the Smart Security Kit or Iota Kit; the Security Hub is not HomeKit compatible."
+      },
+      {
+        "question": "Does it support Z-Wave or Zigbee?",
+        "answer": "No, Abode states the Security Hub does not support Z-Wave or Zigbee devices directly."
+      },
+      {
+        "question": "What is in the kit?",
+        "answer": "Security Hub, Mini Door/Window Sensor, Key Fob, power adapter, Ethernet cable and window sticker."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Security Kit"
+      },
+      {
+        "label": "Hub size",
+        "value": "5.75 x 5.75 x 1.65 inches, 15.50 oz"
+      },
+      {
+        "label": "Radios",
+        "value": "AbodeRF 433MHz, Ethernet, 2.4GHz Wi-Fi, 4G cellular with plan"
+      },
+      {
+        "label": "Siren",
+        "value": "Built-in 93 dB"
+      },
+      {
+        "label": "Battery backup",
+        "value": "7.2V 600mAh NiMH, non-replaceable, up to 24 hours"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "14 to 113 degrees F"
+      },
+      {
+        "label": "Integrations",
+        "value": "Alexa, Google Assistant, CUE; not HomeKit"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Abode Security Kit product page",
+        "url": "https://goabode.com/product/abode-security-kit/",
+        "official": true
+      },
+      {
+        "title": "Security Kit Setup Guide",
+        "url": "https://help.goabode.com/en/articles/8849677-security-kit-setup-guide",
+        "official": true
+      },
+      {
+        "title": "Security Kit FAQ",
+        "url": "https://help.goabode.com/en/articles/8849690-security-kit-faq",
+        "official": true
+      },
+      {
+        "title": "Abode Apple HomeKit Guide",
+        "url": "https://help.goabode.com/en/articles/8984158-apple-homekit-guide",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://goabode.com/wp-content/uploads/2023/05/security_kit_isolated_1-e1685009617864.png",
+      "alt": "Abode Security Kit",
+      "sourceUrl": "https://goabode.com/blog/meet-the-new-abode-security-kit/"
+    }
+  },
+  {
+    "slug": "abode-mini-door-window-sensor",
+    "title": "Abode Mini Door/Window Sensor",
+    "brandSlug": "abode",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "Mini Door/Window Sensor",
+    "summary": "We recommend the Abode Mini Door/Window Sensor as our pick for everyday Abode door and window coverage, provided you have an Abode hub and, for HomeKit, a Smart Security Hub or Iota Hub rather than the Security Hub. We would choose the Abode Slim Strip Door/Window Sensor instead for sliding doors and casement windows where a discreet strip fits better.",
+    "ecosystems": [
+      "apple-home",
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "AbodeRF 433MHz"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Requires an Abode hub; it cannot connect to HomeKit directly on its own. HomeKit exposure requires a Smart Security Hub or Iota Hub with an Apple Home Hub; the Abode Security Hub and pre-February 2019 Gen 1 Smart Security Hub are not HomeKit compatible, so exact hub generation matters. Abode lists Apple HomeKit, Alexa, Google Assistant and CUE integrations, and notes setup guidance for sensors purchased from November 2024, so exact purchase generation may matter. CUE automations can be created on the free plan but will not run without a Standard or Pro plan, per Abode. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Abode hub set up in the Abode app",
+      "Adhesive mounting, no tools",
+      "Offset spacer if the frame is uneven"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our everyday Abode contact sensor pick",
+      "recommendation": "We recommend the Abode Mini Door/Window Sensor as our pick for everyday Abode door and window coverage, provided you have an Abode hub and, for HomeKit, a Smart Security Hub or Iota Hub rather than the Security Hub. We would choose the Abode Slim Strip Door/Window Sensor instead for sliding doors and casement windows where a discreet strip fits better.",
+      "bestFor": [
+        "Doors and windows across an Abode system",
+        "Renters avoiding drilling",
+        "HomeKit homes with a Smart Security Hub or Iota Hub"
+      ],
+      "notFor": [
+        "Security Hub owners expecting HomeKit",
+        "Sliding doors where a slim strip fits better",
+        "Frames where the 0.75 inch maximum gap cannot be met"
+      ]
+    },
+    "strengths": [
+      "Tool-free adhesive mounting and paintable body",
+      "Works 100+ feet from the hub, per Abode",
+      "Replaceable CR2450 battery lasting up to 4 years",
+      "Offset spacer included for uneven frames"
+    ],
+    "considerations": [
+      "HomeKit depends on hub generation",
+      "Purchase generation may affect setup guidance",
+      "Adhesive mounting is less permanent than screws"
+    ],
+    "faqs": [
+      {
+        "question": "Does it work with HomeKit?",
+        "answer": "Yes through a Smart Security Hub or Iota Hub; the Security Hub is not HomeKit compatible and the sensor cannot connect to HomeKit alone."
+      },
+      {
+        "question": "How long does the battery last?",
+        "answer": "Up to 4 years from a replaceable CR2450, per Abode."
+      },
+      {
+        "question": "How far from the hub can it be?",
+        "answer": "Abode states 100+ feet."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Mini Door/Window Sensor"
+      },
+      {
+        "label": "Sensor size",
+        "value": "2.09 x 1.20 x 0.40 inches"
+      },
+      {
+        "label": "Magnet size",
+        "value": "1.0 x 0.70 x 0.30 inches"
+      },
+      {
+        "label": "Maximum gap",
+        "value": "0.75 inch"
+      },
+      {
+        "label": "Battery",
+        "value": "CR2450 replaceable, up to 4 years"
+      },
+      {
+        "label": "Radio",
+        "value": "AbodeRF 433MHz"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "14 to 113 degrees F"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Abode Mini Door/Window Sensor product page",
+        "url": "https://goabode.com/product/mini-door-window-sensor/",
+        "official": true
+      },
+      {
+        "title": "Mini Door/Window Sensor help",
+        "url": "https://help.goabode.com/en/articles/8849707-mini-door-window-sensor",
+        "official": true
+      },
+      {
+        "title": "Abode Apple HomeKit Guide",
+        "url": "https://help.goabode.com/en/articles/8984158-apple-homekit-guide",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://goabode.com/wp-content/uploads/2024/01/img_product_page_kit_content_mini_sensor@2x.webp",
+      "alt": "Abode Mini Door/Window Sensor",
+      "sourceUrl": "https://goabode.com/product/mini-door-window-sensor/"
+    }
+  },
+  {
+    "slug": "abode-slim-strip-door-window-sensor",
+    "title": "Abode Slim Strip Door/Window Sensor",
+    "brandSlug": "abode",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "Slim Strip Door/Window Sensor",
+    "summary": "We recommend the Abode Slim Strip Door/Window Sensor as our pick for discreet coverage of sliding glass doors and casement windows, provided there is at least a quarter inch of clearance between door and frame and you accept a sealed battery. We would choose the Abode Mini Door/Window Sensor instead if you want a replaceable battery or your frame lacks the clearance.",
+    "ecosystems": [
+      "apple-home",
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "AbodeRF 433MHz"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Requires an Abode hub; it cannot connect to HomeKit directly on its own. HomeKit exposure requires a Smart Security Hub or Iota Hub with an Apple Home Hub; the Abode Security Hub and pre-February 2019 Gen 1 Smart Security Hub are not HomeKit compatible, so exact hub generation matters. Abode requires a minimum 0.25 inch gap between door and frame and lists Apple HomeKit, Alexa, Google Assistant and CUE integrations. CUE automations can be created on the free plan but will not run without a Standard or Pro plan, per Abode. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Abode hub set up in the Abode app",
+      "At least 0.25 inch clearance between door and frame",
+      "Frame space for the 9.38 inch strip"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our discreet Abode pick for sliding doors",
+      "recommendation": "We recommend the Abode Slim Strip Door/Window Sensor as our pick for discreet coverage of sliding glass doors and casement windows, provided there is at least a quarter inch of clearance between door and frame and you accept a sealed battery. We would choose the Abode Mini Door/Window Sensor instead if you want a replaceable battery or your frame lacks the clearance.",
+      "bestFor": [
+        "Sliding glass doors",
+        "Casement windows",
+        "Frames where a visible sensor would stand out"
+      ],
+      "notFor": [
+        "Doors and frames with under 0.25 inch clearance",
+        "Anyone wanting a replaceable battery",
+        "Renters unsure the strip will fit"
+      ]
+    },
+    "strengths": [
+      "Thin strip hides along the frame",
+      "Battery life up to 5 years, per Abode",
+      "HomeKit, Alexa and Google integrations through a compatible hub",
+      "Purpose-built for sliding and casement openings"
+    ],
+    "considerations": [
+      "Sealed non-replaceable battery; the whole sensor is replaced at end of life",
+      "Needs minimum 0.25 inch door-to-frame clearance",
+      "Long 9.38 inch body will not suit every frame"
+    ],
+    "faqs": [
+      {
+        "question": "Can the battery be replaced?",
+        "answer": "No. Abode states the battery is sealed and non-replaceable, lasting up to 5 years."
+      },
+      {
+        "question": "How much clearance does it need?",
+        "answer": "At least 0.25 inch between door and frame; otherwise Abode suggests the Mini or Recessed sensor."
+      },
+      {
+        "question": "Does it work with HomeKit?",
+        "answer": "Yes through a Smart Security Hub or Iota Hub; the Security Hub is not HomeKit compatible."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Slim Strip Door/Window Sensor"
+      },
+      {
+        "label": "Sensor size",
+        "value": "9.38 x 0.75 x 0.19 inches"
+      },
+      {
+        "label": "Magnet size",
+        "value": "1.20 x 0.75 x 0.04 inches"
+      },
+      {
+        "label": "Minimum frame clearance",
+        "value": "0.25 inch"
+      },
+      {
+        "label": "Maximum closed gap",
+        "value": "0.50 inch"
+      },
+      {
+        "label": "Battery",
+        "value": "Sealed, non-replaceable, up to 5 years"
+      },
+      {
+        "label": "Radio",
+        "value": "AbodeRF 433MHz"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Slim Strip Door/Window Sensor help",
+        "url": "https://help.goabode.com/en/articles/8860160-slim-strip-door-window-sensor",
+        "official": true
+      },
+      {
+        "title": "Abode Apple HomeKit Guide",
+        "url": "https://help.goabode.com/en/articles/8984158-apple-homekit-guide",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://goabode.com/wp-content/uploads/2024/01/img_product_card_slim_sensor@2x-420x269.webp",
+      "alt": "Abode Slim Strip Door/Window Sensor",
+      "sourceUrl": "https://help.goabode.com/en/articles/8860160-slim-strip-door-window-sensor"
+    }
+  },
+  {
+    "slug": "abode-recessed-door-window-sensor",
+    "title": "Abode Recessed Door/Window Sensor",
+    "brandSlug": "abode",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "Recessed Door/Window Sensor",
+    "summary": "We recommend the Abode Recessed Door/Window Sensor as our pick for invisible door coverage in an Abode system, provided you can drill into the door and frame and the construction suits a recessed sensor. We would choose the Abode Mini Door/Window Sensor instead for rented homes or any door you cannot drill.",
+    "ecosystems": [
+      "apple-home",
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "AbodeRF 433MHz"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Requires an Abode hub; it cannot connect to HomeKit directly on its own. HomeKit exposure requires a Smart Security Hub or Iota Hub with an Apple Home Hub; the Abode Security Hub and pre-February 2019 Gen 1 Smart Security Hub are not HomeKit compatible, so exact hub generation matters. Abode warns against drilling near metal locks and metallic frames and lists Apple HomeKit, Alexa, Google Assistant and CUE integrations. CUE automations can be created on the free plan but will not run without a Standard or Pro plan, per Abode. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Abode hub set up in the Abode app",
+      "Drill and a door and frame that suit recessed fitting",
+      "Avoid metal locks and metallic frames when drilling"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our invisible Abode contact sensor pick",
+      "recommendation": "We recommend the Abode Recessed Door/Window Sensor as our pick for invisible door coverage in an Abode system, provided you can drill into the door and frame and the construction suits a recessed sensor. We would choose the Abode Mini Door/Window Sensor instead for rented homes or any door you cannot drill.",
+      "bestFor": [
+        "Front doors where looks matter",
+        "New builds and renovations",
+        "HomeKit homes with a compatible hub"
+      ],
+      "notFor": [
+        "Renters who cannot drill",
+        "Metal doors and frames",
+        "Anyone wanting a five-minute adhesive install"
+      ]
+    },
+    "strengths": [
+      "Invisible when the door is closed",
+      "Replaceable CR2 battery lasting up to 10 years, per Abode",
+      "HomeKit, Alexa and Google integrations through a compatible hub",
+      "Screws included for a fixed installation"
+    ],
+    "considerations": [
+      "Requires drilling into door and frame",
+      "Door construction must suit it",
+      "Harder to move to another opening later"
+    ],
+    "faqs": [
+      {
+        "question": "Is it really invisible?",
+        "answer": "Yes, it installs inside the door and frame and is hidden when closed, per Abode."
+      },
+      {
+        "question": "How long does the battery last?",
+        "answer": "Up to 10 years from a replaceable CR2, per Abode."
+      },
+      {
+        "question": "Does it work with HomeKit?",
+        "answer": "Yes through a Smart Security Hub or Iota Hub; the Security Hub is not HomeKit compatible."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Recessed Door/Window Sensor"
+      },
+      {
+        "label": "Sensor size",
+        "value": "2.72 x 0.75 x 1.53 inches"
+      },
+      {
+        "label": "Magnet size",
+        "value": "0.87 x 0.47 inches"
+      },
+      {
+        "label": "Maximum gap",
+        "value": "0.50 inch"
+      },
+      {
+        "label": "Battery",
+        "value": "CR2 replaceable, included, up to 10 years"
+      },
+      {
+        "label": "Radio",
+        "value": "AbodeRF 433MHz"
+      },
+      {
+        "label": "In the box",
+        "value": "Sensor body, magnet, 2 mounting screws"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Recessed Door/Window Sensor help",
+        "url": "https://help.goabode.com/en/articles/8860172-recessed-door-window-sensor",
+        "official": true
+      },
+      {
+        "title": "Abode Apple HomeKit Guide",
+        "url": "https://help.goabode.com/en/articles/8984158-apple-homekit-guide",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://goabode.com/wp-content/uploads/2024/01/img_product_page_hero_recess_sensor@2x.webp",
+      "alt": "Abode Recessed Door/Window Sensor",
+      "sourceUrl": "https://goabode.com/product/recessed-door-window-sensor/"
+    }
+  },
+  {
+    "slug": "abode-cam-2",
+    "title": "Abode Cam 2",
+    "brandSlug": "abode",
+    "productTypeSlug": "security-camera",
+    "modelNumber": "Cam 2",
+    "summary": "We recommend the Abode Cam 2 as our pick for a wired indoor or outdoor Abode camera, provided you have 2.4GHz Wi-Fi and a power outlet within cable reach and you accept that stored clips and Smart Detect need a paid plan. We would choose the Abode Wireless Video Doorbell instead for front-door coverage, or an Iota Kit instead if a HomeKit camera is essential.",
+    "ecosystems": [],
+    "protocols": [
+      "Wi-Fi 2.4GHz"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Abode states cameras are not HomeKit compatible except the onboard Iota camera. It can run standalone or paired with an Abode hub. Recordings are cloud only with no local or SD storage, Smart Detect needs a Standard or Pro plan, and without a plan use is generally live view. CUE automations can be created on the free plan but will not run without a Standard or Pro plan, per Abode. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "2.4GHz Wi-Fi network; 5GHz is not supported",
+      "Power outlet within reach of the included 6 foot USB cable",
+      "Wall hook or screw for the adjustable mount",
+      "Standard or Pro plan for stored clips and Smart Detect"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our wired Abode camera pick, plan permitting",
+      "recommendation": "We recommend the Abode Cam 2 as our pick for a wired indoor or outdoor Abode camera, provided you have 2.4GHz Wi-Fi and a power outlet within cable reach and you accept that stored clips and Smart Detect need a paid plan. We would choose the Abode Wireless Video Doorbell instead for front-door coverage, or an Iota Kit instead if a HomeKit camera is essential.",
+      "bestFor": [
+        "Indoor and outdoor spots near power",
+        "Abode users wanting clips in the same app",
+        "Two-way talk at a side door or garage"
+      ],
+      "notFor": [
+        "Apple HomeKit homes",
+        "Locations without nearby power",
+        "Anyone wanting local or SD recording"
+      ]
+    },
+    "strengths": [
+      "Indoor and outdoor use with adjustable mount",
+      "Colour night vision switching to monochrome in low light",
+      "Two-way audio and motion detection zones",
+      "Standalone or paired with an Abode hub"
+    ],
+    "considerations": [
+      "No battery operation; it goes offline if power is lost",
+      "Not HomeKit compatible",
+      "Stored clips and Smart Detect require a paid plan"
+    ],
+    "faqs": [
+      {
+        "question": "Does it work with HomeKit?",
+        "answer": "No. Abode states its cameras are not HomeKit compatible except the onboard Iota camera."
+      },
+      {
+        "question": "Does it record without a plan?",
+        "answer": "Generally live view only; stored clips and Smart Detect need a Standard or Pro plan, or a Single Camera Plan."
+      },
+      {
+        "question": "Can it run on battery?",
+        "answer": "No, it is powered by the included USB cable and adapter and goes offline if power is lost."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Cam 2"
+      },
+      {
+        "label": "Use",
+        "value": "Indoor and outdoor"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "2.4GHz only"
+      },
+      {
+        "label": "Power",
+        "value": "Included 6 foot (1.8m) USB cable and wall adapter; no battery"
+      },
+      {
+        "label": "Motion detection",
+        "value": "Pixel-based with detection zones, 90 second clip cooldown"
+      },
+      {
+        "label": "Audio",
+        "value": "Two-way speaker and microphone"
+      },
+      {
+        "label": "Storage",
+        "value": "Cloud only; no local or SD storage"
+      },
+      {
+        "label": "HomeKit",
+        "value": "Not compatible"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Abode Cam 2 Setup Guide",
+        "url": "https://help.goabode.com/en/articles/8860179-abode-cam-2-setup-guide",
+        "official": true
+      },
+      {
+        "title": "Abode Cam 2 FAQ",
+        "url": "https://help.goabode.com/en/articles/8897777-abode-cam-2-faq",
+        "official": true
+      },
+      {
+        "title": "Abode Smart Detect",
+        "url": "https://help.goabode.com/en/articles/8897784-smart-detect",
+        "official": true
+      },
+      {
+        "title": "Abode Apple HomeKit Guide",
+        "url": "https://help.goabode.com/en/articles/8984158-apple-homekit-guide",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://goabode.com/wp-content/uploads/2023/11/single-product-image-1.jpg",
+      "alt": "Abode Cam 2",
+      "sourceUrl": "https://goabode.com/product/abode-cam-2/"
+    }
+  },
+  {
+    "slug": "abode-motion-sensor",
+    "title": "Abode Motion Sensor",
+    "brandSlug": "abode",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "Motion Sensor",
+    "summary": "We recommend the Abode Motion Sensor as our pick for room motion coverage in an Abode system, provided pets will not roam its view, because Abode states it is not pet-immune. We would choose the Abode Multi Sensor instead if you also want temperature, light and humidity readings from the same spot.",
+    "ecosystems": [
+      "apple-home",
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "AbodeRF 433MHz"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Requires an Abode hub. HomeKit exposure requires a Smart Security Hub or Iota Hub with an Apple Home Hub; the Abode Security Hub and pre-February 2019 Gen 1 Smart Security Hub are not HomeKit compatible, so exact hub generation matters. Abode states HomeKit applies to motion sensors purchased after December 2018, so an older or unknown purchase date means HomeKit support is Unknown. CUE automations can be created on the free plan but will not run without a Standard or Pro plan, per Abode. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Abode hub set up in the Abode app",
+      "Mounting position about 6.5 feet high",
+      "View kept clear of heat sources, sunlit windows and pet areas"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our Abode room-motion pick for pet-free zones",
+      "recommendation": "We recommend the Abode Motion Sensor as our pick for room motion coverage in an Abode system, provided pets will not roam its view, because Abode states it is not pet-immune. We would choose the Abode Multi Sensor instead if you also want temperature, light and humidity readings from the same spot.",
+      "bestFor": [
+        "Hallways and living rooms in an Abode system",
+        "HomeKit homes with a compatible hub and a post-2018 sensor",
+        "Long battery life between changes"
+      ],
+      "notFor": [
+        "Homes where pets roam the protected room",
+        "Security Hub owners expecting HomeKit",
+        "Views facing heat sources or sunlit windows"
+      ]
+    },
+    "strengths": [
+      "PIR room motion detection",
+      "Battery life up to 5 years, per Abode",
+      "HomeKit, Alexa and Google integrations through a compatible hub",
+      "Simple wall mounting at 6.5 feet"
+    ],
+    "considerations": [
+      "Not pet-immune, per Abode",
+      "HomeKit depends on hub generation and sensor purchase date",
+      "Battery type varies by version, so check the exact unit"
+    ],
+    "faqs": [
+      {
+        "question": "Is it pet-immune?",
+        "answer": "No, Abode states the Motion Sensor is not pet-immune."
+      },
+      {
+        "question": "Does it work with HomeKit?",
+        "answer": "Sensors bought after December 2018 do, through a Smart Security Hub or Iota Hub; older or unknown units are Unknown."
+      },
+      {
+        "question": "How long does the battery last?",
+        "answer": "Up to 5 years, per Abode."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Motion Sensor"
+      },
+      {
+        "label": "Size",
+        "value": "3.51 x 2.64 x 2.09 inches"
+      },
+      {
+        "label": "Weight",
+        "value": "4.5 oz with batteries"
+      },
+      {
+        "label": "Battery",
+        "value": "2 x AA alkaline replaceable; older models 1 x CR123 lithium"
+      },
+      {
+        "label": "Battery life",
+        "value": "Up to 5 years"
+      },
+      {
+        "label": "Radio",
+        "value": "AbodeRF 433MHz"
+      },
+      {
+        "label": "Mount height",
+        "value": "About 6.5 feet"
+      },
+      {
+        "label": "Pet immunity",
+        "value": "Not pet-immune"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Abode Motion Sensor help",
+        "url": "https://help.goabode.com/en/articles/8897860-motion-sensor",
+        "official": true
+      },
+      {
+        "title": "Abode Apple HomeKit Guide",
+        "url": "https://help.goabode.com/en/articles/8984158-apple-homekit-guide",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://goabode.com/wp-content/uploads/2024/01/img_product_card_motion_sensor@2x.webp",
+      "alt": "Abode Motion Sensor",
+      "sourceUrl": "https://goabode.com/product/motion-sensor/"
+    }
+  },
+  {
+    "slug": "abode-multi-sensor",
+    "title": "Abode Multi Sensor",
+    "brandSlug": "abode",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "Multi Sensor",
+    "summary": "We recommend the Abode Multi Sensor as our pick for combining motion, temperature, light and humidity sensing in one Abode device, provided pets stay out of its view and you have a compatible hub for HomeKit. We would choose the Abode Motion Sensor instead if you only need motion detection.",
+    "ecosystems": [
+      "apple-home",
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Requires an Abode hub and pairs as two devices, an Occupancy Sensor and a light, humidity and temperature sensor. HomeKit exposure requires a Smart Security Hub or Iota Hub with an Apple Home Hub; the Abode Security Hub and pre-February 2019 Gen 1 Smart Security Hub are not HomeKit compatible, so exact hub generation matters. Pairing differs for sensors from before June 2019, so exact generation matters. CUE automations can be created on the free plan but will not run without a Standard or Pro plan, per Abode. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Abode hub set up in the Abode app",
+      "Mounting position 6 to 7 feet high on a flat surface or adjustable wall base",
+      "View across likely movement paths, away from curtains, heat and sunlight"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our Abode motion-plus-environment pick",
+      "recommendation": "We recommend the Abode Multi Sensor as our pick for combining motion, temperature, light and humidity sensing in one Abode device, provided pets stay out of its view and you have a compatible hub for HomeKit. We would choose the Abode Motion Sensor instead if you only need motion detection.",
+      "bestFor": [
+        "Rooms needing motion and climate readings together",
+        "CUE automations driven by light or temperature",
+        "HomeKit homes with a compatible hub"
+      ],
+      "notFor": [
+        "Homes where pets roam the protected room",
+        "Security Hub owners expecting HomeKit",
+        "Anyone wanting motion only at lower effort"
+      ]
+    },
+    "strengths": [
+      "Motion, temperature, light and humidity in one sensor",
+      "120 degree motion angle with range up to 34 feet, per Abode",
+      "Pairs as occupancy plus environmental sensor for automations",
+      "Adjustable base for wall or flat mounting"
+    ],
+    "considerations": [
+      "Not pet-immune, per Abode",
+      "Pairing steps differ for pre-June 2019 sensors",
+      "CUE automations need Standard or Pro to run"
+    ],
+    "faqs": [
+      {
+        "question": "What does it sense?",
+        "answer": "PIR motion plus temperature, light and humidity, pairing as two devices in the Abode system."
+      },
+      {
+        "question": "Is it pet-immune?",
+        "answer": "No, Abode states it is not pet-immune."
+      },
+      {
+        "question": "Does it work with HomeKit?",
+        "answer": "Yes through a Smart Security Hub or Iota Hub; the Security Hub is not HomeKit compatible."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Multi Sensor"
+      },
+      {
+        "label": "Sensing",
+        "value": "PIR motion, temperature, light, humidity"
+      },
+      {
+        "label": "Motion angle",
+        "value": "120 degrees"
+      },
+      {
+        "label": "Motion range",
+        "value": "Up to 34 feet"
+      },
+      {
+        "label": "Mount height",
+        "value": "6 to 7 feet"
+      },
+      {
+        "label": "Battery",
+        "value": "1 x CR123A 3V lithium"
+      },
+      {
+        "label": "Pairing",
+        "value": "Pairs as Occupancy Sensor plus environmental sensor"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Abode Multi Sensor product page",
+        "url": "https://goabode.com/product/multi-sensor/",
+        "official": true
+      },
+      {
+        "title": "Multi Sensor help",
+        "url": "https://help.goabode.com/en/articles/8897875-multi-sensor",
+        "official": true
+      },
+      {
+        "title": "Abode Apple HomeKit Guide",
+        "url": "https://help.goabode.com/en/articles/8984158-apple-homekit-guide",
+        "official": true
+      },
+      {
+        "title": "Abode CUE Automations Guide",
+        "url": "https://help.goabode.com/en/articles/12604950-cue-automations-guide",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://goabode.com/wp-content/uploads/2024/01/img_product_page_hero_multi_sensor@2x.webp",
+      "alt": "Abode Multi Sensor",
+      "sourceUrl": "https://goabode.com/product/multi-sensor/"
+    }
+  },
+  {
+    "slug": "abode-keypad-2",
+    "title": "Abode Keypad 2",
+    "brandSlug": "abode",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "Keypad 2",
+    "summary": "We recommend the Abode Keypad 2 as our pick for PIN-based Abode arm and disarm at the entrance, provided you have an Abode hub and, for HomeKit, a Smart Security Hub or Iota Hub. We would choose the Abode Key Fob instead if you want one-press control without a PIN.",
+    "ecosystems": [
+      "apple-home"
+    ],
+    "protocols": [],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Requires an Abode hub. HomeKit exposure requires a Smart Security Hub or Iota Hub with an Apple Home Hub; the Abode Security Hub and pre-February 2019 Gen 1 Smart Security Hub are not HomeKit compatible, so exact hub generation matters. CUE automations can be created on the free plan but will not run without a Standard or Pro plan, per Abode. Its built-in motion sensor also pairs as an Occupancy Sensor for CUE automations. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Abode hub set up in the Abode app",
+      "Charge for at least 4 hours before first use",
+      "Magnetic mounting plate position about 4.5 feet high",
+      "Micro USB cable for recharging"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our Abode entrance keypad pick with motion sensing",
+      "recommendation": "We recommend the Abode Keypad 2 as our pick for PIN-based Abode arm and disarm at the entrance, provided you have an Abode hub and, for HomeKit, a Smart Security Hub or Iota Hub. We would choose the Abode Key Fob instead if you want one-press control without a PIN.",
+      "bestFor": [
+        "Entrances needing PIN arm and disarm",
+        "Households with up to 40 unique PIN codes",
+        "HomeKit homes with a compatible hub"
+      ],
+      "notFor": [
+        "Security Hub owners expecting HomeKit",
+        "Users who prefer no-PIN portable control",
+        "Anyone who will forget to recharge it"
+      ]
+    },
+    "strengths": [
+      "Up to 40 unique PIN codes",
+      "15 backlit keys with Away, Home and Standby control",
+      "Built-in motion sensor lights the keypad and feeds automations",
+      "Rechargeable battery lasting up to 6 months per charge"
+    ],
+    "considerations": [
+      "Rechargeable battery needs periodic charging",
+      "HomeKit depends on hub generation",
+      "Five failed PINs in 10 minutes disables it for 5 minutes"
+    ],
+    "faqs": [
+      {
+        "question": "How many PIN codes can it hold?",
+        "answer": "Up to 40 unique PIN codes, per Abode."
+      },
+      {
+        "question": "How long does the battery last?",
+        "answer": "Up to 6 months per charge from the built-in rechargeable battery."
+      },
+      {
+        "question": "Does it work with HomeKit?",
+        "answer": "Yes with a Smart Security Hub or Iota Hub; the Security Hub is not HomeKit compatible."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Keypad 2"
+      },
+      {
+        "label": "Size",
+        "value": "145 x 80 x 21mm"
+      },
+      {
+        "label": "Weight",
+        "value": "226g"
+      },
+      {
+        "label": "Battery",
+        "value": "Built-in 3000mAh 3.7V rechargeable, up to 6 months per charge"
+      },
+      {
+        "label": "Keys",
+        "value": "15 backlit keys"
+      },
+      {
+        "label": "PIN codes",
+        "value": "Up to 40 unique codes"
+      },
+      {
+        "label": "Motion sensor",
+        "value": "90 degrees, up to 3m"
+      },
+      {
+        "label": "Panic",
+        "value": "Hold AWAY for 3 seconds"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Abode Keypad 2 product page",
+        "url": "https://goabode.com/product/keypad-2/",
+        "official": true
+      },
+      {
+        "title": "Keypad 2 help",
+        "url": "https://help.goabode.com/en/articles/8897883-keypad-2",
+        "official": true
+      },
+      {
+        "title": "Abode Apple HomeKit Guide",
+        "url": "https://help.goabode.com/en/articles/8984158-apple-homekit-guide",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://goabode.com/wp-content/uploads/2024/01/img_product_page_hero_keypad_2@2x.webp",
+      "alt": "Abode Keypad 2",
+      "sourceUrl": "https://goabode.com/product/keypad-2/"
+    }
+  },
+  {
+    "slug": "abode-key-fob",
+    "title": "Abode Key Fob",
+    "brandSlug": "abode",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "Key Fob",
+    "summary": "We recommend the Abode Key Fob as our pick for one-press Abode arm and disarm from your keys, provided you stay within 100 feet of the hub and contact Abode support if you want the panic function enabled. We would choose the Abode Keypad 2 instead if you want PIN codes and per-user control at the door.",
+    "ecosystems": [],
+    "protocols": [],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Requires an Abode hub within 100 feet. Abode states panic is not enabled by default and support must activate it. Fire and water sensors remain active in Standby mode. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Abode hub set up in the Abode app",
+      "Hub within 100 feet",
+      "Contact Abode support to enable panic if wanted"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our one-press Abode arm and disarm pick",
+      "recommendation": "We recommend the Abode Key Fob as our pick for one-press Abode arm and disarm from your keys, provided you stay within 100 feet of the hub and contact Abode support if you want the panic function enabled. We would choose the Abode Keypad 2 instead if you want PIN codes and per-user control at the door.",
+      "bestFor": [
+        "Arriving and leaving without the app",
+        "Users who dislike PIN entry",
+        "A spare control for family members"
+      ],
+      "notFor": [
+        "Anyone needing per-user PIN codes",
+        "Homes where the hub is over 100 feet from the door",
+        "Users expecting panic to work out of the box"
+      ]
+    },
+    "strengths": [
+      "Arm Away and Home or disarm with one press",
+      "Up to 100 feet range from the hub, per Abode",
+      "Replaceable CR2032 battery",
+      "Fire and water sensors stay active in Standby"
+    ],
+    "considerations": [
+      "Panic is not enabled by default",
+      "No PIN, so anyone holding it can disarm",
+      "Range limited to 100 feet from the hub"
+    ],
+    "faqs": [
+      {
+        "question": "Does panic work immediately?",
+        "answer": "No. Abode states panic is not enabled by default; contact support to activate it, then hold for 5 seconds."
+      },
+      {
+        "question": "What is the range?",
+        "answer": "Up to 100 feet from the hub, per Abode."
+      },
+      {
+        "question": "What battery does it use?",
+        "answer": "A replaceable CR2032 3V battery, pre-installed."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Key Fob"
+      },
+      {
+        "label": "Size",
+        "value": "2.06 x 1.35 x 0.55 inches"
+      },
+      {
+        "label": "Weight",
+        "value": "20.6g"
+      },
+      {
+        "label": "Range",
+        "value": "Up to 100 feet from the hub"
+      },
+      {
+        "label": "Battery",
+        "value": "CR2032 3V 230mAh replaceable, pre-installed"
+      },
+      {
+        "label": "Panic",
+        "value": "Hold 5 seconds; not enabled by default"
+      },
+      {
+        "label": "Modes",
+        "value": "Arm Away, Arm Home, Disarm or Standby"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Abode Key Fob help",
+        "url": "https://help.goabode.com/en/articles/8897895-key-fob",
+        "official": true
+      },
+      {
+        "title": "Abode Key Fob product page",
+        "url": "https://goabode.com/product/key-fob/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://goabode.com/wp-content/uploads/2024/01/img_product_page_hero_key_fob@2x.webp",
+      "alt": "Abode Key Fob",
+      "sourceUrl": "https://goabode.com/product/key-fob/"
+    }
+  },
+  {
+    "slug": "abode-water-leak-sensor",
+    "title": "Abode Water Leak Sensor",
+    "brandSlug": "abode",
+    "productTypeSlug": "leak-detector",
+    "modelNumber": "Water Leak Sensor",
+    "summary": "We recommend the Abode Water Leak Sensor as our pick for leak alerts under sinks and appliances in an Abode system, provided you have an Abode hub and, for HomeKit, a Smart Security Hub or Iota Hub. We would choose the Abode Multi Sensor instead if temperature and humidity monitoring matter more than detecting water itself.",
+    "ecosystems": [
+      "apple-home"
+    ],
+    "protocols": [
+      "AbodeRF 433MHz"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Requires an Abode hub. HomeKit exposure requires a Smart Security Hub or Iota Hub with an Apple Home Hub; the Abode Security Hub and pre-February 2019 Gen 1 Smart Security Hub are not HomeKit compatible, so exact hub generation matters. Abode states the sensor cannot be a direct CUE trigger, although the Water Alarm event can trigger an automation, and cUE automations can be created on the free plan but will not run without a Standard or Pro plan, per Abode. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Abode hub set up in the Abode app",
+      "Floor position for the sensing pins or wall mount with the extension cable",
+      "Standard or Pro plan if CUE automations must run"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our Abode leak alert pick with a local siren",
+      "recommendation": "We recommend the Abode Water Leak Sensor as our pick for leak alerts under sinks and appliances in an Abode system, provided you have an Abode hub and, for HomeKit, a Smart Security Hub or Iota Hub. We would choose the Abode Multi Sensor instead if temperature and humidity monitoring matter more than detecting water itself.",
+      "bestFor": [
+        "Under sinks, dishwashers and washing machines",
+        "Water heaters and utility rooms",
+        "HomeKit homes with a compatible hub"
+      ],
+      "notFor": [
+        "Security Hub owners expecting HomeKit",
+        "Anyone wanting temperature or humidity sensing from this unit",
+        "Users expecting it as a direct CUE trigger"
+      ]
+    },
+    "strengths": [
+      "85 dB local alarm plus app notification",
+      "Floor pins or extension sensing cable for wall mounting",
+      "Battery life up to 5 years, per Abode",
+      "Function button silences the alarm for 10 minutes"
+    ],
+    "considerations": [
+      "Detects water only, not temperature or humidity",
+      "CUE use is via the Water Alarm event, not a direct trigger",
+      "Cable length claims differ between Abode pages, so check the box contents"
+    ],
+    "faqs": [
+      {
+        "question": "Does it work with HomeKit?",
+        "answer": "Yes with a Smart Security Hub or Iota Hub; the Security Hub is not HomeKit compatible."
+      },
+      {
+        "question": "How loud is the alarm?",
+        "answer": "85 dB locally, plus an app notification, per Abode."
+      },
+      {
+        "question": "Can it trigger automations?",
+        "answer": "Not directly; Abode states the Water Alarm event can trigger a CUE automation, which needs Standard or Pro to run."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Water Leak Sensor"
+      },
+      {
+        "label": "Alarm",
+        "value": "85 dB local alarm plus app notification"
+      },
+      {
+        "label": "Sensing",
+        "value": "Built-in floor pins or included extension sensing cable"
+      },
+      {
+        "label": "Battery",
+        "value": "1 x CR123 lithium, included, up to 5 years"
+      },
+      {
+        "label": "Radio",
+        "value": "AbodeRF 433MHz"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "14 to 113 degrees F"
+      },
+      {
+        "label": "Humidity",
+        "value": "Up to 85 percent non-condensing"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Abode Water Leak Sensor product page",
+        "url": "https://goabode.com/product/water-leak-sensor/",
+        "official": true
+      },
+      {
+        "title": "Water Leak Sensor help",
+        "url": "https://help.goabode.com/en/articles/12582010-water-leak-sensor",
+        "official": true
+      },
+      {
+        "title": "Abode Apple HomeKit Guide",
+        "url": "https://help.goabode.com/en/articles/8984158-apple-homekit-guide",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://goabode.com/wp-content/uploads/2024/01/img_product_page_hero_water_leak_sensor@2x.webp",
+      "alt": "Abode Water Leak Sensor",
+      "sourceUrl": "https://goabode.com/product/water-leak-sensor/"
+    }
+  },
+  {
+    "slug": "abode-wireless-video-doorbell",
+    "title": "Abode Wireless Video Doorbell",
+    "brandSlug": "abode",
+    "productTypeSlug": "video-doorbell",
+    "modelNumber": "Wireless Video Doorbell",
+    "summary": "We recommend the Abode Wireless Video Doorbell as our pick for battery doorbell coverage with Alexa and Google Assistant, provided you can keep the included Chime Base powered within Wi-Fi range and accept there is no HomeKit support. We would choose the Abode Cam 2 instead for general camera coverage away from the front door.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Abode states it works standalone or paired with a hub but requires the included Chime Base to function, connects wirelessly to that Chime, and will not connect to existing wired chimes or hardwiring. Alexa and Google Assistant are supported; HomeKit is not, with no plans stated. Recording clips needs Standard or above, and Smart Detect needs Standard or Pro. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Included Chime Base powered at all times within Wi-Fi range",
+      "Wi-Fi with at least 0.5 Mbps upload",
+      "Flat or angled mount at the door",
+      "USB-C charging for the doorbell battery",
+      "Standard or above plan to record clips"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our Abode doorbell pick for Alexa and Google homes",
+      "recommendation": "We recommend the Abode Wireless Video Doorbell as our pick for battery doorbell coverage with Alexa and Google Assistant, provided you can keep the included Chime Base powered within Wi-Fi range and accept there is no HomeKit support. We would choose the Abode Cam 2 instead for general camera coverage away from the front door.",
+      "bestFor": [
+        "Front doors without doorbell wiring",
+        "Alexa and Google Assistant homes",
+        "Abode users wanting doorbell clips in the same app"
+      ],
+      "notFor": [
+        "Apple HomeKit homes",
+        "Homes wanting to reuse a wired chime",
+        "Anyone unwilling to keep the Chime Base powered"
+      ]
+    },
+    "strengths": [
+      "2K video with 160 degree field of view, per Abode",
+      "PIR motion detection and colour night vision",
+      "Completely wireless doorbell with rechargeable battery",
+      "Works standalone or paired with an Abode hub"
+    ],
+    "considerations": [
+      "Chime Base must stay powered and in Wi-Fi range",
+      "No HomeKit support",
+      "Clip recording and Smart Detect need a paid plan"
+    ],
+    "faqs": [
+      {
+        "question": "Does it work with HomeKit?",
+        "answer": "No. Abode states Alexa and Google Assistant are supported and HomeKit is not, with no plans stated."
+      },
+      {
+        "question": "Can it use my wired chime?",
+        "answer": "No, it is completely wireless and requires the included Chime Base, which must stay powered."
+      },
+      {
+        "question": "Does it record without a plan?",
+        "answer": "Live view works without a plan; recording clips needs Standard or above, or a Single Camera Plan."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Wireless Video Doorbell"
+      },
+      {
+        "label": "Video",
+        "value": "Full HD 2K, 20 FPS, 160 degree field of view"
+      },
+      {
+        "label": "Motion",
+        "value": "PIR motion detection"
+      },
+      {
+        "label": "Weather resistance",
+        "value": "IP65"
+      },
+      {
+        "label": "Battery",
+        "value": "2600mAh lithium rechargeable, not replaceable, about 4 hours to charge via USB-C"
+      },
+      {
+        "label": "Clip length",
+        "value": "Maximum 30 seconds, default 15"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "-4 to 122 degrees F (-20 to 50 degrees C)"
+      },
+      {
+        "label": "HomeKit",
+        "value": "Not compatible"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Abode Video Doorbell FAQ",
+        "url": "https://help.goabode.com/en/articles/8914337-video-doorbell-faq",
+        "official": true
+      },
+      {
+        "title": "Wireless Video Doorbell Setup Guide",
+        "url": "https://help.goabode.com/en/articles/8914325-abode-wireless-video-doorbell-setup-guide",
+        "official": true
+      },
+      {
+        "title": "Abode Wireless Video Doorbell product page",
+        "url": "https://goabode.com/product/wireless-video-doorbell/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://goabode.com/wp-content/uploads/2023/11/img_product_page_hero_video_doorbell@2x.webp",
+      "alt": "Abode Wireless Video Doorbell",
+      "sourceUrl": "https://goabode.com/product/wireless-video-doorbell/"
+    }
+  },
+  {
+    "slug": "abode-lock",
+    "title": "Abode Lock",
+    "brandSlug": "abode",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "Abode Lock",
+    "summary": "We recommend the Abode Lock as our pick for a retrofit fingerprint lock that keeps your existing deadbolt, provided your lock is a standard single-cylinder deadbolt whose tailpiece matches one of the included adapters. We would choose a verified Z-Wave lock instead if you need the lock inside a Smart Security Hub or Iota system, because this lock has no HomeKit support.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Abode states it works standalone with the Abode app with no hub required, supports Alexa and Google Home, and does not support HomeKit. It replaces the interior thumb turn of most standard single-cylinder deadbolts; check the exact tailpiece against Abode's compatibility guidance, as other deadbolt types are Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Existing standard single-cylinder deadbolt",
+      "Tailpiece matching one of the 4 included adapter fittings",
+      "Abode app for setup and users",
+      "USB-C charging for the lock battery",
+      "Separate mounting spot for the wireless keypad"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our retrofit fingerprint lock pick, deadbolt permitting",
+      "recommendation": "We recommend the Abode Lock as our pick for a retrofit fingerprint lock that keeps your existing deadbolt, provided your lock is a standard single-cylinder deadbolt whose tailpiece matches one of the included adapters. We would choose a verified Z-Wave lock instead if you need the lock inside a Smart Security Hub or Iota system, because this lock has no HomeKit support.",
+      "bestFor": [
+        "Keeping an existing deadbolt and exterior look",
+        "Fingerprint entry for up to 10 users",
+        "Alexa and Google Home households"
+      ],
+      "notFor": [
+        "Apple HomeKit homes",
+        "Non-standard or multi-cylinder deadbolts",
+        "Anyone wanting hub-based Z-Wave lock control"
+      ]
+    },
+    "strengths": [
+      "Fingerprint keypad for up to 10 users, 5 fingerprints each",
+      "Permanent, one-time and scheduled users",
+      "Auto-lock delay from 10 seconds to 30 minutes",
+      "No hub required; works with the Abode app"
+    ],
+    "considerations": [
+      "No HomeKit support",
+      "Deadbolt and tailpiece compatibility must be checked first",
+      "Rechargeable battery needs USB-C charging"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need an Abode hub?",
+        "answer": "No, Abode states it works standalone with the Abode app."
+      },
+      {
+        "question": "Does it work with HomeKit?",
+        "answer": "No. Alexa and Google Home are supported; HomeKit is not."
+      },
+      {
+        "question": "Will it fit my deadbolt?",
+        "answer": "It suits most standard single-cylinder deadbolts with 4 adapter fittings; check your exact tailpiece before relying on fit."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Abode Lock"
+      },
+      {
+        "label": "Type",
+        "value": "Retrofit lock replacing the interior thumb turn"
+      },
+      {
+        "label": "Deadbolt",
+        "value": "Most standard single-cylinder deadbolts; 4 adapter fittings included"
+      },
+      {
+        "label": "Users",
+        "value": "Up to 10 users, up to 5 fingerprints per user"
+      },
+      {
+        "label": "Auto-lock",
+        "value": "Delay from 10 seconds to 30 minutes"
+      },
+      {
+        "label": "Battery",
+        "value": "4000mAh lithium rechargeable, USB-C charging"
+      },
+      {
+        "label": "HomeKit",
+        "value": "Not compatible"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Abode Lock Setup",
+        "url": "https://help.goabode.com/en/articles/8914342-abode-lock-setup",
+        "official": true
+      },
+      {
+        "title": "Abode Lock FAQ",
+        "url": "https://help.goabode.com/en/articles/8914372-abode-lock-faq",
+        "official": true
+      },
+      {
+        "title": "Abode Lock Installation",
+        "url": "https://help.goabode.com/en/articles/8923974-abode-lock-installation",
+        "official": true
+      },
+      {
+        "title": "Abode Lock product page",
+        "url": "https://goabode.com/product/abode-lock/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://goabode.com/wp-content/uploads/2024/01/img_product_page_hero_lock@2x.webp",
+      "alt": "Abode Lock",
+      "sourceUrl": "https://goabode.com/product/abode-lock/"
+    }
+  },
+  {
+    "slug": "abode-color-bulb",
+    "title": "Abode Color Bulb",
+    "brandSlug": "abode",
+    "productTypeSlug": "smart-bulb",
+    "modelNumber": "Color Bulb",
+    "summary": "We recommend the Abode Color Bulb as our pick for app and voice controlled colour lighting alongside an Abode system, provided your fixture fitting and voltage match, which Abode's pages checked do not state, and the switch stays on with full voltage. We would choose a HomeKit bulb instead if Apple Home control is essential, because this bulb has no HomeKit support.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi 2.4GHz",
+      "Bluetooth (setup)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Abode states it works standalone or alongside an Abode system, supports Alexa and Google Assistant, and does not support HomeKit with no current plans stated. Fitting type and voltage are Unknown from the Abode pages checked, so match them to your fixture before use. It must not be used on a dimmer or 3-way lamp. CUE automations can be created on the free plan but will not run without a Standard or Pro plan, per Abode. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "2.4GHz Wi-Fi network",
+      "Abode mobile app for pairing; web app pairing is not supported",
+      "Fixture with matching fitting and voltage, verified before use",
+      "Switch left on at full voltage; no dimmer or 3-way lamp"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our Abode colour bulb pick for Alexa and Google homes",
+      "recommendation": "We recommend the Abode Color Bulb as our pick for app and voice controlled colour lighting alongside an Abode system, provided your fixture fitting and voltage match, which Abode's pages checked do not state, and the switch stays on with full voltage. We would choose a HomeKit bulb instead if Apple Home control is essential, because this bulb has no HomeKit support.",
+      "bestFor": [
+        "Colour scenes controlled in the Abode app",
+        "Alexa and Google Assistant voice control",
+        "CUE lighting automations on Standard or Pro"
+      ],
+      "notFor": [
+        "Apple HomeKit homes",
+        "Dimmer-controlled or 3-way lamp fixtures",
+        "Outdoor or wet locations needing an IP limits"
+      ]
+    },
+    "strengths": [
+      "RGB colour with app control of colour and brightness",
+      "Up to 800 lumens, per Abode",
+      "Standalone or alongside an Abode system",
+      "Expected life 22.8 years at 3 hours per day, per Abode"
+    ],
+    "considerations": [
+      "Fitting and voltage are Unknown from Abode pages checked",
+      "No HomeKit support",
+      "Moisture resistant but not IP rated or waterproof"
+    ],
+    "faqs": [
+      {
+        "question": "Does it work with HomeKit?",
+        "answer": "No, and Abode states there are no current plans; Alexa and Google Assistant are supported."
+      },
+      {
+        "question": "Can I use it on a dimmer?",
+        "answer": "No. Abode states it needs full voltage, must not be used with a dimmer or 3-way lamp, and dims via app or voice only."
+      },
+      {
+        "question": "What fitting does it use?",
+        "answer": "Unknown from the Abode pages checked; verify the fitting and voltage against your fixture before use."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Color Bulb"
+      },
+      {
+        "label": "Light",
+        "value": "RGB colour, up to 800 lumens"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "2.4GHz, with Bluetooth for initial setup"
+      },
+      {
+        "label": "Fitting and voltage",
+        "value": "Unknown from Abode pages checked; verify before use"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "-4 to 104 degrees F"
+      },
+      {
+        "label": "Expected life",
+        "value": "22.8 years at 3 hours per day"
+      },
+      {
+        "label": "HomeKit",
+        "value": "Not compatible"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Abode Color Bulb Setup Guide",
+        "url": "https://help.goabode.com/en/articles/8914665-color-bulb-setup-guide",
+        "official": true
+      },
+      {
+        "title": "Color Bulb FAQ",
+        "url": "https://help.goabode.com/en/articles/8914729-color-bulb-faq",
+        "official": true
+      },
+      {
+        "title": "Abode CUE Automations Guide",
+        "url": "https://help.goabode.com/en/articles/12604950-cue-automations-guide",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://goabode.com/wp-content/uploads/2024/01/img_product_page_hero_color_bulb@2x.webp",
+      "alt": "Abode Color Bulb",
+      "sourceUrl": "https://goabode.com/product/color-bulb-2-pack/"
+    }
+  },
+  {
+    "slug": "abode-indoor-siren",
+    "title": "Abode Indoor Siren",
+    "brandSlug": "abode",
+    "productTypeSlug": "smart-security-accessory",
+    "modelNumber": "Indoor Siren",
+    "summary": "We recommend the Abode Indoor Siren as our pick for a louder indoor alarm in an Abode system, provided you have a standard indoor outlet where the sound is needed. We would choose the Abode Outdoor Siren instead if exterior deterrence is the goal, rather than relying on the hub siren alone.",
+    "ecosystems": [],
+    "protocols": [],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Requires an Abode hub and a standard indoor outlet, with AC power and rechargeable battery backup. Abode states the alarm sounds for a maximum of 3 minutes and disarming in the app silences it immediately. Exact radio and ecosystem support are Unknown from the Abode page checked. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Abode hub set up in the Abode app",
+      "Standard indoor outlet",
+      "Hold the Function button for 10 seconds to pair"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our louder indoor Abode alarm pick",
+      "recommendation": "We recommend the Abode Indoor Siren as our pick for a louder indoor alarm in an Abode system, provided you have a standard indoor outlet where the sound is needed. We would choose the Abode Outdoor Siren instead if exterior deterrence is the goal, rather than relying on the hub siren alone.",
+      "bestFor": [
+        "Homes where the hub siren is too quiet",
+        "Bedrooms far from the hub",
+        "Users wanting entry and exit countdown beeps"
+      ],
+      "notFor": [
+        "Outdoor deterrence",
+        "Rooms without a spare outlet",
+        "Anyone expecting stated HomeKit or voice support"
+      ]
+    },
+    "strengths": [
+      "95 dB alarm, per Abode",
+      "AC powered with rechargeable battery backup",
+      "Distinct patterns for burglar, panic and fire or smoke alarms",
+      "LED flashes during alarm"
+    ],
+    "considerations": [
+      "Needs a standard indoor outlet",
+      "Alarm stops after a maximum of 3 minutes",
+      "Entry, exit and arm or disarm sounds are off by default"
+    ],
+    "faqs": [
+      {
+        "question": "How loud is it?",
+        "answer": "95 dB, per Abode."
+      },
+      {
+        "question": "How long does it sound?",
+        "answer": "A maximum of 3 minutes; disarming in the app silences it immediately."
+      },
+      {
+        "question": "What happens in a power cut?",
+        "answer": "It has rechargeable battery backup; Abode's page checked does not state the backup duration."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Indoor Siren"
+      },
+      {
+        "label": "Sound output",
+        "value": "95 dB"
+      },
+      {
+        "label": "Power",
+        "value": "Standard indoor outlet, AC with rechargeable battery backup"
+      },
+      {
+        "label": "Maximum alarm",
+        "value": "3 minutes"
+      },
+      {
+        "label": "Patterns",
+        "value": "Burglar and panic steady; fire or smoke intermittent"
+      },
+      {
+        "label": "Pairing",
+        "value": "Abode app plus hold Function for 10 seconds"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Abode Indoor Siren help",
+        "url": "https://help.goabode.com/en/articles/8929029-indoor-siren",
+        "official": true
+      },
+      {
+        "title": "Abode Indoor Siren product page",
+        "url": "https://goabode.com/product/indoor-siren/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://goabode.com/wp-content/uploads/2024/01/img_product_card_indoor_siren@2x.webp",
+      "alt": "Abode Indoor Siren",
+      "sourceUrl": "https://goabode.com/product/indoor-siren/"
+    }
+  },
+  {
+    "slug": "abode-acoustic-glass-break-sensor",
+    "title": "Abode Acoustic Glass Break Sensor",
+    "brandSlug": "abode",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "Acoustic Glass Break Sensor",
+    "summary": "We recommend the Abode Acoustic Glass Break Sensor as our pick for covering a room of windows in an Abode system, provided it mounts within 25 feet of the glass with no obstacles in between. We would choose Abode Mini Door/Window Sensors instead if you need to know exactly which opening was forced.",
+    "ecosystems": [],
+    "protocols": [],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Requires an Abode hub. Abode states both the low thud and high shatter frequencies must trigger, with 360 degree horizontal detection up to 25 feet; curtains, furniture and walls reduce range. Exact radio, HomeKit and voice support are Unknown from the Abode page checked, so do not assume them. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Abode hub set up in the Abode app",
+      "Ceiling or wall position within 25 feet of the glass",
+      "Clear path to the glass, away from speakers, air conditioning and motors",
+      "DIP switches set for sensitivity and range if needed"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our Abode room-of-windows pick",
+      "recommendation": "We recommend the Abode Acoustic Glass Break Sensor as our pick for covering a room of windows in an Abode system, provided it mounts within 25 feet of the glass with no obstacles in between. We would choose Abode Mini Door/Window Sensors instead if you need to know exactly which opening was forced.",
+      "bestFor": [
+        "Rooms with several windows",
+        "Sliding glass doors",
+        "One sensor covering a whole room"
+      ],
+      "notFor": [
+        "Glass behind heavy curtains or furniture",
+        "Noisy rooms near speakers or motors",
+        "Anyone assuming HomeKit support"
+      ]
+    },
+    "strengths": [
+      "Dual-frequency detection needs both thud and shatter",
+      "Up to 25 feet range with 360 degree horizontal detection, per Abode",
+      "Adjustable sensitivity and range via DIP switches",
+      "Tamper switch and breakaway mounting"
+    ],
+    "considerations": [
+      "Obstacles reduce effective range",
+      "Sensitivity may need DIP switch adjustment",
+      "HomeKit and voice support are Unknown from Abode's page checked"
+    ],
+    "faqs": [
+      {
+        "question": "How does it avoid false alarms?",
+        "answer": "Abode states both the low thud and high shatter frequencies must trigger before it alarms."
+      },
+      {
+        "question": "How far can it be from glass?",
+        "answer": "Up to 25 feet, in the same room with no obstacles between sensor and glass."
+      },
+      {
+        "question": "Does it work with HomeKit?",
+        "answer": "Unknown from the Abode page checked; do not assume HomeKit support for this sensor."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Acoustic Glass Break Sensor"
+      },
+      {
+        "label": "Detection",
+        "value": "Dual-frequency: low thud plus high shatter"
+      },
+      {
+        "label": "Range",
+        "value": "Up to 25 feet, 360 degree horizontal"
+      },
+      {
+        "label": "Mounting",
+        "value": "Ceiling or wall within 25 feet of glass"
+      },
+      {
+        "label": "Battery",
+        "value": "CR123A 3V lithium"
+      },
+      {
+        "label": "Adjustment",
+        "value": "DIP switches for sensitivity and range, factory maximum"
+      },
+      {
+        "label": "Tamper",
+        "value": "Tamper switch and breakaway mounting"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Acoustic Glass Break Sensor help",
+        "url": "https://help.goabode.com/en/articles/8929036-acoustic-glass-break-sensor",
+        "official": true
+      },
+      {
+        "title": "Abode Apple HomeKit Guide",
+        "url": "https://help.goabode.com/en/articles/8984158-apple-homekit-guide",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://goabode.co.uk/cdn/shop/files/preview_images/420e43446b6d4aa4a94724f1ad9875b3.thumbnail.0000000000.jpg?v=1718479819",
+      "alt": "Abode Acoustic Glass Break Sensor",
+      "sourceUrl": "https://goabode.co.uk/products/acoustic-glass-break-sensor"
+    }
+  }
+]

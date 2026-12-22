@@ -1,0 +1,431 @@
+[
+  {
+    "slug": "rachio-smart-hose-timer-valve",
+    "title": "Rachio Smart Hose Timer Valve",
+    "brandSlug": "rachio",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "Smart Hose Timer Valve",
+    "summary": "We recommend the Rachio Smart Hose Timer Valve as our pick for app-scheduled hose watering, provided you also have the Rachio Wi-Fi Hub, a 3/4 inch hose-thread faucet with about 8 inches of clearance, and you will remove or protect it before freezing weather. We would choose the Rachio 3 Smart Sprinkler Controller instead if you have in-ground irrigation zones rather than a hose faucet.",
+    "ecosystems": [
+      "alexa"
+    ],
+    "protocols": [
+      "Bluetooth (to Wi-Fi Hub)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Rachio states valves require the Wi-Fi Hub, the faucet must stay open for timed watering, and the valve has no built-in vacuum breaker, so local backflow requirements must be checked separately. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Rachio Wi-Fi Hub",
+      "Rachio app",
+      "Outdoor faucet with 3/4 inch hose thread and 8 in clearance",
+      "2x AA batteries",
+      "Freeze protection or seasonal removal"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our app-scheduled hose watering pick",
+      "recommendation": "We recommend the Rachio Smart Hose Timer Valve as our pick for app-scheduled hose watering, provided you also have the Rachio Wi-Fi Hub, a 3/4 inch hose-thread faucet with about 8 inches of clearance, and you will remove or protect it before freezing weather. We would choose the Rachio 3 Smart Sprinkler Controller instead if you have in-ground irrigation zones rather than a hose faucet.",
+      "bestFor": [
+        "Garden beds, drip kits and spot watering",
+        "Rain skips and flow detection",
+        "Up to eight valves per hub"
+      ],
+      "notFor": [
+        "Freezing exposure left outdoors",
+        "Faucets without 3/4 inch hose thread or clearance",
+        "Use without the Wi-Fi Hub"
+      ]
+    },
+    "strengths": [
+      "Integrated flow detection and flow alerts",
+      "Rain Skip feature stated by Rachio",
+      "Up to 19 schedules and 400 stored run-events per valve",
+      "Manual Quick Run button on the valve"
+    ],
+    "considerations": [
+      "Requires the Rachio Wi-Fi Hub; it does not join Wi-Fi directly",
+      "Two AA batteries not included; about a watering season per set",
+      "IP65 rated but must not be exposed to freezing temperatures"
+    ],
+    "faqs": [
+      {
+        "question": "Does the valve need a hub?",
+        "answer": "Yes. Valves require the Rachio Wi-Fi Hub and communicate with it by Bluetooth; the hub joins 2.4 GHz Wi-Fi."
+      },
+      {
+        "question": "Can it stay out in winter?",
+        "answer": "No. Rachio states the valve should not be exposed to freezing temperatures despite its IP65 rating."
+      },
+      {
+        "question": "What pressure does it suit?",
+        "answer": "Rachio recommends 10-100 PSI operating pressure; the valve has been tested up to 200 PSI."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Fittings",
+        "value": "3/4 inch MHT inlet and 3/4 inch FHT outlet"
+      },
+      {
+        "label": "Pressure",
+        "value": "10-100 PSI recommended; tested to 200 PSI"
+      },
+      {
+        "label": "Ingress rating",
+        "value": "IP65"
+      },
+      {
+        "label": "Battery",
+        "value": "2x AA, not included; about a full watering season"
+      },
+      {
+        "label": "Range to hub",
+        "value": "Up to 200 ft without obstructions"
+      },
+      {
+        "label": "Dimensions",
+        "value": "3 in D x 1-7/8 in W x 6-1/2 in H"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "32-158 F (0-70 C); cold water only, outdoor use"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Rachio Smart Hose Timer official page",
+        "url": "https://rachio.com/products/smart-hose-timer",
+        "official": true
+      },
+      {
+        "title": "Smart Hose Timer quick start guide",
+        "url": "https://support.rachio.com/en_us/rachio-smart-hose-timer-quick-start-guide-SJHXCfel",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0953/9690/files/valve-only_3840x.jpg?v=1730154672?quality=75",
+      "alt": "Rachio Smart Hose Timer Valve",
+      "sourceUrl": "https://rachio.com/products/smart-hose-timer"
+    }
+  },
+  {
+    "slug": "rachio-smart-hose-timer-wifi-hub",
+    "title": "Rachio Smart Hose Timer Wi-Fi Hub",
+    "brandSlug": "rachio",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "Wi-Fi Hub",
+    "summary": "We recommend the Rachio Smart Hose Timer Wi-Fi Hub as our pick for connecting Rachio hose valves to the app, provided you have an indoor outlet within range of both your 2.4 GHz Wi-Fi and the valves, ideally well inside the 200 ft unobstructed limit. We would choose a second hub instead of stretching one hub if valves sit on opposite sides of a large property.",
+    "ecosystems": [
+      "alexa"
+    ],
+    "protocols": [
+      "Wi-Fi 2.4 GHz",
+      "Bluetooth"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Rachio states the hub must be indoors, on 2.4 GHz Wi-Fi, and within range of each valve; dense walls and appliances reduce range, so test placement before fixing valve positions. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Indoor power outlet",
+      "2.4 GHz Wi-Fi network",
+      "Rachio app",
+      "Position within 200 ft of valves, closer through walls"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our required hub pick for Rachio hose valves",
+      "recommendation": "We recommend the Rachio Smart Hose Timer Wi-Fi Hub as our pick for connecting Rachio hose valves to the app, provided you have an indoor outlet within range of both your 2.4 GHz Wi-Fi and the valves, ideally well inside the 200 ft unobstructed limit. We would choose a second hub instead of stretching one hub if valves sit on opposite sides of a large property.",
+      "bestFor": [
+        "Up to eight Smart Hose Timer valves",
+        "Indoor outlet near the garden side of the home",
+        "2.4 GHz Wi-Fi networks"
+      ],
+      "notFor": [
+        "5 GHz-only Wi-Fi",
+        "Outdoor installation",
+        "Controlling non-Rachio devices"
+      ]
+    },
+    "strengths": [
+      "Manages up to eight valves per hub",
+      "Bluetooth link to valves, 2.4 GHz Wi-Fi to router",
+      "Indoor plug-in design with app setup",
+      "Two-year hub warranty stated by Rachio"
+    ],
+    "considerations": [
+      "2.4 GHz Wi-Fi only; not compatible with 5 GHz networks",
+      "Walls and appliances reduce the 200 ft valve range",
+      "It only serves Rachio Smart Hose Timer valves"
+    ],
+    "faqs": [
+      {
+        "question": "How many valves can it manage?",
+        "answer": "Up to eight Smart Hose Timer valves per Wi-Fi Hub."
+      },
+      {
+        "question": "Does it work on 5 GHz Wi-Fi?",
+        "answer": "No. The hub works with 2.4 GHz Wi-Fi only."
+      },
+      {
+        "question": "Where must it be installed?",
+        "answer": "Indoors, plugged into an outlet within Wi-Fi range and less than 200 feet from the valves."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Valve capacity",
+        "value": "Up to 8 valves"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "2.4 GHz only"
+      },
+      {
+        "label": "Valve link",
+        "value": "Bluetooth; up to 200 ft without interference"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "32-104 F (0-40 C)"
+      },
+      {
+        "label": "Humidity",
+        "value": "0-90% operating range"
+      },
+      {
+        "label": "Power",
+        "value": "Input 100-240V 50/60Hz 0.3A; output 5V 1000mA"
+      },
+      {
+        "label": "Use",
+        "value": "Indoor use only"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Rachio Smart Hose Timer official page",
+        "url": "https://rachio.com/products/smart-hose-timer",
+        "official": true
+      },
+      {
+        "title": "Smart Hose Timer quick start guide",
+        "url": "https://support.rachio.com/en_us/rachio-smart-hose-timer-quick-start-guide-SJHXCfel",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0953/9690/files/kit-gray_3840x.jpg?v=1685640466?quality=75",
+      "alt": "Rachio Smart Hose Timer Wi-Fi Hub",
+      "sourceUrl": "https://rachio.com/products/smart-hose-timer"
+    }
+  },
+  {
+    "slug": "rachio-everydrop-wired-flow-meter",
+    "title": "Rachio EveryDrop Wired Flow Meter",
+    "brandSlug": "rachio",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "EveryDrop Wired Flow Meter",
+    "summary": "We recommend the Rachio EveryDrop Wired Flow Meter as our pick for real-time flow and leak alerts on a Rachio Gen 2 or Rachio 3 system, provided the meter can be cut into a 1-inch line after the backflow preventer and wired back to the controller, ideally by a professional. We would choose the Rachio EveryDrop Wireless Flow Meter instead if running wire to the controller is impractical and the meter will not sit underground.",
+    "ecosystems": [],
+    "protocols": [
+      "Wired"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Rachio recommends professional installation for flow meters. Gen 2 accepts up to two wired flow meters and Rachio 3 up to two wired or two wireless, but wired and wireless cannot be mixed. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Rachio Gen 2 or Rachio 3 controller",
+      "1-inch irrigation line after backflow preventer",
+      "18-2 wire run to controller",
+      "Professional installer recommended",
+      "Zone calibration in Rachio app"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our wired flow-monitoring pick for Rachio controllers",
+      "recommendation": "We recommend the Rachio EveryDrop Wired Flow Meter as our pick for real-time flow and leak alerts on a Rachio Gen 2 or Rachio 3 system, provided the meter can be cut into a 1-inch line after the backflow preventer and wired back to the controller, ideally by a professional. We would choose the Rachio EveryDrop Wireless Flow Meter instead if running wire to the controller is impractical and the meter will not sit underground.",
+      "bestFor": [
+        "Underground valve-box installation",
+        "Per-zone water-use calibration",
+        "Severe-leak automatic shutoff options"
+      ],
+      "notFor": [
+        "First-generation Rachio controllers",
+        "Pipe sizes other than the stated 1-inch line",
+        "Homes unwilling to cut into irrigation pipework"
+      ]
+    },
+    "strengths": [
+      "Real-time flow data and automated leak detection in the Rachio app",
+      "Display on the meter itself",
+      "Wires provide power and return data to the controller",
+      "Suitable where wireless cannot go underground"
+    ],
+    "considerations": [
+      "Professional installation recommended; cutting into the 1-inch supply line is required",
+      "Not compatible with first-generation Rachio controllers",
+      "Freeze protection for the in-line meter and pipework must be planned"
+    ],
+    "faqs": [
+      {
+        "question": "Which controllers does it work with?",
+        "answer": "Rachio Gen 2 and Rachio 3 sensor ports; not first-generation controllers."
+      },
+      {
+        "question": "Where is it installed?",
+        "answer": "In-line on a standard 1-inch water supply line after the backflow preventer, between backflow preventer and valves."
+      },
+      {
+        "question": "Does it need batteries?",
+        "answer": "No separate battery is stated; the wires provide power and return data to the controller."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Pipe size",
+        "value": "Standard 1-inch water supply line"
+      },
+      {
+        "label": "Position",
+        "value": "After backflow preventer, before valves"
+      },
+      {
+        "label": "Controller link",
+        "value": "Wired to sensor terminal; 18-2 wire, couplers included"
+      },
+      {
+        "label": "Display",
+        "value": "Display on the meter"
+      },
+      {
+        "label": "Compatibility",
+        "value": "Rachio Gen 2 and Rachio 3; not Gen 1"
+      },
+      {
+        "label": "Warranty",
+        "value": "EveryDrop 1-year warranty stated by Rachio"
+      }
+    ],
+    "sources": [
+      {
+        "title": "EveryDrop Flow Meter official page",
+        "url": "https://rachio.com/products/everydrop-flow-meter",
+        "official": true
+      },
+      {
+        "title": "Rachio sensor compatibility",
+        "url": "https://support.rachio.com/en_us/sensor-compatibility-ryoUGYT4bg",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0953/9690/files/product-square-front_3840x.jpg?v=1747097167?quality=75",
+      "alt": "Rachio EveryDrop Wired Flow Meter",
+      "sourceUrl": "https://rachio.com/products/everydrop-flow-meter"
+    }
+  },
+  {
+    "slug": "rachio-everydrop-wireless-flow-meter",
+    "title": "Rachio EveryDrop Wireless Flow Meter",
+    "brandSlug": "rachio",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "EveryDrop Wireless Flow Meter",
+    "summary": "We recommend the Rachio EveryDrop Wireless Flow Meter as our pick for Rachio flow monitoring where a wire run is impractical, provided the meter sits above ground within about 120 feet of its interface base station and a professional cuts it into the 1-inch line after the backflow preventer. We would choose the Rachio EveryDrop Wired Flow Meter instead if the only install point is underground in a valve box.",
+    "ecosystems": [],
+    "protocols": [
+      "Wireless (to flow interface base station)",
+      "Wired (interface to controller)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Rachio recommends professional installation and testing connection strength before installing. Wired and wireless flow meters cannot be mixed on one controller. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Rachio Gen 2 or Rachio 3 controller",
+      "Flow interface base station wired to controller",
+      "1-inch irrigation line after backflow preventer",
+      "Above-ground meter position within interface range",
+      "Professional installer recommended"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our wireless flow-monitoring pick for Rachio controllers",
+      "recommendation": "We recommend the Rachio EveryDrop Wireless Flow Meter as our pick for Rachio flow monitoring where a wire run is impractical, provided the meter sits above ground within about 120 feet of its interface base station and a professional cuts it into the 1-inch line after the backflow preventer. We would choose the Rachio EveryDrop Wired Flow Meter instead if the only install point is underground in a valve box.",
+      "bestFor": [
+        "No long wire run to the controller",
+        "Above-ground meter positions",
+        "Per-zone flow and leak alerts"
+      ],
+      "notFor": [
+        "Underground valve-box installation",
+        "First-generation Rachio controllers",
+        "Meter positions beyond reliable interface range"
+      ]
+    },
+    "strengths": [
+      "Real-time flow data and leak detection in the Rachio app",
+      "Flow interface base station displays data",
+      "About 120+ ft range through 1-3 walls stated by Rachio",
+      "Calibrate per zone for abnormal-flow alerts"
+    ],
+    "considerations": [
+      "Not designed to work underground in a valve box or hole",
+      "Professional installation recommended; 1-inch pipe must be cut",
+      "Test connection strength before installing, as range varies by property"
+    ],
+    "faqs": [
+      {
+        "question": "Can it go in an underground valve box?",
+        "answer": "No. Rachio states the wireless meter is not designed for underground valve-box installation; use the wired version there."
+      },
+      {
+        "question": "Which controllers does it work with?",
+        "answer": "Rachio Gen 2 and Rachio 3 via the flow interface base station; not first-generation controllers."
+      },
+      {
+        "question": "What range does it have?",
+        "answer": "About 120+ feet with transmission through 1-3 walls, varying by property."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Pipe size",
+        "value": "Standard 1-inch water supply line"
+      },
+      {
+        "label": "Position",
+        "value": "After backflow preventer, before valves; above ground"
+      },
+      {
+        "label": "Range",
+        "value": "About 120+ ft through 1-3 walls"
+      },
+      {
+        "label": "Display",
+        "value": "On flow interface base station, not the meter"
+      },
+      {
+        "label": "Compatibility",
+        "value": "Rachio Gen 2 and Rachio 3; not Gen 1"
+      },
+      {
+        "label": "Warranty",
+        "value": "EveryDrop 1-year warranty stated by Rachio"
+      }
+    ],
+    "sources": [
+      {
+        "title": "EveryDrop Flow Meter official page",
+        "url": "https://rachio.com/products/everydrop-flow-meter",
+        "official": true
+      },
+      {
+        "title": "Rachio sensor compatibility",
+        "url": "https://support.rachio.com/en_us/sensor-compatibility-ryoUGYT4bg",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0953/9690/files/product-square-wireless_3840x.jpg?v=1747097167?quality=75",
+      "alt": "Rachio EveryDrop Wireless Flow Meter",
+      "sourceUrl": "https://rachio.com/products/everydrop-flow-meter"
+    }
+  }
+]

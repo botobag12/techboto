@@ -1,0 +1,1659 @@
+[
+  {
+    "slug": "adt-motion-sensor",
+    "title": "ADT Motion Sensor",
+    "brandSlug": "adt",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "SSM5R0-29",
+    "summary": "We recommend the ADT Motion Sensor as our pick for room-level intrusion coverage inside an ADT+ system, provided you mount it in a corner about 6.5 feet from the floor with an unobstructed view and any pets at home weigh under 85 lb. We would choose the ADT Door/Window Sensor instead if you need to know exactly which door or window opened rather than that someone moved inside a room.",
+    "ecosystems": [],
+    "protocols": [
+      "ULE"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Requires an ADT Base set up first in the ADT+ app with the system disarmed; ADT states the Base is the controlling hub for ADT smart home security devices. Professional monitoring is optional for self-monitored use, but emergency dispatch and monitored fire, carbon monoxide and flood response need a professional monitoring plan. ADT states this sensor is pet-friendly for animals under 85 lb and defaults to Away-mode alarming, with a convenience mode that notifies without alarming. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "ADT Base already set up as the controlling hub",
+      "ADT+ app on a Bluetooth-enabled phone or tablet",
+      "Secure Wi-Fi for the ADT Base",
+      "System disarmed while adding the device",
+      "1 x CR123A battery, included",
+      "Flat or corner mounting position with tape or screws"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our ADT+ room-coverage pick for pet homes under 85 lb",
+      "recommendation": "We recommend the ADT Motion Sensor as our pick for room-level intrusion coverage inside an ADT+ system, provided you mount it in a corner about 6.5 feet from the floor with an unobstructed view and any pets at home weigh under 85 lb. We would choose the ADT Door/Window Sensor instead if you need to know exactly which door or window opened rather than that someone moved inside a room.",
+      "bestFor": [
+        "ADT+ homes needing interior room coverage",
+        "Homes with pets under 85 lb",
+        "Corners with a clear view across likely intruder paths"
+      ],
+      "notFor": [
+        "Homes with pets of 85 lb or more",
+        "Rooms where curtains, furniture or direct sun block the view",
+        "Anyone needing entry-point identification"
+      ]
+    },
+    "strengths": [
+      "Pet-friendly detection that ignores animals under 85 lb, per ADT",
+      "Detection range up to 32 feet, per ADT",
+      "Tamper alerts in the ADT+ app",
+      "Convenience mode can notify without triggering an alarm"
+    ],
+    "considerations": [
+      "Placement is critical: avoid windows, direct sun, drafts, fans and heat sources",
+      "Intruders should cross its view rather than walk directly toward it",
+      "It reports movement in a room, not which opening was used"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need professional monitoring?",
+        "answer": "No. ADT allows self-monitoring, but emergency dispatch requires a professional monitoring plan."
+      },
+      {
+        "question": "Will my pet trigger it?",
+        "answer": "ADT states it ignores animals under 85 lb; heavier pets and poor placement can still cause alarms."
+      },
+      {
+        "question": "Where should it be mounted?",
+        "answer": "ADT recommends a corner about 6.5 feet from the floor, flat or corner mounted, away from windows, heat sources and moving air."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "SSM5R0-29"
+      },
+      {
+        "label": "Detection range",
+        "value": "Up to 32 feet (plus or minus 3 feet)"
+      },
+      {
+        "label": "Pet immunity",
+        "value": "Animals under 85 lb"
+      },
+      {
+        "label": "Recommended mount height",
+        "value": "6.5 feet from the floor in a corner"
+      },
+      {
+        "label": "Battery",
+        "value": "1 x CR123A, included"
+      },
+      {
+        "label": "Mounting",
+        "value": "Tape or screws, flat or corner"
+      }
+    ],
+    "sources": [
+      {
+        "title": "ADT Motion Sensor SSM5R0-29",
+        "url": "https://help.adt.com/article/adt-motion-sensor",
+        "official": true
+      },
+      {
+        "title": "ADT Base",
+        "url": "https://help.adt.com/article/adt-base",
+        "official": true
+      },
+      {
+        "title": "ADT Smart Home Security Monitoring Plans",
+        "url": "https://help.adt.com/article/adt-Smart-Home-Security-Monitoring-Plans",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://help.adt.com/vforcesite/servlet/rtaImage?eid=ka0Ph000000QTj7&feoid=00N4P00000HIG2c&refid=0EMPh00000L7M69",
+      "alt": "ADT Motion Sensor",
+      "sourceUrl": "https://help.adt.com/article/adt-motion-sensor"
+    }
+  },
+  {
+    "slug": "adt-premium-door-window-sensor",
+    "title": "ADT Premium Door/Window Sensor",
+    "brandSlug": "adt",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "SSHX5R0-29",
+    "summary": "We recommend the ADT Premium Door/Window Sensor as our pick for a main entry door in an ADT+ system, provided the sensor and magnet can sit vertically within half an inch of each other and you want shock detection plus a bypass button. We would choose the ADT Door/Window Sensor instead if you only need open and close detection on secondary windows and doors.",
+    "ecosystems": [],
+    "protocols": [
+      "ULE"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Requires an ADT Base set up first in the ADT+ app with the system disarmed; ADT states the Base is the controlling hub for ADT smart home security devices. Professional monitoring is optional for self-monitored use, but emergency dispatch and monitored fire, carbon monoxide and flood response need a professional monitoring plan. ADT states the built-in shock sensor reacts to abrupt forced-entry attempts and the Bypass Button temporarily suspends the sensor without an alarm; shock and bypass behaviour can be adjusted in advanced settings. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "ADT Base already set up as the controlling hub",
+      "ADT+ app on a Bluetooth-enabled phone or tablet",
+      "Secure Wi-Fi for the ADT Base",
+      "System disarmed while adding the device",
+      "1 x CR2 battery, included",
+      "Vertical mounting surface; not for use on glass",
+      "Spacers if the door or window frame is uneven"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our ADT+ main-door pick with shock and bypass",
+      "recommendation": "We recommend the ADT Premium Door/Window Sensor as our pick for a main entry door in an ADT+ system, provided the sensor and magnet can sit vertically within half an inch of each other and you want shock detection plus a bypass button. We would choose the ADT Door/Window Sensor instead if you only need open and close detection on secondary windows and doors.",
+      "bestFor": [
+        "Main entry doors in ADT+ homes",
+        "Households that open a protected door while armed",
+        "Doors where forced-entry shock detection matters"
+      ],
+      "notFor": [
+        "Glass surfaces",
+        "Frames where sensor and magnet cannot align within half an inch",
+        "Secondary openings where basic contact sensing is enough"
+      ]
+    },
+    "strengths": [
+      "Contact sensing plus built-in shock sensor for forced-entry attempts",
+      "Bypass Button lets you open the door without disarming the whole system",
+      "Entry delay options from 30 to 120 seconds",
+      "Tamper alerts and text, push or email alerts"
+    ],
+    "considerations": [
+      "Costs more effort to configure than the standard sensor",
+      "Sensor and magnet must be the same height, dots aligned, within half an inch when closed",
+      "Shock sensitivity may need adjustment for your door"
+    ],
+    "faqs": [
+      {
+        "question": "How does the bypass work?",
+        "answer": "Press the Bypass Button, wait for the green light, then open within 10 seconds; it stays bypassed while open and reactivates on close, per ADT."
+      },
+      {
+        "question": "Can it go on glass?",
+        "answer": "No, ADT states not to mount it on a glass surface."
+      },
+      {
+        "question": "What entry delays are available?",
+        "answer": "30, 45, 60, 90 or 120 seconds, defaulting to 30, for door and other placements."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "SSHX5R0-29"
+      },
+      {
+        "label": "Sensing",
+        "value": "Contact plus built-in shock sensor"
+      },
+      {
+        "label": "Maximum closed gap",
+        "value": "0.5 inch between sensor and magnet"
+      },
+      {
+        "label": "Entry delay",
+        "value": "30 to 120 seconds, default 30"
+      },
+      {
+        "label": "Battery",
+        "value": "1 x CR2, included"
+      },
+      {
+        "label": "Alarm types",
+        "value": "Stay and Away, Away Only or Convenience"
+      }
+    ],
+    "sources": [
+      {
+        "title": "ADT Premium Door/Window Sensor SSHX5R0-29",
+        "url": "https://help.adt.com/article/adt-premium-door-window-sensor",
+        "official": true
+      },
+      {
+        "title": "ADT Base",
+        "url": "https://help.adt.com/article/adt-base",
+        "official": true
+      },
+      {
+        "title": "ADT Smart Home Security Monitoring Plans",
+        "url": "https://help.adt.com/article/adt-Smart-Home-Security-Monitoring-Plans",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://help.adt.com/vforcesite/servlet/rtaImage?eid=ka0Ph000000QRKj&feoid=00N4P00000HIG2c&refid=0EM4R000005gpNj",
+      "alt": "ADT Premium Door/Window Sensor",
+      "sourceUrl": "https://help.adt.com/article/adt-premium-door-window-sensor"
+    }
+  },
+  {
+    "slug": "adt-keypad",
+    "title": "ADT Keypad",
+    "brandSlug": "adt",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "SKP3R1-01",
+    "summary": "We recommend the ADT Keypad as our pick for code-based arm and disarm control at an entrance, provided you first confirm the exact keypad model and hub variant, because ADT's own keypad page mixes SKP3R1 and SKP2R1-01 references and frames it for the ADT Smart Home Hub. We would choose the ADT Keychain Remote instead if you want portable arm and disarm without entering a code.",
+    "ecosystems": [],
+    "protocols": [
+      "ULE"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Exact hub compatibility is Unknown until the keypad model and system variant are confirmed: ADT's keypad help page is titled for SKP3R1-01, lists SKP2R1-01 in the box contents, and describes use with the ADT Smart Home Hub, so do not assume every ADT Base variant works. Panic dispatch requires professional monitoring; self-monitored panic is local only. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Confirmed compatible ADT hub or Base variant",
+      "ADT+ app for user codes and duress code setup",
+      "AC power preferred, or 4 x AAA batteries",
+      "Tabletop stand or wall-mount position near an entrance"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our code-entry pick, once the exact model is confirmed",
+      "recommendation": "We recommend the ADT Keypad as our pick for code-based arm and disarm control at an entrance, provided you first confirm the exact keypad model and hub variant, because ADT's own keypad page mixes SKP3R1 and SKP2R1-01 references and frames it for the ADT Smart Home Hub. We would choose the ADT Keychain Remote instead if you want portable arm and disarm without entering a code.",
+      "bestFor": [
+        "Entrances where a PIN pad is preferred over an app",
+        "Households giving different users their own codes",
+        "Homes wanting a fixed panic control by the door"
+      ],
+      "notFor": [
+        "Anyone who cannot confirm the exact model and hub pairing",
+        "Users who want portable control",
+        "Self-monitored homes expecting panic dispatch"
+      ]
+    },
+    "strengths": [
+      "Arm Stay, Away or Night and disarm with a user code",
+      "Panic function with police, fire or medical selection when professionally monitored",
+      "AC powered with battery backup, or battery-only operation",
+      "Can listen for existing smoke and carbon monoxide detector alarms when AC powered"
+    ],
+    "considerations": [
+      "ADT's documentation mixes SKP3R1 and SKP2R1-01 model references",
+      "Smoke and carbon monoxide listening alerts need AC power and are for self-monitoring notifications",
+      "A dispatched panic cannot be cancelled, per ADT"
+    ],
+    "faqs": [
+      {
+        "question": "Why is the model number a caveat?",
+        "answer": "ADT's page title says SKP3R1-01 while its box-contents list says SKP2R1-01, so the exact unit must be checked before relying on compatibility."
+      },
+      {
+        "question": "Does panic call for help?",
+        "answer": "Only with professional monitoring, where you choose police, fire or medical; self-monitored panic sounds locally with no dispatch."
+      },
+      {
+        "question": "How is it powered?",
+        "answer": "AC power is preferred with batteries as backup, or 4 x AAA batteries alone."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "SKP3R1-01 (ADT page also references SKP2R1-01; verify exact unit)"
+      },
+      {
+        "label": "Power",
+        "value": "AC input 100-240V, output 5V 2A, or 4 x AAA batteries"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "32 to 104 degrees F (0 to 40 degrees C)"
+      },
+      {
+        "label": "Mounting",
+        "value": "Tabletop stand or wall mount"
+      },
+      {
+        "label": "Panic",
+        "value": "Hold * and # for 2 seconds; enabled by default, can be disabled"
+      },
+      {
+        "label": "Modes",
+        "value": "Arm Stay, Away and Night; disarm with user code"
+      }
+    ],
+    "sources": [
+      {
+        "title": "ADT Self Setup Keypad SKP3R1-01",
+        "url": "https://help.adt.com/article/ADT-Self-Setup-Keypad-Model-Number-SKP3R1-01",
+        "official": true
+      },
+      {
+        "title": "ADT Smart Home Security Introduction",
+        "url": "https://help.adt.com/article/adt-Smart-Home-Security-Introduction",
+        "official": true
+      },
+      {
+        "title": "ADT Smart Home Security Monitoring Plans",
+        "url": "https://help.adt.com/article/adt-Smart-Home-Security-Monitoring-Plans",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://help.adt.com/vforcesite/servlet/rtaImage?eid=ka0Ph000000QQA9&feoid=00N4P00000HIG2c&refid=0EMPh00000XfXD7",
+      "alt": "ADT Keypad",
+      "sourceUrl": "https://help.adt.com/article/ADT-Self-Setup-Keypad-Model-Number-SKP3R1-01"
+    }
+  },
+  {
+    "slug": "adt-indoor-siren",
+    "title": "ADT Indoor Siren",
+    "brandSlug": "adt",
+    "productTypeSlug": "smart-security-accessory",
+    "modelNumber": "SAH5R0-29",
+    "summary": "We recommend the ADT Indoor Siren as our pick for making an ADT+ alarm audible on another floor or near an entry, provided you accept an 85 dB figure measured at 10 feet and place it away from the Base. We would choose a second ADT Indoor Siren instead if one extra siren still leaves a large or multi-floor home with quiet areas, rather than relying on the Base siren alone.",
+    "ecosystems": [],
+    "protocols": [
+      "ULE"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Requires an ADT Base set up first in the ADT+ app with the system disarmed; ADT states the Base is the controlling hub for ADT smart home security devices. Professional monitoring is optional for self-monitored use, but emergency dispatch and monitored fire, carbon monoxide and flood response need a professional monitoring plan. ADT states the siren reinforces the Base alarm with different cadences for burglary, smoke or fire panic, and carbon monoxide events. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "ADT Base already set up as the controlling hub",
+      "ADT+ app on a Bluetooth-enabled phone or tablet",
+      "Secure Wi-Fi for the ADT Base",
+      "System disarmed while adding the device",
+      "2 x CR123A batteries, included",
+      "Wall or ceiling position away from the Base, tape or screws"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our ADT+ pick for alarm sound where the Base cannot reach",
+      "recommendation": "We recommend the ADT Indoor Siren as our pick for making an ADT+ alarm audible on another floor or near an entry, provided you accept an 85 dB figure measured at 10 feet and place it away from the Base. We would choose a second ADT Indoor Siren instead if one extra siren still leaves a large or multi-floor home with quiet areas, rather than relying on the Base siren alone.",
+      "bestFor": [
+        "Multi-floor ADT+ homes",
+        "Bedrooms far from the Base",
+        "Entries where a local siren adds deterrence"
+      ],
+      "notFor": [
+        "Small homes where the Base siren is already clearly audible",
+        "Anyone expecting outdoor-rated sound",
+        "Users who cannot mount it away from the Base"
+      ]
+    },
+    "strengths": [
+      "85 dB at 10 feet, per ADT",
+      "Distinct cadences for burglary, smoke or fire, and carbon monoxide",
+      "Wireless wall or ceiling mounting",
+      "Can be silenced by disarming or with its front button"
+    ],
+    "considerations": [
+      "Battery powered, so batteries need replacing",
+      "85 dB at 10 feet will not carry like an outdoor siren",
+      "Placement away from the Base matters for coverage"
+    ],
+    "faqs": [
+      {
+        "question": "How loud is it?",
+        "answer": "ADT rates it at 85 dB at 10 feet."
+      },
+      {
+        "question": "How do I silence it?",
+        "answer": "Disarm at the Base, Keypad or in the ADT+ app, or hold its TEST/SILENCE button for 2 seconds."
+      },
+      {
+        "question": "Do different alarms sound different?",
+        "answer": "Yes: burglary uses the default siren, smoke or fire panic uses 3 beeps, and carbon monoxide uses 4 beeps."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "SAH5R0-29"
+      },
+      {
+        "label": "Sound output",
+        "value": "85 dB at 10 feet"
+      },
+      {
+        "label": "Batteries",
+        "value": "2 x CR123A, included"
+      },
+      {
+        "label": "Mounting",
+        "value": "Wall or ceiling, tape or screws"
+      },
+      {
+        "label": "Cadences",
+        "value": "Burglary default siren; smoke/fire 3 beeps; carbon monoxide 4 beeps"
+      },
+      {
+        "label": "Indicators",
+        "value": "LED states for pairing, connected, failure, low battery and firmware"
+      }
+    ],
+    "sources": [
+      {
+        "title": "ADT Indoor Siren SAH5R0-29",
+        "url": "https://help.adt.com/article/adt-indoor-siren",
+        "official": true
+      },
+      {
+        "title": "ADT Base",
+        "url": "https://help.adt.com/article/adt-base",
+        "official": true
+      },
+      {
+        "title": "ADT Smart Home Security Monitoring Plans",
+        "url": "https://help.adt.com/article/adt-Smart-Home-Security-Monitoring-Plans",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://help.adt.com/vforcesite/servlet/rtaImage?eid=ka0Ph000000QS2H&feoid=00N4P00000HIG2c&refid=0EM4R000005gpHR",
+      "alt": "ADT Indoor Siren",
+      "sourceUrl": "https://help.adt.com/article/adt-indoor-siren"
+    }
+  },
+  {
+    "slug": "adt-keychain-remote",
+    "title": "ADT Keychain Remote",
+    "brandSlug": "adt",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "SKF3R0-29",
+    "summary": "We recommend the ADT Keychain Remote as our pick for portable ADT+ arm, disarm and panic control, provided you stay within range of the Base, which ADT puts at generally 75 feet depending on construction. We would choose the ADT Keypad instead if you want code-based control that stays fixed at the entrance.",
+    "ecosystems": [],
+    "protocols": [
+      "ULE"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Requires an ADT Base set up first in the ADT+ app with the system disarmed; ADT states the Base is the controlling hub for ADT smart home security devices. Professional monitoring is optional for self-monitored use, but emergency dispatch and monitored fire, carbon monoxide and flood response need a professional monitoring plan. ADT states the remote is assigned to a user in the app, panic reaches the monitoring centre only with professional monitoring, and a lost remote can be removed in the app. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "ADT Base already set up as the controlling hub",
+      "ADT+ app on a Bluetooth-enabled phone or tablet",
+      "Secure Wi-Fi for the ADT Base",
+      "System disarmed while adding the device",
+      "1 x CR2450 3V battery, included",
+      "Assign the remote to a user in the ADT+ app",
+      "Keep away from children because of the coin battery"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our portable ADT+ arm and disarm pick",
+      "recommendation": "We recommend the ADT Keychain Remote as our pick for portable ADT+ arm, disarm and panic control, provided you stay within range of the Base, which ADT puts at generally 75 feet depending on construction. We would choose the ADT Keypad instead if you want code-based control that stays fixed at the entrance.",
+      "bestFor": [
+        "Arriving and leaving without opening the app",
+        "Users who want a panic button on their keys",
+        "Households assigning a remote per person"
+      ],
+      "notFor": [
+        "Homes where construction blocks range to the Base",
+        "Anyone expecting panic dispatch without professional monitoring",
+        "Homes where coin batteries cannot be kept away from children"
+      ]
+    },
+    "strengths": [
+      "Off, Away, Stay and panic control from your keys",
+      "Panic by holding Stay and * for 2 seconds",
+      "Low-battery alerts in the ADT+ app",
+      "Lost remotes can be removed in the app"
+    ],
+    "considerations": [
+      "Range depends on home construction",
+      "No code entry, so anyone holding it can disarm",
+      "Panic access may need disabling for some users"
+    ],
+    "faqs": [
+      {
+        "question": "How far does it work?",
+        "answer": "ADT says generally within 75 feet of the Base, varying with construction."
+      },
+      {
+        "question": "Does panic dispatch help?",
+        "answer": "Only with professional monitoring; self-monitored panic triggers a local alarm with no dispatch."
+      },
+      {
+        "question": "What battery does it use?",
+        "answer": "One CR2450 3V 620mAh coin battery, included."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "SKF3R0-29"
+      },
+      {
+        "label": "Range",
+        "value": "Generally within 75 feet of the ADT Base"
+      },
+      {
+        "label": "Buttons",
+        "value": "Off, Away, Stay and *"
+      },
+      {
+        "label": "Panic",
+        "value": "Hold Stay and * for 2 seconds"
+      },
+      {
+        "label": "Battery",
+        "value": "1 x CR2450 3V 620mAh, included"
+      },
+      {
+        "label": "Assignment",
+        "value": "Assigned to a user in the ADT+ app"
+      }
+    ],
+    "sources": [
+      {
+        "title": "ADT Keychain Remote SKF3R0-29",
+        "url": "https://help.adt.com/article/adt-keychain-remote",
+        "official": true
+      },
+      {
+        "title": "ADT Keychain Remote product page",
+        "url": "https://www.adt.com/products/smart-keychain-remote",
+        "official": true
+      },
+      {
+        "title": "ADT Smart Home Security Monitoring Plans",
+        "url": "https://help.adt.com/article/adt-Smart-Home-Security-Monitoring-Plans",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://help.adt.com/vforcesite/servlet/rtaImage?eid=ka0Ph000000TeoT&feoid=00N4P00000HIG2c&refid=0EM4R000005gpIA",
+      "alt": "ADT Keychain Remote",
+      "sourceUrl": "https://help.adt.com/article/blu-adt-keychain-remote"
+    }
+  },
+  {
+    "slug": "adt-smoke-detector",
+    "title": "ADT Smoke Detector",
+    "brandSlug": "adt",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "SSS5R0-29",
+    "summary": "We recommend the ADT Smoke Detector as our pick for monitored smoke detection in an ADT+ home, provided you place it near bedrooms and on every level following ADT guidance and local code, and check the replacement date on the unit label. We would choose the ADT Smoke and Carbon Monoxide Detector instead if you also need carbon monoxide detection in the same unit, because this model does not detect carbon monoxide.",
+    "ecosystems": [],
+    "protocols": [
+      "ULE"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Requires an ADT Base set up first in the ADT+ app with the system disarmed; ADT states the Base is the controlling hub for ADT smart home security devices. Professional monitoring is optional for self-monitored use, but emergency dispatch and monitored fire, carbon monoxide and flood response need a professional monitoring plan. ADT states it monitors smoke continuously 24/7 even when disarmed and explicitly does not detect carbon monoxide; monitored dispatch requires professional monitoring. Follow ADT placement guidance and local code, test monthly, and replace by the date on the unit label. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "ADT Base already set up as the controlling hub",
+      "ADT+ app on a Bluetooth-enabled phone or tablet",
+      "Secure Wi-Fi for the ADT Base",
+      "System disarmed while adding the device",
+      "3 x CR123A batteries, included",
+      "Wall position 4 to 12 inches below the ceiling or ceiling at least 4 inches from the wall",
+      "Placement following ADT guidance and local code",
+      "Monthly testing"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our ADT+ smoke pick, with carbon monoxide covered separately",
+      "recommendation": "We recommend the ADT Smoke Detector as our pick for monitored smoke detection in an ADT+ home, provided you place it near bedrooms and on every level following ADT guidance and local code, and check the replacement date on the unit label. We would choose the ADT Smoke and Carbon Monoxide Detector instead if you also need carbon monoxide detection in the same unit, because this model does not detect carbon monoxide.",
+      "bestFor": [
+        "ADT+ homes needing smoke detection near bedrooms",
+        "Every level of a house including basements and attics",
+        "Homes wanting voice alerts naming the room"
+      ],
+      "notFor": [
+        "Anyone expecting carbon monoxide detection from this unit",
+        "Kitchens and garages where ADT advises against placement",
+        "Homes that will not test and clean detectors monthly"
+      ]
+    },
+    "strengths": [
+      "Continuous 24/7 smoke monitoring even when disarmed",
+      "Local siren and voice alert naming the alarm type and room",
+      "Other detectors, the Base and Indoor Siren sound too",
+      "Tamper alerts in the ADT+ app"
+    ],
+    "considerations": [
+      "Does not detect carbon monoxide",
+      "Keep at least 20 feet from kitchens and smoke-fume areas where possible",
+      "Replacement date must be checked on the unit label; ADT's page states no lifespan for this model"
+    ],
+    "faqs": [
+      {
+        "question": "Does it detect carbon monoxide?",
+        "answer": "No. ADT states explicitly that this detector does not detect carbon monoxide."
+      },
+      {
+        "question": "Does it work when the system is disarmed?",
+        "answer": "Yes, ADT states smoke monitoring runs 24/7 even when disarmed."
+      },
+      {
+        "question": "How often should it be tested?",
+        "answer": "Monthly with the Test/Silence button in Test Mode, and cleaned at least monthly with a soft brush or compressed air, never water or cleaners."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "SSS5R0-29"
+      },
+      {
+        "label": "Detection",
+        "value": "Smoke only; does not detect carbon monoxide"
+      },
+      {
+        "label": "Monitoring",
+        "value": "Continuous, 24/7, even when disarmed"
+      },
+      {
+        "label": "Batteries",
+        "value": "3 x CR123A, included"
+      },
+      {
+        "label": "Placement",
+        "value": "Wall 4-12 inches below ceiling or ceiling at least 4 inches from wall"
+      },
+      {
+        "label": "Alert",
+        "value": "Siren, voice alert with type and room, ADT+ notifications"
+      }
+    ],
+    "sources": [
+      {
+        "title": "ADT Smoke Detector SSS5R0-29",
+        "url": "https://help.adt.com/article/adt-smoke-heat-detector",
+        "official": true
+      },
+      {
+        "title": "ADT Base",
+        "url": "https://help.adt.com/article/adt-base",
+        "official": true
+      },
+      {
+        "title": "ADT Smart Home Security Monitoring Plans",
+        "url": "https://help.adt.com/article/adt-Smart-Home-Security-Monitoring-Plans",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://help.adt.com/vforcesite/servlet/rtaImage?eid=ka0Ph000000QRB3&feoid=00N4P00000HIG2c&refid=0EMPh00000KqQR7",
+      "alt": "ADT Smoke Detector",
+      "sourceUrl": "https://help.adt.com/article/adt-smoke-heat-detector"
+    }
+  },
+  {
+    "slug": "adt-heat-detector",
+    "title": "ADT Heat Detector",
+    "brandSlug": "adt",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "SSHE5R0-29WH",
+    "summary": "We recommend the ADT Heat Detector as our pick for kitchens, garages, attics and utility rooms where smoke detectors false-alarm, provided required smoke detectors remain in place because this unit detects neither smoke nor carbon monoxide. We would choose the ADT Smoke Detector instead wherever smoke detection is required by code or common sense.",
+    "ecosystems": [],
+    "protocols": [
+      "ULE"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Requires an ADT Base set up first in the ADT+ app with the system disarmed; ADT states the Base is the controlling hub for ADT smart home security devices. Professional monitoring is optional for self-monitored use, but emergency dispatch and monitored fire, carbon monoxide and flood response need a professional monitoring plan. ADT states it alarms above 135 degrees F or on a rise faster than 15 degrees F per minute, does not detect smoke or carbon monoxide, and does not replace required smoke detectors. Replace it at end of life after 10 years. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "ADT Base already set up as the controlling hub",
+      "ADT+ app on a Bluetooth-enabled phone or tablet",
+      "Secure Wi-Fi for the ADT Base",
+      "System disarmed while adding the device",
+      "2 x CR123A batteries, included",
+      "Wall or ceiling position at least 6 inches from the nearest wall or ceiling edge as ADT directs",
+      "Placement following ADT guidance and local code",
+      "Monthly testing"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our ADT+ heat pick for kitchens and garages, never a smoke substitute",
+      "recommendation": "We recommend the ADT Heat Detector as our pick for kitchens, garages, attics and utility rooms where smoke detectors false-alarm, provided required smoke detectors remain in place because this unit detects neither smoke nor carbon monoxide. We would choose the ADT Smoke Detector instead wherever smoke detection is required by code or common sense.",
+      "bestFor": [
+        "Poorly ventilated kitchens",
+        "Garages, attics, basements and laundry rooms",
+        "Rooms where smoke detectors would false-alarm"
+      ],
+      "notFor": [
+        "Anywhere smoke detection is required",
+        "Anyone expecting carbon monoxide detection",
+        "Positions above direct heat sources or near HVAC vents"
+      ]
+    },
+    "strengths": [
+      "Alarms above 135 degrees F or on fast temperature rise",
+      "10-year end-of-life signalling so replacement is not guesswork",
+      "Tamper alerts and keep-alive checks to the Base every 60 minutes",
+      "Works with compatible detectors so all sound together"
+    ],
+    "considerations": [
+      "Detects heat only, not smoke or carbon monoxide",
+      "Must be replaced after 10 years",
+      "Placement must avoid vents, ceiling fans and blocked airflow"
+    ],
+    "faqs": [
+      {
+        "question": "Does it replace a smoke detector?",
+        "answer": "No. ADT states it does not detect smoke and does not replace required smoke detectors."
+      },
+      {
+        "question": "When does it alarm?",
+        "answer": "Above 135 degrees F or when temperature rises faster than 15 degrees F per minute."
+      },
+      {
+        "question": "When must it be replaced?",
+        "answer": "At end of life after 10 years, signalled by 5 beeps every 30 seconds; silencing works for 48 hours at a time up to 30 days, then it must be replaced."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "SSHE5R0-29WH (ADT help page: SSHE5R0)"
+      },
+      {
+        "label": "Alarm threshold",
+        "value": "Above 135 degrees F or rise over 15 degrees F per minute"
+      },
+      {
+        "label": "Detection",
+        "value": "Heat only; no smoke or carbon monoxide detection"
+      },
+      {
+        "label": "Batteries",
+        "value": "2 x CR123A, included"
+      },
+      {
+        "label": "Operating range",
+        "value": "32 to 100 degrees F, 10 to 95 percent RH non-condensing"
+      },
+      {
+        "label": "End of life",
+        "value": "10 years, with audible and LED signalling"
+      }
+    ],
+    "sources": [
+      {
+        "title": "ADT Heat Detector SSHE5R0",
+        "url": "https://help.adt.com/article/adt-heat-detector",
+        "official": true
+      },
+      {
+        "title": "ADT Base",
+        "url": "https://help.adt.com/article/adt-base",
+        "official": true
+      },
+      {
+        "title": "ADT Smart Home Security Monitoring Plans",
+        "url": "https://help.adt.com/article/adt-Smart-Home-Security-Monitoring-Plans",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://help.adt.com/vforcesite/servlet/rtaImage?eid=ka0Ph000000QQTV&feoid=00N4P00000HIG2c&refid=0EMPh00000QXZo1",
+      "alt": "ADT Heat Detector",
+      "sourceUrl": "https://help.adt.com/article/adt-heat-detector"
+    }
+  },
+  {
+    "slug": "adt-carbon-monoxide-detector",
+    "title": "ADT Carbon Monoxide Detector",
+    "brandSlug": "adt",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "SSCO5R0-29",
+    "summary": "We recommend the ADT Carbon Monoxide Detector as our pick for dedicated carbon monoxide coverage in an ADT+ home, provided you place at least one near sleeping areas, keep it 20 feet from fuel-burning heat sources, and check the replacement date on the unit label. We would choose the ADT Smoke and Carbon Monoxide Detector instead if you want smoke and carbon monoxide detection combined in one ceiling unit.",
+    "ecosystems": [],
+    "protocols": [
+      "ULE"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Requires an ADT Base set up first in the ADT+ app with the system disarmed; ADT states the Base is the controlling hub for ADT smart home security devices. Professional monitoring is optional for self-monitored use, but emergency dispatch and monitored fire, carbon monoxide and flood response need a professional monitoring plan. ADT states it monitors carbon monoxide continuously 24/7 even when disarmed; if the alarm sounds, leave the premises immediately. Follow ADT placement guidance and local code and replace by the date on the unit label. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "ADT Base already set up as the controlling hub",
+      "ADT+ app on a Bluetooth-enabled phone or tablet",
+      "Secure Wi-Fi for the ADT Base",
+      "System disarmed while adding the device",
+      "2 x CR123A batteries, included",
+      "Wall position 4 to 12 inches below the ceiling or ceiling at least 4 inches from the wall",
+      "Placement following ADT guidance and local code",
+      "Monthly testing"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our ADT+ carbon monoxide pick for sleeping areas",
+      "recommendation": "We recommend the ADT Carbon Monoxide Detector as our pick for dedicated carbon monoxide coverage in an ADT+ home, provided you place at least one near sleeping areas, keep it 20 feet from fuel-burning heat sources, and check the replacement date on the unit label. We would choose the ADT Smoke and Carbon Monoxide Detector instead if you want smoke and carbon monoxide detection combined in one ceiling unit.",
+      "bestFor": [
+        "Homes with fuel-burning heating or appliances",
+        "Bedrooms and hallways outside sleeping areas",
+        "Every level of a house with an ADT+ system"
+      ],
+      "notFor": [
+        "Anyone expecting smoke detection from this unit",
+        "Positions within 20 feet of a furnace, stove or fuel-burning heater",
+        "Homes that will not test detectors monthly"
+      ]
+    },
+    "strengths": [
+      "Continuous 24/7 carbon monoxide monitoring even when disarmed",
+      "Local and Base audible alarm with voice and LED alerts",
+      "ADT+ notifications and monitored alerts with professional monitoring",
+      "Tamper notifications"
+    ],
+    "considerations": [
+      "Detects carbon monoxide only, not smoke",
+      "Never test with an open flame, per ADT",
+      "Replacement date must be checked on the unit label; ADT's page states no lifespan for this model"
+    ],
+    "faqs": [
+      {
+        "question": "What should I do if it alarms?",
+        "answer": "Leave the premises immediately, as ADT directs."
+      },
+      {
+        "question": "Where should it go?",
+        "answer": "Near sleeping areas, with additional units in bedrooms and on every level, 20 feet from fuel-burning heat sources."
+      },
+      {
+        "question": "How is it maintained?",
+        "answer": "Test monthly, clean monthly, and never use water, cleaners, solvents or an open flame on it."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "SSCO5R0-29"
+      },
+      {
+        "label": "Detection",
+        "value": "Carbon monoxide only"
+      },
+      {
+        "label": "Monitoring",
+        "value": "Continuous, 24/7, even when disarmed"
+      },
+      {
+        "label": "Batteries",
+        "value": "2 x CR123A, included"
+      },
+      {
+        "label": "Placement",
+        "value": "Wall 4-12 inches below ceiling or ceiling at least 4 inches from wall"
+      },
+      {
+        "label": "Alert cadence",
+        "value": "4 beeps for carbon monoxide"
+      }
+    ],
+    "sources": [
+      {
+        "title": "ADT Carbon Monoxide Detector SSCO5R0-29",
+        "url": "https://help.adt.com/article/adt-co-detector",
+        "official": true
+      },
+      {
+        "title": "ADT Base",
+        "url": "https://help.adt.com/article/adt-base",
+        "official": true
+      },
+      {
+        "title": "ADT Smart Home Security Monitoring Plans",
+        "url": "https://help.adt.com/article/adt-Smart-Home-Security-Monitoring-Plans",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://help.adt.com/vforcesite/servlet/rtaImage?eid=ka0Ph000000QRRB&feoid=00N4P00000HIG2c&refid=0EMPh00000KxEuf",
+      "alt": "ADT Carbon Monoxide Detector",
+      "sourceUrl": "https://help.adt.com/article/adt-co-detector"
+    }
+  },
+  {
+    "slug": "adt-smoke-and-carbon-monoxide-detector",
+    "title": "ADT Smoke and Carbon Monoxide Detector",
+    "brandSlug": "adt",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "SSSX5R0-29",
+    "summary": "We recommend the ADT Smoke and Carbon Monoxide Detector as our pick for combined life-safety detection in an ADT+ home, provided placement follows ADT guidance and local code and you check the replacement date on the unit label. We would choose separate ADT Smoke Detector and ADT Carbon Monoxide Detector units instead if their ideal positions in your home differ.",
+    "ecosystems": [],
+    "protocols": [
+      "ULE"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Requires an ADT Base set up first in the ADT+ app with the system disarmed; ADT states the Base is the controlling hub for ADT smart home security devices. Professional monitoring is optional for self-monitored use, but emergency dispatch and monitored fire, carbon monoxide and flood response need a professional monitoring plan. ADT states it monitors smoke and carbon monoxide 24/7 even when disarmed, with siren and voice alerts; if a carbon monoxide alarm sounds, leave immediately. Follow ADT placement guidance and local code and replace by the date on the unit label. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "ADT Base already set up as the controlling hub",
+      "ADT+ app on a Bluetooth-enabled phone or tablet",
+      "Secure Wi-Fi for the ADT Base",
+      "System disarmed while adding the device",
+      "3 x CR123A batteries, included",
+      "Wall position 4 to 12 inches below the ceiling or ceiling at least 4 inches from the wall",
+      "Placement following ADT guidance and local code",
+      "Monthly testing"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our ADT+ combined smoke and carbon monoxide pick",
+      "recommendation": "We recommend the ADT Smoke and Carbon Monoxide Detector as our pick for combined life-safety detection in an ADT+ home, provided placement follows ADT guidance and local code and you check the replacement date on the unit label. We would choose separate ADT Smoke Detector and ADT Carbon Monoxide Detector units instead if their ideal positions in your home differ.",
+      "bestFor": [
+        "Bedrooms and hallways needing both detections",
+        "Homes simplifying to one detector per location",
+        "ADT+ users wanting voice alerts naming type and room"
+      ],
+      "notFor": [
+        "Rooms where smoke and carbon monoxide placement needs conflict",
+        "Kitchens and garages where ADT advises against placement",
+        "Homes that will not test and clean monthly"
+      ]
+    },
+    "strengths": [
+      "Smoke and carbon monoxide detection in one unit",
+      "24/7 monitoring even when disarmed",
+      "Voice alert states the alarm type and room",
+      "Base, Indoor Siren and other detectors sound too"
+    ],
+    "considerations": [
+      "One position must suit both smoke and carbon monoxide guidance",
+      "Keep at least 20 feet from kitchens and smoke-fume areas where possible",
+      "Replacement date must be checked on the unit label; ADT's page states no lifespan for this model"
+    ],
+    "faqs": [
+      {
+        "question": "Does it work when disarmed?",
+        "answer": "Yes, ADT states monitoring runs 24/7 even when the system is disarmed."
+      },
+      {
+        "question": "What if the carbon monoxide alarm sounds?",
+        "answer": "Leave the premises immediately, as ADT directs."
+      },
+      {
+        "question": "How often should it be tested?",
+        "answer": "Monthly, with monthly cleaning using a soft brush or compressed air and never water, cleaners or solvents."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "SSSX5R0-29"
+      },
+      {
+        "label": "Detection",
+        "value": "Smoke and carbon monoxide"
+      },
+      {
+        "label": "Monitoring",
+        "value": "Continuous, 24/7, even when disarmed"
+      },
+      {
+        "label": "Batteries",
+        "value": "3 x CR123A, included"
+      },
+      {
+        "label": "Placement",
+        "value": "Wall 4-12 inches below ceiling or ceiling at least 4 inches from wall"
+      },
+      {
+        "label": "Alert",
+        "value": "Siren, voice alert with type and room, 3 or 4 beeps by alarm type"
+      }
+    ],
+    "sources": [
+      {
+        "title": "ADT Smoke and Carbon Monoxide Detector SSSX5R0-29",
+        "url": "https://help.adt.com/article/adt-smoke-co-heat-detector",
+        "official": true
+      },
+      {
+        "title": "ADT Base",
+        "url": "https://help.adt.com/article/adt-base",
+        "official": true
+      },
+      {
+        "title": "ADT Smart Home Security Monitoring Plans",
+        "url": "https://help.adt.com/article/adt-Smart-Home-Security-Monitoring-Plans",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://help.adt.com/vforcesite/servlet/rtaImage?eid=ka0Ph000000QSLd&feoid=00N4P00000HIG2c&refid=0EMPh00000KxM7R",
+      "alt": "ADT Smoke and Carbon Monoxide Detector",
+      "sourceUrl": "https://help.adt.com/article/adt-smoke-co-heat-detector"
+    }
+  },
+  {
+    "slug": "adt-water-and-temperature-sensor",
+    "title": "ADT Water and Temperature Sensor",
+    "brandSlug": "adt",
+    "productTypeSlug": "leak-detector",
+    "modelNumber": "SSW5R0-29",
+    "summary": "We recommend the ADT Water and Temperature Sensor as our pick for leak and room-temperature alerts inside an ADT+ system, provided you set up a Rule in the ADT+ app, because notifications and temperature alerts depend on it. We would choose the ADT Smoke and Carbon Monoxide Detector instead if life-safety detection is the priority for the same location.",
+    "ecosystems": [],
+    "protocols": [
+      "ULE"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Requires an ADT Base set up first in the ADT+ app with the system disarmed; ADT states the Base is the controlling hub for ADT smart home security devices. Professional monitoring is optional for self-monitored use, but emergency dispatch and monitored fire, carbon monoxide and flood response need a professional monitoring plan. ADT states water is detected when both gold probes touch water, temperature is reported roughly every 15 minutes so changes can lag, and monitored flood response needs professional monitoring. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "ADT Base already set up as the controlling hub",
+      "ADT+ app on a Bluetooth-enabled phone or tablet",
+      "Secure Wi-Fi for the ADT Base",
+      "System disarmed while adding the device",
+      "1 x CR123A battery, included",
+      "Floor position or wall bracket with the external extension probe",
+      "A Rule in the ADT+ app for notifications and temperature alerts"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our ADT+ leak pick, once the alert Rule is set",
+      "recommendation": "We recommend the ADT Water and Temperature Sensor as our pick for leak and room-temperature alerts inside an ADT+ system, provided you set up a Rule in the ADT+ app, because notifications and temperature alerts depend on it. We would choose the ADT Smoke and Carbon Monoxide Detector instead if life-safety detection is the priority for the same location.",
+      "bestFor": [
+        "Under sinks, water heaters and washing machines",
+        "Rooms where temperature extremes matter",
+        "ADT+ homes wanting Base alarm on water"
+      ],
+      "notFor": [
+        "Anyone expecting instant temperature updates",
+        "Locations where both probes cannot touch pooled water",
+        "Users who will not configure app Rules"
+      ]
+    },
+    "strengths": [
+      "Detects water with floor probes or an extension probe",
+      "Room temperature shown in the ADT+ app",
+      "Configurable hot, warm and cold temperature alerts",
+      "Base alarms on water until deactivated or 5 minutes pass"
+    ],
+    "considerations": [
+      "Notifications require a Rule in the ADT+ app",
+      "Temperature updates roughly every 15 minutes, so alerts can lag",
+      "Probe must stay level with both contacts in the water"
+    ],
+    "faqs": [
+      {
+        "question": "Do alerts work out of the box?",
+        "answer": "No. ADT states notifications and temperature alerts require setting up a Rule in the ADT+ app."
+      },
+      {
+        "question": "How fast is temperature reporting?",
+        "answer": "Approximately every 15 minutes, so sudden changes may not show immediately."
+      },
+      {
+        "question": "How do I test it?",
+        "answer": "ADT suggests a wet napkin under the probes."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "SSW5R0-29"
+      },
+      {
+        "label": "Water detection",
+        "value": "Two gold probes, or external extension probe"
+      },
+      {
+        "label": "Temperature reporting",
+        "value": "Approximately every 15 minutes in the ADT+ app"
+      },
+      {
+        "label": "Battery",
+        "value": "1 x CR123A, included"
+      },
+      {
+        "label": "Operating range",
+        "value": "32 to 104 degrees F (0 to 40 degrees C), 10 to 80 percent RH non-condensing"
+      },
+      {
+        "label": "Mounting",
+        "value": "Floor, flat surface or wall bracket; tape, screws and anchors included"
+      }
+    ],
+    "sources": [
+      {
+        "title": "ADT Water and Temperature Sensor SSW5R0-29",
+        "url": "https://help.adt.com/article/adt-water-temp-sensor",
+        "official": true
+      },
+      {
+        "title": "ADT Base",
+        "url": "https://help.adt.com/article/adt-base",
+        "official": true
+      },
+      {
+        "title": "ADT Smart Home Security Monitoring Plans",
+        "url": "https://help.adt.com/article/adt-Smart-Home-Security-Monitoring-Plans",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://help.adt.com/vforcesite/servlet/rtaImage?eid=ka0Ph000000QS77&feoid=00N4P00000HIG2c&refid=0EM4R000005gpQs",
+      "alt": "ADT Water and Temperature Sensor",
+      "sourceUrl": "https://help.adt.com/article/adt-water-temp-sensor"
+    }
+  },
+  {
+    "slug": "adt-glass-break-sensor",
+    "title": "ADT Glass Break Sensor",
+    "brandSlug": "adt",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "SSGB5R0-29",
+    "summary": "We recommend the ADT Glass Break Sensor as our pick for covering several windows in one room of an ADT+ home, provided it sits within 25 feet of the glass in the same room with a clear, unobstructed view. We would choose the ADT Premium Door/Window Sensor instead if you need shock and contact detection on one specific door or window.",
+    "ecosystems": [],
+    "protocols": [
+      "ULE"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Requires an ADT Base set up first in the ADT+ app with the system disarmed; ADT states the Base is the controlling hub for ADT smart home security devices. Professional monitoring is optional for self-monitored use, but emergency dispatch and monitored fire, carbon monoxide and flood response need a professional monitoring plan. ADT states it listens for breaking glass using sound and vibration sensing, with a Base alarm and ADT+ notification; professional monitoring sends the alarm signal to the centre. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "ADT Base already set up as the controlling hub",
+      "ADT+ app on a Bluetooth-enabled phone or tablet",
+      "Secure Wi-Fi for the ADT Base",
+      "System disarmed while adding the device",
+      "4 x CR123A batteries, included",
+      "Wall or ceiling position at least 6.5 feet above the floor, opposite the glass where possible"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our ADT+ pick for a room of windows",
+      "recommendation": "We recommend the ADT Glass Break Sensor as our pick for covering several windows in one room of an ADT+ home, provided it sits within 25 feet of the glass in the same room with a clear, unobstructed view. We would choose the ADT Premium Door/Window Sensor instead if you need shock and contact detection on one specific door or window.",
+      "bestFor": [
+        "Rooms with several windows",
+        "Sliding glass doors in a larger room",
+        "ADT+ homes wanting one sensor per room"
+      ],
+      "notFor": [
+        "Small rooms under 10 by 10 feet, per ADT",
+        "Kitchens, garages and bathrooms with many noise sources",
+        "Glass behind heavy curtains or drapes"
+      ]
+    },
+    "strengths": [
+      "Covers glass 2 to 25 feet away in the same room",
+      "Sound and vibration sensing, per ADT",
+      "Tamper notification in the ADT+ app",
+      "Wall or ceiling mounting with tape or screws"
+    ],
+    "considerations": [
+      "Noise sources such as sirens, doorbells, barking dogs and white noise can interfere",
+      "Must not share the wall with the glass it protects",
+      "Four batteries to replace"
+    ],
+    "faqs": [
+      {
+        "question": "How far can it be from the glass?",
+        "answer": "ADT states 2 to 25 feet, in the same room, with a clear view of the glass."
+      },
+      {
+        "question": "Where should it not go?",
+        "answer": "ADT advises against small rooms under 10 by 10 feet, kitchens, garages, bathrooms, and positions near HVAC vents or heavy curtains."
+      },
+      {
+        "question": "Does it need professional monitoring?",
+        "answer": "No for local alarm and app alerts; professional monitoring adds sending the alarm signal to the monitoring centre."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "SSGB5R0-29"
+      },
+      {
+        "label": "Detection range",
+        "value": "2 to 25 feet from glass, same room"
+      },
+      {
+        "label": "Sensing",
+        "value": "Sound and vibration"
+      },
+      {
+        "label": "Batteries",
+        "value": "4 x CR123A, included"
+      },
+      {
+        "label": "Mount height",
+        "value": "At least 6.5 feet above the floor"
+      },
+      {
+        "label": "Mounting",
+        "value": "Flat wall or ceiling, tape or screws"
+      }
+    ],
+    "sources": [
+      {
+        "title": "ADT Glass Break Sensor SSGB5R0-29",
+        "url": "https://help.adt.com/article/adt-glassbreak-sensor",
+        "official": true
+      },
+      {
+        "title": "ADT Glass Break Sensor product page",
+        "url": "https://www.adt.com/products/glass-break-sensor",
+        "official": true
+      },
+      {
+        "title": "ADT Smart Home Security Monitoring Plans",
+        "url": "https://help.adt.com/article/adt-Smart-Home-Security-Monitoring-Plans",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://help.adt.com/vforcesite/servlet/rtaImage?eid=ka0Ph000000TFq5&feoid=00N4P00000HIG2c&refid=0EM4R000005Ol2Z",
+      "alt": "ADT Glass Break Sensor",
+      "sourceUrl": "https://help.adt.com/article/adt-glassbreak-sensor"
+    }
+  },
+  {
+    "slug": "adt-alarm-range-extender",
+    "title": "ADT Alarm Range Extender",
+    "brandSlug": "adt",
+    "productTypeSlug": "home-automation-device",
+    "modelNumber": "SSEX5R0-29",
+    "summary": "We recommend the ADT Alarm Range Extender as our pick for ADT+ sensors that struggle to reach the Base in a large home, provided ADT professionally installs it, because ADT states installation is by an ADT technician. We would choose repositioning the ADT Base centrally instead if your sensors are only marginally out of range.",
+    "ecosystems": [],
+    "protocols": [
+      "ULE"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Requires an ADT Base set up first in the ADT+ app with the system disarmed; ADT states the Base is the controlling hub for ADT smart home security devices. Professional monitoring is optional for self-monitored use, but emergency dispatch and monitored fire, carbon monoxide and flood response need a professional monitoring plan. ADT states the extender is professionally installed, expands Base-to-sensor communication using ULE, and supports up to 128 ULE-compatible devices; it does not extend Z-Wave devices. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "ADT Base already set up",
+      "Professional installation by ADT",
+      "Standard indoor outlet",
+      "Indoor position away from heat and splashing water"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our ADT+ range pick for large homes, professionally installed",
+      "recommendation": "We recommend the ADT Alarm Range Extender as our pick for ADT+ sensors that struggle to reach the Base in a large home, provided ADT professionally installs it, because ADT states installation is by an ADT technician. We would choose repositioning the ADT Base centrally instead if your sensors are only marginally out of range.",
+      "bestFor": [
+        "Large or multi-floor ADT+ homes",
+        "Sensors far from the Base",
+        "Homes with many ULE sensors"
+      ],
+      "notFor": [
+        "DIY-only households",
+        "Z-Wave devices needing range help",
+        "Homes where moving the Base solves the problem"
+      ]
+    },
+    "strengths": [
+      "Supports up to 128 ULE-compatible devices, per ADT",
+      "24-hour battery backup",
+      "Separate LEDs for Base and sensor signal strength",
+      "Tamper notification in the ADT+ app"
+    ],
+    "considerations": [
+      "Professional installation only, per ADT",
+      "Extends ULE sensors, not Z-Wave devices",
+      "Needs a standard outlet indoors away from heat and water"
+    ],
+    "faqs": [
+      {
+        "question": "Can I install it myself?",
+        "answer": "No. ADT states it is professionally installed by ADT."
+      },
+      {
+        "question": "How many devices can it support?",
+        "answer": "Up to 128 ULE-compatible devices, per ADT."
+      },
+      {
+        "question": "What happens in a power cut?",
+        "answer": "It has 24-hour battery backup, with LED brightness reduced on backup power."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "SSEX5R0-29"
+      },
+      {
+        "label": "Radio",
+        "value": "ULE"
+      },
+      {
+        "label": "Capacity",
+        "value": "Up to 128 ULE-compatible devices"
+      },
+      {
+        "label": "Power",
+        "value": "Standard outlet with 24-hour battery backup"
+      },
+      {
+        "label": "Indicators",
+        "value": "Power, extender-to-Base and extender-to-sensors LEDs"
+      },
+      {
+        "label": "Installation",
+        "value": "Professional installation by ADT"
+      }
+    ],
+    "sources": [
+      {
+        "title": "ADT Alarm Range Extender SSEX5R0-29",
+        "url": "https://help.adt.com/article/adt-alarm-range-extender",
+        "official": true
+      },
+      {
+        "title": "ADT Alarm Range Extender product page",
+        "url": "https://www.adt.com/products/alarm-range-extender",
+        "official": true
+      },
+      {
+        "title": "ADT smart home security system overview",
+        "url": "https://news.adt.com/safety-trends/adt-security-system-intelligent-home-protection-made-easy",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://help.adt.com/vforcesite/servlet/rtaImage?eid=ka0Ph000000FjMb&feoid=00N4P00000HIG2c&refid=0EMPh00000FX4Qn",
+      "alt": "ADT Alarm Range Extender",
+      "sourceUrl": "https://help.adt.com/article/adt-alarm-range-extender"
+    }
+  },
+  {
+    "slug": "adt-appliance-module",
+    "title": "ADT Appliance Module",
+    "brandSlug": "adt",
+    "productTypeSlug": "smart-plug",
+    "modelNumber": "Unknown",
+    "summary": "We recommend the ADT Appliance Module as our pick for switching two lamps or small appliances from the ADT+ app, provided your Base is Z-Wave-enabled and you verify the module's electrical limits on its label, because ADT's pages we could check do not state a load limit. We would choose a Z-Wave smart plug with a published load limit instead if you need to switch anything beyond small lamps and appliances.",
+    "ecosystems": [
+      "google-home"
+    ],
+    "protocols": [
+      "Z-Wave"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Requires an ADT Base set up first in the ADT+ app with the system disarmed; ADT states the Base is the controlling hub for ADT smart home security devices. Professional monitoring is optional for self-monitored use, but emergency dispatch and monitored fire, carbon monoxide and flood response need a professional monitoring plan. ADT describes appliance modules as Z-Wave plug-in binary outlets added through the ADT+ app, and unsupported Z-Wave devices may appear as unknown. The exact model number and electrical load limit are Unknown from the ADT pages checked, so verify the limits label before connecting any load. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "ADT Base already set up as the controlling hub",
+      "ADT+ app on a Bluetooth-enabled phone or tablet",
+      "Secure Wi-Fi for the ADT Base",
+      "System disarmed while adding the device",
+      "Z-Wave-enabled ADT Base",
+      "Free outlet, ideally the top outlet so the bottom stays usable",
+      "Load verified against the limits on the module label"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our ADT+ two-outlet pick, once the load limit is verified",
+      "recommendation": "We recommend the ADT Appliance Module as our pick for switching two lamps or small appliances from the ADT+ app, provided your Base is Z-Wave-enabled and you verify the module's electrical limits on its label, because ADT's pages we could check do not state a load limit. We would choose a Z-Wave smart plug with a published load limit instead if you need to switch anything beyond small lamps and appliances.",
+      "bestFor": [
+        "Two lamps switched individually or together",
+        "Scheduled or randomised lighting patterns",
+        "Google voice control of plug-in lamps"
+      ],
+      "notFor": [
+        "High-draw appliances until the limits is verified",
+        "Homes without a Z-Wave-enabled Base",
+        "Anyone needing dimming rather than on/off switching"
+      ]
+    },
+    "strengths": [
+      "Dual outlet controls up to two devices individually or together",
+      "Schedules, timers and random patterns in the ADT+ app",
+      "Google voice commands for lamps and appliances",
+      "Space-saving design leaves the bottom outlet free"
+    ],
+    "considerations": [
+      "Exact model number and load limit are Unknown from ADT pages checked",
+      "Z-Wave inclusion can label unsupported devices as unknown",
+      "On/off binary outlet, not a dimmer"
+    ],
+    "faqs": [
+      {
+        "question": "What can it switch?",
+        "answer": "ADT describes lamps and small appliances; verify the limits on the module label before connecting any load, as no load limit was stated on the ADT pages checked."
+      },
+      {
+        "question": "Does it work with Google Home?",
+        "answer": "ADT states Google voice commands can control up to two lamps or appliances through the module."
+      },
+      {
+        "question": "How is it added?",
+        "answer": "Through the ADT+ app under Smart Home Device, Lights and Appliances, with the Base in inclusion mode."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Unknown; verify on the unit label"
+      },
+      {
+        "label": "Outlets",
+        "value": "Dual plug-in outlet, controlled individually or together"
+      },
+      {
+        "label": "Radio",
+        "value": "Z-Wave via Z-Wave-enabled ADT Base"
+      },
+      {
+        "label": "Control",
+        "value": "ADT+ app, schedules, timers, random pattern, Google voice"
+      },
+      {
+        "label": "Load limit",
+        "value": "Unknown from ADT pages checked; verify on the unit label"
+      },
+      {
+        "label": "Design",
+        "value": "Plugs into the top outlet leaving the bottom outlet free"
+      }
+    ],
+    "sources": [
+      {
+        "title": "ADT system overview including Appliance Module",
+        "url": "https://news.adt.com/safety-trends/adt-security-system-intelligent-home-protection-made-easy",
+        "official": true
+      },
+      {
+        "title": "ADT Lights and Appliances",
+        "url": "https://help.adt.com/article/blu-lights-and-appliances",
+        "official": true
+      },
+      {
+        "title": "ADT Base",
+        "url": "https://help.adt.com/article/adt-base",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://help.adt.com/vforcesite/servlet/rtaImage?eid=ka04P000000r2Wz&feoid=00N4P00000HIG2c&refid=0EM4P000006FpHb",
+      "alt": "ADT Appliance Module",
+      "sourceUrl": "https://help.adt.com/article/product-ADT-Smart-Plugs"
+    }
+  },
+  {
+    "slug": "adt-translator",
+    "title": "ADT Translator",
+    "brandSlug": "adt",
+    "productTypeSlug": "home-automation-device",
+    "modelNumber": "SSB5R0-34",
+    "summary": "We recommend the ADT Translator as our pick for keeping compatible legacy sensors working with an ADT Base, provided an ADT technician confirms eligibility, because it is professionally installed only and SiX sensors and the ADT Command system are excluded. We would choose native ADT+ sensors such as the ADT Door/Window Sensor instead if your existing sensors are SiX or you want push notifications on every trigger.",
+    "ecosystems": [],
+    "protocols": [],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Requires an ADT Base set up first in the ADT+ app with the system disarmed; ADT states the Base is the controlling hub for ADT smart home security devices. Professional monitoring is optional for self-monitored use, but emergency dispatch and monitored fire, carbon monoxide and flood response need a professional monitoring plan. ADT states the Translator connects existing ADT Basic Alarm and ADT Pulse sensors and compatible competitor devices, excluding SiX sensors and ADT Command, and that translated sensors currently do not send push notifications when triggered, although they chime, are monitored, appear in history and can drive rules and alerts. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "ADT Base already set up",
+      "Professional installation by an ADT technician",
+      "Technician assessment of existing sensors and eligibility",
+      "Existing sensors that are not SiX or ADT Command"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our legacy-sensor bridge pick, technician permitting",
+      "recommendation": "We recommend the ADT Translator as our pick for keeping compatible legacy sensors working with an ADT Base, provided an ADT technician confirms eligibility, because it is professionally installed only and SiX sensors and the ADT Command system are excluded. We would choose native ADT+ sensors such as the ADT Door/Window Sensor instead if your existing sensors are SiX or you want push notifications on every trigger.",
+      "bestFor": [
+        "Homes with working ADT Basic or Pulse sensors",
+        "Compatible competitor sensors worth keeping",
+        "Avoiding replacement of every sensor at once"
+      ],
+      "notFor": [
+        "SiX sensors or ADT Command systems, which ADT excludes",
+        "DIY installation",
+        "Anyone needing push notifications from translated sensors"
+      ]
+    },
+    "strengths": [
+      "Reuses most previously professionally installed ADT sensors",
+      "Translated sensors remain monitored with history, rules and alerts",
+      "Trouble-condition notifications in the ADT+ app",
+      "Technician confirms eligibility before relying on it"
+    ],
+    "considerations": [
+      "Professional installation only; cannot self-install",
+      "No push notifications when a translated sensor triggers, per ADT",
+      "Removing a translated device needs ADT technician or chat assistance"
+    ],
+    "faqs": [
+      {
+        "question": "Which sensors are excluded?",
+        "answer": "ADT excludes SiX sensors and the ADT Command security system."
+      },
+      {
+        "question": "Can I install it myself?",
+        "answer": "No. ADT states it is professionally installed and a technician determines eligibility."
+      },
+      {
+        "question": "Will translated sensors send push alerts?",
+        "answer": "Currently no, per ADT; they chime, are monitored, appear in history, and rules and alerts can be created in the app."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "SSB5R0-34"
+      },
+      {
+        "label": "Connects",
+        "value": "ADT Basic Alarm and ADT Pulse door/window, motion and glassbreak sensors, plus compatible competitor devices"
+      },
+      {
+        "label": "Exclusions",
+        "value": "SiX sensors and ADT Command security system"
+      },
+      {
+        "label": "Installation",
+        "value": "Professional installation only"
+      },
+      {
+        "label": "Notifications",
+        "value": "No push notifications on translated sensor trigger; chime, history, rules and alerts available"
+      },
+      {
+        "label": "Removal",
+        "value": "Requires ADT technician or chat assistance"
+      }
+    ],
+    "sources": [
+      {
+        "title": "ADT Translator SSB5R0-34",
+        "url": "https://help.adt.com/article/adt-translator",
+        "official": true
+      },
+      {
+        "title": "ADT Base",
+        "url": "https://help.adt.com/article/adt-base",
+        "official": true
+      },
+      {
+        "title": "ADT Smart Home Security Monitoring Plans",
+        "url": "https://help.adt.com/article/adt-Smart-Home-Security-Monitoring-Plans",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://help.adt.com/vforcesite/servlet/rtaImage?eid=ka0Ph0000005bYP&feoid=00N4P00000HIG2c&refid=0EMPh000009qnCM",
+      "alt": "ADT Translator",
+      "sourceUrl": "https://help.adt.com/article/adt-translator"
+    }
+  },
+  {
+    "slug": "adt-door-window-sensor",
+    "title": "ADT Door/Window Sensor",
+    "brandSlug": "adt",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "SSH5R0-29",
+    "summary": "We recommend the ADT Door/Window Sensor as our pick for straightforward open and close detection across doors and windows in an ADT+ system, provided sensor and magnet can align vertically within half an inch when closed. We would choose the ADT Premium Door/Window Sensor instead for a main door where shock detection and a bypass button matter.",
+    "ecosystems": [],
+    "protocols": [
+      "ULE"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Requires an ADT Base set up first in the ADT+ app with the system disarmed; ADT states the Base is the controlling hub for ADT smart home security devices. Professional monitoring is optional for self-monitored use, but emergency dispatch and monitored fire, carbon monoxide and flood response need a professional monitoring plan. ADT states it alerts on opening, can chime when disarmed, supports convenience mode for drawers and cabinets, and sends tamper alerts. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "ADT Base already set up as the controlling hub",
+      "ADT+ app on a Bluetooth-enabled phone or tablet",
+      "Secure Wi-Fi for the ADT Base",
+      "System disarmed while adding the device",
+      "1 x CR2 battery, included",
+      "Vertical mounting surface; not for use on glass",
+      "Spacers if the frame is uneven"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our ADT+ everyday contact sensor pick",
+      "recommendation": "We recommend the ADT Door/Window Sensor as our pick for straightforward open and close detection across doors and windows in an ADT+ system, provided sensor and magnet can align vertically within half an inch when closed. We would choose the ADT Premium Door/Window Sensor instead for a main door where shock detection and a bypass button matter.",
+      "bestFor": [
+        "Secondary doors and windows",
+        "Drawers and cabinets in convenience mode",
+        "Homes adding several contact sensors"
+      ],
+      "notFor": [
+        "Glass surfaces",
+        "Frames where the half-inch gap cannot be met",
+        "Main doors needing shock detection and bypass"
+      ]
+    },
+    "strengths": [
+      "Entry detection with text, push and email alerts",
+      "Chime when disarmed if enabled",
+      "Entry delay from 30 to 120 seconds for door placement",
+      "Tamper alerts in the ADT+ app"
+    ],
+    "considerations": [
+      "No shock sensor or bypass button",
+      "Sensor and magnet must align within half an inch",
+      "Periodic testing is needed, per ADT"
+    ],
+    "faqs": [
+      {
+        "question": "How close must the magnet be?",
+        "answer": "Within half an inch of the sensor when closed, at the same height with dots aligned."
+      },
+      {
+        "question": "Can it protect a cabinet?",
+        "answer": "Yes, ADT describes a convenience mode for drawers and cabinets."
+      },
+      {
+        "question": "What battery does it use?",
+        "answer": "One CR2 battery, included."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "SSH5R0-29"
+      },
+      {
+        "label": "Sensing",
+        "value": "Magnetic contact, open and close"
+      },
+      {
+        "label": "Maximum closed gap",
+        "value": "0.5 inch between sensor and magnet"
+      },
+      {
+        "label": "Entry delay",
+        "value": "30 to 120 seconds, default 30, for door placement"
+      },
+      {
+        "label": "Battery",
+        "value": "1 x CR2, included"
+      },
+      {
+        "label": "Alarm types",
+        "value": "Stay and Away, Away Only or Convenience"
+      }
+    ],
+    "sources": [
+      {
+        "title": "ADT Door/Window Sensor SSH5R0-29",
+        "url": "https://help.adt.com/article/adt-door-window-sensor",
+        "official": true
+      },
+      {
+        "title": "ADT Base",
+        "url": "https://help.adt.com/article/adt-base",
+        "official": true
+      },
+      {
+        "title": "ADT Smart Home Security Monitoring Plans",
+        "url": "https://help.adt.com/article/adt-Smart-Home-Security-Monitoring-Plans",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://help.adt.com/vforcesite/servlet/rtaImage?eid=ka0Ph000000QR6D&feoid=00N4P00000HIG2c&refid=0EM4R000005gpFf",
+      "alt": "ADT Door/Window Sensor",
+      "sourceUrl": "https://help.adt.com/article/adt-door-window-sensor"
+    }
+  }
+]
