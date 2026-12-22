@@ -27,3 +27,14 @@ Expected basic-approved rows: batch 17 five brands × 17; batch 18
 hager/theben/steinel/doorbird 17, mysa 4; batch 19 flair 8,
 keen-home 7, sensibo 7, ambi-climate 3, bold 4; batch 20 tedee 12,
 glue 2, igloohome 18, ultraloq 15, lockly 15.
+
+## Count consistency (2026-12-21, after SQL 16–55 run)
+
+UI first showed 1,554, then 1,544 after the three-source product
+merge fix (catalogue + Sanity detailed + basic, deduped by slug).
+The remaining 10 were old basic-seed rows from
+`smart-home-directory/03_basic_listings_batch2.sql`, superseded by
+the researched batches (generic/duplicate-slug versions of detailed
+flagships). SQL `56_archive_superseded_old_basic_products.sql`
+archives them (reversible, no delete), giving the consistent
+visible total: 200 detailed + 1,334 basic-only = **1,534**.

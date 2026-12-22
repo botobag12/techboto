@@ -7,7 +7,7 @@ import ListingFilterBar from "@/components/directory/ListingFilterBar";
 import { getBrands, getPublishedProducts } from "@/lib/products/queries";
 import BrandLogo from "@/components/products/BrandLogo";
 import BasicListingCards from "@/components/directory/BasicListingCards";
-import { getBrandDirectoryListing, listBasicProductListings, mergeBasicListings } from "@/lib/directory/service";
+import { getBrandDirectoryListing, getProductDirectoryListing } from "@/lib/directory/service";
 import {
   applyListingFilters,
   buildListingHref,
@@ -43,15 +43,10 @@ export default async function BrandsPage({ searchParams }) {
     error = true;
   }
   const counts = {};
-  for (const p of products) {
-    if (p.brands?.slug) counts[p.brands.slug] = (counts[p.brands.slug] || 0) + 1;
-  }
-  const visibleBasicProducts = mergeBasicListings(
-    products,
-    await listBasicProductListings(),
-  ).slice(products.length);
-  for (const listing of visibleBasicProducts) {
-    if (listing.brandSlug) counts[listing.brandSlug] = (counts[listing.brandSlug] || 0) + 1;
+  const productDirectory = await getProductDirectoryListing(products);
+  const visibleBasicProducts = productDirectory.basic;
+  for (const entry of [...productDirectory.detailed, ...visibleBasicProducts]) {
+    if (entry.brandSlug) counts[entry.brandSlug] = (counts[entry.brandSlug] || 0) + 1;
   }
   const filters = parseListingFilters(params);
   const directory = await getBrandDirectoryListing(brands);

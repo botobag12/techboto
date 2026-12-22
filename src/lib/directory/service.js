@@ -41,6 +41,7 @@ import {
   buildBrandProfilesQuery,
   buildCategoriesQuery,
   buildProductProfileQuery,
+  buildProductProfileSummariesQuery,
 } from "./sanity-queries.js";
 import { isValidSlug } from "./normalize.js";
 
@@ -419,4 +420,67 @@ export async function getBrandDirectoryListing(catalogueBrands) {
   const slugs = [...sanityProfiles.map((p) => p.slug), ...basicListings.map((b) => b.slug)];
   const brandRows = await getBrandsBySlugs(slugs).catch(() => []);
   return mergeBrandDirectory({ catalogueBrands, brandRows, sanityProfiles, basicListings });
+}
+
+/** Published Sanity product profile summaries (detailed tier), [] on failure. */
+export async function listSanityProductProfiles({ brandSlug = null } = {}) {
+  try {
+    const { query, params } = buildProductProfileSummariesQuery({ brandSlug, limit: 1000 });
+    const rows = await getSanityClient().fetch(query, params, { next: { revalidate: 60 } });
+    return (Array.isArray(rows) ? rows : []).filter((r) => isValidSlug(r?.slug) && r?.title);
+  } catch { return []; }
+}
+
+/**
+ * Three-source product merge — THE product listing contract,
+ * mirroring mergeBrandDirectory. Supabase catalogue products UNION
+ * Sanity detailed productProfiles UNION approved basic listings,
+ * deduped by slug, detailed wins over basic. Previously /products
+ * merged only catalogue+basic: flagship basic rows for Sanity-only
+ * detailed products showed as basic, Sanity-only detailed products
+ * with no basic row were missing entirely, and the visible total
+ * (1,554) matched neither the detailed universe nor the distinct
+ * product count. Detailed entries carry `source` ("catalogue" |
+ * "sanity") and a normalised brandSlug/typeSlug for filters/counts.
+ */
+export function mergeProductDirectory({ catalogueProducts = [], sanityProfiles = [], basicListings = [] } = {}) {
+  const detailed = new Map();
+  for (const product of catalogueProducts) {
+    if (!product?.slug) continue;
+    detailed.set(product.slug, {
+      slug: product.slug,
+      name: product.name,
+      brandSlug: product.brands?.slug ?? product.brandSlug ?? null,
+      brandName: product.brands?.name ?? product.brandName ?? "",
+      typeSlug: product.typeSlug ?? null,
+      source: "catalogue",
+      product,
+      profile: null,
+    });
+  }
+  for (const profile of sanityProfiles) {
+    if (!profile?.slug) continue;
+    const existing = detailed.get(profile.slug);
+    detailed.set(profile.slug, {
+      slug: profile.slug,
+      name: profile.title || existing?.name,
+      brandSlug: profile.brandSlug ?? existing?.brandSlug ?? null,
+      brandName: existing?.brandName ?? "",
+      typeSlug: profile.productTypeSlug ?? existing?.typeSlug ?? null,
+      source: existing ? "catalogue" : "sanity",
+      product: existing?.product ?? null,
+      profile,
+    });
+  }
+  const basic = (basicListings ?? []).filter((b) => b?.slug && !detailed.has(b.slug));
+  return { detailed: [...detailed.values()], basic };
+}
+
+/** Fetch + merge all three product sources for listing surfaces. */
+export async function getProductDirectoryListing(catalogueProducts, { brandSlug = null } = {}) {
+  const [sanityProfiles, basicListings] = await Promise.all([
+    listSanityProductProfiles({ brandSlug }),
+    listBasicProductListings(brandSlug ? { brandSlug } : undefined),
+  ]);
+  return mergeProductDirectory({ catalogueProducts, sanityProfiles, basicListings });
 }

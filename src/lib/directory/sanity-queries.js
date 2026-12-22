@@ -127,6 +127,27 @@ export function buildProductProfilesQuery({ brandSlug = null, limit = 100, offse
 }
 
 /**
+ * Published productProfile summaries for listings: identity fields
+ * only, no body — the listing merge needs slug/brand/type/ecosystems
+ * to dedupe against catalogue + basic rows, not the full editorial.
+ * @param {object} [input]
+ * @param {string|null} [input.brandSlug]
+ * @param {number} [input.limit]
+ * @returns {{query: string, params: object}}
+ */
+export function buildProductProfileSummariesQuery({ brandSlug = null, limit = 500 } = {}) {
+  return {
+    query: `*[_type == "productProfile" && (!defined($brandSlug) || brandSlug == $brandSlug)]
+      | order(title asc) [0...$end] {
+      _id, title, "slug": slug.current, brandSlug, productTypeSlug,
+      modelNumber, summary, ecosystems, protocols, countriesAvailable,
+      verificationStatus
+    }`,
+    params: { brandSlug, end: Math.min(1000, Math.max(1, limit)) },
+  };
+}
+
+/**
  * All published smart-home categories from Sanity (dynamic taxonomy).
  * @returns {{query: string, params: object}}
  */

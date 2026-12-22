@@ -14,7 +14,7 @@ import {
   getPublishedProducts,
 } from "@/lib/products/queries";
 import { SMART_HOME_TYPES } from "@/lib/smart-home";
-import { listBasicProductListings, mergeBasicListings } from "@/lib/directory/service";
+import { getProductDirectoryListing } from "@/lib/directory/service";
 import {
   applyListingFilters,
   buildListingHref,
@@ -59,11 +59,17 @@ export default async function ProductsPage({ searchParams }) {
     error = true;
   }
 
-  const basicListings = await listBasicProductListings();
+  const directory = await getProductDirectoryListing(products);
+  const basicListings = directory.basic;
   const brandNameBySlug = new Map(brands.map((b) => [b.slug, b.name]));
   for (const listing of basicListings) {
     if (listing.brandSlug && !brandNameBySlug.has(listing.brandSlug)) {
       brandNameBySlug.set(listing.brandSlug, listing.brandName || listing.brandSlug);
+    }
+  }
+  for (const entry of directory.detailed) {
+    if (entry.brandSlug && !brandNameBySlug.has(entry.brandSlug)) {
+      brandNameBySlug.set(entry.brandSlug, entry.brandName || entry.brandSlug);
     }
   }
   const brandOptions = [...brandNameBySlug.entries()]
@@ -73,28 +79,29 @@ export default async function ProductsPage({ searchParams }) {
     brandSlugs: brandOptions.map(([slug]) => slug),
   });
 
-  const detailedRows = products.map((p) => {
-    const facets = facetsFromSpecs(facetSpecs.get(p.id));
+  const detailedRows = directory.detailed.map((entry) => {
+    const p = entry.product;
+    const profile = entry.profile;
+    const facets = p ? facetsFromSpecs(facetSpecs.get(p.id)) : { protocols: profile?.protocols ?? [], ecosystems: profile?.ecosystems ?? [] };
     return {
       kind: "detailed",
       product: p,
-      name: p.name,
-      slug: p.slug,
+      profile,
+      name: entry.name,
+      slug: entry.slug,
       tier: "detailed",
-      brandSlug: p.brands?.slug ?? null,
-      brandName: p.brands?.name ?? "",
-      typeSlug: typeSlugById.get(p.product_type_id) ?? null,
+      brandSlug: entry.brandSlug,
+      brandName: entry.brandName || brandNameBySlug.get(entry.brandSlug) || "",
+      typeSlug: entry.typeSlug ?? (p ? typeSlugById.get(p.product_type_id) ?? null : null),
       protocols: facets.protocols,
       ecosystems: facets.ecosystems,
-      pricePosition: p.price_position ?? null,
-      countries: [],
-      searchText: [p.name, p.model, p.tagline, p.brands?.name].filter(Boolean).join(" "),
-      sortName: p.name,
+      pricePosition: p?.price_position ?? null,
+      countries: profile?.countriesAvailable ?? [],
+      searchText: [entry.name, p?.model, profile?.modelNumber, p?.tagline, profile?.summary, entry.brandName].filter(Boolean).join(" "),
+      sortName: entry.name,
     };
   });
-  const basicRows = mergeBasicListings(products, basicListings)
-    .slice(products.length)
-    .map((listing) => ({
+  const basicRows = basicListings.map((listing) => ({
       kind: "basic",
       listing,
       name: listing.name,
@@ -147,8 +154,15 @@ export default async function ProductsPage({ searchParams }) {
         </p>
         {detailedShown.length ? (
           <div className="mt-4 grid grid-cols-2 gap-4 lg:grid-cols-4">
-            {detailedShown.map((row) => (
-              <ProductCard key={row.product.id} product={row.product} />
+            {detailedShown.map((row) => row.product ? (
+              <ProductCard key={row.slug} product={row.product} />
+            ) : (
+              <Link key={row.slug} href={`/products/${row.slug}`} className="rounded-xl border border-line bg-surface p-5 shadow-sm transition hover:border-brand hover:shadow-md">
+                <p className="eyebrow">Detailed profile</p>
+                <h3 className="mt-1 text-lg font-bold">{row.name}</h3>
+                {row.brandName ? <p className="mt-1 text-sm font-medium text-muted">{row.brandName}</p> : null}
+                {row.profile?.summary ? <p className="mt-2 line-clamp-3 text-sm text-muted">{row.profile.summary}</p> : null}
+              </Link>
             ))}
           </div>
         ) : null}

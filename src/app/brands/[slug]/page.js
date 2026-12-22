@@ -12,7 +12,7 @@ import { brandLogoImage } from "@/lib/products/media";
 import NoProductsYet from "@/components/products/NoProductsYet";
 import DirectoryProfileSections from "@/components/directory/DirectoryProfileSections";
 import BasicListingCards from "@/components/directory/BasicListingCards";
-import { listBasicProductListings, mergeBasicListings } from "@/lib/directory/service";
+import { getProductDirectoryListing } from "@/lib/directory/service";
 import { getSanityDirectoryProfile } from "@/lib/directory/profile";
 import {
   getBrandBySlug,
@@ -102,21 +102,17 @@ async function BrandProducts({ brand, searchParams }) {
   const basePath = `/brands/${brand.slug}`;
 
   let allProducts = [];
-  let basicProducts = [];
   try {
-    [allProducts, basicProducts] = await Promise.all([
-      brand.id
-        ? getPublishedProducts({ brandId: brand.id, sort: "name-asc", limit: 1000 })
-        : [],
-      listBasicProductListings({ brandSlug: brand.slug }),
-    ]);
+    allProducts = brand.id
+      ? await getPublishedProducts({ brandId: brand.id, sort: "name-asc", limit: 1000 })
+      : [];
   } catch {
     allProducts = [];
-    basicProducts = [];
   }
-  const visibleBasicProducts = mergeBasicListings(allProducts, basicProducts)
-    .slice(allProducts.length);
-  const total = allProducts.length;
+  const productDirectory = await getProductDirectoryListing(allProducts, { brandSlug: brand.slug });
+  const visibleBasicProducts = productDirectory.basic;
+  const sanityDetailed = productDirectory.detailed.filter((e) => !e.product);
+  const total = productDirectory.detailed.length;
   const visibleTotal = total + visibleBasicProducts.length;
   const products = allProducts.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE);
   const totalPages = Math.max(1, Math.ceil(total / PAGE_SIZE));
@@ -160,6 +156,17 @@ async function BrandProducts({ brand, searchParams }) {
         )}
       </div>
 
+      {sanityDetailed.length ? (
+        <div className="mt-4 grid grid-cols-2 gap-4 lg:grid-cols-4">
+          {sanityDetailed.map((entry) => (
+            <a key={entry.slug} href={`/products/${entry.slug}`} className="rounded-xl border border-line bg-surface p-5 shadow-sm transition hover:border-brand hover:shadow-md">
+              <p className="eyebrow">Detailed profile</p>
+              <h3 className="mt-1 text-lg font-bold">{entry.name}</h3>
+              {entry.profile?.summary ? <p className="mt-2 line-clamp-3 text-sm text-muted">{entry.profile.summary}</p> : null}
+            </a>
+          ))}
+        </div>
+      ) : null}
       {total > PAGE_SIZE ? (
         <div className="mt-8">
           <Pagination page={page} totalPages={totalPages} buildHref={buildPageHref} />

@@ -100,10 +100,10 @@ test("listing UI: /brands, /products and homepage show approved basics", () => {
   const homepage = read("src/app/page.js");
   const cards = read("src/components/directory/BasicListingCards.js");
   assert.match(brandsIndex, /getBrandDirectoryListing/);
-  assert.match(productsIndex, /listBasicProductListings/);
+  assert.match(productsIndex, /getProductDirectoryListing/);
   assert.match(homepage, /getBrandDirectoryListing/);
   // De-duplicated against detailed/catalogue slugs on every surface.
-  assert.match(productsIndex, /mergeBasicListings/);
+  assert.match(productsIndex, /directory\.basic/);
   for (const page of [brandsIndex, productsIndex, homepage]) {
     assert.match(page, /BasicListingCards/);
   }
@@ -148,8 +148,7 @@ test("brand profile shows its basic products, deduped against detailed", () => {
   const profile = read("src/app/brands/[slug]/page.js");
   assert.match(service, /brandSlug/);
   assert.match(service, /query\.eq\("brand_slug", brandSlug\)/);
-  assert.match(profile, /listBasicProductListings\(\{ brandSlug: brand\.slug \}\)/);
-  assert.match(profile, /mergeBasicListings\(allProducts, basicProducts\)/);
+  assert.match(profile, /getProductDirectoryListing\(allProducts, \{ brandSlug: brand\.slug \}\)/);
   assert.match(profile, /BasicListingCards/);
   assert.doesNotMatch(profile, /will\s+appear here as they graduate/);
 });
@@ -160,5 +159,19 @@ test("counts and brand filter include basic-only brands/products", () => {
   const homepage = read("src/app/page.js");
   assert.match(brandsIndex, /visibleBasicProducts/);
   assert.match(productsIndex, /brandNameBySlug/);
-  assert.match(homepage, /mergeBasicListings\(detailedProducts, basicProducts\)\.length/);
+  assert.match(homepage, /directory\.detailed\.length \+ directory\.basic\.length/);
+});
+
+test("product listing merges catalogue + Sanity detailed + basic (1554/1544 vs 1534 fix)", () => {
+  const productsPage = read("src/app/products/page.js");
+  assert.match(service, /export function mergeProductDirectory/);
+  assert.match(service, /export async function getProductDirectoryListing/);
+  assert.match(service, /listSanityProductProfiles/);
+  assert.match(productsPage, /getProductDirectoryListing\(products\)/);
+  const archive = read("supabase/seed/smart-home-products/56_archive_superseded_old_basic_products.sql");
+  assert.match(archive, /set status = 'archived'/);
+  assert.doesNotMatch(archive, /\bdelete\s+from\b/i);
+  for (const slug of ["rachio-3", "yeelight-smart-bulb", "imou-cruiser"]) {
+    assert.match(archive, new RegExp(`'${slug}'`));
+  }
 });
