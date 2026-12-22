@@ -2,6 +2,7 @@ import Card from "@/components/ui/Card";
 import Badge from "@/components/ui/Badge";
 import CompareToggle from "@/components/compare/CompareToggle";
 import { productCardImage } from "@/lib/products/media";
+import { sanityProfileCardImage } from "@/lib/sanity/images";
 import BrandLogo from "@/components/products/BrandLogo";
 import ImageProvenance from "@/components/products/ImageProvenance";
 
@@ -25,14 +26,22 @@ export const PRICE_POSITION_LABELS = {
  * navigates away.
  * @param {object} props
  * @param {import("@/lib/products/queries").Product} props.product
+ *   Catalogue row, or a synthetic row for a Sanity-only detailed
+ *   profile (slug/name/model/tagline/brands).
+ * @param {object} [props.profile] Published Sanity productProfile
+ *   summary; its featured image is the card image wherever the
+ *   product is listed, catalogue media is the fallback.
+ * @param {string} [props.brandName] Brand display name when the
+ *   product row carries no brands embed.
  * @returns {import("react").ReactElement}
  */
-export default function ProductCard({ product }) {
-  const brandName = product.brands ? product.brands.name : null;
+export default function ProductCard({ product, profile = null, brandName: brandNameProp = null }) {
+  const brandName = brandNameProp || (product.brands ? product.brands.name : null);
   const priceLabel = product.price_position
     ? PRICE_POSITION_LABELS[product.price_position]
     : null;
-  const image = productCardImage(product);
+  const image =
+    sanityProfileCardImage(profile, product.name) ?? productCardImage(product);
 
   return (
     // The compare toggle sits outside the card link (a button inside
@@ -47,7 +56,7 @@ export default function ProductCard({ product }) {
             <img
               src={image.src}
               alt={image.alt}
-              className="aspect-[4/3] w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
+              className="aspect-[4/3] w-full object-contain transition-transform duration-300 group-hover:scale-[1.02]"
               loading="lazy"
             />
             {image.isIllustrative ? (
@@ -90,7 +99,7 @@ export default function ProductCard({ product }) {
       ) : null}
       </Card>
       <div className="absolute right-3 top-3">
-        <CompareToggle product={product} />
+        <CompareToggle product={{ ...product, card_image: image }} />
       </div>
     </div>
   );

@@ -154,15 +154,21 @@ export default async function ProductsPage({ searchParams }) {
         </p>
         {detailedShown.length ? (
           <div className="mt-4 grid grid-cols-2 gap-4 lg:grid-cols-4">
-            {detailedShown.map((row) => row.product ? (
-              <ProductCard key={row.slug} product={row.product} />
-            ) : (
-              <Link key={row.slug} href={`/products/${row.slug}`} className="rounded-xl border border-line bg-surface p-5 shadow-sm transition hover:border-brand hover:shadow-md">
-                <p className="eyebrow">Detailed profile</p>
-                <h3 className="mt-1 text-lg font-bold">{row.name}</h3>
-                {row.brandName ? <p className="mt-1 text-sm font-medium text-muted">{row.brandName}</p> : null}
-                {row.profile?.summary ? <p className="mt-2 line-clamp-3 text-sm text-muted">{row.profile.summary}</p> : null}
-              </Link>
+            {detailedShown.map((row) => (
+              <ProductCard
+                key={row.slug}
+                product={row.product ?? {
+                  id: `sanity-${row.slug}`,
+                  slug: row.slug,
+                  name: row.name,
+                  model: row.profile?.modelNumber ?? null,
+                  tagline: row.profile?.summary ?? null,
+                  brands: row.brandName ? { name: row.brandName, slug: row.brandSlug } : null,
+                  verification_status: row.profile?.verificationStatus ?? null,
+                }}
+                profile={row.profile}
+                brandName={row.brandName || null}
+              />
             ))}
           </div>
         ) : null}

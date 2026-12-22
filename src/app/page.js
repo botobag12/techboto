@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Card from "@/components/ui/Card";
 import BasicListingCards from "@/components/directory/BasicListingCards";
-import { getBrandDirectoryListing, getProductDirectoryListing } from "@/lib/directory/service";
+import { getBrandDirectoryListing, getProductDirectoryListing, listSanityProductProfiles } from "@/lib/directory/service";
 import EmptyState from "@/components/ui/EmptyState";
 import SearchBar from "@/components/layout/SearchBar";
 import JsonLd from "@/components/seo/JsonLd";
@@ -147,6 +147,13 @@ export default async function Home() {
     recentlyAdded = [];
     recentlyAddedError = true;
   }
+
+  // Sanity featured images for the product cards above, so the
+  // homepage shows the same product image as every other listing.
+  const cardProfiles = await listSanityProductProfiles({
+    slugs: [...featuredProducts, ...recentlyAdded].map((product) => product.slug),
+  }).catch(() => []);
+  const profileBySlug = new Map(cardProfiles.map((profile) => [profile.slug, profile]));
 
   // Featured comparisons — deterministic same-type pairs from the
   // live catalogue (see src/lib/compare/featured.js). A failed fetch
@@ -298,7 +305,7 @@ export default async function Home() {
                     delay={Math.min(index * 70, 350)}
                     className="h-full"
                   >
-                    <ProductCard product={product} />
+                    <ProductCard product={product} profile={profileBySlug.get(product.slug) ?? null} />
                   </Reveal>
                 ))}
               </div>
@@ -339,7 +346,7 @@ export default async function Home() {
                   delay={Math.min(index * 70, 350)}
                   className="h-full"
                 >
-                  <ProductCard product={product} />
+                  <ProductCard product={product} profile={profileBySlug.get(product.slug) ?? null} />
                 </Reveal>
               ))}
             </div>

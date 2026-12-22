@@ -25,7 +25,7 @@ export const MIN_COMPARE_PRODUCTS = 2;
  * @returns {import("zod").infer<typeof import("../utils/validation").compareTrayItemSchema>}
  */
 export function trayItemFromProduct(product) {
-  const image = productCardImage(product);
+  const image = product.card_image ?? productCardImage(product);
   return {
     id: String(product.id),
     slug: product.slug,

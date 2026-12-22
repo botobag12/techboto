@@ -6,6 +6,7 @@ import Pagination from "@/components/ui/Pagination";
 import JsonLd from "@/components/seo/JsonLd";
 import { SITE_URL, DEFAULT_OG_IMAGE } from "@/lib/site";
 import ProductCard from "@/components/products/ProductCard";
+import { listSanityProductProfiles } from "@/lib/directory/service";
 import NoProductsYet from "@/components/products/NoProductsYet";
 import CategoryFilters from "@/components/products/CategoryFilters";
 import Reveal from "@/components/Reveal";
@@ -130,6 +131,10 @@ async function CategoryProducts({ category, searchParams }) {
     total = 0;
     productsError = true;
   }
+  const cardProfiles = await listSanityProductProfiles({
+    slugs: products.map((product) => product.slug),
+  }).catch(() => []);
+  const profileBySlug = new Map(cardProfiles.map((profile) => [profile.slug, profile]));
   const totalPages = Math.max(1, Math.ceil(total / PAGE_SIZE));
 
   const buildPageHref = (targetPage) => {
@@ -210,7 +215,7 @@ async function CategoryProducts({ category, searchParams }) {
                 delay={Math.min(index * 70, 350)}
                 className="h-full"
               >
-                <ProductCard product={product} />
+                <ProductCard product={product} profile={profileBySlug.get(product.slug) ?? null} />
               </Reveal>
             ))}
           </div>

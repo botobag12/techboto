@@ -132,19 +132,23 @@ export function buildProductProfilesQuery({ brandSlug = null, limit = 100, offse
  * to dedupe against catalogue + basic rows, not the full editorial.
  * @param {object} [input]
  * @param {string|null} [input.brandSlug]
+ * @param {string[]|null} [input.slugs] - Only these product slugs (card enrichment).
  * @param {number} [input.limit]
  * @param {number} [input.offset]
  * @returns {{query: string, params: object}}
  */
-export function buildProductProfileSummariesQuery({ brandSlug = null, limit = 500, offset = 0 } = {}) {
+export function buildProductProfileSummariesQuery({ brandSlug = null, slugs = null, limit = 500, offset = 0 } = {}) {
   return {
-    query: `*[_type == "productProfile" && (!defined($brandSlug) || brandSlug == $brandSlug)]
+    query: `*[_type == "productProfile" && (!defined($brandSlug) || brandSlug == $brandSlug)
+        && (!defined($slugs) || slug.current in $slugs)]
       | order(title asc) [$offset...$end] {
       _id, title, "slug": slug.current, brandSlug, productTypeSlug,
       modelNumber, summary, ecosystems, protocols, countriesAvailable,
-      verificationStatus
+      verificationStatus, featuredImage,
+      featuredImageProvenance { sourceName, licence, attributionRequired,
+        attributionText, isAiGenerated }
     }`,
-    params: { brandSlug, offset, end: offset + Math.min(1000, Math.max(1, limit)) },
+    params: { brandSlug, slugs, offset, end: offset + Math.min(1000, Math.max(1, limit)) },
   };
 }
 

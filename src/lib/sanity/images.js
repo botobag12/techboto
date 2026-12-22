@@ -28,3 +28,43 @@ export function sanityImageUrl(source, { width } = {}) {
     return null;
   }
 }
+
+/**
+ * Card display shape for a Sanity productProfile featured image —
+ * same shape as mediaDisplay() for catalogue media, so listing
+ * cards render one image component whichever source supplied it.
+ * Null when the profile has no usable featured image; callers fall
+ * back to catalogue media, then the honest placeholder. An
+ * AI-generated image stays labelled illustrative, never a photo.
+ * @param {object|null|undefined} profile Sanity productProfile (summary or full).
+ * @param {string} fallbackName Product name for alt fallback.
+ * @returns {object|null}
+ */
+export function sanityProfileCardImage(profile, fallbackName) {
+  const src = sanityImageUrl(profile?.featuredImage, { width: 800 });
+  if (!src) return null;
+  const provenance = profile.featuredImageProvenance ?? null;
+  const isIllustrative = provenance?.isAiGenerated === true;
+  const attributionText =
+    provenance?.attributionRequired && provenance?.attributionText
+      ? provenance.attributionText
+      : null;
+  const provenanceParts = [];
+  if (provenance?.sourceName) provenanceParts.push(`Image: ${provenance.sourceName}`);
+  if (provenance?.licence) provenanceParts.push(provenance.licence);
+  return {
+    src,
+    alt:
+      profile.featuredImage?.alt ||
+      (isIllustrative
+        ? `${fallbackName} illustrative image`
+        : `${fallbackName} product image`),
+    isIllustrative,
+    illustrativeLabel: isIllustrative
+      ? "Illustrative image — not a product photograph"
+      : null,
+    caption: profile.featuredImage?.caption || null,
+    attributionText,
+    provenanceText: attributionText || provenanceParts.join(" · ") || null,
+  };
+}

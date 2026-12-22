@@ -1,9 +1,8 @@
 import { getCategoryBySlug, getProductTypes, getPublishedProductFacetSpecs, getPublishedProducts } from "@/lib/products/queries";
 import { facetsFromSpecs, matchesListingFilters, parseListingFilters } from "@/lib/directory/listing-filters";
 import { productSummary, matchesSmartHome } from "@/lib/smart-home";
-import { getSanityClient } from "@/lib/sanity/client";
-import { buildProductProfilesQuery } from "@/lib/directory/sanity-queries";
-import { listBasicProductListings, mergeBasicListings } from "@/lib/directory/service";
+import { sanityProfileCardImage } from "@/lib/sanity/images";
+import { listBasicProductListings, listSanityProductProfiles, mergeBasicListings } from "@/lib/directory/service";
 
 /**
  * GET /api/v1/directory/products?q=&type=&brand=&protocol=&ecosystem=&price=&availability=&tier=&sort=&limit=&offset=&includeBasic=
@@ -38,17 +37,7 @@ export async function GET(req) {
             sort: "name-asc",
           })
         : [],
-      (async () => {
-        try {
-          const { query, params } = buildProductProfilesQuery({
-            brandSlug: brand || null,
-            limit: 500,
-          });
-          return (await getSanityClient().fetch(query, params)) ?? [];
-        } catch {
-          return [];
-        }
-      })(),
+      listSanityProductProfiles({ brandSlug: brand || null }).catch(() => []),
       includeBasic ? listBasicProductListings() : [],
       getPublishedProductFacetSpecs(),
     ]);
@@ -58,8 +47,10 @@ export async function GET(req) {
     if (q) filtered = filtered.filter((p) => matchesSmartHome(p, q));
     const joined = filtered.map((p) => {
       const profile = profileBySlug.get(p.slug);
+      const sanityImage = sanityProfileCardImage(profile, p.name);
       return {
         ...productSummary(p),
+        ...(sanityImage ? { image: sanityImage } : {}),
         tier: profile ? "detailed" : "catalogue",
         indexable: true,
         summary: profile?.summary ?? p.description ?? p.tagline ?? null,
@@ -70,6 +61,44 @@ export async function GET(req) {
         lastVerifiedAt: profile?.lastVerifiedAt ?? null,
       };
     });
+    const catalogueSlugs = new Set(products.map((p) => p.slug));
+    const needleEarly = q.trim().toLowerCase();
+    for (const profile of sanityProfiles) {
+      if (catalogueSlugs.has(profile.slug)) continue;
+      if (type && profile.productTypeSlug !== type) continue;
+      if (
+        needleEarly &&
+        ![profile.title, profile.modelNumber, profile.summary, profile.brandSlug]
+          .filter(Boolean)
+          .join(" ")
+          .toLowerCase()
+          .includes(needleEarly)
+      ) {
+        continue;
+      }
+      joined.push({
+        id: `sanity-${profile.slug}`,
+        name: profile.title,
+        model: profile.modelNumber ?? null,
+        slug: profile.slug,
+        tagline: profile.summary ?? null,
+        brand: null,
+        brandSlug: profile.brandSlug ?? null,
+        brandLogo: null,
+        image: sanityProfileCardImage(profile, profile.title),
+        verificationStatus: profile.verificationStatus ?? null,
+        pricePosition: null,
+        href: `/products/${profile.slug}`,
+        tier: "detailed",
+        indexable: true,
+        summary: profile.summary ?? null,
+        ecosystems: profile.ecosystems ?? [],
+        protocols: profile.protocols ?? [],
+        typeSlug: profile.productTypeSlug ?? null,
+        countriesAvailable: profile.countriesAvailable ?? [],
+        lastVerifiedAt: null,
+      });
+    }
     const needle = q.trim().toLowerCase();
     const filteredBasic = basicListings.filter((basic) => {
       if (brand && basic.brandSlug !== brand) return false;

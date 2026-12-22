@@ -5,6 +5,7 @@ import SearchBar from "@/components/layout/SearchBar";
 import EmptyState from "@/components/ui/EmptyState";
 import Pagination from "@/components/ui/Pagination";
 import ProductCard from "@/components/products/ProductCard";
+import { listSanityProductProfiles } from "@/lib/directory/service";
 import { searchQuerySchema } from "@/lib/utils/validation";
 import {
   searchPublishedProductCount,
@@ -84,6 +85,10 @@ async function SearchResults({ searchParams }) {
     );
   }
 
+  const cardProfiles = await listSanityProductProfiles({
+    slugs: products.map((product) => product.slug),
+  }).catch(() => []);
+  const profileBySlug = new Map(cardProfiles.map((profile) => [profile.slug, profile]));
   const totalPages = Math.max(1, Math.ceil(total / PAGE_SIZE));
   const buildPageHref = (targetPage) => {
     const query = new URLSearchParams({ q });
@@ -102,7 +107,7 @@ async function SearchResults({ searchParams }) {
       {products.length > 0 ? (
         <div className="mt-4 grid grid-cols-2 gap-4 lg:grid-cols-4">
           {products.map((product) => (
-            <ProductCard key={product.id} product={product} />
+            <ProductCard key={product.id} product={product} profile={profileBySlug.get(product.slug) ?? null} />
           ))}
         </div>
       ) : (

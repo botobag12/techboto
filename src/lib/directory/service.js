@@ -423,13 +423,14 @@ export async function getBrandDirectoryListing(catalogueBrands) {
 }
 
 /** Published Sanity product profile summaries (detailed tier), [] on failure. */
-export async function listSanityProductProfiles({ brandSlug = null } = {}) {
+export async function listSanityProductProfiles({ brandSlug = null, slugs = null } = {}) {
   try {
     const pageSize = 1000;
     const rows = [];
     for (let offset = 0; ; offset += pageSize) {
       const { query, params } = buildProductProfileSummariesQuery({
         brandSlug,
+        slugs: Array.isArray(slugs) && slugs.length ? slugs : null,
         limit: pageSize,
         offset,
       });

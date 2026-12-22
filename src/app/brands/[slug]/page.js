@@ -112,6 +112,9 @@ async function BrandProducts({ brand, searchParams }) {
   const productDirectory = await getProductDirectoryListing(allProducts, { brandSlug: brand.slug });
   const visibleBasicProducts = productDirectory.basic;
   const sanityDetailed = productDirectory.detailed.filter((e) => !e.product);
+  const profileBySlug = new Map(
+    productDirectory.detailed.filter((e) => e.profile).map((e) => [e.slug, e.profile]),
+  );
   const total = productDirectory.detailed.length;
   const visibleTotal = total + visibleBasicProducts.length;
   const products = allProducts.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE);
@@ -148,7 +151,12 @@ async function BrandProducts({ brand, searchParams }) {
         {products.length > 0 ? (
           <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
             {products.map((product) => (
-              <ProductCard key={product.id} product={product} />
+              <ProductCard
+                key={product.id}
+                product={product}
+                profile={profileBySlug.get(product.slug) ?? null}
+                brandName={brand.name}
+              />
             ))}
           </div>
         ) : total === 0 ? null : (
@@ -159,11 +167,20 @@ async function BrandProducts({ brand, searchParams }) {
       {sanityDetailed.length ? (
         <div className="mt-4 grid grid-cols-2 gap-4 lg:grid-cols-4">
           {sanityDetailed.map((entry) => (
-            <a key={entry.slug} href={`/products/${entry.slug}`} className="rounded-xl border border-line bg-surface p-5 shadow-sm transition hover:border-brand hover:shadow-md">
-              <p className="eyebrow">Detailed profile</p>
-              <h3 className="mt-1 text-lg font-bold">{entry.name}</h3>
-              {entry.profile?.summary ? <p className="mt-2 line-clamp-3 text-sm text-muted">{entry.profile.summary}</p> : null}
-            </a>
+            <ProductCard
+              key={entry.slug}
+              product={{
+                id: `sanity-${entry.slug}`,
+                slug: entry.slug,
+                name: entry.name,
+                model: entry.profile?.modelNumber ?? null,
+                tagline: entry.profile?.summary ?? null,
+                brands: { name: brand.name, slug: brand.slug },
+                verification_status: entry.profile?.verificationStatus ?? null,
+              }}
+              profile={entry.profile}
+              brandName={brand.name}
+            />
           ))}
         </div>
       ) : null}
