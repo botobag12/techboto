@@ -1,0 +1,1633 @@
+[
+  {
+    "slug": "twinkly-icicle",
+    "title": "Twinkly Icicle",
+    "brandSlug": "twinkly",
+    "productTypeSlug": "smart-lighting",
+    "modelNumber": "Icicle",
+    "summary": "We recommend Twinkly Icicle as our pick for a mapped cascading roofline/window display, because Twinkly states 190 individually addressable LEDs, 5 m lighted length and IP44. We would choose it only in the exact LED profile and regional plug SKU you need.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "190 LEDs in RGB, RGB+Warm-to-Cool White or Gold & Silver profiles (availability varies by country); not extendable, group virtually instead. Regional adapter/plug and input voltage vary by market (EU/US/UK ranges differ) — verify the exact pack. HomeKit is stated by Twinkly only for Generation II devices (firmware 2.8.3+) and this profile does not prove your exact SKU is Generation II, so exact-SKU HomeKit is conditional/Unknown until confirmed; Matter is Unknown (not stated in official sources checked). IP44 is splash protection, not submersion. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Twinkly app account and local Wi-Fi (2.4 GHz where stated for exact SKU)",
+      "Exact SKU size/LED count/profile and regional plug verified on pack",
+      "Camera mapping in app after installation"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our conditional pick: Twinkly Icicle",
+      "recommendation": "We recommend Twinkly Icicle as our pick for a mapped cascading roofline/window display, because Twinkly states 190 individually addressable LEDs, 5 m lighted length and IP44. We would choose it only in the exact LED profile and regional plug SKU you need.",
+      "bestFor": [
+        "190 (variant profiles)",
+        "RGB, RGB+Warm-to-Cool White or Gold & Silver by SKU",
+        "Twinkly app mapped effects/grouping"
+      ],
+      "notFor": [
+        "Wrong size/LED-count/profile or regional plug SKU",
+        "Assuming Matter/HomeKit or outdoor rating not stated for exact SKU",
+        "Use beyond stated IP rating"
+      ]
+    },
+    "strengths": [
+      "190 (variant profiles)",
+      "5 m / 0.5 m",
+      "App mapping, effects, playlists and grouping (profile rules apply)"
+    ],
+    "considerations": [
+      "SKU variants: size/LED count/profile/plug must match",
+      "Matter Unknown; HomeKit exact-model conditional unless excluded/Unknown",
+      "IP rating limits in specifications must be respected"
+    ],
+    "faqs": [
+      {
+        "question": "Are size/LED-count versions different models?",
+        "answer": "No — they are SKU variants of Twinkly Icicle; buy the exact size, LED count, profile and regional plug you need and verify them on the pack."
+      },
+      {
+        "question": "Does it work with Matter or Apple HomeKit?",
+        "answer": "Matter is Unknown in official sources checked. HomeKit is stated only for Generation II devices on firmware 2.8.3+, so it is conditional/Unknown until the exact SKU generation is confirmed."
+      },
+      {
+        "question": "Can it be used outdoors?",
+        "answer": "Only within the IP rating in the specifications for the exact SKU; IP44 is splash protection not submersion, IP20 is indoor only, and Unknown means verify before outdoor use."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "LED count",
+        "value": "190 (variant profiles)"
+      },
+      {
+        "label": "Lighted length / height",
+        "value": "5 m / 0.5 m"
+      },
+      {
+        "label": "LED profile",
+        "value": "RGB, RGB+Warm-to-Cool White or Gold & Silver by SKU"
+      },
+      {
+        "label": "Rating",
+        "value": "IP44 (lights, controller, power supply)"
+      },
+      {
+        "label": "Power",
+        "value": "24 W, 24 V output; regional plug varies"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Wi-Fi & Bluetooth"
+      },
+      {
+        "label": "Extendable",
+        "value": "No; virtual grouping"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Twinkly official source for Twinkly Icicle",
+        "url": "https://help.twinkly.com/hc/en-gb/articles/18277834716061-what-s-twinkly-icicle",
+        "official": true
+      },
+      {
+        "title": "Twinkly official HomeKit guidance",
+        "url": "https://help.twinkly.com/hc/en-gb/articles/18277775530141-can-i-use-my-twinkly-device-with-apple-home-kit",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://help.twinkly.com/hc/article_attachments/18589777425053",
+      "alt": "Twinkly Icicle",
+      "sourceUrl": "https://help.twinkly.com/hc/en-gb/articles/18277834716061-what-s-twinkly-icicle"
+    }
+  },
+  {
+    "slug": "twinkly-curtain",
+    "title": "Twinkly Curtain",
+    "brandSlug": "twinkly",
+    "productTypeSlug": "smart-lighting",
+    "modelNumber": "Curtain",
+    "summary": "We recommend Twinkly Curtain as our pick for a mappable window/wall light curtain where effects follow the hanging layout. We would choose it only after confirming the exact size, LED count/profile and regional plug, because those are SKU variants, not one fixed specification.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Size, LED count, RGB/RGB+W profile, cable and regional plug are SKU variants; exact dimensions/count for your SKU are Unknown in official sources checked here and must be read from the exact pack. Retail Curtain adapters are in Twinkly's 24 V 1 A/1.5 A class by LED count. IP rating for the exact SKU is Unknown here — do not assume outdoor use. HomeKit only if the exact SKU is Generation II on firmware 2.8.3+; otherwise Unknown. Matter is Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Twinkly app account and local Wi-Fi (2.4 GHz where stated for exact SKU)",
+      "Exact SKU size/LED count/profile and regional plug verified on pack",
+      "Camera mapping in app after installation"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our conditional pick: Twinkly Curtain",
+      "recommendation": "We recommend Twinkly Curtain as our pick for a mappable window/wall light curtain where effects follow the hanging layout. We would choose it only after confirming the exact size, LED count/profile and regional plug, because those are SKU variants, not one fixed specification.",
+      "bestFor": [
+        "Hanging LED curtain for windows/walls",
+        "RGB or RGB+W by SKU",
+        "Twinkly app mapped effects/grouping"
+      ],
+      "notFor": [
+        "Wrong size/LED-count/profile or regional plug SKU",
+        "Assuming Matter/HomeKit or outdoor rating not stated for exact SKU",
+        "Use beyond stated IP rating"
+      ]
+    },
+    "strengths": [
+      "Hanging LED curtain for windows/walls",
+      "SKU variant — Unknown for exact SKU, verify pack",
+      "App mapping, effects, playlists and grouping (profile rules apply)"
+    ],
+    "considerations": [
+      "SKU variants: size/LED count/profile/plug must match",
+      "Matter Unknown; HomeKit exact-model conditional unless excluded/Unknown",
+      "IP rating limits in specifications must be respected"
+    ],
+    "faqs": [
+      {
+        "question": "Are size/LED-count versions different models?",
+        "answer": "No — they are SKU variants of Twinkly Curtain; buy the exact size, LED count, profile and regional plug you need and verify them on the pack."
+      },
+      {
+        "question": "Does it work with Matter or Apple HomeKit?",
+        "answer": "Matter is Unknown in official sources checked. HomeKit is stated only for Generation II devices on firmware 2.8.3+, so it is conditional/Unknown until the exact SKU generation is confirmed."
+      },
+      {
+        "question": "Can it be used outdoors?",
+        "answer": "Only within the IP rating in the specifications for the exact SKU; IP44 is splash protection not submersion, IP20 is indoor only, and Unknown means verify before outdoor use."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Form",
+        "value": "Hanging LED curtain for windows/walls"
+      },
+      {
+        "label": "Size / LED count",
+        "value": "SKU variant — Unknown for exact SKU, verify pack"
+      },
+      {
+        "label": "LED profile",
+        "value": "RGB or RGB+W by SKU"
+      },
+      {
+        "label": "Cable",
+        "value": "Clear"
+      },
+      {
+        "label": "Power",
+        "value": "24 V retail adapter class (1 A/1.5 A by LED count); regional plug varies"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Wi-Fi & Bluetooth (Generation II)"
+      },
+      {
+        "label": "Rating",
+        "value": "Unknown for exact SKU — verify before outdoor use"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Twinkly official source for Twinkly Curtain",
+        "url": "https://help.twinkly.com/hc/en-gb/articles/18277834094877-what-are-the-technical-specs-of-power-adapters-for-Most-Retail-Products",
+        "official": true
+      },
+      {
+        "title": "Twinkly official HomeKit guidance",
+        "url": "https://help.twinkly.com/hc/en-gb/articles/18277775530141-can-i-use-my-twinkly-device-with-apple-home-kit",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://help.twinkly.com/hc/article_attachments/18589777425053",
+      "alt": "Twinkly range image, exact Twinkly Curtain model not shown",
+      "sourceUrl": "https://help.twinkly.com/hc/en-gb/articles/18277834094877-what-are-the-technical-specs-of-power-adapters-for-Most-Retail-Products"
+    }
+  },
+  {
+    "slug": "twinkly-cluster",
+    "title": "Twinkly Cluster",
+    "brandSlug": "twinkly",
+    "productTypeSlug": "smart-lighting",
+    "modelNumber": "Cluster",
+    "summary": "We recommend Twinkly Cluster as our pick where a dense, full string effect matters more than length, because Twinkly states 400 LEDs at 1.5 cm spacing over 6 m with IP44. We would choose it only in the correct profile and regional plug SKU.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "400 LEDs, 6 m, profiles RGB / RGB+Warm-to-Cool White / Gold & Silver by SKU; wire colour varies by profile/market. Not extendable. Regional plug/input varies. HomeKit conditional on exact SKU being Generation II (firmware 2.8.3+), otherwise Unknown; Matter Unknown. IP44 is splash protection only. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Twinkly app account and local Wi-Fi (2.4 GHz where stated for exact SKU)",
+      "Exact SKU size/LED count/profile and regional plug verified on pack",
+      "Camera mapping in app after installation"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our conditional pick: Twinkly Cluster",
+      "recommendation": "We recommend Twinkly Cluster as our pick where a dense, full string effect matters more than length, because Twinkly states 400 LEDs at 1.5 cm spacing over 6 m with IP44. We would choose it only in the correct profile and regional plug SKU.",
+      "bestFor": [
+        "400",
+        "RGB, RGB+Warm-to-Cool White or Gold & Silver by SKU",
+        "Twinkly app mapped effects/grouping"
+      ],
+      "notFor": [
+        "Wrong size/LED-count/profile or regional plug SKU",
+        "Assuming Matter/HomeKit or outdoor rating not stated for exact SKU",
+        "Use beyond stated IP rating"
+      ]
+    },
+    "strengths": [
+      "400",
+      "6 m; LED spacing 1.5 cm",
+      "App mapping, effects, playlists and grouping (profile rules apply)"
+    ],
+    "considerations": [
+      "SKU variants: size/LED count/profile/plug must match",
+      "Matter Unknown; HomeKit exact-model conditional unless excluded/Unknown",
+      "IP rating limits in specifications must be respected"
+    ],
+    "faqs": [
+      {
+        "question": "Are size/LED-count versions different models?",
+        "answer": "No — they are SKU variants of Twinkly Cluster; buy the exact size, LED count, profile and regional plug you need and verify them on the pack."
+      },
+      {
+        "question": "Does it work with Matter or Apple HomeKit?",
+        "answer": "Matter is Unknown in official sources checked. HomeKit is stated only for Generation II devices on firmware 2.8.3+, so it is conditional/Unknown until the exact SKU generation is confirmed."
+      },
+      {
+        "question": "Can it be used outdoors?",
+        "answer": "Only within the IP rating in the specifications for the exact SKU; IP44 is splash protection not submersion, IP20 is indoor only, and Unknown means verify before outdoor use."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "LED count",
+        "value": "400"
+      },
+      {
+        "label": "Lighted length",
+        "value": "6 m; LED spacing 1.5 cm"
+      },
+      {
+        "label": "LED profile",
+        "value": "RGB, RGB+Warm-to-Cool White or Gold & Silver by SKU"
+      },
+      {
+        "label": "Rating",
+        "value": "IP44"
+      },
+      {
+        "label": "Power",
+        "value": "36 W, 24 V output; regional plug varies"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Wi-Fi & Bluetooth"
+      },
+      {
+        "label": "Extendable",
+        "value": "No; virtual grouping"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Twinkly official source for Twinkly Cluster",
+        "url": "https://help.twinkly.com/hc/en-gb/articles/18277858812317-what-s-twinkly-cluster",
+        "official": true
+      },
+      {
+        "title": "Twinkly official HomeKit guidance",
+        "url": "https://help.twinkly.com/hc/en-gb/articles/18277775530141-can-i-use-my-twinkly-device-with-apple-home-kit",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://help.twinkly.com/hc/article_attachments/18589777425053",
+      "alt": "Twinkly range image, exact Twinkly Cluster model not shown",
+      "sourceUrl": "https://help.twinkly.com/hc/en-gb/articles/18277858812317-what-s-twinkly-cluster"
+    }
+  },
+  {
+    "slug": "twinkly-festoon",
+    "title": "Twinkly Festoon",
+    "brandSlug": "twinkly",
+    "productTypeSlug": "smart-lighting",
+    "modelNumber": "Festoon",
+    "summary": "We recommend Twinkly Festoon as our pick for patio/pergola festoon lighting with individually controlled G45 bulbs, because Twinkly states IP44 and 20/40-bulb versions. We would choose the bulb-count SKU that fits the span and confirm the regional plug.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "20- and 40-bulb versions are variants; Twinkly's detailed table covers the 20-bulb/10 m version, so 40-bulb length/power for an exact SKU is Unknown here. RGB only in sources checked. Not extendable; group virtually. Regional plug varies. HomeKit conditional on Generation II exact SKU + firmware 2.8.3+, otherwise Unknown; Matter Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Twinkly app account and local Wi-Fi (2.4 GHz where stated for exact SKU)",
+      "Exact SKU size/LED count/profile and regional plug verified on pack",
+      "Camera mapping in app after installation"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our conditional pick: Twinkly Festoon",
+      "recommendation": "We recommend Twinkly Festoon as our pick for patio/pergola festoon lighting with individually controlled G45 bulbs, because Twinkly states IP44 and 20/40-bulb versions. We would choose the bulb-count SKU that fits the span and confirm the regional plug.",
+      "bestFor": [
+        "20 or 40 G45 individually addressable (SKU variant)",
+        "RGB",
+        "Twinkly app mapped effects/grouping"
+      ],
+      "notFor": [
+        "Wrong size/LED-count/profile or regional plug SKU",
+        "Assuming Matter/HomeKit or outdoor rating not stated for exact SKU",
+        "Use beyond stated IP rating"
+      ]
+    },
+    "strengths": [
+      "20 or 40 G45 individually addressable (SKU variant)",
+      "10 m for 20-bulb version; 40-bulb Unknown here",
+      "App mapping, effects, playlists and grouping (profile rules apply)"
+    ],
+    "considerations": [
+      "SKU variants: size/LED count/profile/plug must match",
+      "Matter Unknown; HomeKit exact-model conditional unless excluded/Unknown",
+      "IP rating limits in specifications must be respected"
+    ],
+    "faqs": [
+      {
+        "question": "Are size/LED-count versions different models?",
+        "answer": "No — they are SKU variants of Twinkly Festoon; buy the exact size, LED count, profile and regional plug you need and verify them on the pack."
+      },
+      {
+        "question": "Does it work with Matter or Apple HomeKit?",
+        "answer": "Matter is Unknown in official sources checked. HomeKit is stated only for Generation II devices on firmware 2.8.3+, so it is conditional/Unknown until the exact SKU generation is confirmed."
+      },
+      {
+        "question": "Can it be used outdoors?",
+        "answer": "Only within the IP rating in the specifications for the exact SKU; IP44 is splash protection not submersion, IP20 is indoor only, and Unknown means verify before outdoor use."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Bulbs",
+        "value": "20 or 40 G45 individually addressable (SKU variant)"
+      },
+      {
+        "label": "Lighted length",
+        "value": "10 m for 20-bulb version; 40-bulb Unknown here"
+      },
+      {
+        "label": "LED profile",
+        "value": "RGB"
+      },
+      {
+        "label": "Rating",
+        "value": "IP44 indoor/outdoor"
+      },
+      {
+        "label": "Power",
+        "value": "24 V output; regional plug varies"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Wi-Fi & Bluetooth"
+      },
+      {
+        "label": "Extendable",
+        "value": "No"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Twinkly official source for Twinkly Festoon",
+        "url": "https://help.twinkly.com/hc/en-gb/articles/18277873946397-what-s-twinkly-festoon",
+        "official": true
+      },
+      {
+        "title": "Twinkly official HomeKit guidance",
+        "url": "https://help.twinkly.com/hc/en-gb/articles/18277775530141-can-i-use-my-twinkly-device-with-apple-home-kit",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://help.twinkly.com/hc/article_attachments/18589777425053",
+      "alt": "Twinkly range image, exact Twinkly Festoon model not shown",
+      "sourceUrl": "https://help.twinkly.com/hc/en-gb/articles/18277873946397-what-s-twinkly-festoon"
+    }
+  },
+  {
+    "slug": "twinkly-dots",
+    "title": "Twinkly Dots",
+    "brandSlug": "twinkly",
+    "productTypeSlug": "smart-lighting",
+    "modelNumber": "Dots",
+    "summary": "We recommend Twinkly Dots as our pick for pill-shaped addressable LEDs on flexible wire for walls, perimeters and backlighting. We would choose it only after confirming LED count, single/dual-strand layout and power type, because those change the SKU materially.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Twinkly states 200/400 LED versions in single-line (24 V) and dual-strand (5 V) configurations, plus a 60-LED USB-C version; length, cable colour (black/clear) and plug/power supply therefore vary by SKU and are Unknown for an unspecified SKU. IP rating for exact SKU is Unknown here — do not assume outdoor rating from marketing use cases. HomeKit conditional on Generation II exact SKU + firmware; Matter Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Twinkly app account and local Wi-Fi (2.4 GHz where stated for exact SKU)",
+      "Exact SKU size/LED count/profile and regional plug verified on pack",
+      "Camera mapping in app after installation"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our conditional pick: Twinkly Dots",
+      "recommendation": "We recommend Twinkly Dots as our pick for pill-shaped addressable LEDs on flexible wire for walls, perimeters and backlighting. We would choose it only after confirming LED count, single/dual-strand layout and power type, because those change the SKU materially.",
+      "bestFor": [
+        "Mini pill-shaped addressable LEDs on flexible wire",
+        "Single-line or dual-strand by SKU",
+        "Twinkly app mapped effects/grouping"
+      ],
+      "notFor": [
+        "Wrong size/LED-count/profile or regional plug SKU",
+        "Assuming Matter/HomeKit or outdoor rating not stated for exact SKU",
+        "Use beyond stated IP rating"
+      ]
+    },
+    "strengths": [
+      "Mini pill-shaped addressable LEDs on flexible wire",
+      "60 USB-C / 200 / 400 by SKU",
+      "App mapping, effects, playlists and grouping (profile rules apply)"
+    ],
+    "considerations": [
+      "SKU variants: size/LED count/profile/plug must match",
+      "Matter Unknown; HomeKit exact-model conditional unless excluded/Unknown",
+      "IP rating limits in specifications must be respected"
+    ],
+    "faqs": [
+      {
+        "question": "Are size/LED-count versions different models?",
+        "answer": "No — they are SKU variants of Twinkly Dots; buy the exact size, LED count, profile and regional plug you need and verify them on the pack."
+      },
+      {
+        "question": "Does it work with Matter or Apple HomeKit?",
+        "answer": "Matter is Unknown in official sources checked. HomeKit is stated only for Generation II devices on firmware 2.8.3+, so it is conditional/Unknown until the exact SKU generation is confirmed."
+      },
+      {
+        "question": "Can it be used outdoors?",
+        "answer": "Only within the IP rating in the specifications for the exact SKU; IP44 is splash protection not submersion, IP20 is indoor only, and Unknown means verify before outdoor use."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Form",
+        "value": "Mini pill-shaped addressable LEDs on flexible wire"
+      },
+      {
+        "label": "LED count",
+        "value": "60 USB-C / 200 / 400 by SKU"
+      },
+      {
+        "label": "Layout",
+        "value": "Single-line or dual-strand by SKU"
+      },
+      {
+        "label": "Power",
+        "value": "24 V single-line, 5 V dual-strand/USB-C by SKU; regional plug varies"
+      },
+      {
+        "label": "Cable",
+        "value": "Black or clear by SKU"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Wi-Fi & Bluetooth (Generation II)"
+      },
+      {
+        "label": "Rating",
+        "value": "Unknown for exact SKU"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Twinkly official source for Twinkly Dots",
+        "url": "https://help.twinkly.com/hc/en-gb/articles/18277834094877-what-are-the-technical-specs-of-power-adapters-for-Most-Retail-Products",
+        "official": true
+      },
+      {
+        "title": "Twinkly official HomeKit guidance",
+        "url": "https://help.twinkly.com/hc/en-gb/articles/18277775530141-can-i-use-my-twinkly-device-with-apple-home-kit",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://help.twinkly.com/hc/article_attachments/18589777425053",
+      "alt": "Twinkly range image, exact Twinkly Dots model not shown",
+      "sourceUrl": "https://help.twinkly.com/hc/en-gb/articles/18277834094877-what-are-the-technical-specs-of-power-adapters-for-Most-Retail-Products"
+    }
+  },
+  {
+    "slug": "twinkly-line",
+    "title": "Twinkly Line",
+    "brandSlug": "twinkly",
+    "productTypeSlug": "smart-lighting",
+    "modelNumber": "Line",
+    "summary": "We recommend Twinkly Line as our pick for adhesive/magnetic indoor backlighting, because Twinkly states a 1.5 m starter strip, RGB, Generation II controller and IP20 indoor-only rating. We would not choose it outdoors.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Starter kit TWL100STW is 1.5 m; extension kit TWL100ADP-W is a separate 1.5 m extension, not a standalone model — confirm starter vs extension and adapter included. IP20 indoor only. Adapter 5 V 3 A, regional plug varies. Grouping with Dots/Flex/Icicle depends on matching LED profile and mode. HomeKit conditional on Generation II + firmware 2.8.3+; Matter Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Twinkly app account and local Wi-Fi (2.4 GHz where stated for exact SKU)",
+      "Exact SKU size/LED count/profile and regional plug verified on pack",
+      "Camera mapping in app after installation"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our conditional pick: Twinkly Line",
+      "recommendation": "We recommend Twinkly Line as our pick for adhesive/magnetic indoor backlighting, because Twinkly states a 1.5 m starter strip, RGB, Generation II controller and IP20 indoor-only rating. We would not choose it outdoors.",
+      "bestFor": [
+        "1.5 m (TWL100STW); extension 1.5 m separate",
+        "RGB",
+        "Twinkly app mapped effects/grouping"
+      ],
+      "notFor": [
+        "Wrong size/LED-count/profile or regional plug SKU",
+        "Assuming Matter/HomeKit or outdoor rating not stated for exact SKU",
+        "Use beyond stated IP rating"
+      ]
+    },
+    "strengths": [
+      "1.5 m (TWL100STW); extension 1.5 m separate",
+      "Adhesive + magnetic backing",
+      "App mapping, effects, playlists and grouping (profile rules apply)"
+    ],
+    "considerations": [
+      "SKU variants: size/LED count/profile/plug must match",
+      "Matter Unknown; HomeKit exact-model conditional unless excluded/Unknown",
+      "IP rating limits in specifications must be respected"
+    ],
+    "faqs": [
+      {
+        "question": "Are size/LED-count versions different models?",
+        "answer": "No — they are SKU variants of Twinkly Line; buy the exact size, LED count, profile and regional plug you need and verify them on the pack."
+      },
+      {
+        "question": "Does it work with Matter or Apple HomeKit?",
+        "answer": "Matter is Unknown in official sources checked. HomeKit is stated only for Generation II devices on firmware 2.8.3+, so it is conditional/Unknown until the exact SKU generation is confirmed."
+      },
+      {
+        "question": "Can it be used outdoors?",
+        "answer": "Only within the IP rating in the specifications for the exact SKU; IP44 is splash protection not submersion, IP20 is indoor only, and Unknown means verify before outdoor use."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Starter length",
+        "value": "1.5 m (TWL100STW); extension 1.5 m separate"
+      },
+      {
+        "label": "Mounting",
+        "value": "Adhesive + magnetic backing"
+      },
+      {
+        "label": "LED profile",
+        "value": "RGB"
+      },
+      {
+        "label": "Rating",
+        "value": "IP20, indoor only"
+      },
+      {
+        "label": "Power",
+        "value": "5 V 3 A adapter; regional plug varies"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Wi-Fi & Bluetooth, Generation II"
+      },
+      {
+        "label": "Strip size",
+        "value": "8 mm wide, 3.5 mm thick"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Twinkly official source for Twinkly Line",
+        "url": "https://help.twinkly.com/hc/en-gb/articles/18277840514717-what-is-twinkly-home-range",
+        "official": true
+      },
+      {
+        "title": "Twinkly official HomeKit guidance",
+        "url": "https://help.twinkly.com/hc/en-gb/articles/18277775530141-can-i-use-my-twinkly-device-with-apple-home-kit",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://help.twinkly.com/hc/article_attachments/18590375767325",
+      "alt": "Twinkly Line",
+      "sourceUrl": "https://help.twinkly.com/hc/en-gb/articles/18277840514717-what-is-twinkly-home-range"
+    }
+  },
+  {
+    "slug": "twinkly-flex",
+    "title": "Twinkly Flex",
+    "brandSlug": "twinkly",
+    "productTypeSlug": "smart-lighting",
+    "modelNumber": "Flex",
+    "summary": "We recommend Twinkly Flex as our pick for a bendable neon-like indoor LED tube you shape yourself, because Twinkly states 2 m/3 m RGB Generation II versions with IP20 indoor-only rating. We would choose length by SKU and keep it indoors.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "2 m (TWFL200STW) and 3 m (TWFL300STW) variants, plus a retailer 7 ft edition; do not assume lengths/plugs interchange. IP20 indoor only. Adapter 5 V 3 A, regional plug varies. Grouping depends on LED profile/mode. HomeKit conditional on Generation II + firmware 2.8.3+; Matter Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Twinkly app account and local Wi-Fi (2.4 GHz where stated for exact SKU)",
+      "Exact SKU size/LED count/profile and regional plug verified on pack",
+      "Camera mapping in app after installation"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our conditional pick: Twinkly Flex",
+      "recommendation": "We recommend Twinkly Flex as our pick for a bendable neon-like indoor LED tube you shape yourself, because Twinkly states 2 m/3 m RGB Generation II versions with IP20 indoor-only rating. We would choose length by SKU and keep it indoors.",
+      "bestFor": [
+        "2 m or 3 m by SKU (7 ft retailer edition exists)",
+        "RGB",
+        "Twinkly app mapped effects/grouping"
+      ],
+      "notFor": [
+        "Wrong size/LED-count/profile or regional plug SKU",
+        "Assuming Matter/HomeKit or outdoor rating not stated for exact SKU",
+        "Use beyond stated IP rating"
+      ]
+    },
+    "strengths": [
+      "2 m or 3 m by SKU (7 ft retailer edition exists)",
+      "Flexible neon-like LED tube, 14 x 7 mm",
+      "App mapping, effects, playlists and grouping (profile rules apply)"
+    ],
+    "considerations": [
+      "SKU variants: size/LED count/profile/plug must match",
+      "Matter Unknown; HomeKit exact-model conditional unless excluded/Unknown",
+      "IP rating limits in specifications must be respected"
+    ],
+    "faqs": [
+      {
+        "question": "Are size/LED-count versions different models?",
+        "answer": "No — they are SKU variants of Twinkly Flex; buy the exact size, LED count, profile and regional plug you need and verify them on the pack."
+      },
+      {
+        "question": "Does it work with Matter or Apple HomeKit?",
+        "answer": "Matter is Unknown in official sources checked. HomeKit is stated only for Generation II devices on firmware 2.8.3+, so it is conditional/Unknown until the exact SKU generation is confirmed."
+      },
+      {
+        "question": "Can it be used outdoors?",
+        "answer": "Only within the IP rating in the specifications for the exact SKU; IP44 is splash protection not submersion, IP20 is indoor only, and Unknown means verify before outdoor use."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Length",
+        "value": "2 m or 3 m by SKU (7 ft retailer edition exists)"
+      },
+      {
+        "label": "Form",
+        "value": "Flexible neon-like LED tube, 14 x 7 mm"
+      },
+      {
+        "label": "LED profile",
+        "value": "RGB"
+      },
+      {
+        "label": "Rating",
+        "value": "IP20, indoor only"
+      },
+      {
+        "label": "Power",
+        "value": "5 V 3 A adapter; regional plug varies"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Wi-Fi & Bluetooth, Generation II"
+      },
+      {
+        "label": "Lead cable",
+        "value": "2 m"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Twinkly official source for Twinkly Flex",
+        "url": "https://help.twinkly.com/hc/en-gb/articles/18277840514717-what-is-twinkly-home-range",
+        "official": true
+      },
+      {
+        "title": "Twinkly official HomeKit guidance",
+        "url": "https://help.twinkly.com/hc/en-gb/articles/18277775530141-can-i-use-my-twinkly-device-with-apple-home-kit",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://help.twinkly.com/hc/article_attachments/18590359948701",
+      "alt": "Twinkly Flex",
+      "sourceUrl": "https://help.twinkly.com/hc/en-gb/articles/18277840514717-what-is-twinkly-home-range"
+    }
+  },
+  {
+    "slug": "twinkly-matrix",
+    "title": "Twinkly Matrix",
+    "brandSlug": "twinkly",
+    "productTypeSlug": "smart-lighting",
+    "modelNumber": "Matrix",
+    "summary": "We recommend Twinkly Matrix as our pick for a dense screen-like LED curtain for gaming/streaming walls, because Twinkly states 480 (1x1 m) and 500 (0.5x2.4 m) formats with bars top and bottom. We would choose format by wall shape, not by LED count alone.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "480 vs 500 are size/format variants; profile, power adapter and regional plug for exact SKU are Unknown here. Twinkly explicitly excludes Matrix from its Generation II HomeKit article, so do not buy it for native HomeKit; Matter is Unknown. IP rating is Unknown here — treat as indoor unless exact pack states otherwise. Physically join same-model panels side by side; vertical stacking is not officially supported. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Twinkly app account and local Wi-Fi (2.4 GHz where stated for exact SKU)",
+      "Exact SKU size/LED count/profile and regional plug verified on pack",
+      "Camera mapping in app after installation"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our conditional pick: Twinkly Matrix",
+      "recommendation": "We recommend Twinkly Matrix as our pick for a dense screen-like LED curtain for gaming/streaming walls, because Twinkly states 480 (1x1 m) and 500 (0.5x2.4 m) formats with bars top and bottom. We would choose format by wall shape, not by LED count alone.",
+      "bestFor": [
+        "480 LEDs 1x1 m; 500 LEDs 0.5x2.4 m",
+        "Aluminium-fronted bars top and bottom",
+        "Twinkly app mapped effects/grouping"
+      ],
+      "notFor": [
+        "Wrong size/LED-count/profile or regional plug SKU",
+        "Assuming Matter/HomeKit or outdoor rating not stated for exact SKU",
+        "Use beyond stated IP rating"
+      ]
+    },
+    "strengths": [
+      "480 LEDs 1x1 m; 500 LEDs 0.5x2.4 m",
+      "8 mm flat round, masonry grid",
+      "App mapping, effects, playlists and grouping (profile rules apply)"
+    ],
+    "considerations": [
+      "SKU variants: size/LED count/profile/plug must match",
+      "Matter Unknown; HomeKit exact-model conditional unless excluded/Unknown",
+      "IP rating limits in specifications must be respected"
+    ],
+    "faqs": [
+      {
+        "question": "Are size/LED-count versions different models?",
+        "answer": "No — they are SKU variants of Twinkly Matrix; buy the exact size, LED count, profile and regional plug you need and verify them on the pack."
+      },
+      {
+        "question": "Does it work with Matter or Apple HomeKit?",
+        "answer": "Twinkly excludes this product type from its Generation II HomeKit article, so do not buy it for native HomeKit. Matter is Unknown in official sources checked."
+      },
+      {
+        "question": "Can it be used outdoors?",
+        "answer": "Only within the IP rating in the specifications for the exact SKU; IP44 is splash protection not submersion, IP20 is indoor only, and Unknown means verify before outdoor use."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Formats",
+        "value": "480 LEDs 1x1 m; 500 LEDs 0.5x2.4 m"
+      },
+      {
+        "label": "LEDs",
+        "value": "8 mm flat round, masonry grid"
+      },
+      {
+        "label": "Mounting",
+        "value": "Aluminium-fronted bars top and bottom"
+      },
+      {
+        "label": "HomeKit",
+        "value": "Excluded in Twinkly HomeKit article"
+      },
+      {
+        "label": "Matter",
+        "value": "Unknown"
+      },
+      {
+        "label": "Rating",
+        "value": "Unknown for exact SKU"
+      },
+      {
+        "label": "Extension",
+        "value": "Same-model side-by-side; grouping in app"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Twinkly official source for Twinkly Matrix",
+        "url": "https://twinkly.com/blogs/magazine/introducing-the-world-s-highest-density-led-curtain",
+        "official": true
+      },
+      {
+        "title": "Twinkly official HomeKit guidance",
+        "url": "https://help.twinkly.com/hc/en-gb/articles/18277775530141-can-i-use-my-twinkly-device-with-apple-home-kit",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0632/4594/3006/files/premium-designe_1024x1024.jpg?v=1704812753",
+      "alt": "Twinkly Matrix",
+      "sourceUrl": "https://twinkly.com/blogs/magazine/introducing-the-world-s-highest-density-led-curtain"
+    }
+  },
+  {
+    "slug": "twinkly-light-tree",
+    "title": "Twinkly Light Tree",
+    "brandSlug": "twinkly",
+    "productTypeSlug": "smart-lighting",
+    "modelNumber": "Light Tree",
+    "summary": "We recommend Twinkly Light Tree as our pick for a freestanding cone/flag-pole garden light tree, because Twinkly states RGB+W versions from 300 to 1200 LEDs with IP44. We would choose height/LED-count SKU for the space and check whether the pole is included.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "300/450/750/1000/1200 LED, 2-8 m variants; pole sold separately for 1000/1200 versions. Adapter output varies (24 V 1.5 A smaller, 2.5 A larger), regional plug varies, and Twinkly says protect plug/controller from weather despite IP44. HomeKit conditional on Generation II exact SKU + firmware; Matter Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Twinkly app account and local Wi-Fi (2.4 GHz where stated for exact SKU)",
+      "Exact SKU size/LED count/profile and regional plug verified on pack",
+      "Camera mapping in app after installation"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our conditional pick: Twinkly Light Tree",
+      "recommendation": "We recommend Twinkly Light Tree as our pick for a freestanding cone/flag-pole garden light tree, because Twinkly states RGB+W versions from 300 to 1200 LEDs with IP44. We would choose height/LED-count SKU for the space and check whether the pole is included.",
+      "bestFor": [
+        "300/2 m, 450/3 m, 750/4 m, 1000/6 m, 1200/8 m by SKU",
+        "IP44, outdoor; protect plug/controller",
+        "Twinkly app mapped effects/grouping"
+      ],
+      "notFor": [
+        "Wrong size/LED-count/profile or regional plug SKU",
+        "Assuming Matter/HomeKit or outdoor rating not stated for exact SKU",
+        "Use beyond stated IP rating"
+      ]
+    },
+    "strengths": [
+      "300/2 m, 450/3 m, 750/4 m, 1000/6 m, 1200/8 m by SKU",
+      "RGB+W",
+      "App mapping, effects, playlists and grouping (profile rules apply)"
+    ],
+    "considerations": [
+      "SKU variants: size/LED count/profile/plug must match",
+      "Matter Unknown; HomeKit exact-model conditional unless excluded/Unknown",
+      "IP rating limits in specifications must be respected"
+    ],
+    "faqs": [
+      {
+        "question": "Are size/LED-count versions different models?",
+        "answer": "No — they are SKU variants of Twinkly Light Tree; buy the exact size, LED count, profile and regional plug you need and verify them on the pack."
+      },
+      {
+        "question": "Does it work with Matter or Apple HomeKit?",
+        "answer": "Matter is Unknown in official sources checked. HomeKit is stated only for Generation II devices on firmware 2.8.3+, so it is conditional/Unknown until the exact SKU generation is confirmed."
+      },
+      {
+        "question": "Can it be used outdoors?",
+        "answer": "Only within the IP rating in the specifications for the exact SKU; IP44 is splash protection not submersion, IP20 is indoor only, and Unknown means verify before outdoor use."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "LED count / height",
+        "value": "300/2 m, 450/3 m, 750/4 m, 1000/6 m, 1200/8 m by SKU"
+      },
+      {
+        "label": "LED profile",
+        "value": "RGB+W"
+      },
+      {
+        "label": "Rating",
+        "value": "IP44, outdoor; protect plug/controller"
+      },
+      {
+        "label": "Power",
+        "value": "24 V 1.5 A or 2.5 A by size; regional plug varies"
+      },
+      {
+        "label": "Pole",
+        "value": "Included up to 750; separate for 1000/1200"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Wi-Fi & Bluetooth, Generation II"
+      },
+      {
+        "label": "Replaceable lamps",
+        "value": "No"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Twinkly official source for Twinkly Light Tree",
+        "url": "https://help.twinkly.com/hc/en-gb/articles/18277826639645-what-is-twinkly-light-tree",
+        "official": true
+      },
+      {
+        "title": "Twinkly official HomeKit guidance",
+        "url": "https://help.twinkly.com/hc/en-gb/articles/18277775530141-can-i-use-my-twinkly-device-with-apple-home-kit",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://help.twinkly.com/hc/article_attachments/18589777425053",
+      "alt": "Twinkly range image, exact Twinkly Light Tree model not shown",
+      "sourceUrl": "https://help.twinkly.com/hc/en-gb/articles/18277826639645-what-is-twinkly-light-tree"
+    }
+  },
+  {
+    "slug": "twinkly-net-lights",
+    "title": "Twinkly Net Lights",
+    "brandSlug": "twinkly",
+    "productTypeSlug": "smart-lighting",
+    "modelNumber": "Net Lights",
+    "summary": "We recommend Twinkly Net Lights as our pick for draping mapped light over shrubs/hedges, because Twinkly states IP44 and 5 V 3 A power for the net. We would choose it only after confirming net size and LED count for the exact SKU.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Net dimensions, LED count and profile for an exact SKU are Unknown in official sources checked here; clear cable stated. Power 5 V 3 A, up to 15 W, IP44 indoor/outdoor per Twinkly power article; regional plug/adapter inclusion must be verified. Generation/HomeKit for exact SKU Unknown; Matter Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Twinkly app account and local Wi-Fi (2.4 GHz where stated for exact SKU)",
+      "Exact SKU size/LED count/profile and regional plug verified on pack",
+      "Camera mapping in app after installation"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our conditional pick: Twinkly Net Lights",
+      "recommendation": "We recommend Twinkly Net Lights as our pick for draping mapped light over shrubs/hedges, because Twinkly states IP44 and 5 V 3 A power for the net. We would choose it only after confirming net size and LED count for the exact SKU.",
+      "bestFor": [
+        "LED net for shrubs/hedges",
+        "Clear",
+        "Twinkly app mapped effects/grouping"
+      ],
+      "notFor": [
+        "Wrong size/LED-count/profile or regional plug SKU",
+        "Assuming Matter/HomeKit or outdoor rating not stated for exact SKU",
+        "Use beyond stated IP rating"
+      ]
+    },
+    "strengths": [
+      "LED net for shrubs/hedges",
+      "SKU variant — Unknown, verify pack",
+      "App mapping, effects, playlists and grouping (profile rules apply)"
+    ],
+    "considerations": [
+      "SKU variants: size/LED count/profile/plug must match",
+      "Matter Unknown; HomeKit exact-model conditional unless excluded/Unknown",
+      "IP rating limits in specifications must be respected"
+    ],
+    "faqs": [
+      {
+        "question": "Are size/LED-count versions different models?",
+        "answer": "No — they are SKU variants of Twinkly Net Lights; buy the exact size, LED count, profile and regional plug you need and verify them on the pack."
+      },
+      {
+        "question": "Does it work with Matter or Apple HomeKit?",
+        "answer": "Matter is Unknown in official sources checked. HomeKit is stated only for Generation II devices on firmware 2.8.3+, so it is conditional/Unknown until the exact SKU generation is confirmed."
+      },
+      {
+        "question": "Can it be used outdoors?",
+        "answer": "Only within the IP rating in the specifications for the exact SKU; IP44 is splash protection not submersion, IP20 is indoor only, and Unknown means verify before outdoor use."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Form",
+        "value": "LED net for shrubs/hedges"
+      },
+      {
+        "label": "Size / LED count",
+        "value": "SKU variant — Unknown, verify pack"
+      },
+      {
+        "label": "Cable",
+        "value": "Clear"
+      },
+      {
+        "label": "Rating",
+        "value": "IP44 indoor/outdoor"
+      },
+      {
+        "label": "Power",
+        "value": "5 V 3 A, up to 15 W; regional plug varies"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Wi-Fi (exact generation Unknown)"
+      },
+      {
+        "label": "LED profile",
+        "value": "Unknown for exact SKU"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Twinkly official source for Twinkly Net Lights",
+        "url": "https://help.twinkly.com/hc/en-gb/articles/18277834094877-what-are-the-technical-specs-of-power-adapters-for-Most-Retail-Products",
+        "official": true
+      },
+      {
+        "title": "Twinkly official HomeKit guidance",
+        "url": "https://help.twinkly.com/hc/en-gb/articles/18277775530141-can-i-use-my-twinkly-device-with-apple-home-kit",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://help.twinkly.com/hc/article_attachments/18589777425053",
+      "alt": "Twinkly range image, exact Twinkly Net Lights model not shown",
+      "sourceUrl": "https://help.twinkly.com/hc/en-gb/articles/18277834094877-what-are-the-technical-specs-of-power-adapters-for-Most-Retail-Products"
+    }
+  },
+  {
+    "slug": "twinkly-permanent-lights",
+    "title": "Twinkly Permanent Lights",
+    "brandSlug": "twinkly",
+    "productTypeSlug": "smart-lighting",
+    "modelNumber": "Permanent Lights",
+    "summary": "We recommend Twinkly Permanent Lights as our pick for a year-round roofline installation you leave up, because Twinkly states IP44, 24 V 3 A / 72 W and white-balance control in the app. We would choose it only after confirming fixed length, mounting method and regional plug for the exact kit.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Kit length, LED count, spacing and mounting hardware for an exact SKU are Unknown in official sources checked here and determine whether one kit covers a roofline. Clear cable stated. IP44 splash protection, not submersion; permanent outdoor installation still needs weather-safe power placement. Generation/HomeKit exact-SKU Unknown; Matter Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Twinkly app account and local Wi-Fi (2.4 GHz where stated for exact SKU)",
+      "Exact SKU size/LED count/profile and regional plug verified on pack",
+      "Camera mapping in app after installation"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our conditional pick: Twinkly Permanent Lights",
+      "recommendation": "We recommend Twinkly Permanent Lights as our pick for a year-round roofline installation you leave up, because Twinkly states IP44, 24 V 3 A / 72 W and white-balance control in the app. We would choose it only after confirming fixed length, mounting method and regional plug for the exact kit.",
+      "bestFor": [
+        "Year-round roofline/permanent installation",
+        "Clear",
+        "Twinkly app mapped effects/grouping"
+      ],
+      "notFor": [
+        "Wrong size/LED-count/profile or regional plug SKU",
+        "Assuming Matter/HomeKit or outdoor rating not stated for exact SKU",
+        "Use beyond stated IP rating"
+      ]
+    },
+    "strengths": [
+      "Year-round roofline/permanent installation",
+      "Kit variant — Unknown, verify exact kit",
+      "App mapping, effects, playlists and grouping (profile rules apply)"
+    ],
+    "considerations": [
+      "SKU variants: size/LED count/profile/plug must match",
+      "Matter Unknown; HomeKit exact-model conditional unless excluded/Unknown",
+      "IP rating limits in specifications must be respected"
+    ],
+    "faqs": [
+      {
+        "question": "Are size/LED-count versions different models?",
+        "answer": "No — they are SKU variants of Twinkly Permanent Lights; buy the exact size, LED count, profile and regional plug you need and verify them on the pack."
+      },
+      {
+        "question": "Does it work with Matter or Apple HomeKit?",
+        "answer": "Matter is Unknown in official sources checked. HomeKit is stated only for Generation II devices on firmware 2.8.3+, so it is conditional/Unknown until the exact SKU generation is confirmed."
+      },
+      {
+        "question": "Can it be used outdoors?",
+        "answer": "Only within the IP rating in the specifications for the exact SKU; IP44 is splash protection not submersion, IP20 is indoor only, and Unknown means verify before outdoor use."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Use",
+        "value": "Year-round roofline/permanent installation"
+      },
+      {
+        "label": "Length / LED count",
+        "value": "Kit variant — Unknown, verify exact kit"
+      },
+      {
+        "label": "Cable",
+        "value": "Clear"
+      },
+      {
+        "label": "Rating",
+        "value": "IP44 indoor/outdoor"
+      },
+      {
+        "label": "Power",
+        "value": "24 V 3 A, 72 W; regional plug varies"
+      },
+      {
+        "label": "App feature",
+        "value": "White Balance Control in Controls panel"
+      },
+      {
+        "label": "Mounting",
+        "value": "Unknown for exact kit — verify before buying"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Twinkly official source for Twinkly Permanent Lights",
+        "url": "https://help.twinkly.com/hc/en-gb/articles/18277834094877-what-are-the-technical-specs-of-power-adapters-for-Most-Retail-Products",
+        "official": true
+      },
+      {
+        "title": "Twinkly official HomeKit guidance",
+        "url": "https://help.twinkly.com/hc/en-gb/articles/18277775530141-can-i-use-my-twinkly-device-with-apple-home-kit",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://help.twinkly.com/hc/article_attachments/18589777425053",
+      "alt": "Twinkly range image, exact Twinkly Permanent Lights model not shown",
+      "sourceUrl": "https://help.twinkly.com/hc/en-gb/articles/18277834094877-what-are-the-technical-specs-of-power-adapters-for-Most-Retail-Products"
+    }
+  },
+  {
+    "slug": "twinkly-candies",
+    "title": "Twinkly Candies",
+    "brandSlug": "twinkly",
+    "productTypeSlug": "smart-lighting",
+    "modelNumber": "Candies",
+    "summary": "We recommend Twinkly Candies (String USB-C) as our pick for shaped indoor decorative strings, because Twinkly states 100/200 RGB LEDs in star/candle/pearl/heart shapes with IP20 indoor-only rating. We would choose shape/count SKU and budget for a USB-C power supply, which Twinkly says is not included.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "100 LED = one 6 m strand; 200 LED = two 6 m strands with controller in middle; shape/cable colour availability varies by count. Power supply not included; 5 V USB-C. IP20 indoor only. Twinkly explicitly excludes USB-C Strings from its HomeKit article, so native HomeKit should not be assumed; Matter Unknown. Alexa/Google stated by Twinkly for Candies. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Twinkly app account and local Wi-Fi (2.4 GHz where stated for exact SKU)",
+      "Exact SKU size/LED count/profile and regional plug verified on pack",
+      "Camera mapping in app after installation"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our conditional pick: Twinkly Candies",
+      "recommendation": "We recommend Twinkly Candies (String USB-C) as our pick for shaped indoor decorative strings, because Twinkly states 100/200 RGB LEDs in star/candle/pearl/heart shapes with IP20 indoor-only rating. We would choose shape/count SKU and budget for a USB-C power supply, which Twinkly says is not included.",
+      "bestFor": [
+        "100 (1x6 m) or 200 (2x6 m)",
+        "RGB",
+        "Twinkly app mapped effects/grouping"
+      ],
+      "notFor": [
+        "Wrong size/LED-count/profile or regional plug SKU",
+        "Assuming Matter/HomeKit or outdoor rating not stated for exact SKU",
+        "Use beyond stated IP rating"
+      ]
+    },
+    "strengths": [
+      "100 (1x6 m) or 200 (2x6 m)",
+      "Star, candle, pearl, heart by SKU",
+      "App mapping, effects, playlists and grouping (profile rules apply)"
+    ],
+    "considerations": [
+      "SKU variants: size/LED count/profile/plug must match",
+      "Matter Unknown; HomeKit exact-model conditional unless excluded/Unknown",
+      "IP rating limits in specifications must be respected"
+    ],
+    "faqs": [
+      {
+        "question": "Are size/LED-count versions different models?",
+        "answer": "No — they are SKU variants of Twinkly Candies; buy the exact size, LED count, profile and regional plug you need and verify them on the pack."
+      },
+      {
+        "question": "Does it work with Matter or Apple HomeKit?",
+        "answer": "Twinkly excludes this product type from its Generation II HomeKit article, so do not buy it for native HomeKit. Matter is Unknown in official sources checked."
+      },
+      {
+        "question": "Can it be used outdoors?",
+        "answer": "Only within the IP rating in the specifications for the exact SKU; IP44 is splash protection not submersion, IP20 is indoor only, and Unknown means verify before outdoor use."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "LED count",
+        "value": "100 (1x6 m) or 200 (2x6 m)"
+      },
+      {
+        "label": "Shapes",
+        "value": "Star, candle, pearl, heart by SKU"
+      },
+      {
+        "label": "LED profile",
+        "value": "RGB"
+      },
+      {
+        "label": "Rating",
+        "value": "IP20, indoor only"
+      },
+      {
+        "label": "Power",
+        "value": "5 V USB-C; power supply not included"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Bluetooth & Wi-Fi, Generation II"
+      },
+      {
+        "label": "HomeKit",
+        "value": "USB-C Strings excluded in Twinkly HomeKit article"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Twinkly official source for Twinkly Candies",
+        "url": "https://help.twinkly.com/hc/en-gb/articles/18277835820189-what-s-String-USBC-or-twinkly-candies",
+        "official": true
+      },
+      {
+        "title": "Twinkly official HomeKit guidance",
+        "url": "https://help.twinkly.com/hc/en-gb/articles/18277775530141-can-i-use-my-twinkly-device-with-apple-home-kit",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://help.twinkly.com/hc/article_attachments/22855261802653",
+      "alt": "Twinkly Candies",
+      "sourceUrl": "https://help.twinkly.com/hc/en-gb/articles/18277835820189-what-s-String-USBC-or-twinkly-candies"
+    }
+  },
+  {
+    "slug": "twinkly-music",
+    "title": "Twinkly Music",
+    "brandSlug": "twinkly",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "Music",
+    "summary": "We recommend Twinkly Music as our pick only as an accessory for existing Twinkly lights, because Twinkly states its USB dongle microphone syncs Generation I/II lights to sound without keeping the app running. It is not a light and we would not buy it without compatible Twinkly devices.",
+    "ecosystems": [],
+    "protocols": [
+      "Wi-Fi"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Compatible with Generation I & II devices except TW2016 Strings (2016/17); moods are Generation II, drivers apply more broadly, firmware versions matter. Needs USB power adapter (verify inclusion), same Wi-Fi network as lights, and only one Music dongle active per installation/network. It does not add Matter/HomeKit to lights; those remain exact-light Unknown/conditional. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Twinkly app account and local Wi-Fi (2.4 GHz where stated for exact SKU)",
+      "Exact SKU size/LED count/profile and regional plug verified on pack",
+      "Compatible Generation I/II Twinkly lights on same Wi-Fi"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our conditional pick: Twinkly Music",
+      "recommendation": "We recommend Twinkly Music as our pick only as an accessory for existing Twinkly lights, because Twinkly states its USB dongle microphone syncs Generation I/II lights to sound without keeping the app running. It is not a light and we would not buy it without compatible Twinkly devices.",
+      "bestFor": [
+        "USB music-sync dongle accessory, not a light",
+        "Generation I & II except TW2016 Strings",
+        "Twinkly app mapped effects/grouping"
+      ],
+      "notFor": [
+        "Wrong size/LED-count/profile or regional plug SKU",
+        "Assuming Matter/HomeKit or outdoor rating not stated for exact SKU",
+        "Use beyond stated IP rating"
+      ]
+    },
+    "strengths": [
+      "USB music-sync dongle accessory, not a light",
+      "Built-in digital microphone, DSP/BPM detection",
+      "App mapping, effects, playlists and grouping (profile rules apply)"
+    ],
+    "considerations": [
+      "SKU variants: size/LED count/profile/plug must match",
+      "Matter Unknown; HomeKit exact-model conditional unless excluded/Unknown",
+      "IP rating limits in specifications must be respected"
+    ],
+    "faqs": [
+      {
+        "question": "Are size/LED-count versions different models?",
+        "answer": "No — they are SKU variants of Twinkly Music; buy the exact size, LED count, profile and regional plug you need and verify them on the pack."
+      },
+      {
+        "question": "Does it work with Matter or Apple HomeKit?",
+        "answer": "Matter is Unknown in official sources checked. HomeKit is stated only for Generation II devices on firmware 2.8.3+, so it is conditional/Unknown until the exact SKU generation is confirmed."
+      },
+      {
+        "question": "Can it be used outdoors?",
+        "answer": "Only within the IP rating in the specifications for the exact SKU; IP44 is splash protection not submersion, IP20 is indoor only, and Unknown means verify before outdoor use."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Type",
+        "value": "USB music-sync dongle accessory, not a light"
+      },
+      {
+        "label": "Sensor",
+        "value": "Built-in digital microphone, DSP/BPM detection"
+      },
+      {
+        "label": "Compatibility",
+        "value": "Generation I & II except TW2016 Strings"
+      },
+      {
+        "label": "Power",
+        "value": "USB adapter — verify inclusion"
+      },
+      {
+        "label": "Network",
+        "value": "Same local Wi-Fi as lights; one active per installation"
+      },
+      {
+        "label": "Control",
+        "value": "Twinkly app moods/drivers; button on dongle"
+      },
+      {
+        "label": "Rating",
+        "value": "Unknown — indoor accessory, verify pack"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Twinkly official source for Twinkly Music",
+        "url": "https://help.twinkly.com/hc/en-gb/articles/18277874808477-what-s-twinkly-music",
+        "official": true
+      },
+      {
+        "title": "Twinkly official HomeKit guidance",
+        "url": "https://help.twinkly.com/hc/en-gb/articles/18277775530141-can-i-use-my-twinkly-device-with-apple-home-kit",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://help.twinkly.com/hc/article_attachments/18590017586333",
+      "alt": "Twinkly Music",
+      "sourceUrl": "https://help.twinkly.com/hc/en-gb/articles/18277874808477-what-s-twinkly-music"
+    }
+  },
+  {
+    "slug": "twinkly-pre-lit-tree",
+    "title": "Twinkly Pre-Lit Tree",
+    "brandSlug": "twinkly",
+    "productTypeSlug": "smart-lighting",
+    "modelNumber": "Pre-Lit Tree",
+    "summary": "We recommend Twinkly Pre-Lit Tree as our pick where you want the tree and mapped lights as one purchase rather than wrapping strings yourself. We would choose it only after confirming height, LED count/profile, indoor/outdoor rating and regional plug, because those are size/SKU variants.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Height, LED count, profile, rating and plug for an exact SKU are Unknown in official sources checked here; retail pre-lit trees fall in Twinkly's 24 V 1 A/1.5 A adapter class by LED count. Do not assume outdoor use or HomeKit/Matter: exact generation is Unknown, HomeKit is Generation II-conditional, Matter Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Twinkly app account and local Wi-Fi (2.4 GHz where stated for exact SKU)",
+      "Exact SKU size/LED count/profile and regional plug verified on pack",
+      "Camera mapping in app after installation"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our conditional pick: Twinkly Pre-Lit Tree",
+      "recommendation": "We recommend Twinkly Pre-Lit Tree as our pick where you want the tree and mapped lights as one purchase rather than wrapping strings yourself. We would choose it only after confirming height, LED count/profile, indoor/outdoor rating and regional plug, because those are size/SKU variants.",
+      "bestFor": [
+        "Artificial tree with built-in Twinkly lights",
+        "Unknown for exact SKU",
+        "Twinkly app mapped effects/grouping"
+      ],
+      "notFor": [
+        "Wrong size/LED-count/profile or regional plug SKU",
+        "Assuming Matter/HomeKit or outdoor rating not stated for exact SKU",
+        "Use beyond stated IP rating"
+      ]
+    },
+    "strengths": [
+      "Artificial tree with built-in Twinkly lights",
+      "Size variant — Unknown, verify exact SKU",
+      "App mapping, effects, playlists and grouping (profile rules apply)"
+    ],
+    "considerations": [
+      "SKU variants: size/LED count/profile/plug must match",
+      "Matter Unknown; HomeKit exact-model conditional unless excluded/Unknown",
+      "IP rating limits in specifications must be respected"
+    ],
+    "faqs": [
+      {
+        "question": "Are size/LED-count versions different models?",
+        "answer": "No — they are SKU variants of Twinkly Pre-Lit Tree; buy the exact size, LED count, profile and regional plug you need and verify them on the pack."
+      },
+      {
+        "question": "Does it work with Matter or Apple HomeKit?",
+        "answer": "Matter is Unknown in official sources checked. HomeKit is stated only for Generation II devices on firmware 2.8.3+, so it is conditional/Unknown until the exact SKU generation is confirmed."
+      },
+      {
+        "question": "Can it be used outdoors?",
+        "answer": "Only within the IP rating in the specifications for the exact SKU; IP44 is splash protection not submersion, IP20 is indoor only, and Unknown means verify before outdoor use."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Form",
+        "value": "Artificial tree with built-in Twinkly lights"
+      },
+      {
+        "label": "Height / LED count",
+        "value": "Size variant — Unknown, verify exact SKU"
+      },
+      {
+        "label": "LED profile",
+        "value": "Unknown for exact SKU"
+      },
+      {
+        "label": "Rating",
+        "value": "Unknown — verify before outdoor use"
+      },
+      {
+        "label": "Power",
+        "value": "24 V retail adapter class; regional plug varies"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Wi-Fi & Bluetooth if Generation II; exact SKU Unknown"
+      },
+      {
+        "label": "Replaceable lamps",
+        "value": "Unknown for exact SKU"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Twinkly official source for Twinkly Pre-Lit Tree",
+        "url": "https://help.twinkly.com/hc/en-gb/articles/18277834094877-what-are-the-technical-specs-of-power-adapters-for-Most-Retail-Products",
+        "official": true
+      },
+      {
+        "title": "Twinkly official HomeKit guidance",
+        "url": "https://help.twinkly.com/hc/en-gb/articles/18277775530141-can-i-use-my-twinkly-device-with-apple-home-kit",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://help.twinkly.com/hc/article_attachments/18589777425053",
+      "alt": "Twinkly range image, exact Twinkly Pre-Lit Tree model not shown",
+      "sourceUrl": "https://help.twinkly.com/hc/en-gb/articles/18277834094877-what-are-the-technical-specs-of-power-adapters-for-Most-Retail-Products"
+    }
+  },
+  {
+    "slug": "twinkly-lightwall",
+    "title": "Twinkly Lightwall",
+    "brandSlug": "twinkly",
+    "productTypeSlug": "smart-lighting",
+    "modelNumber": "Lightwall",
+    "summary": "We recommend Twinkly Lightwall as our pick only for a large mappable LED wall/backdrop where scale is the point. We would choose it only after confirming exact size, LED count, controller type, rating and regional plug, because those determine whether it fits the venue at all.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Size, LED count, profile, IP rating, power and plug for an exact SKU are Unknown in official sources checked here. Twinkly grouping guidance lists Light Wall among physically extendable products, but extension method/parts for exact SKU are Unknown. Controller generation is Unknown, so HomeKit is Unknown (do not assume Generation II HomeKit) and Matter is Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Twinkly app account and local Wi-Fi (2.4 GHz where stated for exact SKU)",
+      "Exact SKU size/LED count/profile and regional plug verified on pack",
+      "Camera mapping in app after installation"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our conditional pick: Twinkly Lightwall",
+      "recommendation": "We recommend Twinkly Lightwall as our pick only for a large mappable LED wall/backdrop where scale is the point. We would choose it only after confirming exact size, LED count, controller type, rating and regional plug, because those determine whether it fits the venue at all.",
+      "bestFor": [
+        "Large LED wall/curtain backdrop",
+        "Unknown for exact SKU",
+        "Twinkly app mapped effects/grouping"
+      ],
+      "notFor": [
+        "Wrong size/LED-count/profile or regional plug SKU",
+        "Assuming Matter/HomeKit or outdoor rating not stated for exact SKU",
+        "Use beyond stated IP rating"
+      ]
+    },
+    "strengths": [
+      "Large LED wall/curtain backdrop",
+      "SKU variant — Unknown, verify exact SKU",
+      "App mapping, effects, playlists and grouping (profile rules apply)"
+    ],
+    "considerations": [
+      "SKU variants: size/LED count/profile/plug must match",
+      "Matter Unknown; HomeKit exact-model conditional unless excluded/Unknown",
+      "IP rating limits in specifications must be respected"
+    ],
+    "faqs": [
+      {
+        "question": "Are size/LED-count versions different models?",
+        "answer": "No — they are SKU variants of Twinkly Lightwall; buy the exact size, LED count, profile and regional plug you need and verify them on the pack."
+      },
+      {
+        "question": "Does it work with Matter or Apple HomeKit?",
+        "answer": "Matter is Unknown in official sources checked. HomeKit is stated only for Generation II devices on firmware 2.8.3+, so it is conditional/Unknown until the exact SKU generation is confirmed."
+      },
+      {
+        "question": "Can it be used outdoors?",
+        "answer": "Only within the IP rating in the specifications for the exact SKU; IP44 is splash protection not submersion, IP20 is indoor only, and Unknown means verify before outdoor use."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Form",
+        "value": "Large LED wall/curtain backdrop"
+      },
+      {
+        "label": "Size / LED count",
+        "value": "SKU variant — Unknown, verify exact SKU"
+      },
+      {
+        "label": "LED profile",
+        "value": "Unknown for exact SKU"
+      },
+      {
+        "label": "Rating",
+        "value": "Unknown — verify before outdoor use"
+      },
+      {
+        "label": "Power / plug",
+        "value": "Unknown, regional variant — verify pack"
+      },
+      {
+        "label": "Extension",
+        "value": "Listed as physically extendable; method Unknown"
+      },
+      {
+        "label": "HomeKit / Matter",
+        "value": "Unknown for exact SKU"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Twinkly official source for Twinkly Lightwall",
+        "url": "https://help.twinkly.com/hc/en-gb/articles/18301476345117-how-do-i-create-a-group-of-twinkly-devices",
+        "official": true
+      },
+      {
+        "title": "Twinkly official HomeKit guidance",
+        "url": "https://help.twinkly.com/hc/en-gb/articles/18277775530141-can-i-use-my-twinkly-device-with-apple-home-kit",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://help.twinkly.com/hc/article_attachments/18589777425053",
+      "alt": "Twinkly range image, exact Twinkly Lightwall model not shown",
+      "sourceUrl": "https://help.twinkly.com/hc/en-gb/articles/18301476345117-how-do-i-create-a-group-of-twinkly-devices"
+    }
+  }
+]

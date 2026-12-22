@@ -1,0 +1,1650 @@
+[
+  {
+    "slug": "fibaro-home-center-3-lite",
+    "title": "FIBARO Home Center 3 Lite",
+    "brandSlug": "fibaro",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "FGHC3L",
+    "summary": "We recommend the FIBARO Home Center 3 Lite as our pick for a first FIBARO Z-Wave system in an apartment or small house, because FIBARO positions it for that scale and states support for up to 40 Z-Wave devices and 20 scenes. We would choose the full Home Center 3 instead for larger systems.",
+    "ecosystems": [
+      "z-wave"
+    ],
+    "protocols": [
+      "Z-Wave",
+      "Wi-Fi 2.4 GHz"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Z-Wave frequency is regional (for example EU 868 MHz-class versus US 908/916 MHz-class): the exact SKU frequency must match your controller, and a mismatched region will not join. FIBARO launched it first for the European 868.42 MHz frequency, so confirm the regional SKU before buying devices to pair with it. It is Wi-Fi connected (2.4 GHz stated); Ethernet, Zigbee and Matter support are Unknown from sources checked and must not be assumed. Voice-assistant and third-party device feature exposure depend on exact firmware/integration and are Unknown per device. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Regional-frequency SKU matching all Z-Wave devices",
+      "2.4 GHz Wi-Fi network",
+      "FIBARO/Yubii app account",
+      "System planned within 40 devices / 20 scenes stated"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our small-home FIBARO hub pick",
+      "recommendation": "We recommend it for apartments and small houses starting with FIBARO Z-Wave. We would not choose it where device/scene counts will outgrow the stated limits or where Ethernet/Zigbee/Matter is required but unverified.",
+      "bestFor": [
+        "Apartments and small houses",
+        "First FIBARO Z-Wave system",
+        "App and voice control via FIBARO system"
+      ],
+      "notFor": [
+        "Large systems beyond stated limits",
+        "Assumed Ethernet/Zigbee/Matter",
+        "Wrong regional frequency"
+      ]
+    },
+    "strengths": [
+      "Up to 40 Z-Wave devices and 20 scenes stated",
+      "512 MB RAM, 4 GB flash stated",
+      "Remote access and app control stated",
+      "Designed for apartments/small houses"
+    ],
+    "considerations": [
+      "Hard stated device/scene ceilings",
+      "Regional frequency SKU critical",
+      "Ethernet/Zigbee/Matter Unknown"
+    ],
+    "faqs": [
+      {
+        "question": "How many devices does it support?",
+        "answer": "FIBARO recommends up to 40 Z-Wave devices and 20 scenes, with 5 plugins and 10 Quick Apps stated at launch."
+      },
+      {
+        "question": "Which Z-Wave frequency is it?",
+        "answer": "Regional. It launched first for European 868.42 MHz; verify the exact SKU matches your devices."
+      },
+      {
+        "question": "Does it have Ethernet or Zigbee?",
+        "answer": "Unknown from official sources checked; do not assume either."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "FGHC3L"
+      },
+      {
+        "label": "Processor",
+        "value": "Single-core ARM Cortex A7 900 MHz stated"
+      },
+      {
+        "label": "Memory",
+        "value": "512 MB RAM, 4 GB flash stated"
+      },
+      {
+        "label": "Power",
+        "value": "5V DC USB stated"
+      },
+      {
+        "label": "Network",
+        "value": "Wi-Fi 2.4 GHz stated"
+      },
+      {
+        "label": "Protocol",
+        "value": "Z-Wave, regional frequency"
+      },
+      {
+        "label": "Limits",
+        "value": "Up to 40 devices, 20 scenes recommended"
+      },
+      {
+        "label": "Dimensions",
+        "value": "178 x 118 x 30 mm stated"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FIBARO Home Center 3 Lite official product page",
+        "url": "https://www.fibaro.com/en/products/home-center-3-lite/",
+        "official": true
+      },
+      {
+        "title": "FIBARO Home Center 3 Lite official newsroom specifications",
+        "url": "https://newsroom.fibaro.com/en/fibaro-unveils-a-new-smart-home-hub-home-center-3-lite/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.fibaro.com/en/wp-content/uploads/assets/hc3l/hc3l_front.png",
+      "alt": "FIBARO Home Center 3 Lite",
+      "sourceUrl": "https://www.fibaro.com/en/products/home-center-3-lite/"
+    }
+  },
+  {
+    "slug": "fibaro-flood-sensor",
+    "title": "FIBARO Flood Sensor",
+    "brandSlug": "fibaro",
+    "productTypeSlug": "leak-detector",
+    "modelNumber": "FGFS-101",
+    "summary": "We recommend the FIBARO Flood Sensor as our pick for leak alerts under sinks and appliances in a Z-Wave home, because FIBARO states water plus temperature sensing, LED and acoustic alarms, tilt reporting and optional probe extension. We would choose it only with a compatible controller for notifications and any valve shut-off automation.",
+    "ecosystems": [
+      "z-wave",
+      "smartthings"
+    ],
+    "protocols": [
+      "Z-Wave Plus"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Z-Wave frequency is regional (for example EU 868 MHz-class versus US 908/916 MHz-class): the exact SKU frequency must match your controller, and a mismatched region will not join. Alerts, temperature reporting and any electrovalve shut-off depend on the exact controller and associated devices; a sensor alone does not stop water. FIBARO lists Flood Sensor in its SmartThings supported portfolio, but exposed features vary by platform. Battery or 12/24V DC power is stated in the manual; exact battery type/life for the current SKU are Unknown from sources checked beyond an estimated two years at default settings in the manual. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible Z-Wave controller, same regional frequency",
+      "Floor placement or extended probe at the leak point",
+      "Battery or 12/24V DC supply per manual",
+      "Separate electrovalve if automatic shut-off wanted"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our Z-Wave leak-alert pick",
+      "recommendation": "We recommend it under dishwashers, sinks and washing machines where early warning matters. We would not rely on it as a water shut-off by itself.",
+      "bestFor": [
+        "Leak alerts with temperature sensing",
+        "Tilt/movement reporting",
+        "Probe extension option"
+      ],
+      "notFor": [
+        "Automatic shut-off without a valve",
+        "Wrong regional frequency",
+        "Assumed SmartThings feature parity"
+      ]
+    },
+    "strengths": [
+      "Water and temperature sensing stated",
+      "LED and acoustic alarm",
+      "Tilt sensor reporting movement",
+      "Battery or 12/24V DC powered stated"
+    ],
+    "considerations": [
+      "Controller needed for notifications/automation",
+      "No built-in valve",
+      "Exact current battery details Unknown"
+    ],
+    "faqs": [
+      {
+        "question": "Does it shut off water itself?",
+        "answer": "No. It detects and alarms; shut-off needs a compatible electrovalve and controller automation."
+      },
+      {
+        "question": "How is it powered?",
+        "answer": "Battery, 12/24V DC, or both, per the FIBARO manual."
+      },
+      {
+        "question": "Does it measure temperature?",
+        "answer": "Yes, FIBARO states a built-in temperature sensor."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "FGFS-101"
+      },
+      {
+        "label": "Sensing",
+        "value": "Water/flood and temperature"
+      },
+      {
+        "label": "Alarm",
+        "value": "LED indicator and acoustic alarm"
+      },
+      {
+        "label": "Extra",
+        "value": "Tilt sensor; probe extension option"
+      },
+      {
+        "label": "Power",
+        "value": "Battery or 12/24V DC stated"
+      },
+      {
+        "label": "Protocol",
+        "value": "Z-Wave Plus, regional frequency"
+      },
+      {
+        "label": "Controller",
+        "value": "Required for notifications/automation"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FIBARO Flood Sensor official product page",
+        "url": "https://www.fibaro.com/en/products/flood-sensor/",
+        "official": true
+      },
+      {
+        "title": "FIBARO smart surveillance system official page",
+        "url": "https://www.fibaro.com/en/smart-home-in-use/smart-surveillance-system/",
+        "official": true
+      },
+      {
+        "title": "FIBARO SmartThings synergy official newsroom",
+        "url": "https://newsroom.fibaro.com/en/smartthings-synergy-with-fibaro-smart-devices/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.fibaro.com/pl/wp-content/uploads/sites/5/2017/02/sensor-top.png",
+      "alt": "FIBARO Flood Sensor",
+      "sourceUrl": "https://www.fibaro.com/pl/products/flood-sensor/"
+    }
+  },
+  {
+    "slug": "fibaro-smoke-sensor",
+    "title": "FIBARO Smoke Sensor",
+    "brandSlug": "fibaro",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "FGSD-002",
+    "summary": "We recommend the FIBARO Smoke Sensor only as our pick for adding Z-Wave smoke and temperature alerts alongside, never instead of, the certified smoke alarms your home legally requires, because FIBARO states photoelectric smoke sensing with sound and LED alarms. Life-safety placement and certification must be checked locally.",
+    "ecosystems": [
+      "z-wave",
+      "smartthings"
+    ],
+    "protocols": [
+      "Z-Wave Plus"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Z-Wave frequency is regional (for example EU 868 MHz-class versus US 908/916 MHz-class): the exact SKU frequency must match your controller, and a mismatched region will not join. This is a life-safety device: follow the manual placement (ceiling or upper wall, at least 40 cm from corners/objects stated) and local regulations, test it, and do not treat app notifications as a substitute for certified alarms or emergency services. Controller support for smoke/temperature events varies; FIBARO lists Smoke Sensor in its SmartThings portfolio, but feature exposure is platform-dependent. Exact certification for your country is Unknown from sources checked. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Certified alarms retained as legally required",
+      "Ceiling/upper-wall placement per manual",
+      "Compatible Z-Wave controller, same frequency",
+      "Battery replacement and regular testing plan"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our supplementary Z-Wave smoke-alert pick, not a certified-alarm replacement",
+      "recommendation": "We recommend it to add phone alerts and automation to a compliant alarm setup. We would never choose it as the only smoke alarm where certified alarms are required.",
+      "bestFor": [
+        "Z-Wave smoke/temperature alerts",
+        "Sound and LED alarm",
+        "Automation triggers via controller"
+      ],
+      "notFor": [
+        "Sole life-safety alarm",
+        "Unverified local certification",
+        "Wrong regional frequency"
+      ]
+    },
+    "strengths": [
+      "Photoelectric smoke sensor stated",
+      "Built-in temperature sensor",
+      "Sound alarm and flashing LED",
+      "Battery powered, ceiling installable"
+    ],
+    "considerations": [
+      "Life-safety: local certification Unknown",
+      "Controller needed for notifications",
+      "Battery maintenance required"
+    ],
+    "faqs": [
+      {
+        "question": "Can it replace my certified smoke alarm?",
+        "answer": "No. Keep certified alarms as required locally; use this for added Z-Wave alerts."
+      },
+      {
+        "question": "Where should it go?",
+        "answer": "Ceiling or upper wall at least 40 cm from corners/objects, per the manual, subject to local rules."
+      },
+      {
+        "question": "What battery does it use?",
+        "answer": "CR123A is stated in manual specifications."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "FGSD-002"
+      },
+      {
+        "label": "Sensing",
+        "value": "Photoelectric smoke plus temperature"
+      },
+      {
+        "label": "Alarm",
+        "value": "Sound alarm and LED indicator"
+      },
+      {
+        "label": "Battery",
+        "value": "CR123A stated"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "0-55°C stated"
+      },
+      {
+        "label": "Measured temperature",
+        "value": "-20 to 100°C stated"
+      },
+      {
+        "label": "Protocol",
+        "value": "Z-Wave Plus, regional frequency"
+      },
+      {
+        "label": "Certification",
+        "value": "Unknown for your country; check locally"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FIBARO Smoke Sensor official product page",
+        "url": "https://www.fibaro.com/ro/products/smoke-sensor/",
+        "official": true
+      },
+      {
+        "title": "FIBARO smart surveillance system official page",
+        "url": "https://www.fibaro.com/en/smart-home-in-use/smart-surveillance-system/",
+        "official": true
+      },
+      {
+        "title": "FIBARO SmartThings synergy official newsroom",
+        "url": "https://newsroom.fibaro.com/en/smartthings-synergy-with-fibaro-smart-devices/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.fibaro.com/en/wp-content/uploads/sites/3/2018/01/many-func-device.jpg",
+      "alt": "FIBARO Smoke Sensor",
+      "sourceUrl": "https://www.fibaro.com/ro/products/smoke-sensor/"
+    }
+  },
+  {
+    "slug": "fibaro-co-sensor",
+    "title": "FIBARO CO Sensor",
+    "brandSlug": "fibaro",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "FGCD-001",
+    "summary": "We recommend the FIBARO CO Sensor as our pick for Z-Wave carbon-monoxide alerts with temperature sensing, because FIBARO states EN 50291-1:2010 testing by BSI, audible/LED alarms and stand-alone operation even without the system. We would choose only the Z-Wave variant for a Z-Wave system, not the separate HomeKit variant.",
+    "ecosystems": [
+      "z-wave",
+      "smartthings"
+    ],
+    "protocols": [
+      "Z-Wave"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Z-Wave frequency is regional (for example EU 868 MHz-class versus US 908/916 MHz-class): the exact SKU frequency must match your controller, and a mismatched region will not join. Life-safety caveat: placement, local certification and replacement/service life must follow the manual and local rules; app alerts do not replace emergency action if CO is suspected. FIBARO sells separate Z-Wave and Apple HomeKit variants, so verify the exact variant before buying. It can work stand-alone for local alarm, but notifications, graphs and automation need a compatible controller. FIBARO lists CO Sensor in its SmartThings portfolio; exposed features vary. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Correct Z-Wave variant, same regional frequency",
+      "Placement per manual and local rules",
+      "Compatible controller for notifications/automation",
+      "Battery and service-life replacement plan"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our Z-Wave CO-alert pick, correct variant permitting",
+      "recommendation": "We recommend it near fuel-burning appliances where CO alerts and temperature data help. We would not choose the HomeKit variant for Z-Wave, or rely on notifications alone in an emergency.",
+      "bestFor": [
+        "CO plus temperature sensing",
+        "Stand-alone local alarm stated",
+        "EN 50291-1:2010 BSI testing stated"
+      ],
+      "notFor": [
+        "HomeKit variant for Z-Wave systems",
+        "Unverified local requirements",
+        "Emergency reliance on app alerts"
+      ]
+    },
+    "strengths": [
+      "Certified-sensor testing stated by FIBARO",
+      "Audible alarm and LED indicator",
+      "Works without system connection stated",
+      "Measurement log/graph in system stated"
+    ],
+    "considerations": [
+      "Two variants: Z-Wave versus HomeKit",
+      "Life-safety placement/service life critical",
+      "Controller needed for smart features"
+    ],
+    "faqs": [
+      {
+        "question": "Does it work without a hub?",
+        "answer": "FIBARO states it works stand-alone for local monitoring/alarm; smart notifications need the system."
+      },
+      {
+        "question": "Is the HomeKit version the same?",
+        "answer": "No. FIBARO states separate Z-Wave and HomeKit variants; choose by your system."
+      },
+      {
+        "question": "What standard is stated?",
+        "answer": "FIBARO states tests for EN 50291-1:2010 compliance by BSI Group laboratory."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "FGCD-001"
+      },
+      {
+        "label": "Sensing",
+        "value": "Carbon monoxide plus temperature"
+      },
+      {
+        "label": "Alarm",
+        "value": "Audible alarm and LED indicator"
+      },
+      {
+        "label": "Standard stated",
+        "value": "EN 50291-1:2010, BSI testing"
+      },
+      {
+        "label": "Battery life",
+        "value": "2 years stated on product page"
+      },
+      {
+        "label": "Variants",
+        "value": "Z-Wave and separate HomeKit series"
+      },
+      {
+        "label": "Protocol",
+        "value": "Z-Wave, regional frequency"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FIBARO CO Sensor official product page",
+        "url": "https://www.fibaro.com/en/products/co-sensor/",
+        "official": true
+      },
+      {
+        "title": "FIBARO SmartThings synergy official newsroom",
+        "url": "https://newsroom.fibaro.com/en/smartthings-synergy-with-fibaro-smart-devices/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.fibaro.com/en/wp-content/uploads/sites/3/2017/07/choose-zwave.png",
+      "alt": "FIBARO CO Sensor Z-Wave variant",
+      "sourceUrl": "https://www.fibaro.com/en/products/co-sensor/"
+    }
+  },
+  {
+    "slug": "fibaro-door-window-sensor-2",
+    "title": "FIBARO Door/Window Sensor 2",
+    "brandSlug": "fibaro",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "FGDW-002",
+    "summary": "We recommend the FIBARO Door/Window Sensor 2 as our pick for discreet door and window contact sensing in a Z-Wave home, because FIBARO states a magnetic contact sensor with built-in temperature sensing in a 71 x 18 x 18 mm body. We would choose it where the magnet can sit within the stated gap.",
+    "ecosystems": [
+      "z-wave",
+      "smartthings"
+    ],
+    "protocols": [
+      "Z-Wave Plus"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Z-Wave frequency is regional (for example EU 868 MHz-class versus US 908/916 MHz-class): the exact SKU frequency must match your controller, and a mismatched region will not join. The magnet must be no further than 5 mm from the sensor per the manual, so frame profile matters. Temperature and tamper feature exposure varies by controller; FIBARO lists Door/Window Sensor in its SmartThings portfolio, but exact Sensor 2 feature parity is Unknown. Colour variants do not change compatibility. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible Z-Wave controller, same frequency",
+      "Frame allowing magnet within 5 mm",
+      "ER14250 1/2AA 3.6V battery",
+      "Indoor placement within operating range"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our discreet Z-Wave contact-sensor pick",
+      "recommendation": "We recommend it for doors, windows and cabinets where temperature data is a bonus. We would not choose it where the magnet gap cannot be kept small.",
+      "bestFor": [
+        "Contact plus temperature sensing",
+        "Compact 71 x 18 x 18 mm stated",
+        "Battery powered, no wiring"
+      ],
+      "notFor": [
+        "Wide magnet gaps",
+        "Outdoor/unrated use",
+        "Assumed feature parity on every hub"
+      ]
+    },
+    "strengths": [
+      "Magnetic contact sensing stated",
+      "Built-in temperature sensor",
+      "Estimated 2-year battery life stated",
+      "Tamper protection stated in manual excerpts"
+    ],
+    "considerations": [
+      "5 mm magnet gap constraint",
+      "Regional frequency critical",
+      "Hub feature exposure varies"
+    ],
+    "faqs": [
+      {
+        "question": "What battery does it use?",
+        "answer": "ER14250 1/2AA 3.6V, included, per FIBARO technical data."
+      },
+      {
+        "question": "How close must the magnet be?",
+        "answer": "No further than 5 mm from the sensor, per the manual."
+      },
+      {
+        "question": "Does it measure temperature?",
+        "answer": "Yes, 0-60°C range and ±0.5°C accuracy are stated."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "FGDW-002"
+      },
+      {
+        "label": "Battery",
+        "value": "ER14250 1/2AA 3.6V included"
+      },
+      {
+        "label": "Battery life",
+        "value": "Estimated 2 years, default settings"
+      },
+      {
+        "label": "Temperature",
+        "value": "0-60°C, ±0.5°C stated"
+      },
+      {
+        "label": "Dimensions",
+        "value": "71 x 18 x 18 mm"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "0-40°C"
+      },
+      {
+        "label": "Protocol",
+        "value": "Z-Wave Plus, regional frequency"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FIBARO Door/Window Sensor 2 official manual",
+        "url": "http://manuals.fibaro.com/en/door-window-sensor-2",
+        "official": true
+      },
+      {
+        "title": "FIBARO SmartThings synergy official newsroom",
+        "url": "https://newsroom.fibaro.com/en/smartthings-synergy-with-fibaro-smart-devices/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.fibaro.com/en/wp-content/uploads/assets/hc3l/hc3l_front.png",
+      "alt": "FIBARO system range image (Home Center 3 Lite); Door/Window Sensor 2 image not verified",
+      "sourceUrl": "https://www.fibaro.com/en/products/home-center-3-lite/"
+    }
+  },
+  {
+    "slug": "fibaro-wall-plug",
+    "title": "FIBARO Wall Plug",
+    "brandSlug": "fibaro",
+    "productTypeSlug": "smart-plug",
+    "modelNumber": "Wall Plug (regional variant)",
+    "summary": "We recommend the FIBARO Wall Plug as our pick for plug-in switching with power metering in a Z-Wave home, because FIBARO states control of devices up to 2.5 kW with consumption measurement and an LED ring showing load. We would choose only the exact socket-type and frequency variant for your country.",
+    "ecosystems": [
+      "z-wave",
+      "smartthings"
+    ],
+    "protocols": [
+      "Z-Wave"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Z-Wave frequency is regional (for example EU 868 MHz-class versus US 908/916 MHz-class): the exact SKU frequency must match your controller, and a mismatched region will not join. Socket type is a regional variant (for example Type E/F, Type G or US), not interchangeable, and voltage/load limits differ by variant: the manual states 2.5 kW continuous for resistive load and recommends lower limits for non-resistive loads, so verify the exact pack before connecting heaters or motors. It switches on/off only; dimming is not stated. FIBARO lists Wall Plug EU and US in its SmartThings portfolio; metering exposure varies by platform. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Exact regional socket type and Z-Wave frequency",
+      "Load within exact variant rating",
+      "Compatible Z-Wave controller",
+      "Indoor socket"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our metering plug-in switch pick, exact variant permitting",
+      "recommendation": "We recommend it for lamps and appliances within rating where energy data matters. We would not choose it for dimming or unverified heavy/non-resistive loads.",
+      "bestFor": [
+        "Power metering with LED ring",
+        "Up to 2.5 kW resistive stated",
+        "No wiring installation"
+      ],
+      "notFor": [
+        "Dimming",
+        "Wrong socket/frequency variant",
+        "Unverified heavy loads"
+      ]
+    },
+    "strengths": [
+      "Power and energy metering stated",
+      "LED ring load indication",
+      "Compact socket adapter",
+      "Manual button control"
+    ],
+    "considerations": [
+      "Regional socket/frequency variants",
+      "Non-resistive load limits lower",
+      "On/off only"
+    ],
+    "faqs": [
+      {
+        "question": "Can it dim lights?",
+        "answer": "No dimming is stated; it is an on/off relay plug."
+      },
+      {
+        "question": "What load can it handle?",
+        "answer": "Up to 2.5 kW continuous resistive stated in the manual; verify your exact variant and load type."
+      },
+      {
+        "question": "Which version should I buy?",
+        "answer": "The socket type and Z-Wave frequency for your country and controller."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Wall Plug, regional variant"
+      },
+      {
+        "label": "Max load",
+        "value": "2.5 kW continuous resistive stated"
+      },
+      {
+        "label": "Metering",
+        "value": "Power/energy consumption stated"
+      },
+      {
+        "label": "Indicator",
+        "value": "Colour-changing LED ring"
+      },
+      {
+        "label": "Dimensions",
+        "value": "43 x 65 mm stated"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "0-40°C stated"
+      },
+      {
+        "label": "Protocol",
+        "value": "Z-Wave, regional frequency/socket"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FIBARO Wall Plug US official product page",
+        "url": "https://www.fibaro.com/en/products/wall-plug-us/",
+        "official": true
+      },
+      {
+        "title": "FIBARO SmartThings synergy official newsroom",
+        "url": "https://newsroom.fibaro.com/en/smartthings-synergy-with-fibaro-smart-devices/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.fibaro.com/en/wp-content/uploads/sites/18/2017/02/packshot-wp-us.png",
+      "alt": "FIBARO Wall Plug (US variant shown)",
+      "sourceUrl": "https://www.fibaro.com/en/products/wall-plug-us/"
+    }
+  },
+  {
+    "slug": "fibaro-dimmer-2",
+    "title": "FIBARO Dimmer 2",
+    "brandSlug": "fibaro",
+    "productTypeSlug": "smart-dimmer",
+    "modelNumber": "FGD-212",
+    "summary": "We recommend the FIBARO Dimmer 2 as our pick for retrofitting dimming behind an existing switch, because FIBARO states 2- or 3-wire operation, automatic load detection/calibration and power metering. We would choose it only after load type, minimum load and wiring are confirmed by a qualified electrician.",
+    "ecosystems": [
+      "z-wave",
+      "smartthings"
+    ],
+    "protocols": [
+      "Z-Wave Plus"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Z-Wave frequency is regional (for example EU 868 MHz-class versus US 908/916 MHz-class): the exact SKU frequency must match your controller, and a mismatched region will not join. Mains wiring: installation must be by a qualified electrician, with external overcurrent protection as stated in the manual. Load limits depend on type (50-250W resistive, 50-225VA resistive-inductive, 50-200VA resistive-capacitive stated for 220-240V version); small LED loads may need FIBARO Bypass 2, and mixing load types is not supported. Exact voltage version for your region must be verified. FIBARO lists Dimmer 2 in its SmartThings portfolio; scene/parameter exposure varies by controller. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified electrician; mains isolated",
+      "Load type and wattage within stated limits",
+      "2- or 3-wire circuit confirmed; Bypass 2 if needed",
+      "Compatible Z-Wave controller, same frequency"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our retrofit dimmer-module pick, load permitting",
+      "recommendation": "We recommend it where existing switches should stay and loads are dimmable within limits. We would not choose it for non-dimmable or mixed loads, or DIY mains work.",
+      "bestFor": [
+        "Behind-switch dimming",
+        "2- or 3-wire operation stated",
+        "Power metering"
+      ],
+      "notFor": [
+        "Non-dimmable/mixed loads",
+        "Loads below minimum without Bypass",
+        "Unqualified mains installation"
+      ]
+    },
+    "strengths": [
+      "Automatic load detection/calibration stated",
+      "Works with or without neutral stated",
+      "Power/energy metering",
+      "Scene activation via switch inputs"
+    ],
+    "considerations": [
+      "Load-type limits are strict",
+      "Bypass may be required for small LEDs",
+      "Electrician installation required"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a neutral wire?",
+        "answer": "FIBARO states 2- or 3-wire connection, so no-neutral operation is supported within load limits."
+      },
+      {
+        "question": "What is the maximum load?",
+        "answer": "For the 220-240V version: 250W resistive, 225VA resistive-inductive, 200VA resistive-capacitive stated."
+      },
+      {
+        "question": "Why might LEDs flicker?",
+        "answer": "Load below the stated minimum may need FIBARO Bypass 2; confirm load type first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "FGD-212"
+      },
+      {
+        "label": "Supply",
+        "value": "220-240V~ 50Hz stated for EU version"
+      },
+      {
+        "label": "Load resistive",
+        "value": "50-250W stated"
+      },
+      {
+        "label": "Load resistive-inductive",
+        "value": "50-225VA stated"
+      },
+      {
+        "label": "Load resistive-capacitive",
+        "value": "50-200VA stated"
+      },
+      {
+        "label": "Wiring",
+        "value": "2- or 3-wire stated"
+      },
+      {
+        "label": "Protocol",
+        "value": "Z-Wave Plus, regional frequency"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FIBARO Dimmer 2 official manual",
+        "url": "https://manuals.fibaro.com/dimmer-2/",
+        "official": true
+      },
+      {
+        "title": "FIBARO SmartThings synergy official newsroom",
+        "url": "https://newsroom.fibaro.com/en/smartthings-synergy-with-fibaro-smart-devices/",
+        "official": true
+      },
+      {
+        "title": "FIBARO smart interactive media official page",
+        "url": "https://www.fibaro.com/en/smart-home-in-use/smart-interactive-media/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.fibaro.com/en/wp-content/uploads/sites/5/2018/05/usecase-device-dimmer.jpg",
+      "alt": "FIBARO Dimmer 2 range image",
+      "sourceUrl": "https://www.fibaro.com/en/smart-home-in-use/smart-interactive-media/"
+    }
+  },
+  {
+    "slug": "fibaro-single-switch-2",
+    "title": "FIBARO Single Switch 2",
+    "brandSlug": "fibaro",
+    "productTypeSlug": "smart-switch",
+    "modelNumber": "FGS-213",
+    "summary": "We recommend the FIBARO Single Switch 2 as our pick for making one existing circuit smart behind its switch, because FIBARO states 8A load-current management with power metering in a module that fits flush boxes. We would choose it only where neutral wiring and load limits are confirmed.",
+    "ecosystems": [
+      "z-wave",
+      "smartthings"
+    ],
+    "protocols": [
+      "Z-Wave Plus"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Z-Wave frequency is regional (for example EU 868 MHz-class versus US 908/916 MHz-class): the exact SKU frequency must match your controller, and a mismatched region will not join. Mains wiring by a qualified electrician only. FIBARO states 8A for Single Switch; the manual requires overcurrent protection not higher than 10A and load-type limits must be checked, especially LED inrush and motor loads. Neutral requirement and whether the output is potential-free for your exact use must be verified in the manual; do not assume dry-contact operation. FIBARO lists Single Switch 2 in its SmartThings portfolio; feature exposure varies. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified electrician; mains isolated",
+      "Neutral/wiring confirmed from manual",
+      "Load within 8A and load-type limits",
+      "Compatible Z-Wave controller, same frequency"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our single-circuit retrofit switch pick",
+      "recommendation": "We recommend it for one lighting circuit or appliance within rating. We would not choose it for dry-contact control or loads beyond its rating.",
+      "bestFor": [
+        "One circuit behind existing switch",
+        "Power metering",
+        "Compact flush-box module"
+      ],
+      "notFor": [
+        "Dry-contact assumptions",
+        "Over-rating or high-inrush loads",
+        "No-neutral circuits unverified"
+      ]
+    },
+    "strengths": [
+      "8A load current stated",
+      "Power/energy metering",
+      "Control via Z-Wave or wall switch",
+      "Fits most flush boxes stated"
+    ],
+    "considerations": [
+      "Electrician installation required",
+      "Load-type/inrush limits",
+      "Regional frequency critical"
+    ],
+    "faqs": [
+      {
+        "question": "How much load can it switch?",
+        "answer": "FIBARO states 8A load current; check load type and manual limits for your circuit."
+      },
+      {
+        "question": "Does it measure energy?",
+        "answer": "Yes, FIBARO states power metering with Energy Panel graphs in Home Center."
+      },
+      {
+        "question": "Can it dim?",
+        "answer": "No. It is an on/off switch; choose Dimmer 2 for dimming."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "FGS-213"
+      },
+      {
+        "label": "Channels",
+        "value": "1"
+      },
+      {
+        "label": "Load current",
+        "value": "8A stated"
+      },
+      {
+        "label": "Metering",
+        "value": "Power/energy stated"
+      },
+      {
+        "label": "Control",
+        "value": "Z-Wave or connected wall switch"
+      },
+      {
+        "label": "Protection",
+        "value": "Overcurrent protection max 10A stated in manual"
+      },
+      {
+        "label": "Protocol",
+        "value": "Z-Wave Plus, regional frequency"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FIBARO Single and Double Switch official product page",
+        "url": "https://www.fibaro.com/en/products/switches/",
+        "official": true
+      },
+      {
+        "title": "FIBARO SmartThings synergy official newsroom",
+        "url": "https://newsroom.fibaro.com/en/smartthings-synergy-with-fibaro-smart-devices/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.fibaro.com/en/wp-content/uploads/sites/3/2017/09/relay-device.jpg",
+      "alt": "FIBARO Single Switch 2",
+      "sourceUrl": "https://www.fibaro.com/en/products/switches/"
+    }
+  },
+  {
+    "slug": "fibaro-double-switch-2",
+    "title": "FIBARO Double Switch 2",
+    "brandSlug": "fibaro",
+    "productTypeSlug": "smart-switch",
+    "modelNumber": "FGS-223",
+    "summary": "We recommend the FIBARO Double Switch 2 as our pick for making two circuits smart from one flush box, because FIBARO states 6.5A per channel and 10A overall with power metering. We would choose it only where both loads and wiring are confirmed within limits.",
+    "ecosystems": [
+      "z-wave",
+      "smartthings"
+    ],
+    "protocols": [
+      "Z-Wave Plus"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Z-Wave frequency is regional (for example EU 868 MHz-class versus US 908/916 MHz-class): the exact SKU frequency must match your controller, and a mismatched region will not join. Mains wiring by a qualified electrician only. Per-channel and overall limits both apply (6.5A per channel, 10A overall stated), and LED inrush/motor load limits must be checked in the manual. Neutral requirement and potential-free operation must be verified; do not assume dry-contact use. FIBARO lists Double Switch 2 in its SmartThings portfolio; feature exposure varies by controller. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified electrician; mains isolated",
+      "Both loads within per-channel and overall limits",
+      "Neutral/wiring confirmed from manual",
+      "Compatible Z-Wave controller, same frequency"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our two-circuit retrofit switch pick",
+      "recommendation": "We recommend it for two lighting circuits in one box within rating. We would not choose it where combined load exceeds the overall limit.",
+      "bestFor": [
+        "Two circuits, one module",
+        "Power metering",
+        "Wall-switch plus Z-Wave control"
+      ],
+      "notFor": [
+        "Combined load over 10A stated limit",
+        "Dry-contact assumptions",
+        "Unqualified mains work"
+      ]
+    },
+    "strengths": [
+      "6.5A per channel, 10A overall stated",
+      "Power/energy metering",
+      "Compact flush-box design",
+      "Scene activation options"
+    ],
+    "considerations": [
+      "Overall limit is the binding constraint",
+      "Electrician required",
+      "Regional frequency critical"
+    ],
+    "faqs": [
+      {
+        "question": "Can both channels run at maximum?",
+        "answer": "No: 6.5A per channel and 10A overall both apply, per FIBARO."
+      },
+      {
+        "question": "Does it measure energy?",
+        "answer": "Yes, power metering is stated."
+      },
+      {
+        "question": "Can it dim either circuit?",
+        "answer": "No, it is on/off switching only."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "FGS-223"
+      },
+      {
+        "label": "Channels",
+        "value": "2"
+      },
+      {
+        "label": "Load current",
+        "value": "6.5A per channel, 10A overall stated"
+      },
+      {
+        "label": "Metering",
+        "value": "Power/energy stated"
+      },
+      {
+        "label": "Control",
+        "value": "Z-Wave or connected wall switches"
+      },
+      {
+        "label": "Protocol",
+        "value": "Z-Wave Plus, regional frequency"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FIBARO Single and Double Switch official product page",
+        "url": "https://www.fibaro.com/en/products/switches/",
+        "official": true
+      },
+      {
+        "title": "FIBARO SmartThings synergy official newsroom",
+        "url": "https://newsroom.fibaro.com/en/smartthings-synergy-with-fibaro-smart-devices/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.fibaro.com/en/wp-content/uploads/sites/3/2017/09/relay-device-double.jpg",
+      "alt": "FIBARO Double Switch 2",
+      "sourceUrl": "https://www.fibaro.com/en/products/switches/"
+    }
+  },
+  {
+    "slug": "fibaro-roller-shutter-3",
+    "title": "FIBARO Roller Shutter 3",
+    "brandSlug": "fibaro",
+    "productTypeSlug": "home-automation-device",
+    "modelNumber": "FGR-223",
+    "summary": "We recommend the FIBARO Roller Shutter 3 as our pick for precise Z-Wave positioning of roller blinds and venetian lamellas, because FIBARO states single-phase AC motor control, positioning calibration and power/energy monitoring. We would choose it only after motor type, limit switches and wiring are confirmed.",
+    "ecosystems": [
+      "z-wave"
+    ],
+    "protocols": [
+      "Z-Wave Plus"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Z-Wave frequency is regional (for example EU 868 MHz-class versus US 908/916 MHz-class): the exact SKU frequency must match your controller, and a mismatched region will not join. Mains/motor wiring by a qualified electrician or certified professional, especially gates. It is for single-phase AC devices with mechanical/electronic limit arrangements as described in the manual; DC motors, incompatible built-in drivers and gate safety systems are Unknown/not assumed. Calibration is mandatory for correct position reporting. S0/S2 security support is stated, but controller support for positioning/scenes varies. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified installer; mains isolated",
+      "Single-phase AC motor with suitable limit switches",
+      "Wall box depth and wiring per manual",
+      "Compatible Z-Wave controller, same frequency; calibration planned"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our precise blind-positioning pick, motor permitting",
+      "recommendation": "We recommend it for roller/venetian blinds needing percentage positioning. We would not choose it for unverified motors or gate safety circuits.",
+      "bestFor": [
+        "Precise blind/lamella positioning stated",
+        "Power/energy monitoring",
+        "Momentary/toggle/roller switches supported"
+      ],
+      "notFor": [
+        "DC or unverified motors",
+        "Gate safety assumptions",
+        "No calibration"
+      ]
+    },
+    "strengths": [
+      "Positioning calibration stated",
+      "S0 and S2 Authenticated support stated",
+      "SmartStart stated in manual",
+      "Wall-switch or Z-Wave control"
+    ],
+    "considerations": [
+      "Motor compatibility is decisive",
+      "Electrician/certified installer needed",
+      "Regional frequency critical"
+    ],
+    "faqs": [
+      {
+        "question": "What motors does it control?",
+        "answer": "Single-phase AC roller blinds, awnings, venetian blinds, gates and similar devices, per the manual; verify yours."
+      },
+      {
+        "question": "Is calibration required?",
+        "answer": "Yes, FIBARO states calibration is mandatory for correct position recognition."
+      },
+      {
+        "question": "Does it measure energy?",
+        "answer": "Yes, active power and energy metering are stated."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "FGR-223"
+      },
+      {
+        "label": "Load type",
+        "value": "Single-phase AC motor devices"
+      },
+      {
+        "label": "Positioning",
+        "value": "Roller blind and lamella positioning stated"
+      },
+      {
+        "label": "Metering",
+        "value": "Power/energy stated"
+      },
+      {
+        "label": "Security",
+        "value": "S0 and S2 Authenticated stated"
+      },
+      {
+        "label": "Switches",
+        "value": "Momentary, toggle, roller blind stated"
+      },
+      {
+        "label": "Protocol",
+        "value": "Z-Wave Plus, regional frequency"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FIBARO Roller Shutter official product page",
+        "url": "https://www.fibaro.com/en/products/smart-roller-shutter/",
+        "official": true
+      },
+      {
+        "title": "FIBARO Roller Shutter 3 official manual",
+        "url": "https://manuals.fibaro.com/en/roller-shutter-3",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.fibaro.com/en/wp-content/uploads/sites/3/2017/02/roller-device-1.jpg",
+      "alt": "FIBARO Roller Shutter 3",
+      "sourceUrl": "https://www.fibaro.com/en/products/smart-roller-shutter/"
+    }
+  },
+  {
+    "slug": "fibaro-rgbw-controller-2",
+    "title": "FIBARO RGBW Controller 2",
+    "brandSlug": "fibaro",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "FGRGBW-442",
+    "summary": "We recommend the FIBARO RGBW Controller 2 as our pick for Z-Wave control of 12/24V RGB/RGBW strips, because FIBARO states PWM control, 6A per channel and 12A total, plus 0-10V sensor inputs. We would choose it only with a correctly sized stabilised power supply.",
+    "ecosystems": [
+      "z-wave"
+    ],
+    "protocols": [
+      "Z-Wave Plus"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Z-Wave frequency is regional (for example EU 868 MHz-class versus US 908/916 MHz-class): the exact SKU frequency must match your controller, and a mismatched region will not join. Low-voltage wiring still needs correct sizing: 12/24V DC ±10% stabilised supply with short-circuit protection is required, maximum wire length 2m stated, indoor dry use only. Total load limits (144W at 12V, 288W at 24V combined stated) and per-channel 6A both apply. Inputs are 0-10V/binary; there is no 0-10V output. Controller colour/scene feature exposure varies. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "12/24V DC stabilised supply sized for total load",
+      "Strip voltage matches supply",
+      "Indoor dry installation, wires within 2m stated",
+      "Compatible Z-Wave controller, same frequency"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our 12/24V strip-controller pick, power supply permitting",
+      "recommendation": "We recommend it for RGB/RGBW and single-colour strips plus analogue sensor inputs. We would not choose it outdoors or with an undersized supply.",
+      "bestFor": [
+        "RGB/RGBW and single-colour strips",
+        "0-10V sensor inputs",
+        "Power/energy metering stated"
+      ],
+      "notFor": [
+        "Outdoor/wet use",
+        "Undersized power supply",
+        "0-10V output assumptions"
+      ]
+    },
+    "strengths": [
+      "6A per channel, 12A total stated",
+      "PWM 244Hz stated",
+      "S0/S2 and SmartStart stated",
+      "Halogen/resistive loads supported stated"
+    ],
+    "considerations": [
+      "Power-supply sizing critical",
+      "2m maximum wire length stated",
+      "Regional frequency critical"
+    ],
+    "faqs": [
+      {
+        "question": "What power supply does it need?",
+        "answer": "12V or 24V DC ±10% stabilised with short-circuit protection, sized for the load."
+      },
+      {
+        "question": "What is the maximum load?",
+        "answer": "6A per channel, 12A total; 144W combined at 12V or 288W at 24V stated."
+      },
+      {
+        "question": "Can inputs read sensors?",
+        "answer": "Yes, four 0-10V or binary inputs are stated; outputs are PWM, not 0-10V."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "FGRGBW-442"
+      },
+      {
+        "label": "Supply",
+        "value": "12/24V DC ±10%"
+      },
+      {
+        "label": "Load",
+        "value": "6A/channel, 12A total stated"
+      },
+      {
+        "label": "Power output",
+        "value": "144W at 12V, 288W at 24V combined"
+      },
+      {
+        "label": "Inputs",
+        "value": "4 x 0-10V or binary"
+      },
+      {
+        "label": "Outputs",
+        "value": "4 x PWM, 244Hz"
+      },
+      {
+        "label": "Dimensions",
+        "value": "42 x 37 x 18 mm stated"
+      },
+      {
+        "label": "Protocol",
+        "value": "Z-Wave Plus, regional frequency"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FIBARO RGBW Controller official product page",
+        "url": "https://www.fibaro.com/en/products/rgbw-controller/",
+        "official": true
+      },
+      {
+        "title": "FIBARO RGBW Controller 2 official manual",
+        "url": "https://manuals.fibaro.com/en/rgbw-2",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.fibaro.com/en/wp-content/uploads/sites/3/2017/02/Facebook-RGBW.jpg",
+      "alt": "FIBARO RGBW Controller 2 range image",
+      "sourceUrl": "https://www.fibaro.com/en/products/rgbw-controller/"
+    }
+  },
+  {
+    "slug": "fibaro-smart-implant",
+    "title": "FIBARO Smart Implant",
+    "brandSlug": "fibaro",
+    "productTypeSlug": "home-automation-device",
+    "modelNumber": "FGBS-222",
+    "summary": "We recommend the FIBARO Smart Implant as our pick for bringing wired sensors and low-voltage contacts into Z-Wave, because FIBARO states two 0-10V/digital inputs, two potential-free outputs and DS18B20/DHT22 support in a 29 x 18 x 13 mm module. We would choose it for DIY/professional low-voltage work, not mains switching.",
+    "ecosystems": [
+      "z-wave"
+    ],
+    "protocols": [
+      "Z-Wave Plus"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Z-Wave frequency is regional (for example EU 868 MHz-class versus US 908/916 MHz-class): the exact SKU frequency must match your controller, and a mismatched region will not join. Outputs are low-voltage potential-free contacts only: maximum 150mA and 30V DC / 20V AC stated, so mains loads need a suitable relay/contactor designed by a qualified person. Power is 9-30V DC. Alarm-panel, gate and sensor integration depends on exact wiring and controller support for input/output endpoints, which varies and is Unknown per platform. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "9-30V DC supply",
+      "Wired sensors/contacts within input limits",
+      "Outputs within 150mA / 30V DC / 20V AC stated",
+      "Compatible Z-Wave controller, same frequency"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our wired-sensor bridge pick",
+      "recommendation": "We recommend it for alarm contacts, gate triggers and DS18B20/DHT22 sensing. We would not choose it to switch mains directly.",
+      "bestFor": [
+        "Binary and 0-10V inputs",
+        "Two potential-free outputs",
+        "6 DS18B20 or 1 DHT22 stated"
+      ],
+      "notFor": [
+        "Direct mains switching",
+        "Outputs over 150mA stated limit",
+        "Assumed hub endpoint support"
+      ]
+    },
+    "strengths": [
+      "Built-in temperature sensor stated",
+      "Compact 29 x 18 x 13 mm stated",
+      "Scene activation stated",
+      "S2/SmartStart support stated in manual excerpts"
+    ],
+    "considerations": [
+      "Low-voltage output limits strict",
+      "Integration wiring is project work",
+      "Hub feature exposure varies"
+    ],
+    "faqs": [
+      {
+        "question": "Can it switch mains lights?",
+        "answer": "No. Outputs are limited to 150mA and 30V DC / 20V AC stated; use a suitable relay designed for the load."
+      },
+      {
+        "question": "What sensors can connect?",
+        "answer": "Binary, 0-10V analogue, up to 6 DS18B20 or 1 DHT22, per FIBARO."
+      },
+      {
+        "question": "How is it powered?",
+        "answer": "9-30V DC ±10% stated."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "FGBS-222"
+      },
+      {
+        "label": "Supply",
+        "value": "9-30V DC ±10%"
+      },
+      {
+        "label": "Inputs",
+        "value": "2 x 0-10V/digital plus 1-wire"
+      },
+      {
+        "label": "Outputs",
+        "value": "2 potential-free"
+      },
+      {
+        "label": "Output limits",
+        "value": "150mA, 30V DC / 20V AC stated"
+      },
+      {
+        "label": "Digital sensors",
+        "value": "6 DS18B20 or 1 DHT22"
+      },
+      {
+        "label": "Dimensions",
+        "value": "29 x 18 x 13 mm stated"
+      },
+      {
+        "label": "Protocol",
+        "value": "Z-Wave Plus, regional frequency"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FIBARO Smart Implant official product page",
+        "url": "https://www.fibaro.com/pl/products/smart-implant/",
+        "official": true
+      },
+      {
+        "title": "FIBARO IFA 2018 official newsroom",
+        "url": "https://newsroom.fibaro.com/en/ifa-2018-six-new-products-from-fibaro-that-will-transform-your-home/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.fibaro.com/en/wp-content/uploads/sites/5/2018/10/smart-implant-special-tasks.png",
+      "alt": "FIBARO Smart Implant",
+      "sourceUrl": "https://www.fibaro.com/pl/products/smart-implant/"
+    }
+  },
+  {
+    "slug": "fibaro-the-button",
+    "title": "FIBARO The Button",
+    "brandSlug": "fibaro",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "FGPB-101",
+    "summary": "We recommend FIBARO The Button as our pick for a simple physical scene trigger in a Z-Wave home, because FIBARO states up to six recognisable actions from click sequences and hold, with battery power and no wires. We would choose only the Z-Wave variant, not the separate HomeKit variant.",
+    "ecosystems": [
+      "z-wave"
+    ],
+    "protocols": [
+      "Z-Wave"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Z-Wave frequency is regional (for example EU 868 MHz-class versus US 908/916 MHz-class): the exact SKU frequency must match your controller, and a mismatched region will not join. Scene support depends entirely on the exact controller: click/hold actions must be exposed by your hub, otherwise functionality is Unknown. FIBARO also sells a HomeKit variant, so verify the variant and frequency. It is not a life-safety panic alarm by itself; any caretaker/emergency use needs a monitored system and backup plan. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Z-Wave variant, same regional frequency",
+      "Controller exposing click/hold scenes",
+      "Battery fitted",
+      "Mounting point within Z-Wave range"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our one-button scene-trigger pick",
+      "recommendation": "We recommend it by beds and doors for lights and scenes. We would not rely on it as a sole emergency alarm.",
+      "bestFor": [
+        "Up to six actions stated",
+        "Battery powered, movable",
+        "Colour options stated"
+      ],
+      "notFor": [
+        "Sole emergency/panic alarm",
+        "HomeKit variant for Z-Wave",
+        "Hubs without scene support"
+      ]
+    },
+    "strengths": [
+      "1/2/3-click and hold actions stated",
+      "No wiring",
+      "Fixable or movable placement",
+      "Mobile notifications via system stated"
+    ],
+    "considerations": [
+      "Hub scene support decisive",
+      "Variant confusion risk",
+      "Battery maintenance"
+    ],
+    "faqs": [
+      {
+        "question": "How many actions can it trigger?",
+        "answer": "FIBARO states up to six actions from click sequences and hold."
+      },
+      {
+        "question": "Does it need wiring?",
+        "answer": "No, it is battery powered."
+      },
+      {
+        "question": "Is the HomeKit version compatible with Z-Wave?",
+        "answer": "No, choose the Z-Wave variant for a Z-Wave system."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "FGPB-101"
+      },
+      {
+        "label": "Actions",
+        "value": "Up to 6 stated"
+      },
+      {
+        "label": "Power",
+        "value": "Battery, no wires"
+      },
+      {
+        "label": "Variants",
+        "value": "Z-Wave and separate HomeKit"
+      },
+      {
+        "label": "Protocol",
+        "value": "Z-Wave, regional frequency"
+      },
+      {
+        "label": "Controller",
+        "value": "Required for scenes/notifications"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FIBARO The Button official product page",
+        "url": "https://www.fibaro.com/us/products/the-button/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.fibaro.com/us/wp-content/uploads/sites/18/2017/02/packshot_button_zw.png",
+      "alt": "FIBARO The Button Z-Wave variant",
+      "sourceUrl": "https://www.fibaro.com/us/products/the-button/"
+    }
+  },
+  {
+    "slug": "fibaro-keyfob",
+    "title": "FIBARO KeyFob",
+    "brandSlug": "fibaro",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "FGKF-601",
+    "summary": "We recommend the FIBARO KeyFob as our pick for pocketable Z-Wave scene control, because FIBARO states six buttons, each responding to single, double and triple clicks and hold, with an editable PIN lock against accidental presses. We would choose it where your controller exposes those scene actions.",
+    "ecosystems": [
+      "z-wave"
+    ],
+    "protocols": [
+      "Z-Wave Plus"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Z-Wave frequency is regional (for example EU 868 MHz-class versus US 908/916 MHz-class): the exact SKU frequency must match your controller, and a mismatched region will not join. Every button action depends on controller scene/association support, which varies by hub and firmware and is Unknown until checked. Range is limited by the Z-Wave mesh, so gate/door use from outside must be tested in place. It is a remote, not a lock: door/gate security still depends on the lock/controller design. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible Z-Wave controller, same frequency",
+      "Controller exposing button scenes",
+      "Battery fitted",
+      "In-place range check for gate/door use"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pocket scene-remote pick",
+      "recommendation": "We recommend it for lights, blinds and scenes on a keychain. We would not treat it as a security lock by itself.",
+      "bestFor": [
+        "Six buttons, multiple click types stated",
+        "PIN lock against accidental use stated",
+        "Keychain form factor"
+      ],
+      "notFor": [
+        "Sole door/gate security",
+        "Hubs without scene support",
+        "Out-of-range use"
+      ]
+    },
+    "strengths": [
+      "6 buttons with 1/2/3 clicks and hold stated",
+      "Editable automatic PIN lock stated",
+      "Battery powered",
+      "Scene and device control stated"
+    ],
+    "considerations": [
+      "Hub scene support decisive",
+      "Mesh range limits",
+      "Battery maintenance"
+    ],
+    "faqs": [
+      {
+        "question": "How many actions are available?",
+        "answer": "Six buttons, each with single/double/triple click and hold responses stated by FIBARO."
+      },
+      {
+        "question": "Can it lock against accidental presses?",
+        "answer": "Yes, an editable automatic PIN lock is stated."
+      },
+      {
+        "question": "Does it work without a hub?",
+        "answer": "No, scenes and device control need a compatible Z-Wave controller."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "FGKF-601"
+      },
+      {
+        "label": "Buttons",
+        "value": "6"
+      },
+      {
+        "label": "Actions",
+        "value": "1/2/3 clicks and hold per button stated"
+      },
+      {
+        "label": "Lock",
+        "value": "Editable PIN lock stated"
+      },
+      {
+        "label": "Power",
+        "value": "Battery"
+      },
+      {
+        "label": "Protocol",
+        "value": "Z-Wave Plus, regional frequency"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FIBARO KeyFob official product page",
+        "url": "https://www.fibaro.com/en/products/keyfob/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.fibaro.com/en/wp-content/uploads/sites/3/2017/01/one-02.png",
+      "alt": "FIBARO KeyFob",
+      "sourceUrl": "https://www.fibaro.com/en/products/keyfob/"
+    }
+  },
+  {
+    "slug": "fibaro-heat-controller",
+    "title": "FIBARO The Heat Controller",
+    "brandSlug": "fibaro",
+    "productTypeSlug": "smart-thermostat",
+    "modelNumber": "FGT-001",
+    "summary": "We recommend FIBARO The Heat Controller as our pick for room-by-room radiator control in a Z-Wave home, because FIBARO states tool-free mounting on M30 x 1.5, Danfoss RTD-N and Danfoss RA-N valves, schedules and a rechargeable built-in battery. We would choose it only after valve fit is confirmed.",
+    "ecosystems": [
+      "z-wave"
+    ],
+    "protocols": [
+      "Z-Wave"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Z-Wave frequency is regional (for example EU 868 MHz-class versus US 908/916 MHz-class): the exact SKU frequency must match your controller, and a mismatched region will not join. Valve fit is decisive: only M30 x 1.5, Danfoss RTD-N and Danfoss RA-N are stated, with adapters where required; other valves are Unknown/not assumed. The head does not operate the valve while charging, per the manual, and its battery is non-replaceable, charged by micro-USB 5V. Optional room sensor FGBRS-001 is a separate accessory. Heating-system suitability, frost protection and boiler interlock must be designed for the whole system, not assumed from the head alone. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Valve type confirmed: M30 x 1.5 / Danfoss RTD-N / RA-N",
+      "Compatible Z-Wave controller, same frequency",
+      "Micro-USB 5V charger for recharging",
+      "Heating schedule and frost plan for whole system"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our radiator-head pick, valve fit permitting",
+      "recommendation": "We recommend it for scheduled room heating on supported valves. We would not choose it for unsupported valves or as a boiler controller by itself.",
+      "bestFor": [
+        "Supported valve types stated",
+        "Schedules via app stated",
+        "Optional separate room sensor"
+      ],
+      "notFor": [
+        "Unsupported valves",
+        "Boiler interlock assumptions",
+        "Use while charging"
+      ]
+    },
+    "strengths": [
+      "Built-in temperature sensing stated",
+      "Rechargeable battery, micro-USB",
+      "S0/S2 support stated",
+      "Manual temperature adjustment"
+    ],
+    "considerations": [
+      "Non-replaceable battery",
+      "Valve does not operate while charging stated",
+      "Regional frequency critical"
+    ],
+    "faqs": [
+      {
+        "question": "Which valves fit?",
+        "answer": "M30 x 1.5, Danfoss RTD-N and Danfoss RA-N are stated, with adapters where required."
+      },
+      {
+        "question": "How is it charged?",
+        "answer": "Micro-USB 5V, minimum 0.5A charger stated; battery is non-replaceable."
+      },
+      {
+        "question": "Does it include a room sensor?",
+        "answer": "The FGBRS-001 temperature sensor is optional/separate."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "FGT-001"
+      },
+      {
+        "label": "Valves",
+        "value": "M30 x 1.5, Danfoss RTD-N, Danfoss RA-N"
+      },
+      {
+        "label": "Battery",
+        "value": "3.7V Li-Poly non-replaceable"
+      },
+      {
+        "label": "Charging",
+        "value": "micro-USB 5V, min 0.5A stated"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "0-40°C; max water 90°C stated"
+      },
+      {
+        "label": "Dimensions",
+        "value": "56 x 74 mm; 56 x 87 mm with adapter"
+      },
+      {
+        "label": "Protocol",
+        "value": "Z-Wave S2-enabled, regional frequency"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FIBARO Heat Controller official manual",
+        "url": "https://manuals.fibaro.com/en/heat-controller",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.fibaro.com/en/wp-content/uploads/assets/hc3l/hc3l_front.png",
+      "alt": "FIBARO system range image (Home Center 3 Lite); Heat Controller image not verified",
+      "sourceUrl": "https://www.fibaro.com/en/products/home-center-3-lite/"
+    }
+  }
+]

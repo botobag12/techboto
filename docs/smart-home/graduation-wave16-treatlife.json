@@ -1,0 +1,1631 @@
+[
+  {
+    "slug": "treatlife-ds02s-single-pole-smart-dimmer",
+    "title": "Treatlife DS02S Single-Pole Smart Dimmer",
+    "brandSlug": "treatlife",
+    "productTypeSlug": "smart-dimmer",
+    "modelNumber": "DS02S",
+    "summary": "We recommend the DS02S as our pick for single-pole dimming with physical plus/minus buttons where neutral, ground and a 120V lighting load are confirmed. We would choose another model for 3-way, fan, outlet or smart-bulb circuits.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi 2.4 GHz"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Treatlife states single-pole models need ground and neutral wires, indoor use, 120V only (not 240V), standard switch box and no hub. Verify neutral/ground/load in the actual box with power isolated, ideally by a qualified electrician; wire colour alone is not proof. App/voice/schedules depend on Treatlife/Smart Life app-cloud (Tuya-platform) services and home Wi-Fi, so do not assume local-only control. Exact-SKU Matter and HomeKit are Unknown unless stated for this model; do not borrow claims from another Treatlife SKU. Treatlife lists DS02S as a 400W single-pole dimmer and says dimmers are not for switch-controlled outlets, fans/fixtures with built-in fans, appliances/non-lighting loads, or smart lights. Use only dimmable bulbs within the exact pack rating; minimum load and LED compatibility for a specific bulb are Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Confirmed neutral and ground; 120V indoor single-pole box",
+      "Dimmable lighting load within 400W title rating; verify exact pack",
+      "2.4 GHz Wi-Fi; Treatlife/Smart Life app account",
+      "No fan, outlet, appliance or smart-bulb load"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for button dimming, neutral permitting",
+      "recommendation": "We recommend it where one switch controls dimmable lights and wiring is proven. We would not choose it without neutral or for any non-lighting load.",
+      "bestFor": [
+        "Single-pole dimmable lighting",
+        "Physical plus/minus buttons",
+        "Alexa/Google voice"
+      ],
+      "notFor": [
+        "No neutral/ground or 240V",
+        "3-way circuits",
+        "Fans, outlets, appliances, smart bulbs"
+      ]
+    },
+    "strengths": [
+      "Physical plus/minus dimming buttons stated by Treatlife",
+      "No hub stated",
+      "App schedules/scenes in Treatlife guide"
+    ],
+    "considerations": [
+      "Neutral/ground and 120V only",
+      "400W ceiling; exact bulb minimum Unknown",
+      "App-cloud dependence; Matter/HomeKit Unknown"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a neutral wire?",
+        "answer": "Yes. Treatlife requires neutral and ground; confirm both in the actual box before buying."
+      },
+      {
+        "question": "Can it dim a fan or smart bulb?",
+        "answer": "No. Treatlife says its dimmers are not compatible with fans or smart lights."
+      },
+      {
+        "question": "Does it support Matter or HomeKit?",
+        "answer": "Exact-SKU Matter/HomeKit are Unknown in official sources checked; do not assume either."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "DS02S"
+      },
+      {
+        "label": "Circuit",
+        "value": "Single-pole only"
+      },
+      {
+        "label": "Control",
+        "value": "Physical plus/minus buttons; app/voice"
+      },
+      {
+        "label": "Load rating",
+        "value": "400W in official product title; verify exact pack"
+      },
+      {
+        "label": "Voltage",
+        "value": "120V only; not 240V"
+      },
+      {
+        "label": "Wiring",
+        "value": "Neutral and ground required"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "2.4 GHz"
+      },
+      {
+        "label": "Hub",
+        "value": "None stated"
+      },
+      {
+        "label": "Location",
+        "value": "Indoor"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Treatlife DS01C page noting DS02S buttons (official)",
+        "url": "https://www.treatlife.tech/products/smart-dimmer-switch-treatlife-wifi-light-switch-for-dimmable-led-halogen-incandescent-bulbs-compatible-with-alexa-google-assistant-ifttt-remote-control-single-pole-neutral-wire-required-4-pack",
+        "official": true
+      },
+      {
+        "title": "Treatlife compatibility with your house (official)",
+        "url": "https://www.treatlife.tech/pages/compatibility-with-your-house",
+        "official": true
+      },
+      {
+        "title": "Treatlife choosing the right device guide (official)",
+        "url": "https://www.treatlife.tech/blogs/buyers-guide/choosing-the-right-smart-home-device-guide",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0246/5601/9501/files/choosing-smart-home_1200x.webp?v=1685698423",
+      "alt": "Treatlife smart dimmer guide image",
+      "sourceUrl": "https://www.treatlife.tech/blogs/buyers-guide/choosing-the-right-smart-home-device-guide"
+    }
+  },
+  {
+    "slug": "treatlife-ss01s-single-pole-smart-switch",
+    "title": "Treatlife SS01S Single-Pole Smart Light Switch",
+    "brandSlug": "treatlife",
+    "productTypeSlug": "smart-switch",
+    "modelNumber": "SS01S",
+    "summary": "We recommend the SS01S as our pick for straightforward single-pole on/off control where neutral, ground and 120V wiring are confirmed, because Treatlife states 1250W/10A, Alexa/Google and no hub. We would choose a dimmer or 3-way model where dimming or two-location control is needed.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi 2.4 GHz"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Treatlife states single-pole models need ground and neutral wires, indoor use, 120V only (not 240V), standard switch box and no hub. Verify neutral/ground/load in the actual box with power isolated, ideally by a qualified electrician; wire colour alone is not proof. App/voice/schedules depend on Treatlife/Smart Life app-cloud (Tuya-platform) services and home Wi-Fi, so do not assume local-only control. Exact-SKU Matter and HomeKit are Unknown unless stated for this model; do not borrow claims from another Treatlife SKU. This is on/off only, not a dimmer and not 3-way. Treatlife says SS01S/SS02S on/off switches can serve switch-controlled outlets, fans and appliances, but only within the stated 1250W/10A rating and the appliance maker's rules; motor/inrush limits for a specific load are Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Confirmed neutral and ground; 120V indoor single-pole box",
+      "Load within 1250W/10A and suitable for on/off switching",
+      "2.4 GHz Wi-Fi only; Smart Life/Treatlife app",
+      "Alexa/Google account for voice if used"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our single-pole on/off pick",
+      "recommendation": "We recommend it for one-switch lighting within rating. We would choose SS01 for 3-way or a DS dimmer for brightness control.",
+      "bestFor": [
+        "Single-pole on/off lighting",
+        "Schedules and grouping",
+        "Alexa/Google voice"
+      ],
+      "notFor": [
+        "No neutral/ground or 240V",
+        "Dimming",
+        "3-way control"
+      ]
+    },
+    "strengths": [
+      "1250W/10A stated",
+      "No hub; 2.4 GHz Wi-Fi",
+      "Schedules, countdown, sharing/grouping stated"
+    ],
+    "considerations": [
+      "Neutral/ground required",
+      "On/off only",
+      "App-cloud dependence; Matter/HomeKit Unknown"
+    ],
+    "faqs": [
+      {
+        "question": "Is it a dimmer?",
+        "answer": "No, SS01S is on/off only and is not a 3-way switch."
+      },
+      {
+        "question": "What load can it switch?",
+        "answer": "Treatlife states max 1250W and 10A; a specific motor/appliance load still needs its maker's approval."
+      },
+      {
+        "question": "Does it need a hub?",
+        "answer": "No hub is stated; it uses 2.4 GHz Wi-Fi and the app."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "SS01S"
+      },
+      {
+        "label": "Circuit",
+        "value": "Single-pole on/off"
+      },
+      {
+        "label": "Max power",
+        "value": "1250W stated"
+      },
+      {
+        "label": "Output current",
+        "value": "10A stated"
+      },
+      {
+        "label": "Voltage",
+        "value": "120V class; not 240V"
+      },
+      {
+        "label": "Wiring",
+        "value": "Neutral and ground required"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "2.4 GHz only"
+      },
+      {
+        "label": "Hub",
+        "value": "None"
+      },
+      {
+        "label": "Location",
+        "value": "Indoor"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Treatlife SS01S official product page",
+        "url": "https://www.treatlife.tech/products/smart-light-switch-treatlife-wi-fi-light-switch-compatible-with-alexa-google-assistant-and-ifttt-single-pole-schedule-remote-control-neutral-wire-required-easy-installation-etl-listed-4-pack",
+        "official": true
+      },
+      {
+        "title": "Treatlife compatibility with your house (official)",
+        "url": "https://www.treatlife.tech/pages/compatibility-with-your-house",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0246/5601/9501/files/choosing-smart-home_1200x.webp?v=1685698423",
+      "alt": "Treatlife smart switch guide image",
+      "sourceUrl": "https://www.treatlife.tech/blogs/buyers-guide/choosing-the-right-smart-home-device-guide"
+    }
+  },
+  {
+    "slug": "treatlife-ss01-3-way-smart-switch",
+    "title": "Treatlife SS01 3-Way Smart Light Switch",
+    "brandSlug": "treatlife",
+    "productTypeSlug": "smart-switch",
+    "modelNumber": "SS01",
+    "summary": "We recommend the SS01 as our pick for on/off lighting controlled from two locations where neutral wiring is confirmed, because Treatlife states 3-way or single-pole use, 1250W and Alexa/Google. We would choose a 3-way dimmer instead if brightness control matters.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi 2.4 GHz"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Treatlife states neutral required, no hub, 2.4 GHz Wi-Fi only, max 1250W/output 10A, for non-dimmable bulbs, and use as 3-way or single-pole by replacing one traditional 3-way switch or using two SS01 units. Traveller/load wiring varies by house, so verify the actual circuit with power isolated, ideally by a qualified electrician; do not assume wire colours. The page also lists a conflicting 15A current-rating field, so we use the lower stated 10A output and treat higher current as Unknown. App/voice depend on Smart Life/Treatlife app-cloud (Tuya-platform) and Wi-Fi. Exact-SKU Matter/HomeKit are Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Confirmed neutral (and ground per Treatlife wiring guidance)",
+      "Verified 3-way traveller/load wiring; 120V indoor circuit",
+      "Load within 1250W/10A; non-dimmable bulbs",
+      "2.4 GHz Wi-Fi; Smart Life app"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for two-location on/off control",
+      "recommendation": "We recommend it for stairs/hallways with proven neutral and traveller wiring. We would not choose it for dimming or unverified wiring.",
+      "bestFor": [
+        "3-way on/off lighting",
+        "Stairs and hallways",
+        "Alexa/Google voice"
+      ],
+      "notFor": [
+        "Dimming",
+        "No neutral or unknown travellers",
+        "Loads above 1250W/10A"
+      ]
+    },
+    "strengths": [
+      "3-way or single-pole application stated",
+      "1250W max stated",
+      "Schedules/countdown/grouping stated"
+    ],
+    "considerations": [
+      "Conflicting 15A field; use 10A output",
+      "Wiring is house-specific",
+      "App-cloud dependence; Matter/HomeKit Unknown"
+    ],
+    "faqs": [
+      {
+        "question": "Do I need two SS01 switches?",
+        "answer": "Treatlife says replace one traditional 3-way switch, or use two SS01 units for two locations; wiring must be verified."
+      },
+      {
+        "question": "Can it dim?",
+        "answer": "No. It is on/off and Treatlife says for non-dimmable bulbs."
+      },
+      {
+        "question": "Why 10A not 15A?",
+        "answer": "The page lists both; we would not exceed the stated 10A output without exact-pack confirmation."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "SS01"
+      },
+      {
+        "label": "Circuit",
+        "value": "3-way or single-pole on/off"
+      },
+      {
+        "label": "Max power",
+        "value": "1250W stated"
+      },
+      {
+        "label": "Output current",
+        "value": "10A stated (15A field also listed; treat higher as Unknown)"
+      },
+      {
+        "label": "Wiring",
+        "value": "Neutral required; verify travellers/ground"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "2.4 GHz only"
+      },
+      {
+        "label": "Hub",
+        "value": "None"
+      },
+      {
+        "label": "Bulbs",
+        "value": "Non-dimmable stated"
+      },
+      {
+        "label": "Location",
+        "value": "Indoor wall mount"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Treatlife SS01 official product page",
+        "url": "https://www.treatlife.tech/products/3-way-smart-switch-wifi-alexa-neutral-wire-needed",
+        "official": true
+      },
+      {
+        "title": "Treatlife compatibility with your house (official)",
+        "url": "https://www.treatlife.tech/pages/compatibility-with-your-house",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.treatlife.tech/cdn/shop/products/SS01_1pack_1024x1024.jpg?v=1649932148",
+      "alt": "Treatlife SS01 3-Way Smart Light Switch",
+      "sourceUrl": "https://www.treatlife.tech/products/3-way-smart-switch-wifi-alexa-neutral-wire-needed"
+    }
+  },
+  {
+    "slug": "treatlife-ss02sh-homekit-smart-switch",
+    "title": "Treatlife SS02SH Single-Pole Smart Switch with HomeKit",
+    "brandSlug": "treatlife",
+    "productTypeSlug": "smart-switch",
+    "modelNumber": "SS02SH",
+    "summary": "We recommend the SS02SH as our pick only where Apple HomeKit on a single-pole circuit is the deciding need, because Treatlife states this exact model works with Apple HomeKit. We would choose SS01S for Alexa/Google-only homes and a different model for 3-way or dimming.",
+    "ecosystems": [
+      "apple-home",
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi 2.4 GHz"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Treatlife's official SS02S page identifies SS02SH as a single-pole smart switch that works with Apple HomeKit, single-pole only. Treatlife wall switches require neutral; verify neutral/ground, 120V circuit and load rating on the exact SS02SH pack, because a verified SS02SH load rating was not in official sources checked and must not be borrowed from SS01S/SS02S. HomeKit remote/automation may need an Apple home hub; exact requirement for this SKU is Unknown. Matter is Unknown: HomeKit does not imply Matter. Treatlife/Smart Life app-cloud (Tuya-platform) dependence applies to app features; do not assume local-only control. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Single-pole circuit only; confirmed neutral/ground",
+      "Exact-pack load/voltage rating verified before purchase",
+      "2.4 GHz Wi-Fi; Treatlife app",
+      "Apple Home setup; home hub need verified for remote use"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our HomeKit pick, exact SKU only",
+      "recommendation": "We recommend it for Apple households with single-pole wiring once the exact pack rating is confirmed. We would not choose it for 3-way, dimming or unverified loads.",
+      "bestFor": [
+        "Apple HomeKit single-pole control",
+        "Siri/Apple Home households",
+        "On/off lighting"
+      ],
+      "notFor": [
+        "3-way or dimming",
+        "No neutral",
+        "Unverified load rating"
+      ]
+    },
+    "strengths": [
+      "HomeKit stated for this exact model",
+      "Single-pole Treatlife wall-switch format",
+      "Alexa/Google listed in basic profile"
+    ],
+    "considerations": [
+      "Load rating Unknown in sources checked",
+      "Matter Unknown",
+      "App-cloud dependence for app features"
+    ],
+    "faqs": [
+      {
+        "question": "Does HomeKit mean Matter?",
+        "answer": "No. Matter for SS02SH is Unknown; only HomeKit is stated for this model."
+      },
+      {
+        "question": "Can it work 3-way?",
+        "answer": "No, Treatlife states single-pole use only."
+      },
+      {
+        "question": "What is its load rating?",
+        "answer": "Unknown in official sources checked; verify the exact pack and do not borrow SS01S ratings."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "SS02SH"
+      },
+      {
+        "label": "Circuit",
+        "value": "Single-pole on/off"
+      },
+      {
+        "label": "Ecosystems",
+        "value": "Apple HomeKit stated; Alexa/Google in basic profile"
+      },
+      {
+        "label": "Load rating",
+        "value": "Unknown; verify exact pack"
+      },
+      {
+        "label": "Wiring",
+        "value": "Neutral required for Treatlife wall switches; verify ground"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "2.4 GHz class; verify exact pack"
+      },
+      {
+        "label": "Matter",
+        "value": "Unknown"
+      },
+      {
+        "label": "Hub",
+        "value": "Apple home hub need for remote HomeKit Unknown"
+      },
+      {
+        "label": "Location",
+        "value": "Indoor"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Treatlife SS02S page identifying SS02SH HomeKit model (official)",
+        "url": "https://www.treatlife.tech/products/treatlife-2-4ghz-smart-light-switch",
+        "official": true
+      },
+      {
+        "title": "Treatlife compatibility with your house (official)",
+        "url": "https://www.treatlife.tech/pages/compatibility-with-your-house",
+        "official": true
+      },
+      {
+        "title": "Treatlife choosing the right device guide (official)",
+        "url": "https://www.treatlife.tech/blogs/buyers-guide/choosing-the-right-smart-home-device-guide",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0246/5601/9501/files/choosing-smart-home_1200x.webp?v=1685698423",
+      "alt": "Treatlife HomeKit smart switch guide image",
+      "sourceUrl": "https://www.treatlife.tech/blogs/buyers-guide/choosing-the-right-smart-home-device-guide"
+    }
+  },
+  {
+    "slug": "treatlife-ds03-ceiling-fan-control-dimmer",
+    "title": "Treatlife DS03 Ceiling Fan Control and Dimmer Light Switch",
+    "brandSlug": "treatlife",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "DS03",
+    "summary": "We recommend the DS03 as our pick where one gang must control both a compatible ceiling fan and its dimmable light, because Treatlife states 4 fan speeds, 10-100% dimming and no canopy module. We would choose separate controls if separate fan/light load wires are absent.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi 2.4 GHz"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Treatlife requires neutral and separate load wires for fan and light, single-pole only (not 3-way), 2.4 GHz Wi-Fi only, no hub/canopy module. Limits stated: fan max 1.5A; light max 150W dimmable LED/CFL or 300W incandescent. Not compatible with fans with built-in remote systems and not for exhaust fans. Verify fan current, bulb dimmability and wiring with power isolated, ideally by a qualified electrician. App/voice depend on Smart Life/Treatlife app-cloud (Tuya-platform). Exact-SKU Matter/HomeKit are Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Neutral plus separate fan and light load wires",
+      "Single-pole only; compatible fan without built-in remote",
+      "Fan within 1.5A; light within 150W LED/CFL or 300W incandescent",
+      "2.4 GHz Wi-Fi; Smart Life/Treatlife app"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our combined fan-and-light pick",
+      "recommendation": "We recommend it only with separate load wires and loads inside both ratings. We would not choose it for remote-system fans, exhaust fans or 3-way circuits.",
+      "bestFor": [
+        "Combined fan speed and light dimming",
+        "4 fan speeds stated",
+        "Alexa/Google voice"
+      ],
+      "notFor": [
+        "No separate load wires",
+        "Built-in-remote or exhaust fans",
+        "3-way circuits"
+      ]
+    },
+    "strengths": [
+      "4 speeds and 10-100% dimming stated",
+      "No hub or canopy module stated",
+      "Schedules stated"
+    ],
+    "considerations": [
+      "Strict wiring requirement",
+      "Dual load limits",
+      "App-cloud dependence; Matter/HomeKit Unknown"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need separate wires?",
+        "answer": "Yes, neutral and separate fan/light load wires are required."
+      },
+      {
+        "question": "What are the limits?",
+        "answer": "Fan 1.5A max; light 150W dimmable LED/CFL or 300W incandescent max, as stated."
+      },
+      {
+        "question": "Works with a remote-controlled fan?",
+        "answer": "No. Treatlife says not compatible with fans having a built-in remote system."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "DS03"
+      },
+      {
+        "label": "Circuit",
+        "value": "Single-pole only"
+      },
+      {
+        "label": "Fan speeds",
+        "value": "4 stated"
+      },
+      {
+        "label": "Fan load",
+        "value": "1.5A max stated"
+      },
+      {
+        "label": "Light load",
+        "value": "150W dimmable LED/CFL or 300W incandescent max"
+      },
+      {
+        "label": "Dimming",
+        "value": "10%-100% stated"
+      },
+      {
+        "label": "Wiring",
+        "value": "Neutral and separate fan/light load wires"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "2.4 GHz only"
+      },
+      {
+        "label": "Hub",
+        "value": "None; no canopy module stated"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Treatlife DS03 official product page",
+        "url": "https://www.treatlife.tech/products/smart-ceiling-fan-control-and-light-dimmer-switch",
+        "official": true
+      },
+      {
+        "title": "Treatlife choosing the right device guide (official)",
+        "url": "https://www.treatlife.tech/blogs/buyers-guide/choosing-the-right-smart-home-device-guide",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.treatlife.tech/cdn/shop/products/11_208ce5ef-bbb1-4b05-bd2f-45d162de9758_1024x1024.jpg?v=1692072010",
+      "alt": "Treatlife DS03 ceiling fan control and dimmer",
+      "sourceUrl": "https://www.treatlife.tech/products/smart-ceiling-fan-control-and-light-dimmer-switch"
+    }
+  },
+  {
+    "slug": "treatlife-dual-outlet-plug-in-lamp-dimmer",
+    "title": "Treatlife Dual Outlets Plug-in Lamp Dimmer",
+    "brandSlug": "treatlife",
+    "productTypeSlug": "smart-dimmer",
+    "modelNumber": "Plug-in Lamp Dimmer",
+    "summary": "We recommend this dual-outlet plug-in dimmer as our pick for dimming plug-in lamps without rewiring, because Treatlife positions it for lamp brightness, schedules and scenes. We would choose a wall dimmer for hardwired fixtures and verify load/bulb type first.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi 2.4 GHz"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Treatlife guide states dual-outlet plug-in lamp dimming with schedules/scenes. Exact load rating, whether outlets dim independently or together, minimum load, bulb compatibility and indoor rating for this SKU are Unknown in official sources checked; verify the exact pack and use only dimmable lamps within rating. Never use a lamp dimmer for motors, heaters, appliances or non-dimmable/smart bulbs unless the exact manual allows it. App/voice depend on Treatlife/Smart Life app-cloud (Tuya-platform) and Wi-Fi. Exact-SKU Matter/HomeKit are Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Dimmable plug-in lamps within exact-pack rating",
+      "Outlet/socket type and voltage verified",
+      "2.4 GHz Wi-Fi class; Treatlife app",
+      "No motor/heater/appliance load unless manual allows"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our no-rewire lamp-dimming pick",
+      "recommendation": "We recommend it for plug-in lamps once rating and bulb type are confirmed. We would not choose it for hardwired lights or unknown loads.",
+      "bestFor": [
+        "Two plug-in lamps",
+        "No wall rewiring",
+        "Schedules/scenes"
+      ],
+      "notFor": [
+        "Hardwired fixtures",
+        "Unknown load/bulb type",
+        "Motors, heaters, appliances"
+      ]
+    },
+    "strengths": [
+      "Dual outlets stated",
+      "Schedules/scenes stated",
+      "No switch-box wiring"
+    ],
+    "considerations": [
+      "Load/independence Unknown",
+      "Dimmable bulbs only unless manual says otherwise",
+      "App-cloud dependence; Matter/HomeKit Unknown"
+    ],
+    "faqs": [
+      {
+        "question": "Do both outlets dim independently?",
+        "answer": "Unknown in official sources checked; verify the exact SKU manual."
+      },
+      {
+        "question": "What load can it handle?",
+        "answer": "Unknown here; check the exact pack rating and lamp/bulb type before use."
+      },
+      {
+        "question": "Can it run a fan or heater?",
+        "answer": "Do not assume so; lamp dimmers are for lighting unless the exact manual explicitly allows another load."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Plug-in Lamp Dimmer (exact SKU Unknown)"
+      },
+      {
+        "label": "Outlets",
+        "value": "Dual stated"
+      },
+      {
+        "label": "Function",
+        "value": "Plug-in lamp dimming"
+      },
+      {
+        "label": "Load rating",
+        "value": "Unknown; verify exact pack"
+      },
+      {
+        "label": "Independent outlets",
+        "value": "Unknown"
+      },
+      {
+        "label": "Bulbs",
+        "value": "Dimmable lamps; exact compatibility Unknown"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "2.4 GHz class; verify exact pack"
+      },
+      {
+        "label": "Hub",
+        "value": "None stated in guide"
+      },
+      {
+        "label": "Location",
+        "value": "Verify indoor/outdoor rating on pack"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Treatlife choosing the right device guide (official)",
+        "url": "https://www.treatlife.tech/blogs/buyers-guide/choosing-the-right-smart-home-device-guide",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0246/5601/9501/files/choose-smart-home-device_1200x.jpg?v=1685698607",
+      "alt": "Treatlife plug-in dimmer guide image",
+      "sourceUrl": "https://www.treatlife.tech/blogs/buyers-guide/choosing-the-right-smart-home-device-guide"
+    }
+  },
+  {
+    "slug": "treatlife-smart-outdoor-dimmer-plug",
+    "title": "Treatlife Smart Outdoor Dimmer Plug",
+    "brandSlug": "treatlife",
+    "productTypeSlug": "smart-plug",
+    "modelNumber": "Outdoor Dimmer Plug (DP10 class)",
+    "summary": "We recommend the outdoor dimmer plug as our pick for dimmable string/landscape lights where the exact SKU is the IP44 DP10 class, because Treatlife states 1-100% dimming, schedules and no hub. We would choose a higher-IP model for exposed locations.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi 2.4 GHz"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Treatlife DP10 page states 400W, IP44, 1-100% dimming, Alexa/Google, Smart Life/Treatlife app, 2.4 GHz only and no hub. Confirm the exact SKU is DP10 before applying those figures; DP12 is a different dual-outlet IP64 model. IP44 is weather-resistant, not submersion-proof: keep connections sheltered, use a weatherproof outlet/GFCI as local code requires, and only dimmable lighting within rating. Blog Siri/HomeKit claims are not exact-SKU proof, so HomeKit and Matter are Unknown. App-cloud (Tuya-platform) dependence applies. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Exact SKU confirmed (DP10 figures only if DP10)",
+      "Dimmable outdoor lighting within 400W if DP10",
+      "Sheltered IP44 placement; weatherproof/GFCI outlet as required",
+      "2.4 GHz Wi-Fi reaching outdoors; app account"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our outdoor string-light dimming pick",
+      "recommendation": "We recommend it for sheltered patio/string lights within rating. We would not choose IP44 for exposed, submerged or non-dimmable loads.",
+      "bestFor": [
+        "Outdoor string/landscape lights",
+        "1-100% dimming stated for DP10",
+        "Sunrise/sunset schedules"
+      ],
+      "notFor": [
+        "Exposed/submerged placement",
+        "Non-dimmable or motor loads",
+        "Assuming DP12 IP64 specs"
+      ]
+    },
+    "strengths": [
+      "IP44 and 400W stated for DP10",
+      "No hub stated",
+      "Vacation/group modes stated"
+    ],
+    "considerations": [
+      "Exact SKU must be confirmed",
+      "IP44 limits",
+      "App-cloud dependence; Matter/HomeKit Unknown"
+    ],
+    "faqs": [
+      {
+        "question": "Is it waterproof?",
+        "answer": "DP10 is IP44 weather-resistant, not for submersion or fully exposed connections."
+      },
+      {
+        "question": "What load?",
+        "answer": "400W is stated for DP10; confirm your exact SKU before applying it."
+      },
+      {
+        "question": "Does Siri mean HomeKit?",
+        "answer": "Exact-SKU HomeKit is Unknown; blog voice claims are not proof for this SKU."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Outdoor Dimmer Plug; DP10 class figures"
+      },
+      {
+        "label": "Ingress",
+        "value": "IP44 stated for DP10"
+      },
+      {
+        "label": "Load",
+        "value": "400W stated for DP10"
+      },
+      {
+        "label": "Dimming",
+        "value": "1%-100% stated"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "2.4 GHz only stated"
+      },
+      {
+        "label": "Hub",
+        "value": "None stated"
+      },
+      {
+        "label": "App",
+        "value": "Smart Life/Treatlife"
+      },
+      {
+        "label": "Voice",
+        "value": "Alexa/Google stated"
+      },
+      {
+        "label": "Location",
+        "value": "Outdoor, sheltered connections"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Treatlife DP10 outdoor dimmer official page",
+        "url": "https://www.treatlife.tech/products/wifi-smart-outdoor-plug-dimmer-treatlife",
+        "official": true
+      },
+      {
+        "title": "Treatlife outdoor lighting guide (official)",
+        "url": "https://www.treatlife.tech/blogs/buyers-guide/outdoor-smart-lighting-guide",
+        "official": true
+      },
+      {
+        "title": "Treatlife choosing the right device guide (official)",
+        "url": "https://www.treatlife.tech/blogs/buyers-guide/choosing-the-right-smart-home-device-guide",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.treatlife.tech/cdn/shop/products/8_3bf2bd3d-b8b6-47e3-bfaa-e9d09da48966_1024x1024.jpg?v=1692072222",
+      "alt": "Treatlife outdoor dimmer plug",
+      "sourceUrl": "https://www.treatlife.tech/products/wifi-smart-outdoor-plug-dimmer-treatlife"
+    }
+  },
+  {
+    "slug": "treatlife-smart-plug",
+    "title": "Treatlife Smart Plug",
+    "brandSlug": "treatlife",
+    "productTypeSlug": "smart-plug",
+    "modelNumber": "Smart Plug",
+    "summary": "We recommend the Treatlife Smart Plug as our pick for simple on/off scheduling of a suitable plugged-in device without rewiring. We would choose a dimmer plug for lamp brightness and verify load rating before any appliance use.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi 2.4 GHz"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Treatlife guide states remote on/off control of plugged-in devices via smartphone. Exact SKU load/current rating, energy monitoring, indoor/outdoor rating and socket type are Unknown in official sources checked; verify the exact pack and the appliance maker's rules. Do not use for heaters, medical/life-safety loads, or high-inrush motors unless both manuals explicitly allow it, and never exceed rating. App/voice depend on Treatlife/Smart Life app-cloud (Tuya-platform) and Wi-Fi. Exact-SKU Matter/HomeKit are Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Exact-pack load rating verified",
+      "Suitable on/off load; appliance maker allows plug control",
+      "2.4 GHz Wi-Fi class; Treatlife app",
+      "Indoor/outdoor rating matches placement"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our simple on/off plug pick",
+      "recommendation": "We recommend it for lamps/fans and similar suitable loads within rating. We would not choose it for dimming or unverified high-power appliances.",
+      "bestFor": [
+        "Remote on/off",
+        "Schedules",
+        "No rewiring"
+      ],
+      "notFor": [
+        "Lamp dimming",
+        "Heaters/medical loads without explicit approval",
+        "Unknown rating or outdoor use"
+      ]
+    },
+    "strengths": [
+      "Remote control stated",
+      "App schedules in Treatlife guides",
+      "No wall wiring"
+    ],
+    "considerations": [
+      "Exact rating Unknown",
+      "No dimming",
+      "App-cloud dependence; Matter/HomeKit Unknown"
+    ],
+    "faqs": [
+      {
+        "question": "Can it dim a lamp?",
+        "answer": "No, this is an on/off plug; choose a dimmer plug for brightness."
+      },
+      {
+        "question": "What appliances are safe?",
+        "answer": "Only loads within the exact-pack rating whose maker allows external plug control; rating is Unknown here."
+      },
+      {
+        "question": "Does it need a hub?",
+        "answer": "No hub is stated in the guide; app/Wi-Fi are required."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Smart Plug (exact SKU Unknown)"
+      },
+      {
+        "label": "Function",
+        "value": "Remote on/off"
+      },
+      {
+        "label": "Load rating",
+        "value": "Unknown; verify exact pack"
+      },
+      {
+        "label": "Energy monitoring",
+        "value": "Unknown"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "2.4 GHz class; verify exact pack"
+      },
+      {
+        "label": "Hub",
+        "value": "None stated"
+      },
+      {
+        "label": "App",
+        "value": "Treatlife/Smart Life"
+      },
+      {
+        "label": "Voice",
+        "value": "Alexa/Google in basic profile"
+      },
+      {
+        "label": "Location",
+        "value": "Verify rating on pack"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Treatlife choosing the right device guide (official)",
+        "url": "https://www.treatlife.tech/blogs/buyers-guide/choosing-the-right-smart-home-device-guide",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0246/5601/9501/files/choose-smart-home-device_1200x.jpg?v=1685698607",
+      "alt": "Treatlife smart plug guide image",
+      "sourceUrl": "https://www.treatlife.tech/blogs/buyers-guide/choosing-the-right-smart-home-device-guide"
+    }
+  },
+  {
+    "slug": "treatlife-rgb-smart-light-bulb",
+    "title": "Treatlife RGB Smart Light Bulb",
+    "brandSlug": "treatlife",
+    "productTypeSlug": "smart-bulb",
+    "modelNumber": "Smart Light Bulb",
+    "summary": "We recommend the RGB bulb as our pick where colour scenes from a single Wi-Fi bulb are the point, because Treatlife states 16 million colours. We would choose a wall switch/dimmer for whole-fixture control and confirm fitting/voltage first.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Treatlife guide states Wi-Fi LED bulb with 16 million colours. Exact fitting (E26/E27/other), voltage, lumens, wattage, CCT range, indoor/outdoor rating and wall-dimmer compatibility are Unknown in official sources checked; verify the exact SKU. Leave power on for app/voice control and do not put smart bulbs on a Treatlife wall dimmer (Treatlife says dimmers are not compatible with smart lights). App/voice depend on Treatlife/Smart Life app-cloud (Tuya-platform). Exact-SKU Matter/HomeKit are Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Exact fitting and voltage verified",
+      "Fixture rating and enclosed/outdoor suitability verified",
+      "Wi-Fi; Treatlife app account",
+      "Wall switch left on; no wall dimmer"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our colour-scene bulb pick",
+      "recommendation": "We recommend it for colour/ambience in a matching fixture. We would not choose it where fitting, brightness or dimmer use is unverified.",
+      "bestFor": [
+        "Colour scenes",
+        "App control",
+        "Single-bulb retrofit"
+      ],
+      "notFor": [
+        "Wrong fitting/voltage",
+        "Wall-dimmer circuits",
+        "Outdoor/enclosed fixtures without rating"
+      ]
+    },
+    "strengths": [
+      "16 million colours stated",
+      "Wi-Fi LED stated",
+      "Scenes/ambience in guide"
+    ],
+    "considerations": [
+      "Fitting/lumens Unknown",
+      "Keep power on",
+      "App-cloud dependence; Matter/HomeKit Unknown"
+    ],
+    "faqs": [
+      {
+        "question": "Which fitting is it?",
+        "answer": "Unknown in sources checked; confirm E26/E27/other and voltage on the exact SKU."
+      },
+      {
+        "question": "Can I use a wall dimmer?",
+        "answer": "No. Treatlife says dimmers are not compatible with smart lights; dim in the app."
+      },
+      {
+        "question": "How bright is it?",
+        "answer": "Lumens are Unknown here; check the exact pack before buying for a main light."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Smart Light Bulb (exact SKU Unknown)"
+      },
+      {
+        "label": "Colour",
+        "value": "16 million colours stated"
+      },
+      {
+        "label": "Fitting",
+        "value": "Unknown; verify exact SKU"
+      },
+      {
+        "label": "Brightness",
+        "value": "Unknown"
+      },
+      {
+        "label": "Voltage",
+        "value": "Unknown; verify exact SKU"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "Wi-Fi stated; band verify on pack"
+      },
+      {
+        "label": "Hub",
+        "value": "None stated"
+      },
+      {
+        "label": "Wall dimmer",
+        "value": "Not compatible per Treatlife dimmer guidance"
+      },
+      {
+        "label": "Location",
+        "value": "Verify rating on pack"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Treatlife choosing the right device guide (official)",
+        "url": "https://www.treatlife.tech/blogs/buyers-guide/choosing-the-right-smart-home-device-guide",
+        "official": true
+      },
+      {
+        "title": "Treatlife compatibility with your house (official)",
+        "url": "https://www.treatlife.tech/pages/compatibility-with-your-house",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0246/5601/9501/files/choosing-smart-home_1200x.webp?v=1685698423",
+      "alt": "Treatlife smart bulb guide image",
+      "sourceUrl": "https://www.treatlife.tech/blogs/buyers-guide/choosing-the-right-smart-home-device-guide"
+    }
+  },
+  {
+    "slug": "treatlife-smart-scene-remote",
+    "title": "Treatlife Smart Scene Remote",
+    "brandSlug": "treatlife",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "Scene Remote",
+    "summary": "We recommend the Scene Remote as our pick for physical scene buttons in a Treatlife system that already has the required hub, because Treatlife states three buttons with three actions each. We would not choose it as a standalone remote without that hub.",
+    "ecosystems": [],
+    "protocols": [
+      "Treatlife hub link (exact radio Unknown)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Treatlife states the battery scene controller controls lights/switches/plugs/manual scenes, has three buttons with three actions per button, and requires a Treatlife hub. Exact radio (do not assume Zigbee/Matter), battery type/life, range and third-party device support are Unknown. Scenes depend on Treatlife app-cloud (Tuya-platform) configuration and hub/Wi-Fi availability; do not assume local-only or Alexa/Google/HomeKit/Matter control. Exact-SKU Matter/HomeKit are Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Treatlife hub required and already set up",
+      "Treatlife app account; hub on 2.4 GHz Wi-Fi",
+      "Compatible Treatlife devices/scenes created in app",
+      "Battery type verified on exact pack"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our scene-button pick, hub required",
+      "recommendation": "We recommend it to add physical buttons to a hub-based Treatlife setup. We would choose app/voice or another ecosystem remote if no Treatlife hub is present.",
+      "bestFor": [
+        "Physical scene buttons",
+        "Treatlife lights/switches/plugs",
+        "Bedside/entry control"
+      ],
+      "notFor": [
+        "No Treatlife hub",
+        "Third-party-only systems",
+        "Assuming Matter/HomeKit"
+      ]
+    },
+    "strengths": [
+      "3 buttons x 3 actions stated",
+      "Controls scenes/devices stated",
+      "Battery remote stated"
+    ],
+    "considerations": [
+      "Hub required",
+      "Radio/battery Unknown",
+      "App-cloud dependence"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a hub?",
+        "answer": "Yes. Treatlife states it requires a Treatlife hub."
+      },
+      {
+        "question": "How many actions?",
+        "answer": "Three buttons, with three actions settable per button, as stated."
+      },
+      {
+        "question": "Does it work with Matter/HomeKit?",
+        "answer": "Exact-SKU Matter/HomeKit are Unknown; treat it as Treatlife-system only."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Scene Remote"
+      },
+      {
+        "label": "Buttons",
+        "value": "3 stated"
+      },
+      {
+        "label": "Actions",
+        "value": "3 per button stated"
+      },
+      {
+        "label": "Hub",
+        "value": "Treatlife hub required"
+      },
+      {
+        "label": "Power",
+        "value": "Battery; type Unknown"
+      },
+      {
+        "label": "Controls",
+        "value": "Treatlife lights, switches, plugs, manual scenes"
+      },
+      {
+        "label": "Radio",
+        "value": "Unknown"
+      },
+      {
+        "label": "App",
+        "value": "Treatlife app for setup/scenes"
+      },
+      {
+        "label": "Range",
+        "value": "Unknown"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Treatlife scene controller guide (official)",
+        "url": "https://www.treatlife.tech/blogs/buyers-guide/take-control-with-scenes-getting-started-with-the-scene-controller",
+        "official": true
+      },
+      {
+        "title": "Treatlife choosing the right device guide (official)",
+        "url": "https://www.treatlife.tech/blogs/buyers-guide/choosing-the-right-smart-home-device-guide",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0246/5601/9501/t/15/assets/pic-2-1695024930532_1200x.webp?v=1695024931",
+      "alt": "Treatlife scene controller",
+      "sourceUrl": "https://www.treatlife.tech/blogs/buyers-guide/take-control-with-scenes-getting-started-with-the-scene-controller"
+    }
+  },
+  {
+    "slug": "treatlife-door-window-sensor",
+    "title": "Treatlife Door and Window Sensor",
+    "brandSlug": "treatlife",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "Door Sensor",
+    "summary": "We recommend the door/window sensor as our pick for app alerts and light automations on entry points in a hub-based Treatlife system. We would choose a monitored alarm system where intrusion protection is the requirement.",
+    "ecosystems": [],
+    "protocols": [
+      "Treatlife hub link (exact radio Unknown)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Treatlife sensor guide says pair sensors with a Treatlife smart hub for instant notifications (smoke alarm excepted). Exact radio, battery type/life, range, hub model compatibility and third-party/Alexa/Google/HomeKit/Matter support are Unknown; do not assume Zigbee/Matter or direct Wi-Fi. Alerts/automations depend on hub, Wi-Fi and Treatlife app-cloud (Tuya-platform), so they are convenience alerts, not a monitored alarm system. Treatlife states contact alerts when opened and automations such as porch lights. Mounting gap/alignment, indoor/outdoor rating and tamper detection are Unknown; test every door/window after fitting and replace batteries promptly. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Treatlife hub and app set up",
+      "Flat, aligned mounting surfaces; gap verified by test",
+      "Battery type verified; low-battery checks planned",
+      "Wi-Fi/hub coverage at the door/window"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our entry-alert pick, hub required",
+      "recommendation": "We recommend it for notifications/automations, not as a substitute for a burglar alarm. We would not choose it without the hub or for outdoor gates unless rated.",
+      "bestFor": [
+        "Door/window open alerts",
+        "Lighting automations",
+        "Drawers/mailbox monitoring stated"
+      ],
+      "notFor": [
+        "Monitored security",
+        "No hub",
+        "Outdoor use without rating"
+      ]
+    },
+    "strengths": [
+      "Instant notification stated",
+      "Automation examples stated",
+      "Multiple placement examples"
+    ],
+    "considerations": [
+      "Hub/app-cloud dependence",
+      "Battery/range Unknown",
+      "Not a monitored alarm"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a hub?",
+        "answer": "Yes, Treatlife says pair sensors with a Treatlife hub for notifications."
+      },
+      {
+        "question": "Is it a burglar alarm?",
+        "answer": "No. Treat it as convenience alerts/automations, not monitored security."
+      },
+      {
+        "question": "Where can it go?",
+        "answer": "Treatlife lists entry/patio/garage doors, windows, drawers and mailbox; verify rating and alignment."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Door Sensor"
+      },
+      {
+        "label": "Type",
+        "value": "Contact sensor"
+      },
+      {
+        "label": "Alerts",
+        "value": "App notification when opened stated"
+      },
+      {
+        "label": "Hub",
+        "value": "Treatlife hub required per guide"
+      },
+      {
+        "label": "Radio",
+        "value": "Unknown"
+      },
+      {
+        "label": "Battery",
+        "value": "Type/life Unknown"
+      },
+      {
+        "label": "Automations",
+        "value": "Lights and other Treatlife actions stated"
+      },
+      {
+        "label": "Mounting gap",
+        "value": "Unknown; test after fitting"
+      },
+      {
+        "label": "Location",
+        "value": "Verify indoor/outdoor rating"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Treatlife smart sensors guide (official)",
+        "url": "https://www.treatlife.tech/blogs/buyers-guide/must-have-treatlife-smart-sensors-to-secure-your-house",
+        "official": true
+      },
+      {
+        "title": "Treatlife choosing the right device guide (official)",
+        "url": "https://www.treatlife.tech/blogs/buyers-guide/choosing-the-right-smart-home-device-guide",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0246/5601/9501/t/15/assets/door-sensor-1698046816860_1200x.webp?v=1698046817",
+      "alt": "Treatlife door and window sensor",
+      "sourceUrl": "https://www.treatlife.tech/blogs/buyers-guide/must-have-treatlife-smart-sensors-to-secure-your-house"
+    }
+  },
+  {
+    "slug": "treatlife-motion-sensor",
+    "title": "Treatlife Motion Sensor",
+    "brandSlug": "treatlife",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "Motion Sensor",
+    "summary": "We recommend the motion sensor as our pick for hallway/entry lighting automations and activity alerts in a hub-based Treatlife system, because Treatlife states 120-degree coverage and 20-foot range. We would choose a dedicated alarm sensor for security-grade detection.",
+    "ecosystems": [],
+    "protocols": [
+      "Treatlife hub link (exact radio Unknown)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Treatlife sensor guide says pair sensors with a Treatlife smart hub for instant notifications (smoke alarm excepted). Exact radio, battery type/life, range, hub model compatibility and third-party/Alexa/Google/HomeKit/Matter support are Unknown; do not assume Zigbee/Matter or direct Wi-Fi. Alerts/automations depend on hub, Wi-Fi and Treatlife app-cloud (Tuya-platform), so they are convenience alerts, not a monitored alarm system. Treatlife states pivoting/swivelling mount, 120-degree wide-angle, 360-degree surround wording and 20-foot detection range; treat range/angle as maker claims affected by placement, heat sources and pets. Pet immunity, lux sensing, indoor/outdoor rating and false-alarm behaviour are Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Treatlife hub and app set up",
+      "Placement tested for coverage and false triggers",
+      "Battery type verified",
+      "Wi-Fi/hub coverage at sensor location"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our motion-automation pick",
+      "recommendation": "We recommend it for lights/alerts where 20-foot stated range fits. We would not rely on it as a security alarm or for pet-immune detection.",
+      "bestFor": [
+        "Motion lighting automations",
+        "Entry/hallway alerts",
+        "Adjustable pivot/swivel stated"
+      ],
+      "notFor": [
+        "Monitored security",
+        "Pet-immune requirement",
+        "Outdoor use without rating"
+      ]
+    },
+    "strengths": [
+      "120-degree/20-foot stated",
+      "Pivot/swivel stated",
+      "Light linkage stated"
+    ],
+    "considerations": [
+      "Hub/app-cloud dependence",
+      "Pet/lux behaviour Unknown",
+      "Maker range is placement-dependent"
+    ],
+    "faqs": [
+      {
+        "question": "What range does Treatlife state?",
+        "answer": "20 feet with 120-degree wide-angle coverage; real coverage depends on placement."
+      },
+      {
+        "question": "Does it need a hub?",
+        "answer": "Yes, pair with a Treatlife hub for notifications per the guide."
+      },
+      {
+        "question": "Is it pet immune?",
+        "answer": "Unknown; do not assume pet immunity."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Motion Sensor"
+      },
+      {
+        "label": "Coverage",
+        "value": "120 degrees stated"
+      },
+      {
+        "label": "Range",
+        "value": "20 feet stated"
+      },
+      {
+        "label": "Mount",
+        "value": "Pivot/swivel stated"
+      },
+      {
+        "label": "Hub",
+        "value": "Treatlife hub required per guide"
+      },
+      {
+        "label": "Radio",
+        "value": "Unknown"
+      },
+      {
+        "label": "Battery",
+        "value": "Type/life Unknown"
+      },
+      {
+        "label": "Pet immunity",
+        "value": "Unknown"
+      },
+      {
+        "label": "Location",
+        "value": "Verify indoor/outdoor rating"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Treatlife smart sensors guide (official)",
+        "url": "https://www.treatlife.tech/blogs/buyers-guide/must-have-treatlife-smart-sensors-to-secure-your-house",
+        "official": true
+      },
+      {
+        "title": "Treatlife choosing the right device guide (official)",
+        "url": "https://www.treatlife.tech/blogs/buyers-guide/choosing-the-right-smart-home-device-guide",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0246/5601/9501/t/15/assets/motion-sensor-1698047137626_1200x.webp?v=1698047138",
+      "alt": "Treatlife motion sensor",
+      "sourceUrl": "https://www.treatlife.tech/blogs/buyers-guide/must-have-treatlife-smart-sensors-to-secure-your-house"
+    }
+  },
+  {
+    "slug": "treatlife-water-leak-detector",
+    "title": "Treatlife Water Leak Detector",
+    "brandSlug": "treatlife",
+    "productTypeSlug": "leak-detector",
+    "modelNumber": "Water Leak Detector",
+    "summary": "We recommend the leak detector as our pick for early app alerts under appliances and plumbing in a hub-based Treatlife system. We would add an automatic shut-off valve where unattended leak damage must be prevented, because detection alone does not stop water.",
+    "ecosystems": [],
+    "protocols": [
+      "Treatlife hub link (exact radio Unknown)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Treatlife sensor guide says pair sensors with a Treatlife smart hub for instant notifications (smoke alarm excepted). Exact radio, battery type/life, range, hub model compatibility and third-party/Alexa/Google/HomeKit/Matter support are Unknown; do not assume Zigbee/Matter or direct Wi-Fi. Alerts/automations depend on hub, Wi-Fi and Treatlife app-cloud (Tuya-platform), so they are convenience alerts, not a monitored alarm system. Treatlife states wireless monitoring near washing machines, dishwashers, fridge ice makers, water heaters, sinks and sump pumps, with automations. Probe design, sensitivity, local siren, battery and waterproof rating are Unknown. Place where water will actually reach it, test with a small amount of water, and keep a manual shut-off plan; alerts can fail with power/Wi-Fi/cloud outages. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Treatlife hub and app set up",
+      "Placement where leaks pool/reach sensor; tested",
+      "Battery type verified; replacement plan",
+      "Known water shut-off location"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our leak-alert pick, not a shut-off",
+      "recommendation": "We recommend it for early warning. We would not present it as flood prevention without a separate shut-off valve.",
+      "bestFor": [
+        "Appliance/plumbing leak alerts",
+        "Sump-pump failure warning placement",
+        "Automations stated"
+      ],
+      "notFor": [
+        "Automatic water shut-off",
+        "No hub",
+        "Untested placement"
+      ]
+    },
+    "strengths": [
+      "Wireless detector stated",
+      "Many placement examples",
+      "Automation trigger stated"
+    ],
+    "considerations": [
+      "No shut-off stated",
+      "Hub/app-cloud dependence",
+      "Sensitivity/siren Unknown"
+    ],
+    "faqs": [
+      {
+        "question": "Does it shut off water?",
+        "answer": "No shut-off is stated; it alerts/automates. Add a valve for prevention."
+      },
+      {
+        "question": "Does it need a hub?",
+        "answer": "Treatlife guide says pair sensors with a hub for notifications."
+      },
+      {
+        "question": "Where should it go?",
+        "answer": "Where leaks will reach it: under/near appliances, sinks, heaters or sump, then test."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Water Leak Detector"
+      },
+      {
+        "label": "Type",
+        "value": "Wireless leak detector stated"
+      },
+      {
+        "label": "Alerts",
+        "value": "App notifications/automations stated"
+      },
+      {
+        "label": "Hub",
+        "value": "Treatlife hub required per guide"
+      },
+      {
+        "label": "Radio",
+        "value": "Unknown"
+      },
+      {
+        "label": "Battery",
+        "value": "Type/life Unknown"
+      },
+      {
+        "label": "Local siren",
+        "value": "Unknown"
+      },
+      {
+        "label": "Shut-off valve",
+        "value": "Not stated / not included as stated"
+      },
+      {
+        "label": "Placements",
+        "value": "Appliances, plumbing, sump stated"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Treatlife smart sensors guide (official)",
+        "url": "https://www.treatlife.tech/blogs/buyers-guide/must-have-treatlife-smart-sensors-to-secure-your-house",
+        "official": true
+      },
+      {
+        "title": "Treatlife choosing the right device guide (official)",
+        "url": "https://www.treatlife.tech/blogs/buyers-guide/choosing-the-right-smart-home-device-guide",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0246/5601/9501/t/15/assets/water-leak-detector-1698050767089_1200x.webp?v=1698050767",
+      "alt": "Treatlife water leak detector",
+      "sourceUrl": "https://www.treatlife.tech/blogs/buyers-guide/must-have-treatlife-smart-sensors-to-secure-your-house"
+    }
+  },
+  {
+    "slug": "treatlife-smoke-co-alarm",
+    "title": "Treatlife 2-in-1 Smart Smoke and CO Alarm",
+    "brandSlug": "treatlife",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "Smoke & CO Alarm",
+    "summary": "We recommend this only as a supplementary app-alert alarm, not as our pick to replace code-required smoke/CO alarms, because certification, interconnect and placement compliance are Unknown in official sources checked. We would choose listed, code-compliant alarms first and add smart alerts second.",
+    "ecosystems": [],
+    "protocols": [
+      "Wi-Fi/app link stated; exact radio Unknown"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "LIFE-SAFETY: Treatlife states dual smoke/CO sensing, 85dB siren, push notifications, possible call/text alerts, low-battery alerts and no hub (direct to Treatlife app). Certification/listing (UL/ETL/EN), sensor type/life, battery type/backup, interconnect with other alarms, hush/test behaviour, expiry and code placement compliance are Unknown. Do not remove or replace required alarms with this unit; follow local fire/building code for number, placement (bedrooms/hallways/levels, CO near sleeping areas/fuel appliances), testing and replacement dates. App/call/text alerts depend on Wi-Fi, power, phone and Treatlife app-cloud (Tuya-platform) and can fail; the local siren and code alarms are the life-safety layer. If alarm sounds or CO is suspected, leave and call emergency services from outside. Exact-SKU Matter/HomeKit/Alexa/Google are Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Code-required listed smoke/CO alarms already installed",
+      "Placement per local code and exact manual; expiry date recorded",
+      "Wi-Fi/Treatlife app for supplementary alerts",
+      "Monthly test and battery replacement plan"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Supplementary alerts only, not a code alarm replacement",
+      "recommendation": "We would choose certified code-compliant alarms as the primary system. We recommend this only as an extra notification layer if its exact listing/manual check out.",
+      "bestFor": [
+        "Supplementary phone alerts",
+        "Combined smoke/CO sensing stated",
+        "85dB siren stated"
+      ],
+      "notFor": [
+        "Replacing required alarms",
+        "Unknown certification/interconnect",
+        "Relying on app alerts alone"
+      ]
+    },
+    "strengths": [
+      "85dB siren stated",
+      "Push and low-battery alerts stated",
+      "No hub stated"
+    ],
+    "considerations": [
+      "Certification/expiry Unknown",
+      "App-cloud failure risk",
+      "Placement/code compliance Unknown"
+    ],
+    "faqs": [
+      {
+        "question": "Can it replace my required alarms?",
+        "answer": "No. Certification and code compliance are Unknown here; keep listed code-required alarms as primary."
+      },
+      {
+        "question": "Does it need a hub?",
+        "answer": "Treatlife says no hub; add directly to the Treatlife app for alerts."
+      },
+      {
+        "question": "What if it alarms?",
+        "answer": "Leave immediately and call emergency services from outside; do not rely on app notifications."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Smoke & CO Alarm"
+      },
+      {
+        "label": "Detection",
+        "value": "Smoke and CO dual sensors stated"
+      },
+      {
+        "label": "Siren",
+        "value": "85dB stated"
+      },
+      {
+        "label": "Alerts",
+        "value": "Push notifications; call/text stated"
+      },
+      {
+        "label": "Hub",
+        "value": "None stated"
+      },
+      {
+        "label": "Battery",
+        "value": "Low-battery alert stated; type/life Unknown"
+      },
+      {
+        "label": "Certification",
+        "value": "Unknown; verify listing on exact unit"
+      },
+      {
+        "label": "Interconnect",
+        "value": "Unknown"
+      },
+      {
+        "label": "Expiry/sensor life",
+        "value": "Unknown; record from unit"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Treatlife smart sensors guide (official)",
+        "url": "https://www.treatlife.tech/blogs/buyers-guide/must-have-treatlife-smart-sensors-to-secure-your-house",
+        "official": true
+      },
+      {
+        "title": "Treatlife choosing the right device guide (official)",
+        "url": "https://www.treatlife.tech/blogs/buyers-guide/choosing-the-right-smart-home-device-guide",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0246/5601/9501/t/15/assets/smart-smoke-sensor-1698050906046_1200x.webp?v=1698050906",
+      "alt": "Treatlife smart smoke and CO alarm",
+      "sourceUrl": "https://www.treatlife.tech/blogs/buyers-guide/must-have-treatlife-smart-sensors-to-secure-your-house"
+    }
+  }
+]

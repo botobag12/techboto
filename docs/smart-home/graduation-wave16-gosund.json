@@ -1,0 +1,1500 @@
+[
+  {
+    "slug": "gosund-wp2-dual-smart-plug",
+    "title": "Gosund WP2 Dual Smart Plug",
+    "brandSlug": "gosund",
+    "productTypeSlug": "smart-plug",
+    "modelNumber": "WP2",
+    "summary": "We recommend the Gosund WP2 as our pick for two independently switched US appliances from one wall socket, because Gosund's official manual states two independent sockets, 120V input, 10A/1200W maximum, 2.4 GHz Wi-Fi and no hub. We would choose it only for modest loads within that combined ceiling, not heaters or other high-draw appliances.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi 2.4 GHz"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "US-style regional model: the official WP2 manual states 120V~, 50/60Hz, 10A Max and 1200W Max, two independent sockets, indoor use only and no humid/outdoor use. Whether 1200W is per socket or combined is not stated, so treat 1200W as the combined ceiling until the exact pack says otherwise. Energy monitoring is not stated in the manual, so it is Unknown. Gosund's official site claims Matter across its smart-socket range via OTA firmware for existing units and pre-activated on new units, but exact-SKU Matter/HomeKit for the unit you buy is Unknown until its model suffix and firmware are verified, so do not buy it for Apple Home/SmartThings on that claim alone. Remote, voice, schedule and sharing features depend on the Gosund/Smart Life/Tuya app, your account and its cloud service; behaviour during an internet or cloud outage is Unknown unless the exact manual states it. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "US 120V indoor socket; combined load within 1200W",
+      "2.4 GHz Wi-Fi; no hub stated",
+      "Gosund app account",
+      "Dry indoor location"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our dual-socket pick for modest US loads",
+      "recommendation": "We recommend it for lamps, fans and entertainment gear you want on separate schedules. We would choose a higher-rated single plug instead for any appliance approaching 1200W.",
+      "bestFor": [
+        "Two independently controlled sockets",
+        "App, schedule and voice control stated",
+        "No hub required stated"
+      ],
+      "notFor": [
+        "1200W ceiling; per-socket split Unknown",
+        "US 120V regional model only",
+        "Energy monitoring Unknown; app/cloud dependence"
+      ]
+    },
+    "strengths": [
+      "Two independently controlled sockets",
+      "App, schedule and voice control stated",
+      "No hub required stated"
+    ],
+    "considerations": [
+      "1200W ceiling; per-socket split Unknown",
+      "US 120V regional model only",
+      "Energy monitoring Unknown; app/cloud dependence"
+    ],
+    "faqs": [
+      {
+        "question": "Can each socket be controlled separately?",
+        "answer": "Yes. Gosund's manual calls them two independent sockets."
+      },
+      {
+        "question": "What load can it handle?",
+        "answer": "The manual states 10A/1200W maximum at 120V. Treat that as the combined ceiling unless your exact pack states a per-socket rating."
+      },
+      {
+        "question": "Does it support Matter or HomeKit?",
+        "answer": "Unknown for the exact unit. Gosund claims Matter across its socket range via firmware/new units, so verify model suffix and firmware before relying on it."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "WP2"
+      },
+      {
+        "label": "Sockets",
+        "value": "Two independent sockets stated"
+      },
+      {
+        "label": "Input",
+        "value": "120V~, 50/60Hz, 10A Max stated"
+      },
+      {
+        "label": "Rated power",
+        "value": "1200W Max stated; per-socket split Unknown"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "2.4 GHz only stated"
+      },
+      {
+        "label": "Hub",
+        "value": "None required stated"
+      },
+      {
+        "label": "Location",
+        "value": "Indoor, dry only stated"
+      },
+      {
+        "label": "Energy monitoring",
+        "value": "Not stated in manual; Unknown"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Gosund WP2 official manual",
+        "url": "https://manual.gosund.com/books/WP2.pdf",
+        "official": true
+      },
+      {
+        "title": "Gosund Matter rollout official announcement",
+        "url": "https://www.gosund.com/blogs/news/gosund-rolls-out-matter-support-for-all-smart-socketssubhead",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.ghomesmart.com/cdn/shop/files/0ba4b79979523901decf9195467bba31.webp?v=1789969137&width=900",
+      "alt": "Gosund WP2 Dual Smart Plug",
+      "sourceUrl": "https://www.ghomesmart.com/products/app-smartplug-wp2?variant=43924045529151"
+    }
+  },
+  {
+    "slug": "gosund-wp6-smart-plug",
+    "title": "Gosund WP6 Smart Plug",
+    "brandSlug": "gosund",
+    "productTypeSlug": "smart-plug",
+    "modelNumber": "WP6",
+    "summary": "We recommend the Gosund WP6 as our pick where a single US-style socket needs a higher stated current ceiling than Gosund's 10A plugs, because Gosund manual text states 16A maximum output and 1920W at 120V on the US version, with 2.4 GHz Wi-Fi and app/voice control. We would choose it only after verifying the exact regional plug type and rating on the unit, because WP6 manual versions differ in app name and input range.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi 2.4 GHz"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Regional variants differ: manual versions state 110-240V/60Hz or 100-240V 50/60Hz input, 16A Max output and 1920W/120V rated power, indoor/dry use only. Do not use the wide input range to justify using a US plug shape in another country; plug type, voltage and load must match your socket and appliance, and continuous-load suitability for heaters is Unknown. Energy monitoring is not stated, so it is Unknown. Gosund's official site claims Matter across its smart-socket range via OTA firmware for existing units and pre-activated on new units, but exact-SKU Matter/HomeKit for the unit you buy is Unknown until its model suffix and firmware are verified, so do not buy it for Apple Home/SmartThings on that claim alone. Remote, voice, schedule and sharing features depend on the Gosund/Smart Life/Tuya app, your account and its cloud service; behaviour during an internet or cloud outage is Unknown unless the exact manual states it. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Regional plug type and voltage verified on unit",
+      "Load within stated 16A/1920W-at-120V ceiling",
+      "2.4 GHz Wi-Fi",
+      "Gosund/Go Smart/Smart Life app account as manual directs"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our higher-current Gosund pick, exact SKU first",
+      "recommendation": "We recommend it for a single heavier appliance that stays within the verified rating. We would not choose it where the regional variant or continuous-load rating cannot be confirmed.",
+      "bestFor": [
+        "16A maximum stated in manual text",
+        "App schedules and Alexa voice control stated",
+        "Indoor/dry, flame-resistant housing stated"
+      ],
+      "notFor": [
+        "Manual versions differ; verify exact SKU",
+        "Energy monitoring Unknown",
+        "App/cloud dependence; Matter exact-SKU Unknown"
+      ]
+    },
+    "strengths": [
+      "16A maximum stated in manual text",
+      "App schedules and Alexa voice control stated",
+      "Indoor/dry, flame-resistant housing stated"
+    ],
+    "considerations": [
+      "Manual versions differ; verify exact SKU",
+      "Energy monitoring Unknown",
+      "App/cloud dependence; Matter exact-SKU Unknown"
+    ],
+    "faqs": [
+      {
+        "question": "Is it a 16A plug?",
+        "answer": "Gosund manual text states 16A Max output and 1920W/120V for the US version; verify the rating printed on your exact unit."
+      },
+      {
+        "question": "Which app does it use?",
+        "answer": "Manual versions name Go Smart, Gosund and Smart Life compatibility, so follow the manual in your box."
+      },
+      {
+        "question": "Can it run a heater continuously?",
+        "answer": "Unknown. A maximum rating is not a continuous-load guarantee; check the exact SKU rating and heater draw first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "WP6"
+      },
+      {
+        "label": "Output",
+        "value": "16A Max stated in manual text"
+      },
+      {
+        "label": "Rated power",
+        "value": "1920W/120V stated for US version"
+      },
+      {
+        "label": "Input",
+        "value": "110-240V or 100-240V depending on manual version; verify unit"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "2.4 GHz stated"
+      },
+      {
+        "label": "Location",
+        "value": "Indoor, dry only stated"
+      },
+      {
+        "label": "Energy monitoring",
+        "value": "Not stated; Unknown"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Gosund official website",
+        "url": "https://www.gosund.com",
+        "official": true
+      },
+      {
+        "title": "Gosund Matter rollout official announcement",
+        "url": "https://www.gosund.com/blogs/news/gosund-rolls-out-matter-support-for-all-smart-socketssubhead",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://static.mercdn.net/item/detail/orig/photos/m33252516849_4.jpg?1763605847",
+      "alt": "Gosund WP6 Smart Plug",
+      "sourceUrl": "https://jp.mercari.com/item/m33252516849"
+    }
+  },
+  {
+    "slug": "gosund-sp111-smart-plug",
+    "title": "Gosund SP111 Smart Plug",
+    "brandSlug": "gosund",
+    "productTypeSlug": "smart-plug",
+    "modelNumber": "SP111",
+    "summary": "We would not choose the Gosund SP111 as a specified pick yet, because Gosund manual text states 230V, 15A maximum and 3450W total output while other listings for the same model name state 16A/3680W, and newer units may be labelled EP2 instead. We recommend verifying the rating printed on the exact unit before relying on it for energy monitoring or any heavy load.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi 2.4 GHz"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "EU regional model. Rating conflict is the blocker: 15A/3450W in Gosund manual text versus 16A/3680W elsewhere, so maximum load is Unknown until the unit marking is checked. Energy monitoring is associated with this model, but accuracy and app exposure are Unknown. Indoor/dry use. Gosund's official site claims Matter across its smart-socket range via OTA firmware for existing units and pre-activated on new units, but exact-SKU Matter/HomeKit for the unit you buy is Unknown until its model suffix and firmware are verified, so do not buy it for Apple Home/SmartThings on that claim alone. Remote, voice, schedule and sharing features depend on the Gosund/Smart Life/Tuya app, your account and its cloud service; behaviour during an internet or cloud outage is Unknown unless the exact manual states it. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "EU socket; rating printed on exact unit verified",
+      "2.4 GHz Wi-Fi",
+      "Gosund/Smart Life app account",
+      "Load within verified rating only"
+    ],
+    "verdict": {
+      "stance": "insufficient-evidence",
+      "headline": "Rating conflict: verify the unit marking first",
+      "recommendation": "We recommend a plug with an unambiguous official rating instead for heavy loads. We would choose the SP111 only once its exact unit rating, plug type and energy-monitoring behaviour are confirmed.",
+      "bestFor": [
+        "EU energy-monitoring model class",
+        "App schedules and voice control",
+        "Compact single-socket format"
+      ],
+      "notFor": [
+        "15A/3450W vs 16A/3680W conflict",
+        "SP111/EP2 labelling overlap on newer units",
+        "Matter exact-SKU Unknown; app/cloud dependence"
+      ]
+    },
+    "strengths": [
+      "EU energy-monitoring model class",
+      "App schedules and voice control",
+      "Compact single-socket format"
+    ],
+    "considerations": [
+      "15A/3450W vs 16A/3680W conflict",
+      "SP111/EP2 labelling overlap on newer units",
+      "Matter exact-SKU Unknown; app/cloud dependence"
+    ],
+    "faqs": [
+      {
+        "question": "What is its maximum load?",
+        "answer": "Unknown from conflicting sources: Gosund manual text states 15A/3450W, other listings state 16A/3680W. Use the marking on your unit."
+      },
+      {
+        "question": "Does it measure energy?",
+        "answer": "Energy monitoring is associated with the SP111, but accuracy is Unknown; confirm it appears in your app for your unit."
+      },
+      {
+        "question": "Is it the same as the EP2?",
+        "answer": "Not necessarily. Some newer units carry EP2 labelling, so treat SP111 and EP2 as different exact SKUs."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "SP111"
+      },
+      {
+        "label": "Region",
+        "value": "EU plug; verify exact plug type"
+      },
+      {
+        "label": "Voltage",
+        "value": "230V stated in manual text"
+      },
+      {
+        "label": "Maximum load",
+        "value": "Unknown: 15A/3450W manual text vs 16A/3680W elsewhere"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "2.4 GHz stated"
+      },
+      {
+        "label": "Energy monitoring",
+        "value": "Associated with model; accuracy Unknown"
+      },
+      {
+        "label": "Location",
+        "value": "Indoor, dry"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Gosund official website",
+        "url": "https://www.gosund.com",
+        "official": true
+      },
+      {
+        "title": "Gosund Matter rollout official announcement",
+        "url": "https://www.gosund.com/blogs/news/gosund-rolls-out-matter-support-for-all-smart-socketssubhead",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://cdn.alza.cz/Foto/LegendFoto/photos/GoSnd14_1.jpg",
+      "alt": "Gosund smart plug range image, exact SP111 model not shown",
+      "sourceUrl": "https://electrob.ro/prize-inteligente/7215-priza-inteligenta-gosund-sp111-wi-fi-3450w-compatibila-cu-google-home-amazon-alexa-ifttt.html"
+    }
+  },
+  {
+    "slug": "gosund-sp211-dual-smart-plug",
+    "title": "Gosund SP211 Dual Smart Plug",
+    "brandSlug": "gosund",
+    "productTypeSlug": "smart-plug",
+    "modelNumber": "SP211",
+    "summary": "We recommend the Gosund SP211 as our pick for two independently controlled EU appliances with energy monitoring, because Gosund manual text states individual socket control, 16A maximum load, 3680W maximum total output and 2.4 GHz Wi-Fi. We would choose it only with the correct EU plug variant and combined load inside that total.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi 2.4 GHz"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "EU regional model; plug variant (for example side-earth Schuko versus pin-earth types) must match your country and is Unknown until the exact SKU is checked. The 3680W figure is maximum total output, not per socket. Indoor use only, not humid/outdoor locations. Energy-monitoring accuracy is Unknown. Gosund's official site claims Matter across its smart-socket range via OTA firmware for existing units and pre-activated on new units, but exact-SKU Matter/HomeKit for the unit you buy is Unknown until its model suffix and firmware are verified, so do not buy it for Apple Home/SmartThings on that claim alone. Remote, voice, schedule and sharing features depend on the Gosund/Smart Life/Tuya app, your account and its cloud service; behaviour during an internet or cloud outage is Unknown unless the exact manual states it. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Correct EU plug variant for your country",
+      "Combined load within 3680W total stated",
+      "2.4 GHz Wi-Fi",
+      "Gosund/Smart Life app account"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our EU dual-socket pick with energy monitoring",
+      "recommendation": "We recommend it where two EU appliances need separate schedules and consumption visibility. We would not choose it for non-EU sockets or combined loads near the total ceiling without verification.",
+      "bestFor": [
+        "Two sockets controlled individually stated",
+        "Energy monitoring stated",
+        "16A/3680W total maximum stated"
+      ],
+      "notFor": [
+        "EU plug variant must match country",
+        "3680W is total, not per socket",
+        "Monitoring accuracy Unknown; app/cloud dependence"
+      ]
+    },
+    "strengths": [
+      "Two sockets controlled individually stated",
+      "Energy monitoring stated",
+      "16A/3680W total maximum stated"
+    ],
+    "considerations": [
+      "EU plug variant must match country",
+      "3680W is total, not per socket",
+      "Monitoring accuracy Unknown; app/cloud dependence"
+    ],
+    "faqs": [
+      {
+        "question": "Can the sockets be controlled separately?",
+        "answer": "Yes, Gosund manual text states each socket can be controlled individually."
+      },
+      {
+        "question": "Is 3680W per socket?",
+        "answer": "No. It is stated as maximum total power output."
+      },
+      {
+        "question": "Does it support Matter?",
+        "answer": "Unknown for the exact unit despite Gosund's range-wide Matter claim; verify suffix and firmware."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "SP211"
+      },
+      {
+        "label": "Sockets",
+        "value": "Two, individually controlled stated"
+      },
+      {
+        "label": "Maximum load",
+        "value": "16A Max stated"
+      },
+      {
+        "label": "Maximum total output",
+        "value": "3680W stated"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "802.11 b/g/n 2.4 GHz only stated"
+      },
+      {
+        "label": "Energy monitoring",
+        "value": "Stated; accuracy Unknown"
+      },
+      {
+        "label": "Location",
+        "value": "Indoor only stated"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Gosund official website",
+        "url": "https://www.gosund.com",
+        "official": true
+      },
+      {
+        "title": "Gosund Matter rollout official announcement",
+        "url": "https://www.gosund.com/blogs/news/gosund-rolls-out-matter-support-for-all-smart-socketssubhead",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://cdn3.botland.store/122223-large_default/tuya-double-smart-wifi-plug-with-energy-measurement-3500w-white-gosund-sp211.jpg",
+      "alt": "Gosund SP211 Dual Smart Plug",
+      "sourceUrl": "https://botland.store/brand/585-gosund"
+    }
+  },
+  {
+    "slug": "gosund-ep2-smart-plug",
+    "title": "Gosund EP2 Smart Plug",
+    "brandSlug": "gosund",
+    "productTypeSlug": "smart-plug",
+    "modelNumber": "EP2",
+    "summary": "We would not choose the Gosund EP2 by model name alone, because the Gosund manual states 230V, 10A maximum and 2300W maximum, while EP2-MT Matter and other EP2 variants with different ratings and ecosystems also exist. We recommend it only once the exact suffix, rating and platform support of the unit are confirmed.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi 2.4 GHz"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "EU regional model. Exact suffix decides everything: plain EP2 manual text states 230V~50/60Hz, 10A Max, 2300W Max, 2.4 GHz Wi-Fi, voice/app/schedule control and no hub; EP2-MT is a Matter variant and other listings state different currents, so rating, energy monitoring and Matter/HomeKit are Unknown for an unspecified EP2. Gosund's official site claims Matter across its smart-socket range via OTA firmware for existing units and pre-activated on new units, but exact-SKU Matter/HomeKit for the unit you buy is Unknown until its model suffix and firmware are verified, so do not buy it for Apple Home/SmartThings on that claim alone. Remote, voice, schedule and sharing features depend on the Gosund/Smart Life/Tuya app, your account and its cloud service; behaviour during an internet or cloud outage is Unknown unless the exact manual states it. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Exact EP2 suffix verified (plain, -MT or other)",
+      "EU socket and load within unit rating",
+      "2.4 GHz Wi-Fi",
+      "App account matching the variant"
+    ],
+    "verdict": {
+      "stance": "insufficient-evidence",
+      "headline": "Exact EP2 suffix decides rating and Matter",
+      "recommendation": "We recommend buying a specifically named EP2 variant with its rating and ecosystem printed on the listing/pack. We would not choose an unspecified EP2 for Matter, HomeKit or a load above 2300W.",
+      "bestFor": [
+        "Compact EU format",
+        "Plain EP2 manual: 10A/2300W, no hub",
+        "Matter exists on EP2-MT variant"
+      ],
+      "notFor": [
+        "Suffix variants differ in rating/ecosystem",
+        "Energy monitoring Unknown on plain EP2 manual",
+        "App/cloud dependence"
+      ]
+    },
+    "strengths": [
+      "Compact EU format",
+      "Plain EP2 manual: 10A/2300W, no hub",
+      "Matter exists on EP2-MT variant"
+    ],
+    "considerations": [
+      "Suffix variants differ in rating/ecosystem",
+      "Energy monitoring Unknown on plain EP2 manual",
+      "App/cloud dependence"
+    ],
+    "faqs": [
+      {
+        "question": "Does the EP2 support Matter/HomeKit?",
+        "answer": "Only a specifically named Matter variant such as EP2-MT should be assumed to; plain EP2 Matter/HomeKit is Unknown."
+      },
+      {
+        "question": "What load can it handle?",
+        "answer": "Plain EP2 manual text states 10A/2300W maximum at 230V; other variants differ, so check your unit."
+      },
+      {
+        "question": "Does it measure energy?",
+        "answer": "Unknown for plain EP2 from its manual feature list; confirm on the exact variant."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "EP2 (suffix variants exist)"
+      },
+      {
+        "label": "Plain EP2 rating",
+        "value": "230V~50/60Hz, 10A Max, 2300W Max stated"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "2.4 GHz stated"
+      },
+      {
+        "label": "Hub",
+        "value": "None required stated for plain EP2"
+      },
+      {
+        "label": "Matter/HomeKit",
+        "value": "Unknown unless exact Matter variant"
+      },
+      {
+        "label": "Energy monitoring",
+        "value": "Unknown for plain EP2"
+      },
+      {
+        "label": "Location",
+        "value": "Indoor, dry"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Gosund official website",
+        "url": "https://www.gosund.com",
+        "official": true
+      },
+      {
+        "title": "Gosund Matter rollout official announcement",
+        "url": "https://www.gosund.com/blogs/news/gosund-rolls-out-matter-support-for-all-smart-socketssubhead",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://cdn.alza.cz/Foto/LegendFoto/photos/GoSnd14_1.jpg",
+      "alt": "Gosund EP2 Smart Plug",
+      "sourceUrl": "https://m.alza.sk/gosund-wifi-smart-plug-ep2-4-pack-d6733246.htm"
+    }
+  },
+  {
+    "slug": "gosund-ep8-smart-plug",
+    "title": "Gosund EP8 Smart Plug",
+    "brandSlug": "gosund",
+    "productTypeSlug": "smart-plug",
+    "modelNumber": "EP8",
+    "summary": "We would not choose the Gosund EP8 by model name alone, because Gosund manual text for EP8 states 230V, 16A maximum and 3680W maximum, while EP8-M is a Xiaomi-app variant with a different ecosystem. We recommend confirming the exact suffix and app before buying it for Alexa/Google or energy monitoring.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi 2.4 GHz"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "EU regional model. Plain EP8 manual text states 230V~50/60Hz, 16A Max, 3680W Max and 2.4 GHz Wi-Fi; EP8-M listings state Xiaomi Home compatibility and energy monitoring, which must not be transferred to plain EP8. Energy monitoring, child lock and button lock on plain EP8 are Unknown. Gosund's official site claims Matter across its smart-socket range via OTA firmware for existing units and pre-activated on new units, but exact-SKU Matter/HomeKit for the unit you buy is Unknown until its model suffix and firmware are verified, so do not buy it for Apple Home/SmartThings on that claim alone. Remote, voice, schedule and sharing features depend on the Gosund/Smart Life/Tuya app, your account and its cloud service; behaviour during an internet or cloud outage is Unknown unless the exact manual states it. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Exact suffix verified: EP8 versus EP8-M",
+      "EU socket; load within unit rating",
+      "2.4 GHz Wi-Fi",
+      "App account matching the variant"
+    ],
+    "verdict": {
+      "stance": "insufficient-evidence",
+      "headline": "EP8 versus EP8-M: ecosystem must be named",
+      "recommendation": "We recommend a variant whose app and rating are explicitly stated. We would choose plain EP8 only after confirming Alexa/Google control and any energy monitoring on that exact unit.",
+      "bestFor": [
+        "16A/3680W maximum stated for EP8",
+        "Compact EU format",
+        "Schedules/timers in app class"
+      ],
+      "notFor": [
+        "EP8-M Xiaomi variant confusion",
+        "Energy monitoring Unknown on plain EP8",
+        "Matter exact-SKU Unknown; app/cloud dependence"
+      ]
+    },
+    "strengths": [
+      "16A/3680W maximum stated for EP8",
+      "Compact EU format",
+      "Schedules/timers in app class"
+    ],
+    "considerations": [
+      "EP8-M Xiaomi variant confusion",
+      "Energy monitoring Unknown on plain EP8",
+      "Matter exact-SKU Unknown; app/cloud dependence"
+    ],
+    "faqs": [
+      {
+        "question": "Does it work with Alexa and Google?",
+        "answer": "That is the plain EP8 expectation, but EP8-M is a Xiaomi variant, so verify the suffix on your unit."
+      },
+      {
+        "question": "What load can it handle?",
+        "answer": "EP8 manual text states 16A/3680W maximum at 230V; verify the unit marking."
+      },
+      {
+        "question": "Does it measure energy?",
+        "answer": "Unknown for plain EP8; energy monitoring is stated for EP8-M listings and must not be assumed."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "EP8 (EP8-M variant exists)"
+      },
+      {
+        "label": "Rating",
+        "value": "230V~50/60Hz, 16A Max, 3680W Max stated"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "2.4 GHz stated"
+      },
+      {
+        "label": "App",
+        "value": "Gosund/Smart Life class for EP8; Xiaomi for EP8-M"
+      },
+      {
+        "label": "Energy monitoring",
+        "value": "Unknown for plain EP8"
+      },
+      {
+        "label": "Location",
+        "value": "Indoor, dry"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Gosund official website",
+        "url": "https://www.gosund.com",
+        "official": true
+      },
+      {
+        "title": "Gosund Matter rollout official announcement",
+        "url": "https://www.gosund.com/blogs/news/gosund-rolls-out-matter-support-for-all-smart-socketssubhead",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://gomagcdn.ro/domains3/casesmartrai.ro/files/product/large/priza-smart-wifi-gosund-ep8-16a-control-aplicatie-284567.png",
+      "alt": "Gosund EP8 Smart Plug",
+      "sourceUrl": "https://www.casesmartrai.ro/prize-si-relee-smart/priza-smart-wifi-gosund-ep8-16a-control-aplicatie.html"
+    }
+  },
+  {
+    "slug": "gosund-sp6-smart-plug-usb-c",
+    "title": "Gosund SP6 Smart Plug with USB-C",
+    "brandSlug": "gosund",
+    "productTypeSlug": "smart-plug",
+    "modelNumber": "SP6",
+    "summary": "We recommend the Gosund SP6 as our pick where one EU socket should switch an appliance and charge USB devices, because Gosund manual text states 230V input, 16A maximum output, USB-C plus USB-A with 20W maximum total USB output and 2.4 GHz Wi-Fi. We would choose it only within those ceilings and with the correct EU plug type.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi 2.4 GHz"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "EU regional model; verify plug type. Manual text states USB ports total 20W Max shared, with USB-C up to 20W and USB-A up to 20W individually, so simultaneous fast charging of two devices is limited. Whether USB ports are app-switched or always on, and energy-monitoring accuracy, are Unknown. Gosund's official site claims Matter across its smart-socket range via OTA firmware for existing units and pre-activated on new units, but exact-SKU Matter/HomeKit for the unit you buy is Unknown until its model suffix and firmware are verified, so do not buy it for Apple Home/SmartThings on that claim alone. Remote, voice, schedule and sharing features depend on the Gosund/Smart Life/Tuya app, your account and its cloud service; behaviour during an internet or cloud outage is Unknown unless the exact manual states it. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "EU socket; appliance load within 16A stated ceiling",
+      "USB charging within 20W total stated",
+      "2.4 GHz Wi-Fi",
+      "Gosund app account"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our EU plug-plus-USB-charging pick",
+      "recommendation": "We recommend it by a desk or bedside where socket switching plus 20W USB charging is enough. We would not choose it for laptop-class USB-C charging above 20W or non-EU sockets.",
+      "bestFor": [
+        "USB-C and USB-A charging stated",
+        "16A maximum socket output stated",
+        "App pairing and Alexa connection stated"
+      ],
+      "notFor": [
+        "20W USB total is shared",
+        "USB switching behaviour Unknown",
+        "Energy-monitoring accuracy Unknown; app/cloud dependence"
+      ]
+    },
+    "strengths": [
+      "USB-C and USB-A charging stated",
+      "16A maximum socket output stated",
+      "App pairing and Alexa connection stated"
+    ],
+    "considerations": [
+      "20W USB total is shared",
+      "USB switching behaviour Unknown",
+      "Energy-monitoring accuracy Unknown; app/cloud dependence"
+    ],
+    "faqs": [
+      {
+        "question": "How fast is USB-C charging?",
+        "answer": "Manual text states USB-C up to 20W, with 20W maximum across both USB ports combined."
+      },
+      {
+        "question": "Can both USB ports fast-charge at once?",
+        "answer": "No, not at full rate: the stated USB total is 20W maximum shared."
+      },
+      {
+        "question": "Does it measure energy?",
+        "answer": "Energy monitoring is associated with this model, but accuracy is Unknown; confirm in your app."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "SP6"
+      },
+      {
+        "label": "Input",
+        "value": "230V, 50/60Hz stated"
+      },
+      {
+        "label": "Socket output",
+        "value": "16A Max stated"
+      },
+      {
+        "label": "USB",
+        "value": "USB-C + USB-A, 20W Max total stated"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "802.11 b/g/n 2.4 GHz only stated"
+      },
+      {
+        "label": "Material",
+        "value": "PC V0 fireproof stated"
+      },
+      {
+        "label": "Energy monitoring",
+        "value": "Associated with model; accuracy Unknown"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Gosund official website",
+        "url": "https://www.gosund.com",
+        "official": true
+      },
+      {
+        "title": "Gosund Matter rollout official announcement",
+        "url": "https://www.gosund.com/blogs/news/gosund-rolls-out-matter-support-for-all-smart-socketssubhead",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.officedepot.hu/Gosund_SP6_16A_USB_C_20W_Tuya_intelligens_WiFi_Bluetooth_aljzat-i42191352.jpg",
+      "alt": "Gosund SP6 Smart Plug with USB-C",
+      "sourceUrl": "https://www.officedepot.hu/intelligens-dugalj/gosund-sp6-16a-usb-c-20w-tuya-intelligens-wifi-bluetooth-aljzat-p468320.html"
+    }
+  },
+  {
+    "slug": "gosund-wb4-smart-bulb",
+    "title": "Gosund WB4 Smart Bulb",
+    "brandSlug": "gosund",
+    "productTypeSlug": "smart-bulb",
+    "modelNumber": "WB4",
+    "summary": "We recommend the Gosund WB4 as our pick for an E27 fixture wanting RGB plus white colour control in the Gosund app, because Gosund manual text states E27 cap, 8W, 800 lumens, RGB+W and 100-240V input. We would choose it only as the exact base/voltage SKU for your fixture, because US A19/E26-style WB4 variants also exist.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi 2.4 GHz"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Base type is regional: manual text states E27, while US listings describe A19 bulbs, so fitting and voltage marking on the exact pack decide compatibility. Dim in the app/voice and leave the wall switch on; wall-dimmer compatibility is Unknown. Colour temperature range, CRI and enclosed/outdoor fixture suitability are Unknown. Exact-SKU Matter/HomeKit are Unknown. Remote, voice, schedule and sharing features depend on the Gosund/Smart Life/Tuya app, your account and its cloud service; behaviour during an internet or cloud outage is Unknown unless the exact manual states it. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Exact base type (E27 manual version) and voltage verified",
+      "2.4 GHz Wi-Fi",
+      "Gosund app account",
+      "Wall switch left on; no assumed wall dimmer"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our E27 RGB+W pick, base type first",
+      "recommendation": "We recommend it for indoor E27 lamps where 800 stated lumens fits the room. We would choose a different SKU for E26/B22 fittings or wall-dimmer circuits.",
+      "bestFor": [
+        "800 lumens stated",
+        "RGB+W colour stated",
+        "Scenes, timer and dimming stated"
+      ],
+      "notFor": [
+        "Regional base variants exist",
+        "Wall-dimmer compatibility Unknown",
+        "CCT/CRI Unknown; app/cloud dependence"
+      ]
+    },
+    "strengths": [
+      "800 lumens stated",
+      "RGB+W colour stated",
+      "Scenes, timer and dimming stated"
+    ],
+    "considerations": [
+      "Regional base variants exist",
+      "Wall-dimmer compatibility Unknown",
+      "CCT/CRI Unknown; app/cloud dependence"
+    ],
+    "faqs": [
+      {
+        "question": "What fitting is it?",
+        "answer": "Gosund manual text states E27; US WB4 variants differ, so check the pack."
+      },
+      {
+        "question": "How bright is it?",
+        "answer": "Manual text states 800 lumens, 8W, 75W incandescent equivalent."
+      },
+      {
+        "question": "Can I use a wall dimmer?",
+        "answer": "Unknown. Dim in the app or by voice and leave the switch on."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "WB4"
+      },
+      {
+        "label": "Cap type",
+        "value": "E27 stated in manual text; regional variants exist"
+      },
+      {
+        "label": "Power",
+        "value": "8W stated"
+      },
+      {
+        "label": "Brightness",
+        "value": "800 lumens stated"
+      },
+      {
+        "label": "Colour",
+        "value": "RGB+W stated"
+      },
+      {
+        "label": "Input",
+        "value": "100-240V 50/60Hz stated"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "802.11 b/g/n 2.4 GHz stated"
+      },
+      {
+        "label": "Wall dimmer",
+        "value": "Unknown"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Gosund official website",
+        "url": "https://www.gosund.com",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://images.pexels.com/photos/4790266/pexels-photo-4790266.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "alt": "Illustrative smart-home image, not the exact Gosund WB4 Smart Bulb product",
+      "sourceUrl": "https://www.pexels.com/photo/4790266/"
+    }
+  },
+  {
+    "slug": "gosund-sl2-smart-light-strip",
+    "title": "Gosund SL2 Smart Light Strip",
+    "brandSlug": "gosund",
+    "productTypeSlug": "smart-lighting",
+    "modelNumber": "SL2",
+    "summary": "We recommend the Gosund SL2 as our pick for a 5m indoor RGB accent run in the Gosund/Tuya app, because listings of the Gosund manual class state 5m length, 12V/1A supply and 2.4 GHz Wi-Fi with Alexa/Google control. We would choose it only with the correct regional power-supply plug and without assuming RGBIC segment effects, which belong to a similarly named Nitebird SL2.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi 2.4 GHz"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Regional power-supply plug/voltage, cut points, extension, IP rating, brightness and music-sync behaviour are Unknown for the exact Gosund SL2 kit until its pack/manual is checked. Do not transfer RGBIC claims from Nitebird SL2. Indoor/dry use unless the exact kit states otherwise. Exact-SKU Matter/HomeKit are Unknown. Remote, voice, schedule and sharing features depend on the Gosund/Smart Life/Tuya app, your account and its cloud service; behaviour during an internet or cloud outage is Unknown unless the exact manual states it. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "5m run measured; regional power supply verified",
+      "Indoor dry mounting surface",
+      "2.4 GHz Wi-Fi",
+      "Gosund/Tuya app account"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our 5m RGB accent pick, not RGBIC",
+      "recommendation": "We recommend it for shelves, desks and TV backlighting where whole-strip RGB colour is enough. We would not choose it outdoors or where segmented RGBIC effects are required.",
+      "bestFor": [
+        "5m kit stated",
+        "RGB colour with app/voice control",
+        "12V/1A supply class stated"
+      ],
+      "notFor": [
+        "RGBIC not verified for Gosund SL2",
+        "Cut/extend/IP rating Unknown",
+        "Regional PSU plug Unknown; app/cloud dependence"
+      ]
+    },
+    "strengths": [
+      "5m kit stated",
+      "RGB colour with app/voice control",
+      "12V/1A supply class stated"
+    ],
+    "considerations": [
+      "RGBIC not verified for Gosund SL2",
+      "Cut/extend/IP rating Unknown",
+      "Regional PSU plug Unknown; app/cloud dependence"
+    ],
+    "faqs": [
+      {
+        "question": "Is it RGBIC with segment effects?",
+        "answer": "Unknown for Gosund SL2; RGBIC is stated for Nitebird SL2, a different listing. Assume whole-strip RGB."
+      },
+      {
+        "question": "How long is it?",
+        "answer": "The Gosund SL2 kit is stated as 5m with a 12V/1A supply class; verify your kit."
+      },
+      {
+        "question": "Can it go outdoors?",
+        "answer": "Unknown rating, so treat it as indoor/dry only."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "SL2"
+      },
+      {
+        "label": "Length",
+        "value": "5m stated for Gosund kit"
+      },
+      {
+        "label": "Colour",
+        "value": "RGB stated; RGBIC Unknown"
+      },
+      {
+        "label": "Power supply",
+        "value": "12V/1A class stated; regional plug Unknown"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "2.4 GHz stated"
+      },
+      {
+        "label": "Cut/extend",
+        "value": "Unknown"
+      },
+      {
+        "label": "IP rating",
+        "value": "Unknown; indoor/dry assumed"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Gosund official website",
+        "url": "https://www.gosund.com",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://s.filtro.ro/products/md/88/2288-3859-banda-led-smart-cu-wifi-gosund-sl2-kit-de-5-metri-cu-controler-si-alimentator-rgb-conectare-in-aplicatie-tuya-smart.webp",
+      "alt": "Gosund SL2 Smart Light Strip",
+      "sourceUrl": "https://filtro.ro/bg/pametna-led-lenta-s-wifi-gosund-sl2-rgb-komplekt-5-metra-s-kontroler-i-zaxranvane-svierzvane-prez-prilozenieto-tuya-smart"
+    }
+  },
+  {
+    "slug": "gosund-sb1-smart-power-strip",
+    "title": "Gosund SB1 Smart Power Strip",
+    "brandSlug": "gosund",
+    "productTypeSlug": "smart-plug",
+    "modelNumber": "SB1",
+    "summary": "We would not choose the Gosund SB1 as a specified pick yet, because no official Gosund manual or product page for SB1 was found in sources checked to verify outlet count, USB output, regional plug type or total load rating. We recommend a power strip with an official rating instead until those exact-SKU details are confirmed.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi 2.4 GHz"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Outlet count, individually-controlled versus grouped outlets, USB count/output, surge protection, cable length, regional plug/voltage and maximum total load are all Unknown from official Gosund sources checked; retailer wattage claims must not be relied on. Gosund's official site claims Matter across its smart-socket range via OTA firmware for existing units and pre-activated on new units, but exact-SKU Matter/HomeKit for the unit you buy is Unknown until its model suffix and firmware are verified, so do not buy it for Apple Home/SmartThings on that claim alone. Remote, voice, schedule and sharing features depend on the Gosund/Smart Life/Tuya app, your account and its cloud service; behaviour during an internet or cloud outage is Unknown unless the exact manual states it. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Exact SB1 SKU, region and total load verified from pack/manual",
+      "2.4 GHz Wi-Fi",
+      "Gosund/Smart Life app account",
+      "Combined load within verified rating only"
+    ],
+    "verdict": {
+      "stance": "insufficient-evidence",
+      "headline": "No official SB1 rating found: verify before buying",
+      "recommendation": "We recommend choosing a strip with a published official total-load and USB specification. We would choose the SB1 only after confirming outlet control, USB output and regional rating.",
+      "bestFor": [
+        "Smart-strip concept with app control class",
+        "USB charging associated with model",
+        "Individual outlet control associated with model"
+      ],
+      "notFor": [
+        "No official manual/page found",
+        "Total load and USB output Unknown",
+        "Regional plug Unknown; app/cloud dependence"
+      ]
+    },
+    "strengths": [
+      "Smart-strip concept with app control class",
+      "USB charging associated with model",
+      "Individual outlet control associated with model"
+    ],
+    "considerations": [
+      "No official manual/page found",
+      "Total load and USB output Unknown",
+      "Regional plug Unknown; app/cloud dependence"
+    ],
+    "faqs": [
+      {
+        "question": "How many outlets and USB ports does it have?",
+        "answer": "Unknown from official Gosund sources checked; verify the exact SKU pack."
+      },
+      {
+        "question": "What total load can it handle?",
+        "answer": "Unknown officially. Do not rely on retailer wattage claims for heaters or combined heavy loads."
+      },
+      {
+        "question": "Are outlets controlled individually?",
+        "answer": "Associated with the model, but Unknown for the exact SKU until confirmed."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "SB1"
+      },
+      {
+        "label": "Type",
+        "value": "Wi-Fi smart power strip"
+      },
+      {
+        "label": "Outlets",
+        "value": "Count/control Unknown officially"
+      },
+      {
+        "label": "USB",
+        "value": "Count/output Unknown officially"
+      },
+      {
+        "label": "Total load",
+        "value": "Unknown officially"
+      },
+      {
+        "label": "Region/voltage",
+        "value": "Unknown; verify exact SKU"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "2.4 GHz class; verify exact SKU"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Gosund official website",
+        "url": "https://www.gosund.com",
+        "official": true
+      },
+      {
+        "title": "Gosund Matter rollout official announcement",
+        "url": "https://www.gosund.com/blogs/news/gosund-rolls-out-matter-support-for-all-smart-socketssubhead",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://gcs.rimg.com.tw/g4/124/660/tamicadoh60/b/df/e7/22543242975207_825.jpg",
+      "alt": "Gosund SB1 Smart Power Strip",
+      "sourceUrl": "https://www.ruten.com.tw/item/22543242975207/"
+    }
+  },
+  {
+    "slug": "gosund-sw2-smart-light-switch",
+    "title": "Gosund SW2 Smart Light Switch",
+    "brandSlug": "gosund",
+    "productTypeSlug": "smart-switch",
+    "modelNumber": "SW2",
+    "summary": "We would not choose the Gosund SW2 as a specified pick yet, because SW2 is described both as a smart light switch and as a dimmer switch, and no official Gosund manual was found in sources checked to verify neutral requirement, gang count, load limits or regional wiring. We recommend confirming the exact variant with a qualified electrician before buying.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi 2.4 GHz"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Identity and wiring are the blockers: on/off versus dimmer function, neutral-wire requirement, single-pole/3-way suitability, LED/incandescent load limits, voltage and wall-box fit are Unknown for an unspecified SW2. Incorrect installation can be dangerous or illegal; use a qualified electrician and local rules. Exact-SKU Matter/HomeKit are Unknown. Remote, voice, schedule and sharing features depend on the Gosund/Smart Life/Tuya app, your account and its cloud service; behaviour during an internet or cloud outage is Unknown unless the exact manual states it. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Exact SW2 variant and function verified",
+      "Neutral/load/wiring confirmed by qualified electrician",
+      "Regional voltage and wall-box fit verified",
+      "2.4 GHz Wi-Fi and app account"
+    ],
+    "verdict": {
+      "stance": "insufficient-evidence",
+      "headline": "Switch or dimmer? Exact SW2 variant first",
+      "recommendation": "We recommend a switch/dimmer with an official wiring manual for your region instead. We would choose the SW2 only after its function, neutral requirement and load limits are confirmed.",
+      "bestFor": [
+        "App and voice control class",
+        "Wall-switch form factor",
+        "Schedules/timers class"
+      ],
+      "notFor": [
+        "Switch-versus-dimmer identity conflict",
+        "Neutral and load limits Unknown",
+        "Regional wiring Unknown; app/cloud dependence"
+      ]
+    },
+    "strengths": [
+      "App and voice control class",
+      "Wall-switch form factor",
+      "Schedules/timers class"
+    ],
+    "considerations": [
+      "Switch-versus-dimmer identity conflict",
+      "Neutral and load limits Unknown",
+      "Regional wiring Unknown; app/cloud dependence"
+    ],
+    "faqs": [
+      {
+        "question": "Is the SW2 a switch or a dimmer?",
+        "answer": "Both descriptions exist for SW2, so the exact variant must be named before buying."
+      },
+      {
+        "question": "Does it need a neutral wire?",
+        "answer": "Unknown for the exact SW2 variant; have an electrician check your wall box."
+      },
+      {
+        "question": "What load can it handle?",
+        "answer": "Unknown officially for an unspecified SW2; do not assume LED or incandescent limits."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "SW2 (variant Unknown)"
+      },
+      {
+        "label": "Function",
+        "value": "Switch versus dimmer conflict; Unknown"
+      },
+      {
+        "label": "Neutral wire",
+        "value": "Unknown"
+      },
+      {
+        "label": "Load limits",
+        "value": "Unknown"
+      },
+      {
+        "label": "Voltage/region",
+        "value": "Unknown; verify exact SKU"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "2.4 GHz class; verify exact SKU"
+      },
+      {
+        "label": "Installation",
+        "value": "Qualified electrician recommended"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Gosund official website",
+        "url": "https://www.gosund.com",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://media.doitcenter.com.pa/media/catalog/product/1/5/15525041_bf513isaybniivpa.jpg?quality=85&fit=bounds&height=&width=",
+      "alt": "Gosund SW2 Smart Light Switch",
+      "sourceUrl": "https://www.doitcenter.com.pa/productos/dimmer-smart-440w-alexa-app-gosund-smart-control-sw2-1552504"
+    }
+  },
+  {
+    "slug": "gosund-s5-water-leak-sensor",
+    "title": "Gosund S5 Water Leak Sensor",
+    "brandSlug": "gosund",
+    "productTypeSlug": "leak-detector",
+    "modelNumber": "S5",
+    "summary": "We recommend the Gosund S5 as our pick for app leak alerts under sinks and appliances, because Gosund manual text states a 1m sensor cable, two AAA alkaline batteries and 2.4 GHz Wi-Fi. We would choose it as an alerting aid only, not as flood prevention or a substitute for fixing plumbing.",
+    "ecosystems": [],
+    "protocols": [
+      "Wi-Fi 2.4 GHz"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Battery-powered Wi-Fi sensor; app alerts depend on 2.4 GHz Wi-Fi coverage at the sensor location, the Gosund app/account and cloud notification delivery. Audible alarm volume, IP rating, battery life in time units and Alexa/Google/HomeKit/Matter support are Unknown. Placement must put the probe where water actually collects. Remote, voice, schedule and sharing features depend on the Gosund/Smart Life/Tuya app, your account and its cloud service; behaviour during an internet or cloud outage is Unknown unless the exact manual states it. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "2.4 GHz Wi-Fi coverage at probe location",
+      "Two AAA alkaline batteries",
+      "Gosund app account with notifications enabled",
+      "Probe placed at lowest leak-prone point"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our app leak-alert pick, placement permitting",
+      "recommendation": "We recommend it under washing machines, dishwashers and sinks where the 1m cable reaches the likely puddle point. We would not choose it where Wi-Fi is weak or an audible alarm is the main requirement.",
+      "bestFor": [
+        "1m sensor cable stated",
+        "AAA battery powered stated",
+        "App alerts for leak-prone appliances"
+      ],
+      "notFor": [
+        "Audible alarm/IP rating Unknown",
+        "Battery life in months Unknown",
+        "Cloud notification dependence"
+      ]
+    },
+    "strengths": [
+      "1m sensor cable stated",
+      "AAA battery powered stated",
+      "App alerts for leak-prone appliances"
+    ],
+    "considerations": [
+      "Audible alarm/IP rating Unknown",
+      "Battery life in months Unknown",
+      "Cloud notification dependence"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a hub?",
+        "answer": "Manual text describes direct 2.4 GHz Wi-Fi setup; no hub is stated."
+      },
+      {
+        "question": "How is it powered?",
+        "answer": "Two AAA alkaline batteries are stated in manual text."
+      },
+      {
+        "question": "Will it stop a flood?",
+        "answer": "No. It alerts through the app; it does not shut off water."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "S5"
+      },
+      {
+        "label": "Sensor cable",
+        "value": "1m stated"
+      },
+      {
+        "label": "Battery",
+        "value": "2 x AAA alkaline stated"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "2.4 GHz IEEE 802.11b/g/n stated"
+      },
+      {
+        "label": "Size",
+        "value": "71 x 25 x 20mm stated"
+      },
+      {
+        "label": "Audible alarm",
+        "value": "Unknown"
+      },
+      {
+        "label": "IP rating",
+        "value": "Unknown"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Gosund official website",
+        "url": "https://www.gosund.com",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.powerplanetonline.com/cdnassets/gosund_s5_blanco_001_ad_l.jpg",
+      "alt": "Gosund S5 Water Leak Sensor",
+      "sourceUrl": "https://www.powerplanetonline.com/pt/s5-gosund"
+    }
+  },
+  {
+    "slug": "gosund-s6-temperature-humidity-sensor",
+    "title": "Gosund S6 Temperature and Humidity Sensor",
+    "brandSlug": "gosund",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "S6",
+    "summary": "We recommend the Gosund S6 as our pick for room temperature and humidity history with a local display, because Gosund manual text states -9.9 to 60C temperature range, 0-99% RH humidity range and three AAA batteries. We would choose it for comfort monitoring, not precision or safety-critical measurement.",
+    "ecosystems": [],
+    "protocols": [
+      "Wi-Fi 2.4 GHz"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Stated accuracy is plus/minus 1C and plus/minus 5% RH, so it is not a calibrated instrument. Readings need about 30 minutes after setup to settle per manual text. Alexa/Google/HomeKit/Matter support, display backlight, battery life and alert thresholds are Unknown. Remote, voice, schedule and sharing features depend on the Gosund/Smart Life/Tuya app, your account and its cloud service; behaviour during an internet or cloud outage is Unknown unless the exact manual states it. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "2.4 GHz Wi-Fi coverage",
+      "Three AAA alkaline batteries",
+      "Gosund app account",
+      "Indoor placement away from direct heat/sun"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our display-plus-history comfort sensor pick",
+      "recommendation": "We recommend it for bedrooms, nurseries and storage rooms where trends matter more than laboratory accuracy. We would not choose it for medical, archival or safety-critical control.",
+      "bestFor": [
+        "Temperature and humidity in one sensor",
+        "Local display plus app history class",
+        "Stated ranges cover normal rooms"
+      ],
+      "notFor": [
+        "Accuracy only +/-1C and +/-5% RH stated",
+        "Voice-platform support Unknown",
+        "Battery life Unknown; app/cloud dependence"
+      ]
+    },
+    "strengths": [
+      "Temperature and humidity in one sensor",
+      "Local display plus app history class",
+      "Stated ranges cover normal rooms"
+    ],
+    "considerations": [
+      "Accuracy only +/-1C and +/-5% RH stated",
+      "Voice-platform support Unknown",
+      "Battery life Unknown; app/cloud dependence"
+    ],
+    "faqs": [
+      {
+        "question": "How accurate is it?",
+        "answer": "Manual text states plus/minus 1C temperature and plus/minus 5% RH humidity accuracy."
+      },
+      {
+        "question": "How is it powered?",
+        "answer": "Three AAA alkaline batteries are stated."
+      },
+      {
+        "question": "Does it work with Alexa or Google?",
+        "answer": "Unknown from sources checked; treat it as Gosund-app monitoring."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "S6"
+      },
+      {
+        "label": "Temperature range",
+        "value": "-9.9C to 60C stated"
+      },
+      {
+        "label": "Temperature accuracy",
+        "value": "+/-1C stated"
+      },
+      {
+        "label": "Humidity range",
+        "value": "0% to 99% RH stated"
+      },
+      {
+        "label": "Humidity accuracy",
+        "value": "+/-5% RH stated"
+      },
+      {
+        "label": "Battery",
+        "value": "3 x AAA alkaline stated"
+      },
+      {
+        "label": "Size",
+        "value": "56 x 56 x 23mm stated"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "2.4 GHz IEEE 802.11b/g/n stated"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Gosund official website",
+        "url": "https://www.gosund.com",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://images.mironet.cz/foto/w3/50144625/6a9205d096b82.jpeg.add.webp",
+      "alt": "Gosund S6 Temperature and Humidity Sensor",
+      "sourceUrl": "https://www.mironet.cz/gosund-s6-senzor-teploty-a-vlhkosti-lcd-displej-wifi-tuya-99-az-60-c+dp994909/"
+    }
+  },
+  {
+    "slug": "gosund-ipc2-smart-camera",
+    "title": "Gosund IPC2 Smart Camera",
+    "brandSlug": "gosund",
+    "productTypeSlug": "security-camera",
+    "modelNumber": "IPC2",
+    "summary": "We would not choose the Gosund IPC2 as a specified pick yet, because no official Gosund manual or product page was found in sources checked to verify resolution, pan/tilt range, storage, power supply or cloud/privacy terms for the exact SKU. We recommend a camera with published official specifications and storage terms instead until those are confirmed.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi 2.4 GHz"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Resolution, field of view, night-vision range, two-way audio, motion/sound detection, microSD capacity, cloud recording terms, power adapter region, Alexa/Google display support and privacy/data-retention terms are Unknown from official Gosund sources checked; retailer specifications must not be transferred to the exact SKU. Indoor use and household consent/privacy law apply. Remote, voice, schedule and sharing features depend on the Gosund/Smart Life/Tuya app, your account and its cloud service; behaviour during an internet or cloud outage is Unknown unless the exact manual states it. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Exact IPC2 SKU specs and storage terms verified",
+      "2.4 GHz Wi-Fi coverage at camera",
+      "Regional power adapter verified",
+      "App account; household privacy consent"
+    ],
+    "verdict": {
+      "stance": "insufficient-evidence",
+      "headline": "No official IPC2 spec found: verify before buying",
+      "recommendation": "We recommend choosing an indoor camera with official resolution, storage and privacy documentation. We would choose the IPC2 only after confirming those details for the exact unit.",
+      "bestFor": [
+        "Indoor Wi-Fi camera class",
+        "App viewing and motion alerts associated with model",
+        "Rotating-camera class associated with model"
+      ],
+      "notFor": [
+        "No official manual/page found",
+        "Storage/cloud/privacy terms Unknown",
+        "Power adapter region Unknown; cloud dependence"
+      ]
+    },
+    "strengths": [
+      "Indoor Wi-Fi camera class",
+      "App viewing and motion alerts associated with model",
+      "Rotating-camera class associated with model"
+    ],
+    "considerations": [
+      "No official manual/page found",
+      "Storage/cloud/privacy terms Unknown",
+      "Power adapter region Unknown; cloud dependence"
+    ],
+    "faqs": [
+      {
+        "question": "What resolution is it?",
+        "answer": "Unknown from official Gosund sources checked; retailer claims vary by listing."
+      },
+      {
+        "question": "Does it need cloud storage?",
+        "answer": "Unknown. Local card versus cloud terms must be confirmed for the exact SKU."
+      },
+      {
+        "question": "Does it work with Alexa/Google displays?",
+        "answer": "Unknown officially for the exact SKU; verify before buying for that use."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "IPC2"
+      },
+      {
+        "label": "Type",
+        "value": "Wi-Fi indoor smart camera"
+      },
+      {
+        "label": "Resolution",
+        "value": "Unknown officially"
+      },
+      {
+        "label": "Pan/tilt",
+        "value": "Unknown officially"
+      },
+      {
+        "label": "Storage",
+        "value": "Unknown officially"
+      },
+      {
+        "label": "Power",
+        "value": "Unknown; verify regional adapter"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "2.4 GHz class; verify exact SKU"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Gosund official website",
+        "url": "https://www.gosund.com",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://static2.nordic.pictures/53297723-product_big/gosund-ipc2-3mp-wifi-indoor-rotating-camera-tuya.jpg",
+      "alt": "Gosund IPC2 Smart Camera",
+      "sourceUrl": "https://www.photopoint.ee/en/smart-home/4722988-gosund-ipc2-3mp-wifi-indoor-rotating-camera-tuya"
+    }
+  }
+]

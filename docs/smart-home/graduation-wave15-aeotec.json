@@ -1,0 +1,1726 @@
+[
+  {
+    "slug": "aeotec-aerq-8",
+    "title": "Aeotec aërQ 8 Temperature & Humidity Sensor",
+    "brandSlug": "aeotec",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "ZWA057",
+    "summary": "We recommend the Aeotec aërQ 8 as our pick for room-by-room climate and mould-risk monitoring in a Z-Wave home, because Aeotec states temperature, humidity, dew-point and mould-hazard reporting with battery or USB-C power. We would choose it only in the exact regional frequency variant for your hub.",
+    "ecosystems": [
+      "smartthings",
+      "home-assistant"
+    ],
+    "protocols": [
+      "Z-Wave Plus Long Range"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Z-Wave is regional: the exact frequency SKU (for example US 908.4 MHz, EU 868.42 MHz or AU 921.42 MHz class variants) must match your controller, and a device from another region will not pair. Z-Wave Long Range only works when both the device variant and the hub/controller support Long Range in that region and the hub exposes it; otherwise it falls back to mesh or is Unknown, so do not buy for Long Range range alone without confirming your exact hub and firmware. Aeotec lists SmartThings, Home Assistant, Homey and Fibaro compatibility on its product page, but which dew-point/mould entities your hub exposes is hub- and driver-dependent and otherwise Unknown. IP20 means indoor dry use. Aeotec states up to 4 years battery life in marketing text and about 2 years in its specification table, so plan on the shorter figure. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Exact regional Z-Wave frequency SKU matching hub",
+      "Z-Wave hub/controller; Long Range hub if LR wanted",
+      "CR14250 battery or 5V USB-C",
+      "Indoor placement away from direct heat/steam"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our climate and mould-risk pick",
+      "recommendation": "We recommend it for bedrooms, bathrooms' dry areas and condensation-prone rooms where dew-point warnings drive ventilation. We would not choose it as a standalone display or outdoors.",
+      "bestFor": [
+        "Temperature/humidity per room",
+        "Dew-point/mould warnings",
+        "Battery or USB-C"
+      ],
+      "notFor": [
+        "Outdoor/wet use",
+        "Wrong-region SKU",
+        "Hubs that hide mould entities"
+      ]
+    },
+    "strengths": [
+      "Dew-point and mould-hazard reporting stated",
+      "Battery or 5V USB-C",
+      "Z-Wave 800 Long Range stated",
+      "Compact 70 x 18 x 19 mm"
+    ],
+    "considerations": [
+      "Regional frequency must match",
+      "Battery-life figures differ on Aeotec page",
+      "Hub entity exposure varies"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a hub?",
+        "answer": "Yes. It is a Z-Wave sensor; alerts and automations run through your Z-Wave hub/controller."
+      },
+      {
+        "question": "Will Long Range work with my hub?",
+        "answer": "Only if your exact hub, region and firmware support Z-Wave Long Range; otherwise treat Long Range as Unknown and expect mesh operation."
+      },
+      {
+        "question": "How is it powered?",
+        "answer": "One CR14250 battery or 5V USB-C, per Aeotec."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "ZWA057"
+      },
+      {
+        "label": "Dimensions",
+        "value": "70 x 18 x 19 mm"
+      },
+      {
+        "label": "Radio",
+        "value": "Z-Wave Plus Long Range, 800 series EFR32ZG23"
+      },
+      {
+        "label": "Power",
+        "value": "1x CR14250 3V or 5V USB-C"
+      },
+      {
+        "label": "Temperature",
+        "value": "-10 to 60°C, ±1°C stated"
+      },
+      {
+        "label": "Humidity",
+        "value": "0-80% RH ±3% stated"
+      },
+      {
+        "label": "Extras",
+        "value": "Dew-point reporting, mould-hazard notification"
+      },
+      {
+        "label": "Rating",
+        "value": "IP20"
+      },
+      {
+        "label": "Range stated",
+        "value": "Up to 200 m mesh outdoors; up to 1.6 km Long Range open field"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Aeotec aërQ 8 official product page",
+        "url": "https://aeotec.com/products/aerq-8/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://store.aeotec.com/cdn/shop/files/aerQ_packaging_01.jpg?v=1789528991&width=2680",
+      "alt": "Aeotec aërQ 8 Temperature & Humidity Sensor",
+      "sourceUrl": "https://store.aeotec.com/"
+    }
+  },
+  {
+    "slug": "aeotec-door-window-sensor-8",
+    "title": "Aeotec Door/Window Sensor 8",
+    "brandSlug": "aeotec",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "ZWA055",
+    "summary": "We recommend the Aeotec Door/Window Sensor 8 as our pick where one sensor must report open/close, tilt and room climate, because Aeotec states a 3-axis tilt sensor plus temperature, humidity, dew-point and mould reporting. We would choose the exact US/AU/EU variant for your controller.",
+    "ecosystems": [
+      "smartthings"
+    ],
+    "protocols": [
+      "Z-Wave Plus Long Range"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Z-Wave is regional: the exact frequency SKU (for example US 908.4 MHz, EU 868.42 MHz or AU 921.42 MHz class variants) must match your controller, and a device from another region will not pair. Z-Wave Long Range only works when both the device variant and the hub/controller support Long Range in that region and the hub exposes it; otherwise it falls back to mesh or is Unknown, so do not buy for Long Range range alone without confirming your exact hub and firmware. Aeotec lists US ZWA055-A, AU ZWA055-B and EU ZWA055-C variants. Tilt helps on European tilt windows and skylights, but hub exposure of tilt/climate entities varies and is otherwise Unknown. IP20, indoor. Dimensions differ between Aeotec pages (70 x 18 x 19 mm vs store 45 x 45 x 35 mm), so check physical fit from the exact pack. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Exact regional variant ZWA055-A/B/C matching hub",
+      "Z-Wave hub; Long Range hub if LR wanted",
+      "Adhesive or screws; magnet alignment",
+      "CR14250 battery or 5V USB-C"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our tilt-plus-climate contact pick",
+      "recommendation": "We recommend it for tilt windows, skylights and doors where climate data at the opening is useful. We would choose a simpler contact sensor where only open/close matters.",
+      "bestFor": [
+        "Open/close plus tilt",
+        "Temperature/humidity built in",
+        "Battery or USB-C"
+      ],
+      "notFor": [
+        "Outdoor gates without weather protection",
+        "Wrong-region SKU",
+        "Assumed tilt support on every hub"
+      ]
+    },
+    "strengths": [
+      "3-axis tilt stated",
+      "Dew-point/mould reporting",
+      "About 4 years battery stated",
+      "Adhesive or screw mounting"
+    ],
+    "considerations": [
+      "Regional variant critical",
+      "Dimension discrepancy on Aeotec pages",
+      "Hub entity exposure varies"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a hub?",
+        "answer": "Yes, a Z-Wave hub/controller in the same regional frequency."
+      },
+      {
+        "question": "What does tilt add?",
+        "answer": "It can report tilted versus fully open/closed positions, useful on tilt windows, if your hub exposes it."
+      },
+      {
+        "question": "Battery or USB-C?",
+        "answer": "Either: one CR14250 or 5V USB-C per Aeotec."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "ZWA055 (US -A, AU -B, EU -C)"
+      },
+      {
+        "label": "Radio",
+        "value": "Z-Wave Plus Long Range, 800 series"
+      },
+      {
+        "label": "Power",
+        "value": "1x CR14250 or 5V USB-C"
+      },
+      {
+        "label": "Sensors",
+        "value": "Magnet open/close, axis tilt, temperature, humidity"
+      },
+      {
+        "label": "Temperature",
+        "value": "-10 to 60°C ±1°C stated"
+      },
+      {
+        "label": "Humidity",
+        "value": "0-98% RH ±3% stated"
+      },
+      {
+        "label": "Rating",
+        "value": "IP20"
+      },
+      {
+        "label": "Battery life",
+        "value": "About 4 years stated"
+      },
+      {
+        "label": "Range stated",
+        "value": "Up to 200 m mesh; up to 1.6 km Long Range open field"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Aeotec Door/Window Sensor 8 official page",
+        "url": "https://aeotec.com/products/door-window-sensor-8/",
+        "official": true
+      },
+      {
+        "title": "Aeotec official store Door/Window Sensor 8",
+        "url": "https://store.aeotec.com/products/door-window-sensor-8-zwa055",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://aeotec.com/wp-content/uploads/2025/11/dws8_product_side-bg_03.webp",
+      "alt": "Aeotec Door/Window Sensor 8",
+      "sourceUrl": "https://aeotec.com/products/door-window-sensor-8/"
+    }
+  },
+  {
+    "slug": "aeotec-water-sensor-8",
+    "title": "Aeotec Water Sensor 8",
+    "brandSlug": "aeotec",
+    "productTypeSlug": "leak-detector",
+    "modelNumber": "ZWA056",
+    "summary": "We recommend the Aeotec Water Sensor 8 as our pick for leak detection that also watches room climate, because Aeotec states water sensing plus temperature, humidity, dew-point and mould reporting with a flexible probe. We would choose it only with a hub that will actually alert you.",
+    "ecosystems": [
+      "smartthings"
+    ],
+    "protocols": [
+      "Z-Wave Plus Long Range"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Z-Wave is regional: the exact frequency SKU (for example US 908.4 MHz, EU 868.42 MHz or AU 921.42 MHz class variants) must match your controller, and a device from another region will not pair. Z-Wave Long Range only works when both the device variant and the hub/controller support Long Range in that region and the hub exposes it; otherwise it falls back to mesh or is Unknown, so do not buy for Long Range range alone without confirming your exact hub and firmware. The probe can also serve as a dry-contact binary input for compatible third-party contacts per Aeotec, and replacement probes use a 2.5 mm jack; exact third-party compatibility is Unknown until verified. IP20 for the sensor body: place the probe at the leak point, keep the body dry. It alerts via the hub; it does not shut off water by itself. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Exact regional frequency SKU",
+      "Z-Wave hub with notifications/automations",
+      "Probe placed at lowest leak point",
+      "CR14250 battery or 5V USB-C"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our leak-plus-climate pick",
+      "recommendation": "We recommend it under sinks, near water heaters and washing machines where early hub alerts matter. We would not rely on it alone without a tested notification path or automatic shutoff valve.",
+      "bestFor": [
+        "Leak probe sensing",
+        "Temperature/humidity/dew point",
+        "Dry-contact input option"
+      ],
+      "notFor": [
+        "No hub alerts configured",
+        "Submerged sensor body",
+        "Assumed valve shutoff"
+      ]
+    },
+    "strengths": [
+      "Flexible probe placement",
+      "Mould-hazard reporting",
+      "Battery or USB-C",
+      "Tamper protection stated"
+    ],
+    "considerations": [
+      "Hub-dependent alerts",
+      "IP20 body",
+      "Regional SKU must match"
+    ],
+    "faqs": [
+      {
+        "question": "Does it shut off water?",
+        "answer": "No. It reports to your hub; shutoff needs a separate compatible valve and automation."
+      },
+      {
+        "question": "Can the probe be replaced?",
+        "answer": "Aeotec states compatible probes connect via 2.5 mm audio jack; verify exact probe compatibility."
+      },
+      {
+        "question": "Does Long Range guarantee range?",
+        "answer": "No. Long Range needs a Long Range-capable hub in the same region; otherwise mesh range applies."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "ZWA056"
+      },
+      {
+        "label": "Dimensions",
+        "value": "70 x 18 x 19 mm stated"
+      },
+      {
+        "label": "Radio",
+        "value": "Z-Wave Plus Long Range, 800 series"
+      },
+      {
+        "label": "Power",
+        "value": "1x CR14250 or 5V USB-C"
+      },
+      {
+        "label": "Sensors",
+        "value": "Water binary input, temperature, humidity"
+      },
+      {
+        "label": "Temperature",
+        "value": "-10 to 60°C ±1°C stated"
+      },
+      {
+        "label": "Humidity",
+        "value": "0-80% RH ±3% stated"
+      },
+      {
+        "label": "Rating",
+        "value": "IP20 (body)"
+      },
+      {
+        "label": "Battery life",
+        "value": "About 4 years stated"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Aeotec Water Sensor 8 official page",
+        "url": "https://aeotec.com/products/water-sensor-8/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://aeotec.com/wp-content/uploads/2026/03/waterSensor8-small-square.webp",
+      "alt": "Aeotec Water Sensor 8",
+      "sourceUrl": "https://aeotec.com/smart-sensors/"
+    }
+  },
+  {
+    "slug": "aeotec-siren-8",
+    "title": "Aeotec Siren 8",
+    "brandSlug": "aeotec",
+    "productTypeSlug": "smart-security-accessory",
+    "modelNumber": "ZWA065",
+    "summary": "We recommend the Aeotec Siren 8 as our pick for a plug-in Z-Wave alarm sounder with visual alerts and backup battery, because Aeotec states up to about 104-105 dB, multi-LED alerts, mesh repeating and 2 hours continuous alarm on backup. We would choose only the correct regional plug/voltage variant.",
+    "ecosystems": [
+      "smartthings"
+    ],
+    "protocols": [
+      "Z-Wave Plus Long Range"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Z-Wave is regional: the exact frequency SKU (for example US 908.4 MHz, EU 868.42 MHz or AU 921.42 MHz class variants) must match your controller, and a device from another region will not pair. Z-Wave Long Range only works when both the device variant and the hub/controller support Long Range in that region and the hub exposes it; otherwise it falls back to mesh or is Unknown, so do not buy for Long Range range alone without confirming your exact hub and firmware. The official store specification lists US 120V~60Hz input; other regional plug/voltage variants must be verified from the exact pack and are otherwise Unknown. Sound, LED and parameter control depend on hub/driver support. Indoor IP20. It is an alert sounder, not a certified monitored alarm system by itself. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Exact regional plug/voltage/frequency variant",
+      "Z-Wave hub with siren support",
+      "Indoor outlet",
+      "Sensors/automations to trigger it"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our plug-in siren pick, region permitting",
+      "recommendation": "We recommend it where a loud indoor sounder plus LED alert and power-loss backup are wanted. We would not choose a US variant for other mains/plug systems.",
+      "bestFor": [
+        "Loud alarm plus LEDs",
+        "Backup battery",
+        "Mesh repeater"
+      ],
+      "notFor": [
+        "Wrong plug/voltage region",
+        "Outdoor use",
+        "Certified monitored alarm requirement"
+      ]
+    },
+    "strengths": [
+      "Backup battery 430 mAh stated",
+      "LED visual alerts",
+      "Z-Wave repeater stated",
+      "No wiring, plug-in"
+    ],
+    "considerations": [
+      "Regional variant critical",
+      "Hub sound/LED control varies",
+      "104 vs 105 dB stated in different Aeotec text"
+    ],
+    "faqs": [
+      {
+        "question": "Does it work in a power cut?",
+        "answer": "Aeotec states the built-in backup battery can sustain continuous alarm for 2 hours."
+      },
+      {
+        "question": "Does it need wiring?",
+        "answer": "No, it plugs into a standard outlet in its regional variant."
+      },
+      {
+        "question": "Will my hub control tones/LEDs?",
+        "answer": "Unknown until your exact hub/driver support is confirmed."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "ZWA065"
+      },
+      {
+        "label": "Dimensions",
+        "value": "85 x 57 x 28 mm"
+      },
+      {
+        "label": "Radio",
+        "value": "Z-Wave Plus Long Range, 800 series"
+      },
+      {
+        "label": "Power",
+        "value": "Plug-in plus 3.7V 430 mAh backup battery"
+      },
+      {
+        "label": "Volume",
+        "value": "Maximum 104 dB in store specs; 105 dB in marketing text"
+      },
+      {
+        "label": "Input stated",
+        "value": "US 120V~60Hz (store specification)"
+      },
+      {
+        "label": "Rating",
+        "value": "IP20"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "0 to 45°C"
+      },
+      {
+        "label": "Range stated",
+        "value": "Mesh up to 30 m indoors/150 m outdoors; Long Range up to 1.6 km"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Aeotec Siren 8 official page",
+        "url": "https://aeotec.com/products/siren-8/",
+        "official": true
+      },
+      {
+        "title": "Aeotec official store Siren 8",
+        "url": "https://store.aeotec.com/products/siren-8-zwa065",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://store.aeotec.com/cdn/shop/files/Siren8-US_H_01.jpg?v=1789546617&width=2680",
+      "alt": "Aeotec Siren 8",
+      "sourceUrl": "https://store.aeotec.com/products/siren-8-zwa065"
+    }
+  },
+  {
+    "slug": "aeotec-multisensor-7",
+    "title": "Aeotec MultiSensor 7",
+    "brandSlug": "aeotec",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "ZWA024",
+    "summary": "We recommend the Aeotec MultiSensor 7 as our pick where motion plus light, temperature, humidity, UV and vibration in one Z-Wave sensor is the point, because Aeotec states 10 m/120° motion and 0-30,000 lux light sensing. We would choose it for indoor rooms with a hub that exposes the entities you need.",
+    "ecosystems": [
+      "smartthings",
+      "home-assistant"
+    ],
+    "protocols": [
+      "Z-Wave"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Z-Wave is regional: exact frequency SKU must match the controller. This is not a Long Range model in sources checked, so do not assume Long Range. Hub exposure of UV/vibration/light entities varies by driver and is otherwise Unknown. Aeotec states USB or battery power; exact battery type/life and IP rating were not confirmed in sources checked, so they are Unknown. Humidity range is stated as 20-90% in one section and 0-100% in another. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Exact regional frequency SKU",
+      "Z-Wave hub/controller",
+      "USB or battery power (type to verify)",
+      "Corner/wall/ceiling placement; recessor optional"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our six-sensor room pick",
+      "recommendation": "We recommend it for lighting and climate automations needing motion and lux together. We would choose MultiSensor 8 instead where Long Range is required and hub-supported.",
+      "bestFor": [
+        "Motion plus lux",
+        "Temperature/humidity/UV",
+        "Vibration/tamper"
+      ],
+      "notFor": [
+        "Long Range requirement",
+        "Outdoor use assumed",
+        "Hubs hiding UV/vibration"
+      ]
+    },
+    "strengths": [
+      "10 m, 120° motion stated",
+      "0-30,000 lux stated",
+      "USB or battery",
+      "Recessed installation option stated"
+    ],
+    "considerations": [
+      "Battery type/life Unknown in sources checked",
+      "Humidity range inconsistency on Aeotec page",
+      "Entity exposure hub-dependent"
+    ],
+    "faqs": [
+      {
+        "question": "Does it support Long Range?",
+        "answer": "Not stated for MultiSensor 7 in sources checked; treat Long Range as Unknown/not assumed."
+      },
+      {
+        "question": "What powers it?",
+        "answer": "USB or battery per Aeotec; exact battery type was not confirmed in sources checked."
+      },
+      {
+        "question": "Does every hub show UV?",
+        "answer": "Unknown. Confirm your hub/driver exposes UV and vibration before buying for those."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "ZWA024"
+      },
+      {
+        "label": "Motion",
+        "value": "Up to 10 m, 120° stated"
+      },
+      {
+        "label": "Light",
+        "value": "0-30,000 lux stated"
+      },
+      {
+        "label": "Temperature",
+        "value": "-10 to 50°C stated"
+      },
+      {
+        "label": "Humidity",
+        "value": "20-90% RH stated in sensor section; 0-100% elsewhere"
+      },
+      {
+        "label": "UV",
+        "value": "Index 0-11 stated"
+      },
+      {
+        "label": "Vibration",
+        "value": "Built-in stated"
+      },
+      {
+        "label": "Power",
+        "value": "USB or battery; type/life Unknown"
+      },
+      {
+        "label": "Radio",
+        "value": "Z-Wave; Long Range not stated"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Aeotec MultiSensor 7 official page",
+        "url": "https://aeotec.com/products/aeotec-multi-sensor-7/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://aeotec.com/wp-content/uploads/2025/05/MultiSensor7_G_01.webp",
+      "alt": "Aeotec MultiSensor 7",
+      "sourceUrl": "https://aeotec.com/products/aeotec-multi-sensor-7/"
+    }
+  },
+  {
+    "slug": "aeotec-multisensor-8",
+    "title": "Aeotec MultiSensor 8",
+    "brandSlug": "aeotec",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "ZWA066",
+    "summary": "We recommend the Aeotec MultiSensor 8 as our pick for motion-led room automation with climate and light context, because Aeotec states motion, acceleration, temperature, humidity, dew-point and mould reporting on Z-Wave 800 Long Range. We would choose it only in the correct regional variant with a hub that exposes its entities.",
+    "ecosystems": [
+      "smartthings"
+    ],
+    "protocols": [
+      "Z-Wave Plus Long Range"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Z-Wave is regional: the exact frequency SKU (for example US 908.4 MHz, EU 868.42 MHz or AU 921.42 MHz class variants) must match your controller, and a device from another region will not pair. Z-Wave Long Range only works when both the device variant and the hub/controller support Long Range in that region and the hub exposes it; otherwise it falls back to mesh or is Unknown, so do not buy for Long Range range alone without confirming your exact hub and firmware. Aeotec describes light/lux measurement in marketing text, but lux range is not in the specification table checked, so exact lux range is Unknown. IP20 indoor, operating 0-40°C. Housing size is described as 55 mm in text and 45 x 45 x 35 mm in specs, so verify fit from the pack. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Exact regional frequency SKU",
+      "Z-Wave hub; Long Range hub if LR wanted",
+      "2x CR14250 or 5V USB-C",
+      "Wall/ceiling/corner placement"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our Long Range multisensor pick",
+      "recommendation": "We recommend it for rooms where motion, temperature, humidity and mould risk should drive automations. We would not choose it for UV sensing, which is not stated for this model.",
+      "bestFor": [
+        "Motion plus climate",
+        "Dew-point/mould reporting",
+        "Battery or USB-C"
+      ],
+      "notFor": [
+        "UV requirement",
+        "Outdoor use",
+        "Wrong-region SKU"
+      ]
+    },
+    "strengths": [
+      "Z-Wave 800 Long Range stated",
+      "Acceleration/tamper context",
+      "About 2 years battery stated",
+      "RGB status indicator stated"
+    ],
+    "considerations": [
+      "Lux range Unknown",
+      "Size discrepancy on Aeotec page",
+      "Hub entity exposure varies"
+    ],
+    "faqs": [
+      {
+        "question": "Does it measure UV?",
+        "answer": "UV is not stated for MultiSensor 8 in sources checked, so treat it as Unknown/not assumed."
+      },
+      {
+        "question": "How is it powered?",
+        "answer": "Two CR14250 batteries or 5V USB-C per Aeotec."
+      },
+      {
+        "question": "Will Long Range work?",
+        "answer": "Only with a Long Range-capable hub in the same region and firmware; otherwise mesh."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "ZWA066"
+      },
+      {
+        "label": "Dimensions",
+        "value": "45 x 45 x 35 mm in specs"
+      },
+      {
+        "label": "Radio",
+        "value": "Z-Wave Plus Long Range, 800 series"
+      },
+      {
+        "label": "Power",
+        "value": "2x CR14250 or 5V USB-C"
+      },
+      {
+        "label": "Sensors",
+        "value": "Motion, acceleration, temperature, humidity, light stated in text"
+      },
+      {
+        "label": "Temperature",
+        "value": "-10 to 60°C ±1°C stated"
+      },
+      {
+        "label": "Humidity",
+        "value": "0-80% RH ±3% stated"
+      },
+      {
+        "label": "Rating",
+        "value": "IP20; operating 0-40°C"
+      },
+      {
+        "label": "Battery life",
+        "value": "About 2 years stated"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Aeotec MultiSensor 8 official page",
+        "url": "https://aeotec.com/products/multisensor-8/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://store.aeotec.com/cdn/shop/files/MultiSensor8_D_01.jpg?v=1791616019&width=1920",
+      "alt": "Aeotec MultiSensor 8",
+      "sourceUrl": "https://store.aeotec.com/products/multisensor-8-zwa066"
+    }
+  },
+  {
+    "slug": "aeotec-smart-switch-7",
+    "title": "Aeotec Smart Switch 7",
+    "brandSlug": "aeotec",
+    "productTypeSlug": "smart-plug",
+    "modelNumber": "ZWA023",
+    "summary": "We recommend the Aeotec Smart Switch 7 as our pick for a compact Z-Wave plug with energy metering, because Aeotec's help desk states power/energy reporting and, for the US B-plug version, 15A/1800W resistive continuous load. We would choose only the exact plug, voltage and frequency variant for your country.",
+    "ecosystems": [
+      "smartthings"
+    ],
+    "protocols": [
+      "Z-Wave Plus"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Z-Wave frequency, plug type, voltage and load rating are all regional: Aeotec's specification checked is the US B-plug ZWA023-A (120V, resistive 15A/1800W, inductive 10A/1200W, capacitive 8A/960W); EU/other variants have different plugs and ratings and must not be assumed from the US figures. Indoor use. Hub metering intervals and parameter support vary. Do not exceed the lowest rating for your load type, especially motors/heaters. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Exact regional plug/voltage/frequency variant",
+      "Z-Wave hub",
+      "Load within resistive/inductive/capacitive rating",
+      "Indoor socket"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our metering plug pick, exact variant first",
+      "recommendation": "We recommend it for appliances where watt/kWh reporting in the hub matters. We would not choose it for loads beyond the exact variant's rating or outdoors.",
+      "bestFor": [
+        "Energy metering",
+        "Compact plug-in switch",
+        "SmartStart stated"
+      ],
+      "notFor": [
+        "Wrong plug/region",
+        "Motor loads beyond inductive rating",
+        "Outdoor use"
+      ]
+    },
+    "strengths": [
+      "Power and energy metering stated",
+      "Repeater and beaming stated",
+      "Overvoltage protection stated for US version",
+      "Minimum energy reading 2W stated"
+    ],
+    "considerations": [
+      "Ratings are variant-specific",
+      "Hub reporting interval varies",
+      "EU rating not confirmed in sources checked"
+    ],
+    "faqs": [
+      {
+        "question": "What load can it handle?",
+        "answer": "For the US B-plug version Aeotec states 15A/1800W resistive, 10A/1200W inductive and 8A/960W capacitive continuous. Other variants differ."
+      },
+      {
+        "question": "Does it need a hub?",
+        "answer": "Yes, a Z-Wave hub in the same regional frequency for remote control/metering."
+      },
+      {
+        "question": "Can it go outdoors?",
+        "answer": "No rating for outdoor use was confirmed; treat as indoor only."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "ZWA023 (US B-plug ZWA023-A in spec checked)"
+      },
+      {
+        "label": "Radio",
+        "value": "Z-Wave Plus; repeater/beaming stated"
+      },
+      {
+        "label": "Plug",
+        "value": "Type B US in spec checked; other regions differ"
+      },
+      {
+        "label": "US resistive load",
+        "value": "120V 60Hz, max 15A/1800W stated"
+      },
+      {
+        "label": "US inductive load",
+        "value": "120V, max 10A/1200W stated"
+      },
+      {
+        "label": "US capacitive load",
+        "value": "120V, max 8A/960W stated"
+      },
+      {
+        "label": "Metering",
+        "value": "Power/energy; minimum reading 2W stated"
+      },
+      {
+        "label": "Standby",
+        "value": "Max 0.8W stated"
+      },
+      {
+        "label": "SmartStart",
+        "value": "Yes stated"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Aeotec Help Desk Smart Switch 7 (B plug) technical specification",
+        "url": "https://aeotec.freshdesk.com/support/solutions/articles/6000244389",
+        "official": true
+      },
+      {
+        "title": "Aeotec Help Desk Smart Switch 7 Smart Home Hub setup",
+        "url": "https://aeotec.freshdesk.com/support/solutions/articles/6000247638-setup-smart-switch-7-b-plug-with-smart-home-hub",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://aeotec.com/wp-content/uploads/2024/09/SmartSwitch7-small-square.webp",
+      "alt": "Aeotec Smart Switch 7",
+      "sourceUrl": "https://aeotec.com/zwave/"
+    }
+  },
+  {
+    "slug": "aeotec-heavy-duty-smart-switch",
+    "title": "Aeotec Heavy Duty Smart Switch",
+    "brandSlug": "aeotec",
+    "productTypeSlug": "smart-switch",
+    "modelNumber": "ZW078",
+    "summary": "We recommend the Aeotec Heavy Duty Smart Switch as our pick only for genuinely heavy wired loads that a plug cannot handle, because Aeotec states up to 40A resistive ratings by phase/region, IP44 and energy metering. We would choose it only with qualified installation and the exact regional frequency/phase wiring confirmed.",
+    "ecosystems": [
+      "smartthings"
+    ],
+    "protocols": [
+      "Z-Wave Gen5"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Z-Wave frequency is regional and wiring/phase is decisive: Aeotec states US split-phase 240V max 9600W/40A resistive or 120V single-phase max 4800W/40A, and EU/AU single-phase 240V max 9600W/40A, with 5HP motor rating stated. These figures do not transfer between regions/phases. Inline wired installation by a qualified person, power off, local code compliance. Gen5, not Long Range. Hub metering/automation support varies. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified electrician; power isolated",
+      "Exact regional frequency and phase confirmed",
+      "Load/motor rating verified",
+      "Z-Wave hub"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our heavy-load pick, electrician required",
+      "recommendation": "We recommend it for pumps, heaters and similar heavy circuits within rating. We would not choose it as a casual plug substitute or for DIY mains wiring.",
+      "bestFor": [
+        "40A-class resistive rating stated",
+        "IP44 indoor/outdoor stated",
+        "Energy metering"
+      ],
+      "notFor": [
+        "DIY mains wiring",
+        "Wrong phase/region",
+        "Loads beyond motor/resistive rating"
+      ]
+    },
+    "strengths": [
+      "Energy measurement stated",
+      "Repeater/beaming stated",
+      "150 m outdoor RF stated",
+      "IP44 stated"
+    ],
+    "considerations": [
+      "Wired inline installation",
+      "Gen5, no Long Range stated",
+      "Ratings phase/region-specific"
+    ],
+    "faqs": [
+      {
+        "question": "Is it plug-in?",
+        "answer": "No. It is wired inline; Aeotec describes screwdriver/wire-stripper installation with power off."
+      },
+      {
+        "question": "What load can it switch?",
+        "answer": "Up to 40A resistive in the phase/region configurations Aeotec lists; verify your exact wiring and motor load first."
+      },
+      {
+        "question": "Can it go outdoors?",
+        "answer": "Aeotec states IP44 and indoor/outdoor use, within temperature limits."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "ZW078"
+      },
+      {
+        "label": "Radio",
+        "value": "Z-Wave Gen5; repeater/beaming stated"
+      },
+      {
+        "label": "Rating",
+        "value": "IP44"
+      },
+      {
+        "label": "US split-phase",
+        "value": "240V, max 9600W/40A resistive stated"
+      },
+      {
+        "label": "US single-phase",
+        "value": "120V, max 4800W/40A resistive stated"
+      },
+      {
+        "label": "EU/AU single-phase",
+        "value": "240V, max 9600W/40A resistive stated"
+      },
+      {
+        "label": "Motor",
+        "value": "5HP AC motor stated in listed configs"
+      },
+      {
+        "label": "Dimensions",
+        "value": "150 x 119 x 41 mm"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "5 to 40°C stated"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Aeotec official store Heavy Duty Smart Switch Gen5",
+        "url": "https://store.aeotec.com/products/heavy-duty-smart-switch-gen5-zw078",
+        "official": true
+      },
+      {
+        "title": "Aeotec Heavy Duty Switch official page",
+        "url": "https://aeotec.com/products/aeoteo-heavy-duty-switch/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://store.aeotec.com/cdn/shop/files/HDSS_01.jpg?v=1703053639&width=2680",
+      "alt": "Aeotec Heavy Duty Smart Switch",
+      "sourceUrl": "https://store.aeotec.com/products/heavy-duty-smart-switch-gen5-zw078"
+    }
+  },
+  {
+    "slug": "aeotec-home-energy-meter-8",
+    "title": "Aeotec Home Energy Meter 8",
+    "brandSlug": "aeotec",
+    "productTypeSlug": "energy-monitor",
+    "modelNumber": "ZWA046",
+    "summary": "We recommend the Aeotec Home Energy Meter 8 as our pick for whole-home clamp metering in a Z-Wave system, because Aeotec states 1-3 phase clamp metering up to 200A, IP44 and consumption/production balancing. We would choose only the exact phase, clamp and regional variant, installed safely around conductors.",
+    "ecosystems": [
+      "smartthings"
+    ],
+    "protocols": [
+      "Z-Wave Plus Long Range"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Z-Wave is regional: the exact frequency SKU (for example US 908.4 MHz, EU 868.42 MHz or AU 921.42 MHz class variants) must match your controller, and a device from another region will not pair. Z-Wave Long Range only works when both the device variant and the hub/controller support Long Range in that region and the hub exposes it; otherwise it falls back to mesh or is Unknown, so do not buy for Long Range range alone without confirming your exact hub and firmware. Phase/clamp configuration and powering are regional: Aeotec states US plug-in 120V 2-phase and EU wire-in 230V/380V variants. Clamp count/size in the box for your SKU, conductor fit and panel space must be verified; otherwise Unknown. Installation around mains conductors needs a qualified person and local code compliance. Hub energy-dashboard exposure varies. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Exact phase/clamp/regional variant",
+      "Qualified installation around conductors",
+      "Z-Wave hub; Long Range hub if LR wanted",
+      "Panel space and clamp fit verified"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our whole-home metering pick",
+      "recommendation": "We recommend it where consumption and solar production should be measured at the panel. We would not choose it for single-appliance metering, where a metering plug is simpler.",
+      "bestFor": [
+        "1-3 phase clamp metering stated",
+        "Up to 200A measurement stated",
+        "Consumption/production balancing"
+      ],
+      "notFor": [
+        "Single-appliance metering",
+        "Unverified clamp/phase fit",
+        "DIY panel work"
+      ]
+    },
+    "strengths": [
+      "IP44 stated",
+      "S2 and repeater stated",
+      "Over 99% accuracy stated above 0.05A",
+      "Reactive power stated"
+    ],
+    "considerations": [
+      "Phase/clamp variant critical",
+      "Qualified installation",
+      "Hub dashboard exposure varies"
+    ],
+    "faqs": [
+      {
+        "question": "How many clamps does it include?",
+        "answer": "Unknown for your exact SKU from sources checked; Aeotec states 1-3 phase clamp metering, so verify clamp count/size on the pack."
+      },
+      {
+        "question": "Does it control loads?",
+        "answer": "No. It meters; switching needs separate devices."
+      },
+      {
+        "question": "Will Long Range work?",
+        "answer": "Only with a Long Range-capable hub in the same region; otherwise mesh."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "ZWA046"
+      },
+      {
+        "label": "Radio",
+        "value": "Z-Wave 800, Long Range stated; S2/repeater"
+      },
+      {
+        "label": "Metering",
+        "value": "1-3 phase clamp, 0-200A stated"
+      },
+      {
+        "label": "Accuracy",
+        "value": "Over 99% above 0.05A stated"
+      },
+      {
+        "label": "Powering",
+        "value": "US plug-in; EU wire-in stated"
+      },
+      {
+        "label": "US input",
+        "value": "120V 60Hz 2P stated"
+      },
+      {
+        "label": "EU input",
+        "value": "230V 50Hz 1P/3P4 or 380V 3P3 stated"
+      },
+      {
+        "label": "Rating",
+        "value": "IP44"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "-15 to 40°C stated"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Aeotec official store Home Energy Meter 8",
+        "url": "https://store.aeotec.com/products/home-energy-meter-8-zwa046",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://store.aeotec.com/cdn/shop/files/HEM8-2Clamp_A_White_03_Shop.jpg?v=1728465889",
+      "alt": "Aeotec Home Energy Meter 8",
+      "sourceUrl": "https://store.aeotec.com/products/home-energy-meter-8-zwa046"
+    }
+  },
+  {
+    "slug": "aeotec-z-stick-10-pro",
+    "title": "Aeotec Z-Stick 10 Pro",
+    "brandSlug": "aeotec",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "ZWA060",
+    "summary": "We recommend the Aeotec Z-Stick 10 Pro as our pick for a DIY local hub needing both Z-Wave and Zigbee in one USB stick, because Aeotec states dual Silicon Labs radios, Zigbee 3.0 and Home Assistant/Zigbee2MQTT/openHAB compatibility. We would choose it only with the correct Z-Wave regional frequency variant and a host you will maintain.",
+    "ecosystems": [
+      "home-assistant"
+    ],
+    "protocols": [
+      "Z-Wave",
+      "Zigbee 3.0"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Z-Wave frequency is regional (store variants include 908.4 MHz and 921.4 MHz); the stick's region must match your Z-Wave devices. Aeotec states Z-Wave Long Range US & EU (ready); actual Long Range operation depends on host software, firmware, region and device support, otherwise Unknown. It is a radio for host software, not a standalone hub: Home Assistant/Zigbee2MQTT/openHAB or similar must run continuously. Zigbee device support depends on that software. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Always-on host (Pi/PC/server)",
+      "Correct Z-Wave regional frequency variant",
+      "Home Assistant/Zigbee2MQTT/openHAB or similar",
+      "USB-A port; extension cable to reduce interference"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our dual-radio DIY hub pick",
+      "recommendation": "We recommend it for local-control builders consolidating Z-Wave and Zigbee. We would not choose it if you want an appliance hub with vendor app support.",
+      "bestFor": [
+        "Z-Wave plus Zigbee in one stick",
+        "Local/cloud-free control stated",
+        "Open-source platform support stated"
+      ],
+      "notFor": [
+        "Standalone hub expectation",
+        "Wrong Z-Wave region",
+        "No always-on host"
+      ]
+    },
+    "strengths": [
+      "EFR32ZG23 Z-Wave and EFR32MG21 Zigbee stated",
+      "Zigbee 3.0 stated",
+      "USB-A stated",
+      "Long Range US & EU ready stated"
+    ],
+    "considerations": [
+      "Host software required",
+      "Long Range depends on software/firmware/region",
+      "Regional variant critical"
+    ],
+    "faqs": [
+      {
+        "question": "Is it a hub by itself?",
+        "answer": "No. It is a dual-radio USB stick; host software such as Home Assistant provides the hub."
+      },
+      {
+        "question": "Does it do Long Range?",
+        "answer": "Aeotec states Long Range US & EU ready; actual operation depends on software, firmware, region and devices."
+      },
+      {
+        "question": "Which region should I buy?",
+        "answer": "The variant matching your Z-Wave devices' regional frequency."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "ZWA060"
+      },
+      {
+        "label": "Z-Wave SoC",
+        "value": "EFR32ZG23 stated"
+      },
+      {
+        "label": "Zigbee SoC",
+        "value": "EFR32MG21 stated"
+      },
+      {
+        "label": "Connection",
+        "value": "USB-A, USB-UART bridge stated"
+      },
+      {
+        "label": "Zigbee",
+        "value": "3.0, 2405-2475 MHz stated"
+      },
+      {
+        "label": "Long Range",
+        "value": "US & EU (ready) stated"
+      },
+      {
+        "label": "Power",
+        "value": "USB DC 4.75-5.25V stated"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "0 to 40°C"
+      },
+      {
+        "label": "Platforms stated",
+        "value": "Home Assistant, Zigbee2MQTT, openHAB"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Aeotec official store Z-Stick 10 Pro",
+        "url": "https://store.aeotec.com/products/z-stick-10-pro",
+        "official": true
+      },
+      {
+        "title": "Aeotec Z-Stick 10 Pro official page",
+        "url": "https://aeotec.com/products/aeotec-z-stick-10-pro/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://aeotec.com/wp-content/uploads/2025/04/Z-Stick-10-pro_2-png.webp",
+      "alt": "Aeotec Z-Stick 10 Pro",
+      "sourceUrl": "https://aeotec.com/zigbee/"
+    }
+  },
+  {
+    "slug": "aeotec-zi-stick",
+    "title": "Aeotec Zi-Stick",
+    "brandSlug": "aeotec",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "ZGA001",
+    "summary": "We recommend the Aeotec Zi-Stick as our pick for a simple DIY Zigbee coordinator, because Aeotec states Zigbee 3.0, EFR32MG21 hardware, up to 200 m open-area range and Home Assistant/openHAB/Zigbee2MQTT support. We would choose Z-Stick 10 Pro instead if you also need Z-Wave.",
+    "ecosystems": [
+      "home-assistant"
+    ],
+    "protocols": [
+      "Zigbee 3.0"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Zigbee is 2.4 GHz globally, so there is no Z-Wave-style regional frequency variant, but device support depends entirely on host software (Home Assistant, Zigbee2MQTT, openHAB etc.) and each device's implementation; Aeotec's 99% compatibility claim does not guarantee a specific device. Thread/Matter upgradeability is stated as future firmware, so current Thread/Matter coordinator support is Unknown/not assumed. Host must run continuously. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Always-on host PC/Pi/server",
+      "Zigbee host software installed",
+      "USB port; extension cable recommended",
+      "Devices supported by chosen software"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our Zigbee-only coordinator pick",
+      "recommendation": "We recommend it for local Zigbee networks run from your own host. We would not choose it for Z-Wave devices or as a standalone hub.",
+      "bestFor": [
+        "Zigbee 3.0 coordinator",
+        "Local control, no cloud required stated",
+        "Open-source software support"
+      ],
+      "notFor": [
+        "Z-Wave devices",
+        "Standalone hub expectation",
+        "Assumed current Matter/Thread support"
+      ]
+    },
+    "strengths": [
+      "EFR32MG21 stated",
+      "20 dBm max TX stated",
+      "200 m open-area range stated",
+      "USB-UART serial interface stated"
+    ],
+    "considerations": [
+      "Host software required",
+      "Per-device support software-dependent",
+      "Thread/Matter future-firmware claim only"
+    ],
+    "faqs": [
+      {
+        "question": "Does it work with Z-Wave?",
+        "answer": "No. Zi-Stick is Zigbee only; choose Z-Stick 10 Pro for both."
+      },
+      {
+        "question": "Is it a hub?",
+        "answer": "No. It is a USB coordinator for host software such as Home Assistant or Zigbee2MQTT."
+      },
+      {
+        "question": "Does it support Matter/Thread now?",
+        "answer": "Aeotec states Thread-ready hardware upgradeable via firmware; current support is Unknown, so do not buy for that alone."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "ZGA001"
+      },
+      {
+        "label": "Radio",
+        "value": "Zigbee 3.0, 2.4 GHz stated"
+      },
+      {
+        "label": "Chip",
+        "value": "EFR32MG21 stated"
+      },
+      {
+        "label": "Range",
+        "value": "Up to 200 m open area stated"
+      },
+      {
+        "label": "TX power",
+        "value": "Max 20 dBm stated"
+      },
+      {
+        "label": "RX sensitivity",
+        "value": "-99 dBm stated"
+      },
+      {
+        "label": "Interface",
+        "value": "USB, standard NCP/serial stated"
+      },
+      {
+        "label": "Software stated",
+        "value": "Home Assistant, openHAB, Zigbee2MQTT, FHEM, Node-RED, ioBroker, Jeedom"
+      },
+      {
+        "label": "Thread/Matter",
+        "value": "Hardware Thread-ready, firmware upgrade stated; current support Unknown"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Aeotec Zi-Stick official page",
+        "url": "https://aeotec.com/products/aeotec-z-stick-zigbee/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://aeotec.com/wp-content/uploads/2023/02/Zi-Stick_D_Hi_01-1-scaled.jpg",
+      "alt": "Aeotec Zi-Stick",
+      "sourceUrl": "https://aeotec.com/products/aeotec-z-stick-zigbee/"
+    }
+  },
+  {
+    "slug": "aeotec-pico-switch-zigbee",
+    "title": "Aeotec Pico Switch (Zigbee)",
+    "brandSlug": "aeotec",
+    "productTypeSlug": "smart-switch",
+    "modelNumber": "ZGA002",
+    "summary": "We recommend the Aeotec Pico Switch as our pick for one high-load circuit behind an existing switch or socket, because Aeotec states 16A resistive switching, power metering, scene triggering and Zigbee repeating. We would choose it only with verified wiring, neutral/box space and a compatible Zigbee hub.",
+    "ecosystems": [
+      "smartthings"
+    ],
+    "protocols": [
+      "Zigbee 3.0"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Wiring and load are decisive: Aeotec states 110-240V AC supply, 16A resistive, 10A capacitive and 3.6A inductive maximums; do not apply the 16A figure to motors or capacitive loads. Neutral requirement and exact terminal wiring must be verified from the manual for your installation, otherwise Unknown; qualified electrician, power off. Aeotec markets SmartThings Edge integration and Matter/Zigbee standards, but feature exposure on non-SmartThings hubs is hub/driver-dependent and otherwise Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified electrician; power isolated",
+      "110-240V circuit and box space verified",
+      "Load within resistive/capacitive/inductive limits",
+      "Compatible Zigbee hub (SmartThings Edge stated)"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our single-circuit in-wall pick",
+      "recommendation": "We recommend it for one socket/light circuit needing metering and scene input. We would choose Pico Duo for two circuits.",
+      "bestFor": [
+        "16A resistive stated",
+        "Power metering W/Wh stated",
+        "Scene controller stated"
+      ],
+      "notFor": [
+        "Two circuits",
+        "Motor loads beyond 3.6A inductive",
+        "Unverified wiring/neutral"
+      ]
+    },
+    "strengths": [
+      "Zigbee repeater stated",
+      "Over-current/heat protection stated",
+      "Automatic switch-type recognition stated",
+      "Spring terminals stated"
+    ],
+    "considerations": [
+      "In-wall mains wiring",
+      "Load-type limits differ sharply",
+      "Non-SmartThings feature exposure Unknown"
+    ],
+    "faqs": [
+      {
+        "question": "What load can it switch?",
+        "answer": "Aeotec states 16A resistive, 10A capacitive and 3.6A inductive maximums at up to 240V."
+      },
+      {
+        "question": "Does it need a hub?",
+        "answer": "Yes, a compatible Zigbee hub; Aeotec states SmartThings Edge integration."
+      },
+      {
+        "question": "Can I install it myself?",
+        "answer": "Mains in-wall wiring should be done by a qualified electrician with power isolated and local code followed."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "ZGA002 (Pico Switch)"
+      },
+      {
+        "label": "Outputs",
+        "value": "1"
+      },
+      {
+        "label": "Supply",
+        "value": "110-240V AC stated"
+      },
+      {
+        "label": "Resistive max",
+        "value": "16A stated"
+      },
+      {
+        "label": "Capacitive max",
+        "value": "10A stated"
+      },
+      {
+        "label": "Inductive max",
+        "value": "3.6A stated"
+      },
+      {
+        "label": "Radio",
+        "value": "Zigbee 3.0 and Touchlink stated"
+      },
+      {
+        "label": "Metering",
+        "value": "Energy in W and Wh stated"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "0 to 40°C stated"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Aeotec Pico Switch official page",
+        "url": "https://aeotec.com/products/aeotec-smartthings-pico-switch/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://aeotec.com/wp-content/uploads/2024/01/PicoSwitch_C_01-WebP.webp",
+      "alt": "Aeotec Pico Switch (Zigbee)",
+      "sourceUrl": "https://aeotec.com/products/aeotec-smartthings-pico-switch/"
+    }
+  },
+  {
+    "slug": "aeotec-pico-duo-switch-zigbee",
+    "title": "Aeotec Pico Duo Switch (Zigbee)",
+    "brandSlug": "aeotec",
+    "productTypeSlug": "smart-switch",
+    "modelNumber": "ZGA003",
+    "summary": "We recommend the Aeotec Pico Duo Switch as our pick for two circuits behind existing switches/sockets, because Aeotec states 2x 8A resistive outputs, power metering, scene function and Zigbee repeating. We would choose it only with verified wiring and per-output load limits respected.",
+    "ecosystems": [
+      "smartthings"
+    ],
+    "protocols": [
+      "Zigbee 3.0"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Wiring/load decisive: Aeotec store specs state 110-230V~ 50/60Hz, resistive 2x 8A, capacitive 2x 8A and inductive 3.6A/1/3HP per output; the 16A marketing figure is the combined class, not per output. Neutral/box space must be verified from the manual, otherwise Unknown; qualified electrician, power off. SmartThings Edge stated; other hubs' metering/scene exposure is Unknown until driver support is confirmed. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified electrician; power isolated",
+      "Two circuits and box space verified",
+      "Per-output load limits respected",
+      "Compatible Zigbee hub"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our two-circuit in-wall pick",
+      "recommendation": "We recommend it for paired lights/sockets needing metering. We would choose single Pico Switch for one heavier resistive circuit up to its rating.",
+      "bestFor": [
+        "Two outputs",
+        "Power metering stated",
+        "Zigbee repeater"
+      ],
+      "notFor": [
+        "One 16A circuit",
+        "Inductive loads beyond 3.6A/output",
+        "Unverified wiring"
+      ]
+    },
+    "strengths": [
+      "EFR32MG21 Zigbee hardware stated",
+      "Overheat/surge protection stated",
+      "Scene controller stated",
+      "Spring terminals stated"
+    ],
+    "considerations": [
+      "Per-output limits, not 16A each",
+      "In-wall mains wiring",
+      "Hub feature exposure varies"
+    ],
+    "faqs": [
+      {
+        "question": "Is it 16A per output?",
+        "answer": "No. Aeotec states 2x 8A resistive; 16A is not per output."
+      },
+      {
+        "question": "What motor load is allowed?",
+        "answer": "Aeotec states inductive 3.6A, 1/3HP per output."
+      },
+      {
+        "question": "Does it need a hub?",
+        "answer": "Yes, a compatible Zigbee hub; SmartThings Edge integration is stated."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "ZGA003 (Pico Duo Switch)"
+      },
+      {
+        "label": "Outputs",
+        "value": "2"
+      },
+      {
+        "label": "Supply",
+        "value": "110-230V~ 50/60Hz store spec; 110-240V AC on product page"
+      },
+      {
+        "label": "Resistive max",
+        "value": "2x 8A stated"
+      },
+      {
+        "label": "Capacitive max",
+        "value": "2x 8A stated"
+      },
+      {
+        "label": "Inductive max",
+        "value": "3.6A, 1/3HP per output stated"
+      },
+      {
+        "label": "Radio",
+        "value": "Zigbee 3.0, EFR32MG21, repeater stated"
+      },
+      {
+        "label": "Switch types",
+        "value": "Momentary, 2-way, SPDT stated"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "0 to 40°C stated"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Aeotec official store Pico Duo Switch",
+        "url": "https://store.aeotec.com/products/pico-duo-switch-zigbee-zga003",
+        "official": true
+      },
+      {
+        "title": "Aeotec Pico Switch/Duo official page",
+        "url": "https://aeotec.com/products/aeotec-smartthings-pico-switch/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://aeotec.com/wp-content/uploads/2023/09/PicoDuoSwitch_Packaging_01.png.webp",
+      "alt": "Aeotec Pico Duo Switch (Zigbee)",
+      "sourceUrl": "https://aeotec.com/products/aeotec-smartthings-pico-switch/"
+    }
+  },
+  {
+    "slug": "aeotec-pico-shutter-zigbee",
+    "title": "Aeotec Pico Shutter (Zigbee)",
+    "brandSlug": "aeotec",
+    "productTypeSlug": "home-automation-device",
+    "modelNumber": "ZGA004",
+    "summary": "We recommend the Aeotec Pico Shutter as our pick for motorised blinds/shutters in a Zigbee/SmartThings home only after motor compatibility is verified, because Aeotec states in-wall shutter control, schedules, automatic calibration and over-current/heat protection. We would not choose it until exact motor current and wiring are confirmed, as Aeotec's public page checked does not state a load rating.",
+    "ecosystems": [
+      "smartthings",
+      "home-assistant"
+    ],
+    "protocols": [
+      "Zigbee 3.0"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Motor type, current, direction wiring, end-limit/calibration behaviour and neutral/box space are decisive and, in official public sources checked, maximum motor load is not stated, so it is Unknown and must be confirmed from the manual/pack before purchase. Aeotec states SmartThings, Home Assistant and Homey integration and Matter compatibility in marketing text, but position/tilt exposure varies by hub/driver. Qualified electrician, power off; gates/garage doors need additional safety consideration and local compliance. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Motor type/current verified from manual",
+      "Qualified electrician; power isolated",
+      "Compatible Zigbee hub/driver",
+      "Calibration and end limits planned"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our shutter pick, motor rating first",
+      "recommendation": "We recommend it for blinds/shutters once motor load and hub position control are verified. We would not choose it for safety-critical gates without separate safety systems.",
+      "bestFor": [
+        "In-wall shutter control",
+        "Automatic calibration stated",
+        "Schedules/voice via hub stated"
+      ],
+      "notFor": [
+        "Unverified motor load",
+        "Safety-critical gate control alone",
+        "Hubs without position support"
+      ]
+    },
+    "strengths": [
+      "Zigbee 3.0 and Touchlink stated",
+      "Over-current/heat protection stated",
+      "DIN EN60669 stated",
+      "Spring terminals stated"
+    ],
+    "considerations": [
+      "Motor load rating Unknown in public official sources checked",
+      "Position/tilt hub-dependent",
+      "In-wall mains wiring"
+    ],
+    "faqs": [
+      {
+        "question": "What motor load can it handle?",
+        "answer": "Unknown from Aeotec public pages checked. Confirm maximum motor current and type from the manual/pack before buying."
+      },
+      {
+        "question": "Does it need a hub?",
+        "answer": "Yes, a compatible Zigbee 3.0 hub; Aeotec help desk states any Zigbee 3.0 hub design intent, with feature exposure varying."
+      },
+      {
+        "question": "Can it control gates?",
+        "answer": "Aeotec markets gate/garage use, but safety systems and local compliance must be verified separately."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "ZGA004 (Pico Shutter)"
+      },
+      {
+        "label": "Use",
+        "value": "Blinds, curtains, awnings, shutters stated"
+      },
+      {
+        "label": "Radio",
+        "value": "Zigbee 3.0 and Touchlink stated"
+      },
+      {
+        "label": "Hubs stated",
+        "value": "SmartThings, Home Assistant, Homey in marketing text"
+      },
+      {
+        "label": "Calibration",
+        "value": "Automatic calibration stated"
+      },
+      {
+        "label": "Protection",
+        "value": "Over-current and heat protection stated"
+      },
+      {
+        "label": "Certification stated",
+        "value": "DIN EN60669"
+      },
+      {
+        "label": "Motor load",
+        "value": "Unknown in public official sources checked"
+      },
+      {
+        "label": "Installation",
+        "value": "In standard electrical box, spring terminals stated"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Aeotec Pico Shutter official page",
+        "url": "https://aeotec.com/products/aeotec-smartthings-pico-shutter/",
+        "official": true
+      },
+      {
+        "title": "Aeotec Help Desk Pico Shutter (ZGA004)",
+        "url": "https://aeotec.freshdesk.com/support/solutions/folders/6000242846",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://aeotec.com/wp-content/uploads/2023/09/PicoShutter_front-s-min.png",
+      "alt": "Aeotec Pico Shutter (Zigbee)",
+      "sourceUrl": "https://aeotec.com/products/aeotec-smartthings-pico-shutter/"
+    }
+  },
+  {
+    "slug": "aeotec-siren-6",
+    "title": "Aeotec Siren 6",
+    "brandSlug": "aeotec",
+    "productTypeSlug": "smart-security-accessory",
+    "modelNumber": "ZW164",
+    "summary": "We recommend the Aeotec Siren 6 as our pick for an indoor Z-Wave siren/chime where tones matter, because Aeotec states up to 15 pre-configured tones at 105 dB and doorbell conversion with an optional Button. We would choose Siren 8 instead where Long Range and plug-in backup are priorities and hub-supported.",
+    "ecosystems": [
+      "smartthings"
+    ],
+    "protocols": [
+      "Z-Wave Plus"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Z-Wave frequency and power-adapter plug are regional variants and must match your hub/country. This is not a Long Range model in sources checked. Tone/volume/LED control depends on hub/driver support and is otherwise Unknown. Aeotec help desk states 5V/2A adapter and 400 mAh non-detachable backup battery. Indoor use; not a certified monitored alarm by itself. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Exact regional frequency/adapter variant",
+      "Z-Wave hub with siren support",
+      "Indoor outlet near mounting point",
+      "Optional Button for doorbell use"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our tone-rich indoor siren pick",
+      "recommendation": "We recommend it for differentiated alerts and doorbell chime duties. We would not choose it outdoors or where Long Range is required.",
+      "bestFor": [
+        "15 tones stated",
+        "105 dB stated",
+        "Doorbell option with Button"
+      ],
+      "notFor": [
+        "Outdoor use",
+        "Long Range requirement",
+        "Wrong-region variant"
+      ]
+    },
+    "strengths": [
+      "Backup battery stated",
+      "Extra speaker for smoke/leak alerts stated",
+      "Indoor siren/chime",
+      "Z-Wave Plus stated in help materials"
+    ],
+    "considerations": [
+      "Older generation than Siren 8",
+      "Hub tone control varies",
+      "Adapter-powered, not direct plug-in body"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a hub?",
+        "answer": "Yes, a Z-Wave hub in the same regional frequency to trigger tones."
+      },
+      {
+        "question": "Can it be a doorbell?",
+        "answer": "Aeotec states pairing with an optional Button gives Doorbell 6-like functionality."
+      },
+      {
+        "question": "How is it powered?",
+        "answer": "Aeotec help desk states a 5V/2A adapter with 400 mAh backup battery."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "ZW164"
+      },
+      {
+        "label": "Radio",
+        "value": "Z-Wave Plus; Long Range not stated"
+      },
+      {
+        "label": "Volume",
+        "value": "Up to 105 dB stated"
+      },
+      {
+        "label": "Tones",
+        "value": "Up to 15 pre-configured stated"
+      },
+      {
+        "label": "Power",
+        "value": "Adapter 5V/2A stated"
+      },
+      {
+        "label": "Backup battery",
+        "value": "3.7V 400 mAh, non-detachable stated"
+      },
+      {
+        "label": "Hardware",
+        "value": "ZM5101 stated"
+      },
+      {
+        "label": "Location",
+        "value": "Indoor"
+      },
+      {
+        "label": "Doorbell",
+        "value": "With optional Button stated"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Aeotec Siren 6 official page",
+        "url": "https://aeotec.com/products/aeotec-siren-6/",
+        "official": true
+      },
+      {
+        "title": "Aeotec Help Desk Siren 6 technical specifications",
+        "url": "https://aeotec.freshdesk.com/support/solutions/articles/6000212170-siren-6-technical-specifications",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://aeotec.com/wp-content/uploads/2024/09/Siren6-small-square.webp",
+      "alt": "Aeotec Siren 6",
+      "sourceUrl": "https://help.aeotec.com/products/"
+    }
+  }
+]

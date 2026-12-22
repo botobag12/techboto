@@ -1,0 +1,578 @@
+[
+  {
+    "slug": "emporia-classic-level-2-ev-charger",
+    "title": "Emporia Classic Level 2 EV Charger",
+    "brandSlug": "emporia",
+    "productTypeSlug": "home-automation-device",
+    "modelNumber": "EMEVSE1 / EMEVSE1-B",
+    "summary": "We recommend the Emporia Classic as our pick for straightforward Level 2 home charging where panel capacity is already sufficient, because Emporia states up to 48A hardwired (40A on NEMA 14-50), a 25-foot cable, J1772 or NACS variants and app scheduling. We would choose the Pro or add the PowerSmart upgrade instead where load management is needed to stay within panel capacity.",
+    "ecosystems": [],
+    "protocols": [
+      "Wi-Fi"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Choose the exact connector variant for the vehicle (J1772 or NACS are separate models; any adapter must be automaker-approved) and the exact wiring variant: hardwired for up to 48A or NEMA 14-50 plug-in for up to 40A. Emporia states a licensed electrician installs it on a dedicated 240V circuit; required breaker is dedicated 50A+ dual-pole for 40A charging or 60A+ for 48A, panel capacity, permits and local code must be confirmed, and a plug-in outlet must be industrial-grade and rated for continuous duty at 50A. Built-in GFCI protection can nuisance-trip with a GFCI breaker, so the electrician must resolve breaker choice under local code. PowerSmart load management and solar optimisation are not included: they require a separately purchased Vue monitor and, for PowerSmart, the paid Classic upgrade; third-party platform compatibility beyond the Emporia app is Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Licensed electrician, dedicated 240V circuit, panel-capacity assessment and permits as required",
+      "Correct J1772 or NACS variant for the exact vehicle",
+      "Hardwired (up to 48A) or industrial-grade continuous-duty NEMA 14-50 outlet (up to 40A)",
+      "Wi-Fi and Emporia app account for scheduling; Vue plus PowerSmart upgrade only if load management is needed"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick where panel capacity already fits",
+      "recommendation": "We recommend the Classic for homes whose panel and dedicated circuit can already support the chosen charge rate. We would choose a load-managed setup instead of assuming the Classic alone protects a constrained panel.",
+      "bestFor": [
+        "Up to 48A hardwired Level 2 charging",
+        "25-foot cable, indoor or outdoor NEMA 4 enclosure",
+        "App scheduling and charge-cost tracking"
+      ],
+      "notFor": [
+        "Panels needing load management without Vue/PowerSmart upgrade",
+        "Wrong connector variant or undersized circuit",
+        "Installations without licensed electrician and permits"
+      ]
+    },
+    "strengths": [
+      "Up to 48A hardwired / 40A plug-in stated by Emporia",
+      "J1772 and NACS variants",
+      "NEMA 4 indoor/outdoor enclosure, UL and ENERGY STAR stated",
+      "Time-of-use scheduling in Emporia app"
+    ],
+    "considerations": [
+      "Professional electrical installation required",
+      "PowerSmart/solar features need Vue and applicable upgrade",
+      "GFCI breaker interaction must be resolved by electrician"
+    ],
+    "faqs": [
+      {
+        "question": "Does it include load management?",
+        "answer": "No. PowerSmart on the Classic requires a Vue monitor in the panel plus the paid PowerSmart upgrade; the charger alone cannot run it."
+      },
+      {
+        "question": "Hardwired or plug-in?",
+        "answer": "Hardwired allows up to 48A on a dedicated 60A+ dual-pole breaker; NEMA 14-50 plug-in allows up to 40A on a dedicated 50A+ breaker with an industrial-grade continuous-duty outlet. A licensed electrician must confirm panel capacity and code."
+      },
+      {
+        "question": "J1772 or NACS?",
+        "answer": "They are separate variants. Pick the connector matching the exact vehicle's AC port; if an adapter is used it should be automaker-approved."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "EMEVSE1 (white) / EMEVSE1-B (black)"
+      },
+      {
+        "label": "Input",
+        "value": "208/240VAC 50/60Hz"
+      },
+      {
+        "label": "Output",
+        "value": "Up to 11.5kW (240V/48A hardwired); 9.6kW (240V/40A plug-in)"
+      },
+      {
+        "label": "Breaker",
+        "value": "Dedicated 60A+ dual-pole for 48A; 50A+ for 40A"
+      },
+      {
+        "label": "Cable",
+        "value": "25 feet"
+      },
+      {
+        "label": "Connectors",
+        "value": "J1772 or NACS variants"
+      },
+      {
+        "label": "Enclosure",
+        "value": "Watertight NEMA Type 4, indoor/outdoor"
+      },
+      {
+        "label": "Temperature range",
+        "value": "-30\u00b0C to 50\u00b0C stated"
+      },
+      {
+        "label": "Certifications",
+        "value": "UL and ENERGY STAR stated by Emporia"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Emporia Classic EV Charger official page",
+        "url": "https://www.emporiaenergy.com/ev-chargers/",
+        "official": true
+      },
+      {
+        "title": "Emporia PowerSmart official help",
+        "url": "https://help.emporiaenergy.com/en/articles/14832214-powersmart",
+        "official": true
+      },
+      {
+        "title": "Emporia Classic vs Pro official help",
+        "url": "https://help.emporiaenergy.com/en/articles/13892593-choosing-your-emporia-ev-charger-classic-vs-pro",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.emporiaenergy.com/assets/images/ev-chargers/image-gen.jpg",
+      "alt": "Emporia Classic EV Charger installed outdoors",
+      "sourceUrl": "https://www.emporiaenergy.com/ev-chargers/"
+    }
+  },
+  {
+    "slug": "emporia-vue-utility-connect",
+    "title": "Emporia Vue Utility Connect",
+    "brandSlug": "emporia",
+    "productTypeSlug": "energy-monitor",
+    "modelNumber": "Utility Connect",
+    "summary": "We recommend the Vue Utility Connect as our pick for whole-home usage patterns without panel work only where the utility supports it, because Emporia states it plugs into a standard outlet and reads the smart meter over Zigbee HAN roughly every 30 seconds. We would choose a Vue with CT sensors instead for circuit-level data or where the utility is not supported.",
+    "ecosystems": [],
+    "protocols": [
+      "Zigbee Smart Energy Profile (HAN)",
+      "Wi-Fi 2.4 GHz"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "This is utility-programme dependent, not universal: the utility must support a Home Area Network on its smart meter and provide a registration process to authorise the device, and the specific meter's HAN feature may need enabling. If the utility is not on Emporia's supported list, Emporia states it will not work today; supported utilities change, so verify the current official list and registration steps for the exact address/meter before buying. It reports whole-home totals only, with no branch-circuit values, and Emporia states it does not support energy-management features such as Excess Solar Management. Placement must be within Zigbee range of the meter and 2.4 GHz Wi-Fi range. Third-party platform compatibility beyond the Emporia app is Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Supported utility with HAN smart meter and completed device registration/authorisation",
+      "Standard 120V outlet (USB-powered) within meter Zigbee and Wi-Fi range",
+      "2.4 GHz Wi-Fi and Emporia app account",
+      "No panel work or electrician for the device itself"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our no-panel pick, only on a supported utility",
+      "recommendation": "We recommend it for whole-home patterns with no panel installation where Emporia and the utility confirm support for the exact meter. We would not choose it for circuit breakdowns or unsupported utilities.",
+      "bestFor": [
+        "Whole-home usage without panel work",
+        "Plug-in installation",
+        "Near-real-time readings roughly every 30 seconds"
+      ],
+      "notFor": [
+        "Unsupported utility or HAN not enabled",
+        "Per-circuit monitoring",
+        "Excess Solar Management and similar features"
+      ]
+    },
+    "strengths": [
+      "No CT sensors, panel access or electrician stated",
+      "Whole-home data direct from utility meter",
+      "Emporia app reporting over home Wi-Fi"
+    ],
+    "considerations": [
+      "Select supported utilities only; registration required",
+      "Whole-home total only, no circuit breakdown",
+      "Meter and Wi-Fi placement constraints"
+    ],
+    "faqs": [
+      {
+        "question": "Will it work with any smart meter?",
+        "answer": "No. The utility must support HAN on the meter and offer registration/authorisation; if the utility is not supported, Emporia states the device will not work today."
+      },
+      {
+        "question": "Does it show individual circuits?",
+        "answer": "No. It reports the whole-home total only; use a Vue with CT sensors for branch-circuit values."
+      },
+      {
+        "question": "How often does it update?",
+        "answer": "Emporia states the meter sends a new reading roughly every 30 seconds, so app data is near-real time with a small lag."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Vue Utility Connect"
+      },
+      {
+        "label": "Measures",
+        "value": "Whole-home energy from utility smart meter"
+      },
+      {
+        "label": "Meter link",
+        "value": "Zigbee Smart Energy Profile / Home Area Network"
+      },
+      {
+        "label": "Update interval",
+        "value": "Roughly every 30 seconds stated"
+      },
+      {
+        "label": "Power",
+        "value": "USB cable to standard 120V wall outlet"
+      },
+      {
+        "label": "Internet",
+        "value": "2.4 GHz Wi-Fi to Emporia cloud/app"
+      },
+      {
+        "label": "Circuit data",
+        "value": "None; whole-home total only"
+      },
+      {
+        "label": "Installation",
+        "value": "Plug-in; no panel work stated"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Emporia How the Vue Utility Connect Works official help",
+        "url": "https://help.emporiaenergy.com/en/articles/14828876-how-the-vue-utility-connect-works",
+        "official": true
+      },
+      {
+        "title": "Emporia Vue Utility Connect supported utilities official help",
+        "url": "https://help.emporiaenergy.com/en/articles/14828879-vue-utility-connect-markets-and-supported-utilities",
+        "official": true
+      },
+      {
+        "title": "Emporia energy monitors official page",
+        "url": "https://www.emporiaenergy.com/energy-monitors/?ascsubtag=smart_ig_bio_a",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.emporiaenergy.com/assets/images/shared/Wordpress-Utility-Connect-App-1000x1000-010726.png",
+      "alt": "Vue Utility Connect",
+      "sourceUrl": "https://www.emporiaenergy.com/energy-monitors/?ascsubtag=smart_ig_bio_a"
+    }
+  },
+  {
+    "slug": "emporia-home-battery",
+    "title": "Emporia Home Battery",
+    "brandSlug": "emporia",
+    "productTypeSlug": "home-automation-device",
+    "modelNumber": "Home Battery",
+    "summary": "We recommend considering the Emporia Home Battery only as a regional programme system, not as a universally buyable standalone battery, because Emporia's official programme pages state a 60 kWh system that Emporia owns, installs via a licensed local partner and enrols in grid services for qualifying addresses. We would choose it only after address eligibility, site assessment, ownership/term and dispatch terms are confirmed in the programme agreement.",
+    "ecosystems": [],
+    "protocols": [],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Availability is programme- and address-dependent: Emporia states eligibility depends on programme availability, address-level qualification, property-owner approval where required and site assessment, with terms varying by region (official pages checked cover Massachusetts, Connecticut and Colorado programmes). Emporia owns and services the battery for the stated 15-year programme term, may dispatch it for grid events, and backup duration/reserve are not guaranteed; Emporia states not to rely on it for life-sustaining medical devices or critical safety equipment. Installation is by a licensed local partner handling permits and utility coordination; non-standard electrical work, clearances, active home internet, insurance and electricity for operation/temperature control can be homeowner responsibilities. Solar and generator integration are site-survey dependent and otherwise Unknown; exact equipment/capacity for a home is in its agreement (Connecticut guidance names EG4 XR60 equipment, which must not be assumed for every region). Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualifying address and programme eligibility confirmed by Emporia",
+      "Site assessment, property-owner approval where required, permits and utility coordination",
+      "Licensed local installer; clearances and any non-standard electrical work resolved",
+      "Active home internet, Emporia app and included Vue 3 monitoring as stated for the programme"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our conditional pick only inside a qualifying programme",
+      "recommendation": "We recommend it only for qualifying homeowners who accept Emporia ownership, grid-event dispatch and the programme term in writing. We would not choose it as a general retail battery or where guaranteed backup for critical loads is required.",
+      "bestFor": [
+        "60 kWh stated usable capacity in programme pages",
+        "Automatic switchover stated at 10 ms",
+        "Emporia-owned maintenance under programme terms"
+      ],
+      "notFor": [
+        "Non-qualifying addresses or regions",
+        "Guaranteed backup or life-sustaining loads",
+        "Buyers wanting to own/control the battery outright"
+      ]
+    },
+    "strengths": [
+      "60 kWh capacity stated on official programme pages",
+      "Automatic outage switchover; app charge/backup status",
+      "Vue 3 included in installations as stated",
+      "Licensed partner handles permits/utility coordination"
+    ],
+    "considerations": [
+      "Regional programme eligibility and 15-year ownership terms",
+      "Grid-event dispatch; reserve/backup duration not guaranteed",
+      "Non-standard electrical work and site constraints may apply"
+    ],
+    "faqs": [
+      {
+        "question": "Do you own the battery?",
+        "answer": "On the official programme pages checked, no: Emporia provides, owns and services it for the programme term; ownership, home-sale and end-of-term provisions are in the agreement."
+      },
+      {
+        "question": "How long will backup last?",
+        "answer": "Emporia states roughly one to three days of essential-load coverage for a typical home, varying with usage, weather and system conditions; backup is not guaranteed."
+      },
+      {
+        "question": "Can it be installed anywhere?",
+        "answer": "No. Eligibility is address/programme dependent and subject to site assessment, permits, utility coordination and licensed installation; verify the exact regional programme before committing."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Home Battery (programme system; exact equipment in agreement)"
+      },
+      {
+        "label": "Capacity",
+        "value": "60 kWh stated on official programme pages"
+      },
+      {
+        "label": "Switchover",
+        "value": "Automatic, 10 ms stated"
+      },
+      {
+        "label": "Typical coverage",
+        "value": "Roughly 1-3 days essential loads stated, not guaranteed"
+      },
+      {
+        "label": "Dimensions",
+        "value": "Approximately 21 x 37 x 98 inches stated (Massachusetts page)"
+      },
+      {
+        "label": "Monitoring",
+        "value": "Emporia app; Vue 3 included as stated"
+      },
+      {
+        "label": "Ownership/term",
+        "value": "Emporia-owned, 15-year programme term stated"
+      },
+      {
+        "label": "Installation",
+        "value": "Licensed local partner; permits/utility coordination"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Emporia Massachusetts Home Battery Program official page",
+        "url": "https://www.emporiaenergy.com/ma-tpo-battery-program/",
+        "official": true
+      },
+      {
+        "title": "Emporia Connecticut Home Battery Program official page",
+        "url": "https://www.emporiaenergy.com/ct-tpo-battery-program/",
+        "official": true
+      },
+      {
+        "title": "Emporia Colorado Home Battery Program official page",
+        "url": "https://www.emporiaenergy.com/co-tpo-battery-program/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.emporiaenergy.com/assets/images/ct-tpo-battery-program/Web-TPO-CT-App-1500x1920-0826.png",
+      "alt": "Emporia app showing battery state of charge and whole-home energy usage",
+      "sourceUrl": "https://www.emporiaenergy.com/ma-tpo-battery-program/"
+    }
+  },
+  {
+    "slug": "emporia-50a-branch-ct-sensor",
+    "title": "Emporia 50A Branch Circuit CT Sensor",
+    "brandSlug": "emporia",
+    "productTypeSlug": "energy-monitor",
+    "modelNumber": "50A CT",
+    "summary": "We recommend the Emporia 50A Branch CT Sensor as our pick for adding individual-circuit readings to a Vue monitor, because Emporia states up to 16 branch CTs connect to a Vue's numbered side ports to monitor circuits such as HVAC, dryer or EV charging. We would choose it only as a Vue accessory, never as a standalone monitor.",
+    "ecosystems": [],
+    "protocols": [],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Accessory dependence is absolute: the sensor only reports through a compatible Emporia Vue monitor (Emporia states rigid CTs output 0.333V at rated current, compatible with the Vue 3 gateway, and connect to numbered ports 1-16, up to 16 per Vue); it has no standalone app, radio or reporting, and compatibility with other brands' monitors is Unknown and must not be assumed. It is a split-core clamp fitted around a branch conductor inside the electrical panel: panel work can be lethal, service mains stay energised with the main breaker off, so use a licensed electrician or qualified professional where required and confirm conductor size/variant (standard vs large-diameter), phase/multi-pole setup, port assignment and circuit type in the app. Exceeding rated amperage caps measurement rather than extending range. Solar use is AC-side only after the inverter, with placement/multiplier rules. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible Emporia Vue monitor with a free branch port (up to 16 per Vue)",
+      "Qualified panel installation; conductor/variant and phase checked",
+      "Emporia app circuit naming, type and multiplier configuration where applicable",
+      "Internet-connected Vue for reporting; sensor alone reports nothing"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for Vue circuit-level detail",
+      "recommendation": "We recommend it to Vue owners who need a named circuit measured. We would not choose it without a Vue, for mains measurement, or where panel access/conductor fit is unsuitable.",
+      "bestFor": [
+        "Individual branch-circuit monitoring",
+        "Up to 16 branch sensors per Vue",
+        "Solar AC generation circuit with correct setup"
+      ],
+      "notFor": [
+        "Standalone use without a Vue monitor",
+        "Whole-home mains measurement",
+        "Unsafe or inaccessible panel conductors"
+      ]
+    },
+    "strengths": [
+      "Split-core clamp; no conductor disconnection stated",
+      "Up to 16 per Vue stated",
+      "0.333V output at rated current stated"
+    ],
+    "considerations": [
+      "Vue monitor, app and internet dependence",
+      "Panel installation safety and conductor fit",
+      "Measurement caps above rated amperage"
+    ],
+    "faqs": [
+      {
+        "question": "Does it work on its own?",
+        "answer": "No. It is a Vue accessory: it connects to a Vue branch port and reports only through the Vue and Emporia app."
+      },
+      {
+        "question": "How many can one Vue use?",
+        "answer": "Emporia states up to 16 branch CT sensors per Vue, on numbered side ports 1-16."
+      },
+      {
+        "question": "Can it measure solar?",
+        "answer": "Only on the AC output after the inverter, not DC panel wiring, and placement, circuit type and multiplier must follow Emporia's solar guidance."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "50A Branch Circuit CT Sensor"
+      },
+      {
+        "label": "Rated current",
+        "value": "50A branch circuit"
+      },
+      {
+        "label": "Type",
+        "value": "Split-core current transformer clamp"
+      },
+      {
+        "label": "Output",
+        "value": "0.333V at rated current stated"
+      },
+      {
+        "label": "Connects to",
+        "value": "Vue numbered side ports 1-16"
+      },
+      {
+        "label": "Maximum per Vue",
+        "value": "Up to 16 stated"
+      },
+      {
+        "label": "Variants",
+        "value": "Standard and large-diameter clamps stated"
+      },
+      {
+        "label": "Standalone reporting",
+        "value": "None; Vue required"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Emporia How CT Sensors Work official help",
+        "url": "https://help.emporiaenergy.com/en/articles/14809168-how-ct-sensors-work",
+        "official": true
+      },
+      {
+        "title": "Emporia Vue 3 official product page",
+        "url": "https://shop.emporiaenergy.com/products/emporia-vue-3",
+        "official": true
+      },
+      {
+        "title": "Emporia hardware installation official help",
+        "url": "https://help.emporiaenergy.com/en/articles/14809214-hardware-and-wire-harness-installation",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://shop.emporiaenergy.com/cdn/shop/files/Vue3_16.png?v=1738091037&width=1200",
+      "alt": "Emporia Vue 3 kit with CT sensors",
+      "sourceUrl": "https://shop.emporiaenergy.com/products/emporia-vue-3"
+    }
+  },
+  {
+    "slug": "emporia-200a-mains-ct-sensor",
+    "title": "Emporia 200A Mains CT Sensor",
+    "brandSlug": "emporia",
+    "productTypeSlug": "energy-monitor",
+    "modelNumber": "200A CT",
+    "summary": "We recommend the Emporia 200A Mains CT Sensor as our pick for whole-home measurement on a Vue monitor, because Emporia states mains CTs clamp the main service conductors and connect to the Vue's main ports, with up to three mains sensors supported. We would choose flexible sensors instead where bus bars or tight panels prevent standard clamps fitting.",
+    "ecosystems": [],
+    "protocols": [],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Accessory dependence is absolute: the sensor only reports through a compatible Emporia Vue monitor (Emporia states rigid CTs output 0.333V at rated current, compatible with the Vue 3 gateway, connecting to main ports A, B or C; up to 3 x 200A mains); it has no standalone app, radio or reporting, and other-brand monitor compatibility is Unknown. Mains conductors remain energised even with the main breaker off, so installation must be by a licensed electrician or qualified professional where required, following local code. Confirm service amperage (systems above 200A or above about 264V cannot be accurately monitored per Emporia), phase/panel type, conductor access and clamp variant before buying: bus-bar or concealed mains may need flexible sensors instead, and four-main panels cannot have each main monitored individually. Solar placement relative to the tap determines net measurement and must follow Emporia guidance. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible Emporia Vue monitor with free main port A/B/C",
+      "Licensed/qualified panel installation on main service conductors",
+      "Service amperage, voltage, phase and conductor access verified",
+      "Emporia app/internet-connected Vue for reporting; sensor alone reports nothing"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for Vue whole-home mains data",
+      "recommendation": "We recommend it where standard clamps fit accessible mains within the Vue's stated limits. We would choose flexible sensors or a different system for bus-bar, concealed, oversized or four-main panels.",
+      "bestFor": [
+        "Whole-home consumption measurement",
+        "Up to three mains sensors per Vue",
+        "Net/solar measurement with correct placement"
+      ],
+      "notFor": [
+        "Standalone use without a Vue monitor",
+        "Services above stated Vue limits",
+        "Bus-bar/concealed mains where clamps cannot fit"
+      ]
+    },
+    "strengths": [
+      "Split-core clamp around main conductors",
+      "Up to 3 mains sensors stated",
+      "0.333V output at rated current stated"
+    ],
+    "considerations": [
+      "Vue monitor, app and internet dependence",
+      "Energised mains: qualified installation essential",
+      "Panel geometry may require flexible sensors"
+    ],
+    "faqs": [
+      {
+        "question": "Does it work on its own?",
+        "answer": "No. It connects to a Vue main port and reports only through the Vue and Emporia app."
+      },
+      {
+        "question": "How many mains sensors can a Vue use?",
+        "answer": "Emporia states up to three 200A mains sensors, on main ports A, B and C; standard kits include two for typical split-phase service."
+      },
+      {
+        "question": "What if the clamp will not fit?",
+        "answer": "Emporia states bus-bar or concealed mains may need flexible (Rogowski) sensors instead; confirm panel geometry before ordering."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "200A Mains CT Sensor"
+      },
+      {
+        "label": "Rated current",
+        "value": "200A main service conductor"
+      },
+      {
+        "label": "Type",
+        "value": "Split-core current transformer clamp"
+      },
+      {
+        "label": "Output",
+        "value": "0.333V at rated current stated"
+      },
+      {
+        "label": "Connects to",
+        "value": "Vue main ports A, B or C"
+      },
+      {
+        "label": "Maximum per Vue",
+        "value": "Up to 3 stated"
+      },
+      {
+        "label": "Variants",
+        "value": "Standard and spring clamps stated; flexible alternative for tight panels"
+      },
+      {
+        "label": "Standalone reporting",
+        "value": "None; Vue required"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Emporia How CT Sensors Work official help",
+        "url": "https://help.emporiaenergy.com/en/articles/14809168-how-ct-sensors-work",
+        "official": true
+      },
+      {
+        "title": "Emporia Will a Vue Work for My Home official help",
+        "url": "https://help.emporiaenergy.com/en/articles/14809139-will-a-vue-work-for-my-home",
+        "official": true
+      },
+      {
+        "title": "Emporia Vue 3 official product page",
+        "url": "https://shop.emporiaenergy.com/products/emporia-vue-3",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://shop.emporiaenergy.com/cdn/shop/files/Vue3-WH.png?v=1741807285&width=900",
+      "alt": "Emporia Vue 3 whole-home monitor kit with mains CT sensors",
+      "sourceUrl": "https://shop.emporiaenergy.com/products/emporia-vue-3"
+    }
+  }
+]

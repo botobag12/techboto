@@ -1,0 +1,1703 @@
+[
+  {
+    "slug": "zooz-zen04-smart-plug",
+    "title": "Zooz ZEN04 Smart Plug",
+    "brandSlug": "zooz",
+    "productTypeSlug": "smart-plug",
+    "modelNumber": "ZEN04",
+    "summary": "We recommend the Zooz ZEN04 as our pick for indoor lamps and small appliances on a North American Z-Wave system, because Zooz states energy tracking, S2 Authenticated security and a compact body that leaves the second receptacle usable. We would choose the ZEN15 instead for washers, fridges or larger motors.",
+    "ecosystems": [
+      "z-wave",
+      "home-assistant",
+      "smartthings"
+    ],
+    "protocols": [
+      "Z-Wave"
+    ],
+    "countriesAvailable": [
+      "US",
+      "CA"
+    ],
+    "compatibilityNotes": "North American 120 VAC/60 Hz, 908.42 MHz Z-Wave; a compatible Z-Wave hub is required for remote control and advanced settings, though the button works manually. Indoor only, grounded 3-prong receptacle. Load figures conflict between Zooz pages (manual: 15A resistive, 150W LED, 1250W incandescent, 1/2 hp; FAQ: 960W incandescent, 1/3 hp fan motors), so plan to the lower figures and verify the label on the exact unit. Do not use with washers, dryers, refrigerators, heaters or power strips/splitters. Hub exposure of power/energy reports and Long Range support depend on exact generation, hub and driver, otherwise Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "North American grounded receptacle, indoor",
+      "Compatible Z-Wave hub (Home Assistant/SmartThings driver checked)",
+      "Load verified against the lower Zooz figures and unit label"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our compact indoor Z-Wave plug pick",
+      "recommendation": "We recommend it for lamps and small appliances where energy reporting matters. We would not choose it outdoors or for heavy motor loads.",
+      "bestFor": [
+        "Indoor lamps/small appliances",
+        "Energy tracking",
+        "Leaving second outlet usable"
+      ],
+      "notFor": [
+        "Outdoor use",
+        "Washers/fridges/heaters",
+        "Non-North-American wiring"
+      ]
+    },
+    "strengths": [
+      "Energy tracking stated by Zooz",
+      "S2 Authenticated stated",
+      "Compact, second outlet remains usable",
+      "Manual button control"
+    ],
+    "considerations": [
+      "Zooz load figures conflict; use lower set",
+      "Hub/driver decides report exposure",
+      "Indoor only"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a hub?",
+        "answer": "Yes for remote control, automations and advanced settings; the button gives manual on/off only."
+      },
+      {
+        "question": "Can it run a fridge or washer?",
+        "answer": "No. Zooz directs those loads to the ZEN15 Power Switch."
+      },
+      {
+        "question": "What is the maximum load?",
+        "answer": "Zooz pages conflict, so use 960W incandescent, 150W LED, 15A resistive and 1/3 hp as the planning ceiling and verify the exact unit label."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "ZEN04 (800LR current manual)"
+      },
+      {
+        "label": "Power",
+        "value": "120 VAC, 60 Hz, North American plug"
+      },
+      {
+        "label": "Maximum load (conservative)",
+        "value": "960W incandescent, 150W LED, 15A resistive, 1/3 hp fan motor"
+      },
+      {
+        "label": "Energy monitoring",
+        "value": "Stated; hub exposure varies"
+      },
+      {
+        "label": "Security",
+        "value": "S2 Authenticated stated"
+      },
+      {
+        "label": "Location",
+        "value": "Indoor only"
+      },
+      {
+        "label": "Hub",
+        "value": "Compatible Z-Wave hub required for remote control"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Zooz ZEN04 product manual",
+        "url": "https://www.support.getzooz.com/kb/article/2425-zen04-smart-plug-product-manual/",
+        "official": true
+      },
+      {
+        "title": "Zooz ZEN04 FAQs",
+        "url": "https://www.support.getzooz.com/kb/article/1420-zen04-smart-plug-faqs/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.getzooz.com/wp-content/uploads/elementor/thumbs/zooz-smart-plug-zen04-pt302kn76kj55wj849cdz199rcypi0rfxus7y7ghv4.png",
+      "alt": "Zooz ZEN04 Smart Plug",
+      "sourceUrl": "https://www.getzooz.com/zooz-zen04-smart-plug/"
+    }
+  },
+  {
+    "slug": "zooz-zen05-outdoor-plug",
+    "title": "Zooz ZEN05 Outdoor Plug",
+    "brandSlug": "zooz",
+    "productTypeSlug": "smart-plug",
+    "modelNumber": "ZEN05",
+    "summary": "We recommend the Zooz ZEN05 as our pick for one outdoor North American circuit such as landscape or holiday lighting, because Zooz states IP65 outdoor construction and a 15A-class rating. We would choose the ZEN14 when two independently switched outdoor outlets are needed.",
+    "ecosystems": [
+      "z-wave",
+      "home-assistant",
+      "smartthings"
+    ],
+    "protocols": [
+      "Z-Wave"
+    ],
+    "countriesAvailable": [
+      "US",
+      "CA"
+    ],
+    "compatibilityNotes": "North American grounded receptacle, 908.42 MHz Z-Wave, compatible hub required for remote control. IP65 stated, but operating temperature and weatherproof cover/gasket practice for the exact installation must be respected; IP65 is not immersion proof. Zooz load guidance: up to 960W incandescent, 150W LED, 15A resistive, 1/3 hp fan motors (older manual says 1000W incandescent, so use 960W). Do not connect washers, dryers, refrigerators, heaters or motors over 1/3 hp. Power reporting is stated for the 800LR version; on older generations it is Unknown and must not be assumed. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "North American grounded outdoor receptacle",
+      "Compatible Z-Wave hub",
+      "Single load within 960W/150W LED/15A/1/3 hp limits"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our single-circuit outdoor Z-Wave pick",
+      "recommendation": "We recommend it for outdoor lighting and small outdoor loads within rating. We would not choose it for heavy appliances or heaters.",
+      "bestFor": [
+        "Outdoor lighting",
+        "IP65 stated",
+        "Single switched outlet"
+      ],
+      "notFor": [
+        "Heavy motor loads",
+        "Heaters",
+        "Assumed power reporting on older units"
+      ]
+    },
+    "strengths": [
+      "IP65 outdoor rating stated",
+      "Angled plug for outlet fit",
+      "S2/SmartStart stated in manual",
+      "800LR power reporting stated"
+    ],
+    "considerations": [
+      "Generation decides power reporting",
+      "Use conservative 960W incandescent ceiling",
+      "Hub required for remote control"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a hub?",
+        "answer": "Yes for remote control and automations; manual button control is local only."
+      },
+      {
+        "question": "Does it report energy?",
+        "answer": "The 800LR version is stated to report wattage, amperage, voltage and kWh to the hub; older generations are Unknown, so verify the exact unit."
+      },
+      {
+        "question": "What loads are excluded?",
+        "answer": "Washers, dryers, refrigerators, heaters and motors over 1/3 hp."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "ZEN05"
+      },
+      {
+        "label": "Power",
+        "value": "110-120 VAC, 60 Hz, North American plug"
+      },
+      {
+        "label": "Rating",
+        "value": "IP65, indoor or outdoor"
+      },
+      {
+        "label": "Maximum load",
+        "value": "960W incandescent, 150W LED, 15A resistive, 1/3 hp motor"
+      },
+      {
+        "label": "Cord",
+        "value": "6.5 in stated in manual"
+      },
+      {
+        "label": "Security",
+        "value": "S2 Authenticated and SmartStart stated"
+      },
+      {
+        "label": "Hub",
+        "value": "Compatible Z-Wave hub required"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Zooz ZEN05 manual (PDF)",
+        "url": "https://www.getzooz.com/downloads/zooz-outdoor-plug-zen05-manual.pdf",
+        "official": true
+      },
+      {
+        "title": "Zooz official device compatibility",
+        "url": "https://www.support.getzooz.com/kb/article/1408-zooz-device-compatibility/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.getzooz.com/wp-content/uploads/elementor/thumbs/zooz-zen05-semi-profile-view-q27m576brdqnc69apd8gw1cwqbpjkj9kp53dgf1kkw.png",
+      "alt": "Zooz ZEN05 Outdoor Plug",
+      "sourceUrl": "https://www.getzooz.com/zooz-zen05-outdoor-smart-plug/"
+    }
+  },
+  {
+    "slug": "zooz-zen14-double-outdoor-plug",
+    "title": "Zooz ZEN14 Double Outdoor Plug",
+    "brandSlug": "zooz",
+    "productTypeSlug": "smart-plug",
+    "modelNumber": "ZEN14",
+    "summary": "We recommend the Zooz ZEN14 as our pick where two outdoor North American loads need independent Z-Wave switching from one receptacle, because Zooz states IP65 construction and individually controlled outlets. We would choose the ZEN05 instead where energy reporting on one circuit matters more.",
+    "ecosystems": [
+      "z-wave",
+      "home-assistant",
+      "smartthings"
+    ],
+    "protocols": [
+      "Z-Wave"
+    ],
+    "countriesAvailable": [
+      "US",
+      "CA"
+    ],
+    "compatibilityNotes": "North American grounded receptacle, compatible Z-Wave hub required for remote control; button gives manual control. IP65 stated, operating temperature 32-104F (0-40C) stated. The load limit is combined across both outlets: Zooz FAQ states 960W incandescent, 150W LED, 15A resistive, 1/3 hp fan motors combined (another Zooz article says 1000W incandescent, so use 960W). No power monitoring. Do not connect power strips, splitters, heaters or heavy appliances. Multichannel/child-device and voice exposure depend on hub and driver, otherwise Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "North American grounded outdoor receptacle",
+      "Compatible Z-Wave hub with multichannel support checked",
+      "Combined load of both outlets within rating"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our two-outlet outdoor Z-Wave pick",
+      "recommendation": "We recommend it for two separately switched outdoor lighting circuits. We would not choose it where energy metering or heavy loads are required.",
+      "bestFor": [
+        "Two independent outdoor outlets",
+        "IP65 stated",
+        "One receptacle"
+      ],
+      "notFor": [
+        "Energy monitoring",
+        "Combined load over rating",
+        "Heaters/heavy appliances"
+      ]
+    },
+    "strengths": [
+      "Two individually controlled outlets",
+      "IP65 stated",
+      "S2 Authenticated stated",
+      "Angled plug"
+    ],
+    "considerations": [
+      "No power monitoring",
+      "Limit is combined across outlets",
+      "Hub child-device exposure varies"
+    ],
+    "faqs": [
+      {
+        "question": "Are the outlets independent?",
+        "answer": "Yes, each outlet is individually controlled, subject to hub multichannel support."
+      },
+      {
+        "question": "Does it measure energy?",
+        "answer": "No, Zooz states power monitoring is not available on the ZEN14."
+      },
+      {
+        "question": "What is the load limit?",
+        "answer": "Combined across both outlets: plan to 960W incandescent, 150W LED, 15A resistive, 1/3 hp."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "ZEN14"
+      },
+      {
+        "label": "Outlets",
+        "value": "2 individually controlled"
+      },
+      {
+        "label": "Rating",
+        "value": "IP65 outdoor"
+      },
+      {
+        "label": "Maximum load",
+        "value": "Combined: 960W incandescent, 150W LED, 15A resistive, 1/3 hp"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "32-104F (0-40C) stated"
+      },
+      {
+        "label": "Energy monitoring",
+        "value": "None"
+      },
+      {
+        "label": "Hub",
+        "value": "Compatible Z-Wave hub required"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Zooz ZEN14 FAQs",
+        "url": "https://www.support.getzooz.com/kb/article/1422-zen14-outdoor-double-plug-faqs/",
+        "official": true
+      },
+      {
+        "title": "Zooz official device compatibility",
+        "url": "https://www.support.getzooz.com/kb/article/1408-zooz-device-compatibility/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.getzooz.com/wp-content/uploads/elementor/thumbs/zooz-700-series-z-wave-plus-outdoor-double-plug-zen14-semiprofile-q294ffiopcxpajmld3f7tw6tzjjsqffi1ov2ohhg8g.png",
+      "alt": "Zooz ZEN14 Double Outdoor Plug",
+      "sourceUrl": "https://www.getzooz.com/zooz-zen14-double-outdoor-plug/"
+    }
+  },
+  {
+    "slug": "zooz-zen15-power-switch",
+    "title": "Zooz ZEN15 Power Switch",
+    "brandSlug": "zooz",
+    "productTypeSlug": "smart-plug",
+    "modelNumber": "ZEN15",
+    "summary": "We recommend the Zooz ZEN15 as our pick for a single heavy North American plug-in appliance that needs Z-Wave switching plus energy monitoring, because Zooz rates it at 15A/1800W/1 HP. We would choose the ZEN05 or ZEN14 outdoors instead.",
+    "ecosystems": [
+      "z-wave",
+      "home-assistant",
+      "smartthings"
+    ],
+    "protocols": [
+      "Z-Wave"
+    ],
+    "countriesAvailable": [
+      "US",
+      "CA"
+    ],
+    "compatibilityNotes": "North American 110-120V appliance, compatible Z-Wave hub required for remote control and reporting. Rated 15A, 1800W, 1 HP stated; still verify the exact appliance nameplate, inrush and duty, and never connect power strips/splitters, electric dryers, heaters, chargers or 220V equipment where Zooz excludes them. It is not specifically rated for outdoor use; Zooz only notes weatherproof-box use by users, so treat outdoor use as not recommended. Operating temperature 14-104F (-10-40C) stated. Energy-report exposure depends on hub/driver and generation, otherwise Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "North American grounded receptacle, dry indoor location",
+      "Appliance nameplate within 15A/1800W/1 HP",
+      "Compatible Z-Wave hub"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our heavy-appliance Z-Wave pick",
+      "recommendation": "We recommend it for one suitable heavy plug-in load with energy monitoring. We would not choose it outdoors or beyond its nameplate rating.",
+      "bestFor": [
+        "Heavy single appliance",
+        "Energy monitoring",
+        "15A/1800W/1 HP stated"
+      ],
+      "notFor": [
+        "Outdoor exposure",
+        "Dryers/heaters/220V loads",
+        "Power strips or splitters"
+      ]
+    },
+    "strengths": [
+      "15A/1800W/1 HP rating stated",
+      "Power/energy reporting stated for 800LR",
+      "Angled plug",
+      "Manual button control"
+    ],
+    "considerations": [
+      "Not outdoor rated",
+      "Nameplate/inrush check essential",
+      "Hub exposure of reports varies"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a hub?",
+        "answer": "Yes for remote control, automations and energy data in your system."
+      },
+      {
+        "question": "Can it go outdoors?",
+        "answer": "It is not specifically rated for outdoor use, so we would choose a ZEN05/ZEN14 instead."
+      },
+      {
+        "question": "What is the rating?",
+        "answer": "Zooz states 15A, 1800W and 1 HP; verify the appliance nameplate first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "ZEN15"
+      },
+      {
+        "label": "Power",
+        "value": "North American 110-120V"
+      },
+      {
+        "label": "Maximum load",
+        "value": "15A, 1800W, 1 HP stated"
+      },
+      {
+        "label": "Energy monitoring",
+        "value": "Stated; hub exposure varies"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "14-104F (-10-40C) stated"
+      },
+      {
+        "label": "Location",
+        "value": "Dry indoor; not outdoor rated"
+      },
+      {
+        "label": "Hub",
+        "value": "Compatible Z-Wave hub required"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Zooz ZEN15 FAQs",
+        "url": "https://www.support.getzooz.com/kb/article/1423-zen15-power-switch-faqs/",
+        "official": true
+      },
+      {
+        "title": "Zooz official device compatibility",
+        "url": "https://www.support.getzooz.com/kb/article/1408-zooz-device-compatibility/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.getzooz.com/wp-content/uploads/elementor/thumbs/zooz-z-wave-plus-power-switch-zen15-pli22xrvn8nuhiwzxrfnoxo7teeqf9a8dmsys6poq8.png",
+      "alt": "Zooz ZEN15 Power Switch",
+      "sourceUrl": "https://www.getzooz.com/zooz-zen15-power-switch/"
+    }
+  },
+  {
+    "slug": "zooz-zen16-multirelay",
+    "title": "Zooz ZEN16 MultiRelay",
+    "brandSlug": "zooz",
+    "productTypeSlug": "home-automation-device",
+    "modelNumber": "ZEN16",
+    "summary": "We recommend the Zooz ZEN16 as our pick for dry-contact projects such as a compatible garage door, gas fireplace or wired load needing up to three relays, because Zooz states 15A/15A/20A relay ratings and separate low-voltage power. We would choose it only with a verified wiring diagram for the exact load.",
+    "ecosystems": [
+      "z-wave",
+      "home-assistant",
+      "smartthings"
+    ],
+    "protocols": [
+      "Z-Wave"
+    ],
+    "countriesAvailable": [
+      "US",
+      "CA"
+    ],
+    "compatibilityNotes": "Compatible Z-Wave hub required. Powered separately by 12-24V AC/DC or USB-C 5V/1A maximum; do not use USB PD/Apple/laptop chargers or over-voltage transformers, and never apply voltage to switch inputs. Relays: R1/R2 15A, R3 20A stated (horsepower sub-ratings vary by Zooz page, verify manual for exact generation). Indoor only. Garage use needs a simple momentary wall switch; proprietary MyQ-type systems are not compatible, and the ZEN16 alone does not reliably track door position, so add a contact/tilt sensor. Input/output separation and momentary modes depend on hardware version and hub parameter access, otherwise Unknown. Mains wiring must follow NEC/local code and correct wire gauge. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible Z-Wave hub",
+      "12-24V AC/DC or USB-C 5V/1A supply (not USB PD)",
+      "Verified diagram, wire gauge and load rating",
+      "Separate door-position sensor for garage status"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our three-relay dry-contact pick, wiring permitting",
+      "recommendation": "We recommend it for verified dry-contact projects needing up to three relays. We would not choose it for MyQ garage systems or unverified mains wiring.",
+      "bestFor": [
+        "Garage/fireplace dry-contact control",
+        "Three relays",
+        "Separate low-voltage power"
+      ],
+      "notFor": [
+        "MyQ proprietary openers",
+        "Door position without a sensor",
+        "Unverified wiring"
+      ]
+    },
+    "strengths": [
+      "Three dry-contact relays",
+      "R3 rated 20A stated",
+      "12-24V or USB-C power",
+      "Optional dry-contact inputs"
+    ],
+    "considerations": [
+      "Indoor only",
+      "Power-supply restrictions are strict",
+      "Version/hub decides advanced modes"
+    ],
+    "faqs": [
+      {
+        "question": "Does it track garage door position?",
+        "answer": "Not reliably by itself; add a Z-Wave contact or tilt sensor."
+      },
+      {
+        "question": "How is it powered?",
+        "answer": "12-24V AC/DC or USB-C with a basic 5V/1A supply; do not use USB PD chargers."
+      },
+      {
+        "question": "Does it work with MyQ?",
+        "answer": "No, proprietary MyQ-type control is not compatible with this dry-contact approach."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "ZEN16"
+      },
+      {
+        "label": "Relays",
+        "value": "3 dry-contact: 15A, 15A, 20A stated"
+      },
+      {
+        "label": "Device power",
+        "value": "12-24V AC/DC or USB-C 5V/1A max"
+      },
+      {
+        "label": "Inputs",
+        "value": "Dry-contact only; no voltage"
+      },
+      {
+        "label": "Location",
+        "value": "Indoor only"
+      },
+      {
+        "label": "Range",
+        "value": "Up to 200 ft line of sight, 1300 ft Long Range stated for 800LR"
+      },
+      {
+        "label": "Hub",
+        "value": "Compatible Z-Wave hub required"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Zooz ZEN16 product manual",
+        "url": "https://www.support.getzooz.com/kb/article/2430-zen16-multirelay-product-manual/",
+        "official": true
+      },
+      {
+        "title": "Zooz official device compatibility",
+        "url": "https://www.support.getzooz.com/kb/article/1408-zooz-device-compatibility/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.thesmartesthouse.com/cdn/shop/files/zooz-z-wave-long-range-s2-multirelay-zen16-800lr-packaging-view_600x.jpg?v=1734723286",
+      "alt": "Zooz ZEN16 MultiRelay",
+      "sourceUrl": "https://www.thesmartesthouse.com/products/zooz-z-wave-plus-s2-multirelay-zen16-with-3-dry-contact-relays-20-a-15-a-15-a"
+    }
+  },
+  {
+    "slug": "zooz-zen30-double-switch",
+    "title": "Zooz ZEN30 Double Switch",
+    "brandSlug": "zooz",
+    "productTypeSlug": "smart-switch",
+    "modelNumber": "ZEN30",
+    "summary": "We recommend the Zooz ZEN30 as our pick for a North American stacked switch controlling a light on the dimmer and a fan or second load on the relay, because it puts both controls in one gang. We would choose separate switches where either load exceeds its smaller dimmer rating or multi-way wiring is required.",
+    "ecosystems": [
+      "z-wave",
+      "home-assistant",
+      "smartthings"
+    ],
+    "protocols": [
+      "Z-Wave"
+    ],
+    "countriesAvailable": [
+      "US",
+      "CA"
+    ],
+    "compatibilityNotes": "120 VAC/60 Hz North American wiring, neutral required from the same source, copper wiring and 14 AWG only per Zooz; single-pole only, so 3-way/4-way needs virtual control with additional devices. Dimmer: 75W LED, 250W incandescent, lights only, no tube lights, chandeliers, receptacles, fans or transformer fixtures. Relay: 15A resistive, about 5A inductive/500-600W LED-equivalent guidance in Zooz FAQ, 1/2 HP motor in manual; verify exact load. Compatible hub required for remote/scene control; multi-tap scenes and SmartThings child/voice exposure depend on hub/driver, otherwise Unknown. Identify line, both loads, neutral and ground before wiring. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "120V North American box with true neutral",
+      "Single-pole location",
+      "Dimmer and relay loads each within rating",
+      "Compatible Z-Wave hub"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our fan-and-light stacked-switch pick",
+      "recommendation": "We recommend it for a fan/light combo or two loads in one gang within ratings. We would not choose it for wired multi-way or oversized dimmer loads.",
+      "bestFor": [
+        "Fan plus light in one gang",
+        "Two loads, one switch",
+        "Scene multi-tap on select hubs"
+      ],
+      "notFor": [
+        "Wired 3-way/4-way",
+        "No neutral",
+        "Dimmer load over 75W LED"
+      ]
+    },
+    "strengths": [
+      "Dimmer plus relay in one gang",
+      "Neutral-required design stated",
+      "Smart bulb mode stated",
+      "Scene control on select hubs"
+    ],
+    "considerations": [
+      "Single-pole only",
+      "Small 75W LED dimmer ceiling",
+      "Hub decides scene/child exposure"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need neutral?",
+        "answer": "Yes, a true neutral from the same source; switched or borrowed neutral is not acceptable."
+      },
+      {
+        "question": "Can it do 3-way?",
+        "answer": "Not wired; it is single-pole only, so multi-point control must be virtual via hub/scenes."
+      },
+      {
+        "question": "What are the load limits?",
+        "answer": "Dimmer 75W LED/250W incandescent; relay 15A resistive with lower inductive guidance, verify the exact load."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "ZEN30"
+      },
+      {
+        "label": "Power",
+        "value": "120 VAC, 60 Hz; neutral required"
+      },
+      {
+        "label": "Dimmer load",
+        "value": "75W LED, 250W incandescent"
+      },
+      {
+        "label": "Relay load",
+        "value": "15A resistive stated; inductive derating applies"
+      },
+      {
+        "label": "Installation",
+        "value": "Single-pole only, copper, 14 AWG"
+      },
+      {
+        "label": "Scene control",
+        "value": "Multi-tap on select hubs"
+      },
+      {
+        "label": "Hub",
+        "value": "Compatible Z-Wave hub required for remote/scene"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Zooz ZEN30 product manual",
+        "url": "https://www.support.getzooz.com/kb/article/2432-zen30-double-switch-product-manual/",
+        "official": true
+      },
+      {
+        "title": "Zooz ZEN30 FAQs",
+        "url": "https://www.support.getzooz.com/kb/article/1383-zen30-double-switch-faqs/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://products.z-wavealliance.org/wp-content/uploads/products/52511/ZC10-20026859.jpg",
+      "alt": "Zooz ZEN30 Double Switch",
+      "sourceUrl": "https://products.z-wavealliance.org/z-wave-product/double-switch-4/"
+    }
+  },
+  {
+    "slug": "zooz-zen32-scene-controller",
+    "title": "Zooz ZEN32 Scene Controller",
+    "brandSlug": "zooz",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "ZEN32",
+    "summary": "We recommend the Zooz ZEN32 as our pick where one North American switch location should control a wired light and trigger scenes from four extra buttons, because Zooz states a 15A-class main relay plus five programmable buttons in total. We would choose it only after confirming the hub exposes its scene buttons the way you need.",
+    "ecosystems": [
+      "z-wave",
+      "home-assistant",
+      "smartthings"
+    ],
+    "protocols": [
+      "Z-Wave"
+    ],
+    "countriesAvailable": [
+      "US",
+      "CA"
+    ],
+    "compatibilityNotes": "120 VAC/60 Hz, neutral required, copper/14 AWG, standard US box/Decora plate. Only the main button can carry a load, or it can run with no load as a scene remote. Main load guidance conflicts (manual specifications 150W LED/960W incandescent/1800W resistive/1/2 hp; wiring text and accessories say 600W incandescent and 3A fan), so plan to the lower figures and verify the exact manual/label. No receptacles, ballast tube lights or oversized fans. Scene, association and advanced-setting support are hub/driver dependent; some platforms only trigger scenes, not direct device control, otherwise Unknown. If the hub is offline, only a wired main load still works manually. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "120V box with true neutral (or no-load scene use still needs power/neutral)",
+      "Hub scene-button support verified",
+      "Main load within conservative rating"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our wired-light plus scene-buttons pick",
+      "recommendation": "We recommend it for smart-bulb rooms and scene control from the wall. We would not choose it where the hub cannot expose the extra buttons.",
+      "bestFor": [
+        "Wired light plus 4 scene buttons",
+        "Smart bulb mode",
+        "No-load remote option"
+      ],
+      "notFor": [
+        "Hub without scene support",
+        "No neutral",
+        "Receptacle/tube-light loads"
+      ]
+    },
+    "strengths": [
+      "Five programmable buttons stated",
+      "Main relay plus scene buttons",
+      "Direct 3-way stated",
+      "Smart bulb mode"
+    ],
+    "considerations": [
+      "Load figures conflict; use lower set",
+      "Scene exposure is hub dependent",
+      "Neutral required"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a load?",
+        "answer": "No, it can run with no load as a scene controller, but it still needs power and neutral."
+      },
+      {
+        "question": "Does it need neutral?",
+        "answer": "Yes, like other Zooz wall switches."
+      },
+      {
+        "question": "Will every hub see all buttons?",
+        "answer": "Not necessarily; scene/association exposure depends on the exact hub and driver, otherwise Unknown."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "ZEN32"
+      },
+      {
+        "label": "Buttons",
+        "value": "Main switch plus 4 scene buttons"
+      },
+      {
+        "label": "Power",
+        "value": "120 VAC, 60 Hz; neutral required"
+      },
+      {
+        "label": "Main load (conservative)",
+        "value": "150W LED, 600W incandescent, 15A resistive class; verify label"
+      },
+      {
+        "label": "Installation",
+        "value": "Single-pole or direct 3-way stated"
+      },
+      {
+        "label": "Location",
+        "value": "Indoor, US box/Decora"
+      },
+      {
+        "label": "Hub",
+        "value": "Compatible Z-Wave hub required for scenes"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Zooz ZEN32 product manual",
+        "url": "https://www.support.getzooz.com/kb/article/2433-zen32-scene-controller-product-manual/",
+        "official": true
+      },
+      {
+        "title": "Zooz ZEN32 FAQs",
+        "url": "https://www.support.getzooz.com/kb/article/1418-zen32-scene-controller-faqs/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.getzooz.com/wp-content/uploads/2023/02/zooz-scene-controller-zen32-engraving-1024x1024.jpg",
+      "alt": "Zooz ZEN32 Scene Controller",
+      "sourceUrl": "https://www.getzooz.com/scene-controllers-and-remotes/"
+    }
+  },
+  {
+    "slug": "zooz-zen34-remote-switch",
+    "title": "Zooz ZEN34 Remote Switch",
+    "brandSlug": "zooz",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "ZEN34",
+    "summary": "We recommend the Zooz ZEN34 as our pick for a battery wall remote that looks like a North American paddle switch, because Zooz states multi-tap scene control and direct association without any wiring. We would choose it for virtual 3-way and smart-bulb control, not as a wired load switch.",
+    "ecosystems": [
+      "z-wave",
+      "home-assistant",
+      "smartthings"
+    ],
+    "protocols": [
+      "Z-Wave"
+    ],
+    "countriesAvailable": [
+      "US",
+      "CA"
+    ],
+    "compatibilityNotes": "It controls no wired load and needs no neutral or electrical box wiring; mount in a standard box or on a flat surface, indoor only. Powered by 2x CR2032, around a year at 10 presses/day stated. Compatible Z-Wave hub required for scenes/automations; scene taps (1-5, held, released per paddle) and direct association depend on hub support and security level, otherwise Unknown. Battery devices do not repeat Z-Wave. If the hub is offline, scene automations will not run, though direct associations may still work with possible delay. Range figures vary by Zooz page/generation, so treat Long Range as hub-and-generation dependent. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible Z-Wave hub with scene/association support checked",
+      "2x CR2032 batteries",
+      "Indoor mounting surface or standard box"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our no-wiring paddle remote pick",
+      "recommendation": "We recommend it for virtual 3-way and smart-bulb scenes where wiring is the obstacle. We would not choose it to switch a wired load directly.",
+      "bestFor": [
+        "Virtual 3-way",
+        "Smart-bulb control without cutting power",
+        "No wiring or neutral"
+      ],
+      "notFor": [
+        "Direct wired-load switching",
+        "Outdoor use",
+        "Hub without scene support"
+      ]
+    },
+    "strengths": [
+      "Multi-tap scenes stated",
+      "Direct association stated",
+      "Battery powered, no wires",
+      "Looks like a paddle switch"
+    ],
+    "considerations": [
+      "No wired load",
+      "Does not repeat Z-Wave",
+      "Hub decides scene exposure"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need neutral or wiring?",
+        "answer": "No, it is battery powered and controls other devices via the hub or association."
+      },
+      {
+        "question": "Does it need a hub?",
+        "answer": "Yes for scenes/automations; direct association still needs a hub to configure."
+      },
+      {
+        "question": "What battery does it use?",
+        "answer": "2x CR2032, around a year at standard use stated by Zooz."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "ZEN34"
+      },
+      {
+        "label": "Power",
+        "value": "2x CR2032 batteries"
+      },
+      {
+        "label": "Wired load",
+        "value": "None; remote only"
+      },
+      {
+        "label": "Scene control",
+        "value": "1-5 tap, held, released per paddle stated"
+      },
+      {
+        "label": "Association",
+        "value": "Group 2 on/off, Group 3 dimming stated"
+      },
+      {
+        "label": "Location",
+        "value": "Indoor only, 32-104F"
+      },
+      {
+        "label": "Hub",
+        "value": "Compatible Z-Wave hub required"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Zooz ZEN34 product manual",
+        "url": "https://www.support.getzooz.com/kb/article/2434-zen34-remote-switch-product-manual/",
+        "official": true
+      },
+      {
+        "title": "Zooz ZEN34 FAQs",
+        "url": "https://www.support.getzooz.com/kb/article/1419-zen34-remote-switch-faqs/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.getzooz.com/wp-content/uploads/2022/03/zooz-700-series-remote-switch-zen34-z-wave-remote-control-1024x812.png",
+      "alt": "Zooz ZEN34 Remote Switch",
+      "sourceUrl": "https://www.getzooz.com/zooz-zen34-remote-switch/"
+    }
+  },
+  {
+    "slug": "zooz-zen71-on-off-switch",
+    "title": "Zooz ZEN71 On/Off Switch",
+    "brandSlug": "zooz",
+    "productTypeSlug": "smart-switch",
+    "modelNumber": "ZEN71",
+    "summary": "We recommend the Zooz ZEN71 as our pick for a straightforward North American on/off lighting circuit where a higher LED ceiling matters, because Zooz states up to 150W LED and direct multi-way options with regular switches. We would choose the ZEN76 instead where its direct 3-way wiring suits the box layout better.",
+    "ecosystems": [
+      "z-wave",
+      "home-assistant",
+      "smartthings"
+    ],
+    "protocols": [
+      "Z-Wave"
+    ],
+    "countriesAvailable": [
+      "US",
+      "CA"
+    ],
+    "compatibilityNotes": "120 VAC/60 Hz, true neutral required from the same source (no borrowed/switched neutral), copper wiring, 14 AWG only. Maximum load stated: 150W LED/CFL, 960W incandescent, 1800W/15A resistive; motor guidance conflicts (1/2 hp in current manual, 3A fan in accessories), so verify fan loads against the exact manual and do not use with receptacles or tube lights. Multi-way wiring for ZEN71/ZEN72 differs from ZEN76/ZEN77 and some 4/5-way layouts need line and load in the same box or momentary switches. Compatible hub required for remote/scene control; multi-tap scenes are select-hub only, otherwise Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "120V box with true neutral",
+      "Load within 150W LED/960W incandescent and not a receptacle",
+      "Correct ZEN71 multi-way diagram for the box layout",
+      "Compatible Z-Wave hub"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our standard on/off Z-Wave switch pick",
+      "recommendation": "We recommend it for single-pole and suitable multi-way lighting within rating. We would not choose it without neutral or for receptacles.",
+      "bestFor": [
+        "Standard lighting circuits",
+        "150W LED ceiling stated",
+        "Scene multi-tap on select hubs"
+      ],
+      "notFor": [
+        "No neutral",
+        "Switched receptacles",
+        "Wrong multi-way layout"
+      ]
+    },
+    "strengths": [
+      "150W LED rating stated",
+      "Slim body for crowded boxes stated",
+      "Replaceable paddles stated",
+      "Smart bulb/scene options on select hubs"
+    ],
+    "considerations": [
+      "Neutral required",
+      "Fan rating figures conflict",
+      "Multi-way diagram is model-specific"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need neutral?",
+        "answer": "Yes, a true neutral from the same source; borrowed or switched neutral is not acceptable."
+      },
+      {
+        "question": "Can it control a receptacle?",
+        "answer": "No, Zooz states do not use with receptacles."
+      },
+      {
+        "question": "Does it work in 3-way?",
+        "answer": "Yes with regular switches using the ZEN71 diagram; some 4/5-way layouts have line/load box constraints."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "ZEN71"
+      },
+      {
+        "label": "Power",
+        "value": "120 VAC, 60 Hz; neutral required"
+      },
+      {
+        "label": "Maximum load",
+        "value": "150W LED/CFL, 960W incandescent, 1800W/15A resistive"
+      },
+      {
+        "label": "Wiring",
+        "value": "Copper, 14 AWG only"
+      },
+      {
+        "label": "Location",
+        "value": "Indoor only"
+      },
+      {
+        "label": "Range",
+        "value": "Up to 500 ft line of sight stated"
+      },
+      {
+        "label": "Hub",
+        "value": "Compatible Z-Wave hub required for remote/scene"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Zooz ZEN71 product manual",
+        "url": "https://www.support.getzooz.com/kb/article/2442-zen71-on-off-switch-product-manual/",
+        "official": true
+      },
+      {
+        "title": "Zooz switch guide",
+        "url": "https://www.support.getzooz.com/kb/article/900-full-guide-to-zooz-smart-switches/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.getzooz.com/wp-content/uploads/elementor/thumbs/zooz-700-series-z-wave-plus-on-off-switch-zen71-pli22t2m9cxokngxjj13oiu7jhj1l1ai4dcv4x05m8.png",
+      "alt": "Zooz ZEN71 On/Off Switch",
+      "sourceUrl": "https://www.getzooz.com/zooz-zen71-on-off-switch/"
+    }
+  },
+  {
+    "slug": "zooz-zen72-dimmer",
+    "title": "Zooz ZEN72 Dimmer",
+    "brandSlug": "zooz",
+    "productTypeSlug": "smart-dimmer",
+    "modelNumber": "ZEN72",
+    "summary": "We recommend the Zooz ZEN72 as our pick for dimmable North American lighting where a 150W LED ceiling is useful, because Zooz states manual/Z-Wave dimming, direct 3-way with a regular switch and smart-bulb mode. We would choose an on/off switch instead for non-dimmable, fan or receptacle loads.",
+    "ecosystems": [
+      "z-wave",
+      "home-assistant",
+      "smartthings"
+    ],
+    "protocols": [
+      "Z-Wave"
+    ],
+    "countriesAvailable": [
+      "US",
+      "CA"
+    ],
+    "compatibilityNotes": "120 VAC/60 Hz, true neutral required, copper/14 AWG. Maximum load 150W dimmable LED, 500W incandescent stated; lights only, do not connect tube lights, fans, switched receptacles or transformer fixtures, and do not mix LED and incandescent in one installation. Exact bulb dimming compatibility (minimum load, flicker, brand exclusions) must be verified for the exact bulbs, otherwise Unknown. In direct 3-way the secondary regular switch gives on/off, not dimming, unless a momentary setup is used. Compatible hub required for remote/scene control; multi-tap scenes select-hub only. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "120V box with true neutral",
+      "Dimmable bulbs totalling under 150W LED/500W incandescent",
+      "Correct ZEN72 wiring diagram",
+      "Compatible Z-Wave hub"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our 150W LED dimmer pick",
+      "recommendation": "We recommend it for dimmable LED/incandescent lighting within rating. We would not choose it for fans, tubes, receptacles or non-dimmable bulbs.",
+      "bestFor": [
+        "Dimmable LED lighting",
+        "Direct 3-way on/off at second switch",
+        "Smart bulb mode"
+      ],
+      "notFor": [
+        "Fans/receptacles/tube lights",
+        "No neutral",
+        "Non-dimmable or mixed bulbs"
+      ]
+    },
+    "strengths": [
+      "150W LED dimming stated",
+      "Direct 3-way stated",
+      "Night-light/smart-bulb modes stated",
+      "Scene multi-tap on select hubs"
+    ],
+    "considerations": [
+      "Neutral required",
+      "Bulb compatibility must be verified",
+      "Secondary switch does not dim by default"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need neutral?",
+        "answer": "Yes, a true neutral from the same source."
+      },
+      {
+        "question": "What bulbs can it dim?",
+        "answer": "Dimmable LED up to 150W total or incandescent up to 500W; verify exact bulb compatibility and do not mix types."
+      },
+      {
+        "question": "Can both 3-way switches dim?",
+        "answer": "Not with a regular secondary switch; that side is on/off unless a momentary setup is used."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "ZEN72"
+      },
+      {
+        "label": "Power",
+        "value": "120 VAC, 60 Hz; neutral required"
+      },
+      {
+        "label": "Maximum load",
+        "value": "150W LED, 500W incandescent"
+      },
+      {
+        "label": "Excluded loads",
+        "value": "Tube lights, fans, receptacles, transformers"
+      },
+      {
+        "label": "Wiring",
+        "value": "Copper, 14 AWG; ZEN71/ZEN72 diagrams only"
+      },
+      {
+        "label": "Location",
+        "value": "Indoor only"
+      },
+      {
+        "label": "Hub",
+        "value": "Compatible Z-Wave hub required for remote/scene"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Zooz ZEN72 product manual",
+        "url": "https://www.support.getzooz.com/kb/article/2443-zen72-dimmer-product-manual/",
+        "official": true
+      },
+      {
+        "title": "Zooz switch guide",
+        "url": "https://www.support.getzooz.com/kb/article/900-full-guide-to-zooz-smart-switches/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.thesmartesthouse.com/cdn/shop/files/zooz-dimmer-800-series-zen72-800lr-packshot_1000x.jpg?v=1687369221",
+      "alt": "Zooz ZEN72 Dimmer",
+      "sourceUrl": "https://www.thesmartesthouse.com/products/zooz-700-series-z-wave-plus-dimmer-zen72"
+    }
+  },
+  {
+    "slug": "zooz-zen76-s2-on-off-switch",
+    "title": "Zooz ZEN76 S2 On/Off Switch",
+    "brandSlug": "zooz",
+    "productTypeSlug": "smart-switch",
+    "modelNumber": "ZEN76",
+    "summary": "We recommend the Zooz ZEN76 as our pick where direct 3-way wiring with existing regular switches is the deciding factor, because Zooz designed the S2 family for that layout. We would choose the ZEN71 instead where a higher resistive/motor ceiling or a different box layout matters.",
+    "ecosystems": [
+      "z-wave",
+      "home-assistant",
+      "smartthings"
+    ],
+    "protocols": [
+      "Z-Wave"
+    ],
+    "countriesAvailable": [
+      "US",
+      "CA"
+    ],
+    "compatibilityNotes": "120 VAC/60 Hz North American wiring, true neutral required, copper/14 AWG. Maximum load 8A, 150W LED/CFL, 600W incandescent, 960W resistive stated; do not use with tube lights, fans or receptacles, and do not mix LED and incandescent. It must be installed in the box with direct access to the power line for its 3-way solution, not the load-side box, and its wiring differs from ZEN71/ZEN72, so use the ZEN76/ZEN77 diagram only. Compatible hub required for remote/scene control; S2 security and multi-tap scene exposure depend on hub/driver, otherwise Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "120V line-side box with true neutral",
+      "Load within 8A/150W LED/600W incandescent",
+      "Correct ZEN76 multi-way diagram",
+      "Compatible Z-Wave hub"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our direct 3-way on/off pick",
+      "recommendation": "We recommend it for standard lighting in a suitable direct 3-way layout. We would not choose it for load-side installation, fans or receptacles.",
+      "bestFor": [
+        "Direct 3-way with regular switches",
+        "Standard LED lighting",
+        "S2 security stated"
+      ],
+      "notFor": [
+        "Load-side box installation",
+        "No neutral",
+        "Fans/receptacles/tube lights"
+      ]
+    },
+    "strengths": [
+      "Direct 3-way design",
+      "150W LED rating stated",
+      "Slim body stated",
+      "Replaceable paddles stated"
+    ],
+    "considerations": [
+      "Lower 8A ceiling than ZEN71",
+      "Line-side box only for 3-way",
+      "Neutral required"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need neutral?",
+        "answer": "Yes, a true neutral from the same source."
+      },
+      {
+        "question": "Where must it be installed in 3-way?",
+        "answer": "In the box with direct access to the power line, not the load-side box."
+      },
+      {
+        "question": "What is the load limit?",
+        "answer": "8A, 150W LED/CFL, 600W incandescent, 960W resistive; no fans, tubes or receptacles."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "ZEN76"
+      },
+      {
+        "label": "Power",
+        "value": "120 VAC, 60 Hz; neutral required"
+      },
+      {
+        "label": "Maximum load",
+        "value": "8A, 150W LED/CFL, 600W incandescent, 960W resistive"
+      },
+      {
+        "label": "Region",
+        "value": "US/CA/MX stated in manual"
+      },
+      {
+        "label": "Wiring",
+        "value": "Copper, 14 AWG; ZEN76/ZEN77 diagrams only"
+      },
+      {
+        "label": "Location",
+        "value": "Indoor"
+      },
+      {
+        "label": "Hub",
+        "value": "Compatible Z-Wave hub required for remote/scene"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Zooz ZEN76 product manual",
+        "url": "https://www.support.getzooz.com/kb/article/2447-zen76-on-off-switch-product-manual/",
+        "official": true
+      },
+      {
+        "title": "Zooz switch guide",
+        "url": "https://www.support.getzooz.com/kb/article/900-full-guide-to-zooz-smart-switches/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.getzooz.com/wp-content/uploads/elementor/thumbs/zooz-z-wave-plus-s2-switch-zen76-pli22s4s2iwe91iap0mh412qy3nodc6rs8pdnn1jsg.png",
+      "alt": "Zooz ZEN76 S2 On/Off Switch",
+      "sourceUrl": "https://www.getzooz.com/zooz-zen76-s2-700-series-switch/"
+    }
+  },
+  {
+    "slug": "zooz-zse11-q-sensor",
+    "title": "Zooz ZSE11 Q Sensor",
+    "brandSlug": "zooz",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "ZSE11",
+    "summary": "We recommend the Zooz ZSE11 as our pick where one indoor sensor should report motion, temperature, humidity and light to a Z-Wave hub, because that four-in-one reporting is its stated purpose. We would choose a dedicated motion or climate sensor where placement for one measurement would compromise the others.",
+    "ecosystems": [
+      "z-wave",
+      "home-assistant",
+      "smartthings"
+    ],
+    "protocols": [
+      "Z-Wave"
+    ],
+    "countriesAvailable": [
+      "US",
+      "CA"
+    ],
+    "compatibilityNotes": "Compatible Z-Wave hub required; which of motion/temperature/humidity/lux and advanced settings appear depends on hub/driver, otherwise Unknown. Power by 2x CR123A (around 9-12 months stated) or micro-USB 5V/1A maximum; do not use Apple/USB PD supplies. Inclusion power matters: if included on USB it acts as a repeater and batteries can drain quickly after USB is removed, and older 700-series units allow only one power source while 800-series allows both, so verify generation. Indoor operating range 32-104F stated; light range 0-65535 lux stated. Long Range needs an 800LR unit and a Long Range hub. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible Z-Wave hub with sensor entities checked",
+      "2x CR123A or micro-USB 5V/1A supply",
+      "Indoor placement balancing motion and climate readings"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our four-in-one indoor sensor pick",
+      "recommendation": "We recommend it for room automations using motion plus climate/light. We would not choose it where each measurement needs a different location.",
+      "bestFor": [
+        "Motion plus temp/humidity/lux",
+        "Battery or USB power",
+        "Hub automations"
+      ],
+      "notFor": [
+        "Outdoor use",
+        "Assumed entities on every hub",
+        "USB-included then battery use"
+      ]
+    },
+    "strengths": [
+      "Four reports in one sensor",
+      "Battery or USB choice",
+      "0-65535 lux stated",
+      "S2/SmartStart on current models stated"
+    ],
+    "considerations": [
+      "Generation decides dual-power behaviour",
+      "Hub decides entity exposure",
+      "Placement compromises measurements"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a hub?",
+        "answer": "Yes, reports and automations run through a compatible Z-Wave hub."
+      },
+      {
+        "question": "Battery or USB?",
+        "answer": "Either, but include it on the power source you plan to keep; USB inclusion makes it a repeater and can drain batteries later."
+      },
+      {
+        "question": "What does it report?",
+        "answer": "Motion, temperature, humidity and light, subject to hub/driver exposure."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "ZSE11"
+      },
+      {
+        "label": "Reports",
+        "value": "Motion, temperature, humidity, light"
+      },
+      {
+        "label": "Power",
+        "value": "2x CR123A or micro-USB 5V/1A max"
+      },
+      {
+        "label": "Light range",
+        "value": "0-65535 lux stated"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "32-104F stated"
+      },
+      {
+        "label": "Dimensions",
+        "value": "2.3 x 2.3 x 2.2 in stated"
+      },
+      {
+        "label": "Hub",
+        "value": "Compatible Z-Wave hub required"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Zooz ZSE11 product manual",
+        "url": "https://www.support.getzooz.com/kb/article/2427-zse11-q-sensor-product-manual/",
+        "official": true
+      },
+      {
+        "title": "Zooz ZSE11 FAQs",
+        "url": "https://www.support.getzooz.com/kb/article/1427-zse11-q-sensor-faqs/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.getzooz.com/wp-content/uploads/elementor/thumbs/zooz-z-wave-plus-s2-q-sensor-zse11-semiprofile-pmao9luxxr6fiwny9l76rpwmbt79yq3n76x4spk3ns.png",
+      "alt": "Zooz ZSE11 Q Sensor",
+      "sourceUrl": "https://www.getzooz.com/zooz-zse11-q-sensor/"
+    }
+  },
+  {
+    "slug": "zooz-zse18-motion-sensor",
+    "title": "Zooz ZSE18 Motion Sensor",
+    "brandSlug": "zooz",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "ZSE18",
+    "summary": "We recommend the Zooz ZSE18 as our pick for indoor Z-Wave motion lighting and alerts where an adjustable magnetic mount helps aim the sensor, because Zooz states PIR detection with sensitivity adjustment and battery or USB power. We would choose an outdoor-rated sensor for exterior use.",
+    "ecosystems": [
+      "z-wave",
+      "home-assistant",
+      "smartthings"
+    ],
+    "protocols": [
+      "Z-Wave"
+    ],
+    "countriesAvailable": [
+      "US",
+      "CA"
+    ],
+    "compatibilityNotes": "Compatible Z-Wave hub required; motion, vibration and advanced-setting exposure depends on hub/driver, otherwise Unknown. Indoor only, 32-104F. Manual detection geometry: 25 ft front, 13 ft side, 120 degrees, while FAQ sensitivity guidance gives about 13 ft at default and up to about 26 ft at maximum, so plan placement conservatively and test the exact room. Power by 1x CR123A or micro-USB 5V/1A maximum; USB power makes it a repeater, older generations allow only one source, and switching an 800-series unit from USB inclusion to battery can drain it within about a day. Long Range needs 800LR plus a Long Range hub. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible Z-Wave hub",
+      "Indoor mount within conservative detection range",
+      "CR123A or micro-USB 5V/1A, included on intended source"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our adjustable indoor motion pick",
+      "recommendation": "We recommend it for hallways and rooms where aim and sensitivity adjustment matter. We would not choose it outdoors or beyond its tested detection area.",
+      "bestFor": [
+        "Indoor motion lighting/alerts",
+        "Adjustable magnetic mount",
+        "Battery or USB power"
+      ],
+      "notFor": [
+        "Outdoor use",
+        "Assumed long detection range",
+        "USB-included then battery use"
+      ]
+    },
+    "strengths": [
+      "PIR motion with sensitivity setting",
+      "Magnetic adjustable mount stated",
+      "Battery or USB power",
+      "Range test tool stated"
+    ],
+    "considerations": [
+      "Detection figures need conservative planning",
+      "Generation decides dual-power behaviour",
+      "Hub decides entity exposure"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a hub?",
+        "answer": "Yes, motion reports and automations run through a compatible Z-Wave hub."
+      },
+      {
+        "question": "How far does it detect?",
+        "answer": "Plan conservatively: Zooz manual geometry is 25 ft front/13 ft side at 120 degrees, with sensitivity affecting practical range."
+      },
+      {
+        "question": "Battery or USB?",
+        "answer": "Either on current models, but include on the intended source; USB inclusion makes it a repeater."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "ZSE18"
+      },
+      {
+        "label": "Sensor",
+        "value": "PIR motion, 120 degrees stated"
+      },
+      {
+        "label": "Detection",
+        "value": "25 ft front, 13 ft side stated; sensitivity adjustable"
+      },
+      {
+        "label": "Power",
+        "value": "1x CR123A or micro-USB 5V/1A max"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "32-104F, indoor only"
+      },
+      {
+        "label": "Z-Wave range",
+        "value": "Up to 150 ft mesh, 1300 ft Long Range stated for 800LR"
+      },
+      {
+        "label": "Hub",
+        "value": "Compatible Z-Wave hub required"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Zooz ZSE18 user manual",
+        "url": "https://www.support.getzooz.com/kb/article/2263-zse18-motion-sensor-user-manual/",
+        "official": true
+      },
+      {
+        "title": "Zooz ZSE18 FAQs",
+        "url": "https://www.support.getzooz.com/kb/article/1428-zse18-motion-sensor-faqs/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.getzooz.com/wp-content/uploads/2022/03/zooz-z-wave-plus-motion-sensor-zse18-installed-usb.png",
+      "alt": "Zooz ZSE18 Motion Sensor",
+      "sourceUrl": "https://www.getzooz.com/zooz-zse18-s2-motion-sensor/"
+    }
+  },
+  {
+    "slug": "zooz-zse41-open-close-xs-sensor",
+    "title": "Zooz ZSE41 Open/Close XS Sensor",
+    "brandSlug": "zooz",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "ZSE41",
+    "summary": "We recommend the Zooz ZSE41 as our pick for discreet door, window and cabinet open/close reporting, because Zooz states an extra-small body, coin-battery power and S2/SmartStart on current models. We would choose a tilt/contact solution instead where the magnet gap cannot be kept tight.",
+    "ecosystems": [
+      "z-wave",
+      "home-assistant",
+      "smartthings"
+    ],
+    "protocols": [
+      "Z-Wave"
+    ],
+    "countriesAvailable": [
+      "US",
+      "CA"
+    ],
+    "compatibilityNotes": "Compatible Z-Wave hub required; alarm-panel support is limited and binary-sensor display depends on the exact hub/panel, otherwise Unknown. Magnet-to-sensor gap must not exceed 0.25 in for reliable reporting. Indoor use, or outdoor only with the separate waterproof case. Powered by 1x CR2032; Zooz recommends Energizer/Panasonic/Maxell and warns Duracell bitter coating may not power XS sensors. Frequency variants exist (908.42 MHz US/CA/MX, 868.42 EU, 921.4 AU/NZ stated), so region must match the hub despite the US/CA listing here. Long Range needs 800LR plus a Long Range hub; range figures vary by page/generation. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible Z-Wave hub/panel checked",
+      "Magnet gap 0.25 in or less",
+      "Correct regional frequency variant",
+      "Waterproof case if outdoors"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our discreet contact-sensor pick",
+      "recommendation": "We recommend it for doors/windows/cabinets with a tight magnet gap. We would not choose it for alarm panels without verified support or wide gaps.",
+      "bestFor": [
+        "Discreet door/window sensing",
+        "Coin-battery power",
+        "Light automations/alerts"
+      ],
+      "notFor": [
+        "Wide magnet gaps",
+        "Unverified alarm panels",
+        "Outdoor use without case"
+      ]
+    },
+    "strengths": [
+      "Extra-small body stated",
+      "S2/SmartStart stated",
+      "Association group for basic on/off stated",
+      "Optional outdoor case"
+    ],
+    "considerations": [
+      "0.25 in maximum gap",
+      "Battery brand warning from Zooz",
+      "Regional frequency must match"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a hub?",
+        "answer": "Yes, open/close reports and alerts run through a compatible Z-Wave hub."
+      },
+      {
+        "question": "Can it go outdoors?",
+        "answer": "Only with the separate waterproof case."
+      },
+      {
+        "question": "What battery does it use?",
+        "answer": "1x CR2032; Zooz recommends Energizer, Panasonic or Maxell for XS sensors."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "ZSE41"
+      },
+      {
+        "label": "Reports",
+        "value": "Open/close"
+      },
+      {
+        "label": "Power",
+        "value": "1x CR2032"
+      },
+      {
+        "label": "Dimensions",
+        "value": "1.9 x 1 x 0.3 in; magnet 1.26 x 0.3 x 0.3 in"
+      },
+      {
+        "label": "Magnet gap",
+        "value": "0.25 in maximum stated"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "32-104F"
+      },
+      {
+        "label": "Hub",
+        "value": "Compatible Z-Wave hub required"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Zooz ZSE41 user manual",
+        "url": "https://www.support.getzooz.com/kb/article/2227-zse41-open-close-xs-sensor-user-manual/",
+        "official": true
+      },
+      {
+        "title": "Zooz ZSE41 FAQs",
+        "url": "https://www.support.getzooz.com/kb/article/1335-zse41-open-close-xs-sensor-faqs/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.getzooz.com/wp-content/uploads/elementor/thumbs/zooz-700-series-xs-open-close-sensor-ZSE41-semiprofile-pli21jybxgfhhd4qg2nu8rdpznhsnt3o2dgdy8dtvs.png",
+      "alt": "Zooz ZSE41 Open/Close XS Sensor",
+      "sourceUrl": "https://www.getzooz.com/zooz-zse41-open-close-xs-sensor/"
+    }
+  },
+  {
+    "slug": "zooz-zse44-temperature-humidity-xs-sensor",
+    "title": "Zooz ZSE44 Temperature/Humidity XS Sensor",
+    "brandSlug": "zooz",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "ZSE44",
+    "summary": "We recommend the Zooz ZSE44 as our pick for compact indoor temperature and humidity reporting to a Z-Wave hub, because Zooz states a single coin battery, XS body and included mount on current listings. We would choose a wider-range sensor for cold rooms, attics or exposed outdoor monitoring.",
+    "ecosystems": [
+      "z-wave",
+      "home-assistant",
+      "smartthings"
+    ],
+    "protocols": [
+      "Z-Wave"
+    ],
+    "countriesAvailable": [
+      "US",
+      "CA"
+    ],
+    "compatibilityNotes": "Compatible Z-Wave hub required; temperature/humidity entity and reporting-interval exposure depends on hub/driver, otherwise Unknown. Operating temperature is only 40-90F stated in the manual, narrower than many sensors, so do not assume freezer, attic or exposed outdoor suitability; any outdoor mount use must stay within that range and weather protection is Unknown. Powered by 1x CR2450. Wake-up interval is 12 hours by default stated, so configuration changes may wait for wake-up. Long Range needs 800LR plus a Long Range hub; mesh/Long Range figures vary by generation. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible Z-Wave hub",
+      "Location stays within 40-90F",
+      "1x CR2450 battery"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our compact climate-sensor pick",
+      "recommendation": "We recommend it for ordinary indoor rooms needing temperature/humidity automations. We would not choose it outside its 40-90F operating range.",
+      "bestFor": [
+        "Indoor temp/humidity reports",
+        "Compact XS body",
+        "Humidifier/alert automations"
+      ],
+      "notFor": [
+        "Cold/hot extremes",
+        "Exposed outdoor use",
+        "Assumed instant configuration changes"
+      ]
+    },
+    "strengths": [
+      "Temperature plus humidity in XS body",
+      "Single CR2450 battery",
+      "Mount stated on Zooz category page",
+      "S2/SmartStart on current models stated"
+    ],
+    "considerations": [
+      "Narrow 40-90F operating range",
+      "12-hour default wake-up",
+      "Hub decides entity exposure"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a hub?",
+        "answer": "Yes, reports and automations run through a compatible Z-Wave hub."
+      },
+      {
+        "question": "Can it monitor a freezer or attic?",
+        "answer": "No, the stated operating range is 40-90F, so choose a wider-range sensor."
+      },
+      {
+        "question": "What battery does it use?",
+        "answer": "1x CR2450 coin battery."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "ZSE44"
+      },
+      {
+        "label": "Reports",
+        "value": "Temperature and humidity"
+      },
+      {
+        "label": "Power",
+        "value": "1x CR2450"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "40-90F stated"
+      },
+      {
+        "label": "Dimensions",
+        "value": "2.2 x 1.3 x 0.2 in stated in manual"
+      },
+      {
+        "label": "Range",
+        "value": "Up to 150 ft mesh, 1300 ft Long Range stated for 800LR"
+      },
+      {
+        "label": "Hub",
+        "value": "Compatible Z-Wave hub required"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Zooz ZSE44 product manual",
+        "url": "https://www.support.getzooz.com/kb/article/2310-zse44-temperature-humidity-sensor-product-manual/",
+        "official": true
+      },
+      {
+        "title": "Zooz official device compatibility",
+        "url": "https://www.support.getzooz.com/kb/article/1408-zooz-device-compatibility/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.getzooz.com/wp-content/uploads/2022/03/zooz-700-series-z-wave-temp-humidity-xs-sensor-zse44-outdoor-installation.png",
+      "alt": "Zooz ZSE44 Temperature/Humidity XS Sensor",
+      "sourceUrl": "https://www.getzooz.com/zooz-zse44-temperature-humidity-xs-sensor/"
+    }
+  }
+]

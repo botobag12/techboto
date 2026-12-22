@@ -1,0 +1,1629 @@
+[
+  {
+    "slug": "niko-connected-controller",
+    "title": "Niko Connected Controller for Niko Home Control II",
+    "brandSlug": "niko",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "550-00003",
+    "summary": "We recommend the Niko Connected Controller as our pick for the centre of a bus-wiring Niko Home Control II installation, because Niko states it controls the installation logic, powers the bus/modules/controls, connects IP touchscreens and video units and enables smartphone/tablet remote control. We would choose exactly one per installation, professionally installed; it is not a retrofit hub for traditional wiring.",
+    "ecosystems": [],
+    "protocols": [
+      "Niko Home Control bus wiring",
+      "Ethernet"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "This is a bus-wiring Niko Home Control II component, not a standalone Zigbee/Wi-Fi device: it needs the connected controller (550-00003), DIN-rail space in the electricity cabinet, 230 Vac European wiring and professional installation/programming with the Niko Home Control programming software. Do not assume Matter, Apple Home, Alexa or Google Home support; third-party integrations are Unknown unless Niko documents them for the exact installation. Each installation must consist of one connected controller, connected to the home network via the WAN gateway with an IP address from the router. Input is 230 Vac with a maximum 6 A MCB limit (national rules apply) and 26 Vdc output; this European DIN-rail hardware does not suit 120 V regions or UK/US socket-box wiring. Niko says it is compatible with a wide range of third-party systems via guide.niko.eu, but any specific platform is Unknown until checked there.Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Bus-wiring Niko Home Control II design",
+      "DIN-rail space: 6U, 90 x 108 x 66 mm",
+      "230 Vac supply, max. 6 A MCB",
+      "Home network/router for WAN connection",
+      "Professional installation and programming software"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our bus-wiring centre pick, one per installation",
+      "recommendation": "We recommend it where a full bus-wiring renovation or new build is planned around Niko modules and controls. We would not choose it to smarten existing traditional wiring; that is the wireless smart hub/Zigbee route.",
+      "bestFor": [
+        "New-build/renovation bus wiring",
+        "Central logic plus bus power",
+        "App remote control and IP devices"
+      ],
+      "notFor": [
+        "Traditional-wiring retrofit",
+        "120 V regions",
+        "Standalone use without Niko modules"
+      ]
+    },
+    "strengths": [
+      "Central logic, bus power and IP connection in one module stated",
+      "TEST button for module status stated",
+      "4 RJ45 ports stated",
+      "Remote control by smartphone/tablet stated"
+    ],
+    "considerations": [
+      "Exactly one per installation",
+      "DIN-rail/professional install required",
+      "Specific third-party platforms Unknown until checked"
+    ],
+    "faqs": [
+      {
+        "question": "Can I use two controllers?",
+        "answer": "No. Niko states each installation must consist of one connected controller."
+      },
+      {
+        "question": "Does it work without bus wiring?",
+        "answer": "No. It is the central module of a bus-wiring installation; traditional wiring uses the wireless smart hub and Zigbee connected devices instead."
+      },
+      {
+        "question": "What power does it need?",
+        "answer": "230 Vac input, maximum 6 A MCB limit subject to national rules, with 26 Vdc output to the installation."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "550-00003"
+      },
+      {
+        "label": "System",
+        "value": "Niko Home Control II, bus wiring"
+      },
+      {
+        "label": "Input voltage",
+        "value": "230 Vac"
+      },
+      {
+        "label": "Output voltage",
+        "value": "26 Vdc"
+      },
+      {
+        "label": "Maximum MCB limit",
+        "value": "6 A (limited by national installation rules)"
+      },
+      {
+        "label": "DIN dimensions",
+        "value": "6U"
+      },
+      {
+        "label": "Dimensions",
+        "value": "90 x 108 x 66 mm"
+      },
+      {
+        "label": "Ports",
+        "value": "4 RJ45"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Niko official article page 550-00003",
+        "url": "https://products.niko.eu/en/article/550-00003",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://dam.nikocdn.eu/asset/9279/websiteDownload/550-00003_Foto.png",
+      "alt": "Niko Connected Controller for Niko Home Control II",
+      "sourceUrl": "https://products.niko.eu/en/article/550-00003"
+    }
+  },
+  {
+    "slug": "niko-switching-module-6-circuits",
+    "title": "Niko Switching Module for Six Circuits",
+    "brandSlug": "niko",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "550-00106",
+    "summary": "We recommend the Niko Switching Module for Six Circuits as our pick for switching lights, socket outlets or control valves in a bus-wiring cabinet, because Niko states six circuits at up to 16 A per channel with a 32 A module total, manual buttons and feedback LEDs. We would choose it only with one phase per module and professional cabinet wiring.",
+    "ecosystems": [],
+    "protocols": [
+      "Niko Home Control bus wiring"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "This is a bus-wiring Niko Home Control II component, not a standalone Zigbee/Wi-Fi device: it needs the connected controller (550-00003), DIN-rail space in the electricity cabinet, 230 Vac European wiring and professional installation/programming with the Niko Home Control programming software. Do not assume Matter, Apple Home, Alexa or Google Home support; third-party integrations are Unknown unless Niko documents them for the exact installation. Only one phase per switching module should be connected, in two groups of three circuits; maximum load is 230 V/16 A per channel and 32 A for the module, so circuit protection and load type must be designed by the installer. Manual button operation is temporary in bus systems and can be overruled by later bus communication. Socket-outlet circuits must follow local European rules; this is not a plug-in smart plug.Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Connected controller 550-00003",
+      "DIN-rail space: 4U/4TE, 90 x 70 x 66 mm",
+      "Six circuits, one phase only",
+      "Load/protection design by installer",
+      "Programming software"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our six-circuit cabinet switching pick",
+      "recommendation": "We recommend it for centralised on/off control of six lighting, socket or valve circuits. We would not choose it for dimming, motors needing interlocked directions, or any non-bus installation.",
+      "bestFor": [
+        "Six on/off circuits in 4U",
+        "Lights, sockets or control valves",
+        "Manual override buttons and LEDs"
+      ],
+      "notFor": [
+        "Dimming loads",
+        "Multi-phase mixing on one module",
+        "Retrofit without bus wiring"
+      ]
+    },
+    "strengths": [
+      "16 A per channel / 32 A total stated",
+      "Six feedback LEDs plus status LED stated",
+      "Two zero conductors can be interconnected stated",
+      "Low energy use stated"
+    ],
+    "considerations": [
+      "One phase only",
+      "Total load cap applies across channels",
+      "Professional DIN-rail installation required"
+    ],
+    "faqs": [
+      {
+        "question": "How many circuits can it switch?",
+        "answer": "Six different circuits, for example light points, socket outlets or control valves."
+      },
+      {
+        "question": "What is the load limit?",
+        "answer": "Niko states 230 V/16 A per channel and a 32 A total maximum for the module; the installer must design protection accordingly."
+      },
+      {
+        "question": "Can it dim?",
+        "answer": "No. It is a switching module; use the universal dim module or DALI module for dimming."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "550-00106"
+      },
+      {
+        "label": "Circuits",
+        "value": "6, in 2 groups of 3"
+      },
+      {
+        "label": "Maximum load",
+        "value": "230 V, 16 A per channel; 32 A module total"
+      },
+      {
+        "label": "Input voltage",
+        "value": "230 Vac"
+      },
+      {
+        "label": "DIN dimensions",
+        "value": "4U/4TE"
+      },
+      {
+        "label": "Dimensions",
+        "value": "90 x 70 x 66 mm"
+      },
+      {
+        "label": "Terminals",
+        "value": "2 x 6 screw terminals"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Niko official article page 550-00106",
+        "url": "https://products.niko.eu/en/article/550-00106",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://dam.nikocdn.eu/thumbnails/Niko/Images/Products/Article/550/3892/image-thumb__3892__websiteImageArticle/550-00106_Foto.8d35fd82.webp",
+      "alt": "Niko Switching Module for Six Circuits",
+      "sourceUrl": "https://products.niko.eu/en/article/550-00106"
+    }
+  },
+  {
+    "slug": "niko-universal-dim-module",
+    "title": "Niko Universal Dim Module 2 x 400 W",
+    "brandSlug": "niko",
+    "productTypeSlug": "smart-dimmer",
+    "modelNumber": "550-00340",
+    "summary": "We recommend the Niko Universal Dim Module 2 x 400 W as our pick for two centrally dimmed circuits in a bus-wiring cabinet, because Niko states 5-400 VA per channel at 45 °C (500 VA at 35 °C) for dimmable LED, energy-saving, halogen and incandescent loads with electronic protection. We would choose it only after the exact lamp load table and cabinet temperature are checked.",
+    "ecosystems": [],
+    "protocols": [
+      "Niko Home Control bus wiring"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "This is a bus-wiring Niko Home Control II component, not a standalone Zigbee/Wi-Fi device: it needs the connected controller (550-00003), DIN-rail space in the electricity cabinet, 230 Vac European wiring and professional installation/programming with the Niko Home Control programming software. Do not assume Matter, Apple Home, Alexa or Google Home support; third-party integrations are Unknown unless Niko documents them for the exact installation. Dimming capacity is temperature-dependent and load-type-dependent: plan on 400 VA per channel at 45 °C, not the headline alone, and verify minimum load and LED compatibility for the exact lamps. Non-dimmable lamps are not suitable. Cabinet heat matters; Niko guidance calls for extra ventilation above 35 °C. Compatibility with Niko Home Control 1.x is not assumed; Niko directs those users to customer services, so it is Unknown here.Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Connected controller 550-00003",
+      "DIN-rail space: 4U",
+      "Two dimmable circuits, load table checked",
+      "Cabinet ventilation/temperature checked",
+      "Programming software"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our two-channel cabinet dimming pick",
+      "recommendation": "We recommend it for two larger dimmed lighting circuits wired back to the cabinet. We would choose connected Zigbee dimmers instead for traditional wiring, and DALI where addressable fixtures are planned.",
+      "bestFor": [
+        "Two central dimmed circuits",
+        "Dimmable LED/halogen/incandescent",
+        "Electronic short-circuit/overload protection stated"
+      ],
+      "notFor": [
+        "Non-dimmable lamps",
+        "Loads above the temperature-derated limit",
+        "Traditional wiring without bus"
+      ]
+    },
+    "strengths": [
+      "5-400 VA per channel at 45 °C stated",
+      "Manual push buttons on module stated",
+      "Short-circuit, overvoltage and overcurrent protection stated",
+      "Cross-connector bus/power linking stated"
+    ],
+    "considerations": [
+      "Capacity falls as cabinet temperature rises",
+      "Exact LED compatibility must be checked",
+      "Professional installation required"
+    ],
+    "faqs": [
+      {
+        "question": "What does 2 x 400 W mean?",
+        "answer": "Two channels, each dimming 5-400 VA at 45 °C or up to 500 VA at 35 °C, subject to load type."
+      },
+      {
+        "question": "Which lamps suit it?",
+        "answer": "Dimmable LED and energy-saving lamps, 230 V halogen, 12 V halogen via suitable transformers, and incandescent, per Niko; exact lamps still need checking."
+      },
+      {
+        "question": "Is it a wall dimmer?",
+        "answer": "No. It is a DIN-rail cabinet module for bus wiring; the connected dimmer is the traditional-wiring wall option."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "550-00340"
+      },
+      {
+        "label": "Channels",
+        "value": "2"
+      },
+      {
+        "label": "Dimming capacity",
+        "value": "5-400 VA per channel at 45 °C; 5-500 VA at 35 °C"
+      },
+      {
+        "label": "Input voltage",
+        "value": "230 Vac ±10%, 50 Hz"
+      },
+      {
+        "label": "DIN dimensions",
+        "value": "4U"
+      },
+      {
+        "label": "Loads",
+        "value": "Dimmable LED/energy-saving, halogen, incandescent"
+      },
+      {
+        "label": "Protection",
+        "value": "Electronic short-circuit, overvoltage, overcurrent stated"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Niko official article page 550-00340",
+        "url": "https://products.niko.eu/en/article/550-00340",
+        "official": true
+      },
+      {
+        "title": "Niko universal dimming module official guide",
+        "url": "https://guide.niko.eu/en/hmnhc2/lv/universal-dimming-module",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://dam.nikocdn.eu/thumbnails/Niko/Images/Products/Article/550/10571/image-thumb__10571__websiteImageArticle/550-00340_Foto.88877f72.webp",
+      "alt": "Niko Universal Dim Module 2 x 400 W",
+      "sourceUrl": "https://products.niko.eu/en/article/550-00340"
+    }
+  },
+  {
+    "slug": "niko-dali-2-addressable-module",
+    "title": "Niko DALI-2 Addressable Module, 2 Channels",
+    "brandSlug": "niko",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "550-00370",
+    "summary": "We recommend the Niko DALI-2 Addressable Module as our pick where many DALI fixtures need individual control inside Niko Home Control, because Niko states up to 128 DALI endpoints across two channels, addressing in the Niko programming software and a built-in DALI power supply. We would choose it only with DALI-2 control gear and professional lighting design.",
+    "ecosystems": [],
+    "protocols": [
+      "Niko Home Control bus wiring",
+      "DALI-2"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "This is a bus-wiring Niko Home Control II component, not a standalone Zigbee/Wi-Fi device: it needs the connected controller (550-00003), DIN-rail space in the electricity cabinet, 230 Vac European wiring and professional installation/programming with the Niko Home Control programming software. Do not assume Matter, Apple Home, Alexa or Google Home support; third-party integrations are Unknown unless Niko documents them for the exact installation. It supports DALI device types DT0-DT8, with DT8 colour/tunable white supported as of Niko Home Control version 2.24, so firmware version matters and older installations are Unknown until updated/checked. It is not a phase dimmer and does not make non-DALI lamps addressable. DALI wiring, addressing and emergency-lighting rules need a qualified installer; input is 230 Vac.Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Connected controller 550-00003",
+      "DALI-2 control gear/fixtures",
+      "DIN-rail space: 4U, 90 x 70 x 66 mm",
+      "Niko Home Control 2.24+ for DT8 colour",
+      "Programming software"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our addressable DALI pick for Niko bus systems",
+      "recommendation": "We recommend it for larger lighting schemes where per-fixture DALI control and DT8 tunable white justify the design work. We would not choose it for a few phase-dimmed lamps.",
+      "bestFor": [
+        "Up to 128 DALI endpoints stated",
+        "Individual endpoint control",
+        "Built-in DALI power supply stated"
+      ],
+      "notFor": [
+        "Non-DALI lamps",
+        "Simple phase dimming",
+        "DT8 on older firmware without checking"
+      ]
+    },
+    "strengths": [
+      "Addressing inside Niko software stated",
+      "DT0-DT8 support stated",
+      "No separate DALI power supply needed stated",
+      "1.9 W maximum consumption stated"
+    ],
+    "considerations": [
+      "Firmware version gates DT8",
+      "DALI design/installation is professional work",
+      "230 Vac European cabinet hardware"
+    ],
+    "faqs": [
+      {
+        "question": "How many DALI endpoints?",
+        "answer": "Up to 128 DALI endpoints across the two channels, each configurable separately."
+      },
+      {
+        "question": "Do I need DALI software or a DALI power supply?",
+        "answer": "Niko states no: addressing is in the Niko programming software and the module has a built-in DALI bus power supply."
+      },
+      {
+        "question": "Does it support tunable white?",
+        "answer": "DT8 colour control gear is supported as of Niko Home Control version 2.24; check firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "550-00370"
+      },
+      {
+        "label": "Channels",
+        "value": "2 DALI channels"
+      },
+      {
+        "label": "Endpoints",
+        "value": "Up to 128 DALI endpoints"
+      },
+      {
+        "label": "Device types",
+        "value": "DT0-DT8 (DT8 from NHC 2.24)"
+      },
+      {
+        "label": "Input voltage",
+        "value": "230 Vac"
+      },
+      {
+        "label": "DIN dimensions",
+        "value": "4U"
+      },
+      {
+        "label": "Dimensions",
+        "value": "90 x 70 x 66 mm"
+      },
+      {
+        "label": "Maximum consumption",
+        "value": "1.9 W"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Niko official article page 550-00370",
+        "url": "https://products.niko.eu/en/article/550-00370",
+        "official": true
+      },
+      {
+        "title": "Niko official datasheet 550-00370",
+        "url": "https://dam.nikocdn.eu/assets/Niko/Documents/Datasheets/PD550-00370_engb.pdf",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://dam.nikocdn.eu/thumbnails/Niko/Images/Products/Article/550/11195/image-thumb__11195__websiteImageArticle/550-00370_Foto.ea2678ce.webp",
+      "alt": "Niko DALI-2 Addressable Module, 2 Channels",
+      "sourceUrl": "https://products.niko.eu/en/article/550-00370"
+    }
+  },
+  {
+    "slug": "niko-motor-module",
+    "title": "Niko Motor Module",
+    "brandSlug": "niko",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "550-00130",
+    "summary": "We recommend the Niko Motor Module as our pick for three blinds, curtains, awnings or shutters wired back to a bus-wiring cabinet, because Niko states three motor applications, programmable run times for position control, 0.5 s switching delay and up to 6 A per output. We would choose it only with one phase per module and motors confirmed suitable.",
+    "ecosystems": [],
+    "protocols": [
+      "Niko Home Control bus wiring"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "This is a bus-wiring Niko Home Control II component, not a standalone Zigbee/Wi-Fi device: it needs the connected controller (550-00003), DIN-rail space in the electricity cabinet, 230 Vac European wiring and professional installation/programming with the Niko Home Control programming software. Do not assume Matter, Apple Home, Alexa or Google Home support; third-party integrations are Unknown unless Niko documents them for the exact installation. Only one phase per motor module should be connected and each output is limited to 6 A; motor type, end stops and run times must be set in programming software for position to be known. Manual button activation is temporary and is overruled by the next bus communication. It does not suit motors needing a different control interface; that compatibility is Unknown until the motor maker confirms it.Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Connected controller 550-00003",
+      "Three suitable 230 Vac motors, max. 6 A/output",
+      "DIN-rail space: 4U, 90 x 70 x 66 mm",
+      "Run times set in programming software",
+      "Professional installation"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our three-motor cabinet pick",
+      "recommendation": "We recommend it for centralised shutter/blind control in bus-wiring projects. We would choose the connected motor control instead for a single traditional-wiring wall point.",
+      "bestFor": [
+        "Three motors in 4U",
+        "Programmable run time/position",
+        "Manual buttons and feedback LEDs"
+      ],
+      "notFor": [
+        "Motors above 6 A per output",
+        "Multi-phase connection",
+        "Non-bus retrofit"
+      ]
+    },
+    "strengths": [
+      "Three motor applications stated",
+      "0.5 s switching delay stated",
+      "Bistable low-energy relays stated",
+      "Six feedback LEDs plus status LED stated"
+    ],
+    "considerations": [
+      "One phase only",
+      "Position depends on correct run-time setup",
+      "Professional installation required"
+    ],
+    "faqs": [
+      {
+        "question": "How many motors?",
+        "answer": "Up to three motor-controlled applications such as roller blinds, curtains or awnings."
+      },
+      {
+        "question": "What is the output limit?",
+        "answer": "Maximum 6 A per output, with only one phase connected per module."
+      },
+      {
+        "question": "Does it know blind position?",
+        "answer": "Niko states opening/closing run times entered in software let the exact position be known; setup quality decides accuracy."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "550-00130"
+      },
+      {
+        "label": "Motors",
+        "value": "Up to 3"
+      },
+      {
+        "label": "Maximum per output",
+        "value": "6 A"
+      },
+      {
+        "label": "Switching delay",
+        "value": "0.5 s"
+      },
+      {
+        "label": "Input voltage",
+        "value": "230 Vac"
+      },
+      {
+        "label": "DIN dimensions",
+        "value": "4U"
+      },
+      {
+        "label": "Dimensions",
+        "value": "90 x 70 x 66 mm"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Niko official article page 550-00130",
+        "url": "https://products.niko.eu/en/article/550-00130",
+        "official": true
+      },
+      {
+        "title": "Niko official datasheet 550-00130",
+        "url": "https://dam.nikocdn.eu/assets/Niko/Documents/Datasheets/PD550-00130_engb.pdf",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://dam.nikocdn.eu/thumbnails/Niko/Drawings/Products/550/25003/image-thumb__25003__websiteImageArticle/550-00130.ea84c338.webp",
+      "alt": "Niko Motor Module",
+      "sourceUrl": "https://products.niko.eu/en/article/550-00130"
+    }
+  },
+  {
+    "slug": "niko-electricity-measuring-module-3-channel",
+    "title": "Niko Electricity Measuring Module, 3 Channels",
+    "brandSlug": "niko",
+    "productTypeSlug": "energy-monitor",
+    "modelNumber": "550-00803",
+    "summary": "We recommend the Niko Electricity Measuring Module, 3 Channels as our pick for whole-home, solar and circuit-level insight in a bus-wiring installation, because Niko states current-clamp measurement of consumption and production, values saved on the connected controller and views in the app/touchscreen. We would choose it only with professional cabinet installation around live conductors.",
+    "ecosystems": [],
+    "protocols": [
+      "Niko Home Control bus wiring"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "This is a bus-wiring Niko Home Control II component, not a standalone Zigbee/Wi-Fi device: it needs the connected controller (550-00003), DIN-rail space in the electricity cabinet, 230 Vac European wiring and professional installation/programming with the Niko Home Control programming software. Do not assume Matter, Apple Home, Alexa or Google Home support; third-party integrations are Unknown unless Niko documents them for the exact installation. It measures via supplied current clamps plus voltage terminals, for single-phase 230 Vac or three-phase 3P+N 400 Vac / 3P 3x230 Vac arrangements; clamp placement and phase assignment decide whether signs and totals are right. Measuring range with supplied clamps is 5-14,500 W / 22 mA-63 A per the article, with a 32,768 W module maximum. It is an insight tool inside Niko Home Control, not a utility billing meter replacement; billing use is Unknown/not assumed.Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Connected controller 550-00003",
+      "DIN-rail space: 4U, 90 x 70 x 66 mm",
+      "Supplied current clamps fitted by installer",
+      "Phase/channel setup in programming software",
+      "App/touchscreen for views"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our three-channel energy insight pick",
+      "recommendation": "We recommend it where solar production, total consumption and heavy circuits need separating. We would not choose it as a billing meter or for a home without bus wiring.",
+      "bestFor": [
+        "Consumption plus solar production",
+        "Three channels/phases",
+        "App and touchscreen overviews stated"
+      ],
+      "notFor": [
+        "Billing-grade metering",
+        "No connected controller",
+        "DIY work in a live cabinet"
+      ]
+    },
+    "strengths": [
+      "Current-clamp measurement stated",
+      "Values saved on connected controller stated",
+      "Channel name/type configurable stated",
+      "Class 1 (R) / class 2 (L) accuracy stated for stated supplies"
+    ],
+    "considerations": [
+      "Clamp/phase setup must be correct",
+      "Professional installation essential",
+      "History features may need logging/IP components; check design"
+    ],
+    "faqs": [
+      {
+        "question": "What can it measure?",
+        "answer": "Total consumption, solar production and individual circuits/devices across three channels, using current clamps and voltage connections."
+      },
+      {
+        "question": "Does it suit three-phase homes?",
+        "answer": "Niko states applications for single-phase, 3P+N 400 Vac and 3P 3x230 Vac supplies; the installer must configure channels correctly."
+      },
+      {
+        "question": "Is it a billing meter?",
+        "answer": "Do not assume so. It provides Niko Home Control insight; billing suitability is Unknown."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "550-00803"
+      },
+      {
+        "label": "Channels",
+        "value": "3"
+      },
+      {
+        "label": "Measuring range",
+        "value": "5-14,500 W, 22 mA-63 A with supplied clamps stated"
+      },
+      {
+        "label": "Module maximum",
+        "value": "32,768 W stated"
+      },
+      {
+        "label": "Input voltage",
+        "value": "230 Vac"
+      },
+      {
+        "label": "Maximum MCB limit",
+        "value": "20 A (limited by national installation rules)"
+      },
+      {
+        "label": "DIN dimensions",
+        "value": "4U"
+      },
+      {
+        "label": "Dimensions",
+        "value": "90 x 70 x 66 mm"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Niko official article page 550-00803",
+        "url": "https://products.niko.eu/en/article/550-00803",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://dam.nikocdn.eu/thumbnails/Niko/Drawings/Products/550/28372/image-thumb__28372__websiteImageArticle/550-00803.0889b1ad.webp",
+      "alt": "Niko Electricity Measuring Module, 3 Channels",
+      "sourceUrl": "https://products.niko.eu/en/article/550-00803"
+    }
+  },
+  {
+    "slug": "niko-heating-cooling-module",
+    "title": "Niko Heating or Cooling Module",
+    "brandSlug": "niko",
+    "productTypeSlug": "smart-thermostat",
+    "modelNumber": "550-00150",
+    "summary": "We recommend the Niko Heating or Cooling Module as our pick for four-zone heating or cooling in a bus-wiring home, because Niko states four outputs for zone valves/pumps plus a central boiler/cooling demand contact, with a Niko thermostat or Digital black in each zone. We would choose it only with an HVAC installer confirming valves, pumps and boiler contact.",
+    "ecosystems": [],
+    "protocols": [
+      "Niko Home Control bus wiring"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "This is a bus-wiring Niko Home Control II component, not a standalone Zigbee/Wi-Fi device: it needs the connected controller (550-00003), DIN-rail space in the electricity cabinet, 230 Vac European wiring and professional installation/programming with the Niko Home Control programming software. Do not assume Matter, Apple Home, Alexa or Google Home support; third-party integrations are Unknown unless Niko documents them for the exact installation. Each zone needs a Niko Home Control thermostat or Digital black used as thermostat; the module alone senses nothing. Valve outputs can be 230 Vac or 24 Vdc but both voltages must not be used on the same module, and maximum current per module is 16 A with load-type limits to check. Whether a specific boiler/heat pump accepts the demand contact is Unknown until the HVAC installer verifies it.Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Connected controller 550-00003",
+      "Niko thermostat/Digital black per zone",
+      "HVAC installer for valves/pumps/boiler contact",
+      "DIN-rail space, 90 x 70 x 66 mm",
+      "Programming software"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our four-zone heating/cooling pick",
+      "recommendation": "We recommend it for zoned underfloor/radiator or cooling systems designed around Niko thermostats. We would not choose it as a standalone thermostat or for an unverified boiler interface.",
+      "bestFor": [
+        "Four zones in one module",
+        "Central demand contact stated",
+        "230 Vac or 24 Vdc valve outputs"
+      ],
+      "notFor": [
+        "No zone thermostats",
+        "Mixed valve voltages on one module",
+        "Unverified boiler/heat-pump interface"
+      ]
+    },
+    "strengths": [
+      "Four zone outputs plus demand output stated",
+      "Bistable low-energy relays stated",
+      "Valve timing/lag taken into account stated",
+      "Five indication LEDs plus status LED stated"
+    ],
+    "considerations": [
+      "HVAC compatibility must be verified",
+      "16 A module cap with load-type limits",
+      "Professional installation required"
+    ],
+    "faqs": [
+      {
+        "question": "Is it a thermostat?",
+        "answer": "No. It is the cabinet output module; each zone still needs a Niko thermostat or Digital black used as thermostat."
+      },
+      {
+        "question": "How many zones?",
+        "answer": "Maximum four zones/rooms per module, plus one output to demand heating/cooling from the central unit."
+      },
+      {
+        "question": "Can valves be 24 V and 230 V together?",
+        "answer": "No. Niko states do not use both 230 Vac and 24 Vdc on the same module."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "550-00150"
+      },
+      {
+        "label": "Zones",
+        "value": "Maximum 4"
+      },
+      {
+        "label": "Outputs",
+        "value": "4 zone outputs + 1 central demand output"
+      },
+      {
+        "label": "Valve voltage",
+        "value": "230 Vac or 24 Vdc (not both on one module)"
+      },
+      {
+        "label": "Maximum current",
+        "value": "16 A per module"
+      },
+      {
+        "label": "Input voltage",
+        "value": "230 Vac"
+      },
+      {
+        "label": "Dimensions",
+        "value": "90 x 70 x 66 mm"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Niko official article page 550-00150",
+        "url": "https://products.niko.eu/en/article/550-00150",
+        "official": true
+      },
+      {
+        "title": "Niko official datasheet 550-00150",
+        "url": "https://dam.nikocdn.eu/assets/Niko/Documents/Datasheets/PD550-00150_engb.pdf",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://dam.nikocdn.eu/thumbnails/Niko/Images/Products/Article/550/7785/image-thumb__7785__websiteImageArticle/550-00150_Foto.57dd3606.webp",
+      "alt": "Niko Heating or Cooling Module",
+      "sourceUrl": "https://products.niko.eu/en/article/550-00150"
+    }
+  },
+  {
+    "slug": "niko-ventilation-module",
+    "title": "Niko Ventilation Module",
+    "brandSlug": "niko",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "550-00140",
+    "summary": "We recommend the Niko Ventilation Module as our pick for bringing a three-setting ventilation unit into bus-wiring schedules and all-off logic, because Niko states low/medium/high control, calendar programming, manual buttons and solar-mode compatibility. We would choose it only after the ventilation unit's control wiring is confirmed suitable.",
+    "ecosystems": [],
+    "protocols": [
+      "Niko Home Control bus wiring"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "This is a bus-wiring Niko Home Control II component, not a standalone Zigbee/Wi-Fi device: it needs the connected controller (550-00003), DIN-rail space in the electricity cabinet, 230 Vac European wiring and professional installation/programming with the Niko Home Control programming software. Do not assume Matter, Apple Home, Alexa or Google Home support; third-party integrations are Unknown unless Niko documents them for the exact installation. Maximum load is stated as 230 Vac/16 A per channel on a single-phase supply, with terminals for three settings; the exact ventilation unit interface (switched live, common, two-wire variants) must be verified by the installer, otherwise compatibility is Unknown. It controls settings, it does not measure air quality by itself; sensor-driven demand needs compatible Niko detectors/controls in the design.Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Connected controller 550-00003",
+      "Compatible three-setting ventilation unit",
+      "DIN-rail space: 2U, 35 mm wide",
+      "Programming software for calendars/levels",
+      "Professional installation"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our ventilation-in-the-system pick",
+      "recommendation": "We recommend it where ventilation should follow the same calendars, all-off and solar logic as the rest of the home. We would not choose it for an unverified ventilation interface or as an air-quality sensor.",
+      "bestFor": [
+        "Low/medium/high settings stated",
+        "Calendar and all-off integration stated",
+        "Compact 2U width"
+      ],
+      "notFor": [
+        "Unverified ventilation wiring",
+        "Standalone air-quality sensing",
+        "Non-bus homes"
+      ]
+    },
+    "strengths": [
+      "Three settings stated",
+      "Manual buttons on module stated",
+      "Solar mode compatibility stated",
+      "Three feedback LEDs plus status LED stated"
+    ],
+    "considerations": [
+      "Ventilation interface must be checked",
+      "Single-phase supply stated",
+      "Professional installation required"
+    ],
+    "faqs": [
+      {
+        "question": "What settings does it control?",
+        "answer": "Three settings: low (eco), medium and high, set by calendar/programming or manual buttons."
+      },
+      {
+        "question": "Does it sense humidity or CO2?",
+        "answer": "Not stated for the module itself, so treat sensing as Unknown; it is a control module."
+      },
+      {
+        "question": "How much DIN space?",
+        "answer": "2U, 35 mm wide, per the official datasheet."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "550-00140"
+      },
+      {
+        "label": "Settings",
+        "value": "Low (eco), medium, high"
+      },
+      {
+        "label": "Maximum load",
+        "value": "230 Vac, 16 A per channel, single-phase stated"
+      },
+      {
+        "label": "Input voltage",
+        "value": "230 Vac"
+      },
+      {
+        "label": "Maximum MCB limit",
+        "value": "16 A (limited by national installation rules)"
+      },
+      {
+        "label": "DIN dimensions",
+        "value": "2U, 35 mm wide"
+      },
+      {
+        "label": "Terminals",
+        "value": "2 x 4 screw terminals"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Niko official article page 550-00140",
+        "url": "https://products.niko.eu/en/article/550-00140",
+        "official": true
+      },
+      {
+        "title": "Niko official datasheet 550-00140",
+        "url": "https://dam.nikocdn.eu/assets/Niko/Documents/Datasheets/PD550-00140_engb.pdf",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://dam.nikocdn.eu/thumbnails/Niko/Images/Products/Article/550/5592/image-thumb__5592__websiteImageArticle/550-00140_Foto.04ef34da.webp",
+      "alt": "Niko Ventilation Module",
+      "sourceUrl": "https://products.niko.eu/en/article/550-00140"
+    }
+  },
+  {
+    "slug": "niko-wireless-bridge",
+    "title": "Niko Wireless Bridge for Niko Home Control",
+    "brandSlug": "niko",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "550-00640",
+    "summary": "We recommend the Niko Wireless Bridge as our pick for adding Zigbee connected devices to a bus-wiring installation, because Niko states it integrates Zigbee Niko Home Control products for traditional wiring into bus wiring, plugs into the connected controller USB port and needs no external power supply. We would choose one per connected controller, positioned for radio range.",
+    "ecosystems": [
+      "zigbee"
+    ],
+    "protocols": [
+      "Zigbee 3.0",
+      "Niko Home Control bus wiring"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "This bridges the two Niko worlds: bus wiring on the controller side, Zigbee 3.0 on the device side. It needs a connected controller (550-00003) USB port, is limited to one bridge per controller, and range is max. 10 m indoors with mesh support only via 230 V powered Zigbee devices. It is not compatible with Easywave/Easywave # devices. Third-party Zigbee devices and Matter/voice platforms are Unknown unless Niko documents them; do not treat it as a generic Zigbee coordinator. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Connected controller with free USB port",
+      "Wall mounting at max. 2 m height stated",
+      "Zigbee Niko devices within range/mesh",
+      "Programming software",
+      "Meter P1 cable only where Dutch/Belgian meter applies"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our bus-to-Zigbee bridge pick",
+      "recommendation": "We recommend it where a bus-wiring home wants connected switches, dimmers, plugs or detectors without rewiring. We would not choose it without a connected controller or for Easywave devices.",
+      "bestFor": [
+        "Adds Zigbee range to bus wiring",
+        "USB powered, no extra supply stated",
+        "Dutch/Belgian smart-meter P1 port stated"
+      ],
+      "notFor": [
+        "No connected controller",
+        "Easywave devices",
+        "Assumed generic Zigbee/Matter hub use"
+      ]
+    },
+    "strengths": [
+      "Zigbee 3.0 stated",
+      "10 m indoor range with mesh stated",
+      "3 m USB cable stated",
+      "SMR P1 port for stated Dutch/Belgian meters"
+    ],
+    "considerations": [
+      "One per controller",
+      "Mesh needs mains-powered Zigbee devices",
+      "Meter compatibility is country-specific"
+    ],
+    "faqs": [
+      {
+        "question": "What does it connect?",
+        "answer": "Zigbee Niko Home Control devices for traditional wiring, integrated into a bus-wiring installation via the connected controller."
+      },
+      {
+        "question": "How is it powered?",
+        "answer": "5 V via the connected controller USB-A port; Niko states no additional wiring or external power supply is needed."
+      },
+      {
+        "question": "Does it support Easywave?",
+        "answer": "No. Niko states it is not compatible with Easywave or Easywave # devices."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "550-00640"
+      },
+      {
+        "label": "Wireless",
+        "value": "Zigbee 3.0"
+      },
+      {
+        "label": "Range",
+        "value": "Max. 10 m indoors, mesh via 230 V Zigbee devices"
+      },
+      {
+        "label": "Power",
+        "value": "5 V USB from connected controller, 250 mW"
+      },
+      {
+        "label": "Maximum per installation",
+        "value": "1 per connected controller"
+      },
+      {
+        "label": "Dimensions",
+        "value": "90.4 x 89.8 x 29.3 mm"
+      },
+      {
+        "label": "Protection",
+        "value": "IP20"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Niko official article page 550-00640",
+        "url": "https://products.niko.eu/en/article/550-00640",
+        "official": true
+      },
+      {
+        "title": "Niko official datasheet 550-00640",
+        "url": "https://dam.nikocdn.eu/assets/Niko/Documents/Datasheets/PD550-00640_engb.pdf",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://dam.nikocdn.eu/thumbnails/Niko/Images/Products/Article/550/7909/image-thumb__7909__websiteImageArticle/550-00640_Foto.b3a4ea96.webp",
+      "alt": "Niko Wireless Bridge for Niko Home Control",
+      "sourceUrl": "https://products.niko.eu/en/article/550-00640"
+    }
+  },
+  {
+    "slug": "niko-connected-double-switch",
+    "title": "Niko Connected Double Switch",
+    "brandSlug": "niko",
+    "productTypeSlug": "smart-switch",
+    "modelNumber": "552-72102",
+    "summary": "We recommend the Niko Connected Double Switch as our pick for two smart lighting circuits in one traditional-wiring wall point, because Niko states two 10 A switching contacts (16 A total), extension terminals for multiway switching and decoupled control via programming. We would choose it only with the correct 60 x 71 mm claw-fixing box, faceplate and hub/bridge plan.",
+    "ecosystems": [
+      "zigbee"
+    ],
+    "protocols": [
+      "Zigbee 3.0"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "This is a Zigbee connected device for traditional wiring, not a bus-wiring module: for Niko Home Control functions it needs the wireless smart hub (552-00001), or the wireless bridge (550-00640) in a bus-wiring installation, plus 230 Vac European wiring and a suitable flush-mounting box; professional installation is our recommendation. Niko states it talks with Homey (Zigbee) where noted, but Matter/Apple Home/Alexa/Google Home support is Unknown and must not be assumed from Zigbee alone. This exact base is 60 x 71 mm claw fixing, needs a minimum 40 mm deep flush box and matching Niko Original/Intense/Pure central plate and faceplate (not assumed included). Maximum is 10 A per channel and 16 A total with a 16 A MCB cap subject to national rules. A LED unit cannot be added to a conventional extension push button. Standalone switching works, but scenes/all-off/app control need the hub or bridge; Niko states talks with Homey (Zigbee).Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Wireless smart hub 552-00001 or bridge 550-00640 for connected functions",
+      "60 mm flush box, min. 40 mm deep",
+      "Matching central plate/faceplate",
+      "230 Vac European wiring, installer recommended",
+      "Programming software/app for scenes"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our two-circuit wall switch pick",
+      "recommendation": "We recommend it for paired lights in European renovations keeping Niko switch styling. We would not choose it for UK/US boxes, dimming, or loads above 10 A per channel.",
+      "bestFor": [
+        "Two circuits in one wall point",
+        "Multiway extension terminals stated",
+        "Decoupled control option stated"
+      ],
+      "notFor": [
+        "Wrong box/fixing variant",
+        "Dimming",
+        "Loads above stated limits"
+      ]
+    },
+    "strengths": [
+      "2 x 10 A, 16 A total stated",
+      "Zigbee 3.0, talks with Homey stated",
+      "50 connected Zigbee devices max. per installation stated",
+      "IP20, 71 x 73 x 38.6 mm stated"
+    ],
+    "considerations": [
+      "Faceplate/central plate variant must match",
+      "Hub/bridge needed for smart functions",
+      "European box geometry only"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a hub?",
+        "answer": "It can switch its own contacts standalone, but scenes, all-off and app control need the wireless smart hub or wireless bridge."
+      },
+      {
+        "question": "What load can it switch?",
+        "answer": "Maximum 10 A per channel and 16 A in total, with national installation rules applying."
+      },
+      {
+        "question": "Can it replace multiway switching?",
+        "answer": "Niko states two extension terminals allow combination with conventional push buttons for multiway/intermediate switching, without LED units in those extensions."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "552-72102"
+      },
+      {
+        "label": "Contacts",
+        "value": "2 switching contacts"
+      },
+      {
+        "label": "Maximum load",
+        "value": "10 A per channel, 16 A total"
+      },
+      {
+        "label": "Wireless",
+        "value": "Zigbee 3.0, 2.4 GHz"
+      },
+      {
+        "label": "Box",
+        "value": "60 mm, min. 40 mm deep, claw fixing"
+      },
+      {
+        "label": "Dimensions",
+        "value": "71 x 73 x 38.6 mm"
+      },
+      {
+        "label": "Protection",
+        "value": "IP20"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Niko official article page 552-72102",
+        "url": "https://products.niko.eu/en/article/552-72102",
+        "official": true
+      },
+      {
+        "title": "Niko official datasheet 552-72102",
+        "url": "https://dam.nikocdn.eu/assets/Niko/Documents/Datasheets/PD552-72102_engb.pdf",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://dam.nikocdn.eu/thumbnails/Niko/Images/Products/Article/552/4442/image-thumb__4442__websiteImageArticle/552-72102_Foto.7857f1f7.webp",
+      "alt": "Niko Connected Double Switch",
+      "sourceUrl": "https://products.niko.eu/en/article/552-72102"
+    }
+  },
+  {
+    "slug": "niko-connected-dimmer",
+    "title": "Niko Connected Dimmer",
+    "brandSlug": "niko",
+    "productTypeSlug": "smart-dimmer",
+    "modelNumber": "552-72201",
+    "summary": "We recommend the Niko Connected Dimmer as our pick for a single traditional-wiring dimmed circuit in Niko styling, because Niko states a 3-200 W two-wire universal dimmer for capacitive, inductive and resistive loads including dimmable LED, with trailing/leading edge behaviour and electronic protection. We would choose it only after lamp type, minimum load and box depth are checked.",
+    "ecosystems": [
+      "zigbee"
+    ],
+    "protocols": [
+      "Zigbee 3.0"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "This is a Zigbee connected device for traditional wiring, not a bus-wiring module: for Niko Home Control functions it needs the wireless smart hub (552-00001), or the wireless bridge (550-00640) in a bus-wiring installation, plus 230 Vac European wiring and a suitable flush-mounting box; professional installation is our recommendation. Niko states it talks with Homey (Zigbee) where noted, but Matter/Apple Home/Alexa/Google Home support is Unknown and must not be assumed from Zigbee alone. Load limits depend on lamp type: Niko states maximum 200 W dimmable LED in trailing edge, 100 W in leading edge and 200 VA ferromagnetic transformer, so the 200 W headline must not be applied blindly. Input is 230 Vac, box minimum 40 mm deep, 60 x 71 mm claw fixing for this variant, matching plate/faceplate required. Non-dimmable lamps and wrong regional wiring are not suitable; exact lamp compatibility is Unknown until checked against Niko guidance.Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Wireless smart hub or bridge for connected functions",
+      "Dimmable lamps within stated load limits",
+      "60 mm flush box, min. 40 mm deep",
+      "Matching central plate/faceplate",
+      "Installer recommended for 230 Vac wiring"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our single-circuit connected dimmer pick",
+      "recommendation": "We recommend it for one renovated lighting circuit where a wall dimmer plus app/scenes is wanted. We would choose the DIN dim module for cabinet-wired circuits or DALI for addressable fixtures.",
+      "bestFor": [
+        "Two-wire retrofit dimming stated",
+        "Dimmable LED support stated",
+        "Hum-free and PLC suppression stated"
+      ],
+      "notFor": [
+        "Non-dimmable lamps",
+        "LED load above edge-mode limit",
+        "Wrong box/fixing variant"
+      ]
+    },
+    "strengths": [
+      "3-200 W range stated",
+      "Trailing/leading edge by load type stated",
+      "Thermal/electronic protection stated",
+      "Zigbee 3.0 stated"
+    ],
+    "considerations": [
+      "LED limit depends on edge mode",
+      "Faceplate variant must match",
+      "Hub/bridge needed for smart functions"
+    ],
+    "faqs": [
+      {
+        "question": "What load can it dim?",
+        "answer": "3-200 W overall, but Niko limits dimmable LED to 200 W trailing edge or 100 W leading edge and ferromagnetic transformers to 200 VA."
+      },
+      {
+        "question": "Does it need a neutral?",
+        "answer": "It is a two-wire dimmer per Niko; the installer must still verify the exact circuit wiring before fitting."
+      },
+      {
+        "question": "Does it need a hub?",
+        "answer": "For connected functions and settings, yes: wireless smart hub or wireless bridge with programming software/app."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "552-72201"
+      },
+      {
+        "label": "Load range",
+        "value": "3-200 W, 2-wire"
+      },
+      {
+        "label": "LED maximum",
+        "value": "200 W trailing edge; 100 W leading edge"
+      },
+      {
+        "label": "Input voltage",
+        "value": "230 Vac"
+      },
+      {
+        "label": "Wireless",
+        "value": "Zigbee 3.0, 2.4 GHz"
+      },
+      {
+        "label": "Box",
+        "value": "60 mm, min. 40 mm deep, claw fixing"
+      },
+      {
+        "label": "Dimensions",
+        "value": "71 x 73 x 40.5 mm"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Niko official article page 552-72201",
+        "url": "https://products.niko.eu/en/article/552-72201",
+        "official": true
+      },
+      {
+        "title": "Niko official datasheet 552-72201",
+        "url": "https://dam.nikocdn.eu/assets/Niko/Documents/Datasheets/PD552-72201_engb.pdf",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://dam.nikocdn.eu/thumbnails/Niko/Images/Products/Article/552/7898/image-thumb__7898__websiteImageArticle/552-72201_Foto.ff2a3e69.webp",
+      "alt": "Niko Connected Dimmer",
+      "sourceUrl": "https://products.niko.eu/en/article/552-72201"
+    }
+  },
+  {
+    "slug": "niko-connected-motor-control",
+    "title": "Niko Connected Motor Control",
+    "brandSlug": "niko",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "552-72301",
+    "summary": "We recommend the Niko Connected Motor Control as our pick for one 230 V blind, shutter or awning motor at a traditional-wiring wall point, because Niko states a 3 A connected motor control with two push buttons, scene/all-off integration via hub or bridge and talks with Homey (Zigbee). We would choose it only for a confirmed suitable 230 V motor within the 3 A limit.",
+    "ecosystems": [
+      "zigbee"
+    ],
+    "protocols": [
+      "Zigbee 3.0"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "This is a Zigbee connected device for traditional wiring, not a bus-wiring module: for Niko Home Control functions it needs the wireless smart hub (552-00001), or the wireless bridge (550-00640) in a bus-wiring installation, plus 230 Vac European wiring and a suitable flush-mounting box; professional installation is our recommendation. Niko states it talks with Homey (Zigbee) where noted, but Matter/Apple Home/Alexa/Google Home support is Unknown and must not be assumed from Zigbee alone. Plan around the stated 3 A maximum load for the motor, even though the article also lists a 10 A per-channel field; the lower motor limit is the safe design figure and the discrepancy should be confirmed with Niko/installer. Box is 60 x 71 mm claw fixing, minimum 40 mm deep, matching plate/faceplate required. Motors with electronic controls or different interfaces are Unknown until the motor maker confirms a conventional 230 V up/down control suits.Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Wireless smart hub or bridge for connected functions",
+      "One suitable 230 V motor, max. 3 A design limit",
+      "60 mm flush box, min. 40 mm deep",
+      "Matching central plate/faceplate",
+      "Installer recommended"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our single-motor wall control pick",
+      "recommendation": "We recommend it for one shutter/blind in a European renovation. We would choose the DIN motor module for three cabinet-wired motors.",
+      "bestFor": [
+        "One motor at the wall point",
+        "Scene/all-off via hub/bridge stated",
+        "Talks with Homey (Zigbee) stated"
+      ],
+      "notFor": [
+        "Motor above 3 A",
+        "Unconfirmed electronic motor interface",
+        "Wrong box/fixing variant"
+      ]
+    },
+    "strengths": [
+      "230 V motor control stated",
+      "Two push buttons with LEDs stated",
+      "Zigbee 3.0 stated",
+      "IP20, 71 x 73 x 38.6 mm stated"
+    ],
+    "considerations": [
+      "Article lists both 3 A maximum and 10 A/channel; design to 3 A",
+      "Faceplate variant must match",
+      "Hub/bridge needed for smart functions"
+    ],
+    "faqs": [
+      {
+        "question": "What motor can it control?",
+        "answer": "A 230 V motor such as blinds/shutters, designed to the stated 3 A maximum load; confirm the exact motor first."
+      },
+      {
+        "question": "Does it need a hub?",
+        "answer": "It can switch its own contacts, but scenes, all-off and app control need the wireless smart hub or bridge."
+      },
+      {
+        "question": "Why two current figures?",
+        "answer": "The official article lists 3 A maximum load and a 10 A per-channel field; we recommend designing to 3 A and confirming with the installer/Niko."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "552-72301"
+      },
+      {
+        "label": "Motor",
+        "value": "230 V motor control"
+      },
+      {
+        "label": "Maximum load",
+        "value": "3 A stated (article also lists 10 A/channel; design to 3 A)"
+      },
+      {
+        "label": "Wireless",
+        "value": "Zigbee 3.0, 2.4 GHz"
+      },
+      {
+        "label": "Box",
+        "value": "60 mm, min. 40 mm deep, claw fixing"
+      },
+      {
+        "label": "Dimensions",
+        "value": "71 x 73 x 38.6 mm"
+      },
+      {
+        "label": "Protection",
+        "value": "IP20"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Niko official article page 552-72301",
+        "url": "https://products.niko.eu/en/article/552-72301",
+        "official": true
+      },
+      {
+        "title": "Niko official datasheet 552-72301",
+        "url": "https://dam.nikocdn.eu/assets/Niko/Documents/Datasheets/PD552-72301_engb.pdf",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://dam.nikocdn.eu/thumbnails/Niko/Images/Products/Article/552/7900/image-thumb__7900__websiteImageArticle/552-72301_Foto.cb3d2d57.webp",
+      "alt": "Niko Connected Motor Control",
+      "sourceUrl": "https://products.niko.eu/en/article/552-72301"
+    }
+  },
+  {
+    "slug": "niko-smart-plug-zigbee",
+    "title": "Niko Smart Plug, Zigbee",
+    "brandSlug": "niko",
+    "productTypeSlug": "smart-plug",
+    "modelNumber": "552-80699",
+    "summary": "We recommend the Niko Smart Plug, Zigbee (552-80699) as our pick for switching and measuring one appliance in a pin-earthing European socket, because Niko states 16 A/3680 W maximum load, energy measurement, local button control and hub or wireless-bridge connection. We would choose it only where the pin-earthing socket type matches; side-earthing/Schuko homes need the sibling variant.",
+    "ecosystems": [
+      "zigbee"
+    ],
+    "protocols": [
+      "Zigbee 3.0"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "This exact model is pin earthing (type-E style), not side-earthing Schuko and not UK/US plugs; socket match is mandatory and adapters are not assumed suitable. Maximum load 16 A/3680 W with overcurrent switch-off above 16 A, but Niko states it is not suitable for EV charging (mode 1/2) or frequent switching of heavy loads such as motors or heaters without integrated thermostat. Measurement precision is stated for information, not billing. For Niko functions it needs the wireless smart hub or wireless bridge; Niko states talks with Homey (Zigbee), while Matter/voice support is Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Pin-earthing 230 Vac socket matching 552-80699",
+      "Wireless smart hub or bridge for Niko functions",
+      "Load within 16 A and not EV/heavy frequent switching",
+      "Indoor IP20D location",
+      "Niko Home app/programming software"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pin-earthing metering plug pick",
+      "recommendation": "We recommend it for appliance insight and all-off/solar routines in matching sockets. We would not choose it for EV charging, Schuko sockets, or billing measurement.",
+      "bestFor": [
+        "Switching plus energy measurement stated",
+        "16 A/3680 W maximum stated",
+        "Movable between appliances stated"
+      ],
+      "notFor": [
+        "Wrong earthing/socket type",
+        "EV charging or frequent heavy loads",
+        "Billing use"
+      ]
+    },
+    "strengths": [
+      "Overcurrent protection stated",
+      "Measuring precision stated, information only",
+      "25 smart plugs max. per installation stated",
+      "Local button control stated"
+    ],
+    "considerations": [
+      "Pin-earthing variant only",
+      "Measurement not for billing",
+      "Hub/bridge needed for Niko functions"
+    ],
+    "faqs": [
+      {
+        "question": "Which socket does it fit?",
+        "answer": "Pin-earthing European sockets for this 552-80699 model. Side-earthing/Schuko is a different variant; do not assume adapters are suitable."
+      },
+      {
+        "question": "Can it charge an EV?",
+        "answer": "No. Niko states it is not suitable for electric vehicle charging in mode 1 or 2."
+      },
+      {
+        "question": "Is measurement billing-grade?",
+        "answer": "No. Niko states measuring precision for information purposes, not billing."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "552-80699"
+      },
+      {
+        "label": "Socket type",
+        "value": "Pin earthing"
+      },
+      {
+        "label": "Maximum load",
+        "value": "16 A / 3680 W"
+      },
+      {
+        "label": "Input voltage",
+        "value": "230 Vac"
+      },
+      {
+        "label": "Wireless",
+        "value": "Zigbee 3.0, 2.4 GHz"
+      },
+      {
+        "label": "Protection",
+        "value": "IP20D, overcurrent switch-off above 16 A"
+      },
+      {
+        "label": "Dimensions",
+        "value": "60 x 60 x 80 mm"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Niko official article page 552-80699",
+        "url": "https://products.niko.eu/en/article/552-80699",
+        "official": true
+      },
+      {
+        "title": "Niko official datasheet 552-80699",
+        "url": "https://dam.nikocdn.eu/assets/Niko/Documents/Datasheets/PD552-80699_engb.pdf",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://dam.nikocdn.eu/thumbnails/Niko/Images/Commercial%20images/Links/Commercial%20Presentation/129198/image-thumb__129198__websiteImageArticle/552-80699_Foto.d48cfbae.webp",
+      "alt": "Niko Smart Plug, Zigbee",
+      "sourceUrl": "https://products.niko.eu/en/article/552-80699"
+    }
+  },
+  {
+    "slug": "niko-wireless-motion-detector",
+    "title": "Niko Wireless Motion Detector, Zigbee",
+    "brandSlug": "niko",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "552-80401",
+    "summary": "We recommend the Niko Wireless Motion Detector as our pick for hands-free Niko lighting triggers without wall wiring, because Niko states a battery PIR detector, 5 m/110° class detection in its title, adhesive surface mounting and control of connected switches, dimmers or motor controls via hub or bridge. We would choose it for indoor rooms within its stated mounting height and range.",
+    "ecosystems": [
+      "zigbee"
+    ],
+    "protocols": [
+      "Zigbee 3.0"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "It needs the wireless smart hub (552-00001) or wireless bridge (550-00640) to control other contacts in Niko Home Control; standalone load switching is not stated, so treat direct control as Unknown. Indoor IP20 only, mounting height 2.5-2.8 m, CR2450 battery with battery life Unknown in sources checked. Radio range is 10 m indoors to hub (30 m open field). Niko states talks with Homey (Zigbee); Matter/voice exposure is Unknown.Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Wireless smart hub or bridge",
+      "Indoor surface at 2.5-2.8 m mounting height",
+      "CR2450 battery",
+      "Connected switch/dimmer/motor to control",
+      "Programming software"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our no-wiring motion trigger pick",
+      "recommendation": "We recommend it for hallways and rooms where adhesive mounting beats chasing cables. We would not choose it outdoors or as a standalone switch.",
+      "bestFor": [
+        "Battery/adhesive mounting stated",
+        "Controls connected contacts stated",
+        "Master/secondary configuration stated"
+      ],
+      "notFor": [
+        "Outdoor use",
+        "No hub/bridge",
+        "Assumed battery life"
+      ]
+    },
+    "strengths": [
+      "PIR, 110° detection angle stated",
+      "10 m indoor radio range stated",
+      "IP20 indoor stated",
+      "Talks with Homey (Zigbee) stated"
+    ],
+    "considerations": [
+      "Battery life Unknown",
+      "Hub/bridge required",
+      "Mounting height/range limits apply"
+    ],
+    "faqs": [
+      {
+        "question": "Does it switch lights directly?",
+        "answer": "It controls other switching contacts via the hub or bridge; direct load switching is not stated, so treat it as Unknown."
+      },
+      {
+        "question": "What battery does it use?",
+        "answer": "CR2450 button battery. Battery life was not stated in sources checked, so it is Unknown."
+      },
+      {
+        "question": "Can it go outdoors?",
+        "answer": "No. It is indoor, IP20, surface mounting."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "552-80401"
+      },
+      {
+        "label": "Detection",
+        "value": "PIR, 110°, 5 m class in product title"
+      },
+      {
+        "label": "Battery",
+        "value": "CR2450; life Unknown"
+      },
+      {
+        "label": "Radio range",
+        "value": "10 m indoors / 30 m open field to hub stated"
+      },
+      {
+        "label": "Mounting",
+        "value": "Surface, adhesive plate, 2.5-2.8 m height"
+      },
+      {
+        "label": "Protection",
+        "value": "IP20, indoor"
+      },
+      {
+        "label": "Dimensions",
+        "value": "51 x 51 x 34 mm"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Niko official article page 552-80401",
+        "url": "https://products.niko.eu/en/article/552-80401",
+        "official": true
+      },
+      {
+        "title": "Niko official datasheet 552-80401",
+        "url": "https://dam.nikocdn.eu/assets/Niko/Documents/Datasheets/PD552-80401_engb.pdf",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://dam.nikocdn.eu/asset/11230/websiteDownload/552-80401_Foto.png",
+      "alt": "Niko Wireless Motion Detector, Zigbee",
+      "sourceUrl": "https://products.niko.eu/en/article/552-80401"
+    }
+  },
+  {
+    "slug": "niko-home-control-touchscreen-2",
+    "title": "Niko Home Control Touchscreen 2",
+    "brandSlug": "niko",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "550-20101",
+    "summary": "We recommend the Niko Home Control Touchscreen 2 as our pick for a fixed wall control point in a bus-wiring home, because Niko states a 7-inch 1024 x 600 interface for all installation functions, energy overviews where fitted and access control with the external video unit. We would choose it only with wired Ethernet, correct power and an IP interface/connected controller design.",
+    "ecosystems": [],
+    "protocols": [
+      "Ethernet"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "This is a wired IP device for bus-wiring installations, not a Zigbee wall switch: it must be on the same network as the IP interface/connected controller, using twisted-pair cabling with RJ45, powered by PoE via the Niko PoE supply (550-00501) or a separate 24 Vdc supply. It is not suitable for flush mounting itself; mount on the wall over a flush box at least 40 mm deep. Energy/access functions depend on those systems being fitted. This 550-20101 is the second-generation touchscreen; the 550-20102 is third generation, so do not substitute images, firmware or upgrade steps between them. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Bus-wiring installation with IP interface/connected controller",
+      "Wired Ethernet, same network, RJ45 twisted pair",
+      "PoE supply 550-00501 or separate 24 Vdc supply",
+      "Wall mounting over min. 40 mm deep flush box",
+      "Professional installation/programming"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our fixed wall-control pick for bus homes",
+      "recommendation": "We recommend at least one fixed touchscreen alongside phones in a bus-wiring home, as Niko suggests. We would not choose it for traditional wiring or Wi-Fi-only placement.",
+      "bestFor": [
+        "7-inch fixed control point stated",
+        "Energy overview where fitted stated",
+        "Access control with video unit stated"
+      ],
+      "notFor": [
+        "Traditional-wiring-only home",
+        "No wired network/power plan",
+        "Confusing gen-2 550-20101 with gen-3 550-20102"
+      ]
+    },
+    "strengths": [
+      "1024 x 600 resolution stated",
+      "Wired connection reliability stated by Niko",
+      "PoE or 24 Vdc power options stated",
+      "10-100 Mbit/s Ethernet stated"
+    ],
+    "considerations": [
+      "Generation-specific firmware/upgrade path",
+      "Power/network must be planned",
+      "Not flush-mounting itself"
+    ],
+    "faqs": [
+      {
+        "question": "Does it use Wi-Fi?",
+        "answer": "No. Niko describes a wired home-network connection via twisted-pair/RJ45 to the IP interface."
+      },
+      {
+        "question": "How is it powered?",
+        "answer": "Power over Ethernet using the Niko PoE supply (550-00501), or a separate 24 Vdc supply cable/module."
+      },
+      {
+        "question": "Is 550-20101 the latest touchscreen?",
+        "answer": "It is the second-generation model; 550-20102 is third generation. Check generation before firmware or replacement decisions."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "550-20101 (touchscreen 2, second generation)"
+      },
+      {
+        "label": "Display",
+        "value": "7 inch, 1024 x 600"
+      },
+      {
+        "label": "Network",
+        "value": "Ethernet 10-100 Mbit/s, RJ45"
+      },
+      {
+        "label": "Power",
+        "value": "PoE 48 Vdc via Niko supply or 24 Vdc ±10%"
+      },
+      {
+        "label": "Mounting",
+        "value": "Wall over flush box min. 40 mm deep; not flush-mounting itself"
+      },
+      {
+        "label": "System",
+        "value": "Niko Home Control bus wiring with IP interface"
+      },
+      {
+        "label": "Marking",
+        "value": "CE"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Niko official article page 550-20101",
+        "url": "https://products.niko.eu/en/article/550-20101",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.niko.eu/-/media/Sites/NikoEu/website-2-1/Info-blocks-2000-op-1500/nhc_touchscreen.ashx?rev=4a8844239b28435b8fb237f8aecceed7&h=1500&w=2000&la=en&hash=2486E157D9F5465F6F17B89FFE6182D2",
+      "alt": "Niko Home Control Touchscreen 2",
+      "sourceUrl": "https://products.niko.eu/en/article/550-20101"
+    }
+  }
+]

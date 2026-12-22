@@ -1,0 +1,1647 @@
+[
+  {
+    "slug": "sengled-smart-hub-legacy",
+    "title": "Sengled Smart Hub (Legacy)",
+    "brandSlug": "sengled",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "E39-G8C",
+    "summary": "Legacy Sengled Zigbee hub we would not choose new: its app/cloud route is unreliable, so existing Sengled devices are better moved to a third-party Zigbee hub you control where evidenced.",
+    "ecosystems": [
+      "zigbee"
+    ],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "LEGACY WARNING: Sengled's cloud suffered prolonged outages and Amazon removed the Sengled Alexa skill in 2025, so Sengled app, cloud, skill and support routes must be treated as unreliable. Sengled states only model E39-G8C (not Z01/Z02) works with Apple HomeKit and that this hub must stay connected by Ethernet and cannot be used wirelessly; whether that HomeKit route still works reliably today is Unknown. Do not buy this hub to revive a Sengled system. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Existing E39-G8C only; Ethernet to router required",
+      "No reliance on Sengled Home app, cloud or support",
+      "Plan migration of devices to a third-party Zigbee hub where evidenced"
+    ],
+    "verdict": {
+      "stance": "insufficient-evidence",
+      "headline": "Legacy warning: do not buy this hub new",
+      "recommendation": "We would not choose the Sengled Smart Hub (Legacy) new; treat it as legacy and only keep existing stock where a local route is evidenced below, with no expectation of Sengled app, cloud or support.",
+      "bestFor": [
+        "Existing owners checking model number",
+        "Identifying the HomeKit-capable Sengled hub variant"
+      ],
+      "notFor": [
+        "Buying new",
+        "Reviving a Sengled cloud/app system",
+        "Wireless hub placement"
+      ]
+    },
+    "strengths": [
+      "E39-G8C was the HomeKit-capable Sengled hub variant",
+      "Ethernet connection required by Sengled"
+    ],
+    "considerations": [
+      "LEGACY WARNING: cloud outages; Alexa skill removed in 2025",
+      "Sengled app/cloud/support unreliable",
+      "No wall dimmers, enclosed fixtures or outdoor use unless stated otherwise"
+    ],
+    "faqs": [
+      {
+        "question": "Can we recommend buying it new?",
+        "answer": "No. LEGACY WARNING: Sengled's cloud suffered prolonged outages and Amazon removed the Sengled Alexa skill in 2025, so Sengled app, cloud, skill and support routes must be treated as unreliable."
+      },
+      {
+        "question": "Will existing stock still work?",
+        "answer": "Unknown as a reliable controller: Sengled's app/cloud route is unreliable. Keep devices only by pairing them directly to a third-party Zigbee hub where that route is evidenced for the exact device."
+      },
+      {
+        "question": "Does Alexa work through Sengled?",
+        "answer": "No: Amazon removed the Sengled Alexa skill in 2025 after prolonged outages. Any direct local route depends on the exact model and hub and is otherwise Unknown."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "E39-G8C"
+      },
+      {
+        "label": "Protocol",
+        "value": "Zigbee (Sengled Element system)"
+      },
+      {
+        "label": "Network connection",
+        "value": "Ethernet required; cannot be used wirelessly (Sengled)"
+      },
+      {
+        "label": "Apple HomeKit",
+        "value": "E39-G8C only, not Z01/Z02 (Sengled); current reliability Unknown"
+      },
+      {
+        "label": "App/cloud support",
+        "value": "Unreliable (legacy)"
+      },
+      {
+        "label": "Brightness/device capacity",
+        "value": "Unknown"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Sengled support: Adding your Sengled Hub E39-G8C (Works with Apple HomeKit)",
+        "url": "https://support.sengled.com/hc/en-us/articles/360041247973-Adding-your-Sengled-Hub-E39-G8C-Works-with-Apple-HomeKit",
+        "official": true
+      },
+      {
+        "title": "Sengled support: How the Sengled Smart LED System Works",
+        "url": "https://support.sengled.com/hc/en-us/articles/360012418953-How-the-Sengled-Smart-LED-System-Works",
+        "official": true
+      },
+      {
+        "title": "Amazon forum: Sengled Alexa skill discontinued / reconnect guidance",
+        "url": "https://www.amazonforum.com/s/article/Reconnect-Your-Sengled-Smart-Bulbs",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://images.pexels.com/photos/4790266/pexels-photo-4790266.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "alt": "Illustrative smart-home image, not the exact Sengled Smart Hub (Legacy) product",
+      "sourceUrl": "https://www.pexels.com/photo/4790266/"
+    }
+  },
+  {
+    "slug": "sengled-smart-led-multicolor-a19-legacy",
+    "title": "Sengled Smart LED Multicolor A19 (Legacy)",
+    "brandSlug": "sengled",
+    "productTypeSlug": "smart-bulb",
+    "modelNumber": "Element Color Plus A19",
+    "summary": "Legacy Zigbee A19 bulb we would not choose new; existing bulbs are only worth keeping if they pair directly to your own third-party Zigbee hub, bypassing Sengled's hub, app and cloud.",
+    "ecosystems": [
+      "zigbee"
+    ],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "LEGACY WARNING: Sengled's cloud suffered prolonged outages and Amazon removed the Sengled Alexa skill in 2025, so Sengled app, cloud, skill and support routes must be treated as unreliable. Sengled states its Smart LED bulbs/accessories are compatible with third-party hubs such as Echo Plus and SmartThings, and documents adding Element bulbs to a SmartThings hub; colour, dimming and power-on feature exposure on your exact hub/firmware is Unknown until paired. Sengled documents colour/colour-temperature control for Element Color Plus bulbs in its own app; that app route is legacy/unreliable and local-hub colour exposure is Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Third-party Zigbee hub you control",
+      "Exact Zigbee model confirmed (not Wi-Fi/Bluetooth lookalike)",
+      "No reliance on Sengled hub, app, cloud or support"
+    ],
+    "verdict": {
+      "stance": "insufficient-evidence",
+      "headline": "Legacy warning: keep only if locally paired",
+      "recommendation": "We would not choose the Sengled Smart LED Multicolor A19 (Legacy) new; treat it as legacy and only keep existing stock where a local route is evidenced below, with no expectation of Sengled app, cloud or support.",
+      "bestFor": [
+        "Existing bulbs paired locally to a third-party Zigbee hub"
+      ],
+      "notFor": [
+        "LEGACY WARNING: cloud outages; Alexa skill removed in 2025",
+        "Sengled app/cloud/support unreliable",
+        "No wall dimmers, enclosed fixtures or outdoor use unless stated otherwise"
+      ]
+    },
+    "strengths": [
+      "May work locally on a third-party Zigbee hub",
+      "No Sengled cloud needed when paired directly"
+    ],
+    "considerations": [
+      "LEGACY WARNING: cloud outages; Alexa skill removed in 2025",
+      "Sengled app/cloud/support unreliable",
+      "No wall dimmers, enclosed fixtures or outdoor use unless stated otherwise"
+    ],
+    "faqs": [
+      {
+        "question": "Can we recommend buying it new?",
+        "answer": "No. LEGACY WARNING: Sengled's cloud suffered prolonged outages and Amazon removed the Sengled Alexa skill in 2025, so Sengled app, cloud, skill and support routes must be treated as unreliable."
+      },
+      {
+        "question": "Will existing stock still work?",
+        "answer": "Possibly, if paired directly to a compatible third-party Zigbee hub (Sengled documents SmartThings pairing for Element bulbs); test feature exposure on your exact hub, otherwise Unknown."
+      },
+      {
+        "question": "Does Alexa work through Sengled?",
+        "answer": "No: Amazon removed the Sengled Alexa skill in 2025 after prolonged outages. Any direct local route depends on the exact model and hub and is otherwise Unknown."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Element Color Plus A19"
+      },
+      {
+        "label": "Shape",
+        "value": "A19"
+      },
+      {
+        "label": "Colour",
+        "value": "Multicolour plus tunable white (Element Color Plus)"
+      },
+      {
+        "label": "Protocol",
+        "value": "Zigbee"
+      },
+      {
+        "label": "Hub",
+        "value": "Third-party Zigbee hub required for local route; avoid Sengled hub/app"
+      },
+      {
+        "label": "Dimmer use",
+        "value": "Not for wall dimmers, ceiling-fan fixtures or 3-way lamps (Sengled)"
+      },
+      {
+        "label": "Brightness / wattage / fitting",
+        "value": "Unknown for exact SKU in official sources checked"
+      },
+      {
+        "label": "Location",
+        "value": "Indoor; not fully enclosed fixtures (Sengled)"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Sengled support: Adding Sengled Smart LED bulbs to your Samsung SmartThings hub",
+        "url": "https://support.sengled.com/hc/en-us/articles/360020226334-Adding-Sengled-Smart-LED-bulbs-to-your-Samsung-SmartThings-hub",
+        "official": true
+      },
+      {
+        "title": "Sengled support: Controlling colour of Element Color Plus bulbs",
+        "url": "https://support.sengled.com/hc/en-us/articles/360008987934-Controlling-the-Color-and-Color-Temperature-of-the-Smart-LED-Multicolor-Element-Color-Plus-bulbs",
+        "official": true
+      },
+      {
+        "title": "Sengled support: How the Sengled Smart LED System Works",
+        "url": "https://support.sengled.com/hc/en-us/articles/360012418953-How-the-Sengled-Smart-LED-System-Works",
+        "official": true
+      },
+      {
+        "title": "Amazon forum: Sengled Alexa skill discontinued / reconnect guidance",
+        "url": "https://www.amazonforum.com/s/article/Reconnect-Your-Sengled-Smart-Bulbs",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://images.pexels.com/photos/4790266/pexels-photo-4790266.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "alt": "Illustrative smart-home image, not the exact Sengled Smart LED Multicolor A19 (Legacy) product",
+      "sourceUrl": "https://www.pexels.com/photo/4790266/"
+    }
+  },
+  {
+    "slug": "sengled-smart-led-tunable-white-a19-legacy",
+    "title": "Sengled Smart LED Tunable White A19 (Legacy)",
+    "brandSlug": "sengled",
+    "productTypeSlug": "smart-bulb",
+    "modelNumber": "Element Plus A19",
+    "summary": "Legacy Zigbee A19 bulb we would not choose new; existing bulbs are only worth keeping if they pair directly to your own third-party Zigbee hub, bypassing Sengled's hub, app and cloud.",
+    "ecosystems": [
+      "zigbee"
+    ],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "LEGACY WARNING: Sengled's cloud suffered prolonged outages and Amazon removed the Sengled Alexa skill in 2025, so Sengled app, cloud, skill and support routes must be treated as unreliable. Sengled states its Smart LED bulbs/accessories are compatible with third-party hubs such as Echo Plus and SmartThings, and documents adding Element bulbs to a SmartThings hub; colour, dimming and power-on feature exposure on your exact hub/firmware is Unknown until paired. Exception noted by Sengled: Tunable White A19 bulbs can be used on certain wall dimmers only; the exact compatible-dimmer list for your SKU is Unknown here, so do not assume your dimmer works. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Third-party Zigbee hub you control",
+      "Exact Zigbee model confirmed (not Wi-Fi/Bluetooth lookalike)",
+      "No reliance on Sengled hub, app, cloud or support"
+    ],
+    "verdict": {
+      "stance": "insufficient-evidence",
+      "headline": "Legacy warning: keep only if locally paired",
+      "recommendation": "We would not choose the Sengled Smart LED Tunable White A19 (Legacy) new; treat it as legacy and only keep existing stock where a local route is evidenced below, with no expectation of Sengled app, cloud or support.",
+      "bestFor": [
+        "Existing bulbs paired locally to a third-party Zigbee hub"
+      ],
+      "notFor": [
+        "LEGACY WARNING: cloud outages; Alexa skill removed in 2025",
+        "Sengled app/cloud/support unreliable",
+        "No wall dimmers, enclosed fixtures or outdoor use unless stated otherwise"
+      ]
+    },
+    "strengths": [
+      "May work locally on a third-party Zigbee hub",
+      "No Sengled cloud needed when paired directly"
+    ],
+    "considerations": [
+      "LEGACY WARNING: cloud outages; Alexa skill removed in 2025",
+      "Sengled app/cloud/support unreliable",
+      "No wall dimmers, enclosed fixtures or outdoor use unless stated otherwise"
+    ],
+    "faqs": [
+      {
+        "question": "Can we recommend buying it new?",
+        "answer": "No. LEGACY WARNING: Sengled's cloud suffered prolonged outages and Amazon removed the Sengled Alexa skill in 2025, so Sengled app, cloud, skill and support routes must be treated as unreliable."
+      },
+      {
+        "question": "Will existing stock still work?",
+        "answer": "Possibly, if paired directly to a compatible third-party Zigbee hub (Sengled documents SmartThings pairing for Element bulbs); test feature exposure on your exact hub, otherwise Unknown."
+      },
+      {
+        "question": "Does Alexa work through Sengled?",
+        "answer": "No: Amazon removed the Sengled Alexa skill in 2025 after prolonged outages. Any direct local route depends on the exact model and hub and is otherwise Unknown."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Element Plus A19"
+      },
+      {
+        "label": "Shape",
+        "value": "A19"
+      },
+      {
+        "label": "Colour",
+        "value": "Tunable white (Element Plus)"
+      },
+      {
+        "label": "Protocol",
+        "value": "Zigbee"
+      },
+      {
+        "label": "Hub",
+        "value": "Third-party Zigbee hub required for local route; avoid Sengled hub/app"
+      },
+      {
+        "label": "Dimmer use",
+        "value": "Certain wall dimmers only (Sengled exception); exact list Unknown"
+      },
+      {
+        "label": "Brightness / wattage / fitting",
+        "value": "Unknown for exact SKU in official sources checked"
+      },
+      {
+        "label": "Location",
+        "value": "Indoor; not fully enclosed fixtures (Sengled)"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Sengled support: Adding Sengled Smart LED bulbs to your Samsung SmartThings hub",
+        "url": "https://support.sengled.com/hc/en-us/articles/360020226334-Adding-Sengled-Smart-LED-bulbs-to-your-Samsung-SmartThings-hub",
+        "official": true
+      },
+      {
+        "title": "Sengled support: How the Sengled Smart LED System Works",
+        "url": "https://support.sengled.com/hc/en-us/articles/360012418953-How-the-Sengled-Smart-LED-System-Works",
+        "official": true
+      },
+      {
+        "title": "Amazon forum: Sengled Alexa skill discontinued / reconnect guidance",
+        "url": "https://www.amazonforum.com/s/article/Reconnect-Your-Sengled-Smart-Bulbs",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://images.pexels.com/photos/4790266/pexels-photo-4790266.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "alt": "Illustrative smart-home image, not the exact Sengled Smart LED Tunable White A19 (Legacy) product",
+      "sourceUrl": "https://www.pexels.com/photo/4790266/"
+    }
+  },
+  {
+    "slug": "sengled-smart-led-multicolor-br30-legacy",
+    "title": "Sengled Smart LED Multicolor BR30 (Legacy)",
+    "brandSlug": "sengled",
+    "productTypeSlug": "smart-bulb",
+    "modelNumber": "Element Color Plus BR30",
+    "summary": "Legacy Zigbee BR30 bulb we would not choose new; existing bulbs are only worth keeping if they pair directly to your own third-party Zigbee hub, bypassing Sengled's hub, app and cloud.",
+    "ecosystems": [
+      "zigbee"
+    ],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "LEGACY WARNING: Sengled's cloud suffered prolonged outages and Amazon removed the Sengled Alexa skill in 2025, so Sengled app, cloud, skill and support routes must be treated as unreliable. Sengled states its Smart LED bulbs/accessories are compatible with third-party hubs such as Echo Plus and SmartThings, and documents adding Element bulbs to a SmartThings hub; colour, dimming and power-on feature exposure on your exact hub/firmware is Unknown until paired. BR30 recessed-can fit, trim and enclosed-fixture limits for the exact SKU are Unknown; Sengled says its Smart LED bulbs are not for fully enclosed fixtures or outdoors. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Third-party Zigbee hub you control",
+      "Exact Zigbee model confirmed (not Wi-Fi/Bluetooth lookalike)",
+      "No reliance on Sengled hub, app, cloud or support"
+    ],
+    "verdict": {
+      "stance": "insufficient-evidence",
+      "headline": "Legacy warning: keep only if locally paired",
+      "recommendation": "We would not choose the Sengled Smart LED Multicolor BR30 (Legacy) new; treat it as legacy and only keep existing stock where a local route is evidenced below, with no expectation of Sengled app, cloud or support.",
+      "bestFor": [
+        "Existing bulbs paired locally to a third-party Zigbee hub"
+      ],
+      "notFor": [
+        "LEGACY WARNING: cloud outages; Alexa skill removed in 2025",
+        "Sengled app/cloud/support unreliable",
+        "No wall dimmers, enclosed fixtures or outdoor use unless stated otherwise"
+      ]
+    },
+    "strengths": [
+      "May work locally on a third-party Zigbee hub",
+      "No Sengled cloud needed when paired directly"
+    ],
+    "considerations": [
+      "LEGACY WARNING: cloud outages; Alexa skill removed in 2025",
+      "Sengled app/cloud/support unreliable",
+      "No wall dimmers, enclosed fixtures or outdoor use unless stated otherwise"
+    ],
+    "faqs": [
+      {
+        "question": "Can we recommend buying it new?",
+        "answer": "No. LEGACY WARNING: Sengled's cloud suffered prolonged outages and Amazon removed the Sengled Alexa skill in 2025, so Sengled app, cloud, skill and support routes must be treated as unreliable."
+      },
+      {
+        "question": "Will existing stock still work?",
+        "answer": "Possibly, if paired directly to a compatible third-party Zigbee hub (Sengled documents SmartThings pairing for Element bulbs); test feature exposure on your exact hub, otherwise Unknown."
+      },
+      {
+        "question": "Does Alexa work through Sengled?",
+        "answer": "No: Amazon removed the Sengled Alexa skill in 2025 after prolonged outages. Any direct local route depends on the exact model and hub and is otherwise Unknown."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Element Color Plus BR30"
+      },
+      {
+        "label": "Shape",
+        "value": "BR30"
+      },
+      {
+        "label": "Colour",
+        "value": "Multicolour plus tunable white (Element Color Plus)"
+      },
+      {
+        "label": "Protocol",
+        "value": "Zigbee"
+      },
+      {
+        "label": "Hub",
+        "value": "Third-party Zigbee hub required for local route; avoid Sengled hub/app"
+      },
+      {
+        "label": "Dimmer use",
+        "value": "Not for wall dimmers, ceiling-fan fixtures or 3-way lamps (Sengled)"
+      },
+      {
+        "label": "Brightness / wattage / fitting",
+        "value": "Unknown for exact SKU in official sources checked"
+      },
+      {
+        "label": "Location",
+        "value": "Indoor; not fully enclosed fixtures (Sengled)"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Sengled support: Adding Sengled Smart LED bulbs to your Samsung SmartThings hub",
+        "url": "https://support.sengled.com/hc/en-us/articles/360020226334-Adding-Sengled-Smart-LED-bulbs-to-your-Samsung-SmartThings-hub",
+        "official": true
+      },
+      {
+        "title": "Sengled support: How the Sengled Smart LED System Works",
+        "url": "https://support.sengled.com/hc/en-us/articles/360012418953-How-the-Sengled-Smart-LED-System-Works",
+        "official": true
+      },
+      {
+        "title": "Amazon forum: Sengled Alexa skill discontinued / reconnect guidance",
+        "url": "https://www.amazonforum.com/s/article/Reconnect-Your-Sengled-Smart-Bulbs",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://images.pexels.com/photos/4790266/pexels-photo-4790266.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "alt": "Illustrative smart-home image, not the exact Sengled Smart LED Multicolor BR30 (Legacy) product",
+      "sourceUrl": "https://www.pexels.com/photo/4790266/"
+    }
+  },
+  {
+    "slug": "sengled-smart-led-par38-motion-legacy",
+    "title": "Sengled Smart LED PAR38 with Motion Sensor (Legacy)",
+    "brandSlug": "sengled",
+    "productTypeSlug": "smart-bulb",
+    "modelNumber": "E13-N11",
+    "summary": "Legacy Zigbee PAR38 floodlight bulb with motion sensing we would not choose new; Sengled documents it as the outdoor exception, but motion settings were app-driven and local-hub motion exposure is Unknown.",
+    "ecosystems": [
+      "zigbee"
+    ],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "LEGACY WARNING: Sengled's cloud suffered prolonged outages and Amazon removed the Sengled Alexa skill in 2025, so Sengled app, cloud, skill and support routes must be treated as unreliable. Sengled states PAR38 motion bulbs are meant for outdoor use (unlike other Smart LEDs) and documents enabling motion detection, trigger condition and turn-off delay in the Sengled Home app; that app route is unreliable and whether a third-party Zigbee hub exposes motion/occupancy for E13-N11 is Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Existing bulb only; outdoor PAR38 fixture",
+      "Third-party Zigbee hub pairing tested before relying on it",
+      "No reliance on Sengled app for motion settings"
+    ],
+    "verdict": {
+      "stance": "insufficient-evidence",
+      "headline": "Legacy warning: motion route is Unknown locally",
+      "recommendation": "We would not choose the Sengled Smart LED PAR38 with Motion Sensor (Legacy) new; treat it as legacy and only keep existing stock where a local route is evidenced below, with no expectation of Sengled app, cloud or support.",
+      "bestFor": [
+        "Existing outdoor PAR38 already working locally"
+      ],
+      "notFor": [
+        "LEGACY WARNING: cloud outages; Alexa skill removed in 2025",
+        "Sengled app/cloud/support unreliable",
+        "No wall dimmers, enclosed fixtures or outdoor use unless stated otherwise",
+        "Relying on app-set motion automation"
+      ]
+    },
+    "strengths": [
+      "Outdoor PAR38 exception in Sengled's range",
+      "Built-in motion sensing (app-configured originally)"
+    ],
+    "considerations": [
+      "LEGACY WARNING: cloud outages; Alexa skill removed in 2025",
+      "Sengled app/cloud/support unreliable",
+      "No wall dimmers, enclosed fixtures or outdoor use unless stated otherwise"
+    ],
+    "faqs": [
+      {
+        "question": "Can we recommend buying it new?",
+        "answer": "No. LEGACY WARNING: Sengled's cloud suffered prolonged outages and Amazon removed the Sengled Alexa skill in 2025, so Sengled app, cloud, skill and support routes must be treated as unreliable."
+      },
+      {
+        "question": "Will existing stock still work?",
+        "answer": "Unknown: basic local Zigbee pairing may be possible as an Element bulb, but motion/occupancy exposure on a third-party hub is not evidenced in official sources checked."
+      },
+      {
+        "question": "Does Alexa work through Sengled?",
+        "answer": "No: Amazon removed the Sengled Alexa skill in 2025 after prolonged outages. Any direct local route depends on the exact model and hub and is otherwise Unknown."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "E13-N11"
+      },
+      {
+        "label": "Shape",
+        "value": "PAR38 floodlight"
+      },
+      {
+        "label": "Protocol",
+        "value": "Zigbee"
+      },
+      {
+        "label": "Motion sensor",
+        "value": "Built in; settings documented in Sengled Home app"
+      },
+      {
+        "label": "Location",
+        "value": "Outdoor (Sengled exception)"
+      },
+      {
+        "label": "Brightness / fitting / detection range",
+        "value": "Unknown for exact SKU in official sources checked"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Sengled support: Enabling PAR38 motion detection",
+        "url": "https://support.sengled.com/hc/en-us/articles/360015375793-Enabling-the-Smart-LED-Bright-White-PAR38-Element-PAR38-bulb-s-motion-detection-feature",
+        "official": true
+      },
+      {
+        "title": "Sengled support: Adding Sengled Smart LED bulbs to your Samsung SmartThings hub",
+        "url": "https://support.sengled.com/hc/en-us/articles/360020226334-Adding-Sengled-Smart-LED-bulbs-to-your-Samsung-SmartThings-hub",
+        "official": true
+      },
+      {
+        "title": "Amazon forum: Sengled Alexa skill discontinued / reconnect guidance",
+        "url": "https://www.amazonforum.com/s/article/Reconnect-Your-Sengled-Smart-Bulbs",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://images.pexels.com/photos/4790266/pexels-photo-4790266.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "alt": "Illustrative smart-home image, not the exact Sengled Smart LED PAR38 with Motion Sensor (Legacy) product",
+      "sourceUrl": "https://www.pexels.com/photo/4790266/"
+    }
+  },
+  {
+    "slug": "sengled-smart-led-multicolor-light-strip-legacy",
+    "title": "Sengled Smart LED Multicolor Light Strip (Legacy)",
+    "brandSlug": "sengled",
+    "productTypeSlug": "smart-lighting",
+    "modelNumber": "Element Light Strip",
+    "summary": "Legacy Zigbee multicolour light strip we would not choose new; only consider existing stock on a third-party Zigbee hub, with colour/feature exposure Unknown until paired.",
+    "ecosystems": [
+      "zigbee"
+    ],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "LEGACY WARNING: Sengled's cloud suffered prolonged outages and Amazon removed the Sengled Alexa skill in 2025, so Sengled app, cloud, skill and support routes must be treated as unreliable. Sengled documents adding/resetting the strip via its Element hub and states up to eight strips can be connected; its system article says Smart LED/accessories work with third-party hubs such as SmartThings, but exact strip feature exposure on your hub is Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Existing strip with its corded controller/power supply",
+      "Third-party Zigbee hub you control",
+      "No reliance on Sengled hub/app/cloud"
+    ],
+    "verdict": {
+      "stance": "insufficient-evidence",
+      "headline": "Legacy warning: keep only if locally paired",
+      "recommendation": "We would not choose the Sengled Smart LED Multicolor Light Strip (Legacy) new; treat it as legacy and only keep existing stock where a local route is evidenced below, with no expectation of Sengled app, cloud or support.",
+      "bestFor": [
+        "Existing strip paired locally"
+      ],
+      "notFor": [
+        "LEGACY WARNING: cloud outages; Alexa skill removed in 2025",
+        "Sengled app/cloud/support unreliable",
+        "No wall dimmers, enclosed fixtures or outdoor use unless stated otherwise"
+      ]
+    },
+    "strengths": [
+      "Corded controller button can switch/cycle colours (Sengled)",
+      "Up to eight strips connectable (Sengled)"
+    ],
+    "considerations": [
+      "LEGACY WARNING: cloud outages; Alexa skill removed in 2025",
+      "Sengled app/cloud/support unreliable",
+      "No wall dimmers, enclosed fixtures or outdoor use unless stated otherwise"
+    ],
+    "faqs": [
+      {
+        "question": "Can we recommend buying it new?",
+        "answer": "No. LEGACY WARNING: Sengled's cloud suffered prolonged outages and Amazon removed the Sengled Alexa skill in 2025, so Sengled app, cloud, skill and support routes must be treated as unreliable."
+      },
+      {
+        "question": "Will existing stock still work?",
+        "answer": "Possibly on a third-party Zigbee hub per Sengled's system article; exact colour/control exposure is Unknown until paired and tested."
+      },
+      {
+        "question": "Does Alexa work through Sengled?",
+        "answer": "No: Amazon removed the Sengled Alexa skill in 2025 after prolonged outages. Any direct local route depends on the exact model and hub and is otherwise Unknown."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Element Light Strip"
+      },
+      {
+        "label": "Colour",
+        "value": "Multicolour"
+      },
+      {
+        "label": "Protocol",
+        "value": "Zigbee"
+      },
+      {
+        "label": "Controller",
+        "value": "Corded controller with reset hole and button (Sengled)"
+      },
+      {
+        "label": "Linked strips",
+        "value": "Up to eight can be connected (Sengled)"
+      },
+      {
+        "label": "Length / brightness / rating",
+        "value": "Unknown for exact SKU in official sources checked"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Sengled support: Resetting the Smart LED Multicolor Light Strip",
+        "url": "https://support.sengled.com/hc/en-us/articles/360022416014-How-do-I-reset-the-Smart-LED-Multicolor-Light-Strip",
+        "official": true
+      },
+      {
+        "title": "Sengled support: How many light strips can be connected",
+        "url": "https://support.sengled.com/hc/en-us/articles/360033687113-How-many-Smart-LED-Light-Strips-can-be-connected-to-each-other",
+        "official": true
+      },
+      {
+        "title": "Sengled support: How the Sengled Smart LED System Works",
+        "url": "https://support.sengled.com/hc/en-us/articles/360012418953-How-the-Sengled-Smart-LED-System-Works",
+        "official": true
+      },
+      {
+        "title": "Amazon forum: Sengled Alexa skill discontinued / reconnect guidance",
+        "url": "https://www.amazonforum.com/s/article/Reconnect-Your-Sengled-Smart-Bulbs",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://images.pexels.com/photos/4790266/pexels-photo-4790266.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "alt": "Illustrative smart-home image, not the exact Sengled Smart LED Multicolor Light Strip (Legacy) product",
+      "sourceUrl": "https://www.pexels.com/photo/4790266/"
+    }
+  },
+  {
+    "slug": "sengled-smart-plug-legacy",
+    "title": "Sengled Smart Plug (Legacy)",
+    "brandSlug": "sengled",
+    "productTypeSlug": "smart-plug",
+    "modelNumber": "Element Smart Plug",
+    "summary": "Legacy Zigbee smart plug we would not choose new; existing plugs are only worth keeping paired directly to a third-party Zigbee hub, within Sengled's stated load limit.",
+    "ecosystems": [
+      "zigbee"
+    ],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "LEGACY WARNING: Sengled's cloud suffered prolonged outages and Amazon removed the Sengled Alexa skill in 2025, so Sengled app, cloud, skill and support routes must be treated as unreliable. Sengled states the plug suits appliances drawing under 1,800 W that can be left always-on, and its system article says Smart Accessories work with third-party hubs such as SmartThings; metering/scheduling exposure on your exact hub is Unknown (do not assume energy monitoring). Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Existing plug only; load under 1,800 W",
+      "Third-party Zigbee hub you control",
+      "Appliance safe to leave switched on"
+    ],
+    "verdict": {
+      "stance": "insufficient-evidence",
+      "headline": "Legacy warning: keep only if locally paired",
+      "recommendation": "We would not choose the Sengled Smart Plug (Legacy) new; treat it as legacy and only keep existing stock where a local route is evidenced below, with no expectation of Sengled app, cloud or support.",
+      "bestFor": [
+        "Existing plug paired locally for simple switching"
+      ],
+      "notFor": [
+        "LEGACY WARNING: cloud outages; Alexa skill removed in 2025",
+        "Sengled app/cloud/support unreliable",
+        "No wall dimmers, enclosed fixtures or outdoor use unless stated otherwise",
+        "Loads at/over 1,800 W",
+        "Safety-critical loads"
+      ]
+    },
+    "strengths": [
+      "Under-1,800 W appliance guidance stated by Sengled",
+      "May work locally on a third-party Zigbee hub"
+    ],
+    "considerations": [
+      "LEGACY WARNING: cloud outages; Alexa skill removed in 2025",
+      "Sengled app/cloud/support unreliable",
+      "No wall dimmers, enclosed fixtures or outdoor use unless stated otherwise"
+    ],
+    "faqs": [
+      {
+        "question": "Can we recommend buying it new?",
+        "answer": "No. LEGACY WARNING: Sengled's cloud suffered prolonged outages and Amazon removed the Sengled Alexa skill in 2025, so Sengled app, cloud, skill and support routes must be treated as unreliable."
+      },
+      {
+        "question": "Will existing stock still work?",
+        "answer": "Possibly on a third-party Zigbee hub per Sengled's system article; test switching on your exact hub and keep loads under 1,800 W."
+      },
+      {
+        "question": "Does Alexa work through Sengled?",
+        "answer": "No: Amazon removed the Sengled Alexa skill in 2025 after prolonged outages. Any direct local route depends on the exact model and hub and is otherwise Unknown."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Element Smart Plug"
+      },
+      {
+        "label": "Protocol",
+        "value": "Zigbee"
+      },
+      {
+        "label": "Maximum load",
+        "value": "Under 1,800 W (Sengled)"
+      },
+      {
+        "label": "Suitable loads",
+        "value": "Appliances that can be left always-on (Sengled)"
+      },
+      {
+        "label": "Energy metering",
+        "value": "Unknown"
+      },
+      {
+        "label": "Socket/region",
+        "value": "US listing; exact SKU Unknown"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Sengled support: What appliances suit the Sengled Smart Plug",
+        "url": "https://support.sengled.com/hc/en-us/articles/360009144633-What-appliances-are-suitable-to-use-with-the-Sengled-Smart-Plug",
+        "official": true
+      },
+      {
+        "title": "Sengled support: How the Sengled Smart LED System Works",
+        "url": "https://support.sengled.com/hc/en-us/articles/360012418953-How-the-Sengled-Smart-LED-System-Works",
+        "official": true
+      },
+      {
+        "title": "Amazon forum: Sengled Alexa skill discontinued / reconnect guidance",
+        "url": "https://www.amazonforum.com/s/article/Reconnect-Your-Sengled-Smart-Bulbs",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://images.pexels.com/photos/4790266/pexels-photo-4790266.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "alt": "Illustrative smart-home image, not the exact Sengled Smart Plug (Legacy) product",
+      "sourceUrl": "https://www.pexels.com/photo/4790266/"
+    }
+  },
+  {
+    "slug": "sengled-window-door-sensor-legacy",
+    "title": "Sengled Window/Door Sensor (Legacy)",
+    "brandSlug": "sengled",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "Element Window/Door Sensor",
+    "summary": "Legacy Sengled contact sensor we would not choose new: Sengled only documents adding it to its own hub/app, so third-party Zigbee hub support is Unknown and must not be assumed.",
+    "ecosystems": [
+      "zigbee"
+    ],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "LEGACY WARNING: Sengled's cloud suffered prolonged outages and Amazon removed the Sengled Alexa skill in 2025, so Sengled app, cloud, skill and support routes must be treated as unreliable. Sengled documents adding this two-part sensor to a Sengled hub via the Sengled Home app (QR code, pull tab, aligned parts); no official third-party-hub route was found in sources checked, so local-hub compatibility is Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Existing sensor only",
+      "Do not assume third-party hub pairing",
+      "No reliance on Sengled hub/app/cloud"
+    ],
+    "verdict": {
+      "stance": "insufficient-evidence",
+      "headline": "Legacy warning: local route Unknown",
+      "recommendation": "We would not choose the Sengled Window/Door Sensor (Legacy) new; treat it as legacy and only keep existing stock where a local route is evidenced below, with no expectation of Sengled app, cloud or support.",
+      "bestFor": [
+        "Existing sensor already reporting somewhere you control"
+      ],
+      "notFor": [
+        "LEGACY WARNING: cloud outages; Alexa skill removed in 2025",
+        "Sengled app/cloud/support unreliable",
+        "No wall dimmers, enclosed fixtures or outdoor use unless stated otherwise",
+        "Security/alarm reliance"
+      ]
+    },
+    "strengths": [
+      "Two-part contact sensor with QR pairing (Sengled)"
+    ],
+    "considerations": [
+      "LEGACY WARNING: cloud outages; Alexa skill removed in 2025",
+      "Sengled app/cloud/support unreliable",
+      "No wall dimmers, enclosed fixtures or outdoor use unless stated otherwise",
+      "Third-party hub support Unknown"
+    ],
+    "faqs": [
+      {
+        "question": "Can we recommend buying it new?",
+        "answer": "No. LEGACY WARNING: Sengled's cloud suffered prolonged outages and Amazon removed the Sengled Alexa skill in 2025, so Sengled app, cloud, skill and support routes must be treated as unreliable."
+      },
+      {
+        "question": "Will existing stock still work?",
+        "answer": "Unknown: only the Sengled hub/app route is documented officially, and that route is unreliable. Do not rely on it for security."
+      },
+      {
+        "question": "Does Alexa work through Sengled?",
+        "answer": "No: Amazon removed the Sengled Alexa skill in 2025 after prolonged outages. Any direct local route depends on the exact model and hub and is otherwise Unknown."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Element Window/Door Sensor"
+      },
+      {
+        "label": "Type",
+        "value": "Two-part window/door contact sensor"
+      },
+      {
+        "label": "Protocol",
+        "value": "Zigbee (basic listing); third-party pairing Unknown"
+      },
+      {
+        "label": "Pairing documented",
+        "value": "Sengled hub via Sengled Home app, QR code (Sengled)"
+      },
+      {
+        "label": "Battery type/life",
+        "value": "Unknown"
+      },
+      {
+        "label": "Reset",
+        "value": "Hold internal reset button eight seconds (Sengled, smart sensor)"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Sengled support: Add a Sengled Smart Window/Door Sensor to your Sengled Hub",
+        "url": "https://support.sengled.com/hc/en-us/articles/360024531393-Add-a-Sengled-Smart-Window-Door-Sensor-to-your-Sengled-Hub",
+        "official": true
+      },
+      {
+        "title": "Sengled support: How do I reset the Sengled Smart Sensor",
+        "url": "https://support.sengled.com/hc/en-us/articles/360024362854-How-do-I-reset-the-Sengled-Smart-Sensor",
+        "official": true
+      },
+      {
+        "title": "Amazon forum: Sengled Alexa skill discontinued / reconnect guidance",
+        "url": "https://www.amazonforum.com/s/article/Reconnect-Your-Sengled-Smart-Bulbs",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://images.pexels.com/photos/4790266/pexels-photo-4790266.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "alt": "Illustrative smart-home image, not the exact Sengled Window/Door Sensor (Legacy) product",
+      "sourceUrl": "https://www.pexels.com/photo/4790266/"
+    }
+  },
+  {
+    "slug": "sengled-smart-switch-remote-legacy",
+    "title": "Sengled Smart Switch/Remote (Legacy)",
+    "brandSlug": "sengled",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "Element Smart Switch",
+    "summary": "Legacy Sengled battery switch/remote we would not choose new; Sengled documents pairing it to a SmartThings hub, but button-action exposure on your exact hub is Unknown.",
+    "ecosystems": [
+      "zigbee"
+    ],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "LEGACY WARNING: Sengled's cloud suffered prolonged outages and Amazon removed the Sengled Alexa skill in 2025, so Sengled app, cloud, skill and support routes must be treated as unreliable. Sengled documents adding the Smart Switch to a Samsung SmartThings hub (battery tab, green LED, then programming it in SmartThings to control specific bulbs) and programming single/double-click and INC/DEC actions in its own app; current SmartThings driver/action support for your hub is Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Existing switch with working battery",
+      "SmartThings or other Zigbee hub tested before relying on it",
+      "No reliance on Sengled app programming"
+    ],
+    "verdict": {
+      "stance": "insufficient-evidence",
+      "headline": "Legacy warning: keep only if locally paired",
+      "recommendation": "We would not choose the Sengled Smart Switch/Remote (Legacy) new; treat it as legacy and only keep existing stock where a local route is evidenced below, with no expectation of Sengled app, cloud or support.",
+      "bestFor": [
+        "Existing switch already paired locally"
+      ],
+      "notFor": [
+        "LEGACY WARNING: cloud outages; Alexa skill removed in 2025",
+        "Sengled app/cloud/support unreliable",
+        "No wall dimmers, enclosed fixtures or outdoor use unless stated otherwise"
+      ]
+    },
+    "strengths": [
+      "SmartThings pairing documented by Sengled",
+      "Battery remote with on/off and brightness buttons"
+    ],
+    "considerations": [
+      "LEGACY WARNING: cloud outages; Alexa skill removed in 2025",
+      "Sengled app/cloud/support unreliable",
+      "No wall dimmers, enclosed fixtures or outdoor use unless stated otherwise"
+    ],
+    "faqs": [
+      {
+        "question": "Can we recommend buying it new?",
+        "answer": "No. LEGACY WARNING: Sengled's cloud suffered prolonged outages and Amazon removed the Sengled Alexa skill in 2025, so Sengled app, cloud, skill and support routes must be treated as unreliable."
+      },
+      {
+        "question": "Will existing stock still work?",
+        "answer": "Possibly via SmartThings, which Sengled documents; which button actions your hub exposes today is Unknown until paired."
+      },
+      {
+        "question": "Does Alexa work through Sengled?",
+        "answer": "No: Amazon removed the Sengled Alexa skill in 2025 after prolonged outages. Any direct local route depends on the exact model and hub and is otherwise Unknown."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Element Smart Switch"
+      },
+      {
+        "label": "Protocol",
+        "value": "Zigbee"
+      },
+      {
+        "label": "Power",
+        "value": "Battery (tab/LED check documented by Sengled); cell type Unknown"
+      },
+      {
+        "label": "Controls",
+        "value": "ON/OFF single/double-click plus INC/DEC brightness (Sengled app programming)"
+      },
+      {
+        "label": "Hub route documented",
+        "value": "Samsung SmartThings (Sengled)"
+      },
+      {
+        "label": "Mounting",
+        "value": "Wall mount referenced by Sengled; exact kit Unknown"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Sengled support: Adding a Sengled Smart Switch to SmartThings",
+        "url": "https://support.sengled.com/hc/en-us/articles/360037411033-Adding-a-Sengled-Smart-Switch-to-your-Samsung-SmartThings-hub",
+        "official": true
+      },
+      {
+        "title": "Sengled support: Programming the Smart Switch/Remote",
+        "url": "https://support.sengled.com/hc/en-us/articles/360034994114-How-do-I-program-the-Smart-Switch-Remote-to-control-specific-bulbs",
+        "official": true
+      },
+      {
+        "title": "Amazon forum: Sengled Alexa skill discontinued / reconnect guidance",
+        "url": "https://www.amazonforum.com/s/article/Reconnect-Your-Sengled-Smart-Bulbs",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://images.pexels.com/photos/4790266/pexels-photo-4790266.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "alt": "Illustrative smart-home image, not the exact Sengled Smart Switch/Remote (Legacy) product",
+      "sourceUrl": "https://www.pexels.com/photo/4790266/"
+    }
+  },
+  {
+    "slug": "sengled-smart-led-multicolor-b11-candle-legacy",
+    "title": "Sengled Smart LED Multicolor B11 Candle (Legacy)",
+    "brandSlug": "sengled",
+    "productTypeSlug": "smart-bulb",
+    "modelNumber": "B11 Candle",
+    "summary": "Legacy B11 candle bulb we would not choose new: no official Sengled product/support page for this exact model was found in sources checked, so its radio, fitting and any local-hub route are Unknown.",
+    "ecosystems": [
+      "zigbee"
+    ],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "LEGACY WARNING: Sengled's cloud suffered prolonged outages and Amazon removed the Sengled Alexa skill in 2025, so Sengled app, cloud, skill and support routes must be treated as unreliable. The basic listing records this as a Zigbee B11 candle bulb, but that is not evidenced by an official Sengled page found here; do not assume it pairs to your Zigbee hub, and beware Bluetooth/Wi-Fi lookalikes (Sengled model numbers starting with B are Bluetooth Mesh). Exact-model compatibility is Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Exact model/radio verified on the bulb itself before any use",
+      "No reliance on Sengled app/cloud/support",
+      "Do not buy new"
+    ],
+    "verdict": {
+      "stance": "insufficient-evidence",
+      "headline": "Legacy warning: exact model Unknown",
+      "recommendation": "We would not choose the Sengled Smart LED Multicolor B11 Candle (Legacy) new; treat it as legacy and only keep existing stock where a local route is evidenced below, with no expectation of Sengled app, cloud or support.",
+      "bestFor": [
+        "Existing bulb already working locally"
+      ],
+      "notFor": [
+        "LEGACY WARNING: cloud outages; Alexa skill removed in 2025",
+        "Sengled app/cloud/support unreliable",
+        "No wall dimmers, enclosed fixtures or outdoor use unless stated otherwise",
+        "Assuming Zigbee pairing from the name alone"
+      ]
+    },
+    "strengths": [
+      "No evidenced strength beyond existing local use"
+    ],
+    "considerations": [
+      "LEGACY WARNING: cloud outages; Alexa skill removed in 2025",
+      "Sengled app/cloud/support unreliable",
+      "No wall dimmers, enclosed fixtures or outdoor use unless stated otherwise",
+      "Exact model not evidenced in official sources checked"
+    ],
+    "faqs": [
+      {
+        "question": "Can we recommend buying it new?",
+        "answer": "No. LEGACY WARNING: Sengled's cloud suffered prolonged outages and Amazon removed the Sengled Alexa skill in 2025, so Sengled app, cloud, skill and support routes must be treated as unreliable."
+      },
+      {
+        "question": "Will existing stock still work?",
+        "answer": "Unknown: no official exact-model route was found. Only keep it if it already works on a hub you control."
+      },
+      {
+        "question": "Does Alexa work through Sengled?",
+        "answer": "No: Amazon removed the Sengled Alexa skill in 2025 after prolonged outages. Any direct local route depends on the exact model and hub and is otherwise Unknown."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "B11 Candle"
+      },
+      {
+        "label": "Shape",
+        "value": "B11 candle"
+      },
+      {
+        "label": "Colour",
+        "value": "Multicolour (name/basic listing); exact SKU Unknown"
+      },
+      {
+        "label": "Protocol",
+        "value": "Unknown for exact SKU (basic listing: Zigbee)"
+      },
+      {
+        "label": "Fitting / brightness / wattage",
+        "value": "Unknown"
+      },
+      {
+        "label": "Local hub route",
+        "value": "Unknown"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Sengled official website (legacy)",
+        "url": "https://www.sengled.com",
+        "official": true
+      },
+      {
+        "title": "Sengled support: How the Sengled Smart LED System Works",
+        "url": "https://support.sengled.com/hc/en-us/articles/360012418953-How-the-Sengled-Smart-LED-System-Works",
+        "official": true
+      },
+      {
+        "title": "Amazon forum: Sengled Alexa skill discontinued / reconnect guidance",
+        "url": "https://www.amazonforum.com/s/article/Reconnect-Your-Sengled-Smart-Bulbs",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://images.pexels.com/photos/4790266/pexels-photo-4790266.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "alt": "Illustrative smart-home image, not the exact Sengled Smart LED Multicolor B11 Candle (Legacy) product",
+      "sourceUrl": "https://www.pexels.com/photo/4790266/"
+    }
+  },
+  {
+    "slug": "sengled-smart-led-vintage-edison-st19-legacy",
+    "title": "Sengled Smart LED Vintage Edison ST19 (Legacy)",
+    "brandSlug": "sengled",
+    "productTypeSlug": "smart-bulb",
+    "modelNumber": "ST19",
+    "summary": "Legacy ST19 vintage Edison bulb we would not choose new: no official Sengled product/support page for this exact model was found in sources checked, so its radio, fitting and any local-hub route are Unknown.",
+    "ecosystems": [
+      "zigbee"
+    ],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "LEGACY WARNING: Sengled's cloud suffered prolonged outages and Amazon removed the Sengled Alexa skill in 2025, so Sengled app, cloud, skill and support routes must be treated as unreliable. The basic listing records this as a Zigbee ST19 vintage Edison bulb, but that is not evidenced by an official Sengled page found here; do not assume it pairs to your Zigbee hub, and beware Bluetooth/Wi-Fi lookalikes (Sengled model numbers starting with B are Bluetooth Mesh). Exact-model compatibility is Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Exact model/radio verified on the bulb itself before any use",
+      "No reliance on Sengled app/cloud/support",
+      "Do not buy new"
+    ],
+    "verdict": {
+      "stance": "insufficient-evidence",
+      "headline": "Legacy warning: exact model Unknown",
+      "recommendation": "We would not choose the Sengled Smart LED Vintage Edison ST19 (Legacy) new; treat it as legacy and only keep existing stock where a local route is evidenced below, with no expectation of Sengled app, cloud or support.",
+      "bestFor": [
+        "Existing bulb already working locally"
+      ],
+      "notFor": [
+        "LEGACY WARNING: cloud outages; Alexa skill removed in 2025",
+        "Sengled app/cloud/support unreliable",
+        "No wall dimmers, enclosed fixtures or outdoor use unless stated otherwise",
+        "Assuming Zigbee pairing from the name alone"
+      ]
+    },
+    "strengths": [
+      "No evidenced strength beyond existing local use"
+    ],
+    "considerations": [
+      "LEGACY WARNING: cloud outages; Alexa skill removed in 2025",
+      "Sengled app/cloud/support unreliable",
+      "No wall dimmers, enclosed fixtures or outdoor use unless stated otherwise",
+      "Exact model not evidenced in official sources checked"
+    ],
+    "faqs": [
+      {
+        "question": "Can we recommend buying it new?",
+        "answer": "No. LEGACY WARNING: Sengled's cloud suffered prolonged outages and Amazon removed the Sengled Alexa skill in 2025, so Sengled app, cloud, skill and support routes must be treated as unreliable."
+      },
+      {
+        "question": "Will existing stock still work?",
+        "answer": "Unknown: no official exact-model route was found. Only keep it if it already works on a hub you control."
+      },
+      {
+        "question": "Does Alexa work through Sengled?",
+        "answer": "No: Amazon removed the Sengled Alexa skill in 2025 after prolonged outages. Any direct local route depends on the exact model and hub and is otherwise Unknown."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "ST19"
+      },
+      {
+        "label": "Shape",
+        "value": "ST19 vintage Edison"
+      },
+      {
+        "label": "Colour",
+        "value": "Unknown"
+      },
+      {
+        "label": "Protocol",
+        "value": "Unknown for exact SKU (basic listing: Zigbee)"
+      },
+      {
+        "label": "Fitting / brightness / wattage",
+        "value": "Unknown"
+      },
+      {
+        "label": "Local hub route",
+        "value": "Unknown"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Sengled official website (legacy)",
+        "url": "https://www.sengled.com",
+        "official": true
+      },
+      {
+        "title": "Sengled support: How the Sengled Smart LED System Works",
+        "url": "https://support.sengled.com/hc/en-us/articles/360012418953-How-the-Sengled-Smart-LED-System-Works",
+        "official": true
+      },
+      {
+        "title": "Amazon forum: Sengled Alexa skill discontinued / reconnect guidance",
+        "url": "https://www.amazonforum.com/s/article/Reconnect-Your-Sengled-Smart-Bulbs",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://images.pexels.com/photos/4790266/pexels-photo-4790266.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "alt": "Illustrative smart-home image, not the exact Sengled Smart LED Vintage Edison ST19 (Legacy) product",
+      "sourceUrl": "https://www.pexels.com/photo/4790266/"
+    }
+  },
+  {
+    "slug": "sengled-wifi-smart-bulb-a19-legacy",
+    "title": "Sengled Wi-Fi Smart Bulb A19 (Legacy)",
+    "brandSlug": "sengled",
+    "productTypeSlug": "smart-bulb",
+    "modelNumber": "Wi-Fi A19",
+    "summary": "Legacy cloud-dependent Wi-Fi A19 bulb we would not choose new: with the Sengled Alexa skill removed and cloud unreliable, smart control must be treated as gone unless your exact SKU has an evidenced local route, which is Unknown.",
+    "ecosystems": [
+      "wi-fi"
+    ],
+    "protocols": [
+      "Wi-Fi"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "LEGACY WARNING: Sengled's cloud suffered prolonged outages and Amazon removed the Sengled Alexa skill in 2025, so Sengled app, cloud, skill and support routes must be treated as unreliable. Sengled's Wi-Fi G2 FAQ describes cloud control with automatic Bluetooth local fallback on some G2 bulbs and notes scenes/schedules are cloud functions; whether this exact A19 SKU is a G2 model with that fallback is Unknown, so do not assume local control survives. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Existing bulb only; wall-switch use may remain",
+      "Exact SKU/generation verified before assuming any local route",
+      "No reliance on Sengled app, Alexa skill or Google route"
+    ],
+    "verdict": {
+      "stance": "insufficient-evidence",
+      "headline": "Legacy warning: cloud-dependent, do not buy new",
+      "recommendation": "We would not choose the Sengled Wi-Fi Smart Bulb A19 (Legacy) new; treat it as legacy and only keep existing stock where a local route is evidenced below, with no expectation of Sengled app, cloud or support.",
+      "bestFor": [
+        "Existing bulb used as a plain switched bulb"
+      ],
+      "notFor": [
+        "LEGACY WARNING: cloud outages; Alexa skill removed in 2025",
+        "Sengled app/cloud/support unreliable",
+        "No wall dimmers, enclosed fixtures or outdoor use unless stated otherwise",
+        "Voice/app/schedule reliance"
+      ]
+    },
+    "strengths": [
+      "No evidenced smart strength without Sengled cloud"
+    ],
+    "considerations": [
+      "LEGACY WARNING: cloud outages; Alexa skill removed in 2025",
+      "Sengled app/cloud/support unreliable",
+      "No wall dimmers, enclosed fixtures or outdoor use unless stated otherwise"
+    ],
+    "faqs": [
+      {
+        "question": "Can we recommend buying it new?",
+        "answer": "No. LEGACY WARNING: Sengled's cloud suffered prolonged outages and Amazon removed the Sengled Alexa skill in 2025, so Sengled app, cloud, skill and support routes must be treated as unreliable."
+      },
+      {
+        "question": "Will existing stock still work?",
+        "answer": "Smart control is unreliable/gone via Sengled cloud and the removed Alexa skill; any Bluetooth local fallback depends on exact generation and is Unknown."
+      },
+      {
+        "question": "Does Alexa work through Sengled?",
+        "answer": "No: Amazon removed the Sengled Alexa skill in 2025 after prolonged outages. Any direct local route depends on the exact model and hub and is otherwise Unknown."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Wi-Fi A19 (exact SKU Unknown)"
+      },
+      {
+        "label": "Shape",
+        "value": "A19"
+      },
+      {
+        "label": "Protocol",
+        "value": "Wi-Fi"
+      },
+      {
+        "label": "Hub",
+        "value": "None originally; cloud/app dependent"
+      },
+      {
+        "label": "Local fallback",
+        "value": "Unknown for exact SKU (documented only for Wi-Fi G2)"
+      },
+      {
+        "label": "Brightness / fitting / colour",
+        "value": "Unknown for exact SKU in official sources checked"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Sengled support: Wi-Fi G2 FAQ",
+        "url": "https://support.sengled.com/hc/en-us/articles/33853347137307-Wi-Fi-G2-FAQ",
+        "official": true
+      },
+      {
+        "title": "Amazon forum: Sengled Alexa skill discontinued / reconnect guidance",
+        "url": "https://www.amazonforum.com/s/article/Reconnect-Your-Sengled-Smart-Bulbs",
+        "official": true
+      },
+      {
+        "title": "Sengled official website (legacy)",
+        "url": "https://www.sengled.com",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://images.pexels.com/photos/4790266/pexels-photo-4790266.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "alt": "Illustrative smart-home image, not the exact Sengled Wi-Fi Smart Bulb A19 (Legacy) product",
+      "sourceUrl": "https://www.pexels.com/photo/4790266/"
+    }
+  },
+  {
+    "slug": "sengled-bluetooth-mesh-bulb-a19-legacy",
+    "title": "Sengled Bluetooth Mesh Bulb A19 (Legacy)",
+    "brandSlug": "sengled",
+    "productTypeSlug": "smart-bulb",
+    "modelNumber": "Bluetooth Mesh A19",
+    "summary": "Legacy Bluetooth Mesh A19 bulb we would not choose new; Sengled documents direct pairing to certain Echo devices, but exact-SKU/current Echo support is Unknown and there is no Zigbee-hub route.",
+    "ecosystems": [
+      "bluetooth"
+    ],
+    "protocols": [
+      "Bluetooth Mesh"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "LEGACY WARNING: Sengled's cloud suffered prolonged outages and Amazon removed the Sengled Alexa skill in 2025, so Sengled app, cloud, skill and support routes must be treated as unreliable. Sengled states Bluetooth Mesh model numbers start with B (e.g. B11-N11/B11-N13), lists compatible Echo generations of that era, and warns against wall dimmers, enclosed fixtures and outdoor use; whether your exact bulb/Echo combination still pairs today is Unknown. It is not a Zigbee bulb. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Existing bulb with B-prefixed model number verified",
+      "Compatible Echo tested before relying on it",
+      "No reliance on Sengled app/cloud"
+    ],
+    "verdict": {
+      "stance": "insufficient-evidence",
+      "headline": "Legacy warning: exact Echo support Unknown",
+      "recommendation": "We would not choose the Sengled Bluetooth Mesh Bulb A19 (Legacy) new; treat it as legacy and only keep existing stock where a local route is evidenced below, with no expectation of Sengled app, cloud or support.",
+      "bestFor": [
+        "Existing bulb already paired directly to an Echo"
+      ],
+      "notFor": [
+        "LEGACY WARNING: cloud outages; Alexa skill removed in 2025",
+        "Sengled app/cloud/support unreliable",
+        "No wall dimmers, enclosed fixtures or outdoor use unless stated otherwise",
+        "Zigbee hub use",
+        "Buying new"
+      ]
+    },
+    "strengths": [
+      "Direct-to-Echo route documented by Sengled (era-specific)"
+    ],
+    "considerations": [
+      "LEGACY WARNING: cloud outages; Alexa skill removed in 2025",
+      "Sengled app/cloud/support unreliable",
+      "No wall dimmers, enclosed fixtures or outdoor use unless stated otherwise"
+    ],
+    "faqs": [
+      {
+        "question": "Can we recommend buying it new?",
+        "answer": "No. LEGACY WARNING: Sengled's cloud suffered prolonged outages and Amazon removed the Sengled Alexa skill in 2025, so Sengled app, cloud, skill and support routes must be treated as unreliable."
+      },
+      {
+        "question": "Will existing stock still work?",
+        "answer": "Possibly if already paired directly to a compatible Echo; Sengled's compatible-Echo list is era-specific and current exact-SKU support is Unknown."
+      },
+      {
+        "question": "Does Alexa work through Sengled?",
+        "answer": "No: Amazon removed the Sengled Alexa skill in 2025 after prolonged outages. Any direct local route depends on the exact model and hub and is otherwise Unknown."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Bluetooth Mesh A19 (B-prefixed model numbers per Sengled)"
+      },
+      {
+        "label": "Shape",
+        "value": "A19"
+      },
+      {
+        "label": "Protocol",
+        "value": "Bluetooth Mesh (not Zigbee)"
+      },
+      {
+        "label": "Hub route documented",
+        "value": "Direct to listed Echo devices (Sengled)"
+      },
+      {
+        "label": "Dimmer use",
+        "value": "Not for wall dimmers/enclosed fixtures/outdoors (Sengled)"
+      },
+      {
+        "label": "Brightness / fitting / colour",
+        "value": "Unknown for exact SKU in official sources checked"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Sengled support: Adding a Bluetooth Mesh bulb to your Echo",
+        "url": "https://support.sengled.com/hc/en-us/articles/1260803726389-Adding-a-Sengled-Smart-LED-Bluetooth-Mesh-Bulb-to-your-Echo-Alexa-Device",
+        "official": true
+      },
+      {
+        "title": "Amazon forum: Sengled Alexa skill discontinued / reconnect guidance",
+        "url": "https://www.amazonforum.com/s/article/Reconnect-Your-Sengled-Smart-Bulbs",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://images.pexels.com/photos/4790266/pexels-photo-4790266.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "alt": "Illustrative smart-home image, not the exact Sengled Bluetooth Mesh Bulb A19 (Legacy) product",
+      "sourceUrl": "https://www.pexels.com/photo/4790266/"
+    }
+  },
+  {
+    "slug": "sengled-dual-mode-smart-wall-switch-legacy",
+    "title": "Sengled Dual Mode Smart Wall Switch (Legacy)",
+    "brandSlug": "sengled",
+    "productTypeSlug": "smart-switch",
+    "modelNumber": "B2E-G7B",
+    "summary": "Legacy Dual Mode Bluetooth wall switch we would not choose new; Sengled documents setup via its remote or app for Dual Mode lights only, with app/support unreliable and no general smart-home hub route evidenced.",
+    "ecosystems": [
+      "bluetooth"
+    ],
+    "protocols": [
+      "Bluetooth (Dual Mode BLE Mesh)"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "LEGACY WARNING: Sengled's cloud suffered prolonged outages and Amazon removed the Sengled Alexa skill in 2025, so Sengled app, cloud, skill and support routes must be treated as unreliable. Sengled states the B2E-G7B wall switch can be set up directly with the B2E-G7F remote or via the Sengled Home app and controls Dual Mode lights; compatibility with non-Sengled lights/hubs is Unknown and must not be assumed. Wiring/load details for your installation are Unknown here. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Existing Dual Mode Sengled lights only",
+      "B2E-G7F remote or app route tested",
+      "Qualified installer for any mains wiring; exact wiring Unknown"
+    ],
+    "verdict": {
+      "stance": "insufficient-evidence",
+      "headline": "Legacy warning: Dual Mode only, do not buy new",
+      "recommendation": "We would not choose the Sengled Dual Mode Smart Wall Switch (Legacy) new; treat it as legacy and only keep existing stock where a local route is evidenced below, with no expectation of Sengled app, cloud or support.",
+      "bestFor": [
+        "Existing Dual Mode setup already working"
+      ],
+      "notFor": [
+        "LEGACY WARNING: cloud outages; Alexa skill removed in 2025",
+        "Sengled app/cloud/support unreliable",
+        "No wall dimmers, enclosed fixtures or outdoor use unless stated otherwise",
+        "Controlling non-Sengled lights",
+        "Buying new"
+      ]
+    },
+    "strengths": [
+      "Remote-only setup documented without app (Sengled)"
+    ],
+    "considerations": [
+      "LEGACY WARNING: cloud outages; Alexa skill removed in 2025",
+      "Sengled app/cloud/support unreliable",
+      "No wall dimmers, enclosed fixtures or outdoor use unless stated otherwise"
+    ],
+    "faqs": [
+      {
+        "question": "Can we recommend buying it new?",
+        "answer": "No. LEGACY WARNING: Sengled's cloud suffered prolonged outages and Amazon removed the Sengled Alexa skill in 2025, so Sengled app, cloud, skill and support routes must be treated as unreliable."
+      },
+      {
+        "question": "Will existing stock still work?",
+        "answer": "Possibly within an existing Dual Mode Sengled setup via the B2E-G7F remote; app route and any wider hub integration are unreliable/Unknown."
+      },
+      {
+        "question": "Does Alexa work through Sengled?",
+        "answer": "No: Amazon removed the Sengled Alexa skill in 2025 after prolonged outages. Any direct local route depends on the exact model and hub and is otherwise Unknown."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "B2E-G7B"
+      },
+      {
+        "label": "Protocol",
+        "value": "Bluetooth Dual Mode BLE Mesh"
+      },
+      {
+        "label": "Setup documented",
+        "value": "Via B2E-G7F remote or Sengled Home app (Sengled)"
+      },
+      {
+        "label": "Controls",
+        "value": "Dual Mode Sengled lights"
+      },
+      {
+        "label": "Wiring / load rating",
+        "value": "Unknown"
+      },
+      {
+        "label": "Hub integration",
+        "value": "Unknown / not evidenced"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Sengled support: Dual Mode BLE Mesh products (wall switch, remote)",
+        "url": "https://support.sengled.com/hc/en-us/articles/30889827788571-Dual-Mode-BLE-Mesh-Products-Light-bulbs-LED-Strips-Wall-Switch-Recessed-light",
+        "official": true
+      },
+      {
+        "title": "Amazon forum: Sengled Alexa skill discontinued / reconnect guidance",
+        "url": "https://www.amazonforum.com/s/article/Reconnect-Your-Sengled-Smart-Bulbs",
+        "official": true
+      },
+      {
+        "title": "Sengled official website (legacy)",
+        "url": "https://www.sengled.com",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://images.pexels.com/photos/4790266/pexels-photo-4790266.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "alt": "Illustrative smart-home image, not the exact Sengled Dual Mode Smart Wall Switch (Legacy) product",
+      "sourceUrl": "https://www.pexels.com/photo/4790266/"
+    }
+  },
+  {
+    "slug": "sengled-dual-mode-smart-remote-legacy",
+    "title": "Sengled Dual Mode Smart Remote (Legacy)",
+    "brandSlug": "sengled",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "B2E-G7F",
+    "summary": "Legacy Dual Mode Bluetooth remote we would not choose new; Sengled documents group control of Dual Mode lights with this remote, but it has no evidenced general hub route and Sengled support is unreliable.",
+    "ecosystems": [
+      "bluetooth"
+    ],
+    "protocols": [
+      "Bluetooth (Dual Mode BLE Mesh)"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "LEGACY WARNING: Sengled's cloud suffered prolonged outages and Amazon removed the Sengled Alexa skill in 2025, so Sengled app, cloud, skill and support routes must be treated as unreliable. Sengled states the B2E-G7F remote pairs Dual Mode bulbs to groups G1/G2/G3 and controls on/off, dimming, colour temperature, RGB and colour, and can set up the B2E-G7B wall switch; compatibility beyond Dual Mode Sengled lights is Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Existing Dual Mode Sengled lights only",
+      "Group pairing tested before relying on it",
+      "No reliance on Sengled app/cloud"
+    ],
+    "verdict": {
+      "stance": "insufficient-evidence",
+      "headline": "Legacy warning: Dual Mode only, do not buy new",
+      "recommendation": "We would not choose the Sengled Dual Mode Smart Remote (Legacy) new; treat it as legacy and only keep existing stock where a local route is evidenced below, with no expectation of Sengled app, cloud or support.",
+      "bestFor": [
+        "Existing Dual Mode setup already working"
+      ],
+      "notFor": [
+        "LEGACY WARNING: cloud outages; Alexa skill removed in 2025",
+        "Sengled app/cloud/support unreliable",
+        "No wall dimmers, enclosed fixtures or outdoor use unless stated otherwise",
+        "Controlling non-Sengled lights",
+        "Buying new"
+      ]
+    },
+    "strengths": [
+      "Group (G1/G2/G3) control documented by Sengled",
+      "Can set up B2E-G7B wall switch (Sengled)"
+    ],
+    "considerations": [
+      "LEGACY WARNING: cloud outages; Alexa skill removed in 2025",
+      "Sengled app/cloud/support unreliable",
+      "No wall dimmers, enclosed fixtures or outdoor use unless stated otherwise"
+    ],
+    "faqs": [
+      {
+        "question": "Can we recommend buying it new?",
+        "answer": "No. LEGACY WARNING: Sengled's cloud suffered prolonged outages and Amazon removed the Sengled Alexa skill in 2025, so Sengled app, cloud, skill and support routes must be treated as unreliable."
+      },
+      {
+        "question": "Will existing stock still work?",
+        "answer": "Possibly within an existing Dual Mode Sengled setup, pairing bulbs to G1/G2/G3 groups; any wider hub integration is Unknown."
+      },
+      {
+        "question": "Does Alexa work through Sengled?",
+        "answer": "No: Amazon removed the Sengled Alexa skill in 2025 after prolonged outages. Any direct local route depends on the exact model and hub and is otherwise Unknown."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "B2E-G7F"
+      },
+      {
+        "label": "Protocol",
+        "value": "Bluetooth Dual Mode BLE Mesh"
+      },
+      {
+        "label": "Groups",
+        "value": "G1, G2, G3 (Sengled)"
+      },
+      {
+        "label": "Controls",
+        "value": "On/off, dimming, colour temperature, RGB/colour (Sengled)"
+      },
+      {
+        "label": "Battery type/life",
+        "value": "Unknown"
+      },
+      {
+        "label": "Hub integration",
+        "value": "Unknown / not evidenced"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Sengled support: Dual Mode BLE Mesh products (wall switch, remote)",
+        "url": "https://support.sengled.com/hc/en-us/articles/30889827788571-Dual-Mode-BLE-Mesh-Products-Light-bulbs-LED-Strips-Wall-Switch-Recessed-light",
+        "official": true
+      },
+      {
+        "title": "Amazon forum: Sengled Alexa skill discontinued / reconnect guidance",
+        "url": "https://www.amazonforum.com/s/article/Reconnect-Your-Sengled-Smart-Bulbs",
+        "official": true
+      },
+      {
+        "title": "Sengled official website (legacy)",
+        "url": "https://www.sengled.com",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://images.pexels.com/photos/4790266/pexels-photo-4790266.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "alt": "Illustrative smart-home image, not the exact Sengled Dual Mode Smart Remote (Legacy) product",
+      "sourceUrl": "https://www.pexels.com/photo/4790266/"
+    }
+  }
+]
