@@ -1,0 +1,107 @@
+[
+ {
+  "slug": "apple-homepod-mini-2",
+  "title": "Apple HomePod mini 2",
+  "brandSlug": "apple-homepod",
+  "productTypeSlug": "smart-hub",
+  "modelNumber": "HomePod mini 2",
+  "summary": "We recommend the Apple HomePod mini 2 as our pick for a compact Apple Home hub and Siri speaker, because Apple lists Thread, temperature and humidity sensing and Sound Recognition in a 3.3-inch unit. We would choose the larger HomePod instead if spatial audio or room sensing matters, as Apple lists neither for the mini 2.",
+  "ecosystems": [
+   "apple-home",
+   "matter"
+  ],
+  "protocols": [
+   "Wi-Fi 6E",
+   "Bluetooth 6",
+   "Thread",
+   "Ultra Wideband",
+   "AirPlay"
+  ],
+  "countriesAvailable": [
+   "US"
+  ],
+  "compatibilityNotes": "Apple lists Wi-Fi 6E, Bluetooth 6, Thread for HomeKit- or Matter-enabled Thread accessories, Ultra Wideband proximity, stereo pairing and surround sound with Apple TV 4K. Temperature and humidity sensing is optimised for indoor domestic settings around 15-30C and 30-70% relative humidity, and Sound Recognition covers smoke and carbon monoxide alarm sounds. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+  "setupRequirements": [
+   "iPhone or iPad with latest iOS or iPadOS",
+   "Wi-Fi internet access and mains power via 20W adapter",
+   "Second HomePod mini 2 for a stereo pair"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our compact Apple Home hub pick, Apple-ecosystem permitting",
+   "recommendation": "We recommend the Apple HomePod mini 2 as our pick for a compact Apple Home hub and Siri speaker, because Apple lists Thread, temperature and humidity sensing and Sound Recognition in a 3.3-inch unit. We would choose the larger HomePod instead if spatial audio or room sensing matters, as Apple lists neither for the mini 2.",
+   "bestFor": [
+    "Thread networking for Matter/HomeKit accessories",
+    "Temperature, humidity and Sound Recognition built in",
+    "Stereo pair and Apple TV 4K surround support"
+   ],
+   "notFor": [
+    "Homes outside the Apple ecosystem",
+    "Anyone wanting spatial audio or room sensing",
+    "Battery or portable use"
+   ]
+  },
+  "strengths": [
+   "Full-range driver with dual passive radiators and 360-degree waveguide",
+   "Three-microphone far-field Siri design",
+   "Multiroom audio with AirPlay"
+  ],
+  "considerations": [
+   "Mains powered, not portable",
+   "Sensor accuracy varies with placement and prolonged loud playback",
+   "Services and Siri features vary by country and subscription"
+  ],
+  "faqs": [
+   {
+    "question": "Is it a smart home hub?",
+    "answer": "Yes. Apple lists Thread networking for HomeKit- or Matter-enabled Thread accessories, plus temperature and humidity sensing."
+   },
+   {
+    "question": "Does it support spatial audio?",
+    "answer": "No. Apple lists no Spatial Audio and no room sensing for HomePod mini 2."
+   },
+   {
+    "question": "Can two form a stereo pair?",
+    "answer": "Yes, Apple lists stereo pair capability."
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Size",
+    "value": "3.3 in high, 3.9 in wide (84.3 x 97.9 mm)"
+   },
+   {
+    "label": "Weight",
+    "value": "0.74 lb (335 g)"
+   },
+   {
+    "label": "Audio",
+    "value": "Full-range driver, dual passive radiators, computational audio"
+   },
+   {
+    "label": "Connectivity",
+    "value": "Wi-Fi 6E, Bluetooth 6, Thread, Ultra Wideband"
+   },
+   {
+    "label": "Sensors",
+    "value": "Temperature and humidity; Sound Recognition for smoke/CO alarm sounds"
+   },
+   {
+    "label": "Power",
+    "value": "20W adapter, 100-240V"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Apple HomePod mini 2 technical specifications",
+    "url": "https://www.apple.com/homepod-mini/specs",
+    "official": true
+   }
+  ],
+  "image": {
+   "url": "https://www.apple.com/v/homepod-mini/o/images/specs/homepod_mini__ev9e390azxyu_large.jpg",
+   "alt": "Apple HomePod mini 2 (official specifications image)",
+   "sourceUrl": "https://www.apple.com/homepod-mini/specs"
+  }
+ }
+]

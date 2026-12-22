@@ -1,0 +1,340 @@
+[
+  {
+    "slug": "august-smart-lock",
+    "title": "August Smart Lock",
+    "brandSlug": "august",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "Smart Lock (3rd generation)",
+    "summary": "We recommend the August Smart Lock (3rd generation) as our retrofit pick for renters and anyone who must keep the outside lock and existing keys, because it fits inside over a single-cylinder deadbolt. We would choose the August Wi-Fi Smart Lock instead if you want built-in Wi-Fi without a separate bridge.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Bluetooth LE"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "August states all August Smart Locks fit most single-cylinder deadbolts and the exact deadbolt must be checked for compatibility; the exterior lock and keys stay in place. Bluetooth is built in, while remote access and Alexa and Google integrations require the Connect Wi-Fi Bridge. Door and deadbolt fit is mandatory: confirm single-cylinder type and adapter fit before ordering. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible single-cylinder deadbolt checked with August",
+      "August app on iOS or Android",
+      "Connect Wi-Fi Bridge for remote access and voice integrations",
+      "4 AA batteries"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our keep-your-keys retrofit pick, deadbolt permitting",
+      "recommendation": "We recommend the August Smart Lock (3rd generation) as our retrofit pick for renters and anyone who must keep the outside lock and existing keys, because it fits inside over a single-cylinder deadbolt. We would choose the August Wi-Fi Smart Lock instead if you want built-in Wi-Fi without a separate bridge.",
+      "bestFor": [
+        "Renters who cannot change the outside lock",
+        "DoorSense open and closed status with Intelligent Auto-Lock",
+        "Auto-unlock and activity feed in the August app"
+      ],
+      "notFor": [
+        "Doors without a compatible single-cylinder deadbolt",
+        "Homes wanting remote access with no bridge",
+        "Anyone wanting a built-in exterior keypad"
+      ]
+    },
+    "strengths": [
+      "Keeps existing exterior lock and keys",
+      "DoorSense tells locked and closed apart",
+      "Auto-lock immediately or on a timer up to 30 minutes",
+      "Guest access through the August app"
+    ],
+    "considerations": [
+      "Remote access and voice integrations need the Connect bridge",
+      "Deadbolt compatibility must be checked first",
+      "Battery powered, so low-battery warnings matter"
+    ],
+    "faqs": [
+      {
+        "question": "Does it replace my deadbolt?",
+        "answer": "No. It attaches inside over a compatible single-cylinder deadbolt, so the outside lock and existing keys remain."
+      },
+      {
+        "question": "Does it need a bridge?",
+        "answer": "Bluetooth works nearby; remote access and Alexa and Google integrations require the Connect Wi-Fi Bridge."
+      },
+      {
+        "question": "What is DoorSense?",
+        "answer": "August DoorSense reports whether the door is open or closed, and Intelligent Auto-Lock can lock once the door is closed."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Fit",
+        "value": "Inside of door over compatible single-cylinder deadbolt"
+      },
+      {
+        "label": "Dimensions",
+        "value": "65.4 x 120.6 x 54.0 mm including knob"
+      },
+      {
+        "label": "Weight",
+        "value": "15.5 oz"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Bluetooth LE; Wi-Fi via Connect bridge"
+      },
+      {
+        "label": "Power",
+        "value": "4 AA batteries"
+      },
+      {
+        "label": "In the box",
+        "value": "Lock, DoorSense sensor, adapter and mounting hardware per August bundle page"
+      },
+      {
+        "label": "Encryption",
+        "value": "AES-128 and TLS per August"
+      }
+    ],
+    "sources": [
+      {
+        "title": "August Smart Lock bundle page",
+        "url": "https://august.com/products/august-smart-lock-connect-free-keypad",
+        "official": true
+      },
+      {
+        "title": "August renters page",
+        "url": "https://august.com/pages/renters",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://august.com/cdn/shop/files/ASL_SN_Connect-IMG-332x184_800x.png?v=1613559608",
+      "alt": "August Smart Lock shown in the official Smart Lock plus Connect bundle image; Connect bridge also pictured",
+      "sourceUrl": "https://august.com/pages/renters"
+    }
+  },
+  {
+    "slug": "august-smart-keypad",
+    "title": "August Smart Keypad",
+    "brandSlug": "august",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "Smart Keypad",
+    "summary": "We recommend the August Smart Keypad as our code-entry add-on for an August Smart Lock when guests, cleaners or family should not need a phone. We would choose app-only guest keys instead if everyone entering already uses a smartphone.",
+    "ecosystems": [],
+    "protocols": [
+      "Bluetooth"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "August requires an August Smart Lock and the August app, with a one-to-one keypad-to-lock ratio and Bluetooth range needed for setup, code changes and battery checks. Codes are stored on the associated lock. This is the original August Smart Keypad, not the newer Yale Keypad or Yale Keypad Touch, whose specifications differ. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Installed August Smart Lock",
+      "August app for setup and code management",
+      "Wall space outside the door for screws or adhesive mounting",
+      "2 AAA batteries"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our phone-free code entry pick for August locks",
+      "recommendation": "We recommend the August Smart Keypad as our code-entry add-on for an August Smart Lock when guests, cleaners or family should not need a phone. We would choose app-only guest keys instead if everyone entering already uses a smartphone.",
+      "bestFor": [
+        "Guests and service providers without the app",
+        "Up to 220 unique 4 to 6 digit codes",
+        "One-Touch Locking with the August button"
+      ],
+      "notFor": [
+        "Homes without an August Smart Lock",
+        "One keypad shared across several locks",
+        "Anyone expecting fingerprint entry"
+      ]
+    },
+    "strengths": [
+      "Unique codes tied to each guest",
+      "Designed for outdoor use",
+      "Screw or adhesive mounting in about 10 minutes per August",
+      "Low-battery flashing warning and app battery check"
+    ],
+    "considerations": [
+      "Short battery life, especially with power saving off",
+      "One keypad serves one lock",
+      "Away notifications need a Wi-Fi bridge"
+    ],
+    "faqs": [
+      {
+        "question": "How many codes can it hold?",
+        "answer": "Up to 220 unique 4 to 6 digit codes, stored on the associated August lock."
+      },
+      {
+        "question": "Can one keypad control two locks?",
+        "answer": "No. August specifies a one-to-one keypad-to-lock ratio."
+      },
+      {
+        "question": "How long do batteries last?",
+        "answer": "August estimates up to 1 month with power saving off and 2 to 3 months with it on, using 2 AAA batteries."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Codes",
+        "value": "Up to 220 unique 4 to 6 digit codes"
+      },
+      {
+        "label": "Ratio",
+        "value": "1 keypad to 1 lock"
+      },
+      {
+        "label": "Power",
+        "value": "2 AAA batteries"
+      },
+      {
+        "label": "Battery life",
+        "value": "Up to 1 month, or 2 to 3 months with power saving per August"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "-25 to 50 C"
+      },
+      {
+        "label": "Humidity",
+        "value": "0 to 95% operating"
+      },
+      {
+        "label": "Weight",
+        "value": "0.9 oz"
+      },
+      {
+        "label": "Mounting",
+        "value": "2 screws or adhesive outside the door"
+      }
+    ],
+    "sources": [
+      {
+        "title": "August Smart Keypad FAQ",
+        "url": "https://support.august.com/august-smart-keypad-faq-S17A8UJ0uf",
+        "official": true
+      },
+      {
+        "title": "August Smart Keypad operating specs",
+        "url": "https://support.august.com/smart-keypad-operating-specs-rkqewIkCuz",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://august.com/cdn/shop/files/ASL-Silver_Keypad-488x438_2x_19b55c26-d59b-4fbc-9a61-e42eb7740bf4_900x.jpg?v=1622581790",
+      "alt": "August Smart Keypad shown in the official August Smart Lock plus Smart Keypad bundle image; lock also pictured",
+      "sourceUrl": "https://august.com/pages/holiday-gift-guide"
+    }
+  },
+  {
+    "slug": "august-connect-wi-fi-bridge",
+    "title": "August Connect Wi-Fi Bridge",
+    "brandSlug": "august",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "Connect",
+    "summary": "We recommend the August Connect Wi-Fi Bridge as our required add-on for a Bluetooth August lock when you want remote access, away alerts and Alexa or Google Home control. We would choose a built-in Wi-Fi August lock instead if you do not want a separate plug-in bridge.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "August requires an active August Smart Lock, a 2.4 GHz 802.11b/g/n Wi-Fi network and a North American outlet, with one bridge per lock placed within 30 feet and ideally within 15 feet on an opposite or adjacent wall rather than the same wall. There is no backup power, so an outage leaves Bluetooth access only. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Active August Smart Lock",
+      "2.4 GHz Wi-Fi network and internet connection",
+      "North American power outlet within 30 feet of the lock",
+      "August app and compatible smartphone for setup"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our remote-access bridge pick for Bluetooth August locks",
+      "recommendation": "We recommend the August Connect Wi-Fi Bridge as our required add-on for a Bluetooth August lock when you want remote access, away alerts and Alexa or Google Home control. We would choose a built-in Wi-Fi August lock instead if you do not want a separate plug-in bridge.",
+      "bestFor": [
+        "Remote lock, unlock and status checks",
+        "Away alerts for manual, auto-lock and keypad events",
+        "Alexa and Google Home integrations for the paired lock"
+      ],
+      "notFor": [
+        "Homes with only 5 GHz Wi-Fi",
+        "Multiple locks expecting one bridge to serve all",
+        "Outlets far from the door or on the same wall"
+      ]
+    },
+    "strengths": [
+      "Plugs into an outlet near the lock",
+      "Enables voice integrations for Bluetooth locks",
+      "LED status indicator",
+      "Automatic firmware updates while online"
+    ],
+    "considerations": [
+      "One bridge per lock",
+      "North American plug only",
+      "No backup power during an outage"
+    ],
+    "faqs": [
+      {
+        "question": "How many locks can one Connect serve?",
+        "answer": "One. August specifies a one-to-one lock-to-bridge ratio."
+      },
+      {
+        "question": "Which Wi-Fi does it support?",
+        "answer": "802.11b/g/n on 2.4 GHz only."
+      },
+      {
+        "question": "Where should it be placed?",
+        "answer": "Within 30 feet of the lock, ideally within 15 feet and not on the same wall."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Dimensions",
+        "value": "59.9 x 59.9 x 38.9 mm"
+      },
+      {
+        "label": "Weight",
+        "value": "2.8 oz"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "802.11b/g/n, 2.4 GHz only"
+      },
+      {
+        "label": "Ratio",
+        "value": "1 bridge to 1 lock"
+      },
+      {
+        "label": "Placement",
+        "value": "Within 30 ft, recommended within 15 ft"
+      },
+      {
+        "label": "Power",
+        "value": "100-240 V, 50-60 Hz, 0.1 A, North American plug"
+      },
+      {
+        "label": "Backup power",
+        "value": "None; Bluetooth only during an outage"
+      }
+    ],
+    "sources": [
+      {
+        "title": "August Connect FAQ",
+        "url": "https://support.august.com/august-connect-faq-BylGvUyA_G",
+        "official": true
+      },
+      {
+        "title": "August Connect product page",
+        "url": "https://august.com/products/august-connect",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://august.com/cdn/shop/files/ASLP-Silver_Keypad-488x328_2x_44964bae-946e-4b41-8b23-aff2705c82b9_900x.jpg?v=1622520738",
+      "alt": "August Connect Wi-Fi Bridge shown in the official Smart Lock Pro plus Connect and Smart Keypad bundle image; lock and keypad also pictured",
+      "sourceUrl": "https://august.com/pages/holiday-gift-guide"
+    }
+  }
+]

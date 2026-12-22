@@ -1,0 +1,1787 @@
+[
+  {
+    "slug": "drayton-wiser-smart-room-thermostat",
+    "title": "Drayton Wiser Smart Room Thermostat",
+    "brandSlug": "drayton-wiser",
+    "productTypeSlug": "smart-thermostat",
+    "modelNumber": "Smart Room Thermostat",
+    "summary": "We recommend the Wiser Smart Room Thermostat as our room-by-room pick for a Wiser system that needs a dedicated temperature and humidity sensing point with local override. We would choose the Temperature and Humidity Sensor instead for a smaller sensing-only point in a second-generation system.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Drayton requires a Wiser Hub or HubR; this is an add-on zone thermostat, not a standalone boiler control. Systems support up to 16 rooms and 63 devices. Second-generation hubs bridge Wiser Zigbee devices into Matter, but an always-on Matter controller is still required. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Wiser Hub or HubR already installed or planned",
+      "Wiser app",
+      "2 AA batteries",
+      "Freestanding stand or wall mounting position"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our dedicated room thermostat pick for Wiser zones",
+      "recommendation": "We recommend the Wiser Smart Room Thermostat as our room-by-room pick for a Wiser system that needs a dedicated temperature and humidity sensing point with local override. We would choose the Temperature and Humidity Sensor instead for a smaller sensing-only point in a second-generation system.",
+      "bestFor": [
+        "Multi-room Wiser heating zones",
+        "Temperature and humidity readings in the room",
+        "Local override up to 3 hours"
+      ],
+      "notFor": [
+        "Homes without a Wiser hub",
+        "Anyone expecting it to wire directly to a boiler",
+        "Sensing-only points where a smaller sensor fits better"
+      ]
+    },
+    "strengths": [
+      "Touch interface with three capacitive buttons",
+      "Device lock",
+      "White and anthracite finishes",
+      "Stand and wall clip included per Drayton"
+    ],
+    "considerations": [
+      "Hub required",
+      "Battery powered",
+      "Matter route depends on a second-generation hub and controller"
+    ],
+    "faqs": [
+      {
+        "question": "Does it work without a hub?",
+        "answer": "No. Drayton requires a Wiser Hub or HubR."
+      },
+      {
+        "question": "What does it sense?",
+        "answer": "Room temperature and humidity, with local override up to 3 hours."
+      },
+      {
+        "question": "How is it powered?",
+        "answer": "Two AA batteries."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Dimensions",
+        "value": "76 x 76 x 25 mm"
+      },
+      {
+        "label": "Power",
+        "value": "2 x AA batteries"
+      },
+      {
+        "label": "Sensors",
+        "value": "Temperature and humidity"
+      },
+      {
+        "label": "Override",
+        "value": "Up to 3 hours"
+      },
+      {
+        "label": "System limit",
+        "value": "Up to 16 rooms and 63 devices"
+      },
+      {
+        "label": "SKU",
+        "value": "WN704R0S0902"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Drayton Wiser official product page",
+        "url": "https://wiser.draytoncontrols.co.uk/products/smart-room-thermostat",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://wiser.draytoncontrols.co.uk/cdn/shop/files/Untitleddesign-2026-11-12T151305.748.png?v=1794499660&width=1200",
+      "alt": "Drayton Wiser Smart Room Thermostat",
+      "sourceUrl": "https://wiser.draytoncontrols.co.uk/products/smart-room-thermostat"
+    }
+  },
+  {
+    "slug": "drayton-wiser-hubr-1-channel-2nd-generation",
+    "title": "Drayton Wiser HubR 1 Channel (2nd Generation)",
+    "brandSlug": "drayton-wiser",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "HubR 1 Channel 2nd Generation",
+    "summary": "We recommend the Wiser HubR 1 Channel second generation as our combi-boiler pick when one heating channel plus app, voice and Matter bridging is the requirement. We would choose the 2 Channel instead for a conventional or system boiler with separate hot water, or the 3 Channel instead for two heating circuits.",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "apple-home",
+      "smartthings",
+      "matter"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Zigbee",
+      "Matter"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Drayton positions the 1 Channel HubR for combi boilers and heat-pump on/off control, and it needs a separate temperature-sensing device such as a room thermostat, temperature and humidity sensor or radiator thermostats. Boiler wiring, relay load and channel count are mandatory checks before ordering. Second-generation hubs bridge Wiser Zigbee devices into Matter, but an always-on Matter controller is still required. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Combi boiler or compatible heat-pump on/off setup checked by installer",
+      "Separate Wiser temperature-sensing device",
+      "2.4 GHz Wi-Fi and Wiser app",
+      "230 V mains wiring to the wall plate"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our combi-boiler Wiser hub pick",
+      "recommendation": "We recommend the Wiser HubR 1 Channel second generation as our combi-boiler pick when one heating channel plus app, voice and Matter bridging is the requirement. We would choose the 2 Channel instead for a conventional or system boiler with separate hot water, or the 3 Channel instead for two heating circuits.",
+      "bestFor": [
+        "Combi boilers with one heating channel",
+        "Eco, Comfort and Away modes",
+        "Matter bridging for Wiser Zigbee devices"
+      ],
+      "notFor": [
+        "Conventional boilers needing separate hot water control",
+        "Homes with no temperature-sensing device",
+        "Inductive loads beyond the relay rating"
+      ]
+    },
+    "strengths": [
+      "Local app access without internet per Drayton",
+      "Up to 16 rooms and 63 devices",
+      "Boiler Plus compliant control per Drayton",
+      "No subscription"
+    ],
+    "considerations": [
+      "Installer wiring required",
+      "Relay is 2 A resistive, not for inductive loads",
+      "Matter needs an always-on controller"
+    ],
+    "faqs": [
+      {
+        "question": "Which boilers does it suit?",
+        "answer": "Combi boilers and heat-pump on/off control, with one heating channel."
+      },
+      {
+        "question": "Does it sense temperature itself?",
+        "answer": "No. Add a room thermostat, temperature and humidity sensor or radiator thermostats."
+      },
+      {
+        "question": "Does it bridge to Matter?",
+        "answer": "Yes, second-generation hubs act as a Matter bridge, with an always-on Matter controller still required."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Dimensions",
+        "value": "150.8 x 94 x 30.25 mm"
+      },
+      {
+        "label": "Power",
+        "value": "230 V AC plus or minus 10%, 50 Hz"
+      },
+      {
+        "label": "Switch rating",
+        "value": "2 A resistive, not inductive"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Wi-Fi 2.4 GHz b/g/n and Zigbee"
+      },
+      {
+        "label": "Protection",
+        "value": "IP30"
+      },
+      {
+        "label": "System limit",
+        "value": "16 rooms, 63 devices"
+      },
+      {
+        "label": "SKU",
+        "value": "CCTFR6311G2D"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Drayton Wiser official product page",
+        "url": "https://wiser.draytoncontrols.co.uk/products/wiser-2nd-generation-hubr-1-channel",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://wiser.draytoncontrols.co.uk/cdn/shop/files/1_Channel_2nd_Gen_Hub_Website_1500x1500_1.png?v=1786630936&width=1500",
+      "alt": "Drayton Wiser HubR 1 Channel second generation",
+      "sourceUrl": "https://wiser.draytoncontrols.co.uk/products/wiser-2nd-generation-hubr-1-channel"
+    }
+  },
+  {
+    "slug": "drayton-wiser-hubr-2-channel-2nd-generation",
+    "title": "Drayton Wiser HubR 2 Channel (2nd Generation)",
+    "brandSlug": "drayton-wiser",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "HubR 2 Channel 2nd Generation",
+    "summary": "We recommend the Wiser HubR 2 Channel second generation as our pick for a conventional or system boiler needing heating plus separate hot water control. We would choose the 1 Channel instead for a combi, or the 3 Channel instead for two heating circuits plus hot water.",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "apple-home",
+      "smartthings",
+      "matter"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Zigbee",
+      "Matter"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Drayton positions the 2 Channel HubR for conventional and system boilers with one heating channel and separate hot water, plus a separate temperature-sensing device. Boiler wiring, hot-water cylinder controls and relay load are mandatory checks. Second-generation hubs bridge Wiser Zigbee devices into Matter, but an always-on Matter controller is still required. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Conventional or system boiler with hot water control checked by installer",
+      "Separate Wiser temperature-sensing device",
+      "2.4 GHz Wi-Fi and Wiser app",
+      "230 V mains wiring to the wall plate"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our heating plus hot water Wiser hub pick",
+      "recommendation": "We recommend the Wiser HubR 2 Channel second generation as our pick for a conventional or system boiler needing heating plus separate hot water control. We would choose the 1 Channel instead for a combi, or the 3 Channel instead for two heating circuits plus hot water.",
+      "bestFor": [
+        "Conventional and system boilers",
+        "Separate hot water scheduling",
+        "Matter bridging for Wiser Zigbee devices"
+      ],
+      "notFor": [
+        "Combi boilers with no separate hot water channel",
+        "Two independent heating circuits",
+        "Homes with no temperature-sensing device"
+      ]
+    },
+    "strengths": [
+      "Eco, Comfort and Away modes",
+      "Local app access without internet per Drayton",
+      "Up to 16 rooms and 63 devices",
+      "No subscription"
+    ],
+    "considerations": [
+      "Installer wiring required",
+      "Relay load limits apply",
+      "Matter needs an always-on controller"
+    ],
+    "faqs": [
+      {
+        "question": "What do the two channels control?",
+        "answer": "One heating channel and separate hot water for conventional or system boilers."
+      },
+      {
+        "question": "Does it need a thermostat?",
+        "answer": "Yes, a separate temperature-sensing Wiser device is required."
+      },
+      {
+        "question": "Does it bridge to Matter?",
+        "answer": "Yes, with an always-on Matter controller still required."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Dimensions",
+        "value": "150.8 x 94 x 30.25 mm"
+      },
+      {
+        "label": "Power",
+        "value": "230 V AC plus or minus 10%, 50 Hz"
+      },
+      {
+        "label": "Channels",
+        "value": "1 heating plus separate hot water"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Wi-Fi 2.4 GHz b/g/n and Zigbee"
+      },
+      {
+        "label": "Protection",
+        "value": "IP30"
+      },
+      {
+        "label": "System limit",
+        "value": "16 rooms, 63 devices"
+      },
+      {
+        "label": "SKU",
+        "value": "CCTFR6312G2D"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Drayton Wiser official product page",
+        "url": "https://wiser.draytoncontrols.co.uk/products/wiser-2nd-generation-hubr-2-channel",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://wiser.draytoncontrols.co.uk/cdn/shop/files/2_Channel_2nd_Gen_Hub_Website_1500x1500_1.png?v=1786637442&width=1500",
+      "alt": "Drayton Wiser HubR 2 Channel second generation",
+      "sourceUrl": "https://wiser.draytoncontrols.co.uk/products/wiser-2nd-generation-hubr-2-channel"
+    }
+  },
+  {
+    "slug": "drayton-wiser-hubr-3-channel-2nd-generation",
+    "title": "Drayton Wiser HubR 3 Channel (2nd Generation)",
+    "brandSlug": "drayton-wiser",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "HubR 3 Channel 2nd Generation",
+    "summary": "We recommend the Wiser HubR 3 Channel second generation as our pick for larger homes with two heating circuits and optional hot water. We would choose the 1 or 2 Channel instead when the boiler layout is simpler.",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "apple-home",
+      "smartthings",
+      "matter"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Zigbee",
+      "Matter"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Drayton positions the 3 Channel HubR for two heating circuits plus optional hot water, with separate temperature-sensing devices for the zones. Boiler wiring, zone valves, cylinder controls and relay load are mandatory installer checks. Second-generation hubs bridge Wiser Zigbee devices into Matter, but an always-on Matter controller is still required. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Two heating circuits checked by installer",
+      "Separate Wiser temperature-sensing devices per zone",
+      "2.4 GHz Wi-Fi and Wiser app",
+      "230 V mains wiring to the wall plate"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our two-circuit Wiser hub pick",
+      "recommendation": "We recommend the Wiser HubR 3 Channel second generation as our pick for larger homes with two heating circuits and optional hot water. We would choose the 1 or 2 Channel instead when the boiler layout is simpler.",
+      "bestFor": [
+        "Larger homes with two heating circuits",
+        "Optional hot water control",
+        "Matter bridging for Wiser Zigbee devices"
+      ],
+      "notFor": [
+        "Single-circuit combi systems",
+        "Homes without zone temperature sensing",
+        "Anyone expecting wireless boiler control"
+      ]
+    },
+    "strengths": [
+      "Eco, Comfort and Away modes",
+      "Up to 16 rooms and 63 devices",
+      "Local app access without internet per Drayton",
+      "No subscription"
+    ],
+    "considerations": [
+      "Most complex HubR wiring of the three",
+      "Relay load limits apply",
+      "Matter needs an always-on controller"
+    ],
+    "faqs": [
+      {
+        "question": "What do the three channels control?",
+        "answer": "Two heating circuits plus optional hot water."
+      },
+      {
+        "question": "Does it need thermostats?",
+        "answer": "Yes, separate temperature-sensing Wiser devices for the zones."
+      },
+      {
+        "question": "Does it bridge to Matter?",
+        "answer": "Yes, with an always-on Matter controller still required."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Dimensions",
+        "value": "150.8 x 94 x 30.25 mm"
+      },
+      {
+        "label": "Power",
+        "value": "230 V AC plus or minus 10%, 50 Hz"
+      },
+      {
+        "label": "Channels",
+        "value": "2 heating circuits plus optional hot water"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Wi-Fi 2.4 GHz b/g/n and Zigbee"
+      },
+      {
+        "label": "Protection",
+        "value": "IP30"
+      },
+      {
+        "label": "System limit",
+        "value": "16 rooms, 63 devices"
+      },
+      {
+        "label": "SKU",
+        "value": "CCTFR6313G2D"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Drayton Wiser official product page",
+        "url": "https://wiser.draytoncontrols.co.uk/products/wiser-2nd-generation-hubr-3-channel",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://wiser.draytoncontrols.co.uk/cdn/shop/files/3_Channel_2nd_Gen_Hub_Website_1500x1500_1.png?v=1786637536&width=1500",
+      "alt": "Drayton Wiser HubR 3 Channel second generation",
+      "sourceUrl": "https://wiser.draytoncontrols.co.uk/products/wiser-2nd-generation-hubr-3-channel"
+    }
+  },
+  {
+    "slug": "drayton-wiser-non-relay-hub-2nd-generation",
+    "title": "Drayton Wiser Non-relay Smart Home Hub (2nd Generation)",
+    "brandSlug": "drayton-wiser",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "Non-relay Hub 2nd Generation",
+    "summary": "We recommend the Wiser Non-relay Hub second generation as our pick when existing boiler controls stay in place or the heat source is shared, and Wiser devices still need a hub. We would choose a HubR instead if Wiser must control the boiler directly.",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "apple-home",
+      "smartthings",
+      "matter"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Zigbee",
+      "Matter"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Drayton is explicit that the non-relay hub does not wire into the boiler and cannot control it; a HubR is needed for boiler control. It pairs with devices such as the Underfloor Heating Controller and Electrical Heat Switch. Second-generation hubs bridge Wiser Zigbee devices into Matter, but an always-on Matter controller is still required. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Existing boiler controls kept, or shared heat source",
+      "USB-C 5 V 2 A power supply included route",
+      "2.4 GHz Wi-Fi and Wiser app",
+      "Compatible Wiser devices to control"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our keep-existing-controls Wiser hub pick",
+      "recommendation": "We recommend the Wiser Non-relay Hub second generation as our pick when existing boiler controls stay in place or the heat source is shared, and Wiser devices still need a hub. We would choose a HubR instead if Wiser must control the boiler directly.",
+      "bestFor": [
+        "Shared heat source buildings",
+        "Keeping existing boiler controls",
+        "Matter bridging for Wiser Zigbee devices"
+      ],
+      "notFor": [
+        "Anyone expecting direct boiler control",
+        "Homes needing relay channels",
+        "No compatible Wiser devices planned"
+      ]
+    },
+    "strengths": [
+      "Plug-in power, no boiler wiring",
+      "Up to 16 rooms and 63 devices",
+      "Pairs with UFH Controller and Electrical Heat Switch",
+      "No subscription"
+    ],
+    "considerations": [
+      "Cannot control the boiler",
+      "IP20 indoor placement only",
+      "Matter needs an always-on controller"
+    ],
+    "faqs": [
+      {
+        "question": "Can it control my boiler?",
+        "answer": "No. Drayton states it does not wire into the boiler; choose a HubR for boiler control."
+      },
+      {
+        "question": "How is it powered?",
+        "answer": "By a plug-in USB-C power supply at 5 V 2 A."
+      },
+      {
+        "question": "Does it bridge to Matter?",
+        "answer": "Yes, with an always-on Matter controller still required."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Dimensions",
+        "value": "103.04 x 24.03 x 123.04 mm"
+      },
+      {
+        "label": "Power",
+        "value": "USB-C 5 V 2 A, input 100-240 V"
+      },
+      {
+        "label": "Boiler control",
+        "value": "None; HubR required for boiler control"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Wi-Fi 2.4 GHz and Zigbee"
+      },
+      {
+        "label": "Protection",
+        "value": "IP20"
+      },
+      {
+        "label": "System limit",
+        "value": "16 rooms, 63 devices"
+      },
+      {
+        "label": "SKU",
+        "value": "CCT501800"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Drayton Wiser official product page",
+        "url": "https://wiser.draytoncontrols.co.uk/products/wiser-2nd-generation-hub-non-relay",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://wiser.draytoncontrols.co.uk/cdn/shop/files/Non_Relay_Hub_Website_1500x1500_1_528e7111-bb4d-4d8e-b2b8-e702a78bf80a.png?v=1786630695&width=1500",
+      "alt": "Drayton Wiser Non-relay Smart Home Hub second generation",
+      "sourceUrl": "https://wiser.draytoncontrols.co.uk/products/wiser-2nd-generation-hub-non-relay"
+    }
+  },
+  {
+    "slug": "drayton-wiser-smart-plug",
+    "title": "Drayton Wiser Smart Plug",
+    "brandSlug": "drayton-wiser",
+    "productTypeSlug": "smart-plug",
+    "modelNumber": "Smart Plug",
+    "summary": "We recommend the Wiser Smart Plug as our plug-in pick for scheduling and monitoring a suitable appliance inside a Wiser system, with the bonus of extending Zigbee range. We would choose a Power Micro Module instead for a fixed-wired load.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Drayton requires a Wiser Hub or HubR, with automations in a second-generation system and a maximum of 10 plugs per system. Load limits are mandatory: app control up to 2.5 kW, with a 13 A and 3 kW maximum switch rating, so the appliance load must be checked. Second-generation hubs bridge Wiser Zigbee devices into Matter, but an always-on Matter controller is still required. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Wiser Hub or HubR",
+      "Appliance load within Drayton limits",
+      "UK socket position within Zigbee range",
+      "Wiser app for schedules and energy view"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our scheduled and monitored plug pick for Wiser",
+      "recommendation": "We recommend the Wiser Smart Plug as our plug-in pick for scheduling and monitoring a suitable appliance inside a Wiser system, with the bonus of extending Zigbee range. We would choose a Power Micro Module instead for a fixed-wired load.",
+      "bestFor": [
+        "Appliance schedules across 7 days with 8 events",
+        "Energy and power consumption in the app",
+        "Zigbee range extension"
+      ],
+      "notFor": [
+        "Loads beyond Drayton limits",
+        "Fixed-wired appliances",
+        "Homes without a Wiser hub"
+      ]
+    },
+    "strengths": [
+      "Away Mode and Moments support",
+      "Range extender for the Wiser mesh",
+      "App energy monitoring",
+      "No rewiring"
+    ],
+    "considerations": [
+      "Hub required",
+      "Maximum 10 plugs per system",
+      "Load rating must be respected"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a hub?",
+        "answer": "Yes, a Wiser Hub or HubR; automations run in a second-generation system."
+      },
+      {
+        "question": "What load can it switch?",
+        "answer": "Drayton lists app control up to 2.5 kW and a 13 A, 3 kW maximum switch rating; check the appliance first."
+      },
+      {
+        "question": "Does it show energy use?",
+        "answer": "Yes, energy and power consumption are shown in the Wiser app."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Power",
+        "value": "230 V"
+      },
+      {
+        "label": "App control load",
+        "value": "Up to 2.5 kW"
+      },
+      {
+        "label": "Switch rating",
+        "value": "13 A, 3 kW maximum"
+      },
+      {
+        "label": "Schedules",
+        "value": "7 days, 8 events"
+      },
+      {
+        "label": "System limit",
+        "value": "Maximum 10 plugs"
+      },
+      {
+        "label": "SKU",
+        "value": "WB704H1A0902"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Drayton Wiser official product page",
+        "url": "https://wiser.draytoncontrols.co.uk/products/smart-plug",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://wiser.draytoncontrols.co.uk/cdn/shop/files/Untitleddesign-2026-11-19T135150.585.png?v=1795097412&width=1200",
+      "alt": "Drayton Wiser Smart Plug",
+      "sourceUrl": "https://wiser.draytoncontrols.co.uk/products/smart-plug"
+    }
+  },
+  {
+    "slug": "drayton-wiser-electrical-heat-switch",
+    "title": "Drayton Wiser Electrical Heat Switch",
+    "brandSlug": "drayton-wiser",
+    "productTypeSlug": "smart-switch",
+    "modelNumber": "Electrical Heat Switch",
+    "summary": "We recommend the Wiser Electrical Heat Switch as our fixed-wired pick for resistive electric heaters, radiators and towel rails inside a Wiser system. We would choose the Smart Plug instead for a plug-in appliance that needs no fixed wiring.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Drayton requires a Wiser Hub or HubR plus a Smart Room Thermostat, for resistive loads up to 16 A and 3680 W. Single-zone electric underfloor heating also needs the Remote Floor Sensor. Fixed wiring must follow BS7671 and load type is a mandatory check. Second-generation hubs bridge Wiser Zigbee devices into Matter, but an always-on Matter controller is still required. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Wiser Hub or HubR and Smart Room Thermostat",
+      "Resistive load within 16 A and 3680 W",
+      "Fixed wiring to BS7671 by a competent installer",
+      "Remote Floor Sensor for single-zone electric underfloor heating"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our resistive electric heating switch pick",
+      "recommendation": "We recommend the Wiser Electrical Heat Switch as our fixed-wired pick for resistive electric heaters, radiators and towel rails inside a Wiser system. We would choose the Smart Plug instead for a plug-in appliance that needs no fixed wiring.",
+      "bestFor": [
+        "Electric radiators and towel rails",
+        "Single-zone electric underfloor heating with floor sensor",
+        "Mesh range extension"
+      ],
+      "notFor": [
+        "Non-resistive or over-limit loads",
+        "Homes without hub and room thermostat",
+        "Plug-in appliances better served by Smart Plug"
+      ]
+    },
+    "strengths": [
+      "High resistive load capacity",
+      "Range extender and mesh node",
+      "IP44 only when sealed with sealant per Drayton",
+      "App scheduling through Wiser"
+    ],
+    "considerations": [
+      "Fixed wiring required",
+      "Room thermostat is mandatory",
+      "IP44 depends on correct sealing"
+    ],
+    "faqs": [
+      {
+        "question": "What loads does it suit?",
+        "answer": "Resistive electric heaters, radiators and towel rails up to 16 A and 3680 W."
+      },
+      {
+        "question": "What else is required?",
+        "answer": "A Wiser Hub or HubR and a Smart Room Thermostat; electric underfloor heating also needs the Remote Floor Sensor."
+      },
+      {
+        "question": "Is it weatherproof?",
+        "answer": "IP44 only with sealant applied as Drayton directs."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Dimensions",
+        "value": "161 x 65 x 30 mm"
+      },
+      {
+        "label": "Load",
+        "value": "Resistive up to 16 A, 3680 W"
+      },
+      {
+        "label": "Switch",
+        "value": "SPST"
+      },
+      {
+        "label": "Power",
+        "value": "230 V"
+      },
+      {
+        "label": "Protection",
+        "value": "IP44 only with sealant"
+      },
+      {
+        "label": "SKU",
+        "value": "WE714U1A0902"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Drayton Wiser official product page",
+        "url": "https://wiser.draytoncontrols.co.uk/products/electrical-heat-switch",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://wiser.draytoncontrols.co.uk/cdn/shop/files/Shopify_-_EHS_-_angled_1.png?v=1774279265&width=2048",
+      "alt": "Drayton Wiser Electrical Heat Switch, angled view",
+      "sourceUrl": "https://wiser.draytoncontrols.co.uk/products/electrical-heat-switch"
+    }
+  },
+  {
+    "slug": "drayton-wiser-underfloor-heating-controller",
+    "title": "Drayton Wiser Smart Underfloor Heating Controller",
+    "brandSlug": "drayton-wiser",
+    "productTypeSlug": "smart-thermostat",
+    "modelNumber": "Underfloor Heating Controller",
+    "summary": "We recommend the Wiser Underfloor Heating Controller as our wet underfloor heating pick for up to six zones in a Wiser system. We would choose the Electrical Heat Switch instead for a single electric underfloor zone.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Drayton requires a Wiser Hub or HubR for water-based underfloor heating, with up to 6 zones, 6 room thermostat inputs and 14 thermal actuator outputs using TS Ultra actuators sold separately. Boiler and pump contacts, actuator type and fixed wiring are mandatory installer checks; Drayton recommends an installer. Second-generation hubs bridge Wiser Zigbee devices into Matter, but an always-on Matter controller is still required. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Wiser Hub or HubR",
+      "Wet underfloor heating manifold and TS Ultra actuators",
+      "Room thermostats for zones",
+      "Fixed wiring by installer"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our multi-zone wet underfloor pick",
+      "recommendation": "We recommend the Wiser Underfloor Heating Controller as our wet underfloor heating pick for up to six zones in a Wiser system. We would choose the Electrical Heat Switch instead for a single electric underfloor zone.",
+      "bestFor": [
+        "Up to 6 wet underfloor zones",
+        "Boiler and pump contacts",
+        "Cooling with a reversible heat pump per Drayton"
+      ],
+      "notFor": [
+        "Electric underfloor heating",
+        "Homes without a Wiser hub",
+        "DIY wiring beyond competence"
+      ]
+    },
+    "strengths": [
+      "14 thermal actuator outputs",
+      "Remote floor sensor input",
+      "Up to 3 controllers per system",
+      "Zone control through Wiser app"
+    ],
+    "considerations": [
+      "Actuators sold separately",
+      "Installer recommended",
+      "Fixed wiring required"
+    ],
+    "faqs": [
+      {
+        "question": "How many zones can it run?",
+        "answer": "Up to 6 zones, with 6 room thermostat inputs and 14 actuator outputs."
+      },
+      {
+        "question": "Which actuators does it need?",
+        "answer": "TS Ultra thermal actuators, sold separately."
+      },
+      {
+        "question": "Is it for electric underfloor heating?",
+        "answer": "No, it is for water-based systems; use the Electrical Heat Switch route for a single electric zone."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Dimensions",
+        "value": "305 x 90 x 65 mm"
+      },
+      {
+        "label": "Zones",
+        "value": "Up to 6"
+      },
+      {
+        "label": "Actuator outputs",
+        "value": "14, TS Ultra actuators sold separately"
+      },
+      {
+        "label": "Power",
+        "value": "230 V"
+      },
+      {
+        "label": "Switch rating",
+        "value": "3.15 A"
+      },
+      {
+        "label": "Protection",
+        "value": "IP30"
+      },
+      {
+        "label": "SKU",
+        "value": "WF762F1A0902"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Drayton Wiser official product page",
+        "url": "https://wiser.draytoncontrols.co.uk/products/underfloor-heating-controller",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://wiser.draytoncontrols.co.uk/cdn/shop/files/Shopify_-_UFH_-_front.png?v=1751492020&width=2048",
+      "alt": "Drayton Wiser Smart Underfloor Heating Controller, front view",
+      "sourceUrl": "https://wiser.draytoncontrols.co.uk/products/underfloor-heating-controller"
+    }
+  },
+  {
+    "slug": "drayton-wiser-temperature-humidity-sensor",
+    "title": "Drayton Wiser Temperature and Humidity Sensor",
+    "brandSlug": "drayton-wiser",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "Temperature & Humidity Sensor",
+    "summary": "We recommend the Wiser Temperature and Humidity Sensor as our compact sensing pick for a second-generation Wiser system, as an alternative to a full room thermostat where only readings and automations are needed. We would choose the Smart Room Thermostat instead for local display and override.",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "matter"
+    ],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Drayton requires any second-generation Wiser Hub. Battery type must be confirmed on the unit, as Drayton product material lists a 3 V CR2032 while a kit page has listed CR2450. Second-generation hubs bridge Wiser Zigbee devices into Matter, but an always-on Matter controller is still required. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Second-generation Wiser Hub",
+      "Wiser app",
+      "Screw or adhesive mounting position",
+      "Battery type confirmed on the unit"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our compact temperature and humidity sensing pick",
+      "recommendation": "We recommend the Wiser Temperature and Humidity Sensor as our compact sensing pick for a second-generation Wiser system, as an alternative to a full room thermostat where only readings and automations are needed. We would choose the Smart Room Thermostat instead for local display and override.",
+      "bestFor": [
+        "Room readings without a full thermostat",
+        "Automations and Moments triggers",
+        "Matter exposure via second-generation hub"
+      ],
+      "notFor": [
+        "First-generation hub systems",
+        "Rooms needing local display and override",
+        "Anyone expecting boiler control from the sensor alone"
+      ]
+    },
+    "strengths": [
+      "Small 46 mm square format",
+      "Temperature and humidity in one sensor",
+      "Screws or adhesive mounting",
+      "Zigbee 3.0"
+    ],
+    "considerations": [
+      "Second-generation hub required",
+      "Battery listing inconsistency must be checked",
+      "No local display"
+    ],
+    "faqs": [
+      {
+        "question": "Which hub does it need?",
+        "answer": "Any second-generation Wiser Hub."
+      },
+      {
+        "question": "What does it measure?",
+        "answer": "Temperature and humidity for app readings, automations and Moments."
+      },
+      {
+        "question": "Which battery does it use?",
+        "answer": "Confirm on the unit; Drayton product material lists 3 V CR2032 and a kit page has listed CR2450."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Dimensions",
+        "value": "46 x 46 x 15.4 mm"
+      },
+      {
+        "label": "Sensors",
+        "value": "Temperature and humidity"
+      },
+      {
+        "label": "Battery",
+        "value": "3 V CR2032 per product page; confirm on unit"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Zigbee 3.0"
+      },
+      {
+        "label": "Protection",
+        "value": "IP20"
+      },
+      {
+        "label": "SKU",
+        "value": "CCT596012"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Drayton Wiser official product page",
+        "url": "https://wiser.draytoncontrols.co.uk/products/wiser-temperature-and-humidity-sensor",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://wiser.draytoncontrols.co.uk/cdn/shop/files/1-TempSensorTHS-CCT596012-1500x1500.png?v=1792742716&width=1500",
+      "alt": "Drayton Wiser Temperature and Humidity Sensor",
+      "sourceUrl": "https://wiser.draytoncontrols.co.uk/products/wiser-temperature-and-humidity-sensor"
+    }
+  },
+  {
+    "slug": "drayton-wiser-motion-sensor",
+    "title": "Drayton Wiser Motion Sensor",
+    "brandSlug": "drayton-wiser",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "Motion Sensor",
+    "summary": "We recommend the Wiser Motion Sensor as our motion and light-level pick for automations in a second-generation Wiser system. We would choose a window and door sensor instead when the trigger should be opening rather than movement.",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "matter"
+    ],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Drayton requires a second-generation Wiser Hub, with sensitivity and luminance thresholds set in the app. Mounting position decides coverage: ceiling mounting gives a 360 degree, 4 m diameter area and wall mounting 90 to 110 degrees with a 5 m radius per Drayton. Second-generation hubs bridge Wiser Zigbee devices into Matter, but an always-on Matter controller is still required. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Second-generation Wiser Hub",
+      "Wiser app for sensitivity and light thresholds",
+      "Ceiling or wall mounting position",
+      "2 AAA batteries"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our motion and light automation pick",
+      "recommendation": "We recommend the Wiser Motion Sensor as our motion and light-level pick for automations in a second-generation Wiser system. We would choose a window and door sensor instead when the trigger should be opening rather than movement.",
+      "bestFor": [
+        "Lighting and heating automations",
+        "Motion plus light-level sensing",
+        "Ceiling or wall mounting"
+      ],
+      "notFor": [
+        "First-generation hub systems",
+        "Outdoor use",
+        "Opening detection better served by a contact sensor"
+      ]
+    },
+    "strengths": [
+      "Adjustable sensitivity and luminance thresholds",
+      "Screws or tape mounting",
+      "Zigbee connection to the hub"
+    ],
+    "considerations": [
+      "Second-generation hub required",
+      "Battery powered",
+      "Coverage depends on mounting"
+    ],
+    "faqs": [
+      {
+        "question": "Which hub does it need?",
+        "answer": "A second-generation Wiser Hub."
+      },
+      {
+        "question": "What coverage does Drayton list?",
+        "answer": "Ceiling: 360 degrees over a 4 m diameter. Wall: 90 to 110 degrees with a 5 m radius."
+      },
+      {
+        "question": "What does it sense besides motion?",
+        "answer": "Light level, with thresholds set in the app."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Dimensions",
+        "value": "70 x 70 x 26.6 mm"
+      },
+      {
+        "label": "Sensors",
+        "value": "Motion and light level"
+      },
+      {
+        "label": "Power",
+        "value": "2 x AAA batteries"
+      },
+      {
+        "label": "Ceiling coverage",
+        "value": "360 degrees, 4 m diameter"
+      },
+      {
+        "label": "Wall coverage",
+        "value": "90-110 degrees, 5 m radius"
+      },
+      {
+        "label": "SKU",
+        "value": "CCT595012"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Drayton Wiser official product page",
+        "url": "https://wiser.draytoncontrols.co.uk/products/wiser-motion-sensor",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://wiser.draytoncontrols.co.uk/cdn/shop/files/Motion_Sensor_Website_1500x1500_1.png?v=1786630513&width=1500",
+      "alt": "Drayton Wiser Motion Sensor",
+      "sourceUrl": "https://wiser.draytoncontrols.co.uk/products/wiser-motion-sensor"
+    }
+  },
+  {
+    "slug": "drayton-wiser-window-door-sensor",
+    "title": "Drayton Wiser Window and Door Sensor",
+    "brandSlug": "drayton-wiser",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "Window & Door Sensor",
+    "summary": "We recommend the Wiser Window and Door Sensor as our open-and-closed pick for heating-off automations and alerts in a second-generation Wiser system. We would choose the Motion Sensor instead for movement-based triggers.",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "matter"
+    ],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Drayton requires a second-generation Wiser Hub. The sensor and magnet must align on the window or door, and low-battery notifications come through the system. Second-generation hubs bridge Wiser Zigbee devices into Matter, but an always-on Matter controller is still required. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Second-generation Wiser Hub",
+      "Window or door with alignment space for sensor and magnet",
+      "Wiser app",
+      "3 V CR2450 battery"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our open-window heating automation pick",
+      "recommendation": "We recommend the Wiser Window and Door Sensor as our open-and-closed pick for heating-off automations and alerts in a second-generation Wiser system. We would choose the Motion Sensor instead for movement-based triggers.",
+      "bestFor": [
+        "Heating-off automations when windows open",
+        "Open and closed alerts",
+        "Low-battery notification"
+      ],
+      "notFor": [
+        "First-generation hub systems",
+        "Frames with no alignment space",
+        "Movement detection"
+      ]
+    },
+    "strengths": [
+      "Sensor and magnet pair",
+      "Screws or tape mounting",
+      "Zigbee connection to the hub"
+    ],
+    "considerations": [
+      "Second-generation hub required",
+      "Alignment-sensitive",
+      "Battery powered"
+    ],
+    "faqs": [
+      {
+        "question": "Which hub does it need?",
+        "answer": "A second-generation Wiser Hub."
+      },
+      {
+        "question": "What automations does it enable?",
+        "answer": "Open and closed alerts and heating-off automations per Drayton."
+      },
+      {
+        "question": "How is it powered?",
+        "answer": "A 3 V CR2450 battery."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Dimensions",
+        "value": "42 x 50 x 16.3 mm"
+      },
+      {
+        "label": "Sensor",
+        "value": "Open and closed contact with magnet"
+      },
+      {
+        "label": "Battery",
+        "value": "3 V CR2450"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Zigbee"
+      },
+      {
+        "label": "Protection",
+        "value": "IP20"
+      },
+      {
+        "label": "SKU",
+        "value": "CCT591012"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Drayton Wiser official product page",
+        "url": "https://wiser.draytoncontrols.co.uk/products/wiser-window-and-door-sensor",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://wiser.draytoncontrols.co.uk/cdn/shop/files/Window_Door_Sensor_Website_1500x1500_1.png?v=1786630601&width=1500",
+      "alt": "Drayton Wiser Window and Door Sensor",
+      "sourceUrl": "https://wiser.draytoncontrols.co.uk/products/wiser-window-and-door-sensor"
+    }
+  },
+  {
+    "slug": "drayton-wiser-water-leakage-sensor",
+    "title": "Drayton Wiser Water Leakage Sensor",
+    "brandSlug": "drayton-wiser",
+    "productTypeSlug": "leak-detector",
+    "modelNumber": "Water Leakage Sensor",
+    "summary": "We recommend the Wiser Water Leakage Sensor as our leak-alert pick under sinks, boilers and appliances in a second-generation Wiser system. We would choose a standalone audible alarm instead only if app alerts and automations are not wanted.",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "matter"
+    ],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Drayton requires a second-generation Wiser Hub for app alerts, while the audible alarm works standalone. Two sensing pads must sit where water would collect, and any shut-off automation needs a compatible controlled valve or switch. Second-generation hubs bridge Wiser Zigbee devices into Matter, but an always-on Matter controller is still required. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Second-generation Wiser Hub for app alerts",
+      "Placement where leaks collect",
+      "2 AAA batteries",
+      "Compatible shut-off device if automation is wanted"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our leak alert and automation pick",
+      "recommendation": "We recommend the Wiser Water Leakage Sensor as our leak-alert pick under sinks, boilers and appliances in a second-generation Wiser system. We would choose a standalone audible alarm instead only if app alerts and automations are not wanted.",
+      "bestFor": [
+        "App alerts plus audible alarm",
+        "Two sensing pads",
+        "Automations such as shut-off where compatible"
+      ],
+      "notFor": [
+        "First-generation hub systems expecting app alerts",
+        "Dry locations with no leak path",
+        "Anyone expecting the sensor itself to stop water"
+      ]
+    },
+    "strengths": [
+      "Audible alarm works standalone",
+      "IP44 protection",
+      "Zigbee connection to the hub"
+    ],
+    "considerations": [
+      "App alerts need the hub",
+      "Sensor detects, it does not shut off water alone",
+      "Battery powered"
+    ],
+    "faqs": [
+      {
+        "question": "Does it work without the hub?",
+        "answer": "The audible alarm works standalone; app alerts require a second-generation hub."
+      },
+      {
+        "question": "How does it sense water?",
+        "answer": "With two sensing pads placed where water would collect."
+      },
+      {
+        "question": "Can it shut off water?",
+        "answer": "Only through an automation with a compatible controlled valve or switch."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Dimensions",
+        "value": "66.7 x 70.8 x 19 mm"
+      },
+      {
+        "label": "Sensing",
+        "value": "Two sensing pads"
+      },
+      {
+        "label": "Power",
+        "value": "2 x AAA batteries"
+      },
+      {
+        "label": "Protection",
+        "value": "IP44"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Zigbee"
+      },
+      {
+        "label": "SKU",
+        "value": "CCT592012"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Drayton Wiser official product page",
+        "url": "https://wiser.draytoncontrols.co.uk/products/wiser-water-leakage-sensor",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://wiser.draytoncontrols.co.uk/cdn/shop/files/Water_Leakage_Sensor_Website_1500x1500_1.png?v=1786630752&width=1500",
+      "alt": "Drayton Wiser Water Leakage Sensor",
+      "sourceUrl": "https://wiser.draytoncontrols.co.uk/products/wiser-water-leakage-sensor"
+    }
+  },
+  {
+    "slug": "drayton-wiser-battery-smoke-alarm",
+    "title": "Drayton Wiser Battery Smoke Alarm",
+    "brandSlug": "drayton-wiser",
+    "productTypeSlug": "security-system",
+    "modelNumber": "Battery Smoke Alarm",
+    "summary": "We recommend the Wiser Battery Smoke Alarm as our connected smoke and heat alarm pick for a second-generation Wiser system where app notifications matter. We would choose mains interlinked alarms instead where building regulations or an installer specify them.",
+    "ecosystems": [],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Drayton requires a second-generation Wiser Hub for app notifications, while audible and visual alarm works standalone. Up to 40 alarms can network, and placement must follow smoke alarm guidance and local regulations; this profile does not replace installer or regulatory advice. Second-generation hubs bridge Wiser Zigbee devices into Matter, but an always-on Matter controller is still required. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Second-generation Wiser Hub for app notifications",
+      "Ceiling screw fixing in a compliant position",
+      "Wiser app for silence, status and history",
+      "Lithium 3 V battery"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our connected smoke and heat alarm pick",
+      "recommendation": "We recommend the Wiser Battery Smoke Alarm as our connected smoke and heat alarm pick for a second-generation Wiser system where app notifications matter. We would choose mains interlinked alarms instead where building regulations or an installer specify them.",
+      "bestFor": [
+        "Photoelectric smoke plus heat sensing",
+        "App notifications, silence, status and history",
+        "Up to 40 alarms networked"
+      ],
+      "notFor": [
+        "Homes where mains interlinked alarms are specified",
+        "First-generation hub systems expecting app alerts",
+        "Voice-assistant control expectations"
+      ]
+    },
+    "strengths": [
+      "EN14604:2005 and BS 5839 Grade F1 per Drayton",
+      "Audible and visual alarm standalone",
+      "Zigbee plus RF 868 MHz"
+    ],
+    "considerations": [
+      "App features need the hub",
+      "Placement rules still apply",
+      "Battery must be maintained"
+    ],
+    "faqs": [
+      {
+        "question": "Does it alarm without the hub?",
+        "answer": "Yes, audible and visual alarm works standalone; app notifications need a second-generation hub."
+      },
+      {
+        "question": "What does it detect?",
+        "answer": "Smoke by photoelectric sensor plus heat."
+      },
+      {
+        "question": "How many can network?",
+        "answer": "Up to 40 alarms per Drayton."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Dimensions",
+        "value": "89 x 89 x 33.5 mm"
+      },
+      {
+        "label": "Detection",
+        "value": "Photoelectric smoke and heat"
+      },
+      {
+        "label": "Standards",
+        "value": "EN14604:2005, BS 5839 Grade F1 per Drayton"
+      },
+      {
+        "label": "Battery",
+        "value": "Lithium 3 V"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Zigbee and RF 868 MHz"
+      },
+      {
+        "label": "Protection",
+        "value": "IP20"
+      },
+      {
+        "label": "SKU",
+        "value": "CCT599002"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Drayton Wiser official product page",
+        "url": "https://wiser.draytoncontrols.co.uk/products/wiser-battery-operated-smoke-alarm",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://wiser.draytoncontrols.co.uk/cdn/shop/files/Smoke_Alarm_Website_1500x1500_1.png?v=1786630328&width=1500",
+      "alt": "Drayton Wiser Battery Smoke Alarm",
+      "sourceUrl": "https://wiser.draytoncontrols.co.uk/products/wiser-battery-operated-smoke-alarm"
+    }
+  },
+  {
+    "slug": "drayton-wiser-power-micro-module",
+    "title": "Drayton Wiser Power Micro Module",
+    "brandSlug": "drayton-wiser",
+    "productTypeSlug": "smart-switch",
+    "modelNumber": "Power Micro Module",
+    "summary": "We recommend the Wiser Power Micro Module as our in-wall pick for fixed loads such as immersion heaters where energy monitoring and app control are wanted. We would choose the Smart Plug instead for a plug-in appliance.",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "matter"
+    ],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Drayton requires a second-generation Wiser Hub and fixed wiring to BS7671 in a wall box. Load type is mandatory: up to 3000 W resistive, 14 A resistive and 5 A inductive at cos phi 0.6, with a maximum of 20 modules per system. Second-generation hubs bridge Wiser Zigbee devices into Matter, but an always-on Matter controller is still required. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Second-generation Wiser Hub",
+      "Wall box space for the module",
+      "Fixed wiring to BS7671 by a competent installer",
+      "Load within resistive and inductive limits"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our fixed-load energy monitoring pick",
+      "recommendation": "We recommend the Wiser Power Micro Module as our in-wall pick for fixed loads such as immersion heaters where energy monitoring and app control are wanted. We would choose the Smart Plug instead for a plug-in appliance.",
+      "bestFor": [
+        "Immersion heaters and similar fixed loads",
+        "Energy monitoring in the app",
+        "Away Mode support"
+      ],
+      "notFor": [
+        "Plug-in appliances",
+        "Over-limit or unsuitable inductive loads",
+        "First-generation hub systems"
+      ]
+    },
+    "strengths": [
+      "Compact wall-box format",
+      "Energy monitoring",
+      "Up to 20 modules per system"
+    ],
+    "considerations": [
+      "Fixed wiring required",
+      "Load limits are strict",
+      "Second-generation hub required"
+    ],
+    "faqs": [
+      {
+        "question": "Which hub does it need?",
+        "answer": "A second-generation Wiser Hub."
+      },
+      {
+        "question": "What load can it switch?",
+        "answer": "Up to 3000 W resistive, 14 A resistive and 5 A inductive at cos phi 0.6 per Drayton."
+      },
+      {
+        "question": "Does it monitor energy?",
+        "answer": "Yes, energy monitoring is shown through the Wiser system."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Dimensions",
+        "value": "44 x 40 x 16.9 mm"
+      },
+      {
+        "label": "Load",
+        "value": "3000 W resistive; 14 A resistive, 5 A inductive cos phi 0.6"
+      },
+      {
+        "label": "Power",
+        "value": "230 V"
+      },
+      {
+        "label": "Protection",
+        "value": "IP20"
+      },
+      {
+        "label": "System limit",
+        "value": "Maximum 20 modules"
+      },
+      {
+        "label": "SKU",
+        "value": "CCTFR6730"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Drayton Wiser official product page",
+        "url": "https://wiser.draytoncontrols.co.uk/products/wiser-load-and-power-micro-module",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://wiser.draytoncontrols.co.uk/cdn/shop/files/Power_Micro_Module_CCTFR6730_Front_1500_3e71a20f-6381-4ef1-99c3-d0897cd7be48.png?v=1756844975&width=1500",
+      "alt": "Drayton Wiser Power Micro Module, front view",
+      "sourceUrl": "https://wiser.draytoncontrols.co.uk/products/wiser-load-and-power-micro-module"
+    }
+  },
+  {
+    "slug": "drayton-wiser-dimmer-micro-module",
+    "title": "Drayton Wiser Dimmer Micro Module",
+    "brandSlug": "drayton-wiser",
+    "productTypeSlug": "smart-dimmer",
+    "modelNumber": "Dimmer Micro Module",
+    "summary": "We recommend the Wiser Dimmer Micro Module as our in-wall dimming pick for dimmable LED lighting in a second-generation Wiser system, especially where no neutral is available. We would choose a smart bulb instead where the fitting and lamp can simply be replaced.",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "matter"
+    ],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Drayton requires a second-generation Wiser Hub, dimmable LED loads only, and fixed wiring in a backbox; no neutral is needed and a momentary switch gives in-room control. Lamp dimmability and load are mandatory checks. Second-generation hubs bridge Wiser Zigbee devices into Matter, but an always-on Matter controller is still required. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Second-generation Wiser Hub",
+      "Dimmable LED lighting load",
+      "Backbox space and fixed wiring to BS7671",
+      "Momentary switch for in-room control"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our no-neutral LED dimming pick",
+      "recommendation": "We recommend the Wiser Dimmer Micro Module as our in-wall dimming pick for dimmable LED lighting in a second-generation Wiser system, especially where no neutral is available. We would choose a smart bulb instead where the fitting and lamp can simply be replaced.",
+      "bestFor": [
+        "Dimmable LED circuits",
+        "No neutral required",
+        "In-room momentary switch control"
+      ],
+      "notFor": [
+        "Non-dimmable lamps",
+        "First-generation hub systems",
+        "Fittings better served by smart bulbs"
+      ]
+    },
+    "strengths": [
+      "Compact backbox module",
+      "App and automation dimming through Wiser",
+      "Zigbee connection to the hub"
+    ],
+    "considerations": [
+      "LED dimmable loads only",
+      "Fixed wiring required",
+      "Switch rating limits apply"
+    ],
+    "faqs": [
+      {
+        "question": "Which lamps does it suit?",
+        "answer": "Dimmable LED lighting only per Drayton."
+      },
+      {
+        "question": "Does it need a neutral?",
+        "answer": "No, Drayton specifies no neutral needed."
+      },
+      {
+        "question": "Which hub does it need?",
+        "answer": "A second-generation Wiser Hub."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Dimensions",
+        "value": "45 x 45 x 18.4 mm"
+      },
+      {
+        "label": "Load",
+        "value": "Dimmable LED only"
+      },
+      {
+        "label": "Power",
+        "value": "230 V plus or minus 5%"
+      },
+      {
+        "label": "Switch rating",
+        "value": "1.3 A"
+      },
+      {
+        "label": "Protection",
+        "value": "IP20"
+      },
+      {
+        "label": "SKU",
+        "value": "CCT5010-0003"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Drayton Wiser official product page",
+        "url": "https://wiser.draytoncontrols.co.uk/products/wiser-lighting-dimmer-micro-module",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://wiser.draytoncontrols.co.uk/cdn/shop/files/MicroModuleDimmer-CCT5010-0003-renderresized.png?v=1754186022&width=994",
+      "alt": "Drayton Wiser Dimmer Micro Module official render",
+      "sourceUrl": "https://wiser.draytoncontrols.co.uk/products/wiser-lighting-dimmer-micro-module"
+    }
+  },
+  {
+    "slug": "drayton-wiser-shades-control-micro-module",
+    "title": "Drayton Wiser Shades Control Micro Module",
+    "brandSlug": "drayton-wiser",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "Shades Control Micro Module",
+    "summary": "We recommend the Wiser Shades Control Micro Module as our in-wall pick for mains motorised blinds, curtains, shutters and awnings in a second-generation Wiser system. We would choose a battery blind motor instead where mains wiring to the window is impractical.",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "matter"
+    ],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Drayton requires a second-generation Wiser Hub and mains motors with 3 to 4 wires (two drive wires plus neutral, some with earth), fitted behind a double push-button switch with calibration in the app. Motor wiring type is a mandatory check before ordering. Second-generation hubs bridge Wiser Zigbee devices into Matter, but an always-on Matter controller is still required. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Second-generation Wiser Hub",
+      "Mains motor with 3 to 4 wire control",
+      "Double push-button switch and backbox space",
+      "Fixed wiring and app calibration"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our mains blinds and shutters pick",
+      "recommendation": "We recommend the Wiser Shades Control Micro Module as our in-wall pick for mains motorised blinds, curtains, shutters and awnings in a second-generation Wiser system. We would choose a battery blind motor instead where mains wiring to the window is impractical.",
+      "bestFor": [
+        "Motorised blinds, curtains, shutters and awnings",
+        "Behind-switch installation",
+        "App calibration of travel"
+      ],
+      "notFor": [
+        "Battery-only blind motors",
+        "Motors without the required drive wiring",
+        "First-generation hub systems"
+      ]
+    },
+    "strengths": [
+      "Keeps wall switch control",
+      "Automations through Wiser",
+      "Zigbee connection to the hub"
+    ],
+    "considerations": [
+      "Motor wiring must match exactly",
+      "Fixed wiring required",
+      "Calibration needed after fitting"
+    ],
+    "faqs": [
+      {
+        "question": "Which motors does it suit?",
+        "answer": "Mains motors with 3 to 4 wires: two drive wires plus neutral, some with earth."
+      },
+      {
+        "question": "Where does it fit?",
+        "answer": "Behind a double push-button switch in the backbox."
+      },
+      {
+        "question": "Which hub does it need?",
+        "answer": "A second-generation Wiser Hub, with calibration in the app."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Motor",
+        "value": "Mains, 3-4 wires"
+      },
+      {
+        "label": "Power",
+        "value": "230 V"
+      },
+      {
+        "label": "Switch rating",
+        "value": "4 A, cos phi 0.6-1.0"
+      },
+      {
+        "label": "Protection",
+        "value": "IP20"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Zigbee"
+      },
+      {
+        "label": "SKU",
+        "value": "CCT5015-0002W"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Drayton Wiser official product page",
+        "url": "https://wiser.draytoncontrols.co.uk/products/wiser-blind-and-shades-control-micro-module",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://wiser.draytoncontrols.co.uk/cdn/shop/files/Micro_Module_Shades_Control_CCT5015_0002W_Front.png?v=1751491921&width=999",
+      "alt": "Drayton Wiser Shades Control Micro Module, front view",
+      "sourceUrl": "https://wiser.draytoncontrols.co.uk/products/wiser-blind-and-shades-control-micro-module"
+    }
+  },
+  {
+    "slug": "drayton-wiser-remote-floor-sensor",
+    "title": "Drayton Wiser Remote Floor Sensor",
+    "brandSlug": "drayton-wiser",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "Remote Floor Sensor",
+    "summary": "We recommend the Wiser Remote Floor Sensor as our required floor-temperature pick for a single electric underfloor heating zone using the Electrical Heat Switch. We would choose room sensing alone instead only where floor overheat protection is not required by the flooring or heating design.",
+    "ecosystems": [],
+    "protocols": [],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Drayton states this wired sensor must be used with the Electrical Heat Switch, Smart Room Thermostat and Wiser Hub for a single electric underfloor zone. It is not a standalone wireless sensor, and cable route and floor build-up are mandatory installation checks. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Electrical Heat Switch, Smart Room Thermostat and Wiser Hub",
+      "Single electric underfloor heating zone",
+      "4 m cable route planned in the floor build-up"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our electric underfloor floor-protection pick",
+      "recommendation": "We recommend the Wiser Remote Floor Sensor as our required floor-temperature pick for a single electric underfloor heating zone using the Electrical Heat Switch. We would choose room sensing alone instead only where floor overheat protection is not required by the flooring or heating design.",
+      "bestFor": [
+        "Floor overheat protection",
+        "Single-zone electric underfloor heating",
+        "Wired sensing with no battery"
+      ],
+      "notFor": [
+        "Standalone temperature sensing",
+        "Wet underfloor systems",
+        "Zones beyond a single electric circuit"
+      ]
+    },
+    "strengths": [
+      "NTC 33 kohm sensing element",
+      "4 m cable",
+      "No battery to maintain"
+    ],
+    "considerations": [
+      "Useless without the matching Wiser parts",
+      "Cable route must be planned before flooring",
+      "Wired only, no radio"
+    ],
+    "faqs": [
+      {
+        "question": "What must it be used with?",
+        "answer": "The Electrical Heat Switch, Smart Room Thermostat and Wiser Hub."
+      },
+      {
+        "question": "What does it protect?",
+        "answer": "It senses floor temperature for overheat protection in a single electric underfloor zone."
+      },
+      {
+        "question": "Is it wireless?",
+        "answer": "No. It is a wired sensor with a 4 m cable."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Cable",
+        "value": "4 m"
+      },
+      {
+        "label": "Sensor",
+        "value": "NTC 33 kohm"
+      },
+      {
+        "label": "Use",
+        "value": "Single electric underfloor zone"
+      },
+      {
+        "label": "Requires",
+        "value": "Electrical Heat Switch, Smart Room Thermostat, Wiser Hub"
+      },
+      {
+        "label": "Radio",
+        "value": "None, wired"
+      },
+      {
+        "label": "SKU",
+        "value": "193720"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Drayton Wiser official product page",
+        "url": "https://wiser.draytoncontrols.co.uk/products/remote-floor-sensor",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://wiser.draytoncontrols.co.uk/cdn/shop/files/Shopify_-_sensor_-_product_a894ab1c-0abe-4ef0-b66d-1fdadaa0928b.png?v=1751492047&width=2048",
+      "alt": "Drayton Wiser Remote Floor Sensor",
+      "sourceUrl": "https://wiser.draytoncontrols.co.uk/products/remote-floor-sensor"
+    }
+  }
+]

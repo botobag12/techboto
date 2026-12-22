@@ -1,0 +1,1080 @@
+[
+ {
+  "slug": "tado-wireless-smart-thermostat-x-2nd-gen",
+  "title": "tado Wireless Smart Thermostat X (2nd gen)",
+  "brandSlug": "tado",
+  "productTypeSlug": "smart-thermostat",
+  "modelNumber": "Wireless Smart Thermostat X (2nd gen)",
+  "summary": "We recommend the tado Wireless Smart Thermostat X (2nd gen) kit as our pick for UK homes without a wired room thermostat, because the Programmer X controls heating and hot water over Matter/Thread with OpenTherm or relay. We would choose the wired version instead if you already have thermostat wiring to reuse.",
+  "ecosystems": [
+   "matter",
+   "apple-home",
+   "alexa",
+   "google-home",
+   "smartthings"
+  ],
+  "protocols": [
+   "Matter",
+   "Thread",
+   "Wi-Fi (Programmer X)"
+  ],
+  "countriesAvailable": [
+   "GB"
+  ],
+  "compatibilityNotes": "tado states the UK wireless kit includes a Programmer with hot water control and OpenTherm, works with combi, system and conventional boilers via relay or OpenTherm, and the Wireless Receiver X acts as Thread border router so no Bridge X is needed. tado X is not compatible with V3+ or earlier devices in the same Home. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+  "setupRequirements": [
+   "Compatible boiler with relay or OpenTherm connection",
+   "Programmer X wired at the boiler",
+   "Wi-Fi, tado app and Thread border router function in the kit"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our wireless tado X pick for UK boiler homes",
+   "recommendation": "We recommend the tado Wireless Smart Thermostat X (2nd gen) kit as our pick for UK homes without a wired room thermostat, because the Programmer X controls heating and hot water over Matter/Thread with OpenTherm or relay. We would choose the wired version instead if you already have thermostat wiring to reuse.",
+   "bestFor": [
+    "Heating plus hot water cylinder control in the UK kit",
+    "Matter over Thread with major ecosystems",
+    "USB-C rechargeable thermostat, over a year per charge per tado"
+   ],
+   "notFor": [
+    "Homes with V3+ devices they want in the same Home",
+    "Non-OpenTherm modulating boilers without relay option",
+    "Electric-only heating"
+   ]
+  },
+  "strengths": [
+   "17.8 mm thin thermostat with LED display and light ring",
+   "Boost Hot Water from the receiver for 60 minutes",
+   "Works with other tado X room devices"
+  ],
+  "considerations": [
+   "Boiler wiring at the programmer must be correct",
+   "X and V3+ cannot share a Home",
+   "Some features need tado subscriptions"
+  ],
+  "faqs": [
+   {
+    "question": "Do I need a Bridge X?",
+    "answer": "No. tado states the Wireless Receiver X in the kit acts as Thread border router."
+   },
+   {
+    "question": "Does it control hot water?",
+    "answer": "The UK kit's Programmer X controls heating and a hot water cylinder."
+   },
+   {
+    "question": "Is it compatible with V3+?",
+    "answer": "No. tado X and V3+ cannot be used in the same Home."
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Control",
+    "value": "Heating and hot water (UK Programmer X kit)"
+   },
+   {
+    "label": "Boiler link",
+    "value": "Relay or OpenTherm"
+   },
+   {
+    "label": "Protocol",
+    "value": "Matter over Thread; Wi-Fi via receiver"
+   },
+   {
+    "label": "Thermostat",
+    "value": "17.8 mm, LED display, interactive light ring"
+   },
+   {
+    "label": "Battery",
+    "value": "USB-C rechargeable, over 1 year per charge per tado"
+   },
+   {
+    "label": "Border router",
+    "value": "Wireless Receiver X included in kit"
+   }
+  ],
+  "sources": [
+   {
+    "title": "tado X devices help",
+    "url": "https://help.tado.com/en/articles/8925897-what-are-the-individual-tado-x-devices-used-for",
+    "official": true
+   },
+   {
+    "title": "tado X compatibility help",
+    "url": "https://help.tado.com/en/articles/9263876-is-tado-x-compatible-with-other-tado-product-lines",
+    "official": true
+   },
+   {
+    "title": "tado Smart Thermostat X (2nd gen) launch",
+    "url": "https://www.tado.com/en/press/tado-presents-new-smart-thermostat-x-2nd-gen-its-thinnest-and-most-intuitive-thermostat-yet",
+    "official": true
+   }
+  ],
+  "image": {
+   "url": "https://shop.tado.com/cdn/shop/files/eu_wireless_smart_thermostat_x2_srt_product_1x1_684335a4-f43e-4049-842b-033f36397425.webp?v=1788773475&width=666",
+   "alt": "tado Wireless Smart Thermostat X (2nd gen) (official tado shop image)",
+   "sourceUrl": "https://shop.tado.com/en-gb"
+  }
+ },
+ {
+  "slug": "tado-wired-smart-thermostat-x-1st-gen",
+  "title": "tado Wired Smart Thermostat X (1st gen)",
+  "brandSlug": "tado",
+  "productTypeSlug": "smart-thermostat",
+  "modelNumber": "Wired Smart Thermostat X (1st gen)",
+  "summary": "We recommend the tado Wired Smart Thermostat X (1st gen) only if you are expanding an existing tado X setup or find it as the wired option, because the 2nd gen is thinner with USB-C recharging. For a new wired install we would choose the 2nd gen first, while checking relay/OpenTherm boiler compatibility either way.",
+  "ecosystems": [
+   "matter",
+   "apple-home",
+   "alexa",
+   "google-home",
+   "smartthings"
+  ],
+  "protocols": [
+   "Matter",
+   "Thread"
+  ],
+  "countriesAvailable": [
+   "GB"
+  ],
+  "compatibilityNotes": "tado states the wired Smart Thermostat X replaces hardwired room thermostats including underfloor heating controls, connects to boilers via relay or OpenTherm, and needs a Thread border router such as Bridge X unless one already exists. tado X (1st and 2nd gen) work together, but X is not compatible with V3+ in the same Home. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+  "setupRequirements": [
+   "Existing wired room thermostat wiring",
+   "Thread border router (Bridge X or compatible)",
+   "Relay or OpenTherm boiler/underfloor system"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our wired tado X option, 2nd gen preferred for new installs",
+   "recommendation": "We recommend the tado Wired Smart Thermostat X (1st gen) only if you are expanding an existing tado X setup or find it as the wired option, because the 2nd gen is thinner with USB-C recharging. For a new wired install we would choose the 2nd gen first, while checking relay/OpenTherm boiler compatibility either way.",
+   "bestFor": [
+    "Replaces wired room thermostats and underfloor controls",
+    "Matter over Thread ecosystem support",
+    "Works with 2nd gen X devices in the same Home"
+   ],
+   "notFor": [
+    "New installs where 2nd gen is available",
+    "V3+ homes wanting one shared Home",
+    "Homes without a Thread border router"
+   ]
+  },
+  "strengths": [
+   "Room temperature control with tado app scheduling",
+   "Combines with radiator thermostats and sensors",
+   "IP30 rating per tado shop FAQ"
+  ],
+  "considerations": [
+   "Needs a border router",
+   "Older generation than the current 2nd gen",
+   "Boiler interface must be relay or OpenTherm"
+  ],
+  "faqs": [
+   {
+    "question": "Does it need a Bridge X?",
+    "answer": "Yes, unless you already have a compatible Thread border router."
+   },
+   {
+    "question": "Does 1st gen work with 2nd gen X?",
+    "answer": "Yes, tado states X 1st and 2nd gen devices work together in the same Home."
+   },
+   {
+    "question": "What boilers suit it?",
+    "answer": "Boilers with relay or OpenTherm connection; other modulating types may not be compatible."
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Install",
+    "value": "Replaces wired room thermostat"
+   },
+   {
+    "label": "Boiler link",
+    "value": "Relay or OpenTherm"
+   },
+   {
+    "label": "Protocol",
+    "value": "Matter over Thread"
+   },
+   {
+    "label": "Border router",
+    "value": "Bridge X or compatible required"
+   },
+   {
+    "label": "Rating",
+    "value": "IP30 per tado"
+   },
+   {
+    "label": "Generation",
+    "value": "tado X 1st gen; works with 2nd gen X"
+   }
+  ],
+  "sources": [
+   {
+    "title": "tado X devices help",
+    "url": "https://help.tado.com/en/articles/8925897-what-are-the-individual-tado-x-devices-used-for",
+    "official": true
+   },
+   {
+    "title": "tado X compatibility help",
+    "url": "https://help.tado.com/en/articles/9263876-is-tado-x-compatible-with-other-tado-product-lines",
+    "official": true
+   }
+  ],
+  "image": {
+   "url": "https://shop.tado.com/cdn/shop/files/smart_thermostat_x_packaging_contents_0940_00_afa85683-d99a-4b38-93c8-04a0e43423aa.jpg?v=1762160038&width=750",
+   "alt": "tado Wired Smart Thermostat X packaging contents (official tado shop image)",
+   "sourceUrl": "https://shop.tado.com/en-gb"
+  }
+ },
+ {
+  "slug": "tado-wireless-temperature-sensor-x-2nd-gen",
+  "title": "tado Wireless Temperature Sensor X (2nd gen)",
+  "brandSlug": "tado",
+  "productTypeSlug": "smart-sensor",
+  "modelNumber": "Wireless Temperature Sensor X (2nd gen)",
+  "summary": "We recommend the tado Wireless Temperature Sensor X (2nd gen) as our pick for measuring the room you actually sit in within a tado X system, because tado positions it as the reference temperature device for radiator or boiler control. We would not choose it alone, since it needs tado X heating devices and a Thread border router to act on its readings.",
+  "ecosystems": [
+   "matter",
+   "apple-home",
+   "alexa",
+   "google-home",
+   "smartthings"
+  ],
+  "protocols": [
+   "Matter",
+   "Thread"
+  ],
+  "countriesAvailable": [
+   "GB"
+  ],
+  "compatibilityNotes": "tado states room control devices require a Thread border router such as Bridge X, Heat Pump Optimizer X or Wireless Receiver X, are Matter-enabled for Alexa, Apple Home, Google Home and SmartThings, and only one reference temperature device is allowed per room in the app. Not compatible with V3+ in the same Home. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+  "setupRequirements": [
+   "tado X heating devices to control",
+   "Thread border router",
+   "tado app; one reference device per room"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our tado X reference-sensor pick, X system permitting",
+   "recommendation": "We recommend the tado Wireless Temperature Sensor X (2nd gen) as our pick for measuring the room you actually sit in within a tado X system, because tado positions it as the reference temperature device for radiator or boiler control. We would not choose it alone, since it needs tado X heating devices and a Thread border router to act on its readings.",
+   "bestFor": [
+    "Place it where comfort matters, not at the radiator",
+    "Matter accessory in major ecosystems",
+    "Pairs with radiator thermostats and thermostats X"
+   ],
+   "notFor": [
+    "Standalone temperature logging",
+    "V3+ systems",
+    "Rooms already using another reference device"
+   ]
+  },
+  "strengths": [
+   "Improves room temperature accuracy for control",
+   "Works best combined with other tado X devices",
+   "2nd gen design matches current X range"
+  ],
+  "considerations": [
+   "Needs border router and X heating devices",
+   "One reference device per room limit",
+   "Humidity/other data depends on app features"
+  ],
+  "faqs": [
+   {
+    "question": "Does it control heating by itself?",
+    "answer": "No, it provides temperature data to tado X devices that control the heating."
+   },
+   {
+    "question": "Does it need a Bridge X?",
+    "answer": "It needs a Thread border router, which can be Bridge X, Wireless Receiver X, Heat Pump Optimizer X or a compatible third-party router."
+   },
+   {
+    "question": "Can a room have two reference sensors?",
+    "answer": "tado allows one reference temperature device per room in the app."
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Measures",
+    "value": "Room temperature for tado X control"
+   },
+   {
+    "label": "Protocol",
+    "value": "Matter over Thread"
+   },
+   {
+    "label": "Border router",
+    "value": "Required (Bridge X or compatible)"
+   },
+   {
+    "label": "Ecosystems",
+    "value": "Alexa, Apple Home, Google Home, SmartThings via Matter"
+   },
+   {
+    "label": "Limit",
+    "value": "One reference device per room"
+   },
+   {
+    "label": "Generation",
+    "value": "tado X 2nd gen"
+   }
+  ],
+  "sources": [
+   {
+    "title": "tado X devices help",
+    "url": "https://help.tado.com/en/articles/8925897-what-are-the-individual-tado-x-devices-used-for",
+    "official": true
+   },
+   {
+    "title": "tado X compatibility help",
+    "url": "https://help.tado.com/en/articles/9263876-is-tado-x-compatible-with-other-tado-product-lines",
+    "official": true
+   }
+  ],
+  "image": {
+   "url": "https://shop.tado.com/cdn/shop/files/wireless_temperature_sensor_x2_product_1x1_1326_20_1.webp?v=1786454635&width=533",
+   "alt": "tado Wireless Temperature Sensor X (2nd gen) (official tado shop image)",
+   "sourceUrl": "https://shop.tado.com/en-gb"
+  }
+ },
+ {
+  "slug": "tado-bridge-x",
+  "title": "tado Bridge X",
+  "brandSlug": "tado",
+  "productTypeSlug": "smart-hub",
+  "modelNumber": "Bridge X",
+  "summary": "We recommend the tado Bridge X as our pick when a tado X system has no Thread border router, because tado requires one for wired thermostat and radiator thermostat X devices to reach the app. We would skip it if your Wireless Receiver X, Heat Pump Optimizer X or existing compatible border router already covers the home.",
+  "ecosystems": [],
+  "protocols": [
+   "Thread",
+   "Wi-Fi"
+  ],
+  "countriesAvailable": [
+   "GB"
+  ],
+  "compatibilityNotes": "tado states Bridge X plugs into an outlet, connects to the router via Wi-Fi, supports up to 20 devices per Thread border router, and multiple Bridge X units can extend range. Bridge X has no Matter code and does not appear as a controllable device in Matter apps; it enables communication for room devices. Not compatible with V3+. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+  "setupRequirements": [
+   "Mains outlet near router coverage",
+   "Wi-Fi network",
+   "tado X room devices to connect"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our tado X border-router pick when none exists",
+   "recommendation": "We recommend the tado Bridge X as our pick when a tado X system has no Thread border router, because tado requires one for wired thermostat and radiator thermostat X devices to reach the app. We would skip it if your Wireless Receiver X, Heat Pump Optimizer X or existing compatible border router already covers the home.",
+   "bestFor": [
+    "Enables app and Matter communication for X room devices",
+    "Up to 20 devices per border router per tado",
+    "Add more units to extend Thread range"
+   ],
+   "notFor": [
+    "Homes already covered by another border router",
+    "V3+ systems",
+    "Anyone expecting it to appear as a Matter device"
+   ]
+  },
+  "strengths": [
+   "WPS button and Wi-Fi signal LEDs",
+   "Simple plug-in install",
+   "Works alongside other X border routers"
+  ],
+  "considerations": [
+   "No Matter code; not a controllable accessory",
+   "Device-per-router limit applies",
+   "Placement affects Thread stability"
+  ],
+  "faqs": [
+   {
+    "question": "Do I always need a Bridge X?",
+    "answer": "No, only if no compatible Thread border router already covers your tado X devices."
+   },
+   {
+    "question": "How many devices per Bridge X?",
+    "answer": "tado states up to 20 devices per Thread border router."
+   },
+   {
+    "question": "Does it appear in Apple Home?",
+    "answer": "No, tado states Bridge X enables other devices but does not appear as a controllable device."
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Role",
+    "value": "Thread border router for tado X"
+   },
+   {
+    "label": "Uplink",
+    "value": "Wi-Fi to home router"
+   },
+   {
+    "label": "Capacity",
+    "value": "Up to 20 devices per border router"
+   },
+   {
+    "label": "Power",
+    "value": "Mains outlet plug-in"
+   },
+   {
+    "label": "Controls",
+    "value": "Main/WPS button, power and Wi-Fi LEDs"
+   },
+   {
+    "label": "Matter",
+    "value": "No Matter code; enables room devices"
+   }
+  ],
+  "sources": [
+   {
+    "title": "tado X devices help",
+    "url": "https://help.tado.com/en/articles/8925897-what-are-the-individual-tado-x-devices-used-for",
+    "official": true
+   },
+   {
+    "title": "tado X compatibility help",
+    "url": "https://help.tado.com/en/articles/9263876-is-tado-x-compatible-with-other-tado-product-lines",
+    "official": true
+   },
+   {
+    "title": "tado shop FAQ",
+    "url": "https://shop.tado.com/en/pages/faq",
+    "official": true
+   }
+  ],
+  "image": {
+   "url": "https://shop.tado.com/cdn/shop/files/bridge_x_product_1x1_0889_02.jpg?v=1715854419&width=533",
+   "alt": "tado Bridge X (official tado shop image)",
+   "sourceUrl": "https://shop.tado.com/en-gb"
+  }
+ },
+ {
+  "slug": "tado-wireless-receiver-x",
+  "title": "tado Wireless Receiver X",
+  "brandSlug": "tado",
+  "productTypeSlug": "home-automation-device",
+  "modelNumber": "Wireless Receiver X",
+  "summary": "We recommend the tado Wireless Receiver X as our pick for boiler-side control in a wireless tado X setup, because it controls heating or heating plus hot water and doubles as the Thread border router. We would choose a wired thermostat instead if your existing wired thermostat position already suits the room.",
+  "ecosystems": [],
+  "protocols": [
+   "Thread",
+   "Wi-Fi"
+  ],
+  "countriesAvailable": [
+   "GB"
+  ],
+  "compatibilityNotes": "tado states Wireless Receiver X can replace most boiler controllers or connect to a boiler without one, works with Wireless Temperature Sensor X for room temperature, and the UK Programmer version adds hot water control and OpenTherm. It has no Matter code and is not compatible with V3+ devices in the same Home. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+  "setupRequirements": [
+   "Boiler or zone valve wiring at the receiver position",
+   "Wireless Temperature Sensor X or thermostat X for room sensing",
+   "Wi-Fi and tado app"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our boiler-side tado X pick for wireless setups",
+   "recommendation": "We recommend the tado Wireless Receiver X as our pick for boiler-side control in a wireless tado X setup, because it controls heating or heating plus hot water and doubles as the Thread border router. We would choose a wired thermostat instead if your existing wired thermostat position already suits the room.",
+   "bestFor": [
+    "Heating or heating plus hot water control by version",
+    "Built-in Thread border router, no Bridge X needed",
+    "Boost Hot Water button on UK programmer version"
+   ],
+   "notFor": [
+    "V3+ systems",
+    "Homes preferring a wired room thermostat",
+    "Boilers without relay/OpenTherm interface"
+   ]
+  },
+  "strengths": [
+   "Communicates with wireless sensor for room control",
+   "Up to 20 devices per border router",
+   "UK and EU versions for different systems"
+  ],
+  "considerations": [
+   "Correct version (UK programmer vs EU receiver) matters",
+   "Boiler wiring must be done correctly",
+   "No Matter code; not directly controllable in Matter apps"
+  ],
+  "faqs": [
+   {
+    "question": "Does it replace a Bridge X?",
+    "answer": "Yes, tado states Wireless Receiver X acts as a Thread border router."
+   },
+   {
+    "question": "Does it control hot water?",
+    "answer": "The UK Programmer version controls heating and hot water; check your version."
+   },
+   {
+    "question": "What senses room temperature?",
+    "answer": "A Wireless Temperature Sensor X or Smart Thermostat X in the living area."
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Role",
+    "value": "Boiler/zone control plus Thread border router"
+   },
+   {
+    "label": "Versions",
+    "value": "UK Programmer with hot water/OpenTherm; EU Wireless Receiver"
+   },
+   {
+    "label": "Protocol",
+    "value": "Thread to room devices, Wi-Fi uplink"
+   },
+   {
+    "label": "Capacity",
+    "value": "Up to 20 devices per border router"
+   },
+   {
+    "label": "Hot water",
+    "value": "UK version; 60-minute Boost Hot Water"
+   },
+   {
+    "label": "Matter",
+    "value": "No Matter code"
+   }
+  ],
+  "sources": [
+   {
+    "title": "tado X devices help",
+    "url": "https://help.tado.com/en/articles/8925897-what-are-the-individual-tado-x-devices-used-for",
+    "official": true
+   },
+   {
+    "title": "tado X compatibility help",
+    "url": "https://help.tado.com/en/articles/9263876-is-tado-x-compatible-with-other-tado-product-lines",
+    "official": true
+   }
+  ],
+  "image": {
+   "url": "https://shop.tado.com/cdn/shop/files/eu_wireless_receiver_x_product_product_1x1_f09a3dff-d795-43c8-b5fb-abe417d1b721.webp?v=1768319613",
+   "alt": "tado Wireless Receiver X, EU version shown (official tado shop image)",
+   "sourceUrl": "https://shop.tado.com/en-gb"
+  }
+ },
+ {
+  "slug": "tado-heat-pump-optimizer-x",
+  "title": "tado Heat Pump Optimizer X",
+  "brandSlug": "tado",
+  "productTypeSlug": "smart-thermostat",
+  "modelNumber": "Heat Pump Optimizer X",
+  "summary": "We recommend the tado Heat Pump Optimizer X as our pick only after confirming your hydronic heat pump brand is on tado's compatible list, because that check decides everything. Where compatible, it adds app scheduling for heating and hot water and acts as the Thread border router; we would not choose it for air-to-air heat pumps or unlisted models.",
+  "ecosystems": [],
+  "protocols": [
+   "Thread",
+   "Wi-Fi"
+  ],
+  "countriesAvailable": [
+   "GB"
+  ],
+  "compatibilityNotes": "tado states Heat Pump Optimizer X connects directly to a compatible hydronic heat pump, controls heating and hot water schedules, can work alone or with tado X room devices, and replaces Bridge X as border router. The existing heat pump controller is still used for cooling, and Balance subscription features are separate. Brand compatibility must be checked; unlisted models are Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+  "setupRequirements": [
+   "Compatible hydronic heat pump brand/model",
+   "Wi-Fi coverage at the heat pump",
+   "tado app; optional X room devices"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our heat-pump pick only for listed compatible models",
+   "recommendation": "We recommend the tado Heat Pump Optimizer X as our pick only after confirming your hydronic heat pump brand is on tado's compatible list, because that check decides everything. Where compatible, it adds app scheduling for heating and hot water and acts as the Thread border router; we would not choose it for air-to-air heat pumps or unlisted models.",
+   "bestFor": [
+    "Heating and hot water scheduling from the tado app",
+    "Doubles as Thread border router",
+    "Works with or without X room devices"
+   ],
+   "notFor": [
+    "Air-to-air heat pumps",
+    "Unlisted heat pump brands",
+    "Anyone expecting it to replace cooling control"
+   ]
+  },
+  "strengths": [
+   "Boost heating or hot water on demand",
+   "Optional Balance tariff optimisation subscription",
+   "Specialised settings in the tado app"
+  ],
+  "considerations": [
+   "Brand compatibility is decisive and must be checked",
+   "Cooling still uses the heat pump's own controller",
+   "Wi-Fi at the plant location can be weak"
+  ],
+  "faqs": [
+   {
+    "question": "Which heat pumps work?",
+    "answer": "Compatible hydronic models from brands tado lists; check your exact model before buying."
+   },
+   {
+    "question": "Do I need a Bridge X too?",
+    "answer": "No, Heat Pump Optimizer X works as the Thread border router."
+   },
+   {
+    "question": "Does it control cooling?",
+    "answer": "tado states you still use the existing heat pump controller for cooling."
+   }
+  ],
+  "specifications": [
+   {
+    "label": "System",
+    "value": "Compatible hydronic heat pumps"
+   },
+   {
+    "label": "Control",
+    "value": "Heating and hot water schedules, boost"
+   },
+   {
+    "label": "Protocol",
+    "value": "Thread border router plus Wi-Fi"
+   },
+   {
+    "label": "Room devices",
+    "value": "Optional tado X thermostats/sensors"
+   },
+   {
+    "label": "Cooling",
+    "value": "Via existing heat pump controller"
+   },
+   {
+    "label": "Matter",
+    "value": "No Matter code; enables room devices"
+   }
+  ],
+  "sources": [
+   {
+    "title": "tado X devices help",
+    "url": "https://help.tado.com/en/articles/8925897-what-are-the-individual-tado-x-devices-used-for",
+    "official": true
+   },
+   {
+    "title": "tado X compatibility help",
+    "url": "https://help.tado.com/en/articles/9263876-is-tado-x-compatible-with-other-tado-product-lines",
+    "official": true
+   },
+   {
+    "title": "tado compatibility",
+    "url": "https://www.tado.com/en/products/compatibility",
+    "official": true
+   }
+  ],
+  "image": {
+   "url": "https://shop.tado.com/cdn/shop/files/heat_pump_optimizer_x_packaging_contents_0934_00.jpg?v=1757573305&width=1946",
+   "alt": "tado Heat Pump Optimizer X packaging contents (official tado shop image)",
+   "sourceUrl": "https://shop.tado.com/en-gb"
+  }
+ },
+ {
+  "slug": "tado-smart-ac-control",
+  "title": "tado Smart AC Control",
+  "brandSlug": "tado",
+  "productTypeSlug": "smart-controller",
+  "modelNumber": "Smart AC Control",
+  "summary": "We recommend the tado Smart AC Control V3+ as our pick for app control of an infrared air conditioner or air-to-air heat pump, provided its remote has a full-state display. We would not choose it for radio-frequency remotes or in an account home that includes tado X products, which tado states cannot be combined.",
+  "ecosystems": [
+   "apple-home",
+   "alexa",
+   "google-home"
+  ],
+  "protocols": [
+   "Wi-Fi",
+   "Infrared"
+  ],
+  "countriesAvailable": [
+   "GB"
+  ],
+  "compatibilityNotes": "tado states Smart AC Control V3+ works with most air conditioners whose infrared remote displays current settings, connects directly to Wi-Fi with no extra wiring, and replaces the IR remote. RF remotes are incompatible, synchronisation can be lost if the original remote is used, and it cannot be used in a Home containing tado X products. Oldest V1/V2 models are not HomeKit compatible. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+  "setupRequirements": [
+   "Air conditioner with full-state display infrared remote",
+   "Wi-Fi and tado app",
+   "Line of sight for infrared control"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our IR air-conditioning pick, remote type permitting",
+   "recommendation": "We recommend the tado Smart AC Control V3+ as our pick for app control of an infrared air conditioner or air-to-air heat pump, provided its remote has a full-state display. We would not choose it for radio-frequency remotes or in an account home that includes tado X products, which tado states cannot be combined.",
+   "bestFor": [
+    "App, schedule and geofencing control without wiring",
+    "Works with Alexa, Apple Home and Google Home on V3+",
+    "Heating and cooling control for air-to-air heat pumps"
+   ],
+   "notFor": [
+    "RF-remote air conditioners",
+    "Homes with tado X in the same Home",
+    "Remotes without a settings display"
+   ]
+  },
+  "strengths": [
+   "Replaces the handheld remote",
+   "Climate Assist and scheduling in app",
+   "No installation wiring"
+  ],
+  "considerations": [
+   "Sync can drift if the original remote is used",
+   "Compatibility is only certain after testing the remote",
+   "V1/V2 models lack HomeKit"
+  ],
+  "faqs": [
+   {
+    "question": "Which air conditioners work?",
+    "answer": "Most with an infrared remote that displays mode, target temperature and fan speed; RF remotes do not work."
+   },
+   {
+    "question": "Does it need a bridge?",
+    "answer": "No, it connects directly to Wi-Fi."
+   },
+   {
+    "question": "Can it join a tado X home?",
+    "answer": "No, tado states it cannot be used in an account Home that includes tado X products."
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Control",
+    "value": "Infrared, replacing AC remote"
+   },
+   {
+    "label": "Network",
+    "value": "Wi-Fi direct"
+   },
+   {
+    "label": "Works with",
+    "value": "IR air conditioners/air-to-air heat pumps with full-state display remote"
+   },
+   {
+    "label": "Ecosystems",
+    "value": "Alexa, Apple Home, Google Home (V3+)"
+   },
+   {
+    "label": "Features",
+    "value": "Schedules, geofencing, app control"
+   },
+   {
+    "label": "Limit",
+    "value": "Not for RF remotes or tado X Homes"
+   }
+  ],
+  "sources": [
+   {
+    "title": "tado Smart AC Control support",
+    "url": "https://support.tado.com/en/articles/3454907-which-air-conditioners-are-supported-by-the-smart-ac-control",
+    "official": true
+   },
+   {
+    "title": "tado devices help",
+    "url": "https://support.tado.com/en/articles/3387312-what-are-the-individual-tado-devices-used-for",
+    "official": true
+   }
+  ],
+  "image": {
+   "url": "https://shop.tado.com/cdn/shop/products/smart_ac_control_packaging_1x1_0033_00_b1ff778c-539d-4c24-b0da-081d3d5045b7.png?v=1757060857&width=416",
+   "alt": "tado Smart AC Control packaging (official tado shop image)",
+   "sourceUrl": "https://shop.tado.com/en-gb"
+  }
+ },
+ {
+  "slug": "tado-wireless-smart-thermostat-v3-plus",
+  "title": "tado Wireless Smart Thermostat V3+",
+  "brandSlug": "tado",
+  "productTypeSlug": "smart-thermostat",
+  "modelNumber": "Wireless Smart Thermostat V3+",
+  "summary": "We recommend the tado Wireless Smart Thermostat V3+ kit as our pick only for expanding or replacing within an existing V3+ system, because tado X is the current Matter/Thread platform for new installs. Its UK kit controls heating and hot water, but it cannot share a Home with tado X devices.",
+  "ecosystems": [
+   "apple-home",
+   "alexa",
+   "google-home"
+  ],
+  "protocols": [
+   "Wi-Fi (Internet Bridge)",
+   "433 MHz to bridge"
+  ],
+  "countriesAvailable": [
+   "GB"
+  ],
+  "compatibilityNotes": "tado states the wireless V3+ kit replaces an existing wireless thermostat or adds one where the boiler has none, controls heating and hot water in the UK version, and integrates with Alexa, Siri/Apple Home and Google via the HomeKit-enabled Internet Bridge. V3+ and tado X cannot be used in the same Home, though separate Homes under one account are possible. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+  "setupRequirements": [
+   "Compatible boiler and hot water setup (UK kit)",
+   "Internet Bridge included in starter kit",
+   "Wi-Fi/Ethernet for bridge and tado app"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our V3+ expansion pick, not for new X-era installs",
+   "recommendation": "We recommend the tado Wireless Smart Thermostat V3+ kit as our pick only for expanding or replacing within an existing V3+ system, because tado X is the current Matter/Thread platform for new installs. Its UK kit controls heating and hot water, but it cannot share a Home with tado X devices.",
+   "bestFor": [
+    "Heating plus hot water control in UK kit",
+    "Alexa, Apple Home and Google integration",
+    "Expand with V3+ radiator thermostats"
+   ],
+   "notFor": [
+    "New installs better served by tado X",
+    "Homes wanting Matter/Thread",
+    "Mixing with X devices in one Home"
+   ]
+  },
+  "strengths": [
+   "App schedules, geofencing and open-window detection",
+   "Add thermostats for more zones",
+   "Proven V3+ accessory range"
+  ],
+  "considerations": [
+   "Previous-generation platform",
+   "Auto-Assist is a paid subscription",
+   "Bridge required for app/HomeKit functions"
+  ],
+  "faqs": [
+   {
+    "question": "Is V3+ compatible with tado X?",
+    "answer": "No, they cannot share a Home; separate Homes under one account work independently."
+   },
+   {
+    "question": "Does the UK kit control hot water?",
+    "answer": "Yes, the Wireless Smart Thermostat Starter Kit V3+ with Hot Water Control does."
+   },
+   {
+    "question": "Does it work with Apple Home?",
+    "answer": "Yes, via the HomeKit-enabled Internet Bridge."
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Control",
+    "value": "Heating and hot water (UK kit)"
+   },
+   {
+    "label": "Platform",
+    "value": "tado V3+, Internet Bridge"
+   },
+   {
+    "label": "Ecosystems",
+    "value": "Alexa, Apple Home, Google Home"
+   },
+   {
+    "label": "Expansion",
+    "value": "V3+ radiator thermostats and sensors"
+   },
+   {
+    "label": "App",
+    "value": "Schedules, geofencing, open-window detection"
+   },
+   {
+    "label": "Limit",
+    "value": "Not compatible with tado X in same Home"
+   }
+  ],
+  "sources": [
+   {
+    "title": "tado Wireless Smart Thermostat V3+ shop page",
+    "url": "https://shop.tado.com/en-gb/products/wireless-smart-thermostat-starter-kit-v3-with-hot-water-control",
+    "official": true
+   },
+   {
+    "title": "tado X vs V3+ help",
+    "url": "https://help.tado.com/en/articles/9263876-is-tado-x-compatible-with-other-tado-product-lines",
+    "official": true
+   }
+  ],
+  "image": {
+   "url": "https://shop.tado.com/cdn/shop/files/wireless_st_sk_white_product_shop.png?v=1747731051",
+   "alt": "tado Wireless Smart Thermostat V3+ starter kit in white (official tado shop image)",
+   "sourceUrl": "https://shop.tado.com/en-gb/products/wireless-smart-thermostat-starter-kit-v3-with-hot-water-control"
+  }
+ },
+ {
+  "slug": "tado-smart-radiator-thermostat-v3-plus",
+  "title": "tado Smart Radiator Thermostat V3+",
+  "brandSlug": "tado",
+  "productTypeSlug": "smart-thermostat",
+  "modelNumber": "Smart Radiator Thermostat V3+",
+  "summary": "We recommend the tado Smart Radiator Thermostat V3+ as our pick for adding a room to an existing V3+ system, because its digital LED display and full app range beat the Basic model. For a new system we would choose tado X instead, since V3+ and X cannot share a Home.",
+  "ecosystems": [
+   "apple-home",
+   "alexa",
+   "google-home"
+  ],
+  "protocols": [
+   "433 MHz to bridge"
+  ],
+  "countriesAvailable": [
+   "GB"
+  ],
+  "compatibilityNotes": "tado states V3+ radiator thermostats are add-ons for a V3+ starter kit, fit most thermostatic radiator valves with included adapters, and offer digital LED temperature display adjustable 5-25C on the device plus Air Comfort in the app. They require the V3+ Internet Bridge system and are not compatible with tado X. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+  "setupRequirements": [
+   "Existing tado V3+ starter kit with Internet Bridge",
+   "Thermostatic radiator valve; adapters included",
+   "tado app"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our V3+ radiator add-on pick over the Basic model",
+   "recommendation": "We recommend the tado Smart Radiator Thermostat V3+ as our pick for adding a room to an existing V3+ system, because its digital LED display and full app range beat the Basic model. For a new system we would choose tado X instead, since V3+ and X cannot share a Home.",
+   "bestFor": [
+    "Digital LED display, 5-25C adjustment on device",
+    "Full app functions including Air Comfort",
+    "Individual room schedules"
+   ],
+   "notFor": [
+    "New systems (choose tado X)",
+    "Standalone use without V3+ kit",
+    "Mixing with X in one Home"
+   ]
+  },
+  "strengths": [
+   "DIY installation in minutes per tado",
+   "Multi-room control with other V3+ devices",
+   "Alexa, Apple Home and Google via bridge"
+  ],
+  "considerations": [
+   "Add-on only, needs starter kit",
+   "Previous-generation platform",
+   "Valve compatibility must be checked"
+  ],
+  "faqs": [
+   {
+    "question": "Does it work on its own?",
+    "answer": "No, it is an add-on for a tado V3+ starter kit with Internet Bridge."
+   },
+   {
+    "question": "How does it differ from Basic?",
+    "answer": "Digital LED display, wider on-device range and Air Comfort app features."
+   },
+   {
+    "question": "Is it compatible with tado X?",
+    "answer": "No, V3+ and X cannot share a Home."
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Display",
+    "value": "Digital LED"
+   },
+   {
+    "label": "On-device range",
+    "value": "5-25C"
+   },
+   {
+    "label": "Platform",
+    "value": "tado V3+ add-on, Internet Bridge required"
+   },
+   {
+    "label": "Valve fit",
+    "value": "Most thermostatic radiator valves, adapters included"
+   },
+   {
+    "label": "App",
+    "value": "Full functions including Air Comfort"
+   },
+   {
+    "label": "Ecosystems",
+    "value": "Alexa, Apple Home, Google Home via bridge"
+   }
+  ],
+  "sources": [
+   {
+    "title": "tado Smart Radiator Thermostat V3+ shop page",
+    "url": "https://shop.tado.com/en/products/p-single-product-smart-radiator-thermostat-v3",
+    "official": true
+   }
+  ],
+  "image": {
+   "url": "https://shop.tado.com/cdn/shop/files/2smart_radiator_thermostat_st_stand_lifestyle_1x1_0665_805a9ed5-90fb-4905-8217-d9ea84b6127d.jpg?v=1693476004&width=1500",
+   "alt": "tado Smart Radiator Thermostat V3+ in use (official tado shop lifestyle image)",
+   "sourceUrl": "https://shop.tado.com/en/products/p-single-product-smart-radiator-thermostat-v3"
+  }
+ },
+ {
+  "slug": "tado-smart-radiator-thermostat-basic-v3-plus",
+  "title": "tado Smart Radiator Thermostat Basic V3+",
+  "brandSlug": "tado",
+  "productTypeSlug": "smart-thermostat",
+  "modelNumber": "Smart Radiator Thermostat Basic V3+",
+  "summary": "We recommend the tado Smart Radiator Thermostat Basic V3+ as our pick for adding several radiators to an existing V3+ system where on-device display quality matters less, because app control remains. We would choose the standard V3+ radiator thermostat instead for a main living room, for its digital display and Air Comfort.",
+  "ecosystems": [
+   "apple-home",
+   "alexa",
+   "google-home"
+  ],
+  "protocols": [
+   "433 MHz to bridge"
+  ],
+  "countriesAvailable": [
+   "GB"
+  ],
+  "compatibilityNotes": "tado's comparison states Basic has an analogue printed temperature display adjustable 19-25C on the device (lower via app), no Air Comfort feature, and otherwise works with other tado V3+ products, Alexa, Apple HomeKit and Google Home. It is an add-on requiring a V3+ starter kit and is not compatible with tado X. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+  "setupRequirements": [
+   "Existing tado V3+ starter kit with Internet Bridge",
+   "Thermostatic radiator valves",
+   "tado app for full temperature range"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our multi-radiator V3+ value pick, display permitting",
+   "recommendation": "We recommend the tado Smart Radiator Thermostat Basic V3+ as our pick for adding several radiators to an existing V3+ system where on-device display quality matters less, because app control remains. We would choose the standard V3+ radiator thermostat instead for a main living room, for its digital display and Air Comfort.",
+   "bestFor": [
+    "App schedules for every room",
+    "Works with other V3+ products and voice ecosystems",
+    "Suited to adding several radiators"
+   ],
+   "notFor": [
+    "Main rooms where digital display matters",
+    "New systems (choose tado X)",
+    "Air Comfort app feature expectations"
+   ]
+  },
+  "strengths": [
+   "Multi-room control at lower cost per radiator",
+   "Alexa, Apple HomeKit and Google Home support",
+   "Auto-Assist available as optional extra"
+  ],
+  "considerations": [
+   "Analogue display, 19-25C on device only",
+   "No Air Comfort feature",
+   "Add-on only, needs V3+ kit"
+  ],
+  "faqs": [
+   {
+    "question": "What is missing versus standard V3+?",
+    "answer": "Digital display and Air Comfort; on-device adjustment is 19-25C, with lower temperatures via the app."
+   },
+   {
+    "question": "Does it need a starter kit?",
+    "answer": "Yes, it expands an existing V3+ starter kit."
+   },
+   {
+    "question": "Is it compatible with tado X?",
+    "answer": "No, V3+ and X cannot share a Home."
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Display",
+    "value": "Analogue printed"
+   },
+   {
+    "label": "On-device range",
+    "value": "19-25C; lower via app"
+   },
+   {
+    "label": "Platform",
+    "value": "tado V3+ add-on"
+   },
+   {
+    "label": "Air Comfort",
+    "value": "Not included"
+   },
+   {
+    "label": "Ecosystems",
+    "value": "Alexa, Apple HomeKit, Google Home"
+   },
+   {
+    "label": "App",
+    "value": "Schedules except Air Comfort"
+   }
+  ],
+  "sources": [
+   {
+    "title": "tado Smart Radiator Thermostat Basic shop page",
+    "url": "https://shop.tado.com/en-gb/products/add-on-tado-smart-radiator-thermostat-basic-quattro-pack-for-multi-room-control",
+    "official": true
+   }
+  ],
+  "image": {
+   "url": "https://shop.tado.com/cdn/shop/products/srt_sk_basic_product_shop_c47879e5-96be-4686-8757-f442d0f42b52.png?v=1670246550&width=940",
+   "alt": "tado Smart Radiator Thermostat Basic (official tado shop image)",
+   "sourceUrl": "https://shop.tado.com/en-gb/products/add-on-tado-smart-radiator-thermostat-basic-quattro-pack-for-multi-room-control"
+  }
+ }
+]

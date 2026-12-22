@@ -1,0 +1,1817 @@
+[
+  {
+    "slug": "netatmo-indoor-camera-advance",
+    "title": "Netatmo Indoor Camera ADVANCE",
+    "brandSlug": "netatmo",
+    "productTypeSlug": "security-camera",
+    "modelNumber": "Indoor Camera ADVANCE",
+    "summary": "We recommend the Netatmo Indoor Camera ADVANCE as our pick for privacy-first indoor monitoring, because its mechanical shutter closes when recognised people are home and facial recognition runs on-device with no subscription. We would choose the older Smart Indoor Camera instead if HomeKit Secure Video matters, as Netatmo states ADVANCE does not support it.",
+    "ecosystems": [],
+    "protocols": [
+      "Wi-Fi (dual-band 2.4/5 GHz)"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Netatmo lists dual-band Wi-Fi with MIMO, 2K HDR at 30fps, 130-degree view, facial recognition and local storage with no subscription. HomeKit Secure Video is not available for Indoor Camera ADVANCE per Netatmo help, and Smart Door and Window Sensors are not compatible with ADVANCE; the Smart Indoor Siren is compatible. Ecosystem voice support beyond the Netatmo app should be treated as Unknown unless listed for your region. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Mains power (wired camera)",
+      "Dual-band Wi-Fi",
+      "Home + Security app; furniture, wall or ceiling mount"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our privacy-shutter indoor camera pick, HomeKit permitting",
+      "recommendation": "We recommend the Netatmo Indoor Camera ADVANCE as our pick for privacy-first indoor monitoring, because its mechanical shutter closes when recognised people are home and facial recognition runs on-device with no subscription. We would choose the older Smart Indoor Camera instead if HomeKit Secure Video matters, as Netatmo states ADVANCE does not support it.",
+      "bestFor": [
+        "Mechanical privacy shutter with geolocation",
+        "2K HDR, 130-degree view, 16x zoom",
+        "No subscription, on-device facial recognition"
+      ],
+      "notFor": [
+        "HomeKit Secure Video users",
+        "Battery-camera expectations",
+        "Door/window sensor accessory users"
+      ]
+    },
+    "strengths": [
+      "Beamforming dual microphones and 80dB speaker",
+      "Black and white versions, swivel mount",
+      "Optional PoE and outlet adapters"
+    ],
+    "considerations": [
+      "Wired only",
+      "No HomeKit Secure Video",
+      "New alerts need internet connection"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a subscription?",
+        "answer": "No, Netatmo lists free access to features and local storage."
+      },
+      {
+        "question": "Does it support HomeKit Secure Video?",
+        "answer": "No, Netatmo states it is not available for Indoor Camera ADVANCE."
+      },
+      {
+        "question": "Is it battery powered?",
+        "answer": "No, it is wired."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Video",
+        "value": "2K HDR at 30fps, 16x zoom"
+      },
+      {
+        "label": "Field of view",
+        "value": "130 degrees"
+      },
+      {
+        "label": "Privacy",
+        "value": "Mechanical shutter, on-device facial recognition"
+      },
+      {
+        "label": "Network",
+        "value": "Wi-Fi 2.4/5 GHz with MIMO"
+      },
+      {
+        "label": "Audio",
+        "value": "Dual beamforming microphones, 80dB speaker"
+      },
+      {
+        "label": "Power",
+        "value": "Wired; optional PoE adapter"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Netatmo Indoor Camera ADVANCE official page",
+        "url": "https://www.netatmo.com/indoor-camera-advance-black",
+        "official": true
+      },
+      {
+        "title": "Netatmo HomeKit Secure Video help",
+        "url": "https://helpcenter.netatmo.com/hc/en-us/articles/5603338190482-What-is-HomeKit-Secure-Video-How-does-it-work",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.netatmo.com/img/d4bbd85e-7be3-41bf-96ef-5a5828c84f75?withoutEnlargement=true&format=avif&width=3072&fit=inside",
+      "alt": "Netatmo Indoor Camera ADVANCE in black (official Netatmo image)",
+      "sourceUrl": "https://www.netatmo.com/indoor-camera-advance-black"
+    }
+  },
+  {
+    "slug": "netatmo-outdoor-camera-original",
+    "title": "Netatmo Outdoor Camera ORIGINAL",
+    "brandSlug": "netatmo",
+    "productTypeSlug": "security-camera",
+    "modelNumber": "Outdoor Camera ORIGINAL",
+    "summary": "We recommend the Netatmo Outdoor Camera ORIGINAL as our pick for a wired outdoor camera with deterrence built in, because it combines 2K HDR, a 12W LED projector and a 105dB siren with local storage and no subscription. We would choose a battery camera instead where wiring to the mounting point is impractical.",
+    "ecosystems": [],
+    "protocols": [
+      "Wi-Fi (dual-band 2.4/5 GHz)"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Netatmo lists 2K HDR at 30fps, 130-degree lens, 16x zoom, infrared night vision, AI detection of people, vehicles and animals, dual-band Wi-Fi with MIMO and local microSD storage. HomeKit Secure Video is not available for Outdoor Camera ORIGINAL per Netatmo help; ecosystem support beyond the Home + Security app is Unknown unless listed regionally. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Wired power at mounting point",
+      "Dual-band Wi-Fi coverage outdoors",
+      "Home + Security app"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our wired outdoor deterrence pick, wiring permitting",
+      "recommendation": "We recommend the Netatmo Outdoor Camera ORIGINAL as our pick for a wired outdoor camera with deterrence built in, because it combines 2K HDR, a 12W LED projector and a 105dB siren with local storage and no subscription. We would choose a battery camera instead where wiring to the mounting point is impractical.",
+      "bestFor": [
+        "Camera, 12W light and 105dB siren in one unit",
+        "2K HDR with people/vehicle/animal detection",
+        "Local storage, no subscription"
+      ],
+      "notFor": [
+        "Homes without outdoor wiring",
+        "HomeKit Secure Video users",
+        "Renters unable to mount wired cameras"
+      ]
+    },
+    "strengths": [
+      "Aluminium casing and resistant glass",
+      "45% recycled plastics per Netatmo",
+      "Optional cloud only with user consent"
+    ],
+    "considerations": [
+      "Wired installation",
+      "No HomeKit Secure Video",
+      "Alerts depend on Wi-Fi and internet"
+    ],
+    "faqs": [
+      {
+        "question": "Is it battery powered?",
+        "answer": "No, it is a wired outdoor Wi-Fi camera."
+      },
+      {
+        "question": "Does it need a subscription?",
+        "answer": "No, Netatmo lists free video access and local storage."
+      },
+      {
+        "question": "What does it detect?",
+        "answer": "People, vehicles and animals, with a built-in light and 105dB siren."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Video",
+        "value": "2K HDR at 30fps, 16x zoom"
+      },
+      {
+        "label": "Field of view",
+        "value": "130 degrees, infrared night vision"
+      },
+      {
+        "label": "Deterrence",
+        "value": "12W LED projector, 105dB siren"
+      },
+      {
+        "label": "Network",
+        "value": "Wi-Fi 2.4/5 GHz with MIMO"
+      },
+      {
+        "label": "Storage",
+        "value": "Local microSD, optional cloud with consent"
+      },
+      {
+        "label": "Build",
+        "value": "Aluminium casing, resistant glass"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Netatmo Outdoor Camera ORIGINAL official page",
+        "url": "https://www.netatmo.com/outdoor-camera-original-black",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.netatmo.com/img/5a052ce9-ea06-451a-a644-03555c010709?withoutEnlargement=true&format=avif&width=3072&fit=inside",
+      "alt": "Netatmo Outdoor Camera ORIGINAL in black (official Netatmo image)",
+      "sourceUrl": "https://www.netatmo.com/outdoor-camera-original-black"
+    }
+  },
+  {
+    "slug": "netatmo-wired-thermostat-original",
+    "title": "Netatmo Wired Thermostat ORIGINAL",
+    "brandSlug": "netatmo",
+    "productTypeSlug": "smart-thermostat",
+    "modelNumber": "Wired Thermostat ORIGINAL",
+    "summary": "We recommend the Netatmo Wired Thermostat ORIGINAL as our pick for replacing an existing wired thermostat in a Matter-via-hub setup, because the included Thermo Hub exposes it to Matter ecosystems. We would choose the wireless ORIGINAL instead if there is no suitable wired thermostat position.",
+    "ecosystems": [
+      "matter"
+    ],
+    "protocols": [
+      "Wi-Fi (Thermo Hub)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Netatmo states compatibility with most individual boilers, air-water heat pumps and wood/pellet stoves meeting 2-wire dry-contact ON/OFF switching limits (max 120VA, power factor above 0.8), with Matter compatibility via the certified Thermo Hub. In Matter it appears as a thermostat for current and target temperature; the hub itself is not a controllable device. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Existing wired thermostat position",
+      "Heating system meeting Netatmo dry-contact limits",
+      "Thermo Hub included in pack, Wi-Fi and app"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our wired ORIGINAL thermostat pick, dry-contact permitting",
+      "recommendation": "We recommend the Netatmo Wired Thermostat ORIGINAL as our pick for replacing an existing wired thermostat in a Matter-via-hub setup, because the included Thermo Hub exposes it to Matter ecosystems. We would choose the wireless ORIGINAL instead if there is no suitable wired thermostat position.",
+      "bestFor": [
+        "Thermo Hub included for Matter compatibility",
+        "Works with Radiator Valve ORIGINAL for room control",
+        "Replaces existing wired thermostat"
+      ],
+      "notFor": [
+        "Modulating/OpenTherm-only systems",
+        "Homes without wired thermostat position",
+        "Anyone expecting the hub to appear in Matter apps"
+      ]
+    },
+    "strengths": [
+      "Schedules, anticipation and open-window features in range",
+      "Check compatibility online at Netatmo",
+      "Wall Plate accessory compatibility"
+    ],
+    "considerations": [
+      "ON/OFF dry-contact only, not modulating",
+      "Regional availability must be checked",
+      "Matter depends on Thermo Hub"
+    ],
+    "faqs": [
+      {
+        "question": "Is it Matter compatible?",
+        "answer": "Yes, via the certified Thermo Hub included in the pack."
+      },
+      {
+        "question": "Which heating systems suit it?",
+        "answer": "Most individual boilers, air-water heat pumps and wood/pellet stoves meeting Netatmo's 2-wire dry-contact limits."
+      },
+      {
+        "question": "Does it work with radiator valves?",
+        "answer": "Yes, with Radiator Valve ORIGINAL for room-by-room control."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Control",
+        "value": "2-wire dry contact ON/OFF, max 120VA"
+      },
+      {
+        "label": "Systems",
+        "value": "Boilers, air-water heat pumps, wood/pellet stoves"
+      },
+      {
+        "label": "Hub",
+        "value": "Thermo Hub included"
+      },
+      {
+        "label": "Matter",
+        "value": "Via Thermo Hub; appears as thermostat"
+      },
+      {
+        "label": "Pairing",
+        "value": "Radiator Valve ORIGINAL"
+      },
+      {
+        "label": "Check",
+        "value": "Netatmo online compatibility checker"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Netatmo Wired Thermostat ORIGINAL official page",
+        "url": "https://www.netatmo.com/wired-thermostat-original",
+        "official": true
+      },
+      {
+        "title": "Netatmo ORIGINAL Matter help",
+        "url": "https://helpcenter.netatmo.com/hc/en-us/articles/39465377039890-Which-ORIGINAL-range-devices-are-visible-in-a-Matter-ecosystem",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.netatmo.com/img/0c94f562-36cc-4855-8484-52dba9b3cae4?withoutEnlargement=true&format=avif&width=594&fit=cover",
+      "alt": "Netatmo Thermostat ORIGINAL range (official Netatmo image)",
+      "sourceUrl": "https://www.netatmo.com/wired-thermostat-original"
+    }
+  },
+  {
+    "slug": "netatmo-radiator-valve-original",
+    "title": "Netatmo Radiator Valve ORIGINAL",
+    "brandSlug": "netatmo",
+    "productTypeSlug": "smart-thermostat",
+    "modelNumber": "Radiator Valve ORIGINAL",
+    "summary": "We recommend the Netatmo Radiator Valve ORIGINAL as our pick for room-by-room control alongside a Thermostat ORIGINAL, because six adapters cover most hot-water radiators and Matter comes via the Thermo Hub. We would not choose it alone, since the Thermo Hub is not included with the single valve.",
+    "ecosystems": [
+      "matter"
+    ],
+    "protocols": [
+      "Wireless (Thermo Hub link)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Netatmo states compatibility with 90% of hot-water radiators using six included adaptors, compatibility with Wired or Wireless Thermostat ORIGINAL, and Matter via the certified Thermo Hub (not included in the single-valve pack). In Matter it appears as a thermostat; valve fit must be checked for your radiator. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Thermo Hub (not included with single valve)",
+      "Thermostat ORIGINAL system",
+      "Hot-water radiator with compatible valve"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our ORIGINAL room-control pick, hub permitting",
+      "recommendation": "We recommend the Netatmo Radiator Valve ORIGINAL as our pick for room-by-room control alongside a Thermostat ORIGINAL, because six adapters cover most hot-water radiators and Matter comes via the Thermo Hub. We would not choose it alone, since the Thermo Hub is not included with the single valve.",
+      "bestFor": [
+        "Room-by-room temperature control",
+        "Six adaptors for most hot-water radiators",
+        "Open-window detection and anticipation"
+      ],
+      "notFor": [
+        "Standalone use without Thermo Hub",
+        "Electric radiators",
+        "Unusual valve types without checking fit"
+      ]
+    },
+    "strengths": [
+      "Lock against unintentional changes",
+      "Eco-Assist geolocation alerts",
+      "Matter visibility via Thermo Hub"
+    ],
+    "considerations": [
+      "Hub sold separately for single valve",
+      "Regional availability must be checked",
+      "Battery and fit details vary by radiator"
+    ],
+    "faqs": [
+      {
+        "question": "Is the hub included?",
+        "answer": "No, Netatmo states Thermo Hub is not included in the single-valve pack."
+      },
+      {
+        "question": "Which radiators fit?",
+        "answer": "Netatmo states 90% of hot-water radiators, with six adaptors included."
+      },
+      {
+        "question": "Is it Matter compatible?",
+        "answer": "Yes, via the certified Thermo Hub."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Fit",
+        "value": "90% of hot-water radiators per Netatmo, six adaptors"
+      },
+      {
+        "label": "Works with",
+        "value": "Wired/Wireless Thermostat ORIGINAL"
+      },
+      {
+        "label": "Hub",
+        "value": "Thermo Hub required, not included"
+      },
+      {
+        "label": "Matter",
+        "value": "Via Thermo Hub; appears as thermostat"
+      },
+      {
+        "label": "Features",
+        "value": "Open-window detection, anticipation, lock"
+      },
+      {
+        "label": "Control",
+        "value": "Room-by-room via app"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Netatmo Radiator Valve ORIGINAL official page",
+        "url": "https://www.netatmo.com/radiator-valve-original",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.NETATMO.com/img/ea85f84c-8367-4152-9f74-dce591bf19c1?withoutEnlargement=true&format=avif&width=1024&fit=inside",
+      "alt": "Netatmo Radiator Valve ORIGINAL (official Netatmo image)",
+      "sourceUrl": "https://www.netatmo.com/radiator-valve-original"
+    }
+  },
+  {
+    "slug": "netatmo-smart-indoor-camera",
+    "title": "Netatmo Smart Indoor Camera",
+    "brandSlug": "netatmo",
+    "productTypeSlug": "security-camera",
+    "modelNumber": "Smart Indoor Camera",
+    "summary": "We recommend the Netatmo Smart Indoor Camera as our pick if HomeKit Secure Video and facial recognition matter more than the newest hardware, because Netatmo lists both for this model. We would choose Indoor Camera ADVANCE instead for the mechanical privacy shutter and 2K HDR, accepting no HomeKit Secure Video.",
+    "ecosystems": [
+      "apple-home",
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Netatmo lists Full HD 1080p, facial recognition with on-camera storage, microSD local storage, HomeKit Secure Video for the first-generation Smart Indoor Camera, and Alexa/Google Assistant compatibility. It is also the required hub for Smart Door and Window Sensors. Placement 1-1.5m high facing the door is recommended for face detection. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Mains power and Wi-Fi",
+      "Home + Security app",
+      "Placement facing entry at 1-1.5m height"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our HomeKit Secure Video Netatmo pick over ADVANCE",
+      "recommendation": "We recommend the Netatmo Smart Indoor Camera as our pick if HomeKit Secure Video and facial recognition matter more than the newest hardware, because Netatmo lists both for this model. We would choose Indoor Camera ADVANCE instead for the mechanical privacy shutter and 2K HDR, accepting no HomeKit Secure Video.",
+      "bestFor": [
+        "Facial recognition distinguishing family, pets and strangers",
+        "HomeKit Secure Video support",
+        "Hub for door/window sensors and siren"
+      ],
+      "notFor": [
+        "Anyone wanting a mechanical privacy shutter",
+        "2K HDR expectations",
+        "Battery use"
+      ]
+    },
+    "strengths": [
+      "Local microSD storage, no subscription",
+      "Disable recording of loved ones' faces",
+      "Encrypted phone communication"
+    ],
+    "considerations": [
+      "Older 1080p model, often out of stock",
+      "Face detection depends on placement and light",
+      "Cloud storage only if user allows it"
+    ],
+    "faqs": [
+      {
+        "question": "Does it support HomeKit Secure Video?",
+        "answer": "Yes, Netatmo lists it for the Smart Indoor Camera first generation."
+      },
+      {
+        "question": "Does it work with door sensors?",
+        "answer": "Yes, it is the required camera for Smart Door and Window Sensors."
+      },
+      {
+        "question": "Is storage local?",
+        "answer": "Yes, on microSD in the camera, with optional personal cloud."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Video",
+        "value": "Full HD 1080p"
+      },
+      {
+        "label": "Recognition",
+        "value": "Facial recognition on camera"
+      },
+      {
+        "label": "Storage",
+        "value": "Local microSD, optional cloud"
+      },
+      {
+        "label": "Ecosystems",
+        "value": "Apple HomeKit, Alexa, Google Assistant"
+      },
+      {
+        "label": "Accessories",
+        "value": "Door/window sensors and indoor siren hub"
+      },
+      {
+        "label": "Placement",
+        "value": "1-1.5m high facing the door"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Netatmo Smart Indoor Camera official page",
+        "url": "https://www.netatmo.com/smart-indoor-camera",
+        "official": true
+      },
+      {
+        "title": "Netatmo HomeKit Secure Video help",
+        "url": "https://helpcenter.netatmo.com/hc/en-us/articles/5603338190482-What-is-HomeKit-Secure-Video-How-does-it-work",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.netatmo.com/img/0c0e3c37-71d7-4118-ae7d-9d2a1c0d81ee?withoutEnlargement=true&format=jpg&width=1200&fit=inside",
+      "alt": "Netatmo Smart Indoor Camera (official Netatmo media image)",
+      "sourceUrl": "https://www.netatmo.com/smart-indoor-camera"
+    }
+  },
+  {
+    "slug": "netatmo-smart-video-doorbell",
+    "title": "Netatmo Smart Video Doorbell",
+    "brandSlug": "netatmo",
+    "productTypeSlug": "video-doorbell",
+    "modelNumber": "Smart Video Doorbell",
+    "summary": "We recommend the Netatmo Smart Video Doorbell as our pick for wired-doorbell homes wanting HomeKit and local storage without subscription, because it works with existing chimes across 8-24V and 230V installations. We would choose a battery doorbell instead if you have no wired doorbell circuit.",
+    "ecosystems": [
+      "apple-home",
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Netatmo states it replaces a wired doorbell button, keeps the existing wired chime, suits 8-24V and 230V electrical setups, and is compatible with Apple HomeKit, Alexa and Google Assistant. Video is Full HD 1080p HDR with 140-degree lens, infrared night vision, person detection with Alert-Zones and local microSD storage, IP44 rated. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Existing wired doorbell and chime, 8-24V or 230V",
+      "Wi-Fi coverage at the door",
+      "Home + Security app"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our wired HomeKit doorbell pick, chime circuit permitting",
+      "recommendation": "We recommend the Netatmo Smart Video Doorbell as our pick for wired-doorbell homes wanting HomeKit and local storage without subscription, because it works with existing chimes across 8-24V and 230V installations. We would choose a battery doorbell instead if you have no wired doorbell circuit.",
+      "bestFor": [
+        "HomeKit, Alexa and Google Assistant support",
+        "Local microSD storage, no subscription",
+        "Works with existing wired chime"
+      ],
+      "notFor": [
+        "Homes without wired doorbell power",
+        "Anyone needing battery operation",
+        "Exposed locations beyond IP44"
+      ]
+    },
+    "strengths": [
+      "Person detection and up to 4 Alert-Zones",
+      "Two-way talk via microphone and speaker",
+      "HDR and infrared night vision"
+    ],
+    "considerations": [
+      "Wired installation only",
+      "1080p rather than newer 2K models",
+      "Electrical compatibility must be checked"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need existing wiring?",
+        "answer": "Yes, it replaces a wired doorbell and works with the existing wired chime."
+      },
+      {
+        "question": "Which voltages work?",
+        "answer": "Netatmo states 8-24V and 230V electrical setups."
+      },
+      {
+        "question": "Does it work with HomeKit?",
+        "answer": "Yes, plus Alexa and Google Assistant per Netatmo."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Video",
+        "value": "Full HD 1080p HDR"
+      },
+      {
+        "label": "Lens",
+        "value": "140-degree wide angle, infrared night vision"
+      },
+      {
+        "label": "Power",
+        "value": "Wired 8-24V or 230V, existing chime"
+      },
+      {
+        "label": "Storage",
+        "value": "Local microSD, no subscription"
+      },
+      {
+        "label": "Rating",
+        "value": "IP44 with HZO coating"
+      },
+      {
+        "label": "Ecosystems",
+        "value": "Apple HomeKit, Alexa, Google Assistant"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Netatmo Smart Video Doorbell official blog",
+        "url": "https://www.netatmo.com/blog/netatmo-smart-video-doorbell",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://medias.netatmo.com/content/bd2136cd-c931-4b43-85d1-e31b5e0d34d2.jpg",
+      "alt": "Netatmo Smart Video Doorbell mounted by a door (official Netatmo media application image)",
+      "sourceUrl": "https://www.netatmo.com/blog/netatmo-smart-video-doorbell"
+    }
+  },
+  {
+    "slug": "netatmo-smart-door-lock-and-keys",
+    "title": "Netatmo Smart Door Lock and Keys",
+    "brandSlug": "netatmo",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "Smart Door Lock and Keys",
+    "summary": "We recommend the Netatmo Smart Door Lock and Keys as our pick for Euro-cylinder doors where physical keys plus phone access are wanted without internet exposure, because Netatmo states the lock is not connected to the internet and uses encrypted Bluetooth. We would choose a Wi-Fi lock instead if remote unlocking from anywhere is essential.",
+    "ecosystems": [],
+    "protocols": [
+      "Bluetooth"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Netatmo states compatibility with Euro-cylinder doors up to 10cm edge thickness (extension kit may be needed), single/multi-point and lift-handle doors, EN15684 mechanical/electronic security, stainless cylinder with anti-drilling plate and 3 security pins, and over a year's battery life. Access is by Smart Keys or smartphone Bluetooth nearby; remote access sharing is via app invites, not internet unlocking. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Euro-cylinder door; check thickness and lock type",
+      "Home + Security app for key management",
+      "Batteries; replacement alert in app"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our offline Euro-cylinder lock pick, door fit permitting",
+      "recommendation": "We recommend the Netatmo Smart Door Lock and Keys as our pick for Euro-cylinder doors where physical keys plus phone access are wanted without internet exposure, because Netatmo states the lock is not connected to the internet and uses encrypted Bluetooth. We would choose a Wi-Fi lock instead if remote unlocking from anywhere is essential.",
+      "bestFor": [
+        "Physical Smart Keys plus phone Bluetooth access",
+        "Not internet-connected, encrypted Bluetooth",
+        "Deactivate lost keys in the app"
+      ],
+      "notFor": [
+        "Remote unlocking from anywhere expectations",
+        "Non-Euro-cylinder doors",
+        "Doors over 10cm without extension kit"
+      ]
+    },
+    "strengths": [
+      "EN15684 compliant per Netatmo",
+      "Temporary revocable guest invites",
+      "Over a year battery life per Netatmo"
+    ],
+    "considerations": [
+      "Door compatibility must be checked first",
+      "No Wi-Fi/HomeKit control listed",
+      "Extension kit may be sold separately"
+    ],
+    "faqs": [
+      {
+        "question": "Does it connect to Wi-Fi?",
+        "answer": "No, Netatmo states it is not connected to the internet and unlocks via encrypted Bluetooth nearby or Smart Keys."
+      },
+      {
+        "question": "Which doors fit?",
+        "answer": "Euro-cylinder doors up to 10cm edge thickness, including multi-point and lift-handle types; check compatibility first."
+      },
+      {
+        "question": "What if a key is lost?",
+        "answer": "Deactivate it in the Home + Security app."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Cylinder",
+        "value": "Euro cylinder, stainless steel, anti-drilling plate, 3 pins"
+      },
+      {
+        "label": "Standard",
+        "value": "EN15684 per Netatmo"
+      },
+      {
+        "label": "Access",
+        "value": "Smart Keys and smartphone Bluetooth"
+      },
+      {
+        "label": "Internet",
+        "value": "Not connected"
+      },
+      {
+        "label": "Battery",
+        "value": "Over 1 year per Netatmo"
+      },
+      {
+        "label": "Door thickness",
+        "value": "Up to 10cm edge; extension kit may be needed"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Netatmo Smart Door Lock and Keys official page",
+        "url": "https://www.netatmo.com/smart-doorlock-and-keys",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.netatmo.com/img/52157e6f-b780-4e8d-aa08-6a8ab69fb572?withoutEnlargement=true&format=avif&width=3072&fit=inside",
+      "alt": "Netatmo Smart Door Lock and Keys (official Netatmo image)",
+      "sourceUrl": "https://www.netatmo.com/smart-doorlock-and-keys"
+    }
+  },
+  {
+    "slug": "netatmo-smart-smoke-alarm",
+    "title": "Netatmo Smart Smoke Alarm",
+    "brandSlug": "netatmo",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "Smart Smoke Alarm",
+    "summary": "We recommend the Netatmo Smart Smoke Alarm as our pick for app alerts alongside a conventional 85dB alarm, because its sealed 10-year battery removes battery-change chores. We would choose a mains-interlinked alarm instead where building regulations require that type.",
+    "ecosystems": [
+      "apple-home"
+    ],
+    "protocols": [
+      "Wi-Fi"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Netatmo lists Wi-Fi smartphone alerts via Home + Security, 85-decibel alarm, CE and NF certification, Apple HomeKit compatibility in its voice-assistant guide, and 10-year battery life. Public internet hotspots are not supported; placement and alarm regulations for your home must be followed. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Wi-Fi router (no public hotspots)",
+      "Home + Security app",
+      "Ceiling placement per regulations and instructions"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our sealed-battery smoke alarm pick, regulations permitting",
+      "recommendation": "We recommend the Netatmo Smart Smoke Alarm as our pick for app alerts alongside a conventional 85dB alarm, because its sealed 10-year battery removes battery-change chores. We would choose a mains-interlinked alarm instead where building regulations require that type.",
+      "bestFor": [
+        "85dB alarm plus smartphone alerts",
+        "10-year battery life per Netatmo",
+        "CE and NF certified"
+      ],
+      "notFor": [
+        "Homes requiring mains-interlinked alarms",
+        "Anyone expecting replaceable batteries",
+        "CO detection (choose the CO alarm)"
+      ]
+    },
+    "strengths": [
+      "Disable alarm from smartphone",
+      "Self-check of sensor, battery and Wi-Fi in range",
+      "Apple HomeKit listed by Netatmo"
+    ],
+    "considerations": [
+      "Whole unit replaced at end of life",
+      "Wi-Fi needed for phone alerts",
+      "Follow local alarm placement rules"
+    ],
+    "faqs": [
+      {
+        "question": "How long does the battery last?",
+        "answer": "Netatmo lists 10-year battery life."
+      },
+      {
+        "question": "How loud is it?",
+        "answer": "85 decibels, with smartphone alerts over Wi-Fi."
+      },
+      {
+        "question": "Does it detect carbon monoxide?",
+        "answer": "No, that is the separate Smart Carbon Monoxide Alarm."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Detects",
+        "value": "Smoke"
+      },
+      {
+        "label": "Alarm",
+        "value": "85 decibels"
+      },
+      {
+        "label": "Alerts",
+        "value": "Smartphone via Wi-Fi, Home + Security app"
+      },
+      {
+        "label": "Battery",
+        "value": "10-year life per Netatmo"
+      },
+      {
+        "label": "Certification",
+        "value": "CE and NF"
+      },
+      {
+        "label": "Ecosystem",
+        "value": "Apple HomeKit listed by Netatmo"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Netatmo Smart Smoke Alarm official page",
+        "url": "https://www.netatmo.com/smart-smoke-alarm",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.netatmo.com/img/a2bbfa75-813a-45d4-bc74-48d6d37eac43",
+      "alt": "Netatmo Smart Smoke Alarm (official Netatmo image)",
+      "sourceUrl": "https://www.netatmo.com/smart-smoke-alarm"
+    }
+  },
+  {
+    "slug": "netatmo-smart-carbon-monoxide-alarm",
+    "title": "Netatmo Smart Carbon Monoxide Alarm",
+    "brandSlug": "netatmo",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "Smart Carbon Monoxide Alarm",
+    "summary": "We recommend the Netatmo Smart Carbon Monoxide Alarm as our pick for rooms with fuel-burning appliances, because it measures CO in real time and alerts by 85dB alarm and phone. We would pair it with smoke alarms rather than treat it as a substitute, as it does not detect smoke.",
+    "ecosystems": [
+      "apple-home"
+    ],
+    "protocols": [
+      "Wi-Fi"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Netatmo lists real-time CO measurement, 85-decibel alarm, CE certification (EN 50291 in its launch material), smartphone alerts, self-check and a built-in battery designed for the detector's 10-year life, after which the sensor must be replaced. Apple HomeKit is listed in Netatmo's voice guide. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Wi-Fi for smartphone alerts",
+      "Home + Security app",
+      "Placement per CO alarm guidance near appliances/bedrooms"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our CO alarm pick alongside smoke alarms",
+      "recommendation": "We recommend the Netatmo Smart Carbon Monoxide Alarm as our pick for rooms with fuel-burning appliances, because it measures CO in real time and alerts by 85dB alarm and phone. We would pair it with smoke alarms rather than treat it as a substitute, as it does not detect smoke.",
+      "bestFor": [
+        "Real-time CO level measurement",
+        "85dB alarm plus phone alerts",
+        "10-year built-in battery per Netatmo"
+      ],
+      "notFor": [
+        "Smoke detection expectations",
+        "Anyone wanting replaceable batteries",
+        "Homes without Wi-Fi for alerts (alarm still sounds)"
+      ]
+    },
+    "strengths": [
+      "Auto-test of sensor, battery and Wi-Fi",
+      "Disable alarm from smartphone",
+      "CE certified"
+    ],
+    "considerations": [
+      "Replace whole detector after 10 years",
+      "Placement rules matter for CO",
+      "Wi-Fi needed for remote alerts"
+    ],
+    "faqs": [
+      {
+        "question": "Can the battery be changed?",
+        "answer": "No, it is built in for the detector's 10-year life, then the unit is replaced."
+      },
+      {
+        "question": "How loud is the alarm?",
+        "answer": "85 decibels, with smartphone alerts."
+      },
+      {
+        "question": "Does it detect smoke?",
+        "answer": "No, it detects carbon monoxide only."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Detects",
+        "value": "Carbon monoxide, real-time levels"
+      },
+      {
+        "label": "Alarm",
+        "value": "85 decibels"
+      },
+      {
+        "label": "Alerts",
+        "value": "Smartphone via Wi-Fi"
+      },
+      {
+        "label": "Battery",
+        "value": "Built-in, 10-year life"
+      },
+      {
+        "label": "Certification",
+        "value": "CE, EN 50291 per Netatmo"
+      },
+      {
+        "label": "Ecosystem",
+        "value": "Apple HomeKit listed by Netatmo"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Netatmo Smart Carbon Monoxide Alarm official page",
+        "url": "https://www.netatmo.com/smart-carbon-monoxide-alarm",
+        "official": true
+      },
+      {
+        "title": "Netatmo CO battery help",
+        "url": "https://helpcenter.netatmo.com/hc/en-us/articles/4404650100626-Can-I-change-the-battery-after-10-years",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.netatmo.com/img/4cd31163-f3dc-4e3d-b03a-9a00a452dd52?withoutEnlargement=true&format=avif&width=3072&fit=inside",
+      "alt": "Netatmo Smart Carbon Monoxide Alarm (official Netatmo image)",
+      "sourceUrl": "https://www.netatmo.com/smart-carbon-monoxide-alarm"
+    }
+  },
+  {
+    "slug": "netatmo-smart-indoor-siren",
+    "title": "Netatmo Smart Indoor Siren",
+    "brandSlug": "netatmo",
+    "productTypeSlug": "security-system",
+    "modelNumber": "Smart Indoor Siren",
+    "summary": "We recommend the Netatmo Smart Indoor Siren as our pick to add deterrence to a Netatmo indoor camera system, because facial recognition can trigger its 110dB alarm automatically. We would not choose it alone, since Netatmo states it requires a Smart Indoor Camera or Indoor Camera ADVANCE.",
+    "ecosystems": [],
+    "protocols": [
+      "Wi-Fi"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Netatmo lists it as an accessory requiring Smart Indoor Camera or Indoor Camera ADVANCE, with automatic activation from camera facial recognition, manual activation, prerecorded deterrent sounds, and battery or mains (microUSB) power. Without a compatible Netatmo indoor camera, compatibility is Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Smart Indoor Camera or Indoor Camera ADVANCE",
+      "Wi-Fi and Home + Security app",
+      "Battery or microUSB mains power"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our Netatmo camera siren add-on pick",
+      "recommendation": "We recommend the Netatmo Smart Indoor Siren as our pick to add deterrence to a Netatmo indoor camera system, because facial recognition can trigger its 110dB alarm automatically. We would not choose it alone, since Netatmo states it requires a Smart Indoor Camera or Indoor Camera ADVANCE.",
+      "bestFor": [
+        "110dB alarm triggered by camera recognition",
+        "Prerecorded presence sounds",
+        "Battery or mains powered"
+      ],
+      "notFor": [
+        "Standalone alarm expectations",
+        "Homes without Netatmo indoor camera",
+        "Quiet-deterrence preferences"
+      ]
+    },
+    "strengths": [
+      "Smartphone notification while alarm sounds",
+      "Manual activation in app",
+      "Complements indoor/outdoor cameras"
+    ],
+    "considerations": [
+      "Accessory dependency on indoor camera",
+      "Very loud by design",
+      "Battery life varies with use"
+    ],
+    "faqs": [
+      {
+        "question": "Does it work alone?",
+        "answer": "No, it requires a Smart Indoor Camera or Indoor Camera ADVANCE."
+      },
+      {
+        "question": "How loud is it?",
+        "answer": "110 decibels."
+      },
+      {
+        "question": "How is it powered?",
+        "answer": "Battery or mains via microUSB cable."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Alarm",
+        "value": "110 decibels"
+      },
+      {
+        "label": "Requires",
+        "value": "Smart Indoor Camera or Indoor Camera ADVANCE"
+      },
+      {
+        "label": "Trigger",
+        "value": "Facial recognition, manual in app"
+      },
+      {
+        "label": "Sounds",
+        "value": "Prerecorded deterrent sounds"
+      },
+      {
+        "label": "Power",
+        "value": "Battery or microUSB mains"
+      },
+      {
+        "label": "App",
+        "value": "Home + Security"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Netatmo Smart Indoor Siren official page",
+        "url": "https://www.netatmo.com/en-gb/smart-indoor-siren",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.netatmo.com/img/df5ff985-232d-41f4-af20-a42d5b090a28",
+      "alt": "Netatmo Smart Indoor Siren (official Netatmo image)",
+      "sourceUrl": "https://www.netatmo.com/en-gb/smart-indoor-siren"
+    }
+  },
+  {
+    "slug": "netatmo-smart-door-and-window-sensors",
+    "title": "Netatmo Smart Door and Window Sensors",
+    "brandSlug": "netatmo",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "Smart Door and Window Sensors",
+    "summary": "We recommend the Netatmo Smart Door and Window Sensors as our pick for entry alerts in a Smart Indoor Camera system, because vibration detection warns of forced entry attempts, not just opening. We would not choose them with Indoor Camera ADVANCE, which Netatmo states they are not compatible with.",
+    "ecosystems": [],
+    "protocols": [
+      "Wireless (Smart Indoor Camera link)"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Netatmo states the pack of three sensors requires the Smart Indoor Camera and is not compatible with Indoor Camera ADVANCE. They detect motion and vibration indicating forced entry, send smartphone alerts when a door or window opens, and warn if one is left open too long. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Smart Indoor Camera (not ADVANCE)",
+      "Home + Security app",
+      "Door/window mounting surfaces"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our entry-sensor pick for Smart Indoor Camera homes only",
+      "recommendation": "We recommend the Netatmo Smart Door and Window Sensors as our pick for entry alerts in a Smart Indoor Camera system, because vibration detection warns of forced entry attempts, not just opening. We would not choose them with Indoor Camera ADVANCE, which Netatmo states they are not compatible with.",
+      "bestFor": [
+        "Vibration detection for forced-entry attempts",
+        "Open/left-open smartphone alerts",
+        "Pack of three sensors"
+      ],
+      "notFor": [
+        "Indoor Camera ADVANCE owners",
+        "Standalone sensor expectations",
+        "Anyone wanting a siren built in"
+      ]
+    },
+    "strengths": [
+      "Complements camera verification",
+      "Discreet one-piece sensors",
+      "Alerts in Home + Security app"
+    ],
+    "considerations": [
+      "Strict camera compatibility limit",
+      "Battery replacement eventually required",
+      "Placement affects vibration detection"
+    ],
+    "faqs": [
+      {
+        "question": "Which camera do they need?",
+        "answer": "The Smart Indoor Camera; Netatmo states they are not compatible with Indoor Camera ADVANCE."
+      },
+      {
+        "question": "What do they detect?",
+        "answer": "Opening plus motion/vibration indicating forced entry."
+      },
+      {
+        "question": "How many are in the pack?",
+        "answer": "Three sensors."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Pack",
+        "value": "3 sensors"
+      },
+      {
+        "label": "Requires",
+        "value": "Smart Indoor Camera"
+      },
+      {
+        "label": "Not compatible",
+        "value": "Indoor Camera ADVANCE"
+      },
+      {
+        "label": "Detects",
+        "value": "Opening, motion and vibration"
+      },
+      {
+        "label": "Alerts",
+        "value": "Smartphone, including left-open warnings"
+      },
+      {
+        "label": "App",
+        "value": "Home + Security"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Netatmo Smart Door and Window Sensors official page",
+        "url": "https://www.netatmo.com/en-gb/smart-door-and-window-sensors",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.netatmo.com/img/ccadc70a-b36f-49bf-b210-b17b0030876e",
+      "alt": "Netatmo Smart Door and Window Sensors, three pack (official Netatmo image)",
+      "sourceUrl": "https://www.netatmo.com/en-gb/smart-door-and-window-sensors"
+    }
+  },
+  {
+    "slug": "netatmo-weather-station-original-2nd-gen",
+    "title": "Netatmo Weather Station ORIGINAL 2nd gen",
+    "brandSlug": "netatmo",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "Weather Station ORIGINAL 2nd gen",
+    "summary": "We recommend the Netatmo Weather Station ORIGINAL 2nd gen as our pick for indoor/outdoor environment tracking with UV and pollen data, because Netatmo lists 12 data points with history and alerts in Home + Control. We would choose the Smart Home Weather Station instead if you prefer the established silver design and accessory range.",
+    "ecosystems": [],
+    "protocols": [
+      "Wi-Fi",
+      "Radio (outdoor module to indoor module)"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Netatmo states the outdoor module sends measurements by radio to the indoor module, which uses Wi-Fi to send data to your Netatmo account in Home + Control. Up to three additional indoor modules plus Rain Gauge and Anemometer can be added. Voice-ecosystem support for this generation is Unknown unless listed regionally. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Wi-Fi for indoor module",
+      "Outdoor placement for outdoor module, sheltered from direct sun/rain",
+      "Home + Control / Netatmo app account"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our UV-and-pollen weather station pick",
+      "recommendation": "We recommend the Netatmo Weather Station ORIGINAL 2nd gen as our pick for indoor/outdoor environment tracking with UV and pollen data, because Netatmo lists 12 data points with history and alerts in Home + Control. We would choose the Smart Home Weather Station instead if you prefer the established silver design and accessory range.",
+      "bestFor": [
+        "12 indoor/outdoor data points including UV and pollen",
+        "Measurement history and personalised alerts",
+        "Expandable with rain, wind and indoor modules"
+      ],
+      "notFor": [
+        "Anyone wanting a display console",
+        "Standalone rain/wind measurement without accessories",
+        "Voice control expectations without checking region"
+      ]
+    },
+    "strengths": [
+      "Air quality monitoring indoors",
+      "Mint and Sand colour versions",
+      "Forecasts in app"
+    ],
+    "considerations": [
+      "Outdoor module placement affects accuracy",
+      "Accessories sold separately",
+      "App/account dependent for history"
+    ],
+    "faqs": [
+      {
+        "question": "What does it measure?",
+        "answer": "Indoor and outdoor environment data, 12 points including air quality, UV and pollen per Netatmo."
+      },
+      {
+        "question": "Can it add rain and wind?",
+        "answer": "Yes, with the Smart Rain Gauge and Smart Anemometer accessories."
+      },
+      {
+        "question": "How does data reach the app?",
+        "answer": "Outdoor module by radio to indoor module, then Wi-Fi to your Netatmo account."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Modules",
+        "value": "Indoor plus outdoor"
+      },
+      {
+        "label": "Data",
+        "value": "12 points including UV and pollen"
+      },
+      {
+        "label": "Network",
+        "value": "Radio module link, Wi-Fi uplink"
+      },
+      {
+        "label": "Expansion",
+        "value": "Up to 3 indoor modules, rain gauge, anemometer"
+      },
+      {
+        "label": "App",
+        "value": "Home + Control / Netatmo Weather"
+      },
+      {
+        "label": "History",
+        "value": "Measurement history and alerts"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Netatmo Weather Station ORIGINAL official page",
+        "url": "https://www.netatmo.com/weather-station-original-mint",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.netatmo.com/img/9b4c678f-cb16-41a9-bc03-0dd1d942c1ce",
+      "alt": "Netatmo Weather Station ORIGINAL 2nd gen in Mint (official Netatmo image)",
+      "sourceUrl": "https://www.netatmo.com/weather-station-original-mint"
+    }
+  },
+  {
+    "slug": "netatmo-smart-home-weather-station",
+    "title": "Netatmo Smart Home Weather Station",
+    "brandSlug": "netatmo",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "Smart Home Weather Station",
+    "summary": "We recommend the Netatmo Smart Home Weather Station as our pick for long-term indoor air-quality and outdoor weather history, because its two aluminium modules track temperature, humidity, pressure, CO2-related air quality and noise. We would choose the ORIGINAL 2nd gen instead if UV and pollen data matter most.",
+    "ecosystems": [
+      "apple-home",
+      "alexa"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Radio (outdoor module to indoor module)"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Netatmo states the outdoor module sends data by radio to the indoor module, which transmits via Wi-Fi to your account; additional indoor modules (up to three), Rain Gauge and Anemometer expand it. Netatmo lists Smart Weather Station for Apple HomeKit and shows Alexa examples; exact voice features vary by region. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Wi-Fi for indoor module",
+      "Sheltered outdoor module placement",
+      "Netatmo app account"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our established Netatmo weather pick for air-quality history",
+      "recommendation": "We recommend the Netatmo Smart Home Weather Station as our pick for long-term indoor air-quality and outdoor weather history, because its two aluminium modules track temperature, humidity, pressure, CO2-related air quality and noise. We would choose the ORIGINAL 2nd gen instead if UV and pollen data matter most.",
+      "bestFor": [
+        "Indoor CO2/air quality, noise, temperature and humidity",
+        "Outdoor temperature, humidity and pressure",
+        "7-day forecast and measurement history"
+      ],
+      "notFor": [
+        "UV/pollen priority (choose ORIGINAL 2nd gen)",
+        "Display-console expectations",
+        "Rain/wind without accessories"
+      ]
+    },
+    "strengths": [
+      "Aluminium module design",
+      "Expandable accessory range",
+      "Alexa and HomeKit listed by Netatmo"
+    ],
+    "considerations": [
+      "Placement affects readings; avoid direct sun",
+      "Accessories sold separately",
+      "History depends on account/app"
+    ],
+    "faqs": [
+      {
+        "question": "What does it measure indoors?",
+        "answer": "Temperature, humidity, air quality/CO2, noise and pressure via the indoor module."
+      },
+      {
+        "question": "Can it measure rain and wind?",
+        "answer": "With the Smart Rain Gauge and Smart Anemometer accessories."
+      },
+      {
+        "question": "Does it work with voice assistants?",
+        "answer": "Netatmo lists HomeKit compatibility and Alexa examples; features vary by region."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Modules",
+        "value": "Indoor (large) plus outdoor (small)"
+      },
+      {
+        "label": "Indoor data",
+        "value": "Temperature, humidity, air quality/CO2, noise, pressure"
+      },
+      {
+        "label": "Outdoor data",
+        "value": "Temperature and humidity"
+      },
+      {
+        "label": "Network",
+        "value": "Radio module link, Wi-Fi uplink"
+      },
+      {
+        "label": "Expansion",
+        "value": "Up to 3 indoor modules, rain gauge, anemometer"
+      },
+      {
+        "label": "Forecast",
+        "value": "7-day forecast in app"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Netatmo Smart Home Weather Station official page",
+        "url": "https://www.netatmo.com/smart-weather-station",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.netatmo.com/img/5bf01bc4-2f7d-464e-a66c-37d0f54f0f86?withoutEnlargement=true&format=avif&width=3072&fit=inside",
+      "alt": "Netatmo Smart Home Weather Station (official Netatmo image)",
+      "sourceUrl": "https://www.netatmo.com/smart-weather-station"
+    }
+  },
+  {
+    "slug": "netatmo-smart-rain-gauge",
+    "title": "Netatmo Smart Rain Gauge",
+    "brandSlug": "netatmo",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "Smart Rain Gauge",
+    "summary": "We recommend the Netatmo Smart Rain Gauge as our pick for garden rainfall history alongside a Netatmo weather station, because it reports precipitation amount and intensity in real time. We would not choose it alone, since Netatmo states it must be paired with a Smart Weather Station.",
+    "ecosystems": [],
+    "protocols": [
+      "Radio (to weather station)"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Netatmo states the Rain Gauge is an accessory requiring the Smart Weather Station, measuring rainfall in millimetres per hour and intensity with history and custom alerts in the Netatmo Weather app. It uses standard AAA batteries and Netatmo states its products do not work with rechargeable batteries. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Netatmo Smart Weather Station",
+      "Outdoor placement clear of obstructions",
+      "AAA batteries (non-rechargeable per Netatmo)"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our rainfall add-on pick, weather station permitting",
+      "recommendation": "We recommend the Netatmo Smart Rain Gauge as our pick for garden rainfall history alongside a Netatmo weather station, because it reports precipitation amount and intensity in real time. We would not choose it alone, since Netatmo states it must be paired with a Smart Weather Station.",
+      "bestFor": [
+        "Real-time precipitation amount and intensity",
+        "History and custom alerts",
+        "Pairs into existing Netatmo weather data"
+      ],
+      "notFor": [
+        "Standalone use",
+        "Rechargeable battery expectations",
+        "Indoor use"
+      ]
+    },
+    "strengths": [
+      "Millimetres-per-hour rainfall reporting",
+      "Mount accessory available",
+      "App history for garden planning"
+    ],
+    "considerations": [
+      "Weather station required",
+      "Placement under trees/roofs skews readings",
+      "Battery replacement needed"
+    ],
+    "faqs": [
+      {
+        "question": "Does it work alone?",
+        "answer": "No, it must be paired with a Netatmo Smart Weather Station."
+      },
+      {
+        "question": "What does it report?",
+        "answer": "Rainfall amount and intensity in real time, with history and alerts."
+      },
+      {
+        "question": "Which batteries?",
+        "answer": "Standard AAA; Netatmo states rechargeable batteries do not work in its products."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Measures",
+        "value": "Precipitation amount and intensity (mm/h)"
+      },
+      {
+        "label": "Requires",
+        "value": "Netatmo Smart Weather Station"
+      },
+      {
+        "label": "Alerts",
+        "value": "Custom alerts in Weather app"
+      },
+      {
+        "label": "Battery",
+        "value": "AAA, non-rechargeable per Netatmo"
+      },
+      {
+        "label": "Placement",
+        "value": "Outdoors, clear of obstructions"
+      },
+      {
+        "label": "History",
+        "value": "Measurement history in app"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Netatmo Smart Rain Gauge official page",
+        "url": "https://www.netatmo.com/smart-rain-gauge?related=1",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.netatmo.com/img/6ed05eaa-3b59-4092-8998-9d2735795e12?withoutEnlargement=true&format=avif&width=2560&fit=inside",
+      "alt": "Netatmo Smart Rain Gauge (official Netatmo image)",
+      "sourceUrl": "https://www.netatmo.com/smart-rain-gauge?related=1"
+    }
+  },
+  {
+    "slug": "netatmo-smart-anemometer",
+    "title": "Netatmo Smart Anemometer",
+    "brandSlug": "netatmo",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "Smart Anemometer",
+    "summary": "We recommend the Netatmo Smart Anemometer as our pick for wind speed, direction and gust history with a Netatmo weather station, because ultrasonic sensing has no spinning cups to wear. We would not choose it alone, since it is an accessory for the Smart Weather Station.",
+    "ecosystems": [],
+    "protocols": [
+      "Radio (to weather station)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Netatmo states the Smart Anemometer works with the Netatmo Smart Weather Station (sold separately), measures wind speed and direction in real time using ultrasonic technology, and is battery powered with AA batteries; Netatmo states rechargeable batteries do not work in its products. Regional availability must be checked. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Netatmo Smart Weather Station",
+      "Exposed outdoor mounting, ideally on a mast/mount",
+      "AA batteries (non-rechargeable per Netatmo)"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our wind add-on pick, weather station permitting",
+      "recommendation": "We recommend the Netatmo Smart Anemometer as our pick for wind speed, direction and gust history with a Netatmo weather station, because ultrasonic sensing has no spinning cups to wear. We would not choose it alone, since it is an accessory for the Smart Weather Station.",
+      "bestFor": [
+        "Ultrasonic wind speed and direction",
+        "Gust measurements with history",
+        "No moving cups"
+      ],
+      "notFor": [
+        "Standalone use",
+        "Sheltered mounting spots",
+        "Rechargeable battery expectations"
+      ]
+    },
+    "strengths": [
+      "Real-time readings in Weather app",
+      "Mount accessory available",
+      "Completes rain/wind weather picture"
+    ],
+    "considerations": [
+      "Weather station required",
+      "Mounting height and exposure matter",
+      "Regional availability to check"
+    ],
+    "faqs": [
+      {
+        "question": "Does it work alone?",
+        "answer": "No, it is an accessory for the Netatmo Smart Weather Station."
+      },
+      {
+        "question": "How does it measure wind?",
+        "answer": "Ultrasonic technology, reporting speed, direction and gusts."
+      },
+      {
+        "question": "Which batteries?",
+        "answer": "AA; Netatmo states rechargeable batteries do not work in its products."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Measures",
+        "value": "Wind speed, direction and gusts"
+      },
+      {
+        "label": "Technology",
+        "value": "Ultrasonic"
+      },
+      {
+        "label": "Requires",
+        "value": "Netatmo Smart Weather Station"
+      },
+      {
+        "label": "Battery",
+        "value": "AA, non-rechargeable per Netatmo"
+      },
+      {
+        "label": "Placement",
+        "value": "Exposed outdoor mount"
+      },
+      {
+        "label": "History",
+        "value": "Measurement history in app"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Netatmo Smart Anemometer official page",
+        "url": "https://www.netatmo.com/smart-anemometer",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.netatmo.com/img/c2c9ba0e-6eb6-485d-9ce0-8d243f25d2b1?withoutEnlargement=true&format=avif&width=2048&fit=inside",
+      "alt": "Netatmo Smart Anemometer (official Netatmo image)",
+      "sourceUrl": "https://www.netatmo.com/smart-anemometer"
+    }
+  },
+  {
+    "slug": "netatmo-smart-indoor-air-quality-monitor",
+    "title": "Netatmo Smart Indoor Air Quality Monitor",
+    "brandSlug": "netatmo",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "Smart Indoor Air Quality Monitor",
+    "summary": "We recommend the Netatmo Smart Indoor Air Quality Monitor as our pick for a dedicated room health monitor, because it tracks CO2-related air quality, temperature, humidity and noise with Asthmatic, Baby and Family profiles. We would choose a weather station instead if outdoor data matters as much as indoor air.",
+    "ecosystems": [
+      "apple-home"
+    ],
+    "protocols": [
+      "Wi-Fi"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Netatmo lists real-time temperature, humidity, air quality and noise measurements, personalised alerts, Healthy Home Coach app advice by profile, Wi-Fi sending measurements to your Netatmo account, and Apple Home compatibility. It is an indoor monitor only and does not control ventilation by itself. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Wi-Fi access point",
+      "Healthy Home Coach app",
+      "Indoor placement in the room to monitor"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our dedicated indoor-air pick over a full weather station",
+      "recommendation": "We recommend the Netatmo Smart Indoor Air Quality Monitor as our pick for a dedicated room health monitor, because it tracks CO2-related air quality, temperature, humidity and noise with Asthmatic, Baby and Family profiles. We would choose a weather station instead if outdoor data matters as much as indoor air.",
+      "bestFor": [
+        "CO2/air quality, humidity, temperature and noise",
+        "Asthmatic, Baby and Family analysis modes",
+        "Personalised alerts and advice"
+      ],
+      "notFor": [
+        "Outdoor weather tracking",
+        "Automatic ventilation control expectations",
+        "Battery-portable use"
+      ]
+    },
+    "strengths": [
+      "Aluminium design",
+      "Apple Home compatibility listed",
+      "History in app"
+    ],
+    "considerations": [
+      "Indoor only",
+      "Advice depends on profile settings",
+      "Wi-Fi/account dependent"
+    ],
+    "faqs": [
+      {
+        "question": "What does it measure?",
+        "answer": "Temperature, humidity, air quality/CO2 and noise in real time."
+      },
+      {
+        "question": "Does it control ventilation?",
+        "answer": "No, it monitors and advises; control needs other devices/automations."
+      },
+      {
+        "question": "Which app does it use?",
+        "answer": "Healthy Home Coach, with Apple Home compatibility listed by Netatmo."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Measures",
+        "value": "Air quality/CO2, temperature, humidity, noise"
+      },
+      {
+        "label": "Modes",
+        "value": "Asthmatic, Baby, Family"
+      },
+      {
+        "label": "Network",
+        "value": "Wi-Fi to Netatmo account"
+      },
+      {
+        "label": "App",
+        "value": "Healthy Home Coach"
+      },
+      {
+        "label": "Ecosystem",
+        "value": "Apple Home listed by Netatmo"
+      },
+      {
+        "label": "Alerts",
+        "value": "Personalised alerts"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Netatmo Smart Indoor Air Quality Monitor official page",
+        "url": "https://www.netatmo.com/smart-indoor-air-quality-monitor",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.netatmo.com/img/dbe44cff-501d-4394-af7b-d3545f39bfbb",
+      "alt": "Netatmo Smart Indoor Air Quality Monitor (official Netatmo image)",
+      "sourceUrl": "https://www.netatmo.com/smart-indoor-air-quality-monitor"
+    }
+  },
+  {
+    "slug": "netatmo-smart-ac-controller",
+    "title": "Netatmo Smart AC Controller",
+    "brandSlug": "netatmo",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "Smart AC Controller",
+    "summary": "We recommend the Netatmo Smart AC Controller as our pick for app control of an infrared air conditioner where temperature and humidity history also matter, because its sensors track indoor comfort alongside scheduling and geolocation. We would not choose it for air conditioners without a display infrared remote.",
+    "ecosystems": [
+      "apple-home",
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Infrared"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Netatmo states compatibility with air conditioners and air-to-air heat pumps equipped with an infrared remote control with a display screen, omnidirectional infrared placement anywhere in the room, Home + Control app scheduling/geolocation, and Google Home, Alexa and Apple Home compatibility. Regional availability varies. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Air conditioner with display infrared remote",
+      "Wi-Fi and Home + Control app",
+      "Room placement with infrared reach"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our comfort-tracking AC controller pick, IR remote permitting",
+      "recommendation": "We recommend the Netatmo Smart AC Controller as our pick for app control of an infrared air conditioner where temperature and humidity history also matter, because its sensors track indoor comfort alongside scheduling and geolocation. We would not choose it for air conditioners without a display infrared remote.",
+      "bestFor": [
+        "Temperature and humidity sensors built in",
+        "Scheduling and geolocation control",
+        "Alexa, Google Home and Apple Home listed"
+      ],
+      "notFor": [
+        "ACs without display IR remotes",
+        "Wired thermostat expectations",
+        "Regions where it is not sold"
+      ]
+    },
+    "strengths": [
+      "Omnidirectional infrared, flexible placement",
+      "Indoor comfort history",
+      "One controller per room, single app"
+    ],
+    "considerations": [
+      "IR control is one-way; remote use can desync state",
+      "Regional availability varies",
+      "Needs Wi-Fi for app control"
+    ],
+    "faqs": [
+      {
+        "question": "Which air conditioners work?",
+        "answer": "Those with an infrared remote whose screen displays all settings, per Netatmo."
+      },
+      {
+        "question": "Does it measure room conditions?",
+        "answer": "Yes, temperature and humidity sensors with history."
+      },
+      {
+        "question": "Which ecosystems work?",
+        "answer": "Netatmo lists Google Home, Alexa and Apple Home."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Control",
+        "value": "Omnidirectional infrared"
+      },
+      {
+        "label": "Works with",
+        "value": "IR air conditioners/air-to-air heat pumps with display remote"
+      },
+      {
+        "label": "Sensors",
+        "value": "Temperature and humidity"
+      },
+      {
+        "label": "Network",
+        "value": "Wi-Fi"
+      },
+      {
+        "label": "App",
+        "value": "Home + Control, schedules and geolocation"
+      },
+      {
+        "label": "Ecosystems",
+        "value": "Apple Home, Alexa, Google Home"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Netatmo Smart AC Controller official page",
+        "url": "https://www.netatmo.com/smart-ac-controller?related=2",
+        "official": true
+      },
+      {
+        "title": "Netatmo Smart AC Controller launch",
+        "url": "https://www.netatmo.com/blog/netatmo-releases-the-smart-ac-controller",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.netatmo.com/img/60792a36-d20d-49b7-85f6-0c669b26950b?withoutEnlargement=true&format=avif&width=3072&fit=inside",
+      "alt": "Netatmo Smart AC Controller (official Netatmo image)",
+      "sourceUrl": "https://www.netatmo.com/smart-ac-controller?related=2"
+    }
+  },
+  {
+    "slug": "netatmo-smart-modulating-thermostat",
+    "title": "Netatmo Smart Modulating Thermostat",
+    "brandSlug": "netatmo",
+    "productTypeSlug": "smart-thermostat",
+    "modelNumber": "Smart Modulating Thermostat",
+    "summary": "We recommend the Netatmo Smart Modulating Thermostat as our pick only for a confirmed OpenTherm modulating boiler, because precise burner modulation and Auto-Care diagnostics depend on that protocol. We would choose an ON/OFF thermostat such as Thermostat ORIGINAL instead for non-OpenTherm systems.",
+    "ecosystems": [],
+    "protocols": [
+      "Wi-Fi",
+      "OpenTherm"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Netatmo states it is designed for OpenTherm modulating boilers, controls heating circuit temperature precisely, offers Auto-Adapt and Auto-Care anomaly alerts, and can schedule domestic hot water only on OpenTherm boilers with integrated tank. Pairing with Netatmo radiator valves/heads adds room control. Non-OpenTherm compatibility is Unknown and should not be assumed. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "OpenTherm modulating boiler; confirm model",
+      "Wi-Fi and Home + Control app",
+      "Professional check of boiler wiring/protocol"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our OpenTherm-only thermostat pick, protocol permitting",
+      "recommendation": "We recommend the Netatmo Smart Modulating Thermostat as our pick only for a confirmed OpenTherm modulating boiler, because precise burner modulation and Auto-Care diagnostics depend on that protocol. We would choose an ON/OFF thermostat such as Thermostat ORIGINAL instead for non-OpenTherm systems.",
+      "bestFor": [
+        "Precise modulating control of heating circuit",
+        "Auto-Care boiler anomaly alerts",
+        "Hot water scheduling on suitable OpenTherm storage combis"
+      ],
+      "notFor": [
+        "Non-OpenTherm boilers",
+        "ON/OFF-only systems",
+        "Anyone assuming universal boiler fit"
+      ]
+    },
+    "strengths": [
+      "Auto-Adapt anticipation by insulation/outdoor temperature",
+      "Interchangeable colour finishes",
+      "Room control with Netatmo radiator valves"
+    ],
+    "considerations": [
+      "OpenTherm requirement is decisive",
+      "Hot water features depend on boiler type",
+      "Regional availability to check"
+    ],
+    "faqs": [
+      {
+        "question": "Which boilers work?",
+        "answer": "OpenTherm modulating boilers; confirm your exact model before buying."
+      },
+      {
+        "question": "Can it control hot water?",
+        "answer": "Only on OpenTherm boilers with integrated tank, per Netatmo."
+      },
+      {
+        "question": "What is Auto-Care?",
+        "answer": "Real-time alerts of boiler anomalies via the app."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Protocol",
+        "value": "OpenTherm modulating"
+      },
+      {
+        "label": "Control",
+        "value": "Heating circuit temperature, precise modulation"
+      },
+      {
+        "label": "Features",
+        "value": "Auto-Adapt, Auto-Care diagnostics"
+      },
+      {
+        "label": "Hot water",
+        "value": "Schedule on OpenTherm integrated-tank boilers"
+      },
+      {
+        "label": "Network",
+        "value": "Wi-Fi, Home + Control app"
+      },
+      {
+        "label": "Expansion",
+        "value": "Netatmo radiator valves/heads"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Netatmo Smart Modulating Thermostat official page",
+        "url": "https://www.netatmo.com/smart-modulating-thermostat",
+        "official": true
+      },
+      {
+        "title": "Netatmo OpenTherm guide",
+        "url": "https://www.netatmo.com/en-gb/blog/smart-thermostat-opentherm",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.netatmo.com/img/8b413eec-6197-4ff7-b9c9-f27280358b84?withoutEnlargement=true&format=avif&width=600&height=700&fit=cover",
+      "alt": "Netatmo Smart Modulating Thermostat (official Netatmo image)",
+      "sourceUrl": "https://www.netatmo.com/smart-modulating-thermostat"
+    }
+  }
+]

@@ -1,0 +1,457 @@
+[
+  {
+    "slug": "schlage-encode-lever",
+    "title": "Schlage Encode Smart WiFi Lever",
+    "brandSlug": "schlage",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "Encode Lever",
+    "summary": "We recommend the Schlage Encode Smart WiFi Lever as our pick for a single-bore interior or side door that has no deadbolt, because it brings built-in Wi-Fi, code entry and a lever handle in one unit with no hub. We would choose a Schlage Encode deadbolt instead if the door already has a separate deadbolt bore.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Schlage specifies single-bore doors without a deadbolt, door thickness 1-3/8 to 1-3/4 inches, backset 2-3/8 or 2-3/4 inches, and a 2.4 GHz Wi-Fi network. Door and bore fit is mandatory: measure thickness, backset and bore before ordering, and confirm the lever handing and trim variant. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Single-bore door without a deadbolt, within Schlage thickness and backset limits",
+      "2.4 GHz Wi-Fi and the Schlage Home app",
+      "4 AA batteries and the supplied backup key"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our single-bore lever pick, door fit permitting",
+      "recommendation": "We recommend the Schlage Encode Smart WiFi Lever as our pick for a single-bore interior or side door that has no deadbolt, because it brings built-in Wi-Fi, code entry and a lever handle in one unit with no hub. We would choose a Schlage Encode deadbolt instead if the door already has a separate deadbolt bore.",
+      "bestFor": [
+        "Single-bore doors with no deadbolt",
+        "Code access with up to 100 access codes",
+        "Built-in alarm for door movement and forced entry"
+      ],
+      "notFor": [
+        "Doors with a separate deadbolt",
+        "Homes with only 5 GHz Wi-Fi",
+        "Anyone wanting Matter or Apple Home control"
+      ]
+    },
+    "strengths": [
+      "Built-in Wi-Fi, no hub required",
+      "Fingerprint-resistant touchscreen",
+      "Alexa and Google Home voice control",
+      "Reversible lever for left- or right-handed doors"
+    ],
+    "considerations": [
+      "Lever format only, not a deadbolt replacement",
+      "Battery life depends on Wi-Fi signal and use",
+      "Trim and finish variants must be matched exactly"
+    ],
+    "faqs": [
+      {
+        "question": "Does the Encode Lever need a hub?",
+        "answer": "No. Schlage builds Wi-Fi into the lever and manages it through the Schlage Home app."
+      },
+      {
+        "question": "How many access codes can it hold?",
+        "answer": "Schlage specifies up to 100 access codes."
+      },
+      {
+        "question": "Which doors does it fit?",
+        "answer": "Single-bore doors without a deadbolt, 1-3/8 to 1-3/4 inches thick with 2-3/8 or 2-3/4 inch backset; measure before ordering."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Door type",
+        "value": "Single bore, no deadbolt"
+      },
+      {
+        "label": "Door thickness",
+        "value": "1-3/8 to 1-3/4 in (35 to 45 mm)"
+      },
+      {
+        "label": "Backset",
+        "value": "2-3/8 or 2-3/4 in"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Built-in Wi-Fi, 2.4 GHz required"
+      },
+      {
+        "label": "Access codes",
+        "value": "Up to 100"
+      },
+      {
+        "label": "Power",
+        "value": "4 AA batteries included, up to 6 months typical use per Schlage"
+      },
+      {
+        "label": "Exterior size",
+        "value": "3 x 5-7/8 x 3 in"
+      },
+      {
+        "label": "Standard",
+        "value": "ANSI/BHMA A156.39 Grade AAA per Schlage"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Schlage Encode Lever official product page",
+        "url": "https://www.schlage.com/en/home/products/FE789CENFFFLAT.html",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.schlage.com/content/dam/us-res-mktg/Product-imagery/Schlage/electronic-locks/encode-lever/FE789_CEN619_LAT_EXT_SL.jpg.thumb.1280.1280.png",
+      "alt": "Schlage Encode Smart WiFi Lever, Latitude lever with Century trim in Satin Nickel finish variant",
+      "sourceUrl": "https://www.schlage.com/en/home/products/FE789CENFFFLAT.html"
+    }
+  },
+  {
+    "slug": "schlage-arrive",
+    "title": "Schlage Arrive Smart WiFi Deadbolt",
+    "brandSlug": "schlage",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "Arrive",
+    "summary": "We recommend the Schlage Arrive as our straightforward Wi-Fi deadbolt pick for homes that want push-button code entry and app control without a hub or touchscreen. We would choose the Encode instead if you want a touchscreen and built-in alarm, or the Sense Pro instead if you want hands-free unlocking and wallet home keys.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Schlage describes Arrive (BE459) as its first push-button keypad deadbolt with built-in Wi-Fi, managed in the Schlage Home app with Alexa and Google Assistant via that app and Ring integration. Door, bore, backset and cylinder fit is mandatory: confirm your door preparation against Schlage BE459 instructions before ordering, because this profile does not verify your door dimensions. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Exterior door prepared for a deadbolt, checked against Schlage BE459 instructions",
+      "Home Wi-Fi and the Schlage Home app",
+      "Alexa or Google Assistant account if voice control is wanted"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our simple push-button Wi-Fi deadbolt pick",
+      "recommendation": "We recommend the Schlage Arrive as our straightforward Wi-Fi deadbolt pick for homes that want push-button code entry and app control without a hub or touchscreen. We would choose the Encode instead if you want a touchscreen and built-in alarm, or the Sense Pro instead if you want hands-free unlocking and wallet home keys.",
+      "bestFor": [
+        "First-time smart lock homes",
+        "Up to 250 access codes with history and notifications",
+        "Voice control through Alexa or Google Assistant via the app"
+      ],
+      "notFor": [
+        "Homes wanting a touchscreen or built-in alarm",
+        "Homes wanting Matter, Thread or wallet home keys",
+        "Doors whose preparation has not been checked"
+      ]
+    },
+    "strengths": [
+      "Built-in Wi-Fi, no hub or extra accessories",
+      "Physical push-button keypad",
+      "Remote lock, unlock, codes and activity history in the app",
+      "Ring app live-view lock control per Schlage"
+    ],
+    "considerations": [
+      "No touchscreen, fingerprint or hands-free unlocking",
+      "Voice unlock must be enabled in the assistant app",
+      "Door-fit dimensions must be confirmed from Schlage instructions"
+    ],
+    "faqs": [
+      {
+        "question": "Does Arrive need a hub?",
+        "answer": "No. It connects directly to home Wi-Fi and is managed in the Schlage Home app."
+      },
+      {
+        "question": "How many access codes can it hold?",
+        "answer": "Schlage specifies up to 250 access codes."
+      },
+      {
+        "question": "Does it work with Alexa and Google Assistant?",
+        "answer": "Yes, through the Schlage Home app; voice unlocking must be enabled in the assistant settings."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model family",
+        "value": "BE459"
+      },
+      {
+        "label": "Keypad",
+        "value": "Push-button"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Built-in Wi-Fi, no hub required"
+      },
+      {
+        "label": "Access codes",
+        "value": "Up to 250"
+      },
+      {
+        "label": "App",
+        "value": "Schlage Home app with history and push notifications"
+      },
+      {
+        "label": "Integrations",
+        "value": "Amazon Alexa, Google Assistant and Ring via Schlage Home app"
+      },
+      {
+        "label": "Trim variants",
+        "value": "Remsen, Camelot and Century trims listed by Schlage"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Schlage Arrive works-with page",
+        "url": "https://www.schlage.com/en/home/smart-locks/schlage-arrive-works-with.html",
+        "official": true
+      },
+      {
+        "title": "Schlage Arrive support page",
+        "url": "https://www.schlage.com/en/home/support/faqs/schlage-arrive.html",
+        "official": true
+      },
+      {
+        "title": "Schlage CES 2025 announcement",
+        "url": "https://www.schlage.com/en/home/about-us/news-and-events/ces-2025.html",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.schlage.com/content/dam/us-res-mktg/Product-imagery/Schlage/electronic-locks/arrive/BE459_CEN619_EXT_SL.jpg.thumb.1280.1280.png",
+      "alt": "Schlage Arrive Smart WiFi Deadbolt with Century trim in Satin Nickel finish variant",
+      "sourceUrl": "https://www.schlage.com/en/home/smart-locks/works-with/google-home.html"
+    }
+  },
+  {
+    "slug": "schlage-sense-pro",
+    "title": "Schlage Sense Pro Smart Deadbolt",
+    "brandSlug": "schlage",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "Sense Pro",
+    "summary": "We recommend the Schlage Sense Pro as our pick for hands-free unlocking, because Schlage Converge ultra-wideband sensing, wallet home keys, keypad entry and Matter over Thread cover more ways in than a code-only lock. We would choose the Arrive instead if you want a simpler push-button deadbolt without a Matter hub.",
+    "ecosystems": [
+      "apple-home",
+      "google-home",
+      "smartthings",
+      "matter"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Thread",
+      "Matter",
+      "NFC",
+      "UWB"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Schlage states a compatible Matter-over-Thread home hub is required to create a digital home key, with Apple Home, Google Home and Samsung SmartThings routes, plus built-in 2.4 GHz Wi-Fi for the Schlage Home app. Hands-free phone and watch requirements vary by wallet platform. Door, bore and cylinder fit is mandatory: confirm single-bore deadbolt preparation before ordering. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Single-bore deadbolt door checked against Schlage instructions",
+      "Compatible Matter-over-Thread hub for digital home key creation",
+      "2.4 GHz Wi-Fi and the Schlage Home app",
+      "Supported phone or watch for hands-free or tap-to-unlock"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our hands-free and wallet-key pick, hub permitting",
+      "recommendation": "We recommend the Schlage Sense Pro as our pick for hands-free unlocking, because Schlage Converge ultra-wideband sensing, wallet home keys, keypad entry and Matter over Thread cover more ways in than a code-only lock. We would choose the Arrive instead if you want a simpler push-button deadbolt without a Matter hub.",
+      "bestFor": [
+        "Ultra-wideband hands-free unlocking with Intuitive, Touch and Delay modes",
+        "Apple, Samsung and Google wallet home keys with NFC tap",
+        "Matter over Thread plus Wi-Fi app control and up to 250 codes"
+      ],
+      "notFor": [
+        "Homes without a compatible Matter-over-Thread hub",
+        "Homes wanting a physical keyway",
+        "Anyone expecting Alexa control, which Schlage does not list for this model"
+      ]
+    },
+    "strengths": [
+      "No keyway to bump or pick per Schlage",
+      "One-touch locking, auto-lock delays and built-in alarm",
+      "USB-C jumpstart port if batteries run flat",
+      "Keypad entry as a phone-free fallback"
+    ],
+    "considerations": [
+      "Digital home key needs a compatible Matter-over-Thread hub",
+      "Hands-free support depends on phone, watch and OS version",
+      "Premium feature set is unnecessary for code-only doors"
+    ],
+    "faqs": [
+      {
+        "question": "Does Sense Pro need a hub?",
+        "answer": "A compatible Matter-over-Thread hub is required to create a digital home key; Wi-Fi app control works through the Schlage Home app."
+      },
+      {
+        "question": "How does hands-free unlocking work?",
+        "answer": "Schlage Converge ultra-wideband sensing judges speed, trajectory and motion, with Intuitive, Touch and Delay modes."
+      },
+      {
+        "question": "Is there a physical key?",
+        "answer": "Schlage highlights no keyway to bump or pick, with keypad, tap and app entry plus a USB-C jumpstart port."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Unlock methods",
+        "value": "UWB hands-free, NFC wallet key, keypad, app"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Matter over Thread and built-in Wi-Fi 2.4 GHz"
+      },
+      {
+        "label": "Access codes",
+        "value": "Up to 250 in Schlage Home app"
+      },
+      {
+        "label": "Door type",
+        "value": "Single-bore deadbolt doors"
+      },
+      {
+        "label": "Alarm",
+        "value": "Built-in alarm"
+      },
+      {
+        "label": "Emergency power",
+        "value": "USB-C jumpstart port"
+      },
+      {
+        "label": "Standard",
+        "value": "ANSI Grade 2 / BHMA listed on Schlage variant page"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Schlage Sense Pro official page",
+        "url": "https://www.schlage.com/en/home/smart-locks/sense-pro.html",
+        "official": true
+      },
+      {
+        "title": "Schlage Sense Pro technologies page",
+        "url": "https://www.schlage.com/en/home/smart-locks/sense-pro/technologies.html",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.schlage.com/content/dam/sch-us/redesign/schlage/smart-locks/sense-pro-prod-animation/1_Sense_Pro_product_animation_00000.png",
+      "alt": "Schlage Sense Pro Smart Deadbolt official product rendering",
+      "sourceUrl": "https://www.schlage.com/en/home/smart-locks/sense-pro.html"
+    }
+  },
+  {
+    "slug": "schlage-connect",
+    "title": "Schlage Connect Smart Deadbolt",
+    "brandSlug": "schlage",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "Connect",
+    "summary": "We recommend the Schlage Connect only as our pick for an existing Z-Wave home that will run it through a compatible hub, because its smart features depend on that hub. We would choose the Arrive or Encode instead if you want built-in Wi-Fi with no hub.",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Z-Wave Plus"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Schlage lists Connect in a Z-Wave Plus variant that needs a compatible Z-Wave hub for smart, remote and voice features, with Alexa and Google Assistant only through the hub. Variant check is mandatory: Connect has also existed in a Zigbee version, and BE468 and BE469 differ on the built-in alarm, so the exact model and radio on the box must be confirmed. Door, bore and cylinder fit is mandatory before ordering. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible Z-Wave hub for smart and voice features",
+      "Deadbolt door checked against Schlage Connect instructions",
+      "Hub app account for remote control and codes"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our Z-Wave hub pick, exact variant permitting",
+      "recommendation": "We recommend the Schlage Connect only as our pick for an existing Z-Wave home that will run it through a compatible hub, because its smart features depend on that hub. We would choose the Arrive or Encode instead if you want built-in Wi-Fi with no hub.",
+      "bestFor": [
+        "Existing Z-Wave systems such as SmartThings or Ring Alarm",
+        "Touchscreen code entry",
+        "Vacation mode to temporarily deactivate codes"
+      ],
+      "notFor": [
+        "Homes without a Z-Wave hub",
+        "Anyone wanting built-in Wi-Fi or Matter",
+        "Buyers who cannot confirm Z-Wave versus Zigbee variant"
+      ]
+    },
+    "strengths": [
+      "Z-Wave Plus integration with compatible hubs",
+      "Touchscreen deadbolt with unique access codes",
+      "Voice control through a compatible hub"
+    ],
+    "considerations": [
+      "No built-in Wi-Fi; hub is required for smart features",
+      "Zigbee variant exists and is not interchangeable",
+      "Alarm depends on BE468 versus BE469 model"
+    ],
+    "faqs": [
+      {
+        "question": "Does Connect need a hub?",
+        "answer": "Yes. A compatible Z-Wave hub is required for smart, remote and voice features."
+      },
+      {
+        "question": "Does it work with Alexa or Google Assistant?",
+        "answer": "Only through a compatible hub, not directly."
+      },
+      {
+        "question": "What must I check before buying?",
+        "answer": "Confirm the exact model and radio: Z-Wave Plus versus Zigbee, and whether the model includes the built-in alarm."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model family",
+        "value": "BE468 / BE469 variants"
+      },
+      {
+        "label": "Radio",
+        "value": "Z-Wave Plus variant; Zigbee variant also existed"
+      },
+      {
+        "label": "Hub",
+        "value": "Compatible Z-Wave hub required for smart features"
+      },
+      {
+        "label": "Keypad",
+        "value": "Touchscreen"
+      },
+      {
+        "label": "Voice",
+        "value": "Alexa and Google Assistant via compatible hub"
+      },
+      {
+        "label": "Vacation mode",
+        "value": "Temporarily deactivates access codes"
+      },
+      {
+        "label": "Alarm",
+        "value": "Built-in on BE469, not on BE468 per Schlage guidance"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Schlage Connect Z-Wave page",
+        "url": "https://www.schlage.com/en/home/smart-locks/schlage-connect-works-with-zwave.html",
+        "official": true
+      },
+      {
+        "title": "Schlage Connect support page",
+        "url": "https://www.schlage.com/en/home/support/faqs/schlage-connect.html",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.schlage.com/content/dam/us-res-mktg/Product-imagery/Schlage/electronic-locks/Connect/BE469_CEN619_EXT_SL.jpg.thumb.1280.1280.png",
+      "alt": "Schlage Connect Smart Deadbolt BE469 Z-Wave Plus with Century trim in Satin Nickel finish variant",
+      "sourceUrl": "https://www.schlage.com/en/home/smart-locks/works-with/google-home.html"
+    }
+  }
+]

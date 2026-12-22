@@ -1,0 +1,314 @@
+[
+  {
+    "slug": "homey-pro-mini",
+    "title": "Homey Pro mini",
+    "brandSlug": "homey",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "Homey Pro mini",
+    "summary": "We recommend the Homey Pro mini as our local-first hub pick for Matter, Thread and Zigbee homes that can place it on Ethernet. We would choose the Homey Pro instead if you need built-in Z-Wave, Bluetooth, 433 MHz and infrared, or choose Pro mini plus Homey Bridge instead to add those radios.",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "matter"
+    ],
+    "protocols": [
+      "Ethernet",
+      "Zigbee",
+      "Thread",
+      "Matter"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Homey states Ethernet is required and there is no Wi-Fi or Bluetooth built in; Z-Wave, Bluetooth, 433 MHz and infrared need a Homey Bridge in Satellite Mode. It reaches Wi-Fi devices through the router and LAN. Exact device radio, region and app requirements must be checked, and 433 MHz is turned off in some regions on Homey hardware. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Ethernet connection to the router, Cat5e cable included",
+      "Homey app and account",
+      "USB-C power adapter included",
+      "Homey Bridge if Z-Wave, Bluetooth, 433 MHz or infrared is needed"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our Ethernet local-first hub pick",
+      "recommendation": "We recommend the Homey Pro mini as our local-first hub pick for Matter, Thread and Zigbee homes that can place it on Ethernet. We would choose the Homey Pro instead if you need built-in Z-Wave, Bluetooth, 433 MHz and infrared, or choose Pro mini plus Homey Bridge instead to add those radios.",
+      "bestFor": [
+        "Matter, Thread Border Router and Zigbee 3.0",
+        "Local processing when internet is down",
+        "Advanced Flow, Energy, Dashboards and Insights"
+      ],
+      "notFor": [
+        "Homes with no Ethernet at the hub position",
+        "Built-in Z-Wave or Bluetooth expectations",
+        "Very large app counts beyond 1 GB RAM guidance"
+      ]
+    },
+    "strengths": [
+      "Gigabit Ethernet and USB-C power plus data",
+      "Local backups to Mac or PC",
+      "Google Assistant, Alexa and Siri Shortcuts listed by Homey",
+      "Wall-mount screw holes"
+    ],
+    "considerations": [
+      "No Wi-Fi, Bluetooth, Z-Wave, 433 MHz or infrared built in",
+      "1 GB RAM suits about 20 to 25 apps per Homey",
+      "Cloud backups are a separate service"
+    ],
+    "faqs": [
+      {
+        "question": "Does Pro mini have Wi-Fi?",
+        "answer": "No. Ethernet is required, and it reaches Wi-Fi devices through your router."
+      },
+      {
+        "question": "How do I add Z-Wave or Bluetooth?",
+        "answer": "Add a Homey Bridge in Satellite Mode."
+      },
+      {
+        "question": "Is it a Thread Border Router?",
+        "answer": "Yes, with Matter v1.5 and Zigbee 3.0 built in."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Processor",
+        "value": "1.5 GHz quad-core ARMv8"
+      },
+      {
+        "label": "Memory",
+        "value": "1 GB LPDDR4 RAM, about 20-25 apps per Homey"
+      },
+      {
+        "label": "Storage",
+        "value": "8 GB eMMC"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Gigabit Ethernet, Zigbee 3.0, Thread Border Router, Matter v1.5"
+      },
+      {
+        "label": "Power",
+        "value": "5.2 V 2 A adapter included"
+      },
+      {
+        "label": "In the box",
+        "value": "Pro mini, power adapter, USB-C cable, Cat5e Ethernet cable, quick start guide"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Homey Pro mini official page",
+        "url": "https://homey.app/homey-pro-mini/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://homey.app/img/pages/homey-pro-mini/buy/homey-pro-mini.png",
+      "alt": "Homey Pro mini",
+      "sourceUrl": "https://homey.app/homey-pro-mini/"
+    }
+  },
+  {
+    "slug": "homey-energy-dongle",
+    "title": "Homey Energy Dongle",
+    "brandSlug": "homey",
+    "productTypeSlug": "energy-monitor",
+    "modelNumber": "Homey Energy Dongle",
+    "summary": "We recommend the Homey Energy Dongle as our P1 smart-meter pick for supported European meters where live electricity, and linked gas or water, should appear in Homey Energy. We would choose a clamp or plug-based monitor instead if your meter has no compatible P1 port.",
+    "ecosystems": [],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Homey requires a smart meter with a compatible P1 RJ12 port and a Homey Pro (Early 2023 to 2026), Pro mini, Self-Hosted Server or Cloud account. It is not for analog meters, RS485, Modbus, M-Bus or RJ45 HAN ports, and some regions need P1 activation by the provider or a decryption key. Meter model, port, region and shipping country are mandatory checks. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible P1 smart meter confirmed with Homey guidance",
+      "Homey Pro, Pro mini, Self-Hosted Server or Cloud",
+      "Wi-Fi coverage at the meter",
+      "External USB-C power for DSMR4 or DSMR2 meters"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our P1 meter live-energy pick, meter permitting",
+      "recommendation": "We recommend the Homey Energy Dongle as our P1 smart-meter pick for supported European meters where live electricity, and linked gas or water, should appear in Homey Energy. We would choose a clamp or plug-based monitor instead if your meter has no compatible P1 port.",
+      "bestFor": [
+        "Live electricity use and return in Homey Energy",
+        "Gas and water readings when linked to the meter",
+        "Built-in P1 splitter for a second P1 device"
+      ],
+      "notFor": [
+        "Analog meters and non-P1 meter interfaces",
+        "RJ45 HAN ports",
+        "Regions where P1 is inactive or encrypted without a key"
+      ]
+    },
+    "strengths": [
+      "Wi-Fi 6 and Bluetooth 5 LE on 2.4 GHz",
+      "Power from the P1 port on DSMR5 and ESMR5 meters",
+      "USB-A to USB-C cable included for external power",
+      "Raw telegram reading over USB-C to a computer"
+    ],
+    "considerations": [
+      "Meter compatibility is the hard gate",
+      "Older meters need external power",
+      "Shipping countries are limited; check the Homey store list"
+    ],
+    "faqs": [
+      {
+        "question": "Which meters work?",
+        "answer": "Smart meters with a compatible P1 RJ12 port; check Homey compatibility guidance for your exact meter and region."
+      },
+      {
+        "question": "Does it need external power?",
+        "answer": "DSMR5 and ESMR5 meters usually power it from P1; DSMR4 and DSMR2 need USB-C external power."
+      },
+      {
+        "question": "Can it read gas and water?",
+        "answer": "Yes, when those meters are linked to the P1 smart meter."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Meter port",
+        "value": "P1 RJ12"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Wi-Fi 6 802.11b/g/n/ax and Bluetooth 5 LE, 2.4 GHz"
+      },
+      {
+        "label": "Splitter",
+        "value": "Built-in P1 splitter for a second device"
+      },
+      {
+        "label": "Power",
+        "value": "From P1 on DSMR5/ESMR5; USB-C external power otherwise"
+      },
+      {
+        "label": "Works with",
+        "value": "Homey Pro Early 2023-2026, Pro mini, Self-Hosted Server, Cloud"
+      },
+      {
+        "label": "In the box",
+        "value": "Energy Dongle, USB-A to USB-C cable, quick start guide"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Homey Energy Dongle official page",
+        "url": "https://homey.app/homey-energy-dongle/",
+        "official": true
+      },
+      {
+        "title": "Homey Energy Dongle compatibility support",
+        "url": "https://support.homey.app/hc/en-us/articles/17233328965916-Compatibility-of-the-Homey-Energy-Dongle",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://homey.app/img/pages/homey-energy-dongle/buy/homey-energy-dongle-and-app.png",
+      "alt": "Homey Energy Dongle shown with the Homey app",
+      "sourceUrl": "https://homey.app/homey-energy-dongle/"
+    }
+  },
+  {
+    "slug": "homey-pro-ethernet-adapter",
+    "title": "Homey Pro Ethernet Adapter",
+    "brandSlug": "homey",
+    "productTypeSlug": "home-automation-device",
+    "modelNumber": "Homey Pro Ethernet Adapter",
+    "summary": "We recommend the Homey Pro Ethernet Adapter as our wired-network pick for a Homey Pro that should not rely on Wi-Fi. We would choose Wi-Fi instead only where running Ethernet to the power adapter position is impractical, and Pro mini owners do not need this adapter at all.",
+    "ecosystems": [],
+    "protocols": [
+      "Ethernet",
+      "USB-C"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Homey Pro has built-in Wi-Fi and no Ethernet port, so this official USB-C adapter adds wired Ethernet up to 1 Gbps and sits in the power adapter path; Homey recommends the official Homey Pro power adapter. Homey Pro mini has Ethernet built in and does not need it. Exact Homey model must be confirmed before ordering. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Homey Pro, not Pro mini",
+      "Official Homey Pro power adapter recommended",
+      "Ethernet cable and router or switch port",
+      "USB-C connection in the power adapter path"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our wired connection pick for Homey Pro",
+      "recommendation": "We recommend the Homey Pro Ethernet Adapter as our wired-network pick for a Homey Pro that should not rely on Wi-Fi. We would choose Wi-Fi instead only where running Ethernet to the power adapter position is impractical, and Pro mini owners do not need this adapter at all.",
+      "bestFor": [
+        "Stable wired networking for Homey Pro",
+        "Tidy cabling at the power adapter",
+        "Official adapter support from Homey"
+      ],
+      "notFor": [
+        "Homey Pro mini owners",
+        "Homes with no Ethernet route",
+        "Anyone expecting a standalone hub"
+      ]
+    },
+    "strengths": [
+      "Supports up to 1 Gbps Ethernet per Homey support",
+      "Designed to sit near the power adapter",
+      "Automatic wired route for Homey Pro networking"
+    ],
+    "considerations": [
+      "Accessory only, not a hub",
+      "Ethernet cable route still required",
+      "Model fit must be confirmed"
+    ],
+    "faqs": [
+      {
+        "question": "Which Homey needs it?",
+        "answer": "Homey Pro, which has Wi-Fi built in and no Ethernet port. Pro mini has Ethernet built in."
+      },
+      {
+        "question": "What speed does Homey list?",
+        "answer": "Up to 1 Gbps Ethernet."
+      },
+      {
+        "question": "Where does it sit?",
+        "answer": "In the power adapter path, keeping cables together and out of sight."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Purpose",
+        "value": "Wired Ethernet for Homey Pro"
+      },
+      {
+        "label": "Host",
+        "value": "Homey Pro; not needed for Pro mini"
+      },
+      {
+        "label": "Connector",
+        "value": "USB-C in power adapter path"
+      },
+      {
+        "label": "Ethernet",
+        "value": "Up to 1 Gbps per Homey support"
+      },
+      {
+        "label": "Power",
+        "value": "Use with official Homey Pro power adapter recommended"
+      },
+      {
+        "label": "Alternative",
+        "value": "Homey Pro built-in Wi-Fi"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Homey Ethernet adapter support article",
+        "url": "https://support.homey.app/hc/en-us/articles/8190402165788-Compatible-Ethernet-adapters-for-Homey-Pro",
+        "official": true
+      },
+      {
+        "title": "Homey Pro Ethernet Adapter official page",
+        "url": "https://homey.app/homey-pro-ethernet-adapter/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://support.homey.app/hc/article_attachments/10718119010844",
+      "alt": "Homey Pro Ethernet Adapter, top view from Homey support",
+      "sourceUrl": "https://support.homey.app/hc/en-us/articles/8190402165788-Compatible-Ethernet-adapters-for-Homey-Pro"
+    }
+  }
+]

@@ -1,0 +1,518 @@
+[
+ {
+  "slug": "ecobee-smart-thermostat-essential",
+  "title": "ecobee Smart Thermostat Essential",
+  "brandSlug": "ecobee",
+  "productTypeSlug": "smart-thermostat",
+  "modelNumber": "Smart Thermostat Essential",
+  "summary": "We recommend the ecobee Smart Thermostat Essential as our pick for a first ecobee on a compatible 24V North American system, because it keeps the colour touchscreen, scheduling, eco+ and SmartSensor support of the range. We would choose Enhanced or Premium instead if you need HVAC accessory control or dual-transformer support, which ecobee states Essential does not have.",
+  "ecosystems": [
+   "apple-home",
+   "alexa",
+   "google-home",
+   "smartthings"
+  ],
+  "protocols": [
+   "Wi-Fi"
+  ],
+  "countriesAvailable": [
+   "US"
+  ],
+  "compatibilityNotes": "ecobee states its thermostats suit most 24V residential systems in North America and Essential works with Apple HomeKit, Alexa, Google Assistant and SmartThings. Essential is not compatible with HVAC accessories (humidifier, dehumidifier, ventilator), dual-transformer systems or the first-generation ecobee Room Sensor. High-voltage, millivolt, DC and proprietary systems are not compatible. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+  "setupRequirements": [
+   "Compatible 24V HVAC system; check wiring first",
+   "C wire or Power Extender Kit (sold separately for Essential)",
+   "Wi-Fi and ecobee app"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our entry ecobee pick for standard 24V systems",
+   "recommendation": "We recommend the ecobee Smart Thermostat Essential as our pick for a first ecobee on a compatible 24V North American system, because it keeps the colour touchscreen, scheduling, eco+ and SmartSensor support of the range. We would choose Enhanced or Premium instead if you need HVAC accessory control or dual-transformer support, which ecobee states Essential does not have.",
+   "bestFor": [
+    "Colour touchscreen with app and Apple Watch control",
+    "Works with optional SmartSensors for room comfort",
+    "eco+ energy-saving features and Home Energy Reports"
+   ],
+   "notFor": [
+    "Homes needing humidifier/dehumidifier/ventilator control",
+    "Dual-transformer or high-voltage systems",
+    "Homes outside North American 24V wiring practice"
+   ]
+  },
+  "strengths": [
+   "Scheduling that adapts to routine and occupancy with SmartSensors",
+   "Alerts for potential heating/cooling issues",
+   "ENERGY STAR certified per ecobee"
+  ],
+  "considerations": [
+   "Power Extender Kit is not included if you lack a C wire",
+   "No integrated occupancy sensing like higher models",
+   "Savings claims depend on home and usage"
+  ],
+  "faqs": [
+   {
+    "question": "Does it need a C wire?",
+    "answer": "It needs C-wire power or the Power Extender Kit, which is sold separately for Essential."
+   },
+   {
+    "question": "Which ecosystems work?",
+    "answer": "ecobee lists Apple HomeKit, Amazon Alexa, Google Assistant/Home and Samsung SmartThings."
+   },
+   {
+    "question": "Does it work with SmartSensor?",
+    "answer": "Yes, optional SmartSensors add room temperature and occupancy; the first-generation Room Sensor is not compatible."
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Display",
+    "value": "Full-colour touchscreen"
+   },
+   {
+    "label": "System",
+    "value": "Most 24V North American HVAC; not high-voltage/millivolt/DC"
+   },
+   {
+    "label": "Ecosystems",
+    "value": "Apple HomeKit, Alexa, Google, SmartThings"
+   },
+   {
+    "label": "Sensors",
+    "value": "Works with optional SmartSensor"
+   },
+   {
+    "label": "Energy",
+    "value": "eco+ features; ENERGY STAR certified"
+   },
+   {
+    "label": "Warranty",
+    "value": "3-year limited warranty per ecobee"
+   }
+  ],
+  "sources": [
+   {
+    "title": "ecobee Smart Thermostat Essential official page",
+    "url": "https://www.ecobee.com/en-ca/smart-thermostats/smart-thermostat-essential/",
+    "official": true
+   },
+   {
+    "title": "ecobee HVAC compatibility support",
+    "url": "https://support.ecobee.com/s/articles/What-types-of-HVAC-systems-are-ecobee-thermostats-compatible-with",
+    "official": true
+   }
+  ],
+  "image": {
+   "url": "https://images.ctfassets.net/a3qyhfznts9y/Lu0j0svOuFoHFPJvrR6vS/a1a8998d64e58b25bcf1426cd01ee4d3/ATTIS_LIVINGROOM-01-US-FINAL01__2__1.png?w=1366&h=1618&q=80&fm=png",
+   "alt": "ecobee Smart Thermostat Essential on a wall (official ecobee application image)",
+   "sourceUrl": "https://www.ecobee.com/en-ca/smart-thermostats/smart-thermostat-essential/"
+  }
+ },
+ {
+  "slug": "ecobee-smart-doorbell-camera-wired",
+  "title": "ecobee Smart Doorbell Camera (wired)",
+  "brandSlug": "ecobee",
+  "productTypeSlug": "video-doorbell",
+  "modelNumber": "Smart Doorbell Camera (wired)",
+  "summary": "We recommend the ecobee Smart Doorbell Camera (wired) as our pick for ecobee homes that want packages visible against the door, because its 175-degree vertical field of view and radar-filtered person/package detection are built for that job. We would choose a battery doorbell instead if you have no existing wired doorbell circuit.",
+  "ecosystems": [
+   "alexa",
+   "google-home"
+  ],
+  "protocols": [
+   "Wi-Fi"
+  ],
+  "countriesAvailable": [
+   "US"
+  ],
+  "compatibilityNotes": "ecobee requires an existing wired doorbell hookup at 16-24V AC with a power rating of 10VA or higher and high-speed internet. It does not support HomeKit Secure Video. Package detection, video history and monitoring features depend on ecobee Smart Security subscription tier, and live view on a thermostat requires a compatible ecobee thermostat. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+  "setupRequirements": [
+   "Existing wired doorbell circuit, 16-24V AC, 10VA or higher",
+   "Wi-Fi internet connection",
+   "ecobee app; Smart Security subscription for history/monitoring features"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our ecobee doorbell pick for head-to-toe package views",
+   "recommendation": "We recommend the ecobee Smart Doorbell Camera (wired) as our pick for ecobee homes that want packages visible against the door, because its 175-degree vertical field of view and radar-filtered person/package detection are built for that job. We would choose a battery doorbell instead if you have no existing wired doorbell circuit.",
+   "bestFor": [
+    "175-degree vertical field of view for packages at the door",
+    "1080p video with radar plus computer-vision detection",
+    "IP65 weatherproofing, no battery in the doorbell unit"
+   ],
+   "notFor": [
+    "Homes without wired doorbell power",
+    "Anyone requiring HomeKit Secure Video",
+    "Subscription-free video history expectations"
+   ]
+  },
+  "strengths": [
+   "Person, package and motion detection with activity zones",
+   "Enhanced low-light and infrared night vision",
+   "Two-way talk and Smart Focus auto pan/zoom"
+  ],
+  "considerations": [
+   "Wired installation only",
+   "Key security features need a subscription",
+   "Radar distance and zones need tuning to the porch"
+  ],
+  "faqs": [
+   {
+    "question": "Does it need existing wiring?",
+    "answer": "Yes, a wired doorbell hookup at 16-24V AC, 10VA or higher."
+   },
+   {
+    "question": "Does it support HomeKit Secure Video?",
+    "answer": "No, ecobee states Smart Doorbell Camera does not support HomeKit Secure Video."
+   },
+   {
+    "question": "What is the field of view?",
+    "answer": "175 degrees vertical, for head-to-toe and package views."
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Video",
+    "value": "1080p HD"
+   },
+   {
+    "label": "Field of view",
+    "value": "175-degree vertical"
+   },
+   {
+    "label": "Detection",
+    "value": "Radar plus motion, person and package detection"
+   },
+   {
+    "label": "Power",
+    "value": "Wired 16-24V AC, 10VA or higher; no doorbell battery"
+   },
+   {
+    "label": "Weatherproofing",
+    "value": "IP65; -25 to 45C operating range per ecobee"
+   },
+   {
+    "label": "Audio",
+    "value": "Two-way talk"
+   }
+  ],
+  "sources": [
+   {
+    "title": "ecobee Smart Doorbell Camera official page",
+    "url": "https://www.ecobee.com/en-us/bundles-exclusives/smart-doorbell-camera-with-smart-security/",
+    "official": true
+   },
+   {
+    "title": "ecobee doorbell setup support",
+    "url": "https://support.ecobee.com/s/articles/Getting-Started-with-your-ecobee-Smart-Doorbell-Camera-wired",
+    "official": true
+   }
+  ],
+  "image": {
+   "url": "https://images.ctfassets.net/a3qyhfznts9y/2OqzDkxzo8ZF1baZQlyuMq/2cd8a1c7a9a2eb22f9e9e3c661c83624/Desktop_Smart_Doorbell_Camera__wired_.png?w=683&h=683&q=80&fm=webp",
+   "alt": "ecobee Smart Doorbell Camera (wired) (official ecobee image)",
+   "sourceUrl": "https://www.ecobee.com/en-us/bundles-exclusives/smart-doorbell-camera-with-smart-security/"
+  }
+ },
+ {
+  "slug": "ecobee-smartcamera-with-voice-control",
+  "title": "ecobee SmartCamera with voice control",
+  "brandSlug": "ecobee",
+  "productTypeSlug": "security-camera",
+  "modelNumber": "SmartCamera with voice control",
+  "summary": "We recommend the ecobee SmartCamera with voice control only as part of an ecobee Smart Security bundle, because ecobee states it is no longer sold on its own. Its 180-degree view, Alexa built in and smoke-alarm sound detection suit ecobee homes; we would choose a standalone camera instead if you do not want the bundle or subscription features.",
+  "ecosystems": [
+   "alexa",
+   "apple-home"
+  ],
+  "protocols": [
+   "Wi-Fi"
+  ],
+  "countriesAvailable": [
+   "US"
+  ],
+  "compatibilityNotes": "ecobee lists Alexa built in and Apple Home support, on-device processing, and smoke alarm detection and 30-day video history with a Smart Security subscription. It is available exclusively with the Home Security Bundle per ecobee, so standalone availability should be treated as Unknown until ecobee lists it separately again. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+  "setupRequirements": [
+   "Mains power and Wi-Fi",
+   "ecobee app",
+   "Smart Security subscription for smoke-alarm detection and video history"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our bundle-only ecobee camera pick, subscription permitting",
+   "recommendation": "We recommend the ecobee SmartCamera with voice control only as part of an ecobee Smart Security bundle, because ecobee states it is no longer sold on its own. Its 180-degree view, Alexa built in and smoke-alarm sound detection suit ecobee homes; we would choose a standalone camera instead if you do not want the bundle or subscription features.",
+   "bestFor": [
+    "180-degree field of view with Smart Focus auto pan/zoom",
+    "Alexa built in plus Apple Home support",
+    "On-device processing and two-factor authentication"
+   ],
+   "notFor": [
+    "Anyone wanting to buy the camera on its own",
+    "Subscription-free history expectations",
+    "Outdoor use"
+   ]
+  },
+  "strengths": [
+   "1080p day/night video with person detection",
+   "Two-way talk",
+   "Can act as an ecobee hub for sensors"
+  ],
+  "considerations": [
+   "No longer sold separately, bundle only per ecobee",
+   "Smoke detection and history need subscription",
+   "Indoor camera only"
+  ],
+  "faqs": [
+   {
+    "question": "Can I buy it alone?",
+    "answer": "ecobee states SmartCamera is no longer sold on its own and is available exclusively with the Home Security Bundle."
+   },
+   {
+    "question": "Does it have Alexa?",
+    "answer": "Yes, Alexa is built in, and ecobee also lists Apple Home support."
+   },
+   {
+    "question": "Does smoke alarm detection need a subscription?",
+    "answer": "Yes, ecobee lists it as a Smart Security subscription feature."
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Video",
+    "value": "1080p, day and night"
+   },
+   {
+    "label": "Field of view",
+    "value": "180 degrees with auto pan and zoom"
+   },
+   {
+    "label": "Voice",
+    "value": "Alexa built in"
+   },
+   {
+    "label": "Detection",
+    "value": "Motion and person detection; smoke alarm sound with subscription"
+   },
+   {
+    "label": "Privacy",
+    "value": "On-device processing, video encryption, two-factor authentication"
+   },
+   {
+    "label": "Availability",
+    "value": "Home Security Bundle only per ecobee"
+   }
+  ],
+  "sources": [
+   {
+    "title": "ecobee SmartCamera official page",
+    "url": "https://www.ecobee.com/en-us/cameras/smart-camera-with-voice-control/",
+    "official": true
+   }
+  ],
+  "image": {
+   "url": "https://images.ctfassets.net/a3qyhfznts9y/7yjMC5XzqBzYYXoMzQCfa7/bf09806b0249917a291378e1584ac924/Mobile_SmartCamera_with_voice_control.png?w=760&h=2000&q=80&fm=png",
+   "alt": "ecobee SmartCamera with voice control (official ecobee image)",
+   "sourceUrl": "https://www.ecobee.com/en-us/cameras/smart-camera-with-voice-control/"
+  }
+ },
+ {
+  "slug": "ecobee-smartsensor",
+  "title": "ecobee SmartSensor",
+  "brandSlug": "ecobee",
+  "productTypeSlug": "smart-sensor",
+  "modelNumber": "SmartSensor",
+  "summary": "We recommend the ecobee SmartSensor as our pick for fixing a cold bedroom or nursery on a compatible ecobee thermostat, because it adds room temperature and occupancy where people actually are. We would not choose it as a standalone sensor, since it works through ecobee thermostats and Smart Security.",
+  "ecosystems": [],
+  "protocols": [
+   "Wireless (ecobee thermostat link)"
+  ],
+  "countriesAvailable": [
+   "US"
+  ],
+  "compatibilityNotes": "SmartSensor pairs with compatible ecobee thermostats for comfort control and with Smart Security for motion/activity alerts; ecobee states a subscription is required for security features. It is not the first-generation Room Sensor, and thermostat model compatibility must be checked, as Essential excludes that older sensor. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+  "setupRequirements": [
+   "Compatible ecobee smart thermostat",
+   "ecobee app",
+   "Smart Security subscription for security alerts"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our ecobee room-comfort pick, thermostat permitting",
+   "recommendation": "We recommend the ecobee SmartSensor as our pick for fixing a cold bedroom or nursery on a compatible ecobee thermostat, because it adds room temperature and occupancy where people actually are. We would not choose it as a standalone sensor, since it works through ecobee thermostats and Smart Security.",
+   "bestFor": [
+    "Room temperature plus occupancy sensing",
+    "Up to 5 years battery life per ecobee sensor range",
+    "Helps thermostat prioritise occupied rooms"
+   ],
+   "notFor": [
+    "Standalone use without an ecobee thermostat",
+    "Door/window contact detection (choose the contact sensor)",
+    "Subscription-free security alerts"
+   ]
+  },
+  "strengths": [
+   "Wireless placement in important rooms",
+   "Motion sensing for Smart Security when armed",
+   "Pairs with doorbell camera and thermostats in one app"
+  ],
+  "considerations": [
+   "Security features need subscription",
+   "Exact thermostat compatibility must be checked",
+   "Battery life varies with use"
+  ],
+  "faqs": [
+   {
+    "question": "What does it measure?",
+    "answer": "Temperature and occupancy/motion in the room where it is placed."
+   },
+   {
+    "question": "Does it work alone?",
+    "answer": "No, it works with compatible ecobee thermostats, and Smart Security for security alerts."
+   },
+   {
+    "question": "How long does the battery last?",
+    "answer": "ecobee lists up to 5 years for its sensor range; actual life varies."
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Measures",
+    "value": "Temperature and occupancy/motion"
+   },
+   {
+    "label": "Works with",
+    "value": "Compatible ecobee thermostats and Smart Security"
+   },
+   {
+    "label": "Battery",
+    "value": "Up to 5 years per ecobee"
+   },
+   {
+    "label": "Placement",
+    "value": "Wireless, in important rooms"
+   },
+   {
+    "label": "Security",
+    "value": "Activity alerts when armed, subscription required"
+   },
+   {
+    "label": "App",
+    "value": "ecobee app"
+   }
+  ],
+  "sources": [
+   {
+    "title": "ecobee sensors official page",
+    "url": "https://www.ecobee.com/en-us/sensors/",
+    "official": true
+   }
+  ],
+  "image": {
+   "url": "https://images.ctfassets.net/a3qyhfznts9y/2HV5bvKwh8pi9oUsyPzqlF/c03a315d5c56d3fe6794da06d9e8b4fa/3x2-SmartSensorPair-FRONT_3x.png?w=750&h=500&q=80&fm=png",
+   "alt": "ecobee SmartSensor pair (official ecobee image)",
+   "sourceUrl": "https://www.ecobee.com/en-us/sensors/"
+  }
+ },
+ {
+  "slug": "ecobee-smartsensor-for-doors-and-windows",
+  "title": "ecobee SmartSensor for doors and windows",
+  "brandSlug": "ecobee",
+  "productTypeSlug": "smart-sensor",
+  "modelNumber": "SmartSensor for doors and windows",
+  "summary": "We recommend the ecobee SmartSensor for doors and windows as our pick for entry alerts inside ecobee Smart Security, because it also detects occupancy and can pause HVAC when an entry is left open. We would choose a standalone contact sensor instead if you have no ecobee hub device or subscription.",
+  "ecosystems": [],
+  "protocols": [
+   "Wireless (ecobee hub link)"
+  ],
+  "countriesAvailable": [
+   "US"
+  ],
+  "compatibilityNotes": "ecobee states these sensors work with Smart Security and need an ecobee hub device such as a smart thermostat, SmartCamera or Smart Doorbell Camera; HVAC pause after an entry is left open requires a compatible thermostat and subscription features. Without that hub and plan, compatibility is Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+  "setupRequirements": [
+   "ecobee hub device (thermostat, SmartCamera or doorbell camera)",
+   "Smart Security subscription for security features",
+   "Door or window mounting surface"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our ecobee entry-sensor pick, hub and plan permitting",
+   "recommendation": "We recommend the ecobee SmartSensor for doors and windows as our pick for entry alerts inside ecobee Smart Security, because it also detects occupancy and can pause HVAC when an entry is left open. We would choose a standalone contact sensor instead if you have no ecobee hub device or subscription.",
+   "bestFor": [
+    "Instant open/close alerts in the ecobee app",
+    "Occupancy detection when the system is armed",
+    "Can pause HVAC if an entry is left open"
+   ],
+   "notFor": [
+    "Homes without an ecobee hub device",
+    "Subscription-free security expectations",
+    "Temperature sensing (choose SmartSensor)"
+   ]
+  },
+  "strengths": [
+   "Up to 3 years battery life per ecobee",
+   "Sold in multi-packs for several entries",
+   "Works in the same app as ecobee cameras and thermostats"
+  ],
+  "considerations": [
+   "Hub and subscription dependencies",
+   "Battery life varies with use",
+   "Placement must keep sensor and magnet aligned"
+  ],
+  "faqs": [
+   {
+    "question": "What hub does it need?",
+    "answer": "An ecobee hub device such as a smart thermostat, SmartCamera or Smart Doorbell Camera, with Smart Security."
+   },
+   {
+    "question": "Can it pause heating or cooling?",
+    "answer": "Yes, ecobee states HVAC can pause if a door or window is left open, with compatible thermostat and plan."
+   },
+   {
+    "question": "How long does the battery last?",
+    "answer": "ecobee lists up to 3 years; actual life varies."
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Detects",
+    "value": "Door/window opening and occupancy"
+   },
+   {
+    "label": "Works with",
+    "value": "ecobee Smart Security and ecobee hub devices"
+   },
+   {
+    "label": "Battery",
+    "value": "Up to 3 years per ecobee"
+   },
+   {
+    "label": "HVAC",
+    "value": "Can pause heating/cooling when entry left open"
+   },
+   {
+    "label": "Alerts",
+    "value": "Smartphone notifications"
+   },
+   {
+    "label": "Packs",
+    "value": "Multi-packs for several entries"
+   }
+  ],
+  "sources": [
+   {
+    "title": "ecobee sensors official page",
+    "url": "https://www.ecobee.com/en-us/sensors/",
+    "official": true
+   },
+   {
+    "title": "ecobee Smart Security official page",
+    "url": "https://www.ecobee.com/en-us/smart-security/",
+    "official": true
+   }
+  ],
+  "image": {
+   "url": "https://images.ctfassets.net/a3qyhfznts9y/ZTaWUKyxQvzL3oplUL7R7/a229fa81080bcbb58d2f58058e0ed775/3x2-SmartSensor-DoorsWindows-1a-Hero-close_2x.png?w=1366&h=911&q=80&fm=png",
+   "alt": "ecobee SmartSensor for doors and windows (official ecobee image)",
+   "sourceUrl": "https://www.ecobee.com/en-us/sensors/"
+  }
+ }
+]

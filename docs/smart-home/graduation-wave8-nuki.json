@@ -1,0 +1,1232 @@
+[
+  {
+    "slug": "nuki-smart-lock-go",
+    "title": "Nuki Smart Lock Go",
+    "brandSlug": "nuki",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "Smart Lock Go",
+    "summary": "We recommend the Nuki Smart Lock Go as our entry retrofit pick for Europrofile, Swiss round, UK oval and selected knob cylinders, because it adds Matter over Thread and works with all Nuki accessories. We would choose the Smart Lock Pro instead if you want remote access included without a separate purchase.",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "apple-home",
+      "smartthings",
+      "matter"
+    ],
+    "protocols": [
+      "Bluetooth",
+      "Wi-Fi",
+      "Thread",
+      "Matter"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Nuki lists Europrofile, Swiss round, UK oval and selected knob cylinders, fitted inside the door with no drilling. Matter integration needs a suitable Matter-over-Thread hub, and full Nuki app Remote Access is a one-time purchase rather than included; without it, app control is Bluetooth-range only. Door and cylinder fit is mandatory, and Nuki recommends an emergency-function cylinder for physical key use. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible cylinder checked with Nuki installation check",
+      "Nuki app and smartphone",
+      "Matter-over-Thread hub for Matter integration",
+      "4 AA batteries included; optional Power Pack"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our entry Nuki retrofit pick, cylinder and Remote Access permitting",
+      "recommendation": "We recommend the Nuki Smart Lock Go as our entry retrofit pick for Europrofile, Swiss round, UK oval and selected knob cylinders, because it adds Matter over Thread and works with all Nuki accessories. We would choose the Smart Lock Pro instead if you want remote access included without a separate purchase.",
+      "bestFor": [
+        "Retrofit doors keeping the existing cylinder",
+        "Matter over Thread integration via a suitable hub",
+        "Compatible with all Nuki accessories"
+      ],
+      "notFor": [
+        "Cylinders outside Nuki listed types",
+        "Anyone expecting included remote app access",
+        "Doors where a visible inside unit is not acceptable"
+      ]
+    },
+    "strengths": [
+      "Inside-door retrofit with no drilling per Nuki",
+      "Bluetooth, Wi-Fi hardware, Thread and Matter",
+      "Share access and review locking activity in the app",
+      "Power Pack can replace disposable batteries"
+    ],
+    "considerations": [
+      "Remote Access is a separate one-time purchase",
+      "One locking speed and brushed motor",
+      "Emergency-function cylinder recommended for key fallback"
+    ],
+    "faqs": [
+      {
+        "question": "Is Remote Access included?",
+        "answer": "No. Nuki sells Remote Access for the Go as a one-time purchase; without it, app features work in Bluetooth range and Matter integration can still work via a suitable hub."
+      },
+      {
+        "question": "Which cylinders fit?",
+        "answer": "Europrofile, Swiss round, UK oval and selected knob cylinders per Nuki; run the installation check first."
+      },
+      {
+        "question": "How is it powered?",
+        "answer": "Four AA batteries are included, with the rechargeable Power Pack as an option."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Dimensions",
+        "value": "110 x 60 x 60 mm"
+      },
+      {
+        "label": "Cylinders",
+        "value": "Europrofile, Swiss round, UK oval, selected knob"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Bluetooth, Wi-Fi, Thread, Matter"
+      },
+      {
+        "label": "Power",
+        "value": "4 AA included; Power Pack optional"
+      },
+      {
+        "label": "Motor",
+        "value": "Brushed, 1 locking speed"
+      },
+      {
+        "label": "Installation",
+        "value": "Inside of door, no drilling per Nuki"
+      },
+      {
+        "label": "Remote Access",
+        "value": "One-time purchase, not included"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Nuki Smart Lock Go official page",
+        "url": "https://nuki.io/en/products/smart-lock-go",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://media.crystallize.com/nuki-production/25/3/4/2/@3200/nuki-smart-lock-go.webp",
+      "alt": "Nuki Smart Lock Go in white",
+      "sourceUrl": "https://nuki.io/en/products/smart-lock-go"
+    }
+  },
+  {
+    "slug": "nuki-opener",
+    "title": "Nuki Opener",
+    "brandSlug": "nuki",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "Opener",
+    "summary": "We recommend the Nuki Opener as our pick for apartment intercoms that pass Nuki compatibility check, because it can buzz the building entrance with Auto Unlock and Ring to Open. We would choose a Smart Lock alone instead if you only need your apartment door, not the building entrance.",
+    "ecosystems": [],
+    "protocols": [
+      "Bluetooth"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Intercom compatibility is mandatory: check the exact intercom model with Nuki before ordering. The Opener uses Bluetooth and Nuki recommends it exclusively with the Nuki Bridge for stable and remote use; a Wi-Fi Smart Lock cannot substitute for the Bridge. Keypad and Fob pairing is possible, but Bluetooth distance to the front door is not guaranteed. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible intercom confirmed by Nuki compatibility check",
+      "Nuki Bridge for stable and remote use",
+      "Nuki app",
+      "4 AAA batteries or permanent micro-USB power"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our intercom upgrade pick, compatibility and Bridge permitting",
+      "recommendation": "We recommend the Nuki Opener as our pick for apartment intercoms that pass Nuki compatibility check, because it can buzz the building entrance with Auto Unlock and Ring to Open. We would choose a Smart Lock alone instead if you only need your apartment door, not the building entrance.",
+      "bestFor": [
+        "Apartment building entrances with compatible intercoms",
+        "Auto Unlock by ringing the doorbell",
+        "Up to 200 access permissions with activity log"
+      ],
+      "notFor": [
+        "Intercoms that fail the Nuki compatibility check",
+        "Anyone expecting remote use without the Bridge",
+        "Homes needing only an apartment-door lock"
+      ]
+    },
+    "strengths": [
+      "Self-installation with material included per Nuki",
+      "Ring to Open for expected visitors",
+      "Battery or permanent micro-USB power",
+      "Works alongside a Nuki Smart Lock for street-to-door access"
+    ],
+    "considerations": [
+      "Bridge effectively required for dependable use",
+      "Bluetooth distance limits keypad and fob use at the entrance",
+      "Low-voltage intercom wiring must match Nuki guidance"
+    ],
+    "faqs": [
+      {
+        "question": "Does the Opener need a Bridge?",
+        "answer": "Nuki recommends using it exclusively with the Bridge, and a Wi-Fi Smart Lock cannot replace the Bridge."
+      },
+      {
+        "question": "How many access permissions can it hold?",
+        "answer": "Up to 200 access permissions per Nuki."
+      },
+      {
+        "question": "How is it powered?",
+        "answer": "Four AAA batteries or a permanent micro-USB power supply."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Function",
+        "value": "Intercom upgrade for building entrance"
+      },
+      {
+        "label": "Access permissions",
+        "value": "Up to 200"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Bluetooth LE; Bridge for Wi-Fi remote access"
+      },
+      {
+        "label": "Power",
+        "value": "4 AAA batteries or micro-USB"
+      },
+      {
+        "label": "Features",
+        "value": "Auto Unlock, Ring to Open, activity log"
+      },
+      {
+        "label": "Installation",
+        "value": "Self-installation, material included per Nuki"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Nuki Opener official page",
+        "url": "https://nuki.io/products/opener",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://media.crystallize.com/nuki-production/24/6/4/11/@3200/opener_product.webp",
+      "alt": "Nuki Opener installed beside an intercom",
+      "sourceUrl": "https://nuki.io/products/opener"
+    }
+  },
+  {
+    "slug": "nuki-keypad",
+    "title": "Nuki Keypad",
+    "brandSlug": "nuki",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "Keypad",
+    "summary": "We recommend the Nuki Keypad as our simple code-only add-on for a Nuki Smart Lock or Opener when a fingerprint reader is not needed. We would choose the Keypad 2 instead if you want fingerprint entry, or the Keypad 2 NFC instead if you want wallet tap-to-unlock.",
+    "ecosystems": [],
+    "protocols": [
+      "Bluetooth"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "The Keypad pairs by Bluetooth with a compatible Nuki Smart Lock or Opener and must stay in close Bluetooth proximity; codes are managed in the Nuki app and time windows are enforced even offline. Exact lock generation and mounting position must be checked, especially for Opener use where entrance distance is not guaranteed. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible Nuki Smart Lock or Opener",
+      "Nuki app for pairing and code management",
+      "Mounting position within Bluetooth range of the lock",
+      "2 CR2032 batteries included per Nuki technical sheet"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our code-only Nuki keypad pick",
+      "recommendation": "We recommend the Nuki Keypad as our simple code-only add-on for a Nuki Smart Lock or Opener when a fingerprint reader is not needed. We would choose the Keypad 2 instead if you want fingerprint entry, or the Keypad 2 NFC instead if you want wallet tap-to-unlock.",
+      "bestFor": [
+        "Phone-free entry with a 6-digit code",
+        "Time-limited codes managed in the app",
+        "Compact outdoor mounting"
+      ],
+      "notFor": [
+        "Anyone wanting fingerprint or NFC entry",
+        "Entrances far from the paired lock or Opener",
+        "Homes without a Nuki lock"
+      ]
+    },
+    "strengths": [
+      "Six-digit codes using digits 1 to 9",
+      "End-to-end encryption with challenge-response per Nuki",
+      "IP65 protection per Nuki technical sheet",
+      "No wiring, battery powered"
+    ],
+    "considerations": [
+      "No fingerprint or tap-to-unlock",
+      "Bluetooth proximity limits placement",
+      "Codes cannot start with 12 and must be unique per keypad"
+    ],
+    "faqs": [
+      {
+        "question": "How do codes work?",
+        "answer": "Each person gets a unique 6-digit code using digits 1 to 9, managed in the Nuki app with optional time windows."
+      },
+      {
+        "question": "Does it need wiring?",
+        "answer": "No. It is battery powered and communicates by Bluetooth with the paired Nuki device."
+      },
+      {
+        "question": "Can it work with the Opener?",
+        "answer": "Yes, pairing is supported, but Bluetooth distance between entrance and intercom is not guaranteed."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Dimensions",
+        "value": "90 x 30 x 15 mm"
+      },
+      {
+        "label": "Power",
+        "value": "2 x CR2032 batteries included"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Bluetooth 5.0, range up to 5 m depending on building conditions"
+      },
+      {
+        "label": "Entry",
+        "value": "6-digit access code"
+      },
+      {
+        "label": "Protection",
+        "value": "IP65 per Nuki technical sheet"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "-20 to 70 C per Nuki technical sheet"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Nuki keypad technical sheet",
+        "url": "https://nuki-shop-prod-eu-content.s3.de.perf.cloud.ovh.net/legacy/2024/11/techspecs/KP/Keypad_Dettagli_Tecnici_IT.pdf",
+        "official": true
+      },
+      {
+        "title": "Nuki Smart Lock Go official page",
+        "url": "https://nuki.io/en/products/smart-lock-go",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://media.crystallize.com/nuki-production/25/3/4/1/@3200/nuki-home-set-basic-5th.webp",
+      "alt": "Nuki Keypad shown in the official Home Set Basic bundle image with Smart Lock Go; lock also pictured",
+      "sourceUrl": "https://nuki.io/en/products/smart-lock-go"
+    }
+  },
+  {
+    "slug": "nuki-keypad-2",
+    "title": "Nuki Keypad 2",
+    "brandSlug": "nuki",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "Keypad 2",
+    "summary": "We recommend the Nuki Keypad 2 as our fingerprint-and-code pick for a compatible Nuki Smart Lock, because it stores up to 20 fingerprints and 200 entry codes. We would choose the Keypad 2 NFC instead if wallet tap-to-unlock matters, or the original Keypad instead for code-only entry.",
+    "ecosystems": [],
+    "protocols": [
+      "Bluetooth"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "The Keypad 2 pairs by Bluetooth with compatible Nuki Smart Locks and the Opener; entrance-to-intercom Bluetooth distance is not guaranteed for Opener use. Fingerprints and codes are managed through the Nuki system, and the exact lock generation must be checked before ordering. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible Nuki Smart Lock or Opener",
+      "Nuki app for fingerprints and codes",
+      "Mounting position within Bluetooth range",
+      "4 AAA batteries included per Nuki technical sheet"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our fingerprint and code pick for Nuki locks",
+      "recommendation": "We recommend the Nuki Keypad 2 as our fingerprint-and-code pick for a compatible Nuki Smart Lock, because it stores up to 20 fingerprints and 200 entry codes. We would choose the Keypad 2 NFC instead if wallet tap-to-unlock matters, or the original Keypad instead for code-only entry.",
+      "bestFor": [
+        "Fingerprint entry for up to 20 people",
+        "Up to 200 individual entry codes",
+        "Activity log in the Nuki app"
+      ],
+      "notFor": [
+        "Anyone wanting NFC wallet keys",
+        "Entrances far from the paired device",
+        "Homes without a Nuki lock"
+      ]
+    },
+    "strengths": [
+      "Fingerprint plus 6-digit code entry",
+      "IP54 protection per Nuki technical sheet",
+      "End-to-end encryption per Nuki",
+      "No wiring, battery powered"
+    ],
+    "considerations": [
+      "No tap-to-unlock",
+      "Bluetooth proximity limits placement",
+      "Fingerprint enrolment must be managed per person"
+    ],
+    "faqs": [
+      {
+        "question": "How many fingerprints and codes fit?",
+        "answer": "Up to 20 fingerprints and 200 individual entry codes per Nuki."
+      },
+      {
+        "question": "Does it work with the Opener?",
+        "answer": "Yes, but Bluetooth distance to the building entrance is not guaranteed."
+      },
+      {
+        "question": "How is it powered?",
+        "answer": "Four AAA batteries per the Nuki technical sheet."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Dimensions",
+        "value": "118 x 29 x 21 mm"
+      },
+      {
+        "label": "Power",
+        "value": "4 x AAA batteries included"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Bluetooth 5.0, range up to 5 m depending on building conditions"
+      },
+      {
+        "label": "Fingerprints",
+        "value": "Up to 20"
+      },
+      {
+        "label": "Entry codes",
+        "value": "Up to 200"
+      },
+      {
+        "label": "Protection",
+        "value": "IP54 per Nuki technical sheet"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Nuki Matter and Keypad 2 Pro announcement",
+        "url": "https://nuki.io/en/company/press-releases/first-native-matter-smart-lock-3645f",
+        "official": true
+      },
+      {
+        "title": "Nuki keypad technical sheet",
+        "url": "https://nuki-shop-prod-eu-content.s3.de.perf.cloud.ovh.net/legacy/2024/11/techspecs/KP/Keypad_Dettagli_Tecnici_IT.pdf",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://media.crystallize.com/nuki-production/24/12/2/128/@3200/nuki-keypad2.webp",
+      "alt": "Nuki Keypad 2 fingerprint and code keypad",
+      "sourceUrl": "https://nuki.io/en/products/legacy/smart-lock-4th-generation"
+    }
+  },
+  {
+    "slug": "nuki-keypad-2-pro",
+    "title": "Nuki Keypad 2 Pro",
+    "brandSlug": "nuki",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "Keypad 2 Pro",
+    "summary": "We recommend the Nuki Keypad 2 Pro as our flush-mounted fingerprint pick where a stainless-steel front and seamless wall or door mounting matter more than a surface keypad. We would choose the Keypad 2 instead for a simpler surface-mounted installation.",
+    "ecosystems": [],
+    "protocols": [
+      "Bluetooth"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Nuki launched the Keypad 2 Pro for its Matter-enabled Smart Locks, with Bluetooth pairing and the same up to 20 fingerprints and 200 codes as Keypad 2. Flush mounting and optional permanent wiring must be planned exactly; confirm lock generation, wall or door construction and power route before ordering. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible Matter-enabled Nuki Smart Lock",
+      "Flush wall or door mounting planned by installer",
+      "Permanent wiring 4-24 V or 4 AAA batteries",
+      "Nuki app for fingerprints and codes"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our flush stainless fingerprint pick, installation permitting",
+      "recommendation": "We recommend the Nuki Keypad 2 Pro as our flush-mounted fingerprint pick where a stainless-steel front and seamless wall or door mounting matter more than a surface keypad. We would choose the Keypad 2 instead for a simpler surface-mounted installation.",
+      "bestFor": [
+        "Seamless wall or door mounting",
+        "Stainless-steel front",
+        "Up to 20 fingerprints and 200 codes"
+      ],
+      "notFor": [
+        "Renters who cannot cut a flush mounting",
+        "Anyone wanting NFC wallet keys",
+        "Surface-mount-only entrances"
+      ]
+    },
+    "strengths": [
+      "Stainless-steel and black finish per Nuki technical sheet",
+      "Optional permanent power via wiring",
+      "Fingerprint plus code entry",
+      "End-to-end encryption per Nuki"
+    ],
+    "considerations": [
+      "Flush installation is more involved than Keypad 2",
+      "No tap-to-unlock",
+      "Wiring route must be confirmed"
+    ],
+    "faqs": [
+      {
+        "question": "How is it different from Keypad 2?",
+        "answer": "It adds a stainless-steel front and seamless flush mounting in the wall or door, with the same fingerprint and code capacities."
+      },
+      {
+        "question": "How is it powered?",
+        "answer": "Permanent wiring at 4-24 V, or four AAA batteries, per the Nuki technical sheet."
+      },
+      {
+        "question": "How many fingerprints and codes fit?",
+        "answer": "Up to 20 fingerprints and 200 individual entry codes."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Dimensions",
+        "value": "145 x 41 x 22 mm"
+      },
+      {
+        "label": "Finish",
+        "value": "Stainless steel and black"
+      },
+      {
+        "label": "Power",
+        "value": "Permanent wiring 4-24 V or 4 x AAA batteries"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Bluetooth 5.0, range up to 5 m depending on building conditions"
+      },
+      {
+        "label": "Fingerprints",
+        "value": "Up to 20"
+      },
+      {
+        "label": "Entry codes",
+        "value": "Up to 200"
+      },
+      {
+        "label": "In the box",
+        "value": "Keypad 2 Pro, 3 m power cable with open ends, installation material per Nuki technical sheet"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Nuki Matter and Keypad 2 Pro announcement",
+        "url": "https://nuki.io/en/company/press-releases/first-native-matter-smart-lock-3645f",
+        "official": true
+      },
+      {
+        "title": "Nuki keypad technical sheet",
+        "url": "https://nuki-shop-prod-eu-content.s3.de.perf.cloud.ovh.net/legacy/2024/11/techspecs/KP/Keypad_Dettagli_Tecnici_IT.pdf",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://media.crystallize.com/nuki-production/24/12/2/128/@3200/nuki-keypad2.webp",
+      "alt": "Nuki Keypad 2 shown; Keypad 2 Pro adds a stainless-steel front and flush mounting, standalone official image not captured",
+      "sourceUrl": "https://nuki.io/en/products/legacy/smart-lock-4th-generation"
+    }
+  },
+  {
+    "slug": "nuki-keypad-2-nfc",
+    "title": "Nuki Keypad 2 NFC",
+    "brandSlug": "nuki",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "Keypad 2 NFC",
+    "summary": "We recommend the Nuki Keypad 2 NFC as our tap-to-unlock pick for a Matter-capable Nuki Smart Lock, because it combines wallet home keys, fingerprint and codes at the door. We would choose the Keypad 2 instead if you do not need NFC wallet entry.",
+    "ecosystems": [
+      "apple-home",
+      "google-home",
+      "smartthings",
+      "matter"
+    ],
+    "protocols": [
+      "Bluetooth",
+      "NFC"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Nuki requires a Matter-capable Smart Lock (Ultra, Pro, Go or 4th generation). Smart Home Mode needs the relevant brand Matter hub, while Nuki App Mode needs no hub; Apple home key needs iPhone XS or later on iOS 18.6 or later and Watch Series 4 or later on watchOS 11.6 or later. Confirm lock generation, wallet platform and hub before ordering. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Matter-capable Nuki Smart Lock (Ultra, Pro, Go or 4th generation)",
+      "Brand Matter hub for Smart Home Mode wallet keys",
+      "Supported phone or watch for tap-to-unlock",
+      "Adhesive or screw mounting outside the door"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our wallet tap, fingerprint and code pick",
+      "recommendation": "We recommend the Nuki Keypad 2 NFC as our tap-to-unlock pick for a Matter-capable Nuki Smart Lock, because it combines wallet home keys, fingerprint and codes at the door. We would choose the Keypad 2 instead if you do not need NFC wallet entry.",
+      "bestFor": [
+        "Apple, Samsung and Google wallet home keys",
+        "Up to 20 fingerprints, 200 codes and 35 tap-to-unlock keys",
+        "Theft detection on current units per Nuki"
+      ],
+      "notFor": [
+        "Older non-Matter Nuki locks",
+        "Homes without a supported wallet platform or hub for Smart Home Mode",
+        "Anyone wanting a flush stainless keypad"
+      ]
+    },
+    "strengths": [
+      "Five entry routes including fingerprint and code",
+      "IP54 protection and up to 12 months battery per Nuki",
+      "No wiring, adhesive or screw mounting",
+      "End-to-end encryption"
+    ],
+    "considerations": [
+      "Lock generation is a hard requirement",
+      "Wallet features depend on platform, OS and hub",
+      "Theft detection depends on unit generation"
+    ],
+    "faqs": [
+      {
+        "question": "Which locks does it need?",
+        "answer": "A Matter-capable Nuki Smart Lock: Ultra, Pro, Go or 4th generation."
+      },
+      {
+        "question": "Does tap-to-unlock need a hub?",
+        "answer": "Smart Home Mode needs the brand Matter hub; Nuki App Mode works without a hub."
+      },
+      {
+        "question": "How many credentials fit?",
+        "answer": "Up to 20 fingerprints, 200 codes and 35 tap-to-unlock keys."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Entry",
+        "value": "NFC tap, fingerprint, code"
+      },
+      {
+        "label": "Fingerprints",
+        "value": "Up to 20"
+      },
+      {
+        "label": "Entry codes",
+        "value": "Up to 200, time-limited via app"
+      },
+      {
+        "label": "Tap-to-unlock keys",
+        "value": "Up to 35"
+      },
+      {
+        "label": "Protection",
+        "value": "IP54"
+      },
+      {
+        "label": "Battery",
+        "value": "Up to 12 months per Nuki"
+      },
+      {
+        "label": "Colours",
+        "value": "Black and white"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Nuki Keypad 2 NFC official page",
+        "url": "https://nuki.io/products/keypad-2-nfc",
+        "official": true
+      },
+      {
+        "title": "Nuki Keypad 2 NFC launch announcement",
+        "url": "https://nuki.io/en/company/press-releases/launch-keypad-2-nfc",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://media.crystallize.com/nuki-production/26/2/20/260abdd5/@1920/header_kp2nfc_.webp",
+      "alt": "Nuki Keypad 2 NFC tap-to-unlock keypad",
+      "sourceUrl": "https://nuki.io/products/keypad-2-nfc"
+    }
+  },
+  {
+    "slug": "nuki-fob",
+    "title": "Nuki Fob",
+    "brandSlug": "nuki",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "Fob",
+    "summary": "We recommend the Nuki Fob as our push-button pick for someone who should open a paired Nuki device without a phone, code or fingerprint. We would choose a Keypad instead if several people need individual codes or fingerprints.",
+    "ecosystems": [],
+    "protocols": [
+      "Bluetooth"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "The Fob pairs by Bluetooth with a Nuki device and works only within Bluetooth range, which reinforced or shielding doors can reduce. Permissions can be restricted, deactivated or deleted in the Nuki app if the Fob is lost, and button behaviour can be configured. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Paired compatible Nuki device",
+      "Nuki app for permissions",
+      "Use within Bluetooth range of the paired device"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our phone-free push-button pick",
+      "recommendation": "We recommend the Nuki Fob as our push-button pick for someone who should open a paired Nuki device without a phone, code or fingerprint. We would choose a Keypad instead if several people need individual codes or fingerprints.",
+      "bestFor": [
+        "Children, guests or staff without smartphones",
+        "Configurable button commands and LED signals",
+        "Permissions can be revoked in the app if lost"
+      ],
+      "notFor": [
+        "Anyone needing individual codes or fingerprints",
+        "Long-distance entrance control",
+        "Homes without a Nuki device"
+      ]
+    },
+    "strengths": [
+      "Single push-button locking and unlocking",
+      "Intelligent locking toggles state and can be disabled",
+      "Lost Fob permissions can be deactivated",
+      "No phone needed at the door"
+    ],
+    "considerations": [
+      "Bluetooth range is the hard limit",
+      "No per-person code audit like a keypad",
+      "Battery is changeable and must be maintained"
+    ],
+    "faqs": [
+      {
+        "question": "Does the Fob need a phone at the door?",
+        "answer": "No. It locks and unlocks the paired Nuki device by Bluetooth push-button."
+      },
+      {
+        "question": "What if it is lost?",
+        "answer": "Permissions can be restricted, deactivated or deleted in the Nuki app."
+      },
+      {
+        "question": "How far does it reach?",
+        "answer": "Only within Bluetooth range, which reinforced or shielding doors can reduce."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Function",
+        "value": "Bluetooth push-button remote for paired Nuki device"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Bluetooth"
+      },
+      {
+        "label": "Controls",
+        "value": "Configurable button commands, intelligent locking can be disabled"
+      },
+      {
+        "label": "Feedback",
+        "value": "LED signals"
+      },
+      {
+        "label": "Permissions",
+        "value": "Restrict, deactivate or delete in Nuki app"
+      },
+      {
+        "label": "Power",
+        "value": "Changeable battery"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Nuki Fob help category",
+        "url": "https://help.nuki.io/hc/en-001/categories/360002967558-Fob",
+        "official": true
+      },
+      {
+        "title": "Nuki Smart Lock Pro official page",
+        "url": "https://nuki.io/products/smart-lock-pro-5th-gen",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://media.crystallize.com/nuki-production/24/12/2/134/@3200/nuki-fob.webp",
+      "alt": "Nuki Fob push-button remote",
+      "sourceUrl": "https://nuki.io/products/smart-lock-pro-5th-gen"
+    }
+  },
+  {
+    "slug": "nuki-door-sensor",
+    "title": "Nuki Door Sensor",
+    "brandSlug": "nuki",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "Door Sensor",
+    "summary": "We recommend the Nuki Door Sensor as our add-on when knowing whether the door is open matters as much as whether it is locked. We would choose the lock alone instead if locked status is enough.",
+    "ecosystems": [],
+    "protocols": [
+      "Bluetooth"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "The Door Sensor is an accessory for compatible Nuki Smart Locks and reports open or closed door status in the Nuki system; it is not a standalone lock or alarm. Confirm lock generation and mounting alignment before ordering, because sensor position decides whether open and closed states read correctly. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible Nuki Smart Lock",
+      "Nuki app",
+      "Door and frame alignment checked before mounting"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our open-versus-closed status pick",
+      "recommendation": "We recommend the Nuki Door Sensor as our add-on when knowing whether the door is open matters as much as whether it is locked. We would choose the lock alone instead if locked status is enough.",
+      "bestFor": [
+        "Seeing door open or closed, not only locked",
+        "Completing the Nuki access picture at the door",
+        "Households that check the door remotely"
+      ],
+      "notFor": [
+        "Anyone expecting a standalone alarm",
+        "Doors where sensor alignment cannot be achieved",
+        "Homes without a Nuki lock"
+      ]
+    },
+    "strengths": [
+      "Open and closed status at a glance per Nuki",
+      "Complements lock state in the same system",
+      "Accessory expansion without changing the lock"
+    ],
+    "considerations": [
+      "Accessory only, not a lock",
+      "Alignment-sensitive mounting",
+      "Detailed official specifications are limited, so check generation fit"
+    ],
+    "faqs": [
+      {
+        "question": "What does it add?",
+        "answer": "It shows whether the door is open or closed, alongside the lock locked or unlocked state."
+      },
+      {
+        "question": "Is it a standalone alarm?",
+        "answer": "No. It is a Nuki Smart Lock accessory for door status."
+      },
+      {
+        "question": "What must be checked first?",
+        "answer": "Compatible lock generation and door-frame alignment for reliable open and closed readings."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Function",
+        "value": "Door open and closed status"
+      },
+      {
+        "label": "System",
+        "value": "Accessory for compatible Nuki Smart Locks"
+      },
+      {
+        "label": "App",
+        "value": "Status shown in the Nuki system"
+      },
+      {
+        "label": "Standalone use",
+        "value": "No, paired accessory"
+      },
+      {
+        "label": "Mounting",
+        "value": "Door and frame alignment required"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Nuki Smart Lock Go official page",
+        "url": "https://nuki.io/en/products/smart-lock-go",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://media.crystallize.com/nuki-production/24/12/2/136/@3200/nuki-door-sensor.webp",
+      "alt": "Nuki Door Sensor",
+      "sourceUrl": "https://nuki.io/en/products/smart-lock-go"
+    }
+  },
+  {
+    "slug": "nuki-bridge",
+    "title": "Nuki Bridge",
+    "brandSlug": "nuki",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "Bridge",
+    "summary": "We recommend the Nuki Bridge as our online-access pick for compatible earlier Nuki Smart Locks and the Opener, because it brings them onto Wi-Fi for remote control and Nuki Web. We would choose a built-in Wi-Fi lock instead if you are buying a current Smart Lock Pro or Ultra.",
+    "ecosystems": [],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "The Bridge connects by Bluetooth to compatible Smart Locks (4th generation and earlier per Nuki help guidance) and the Opener, and by 2.4 GHz Wi-Fi to the network; it does not support Wi-Fi 6, WPA3-only or 5 GHz networks. Plug type C, E or F must match the region, and the Bridge is not compatible with Smart Lock Ultra. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible Nuki Smart Lock or Opener",
+      "2.4 GHz Wi-Fi with WPA2 or mixed WPA2/WPA3",
+      "Correct regional plug type C, E or F",
+      "Placement within Bluetooth range of the paired device"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our bring-it-online pick for earlier Nuki devices and Opener",
+      "recommendation": "We recommend the Nuki Bridge as our online-access pick for compatible earlier Nuki Smart Locks and the Opener, because it brings them onto Wi-Fi for remote control and Nuki Web. We would choose a built-in Wi-Fi lock instead if you are buying a current Smart Lock Pro or Ultra.",
+      "bestFor": [
+        "Remote access for Opener and earlier Smart Locks",
+        "Nuki Web and Bridge API access",
+        "Stable Opener connection"
+      ],
+      "notFor": [
+        "Smart Lock Ultra owners",
+        "Wi-Fi 6, WPA3-only or 5 GHz-only networks",
+        "Current built-in Wi-Fi locks that do not need it"
+      ]
+    },
+    "strengths": [
+      "Brings Smart Lock and Opener online per Nuki",
+      "Enables remote opening of the building entrance with Opener",
+      "Regional plug variants C, E and F"
+    ],
+    "considerations": [
+      "Network restrictions must be checked",
+      "Plug type is region-specific",
+      "Not compatible with Smart Lock Ultra"
+    ],
+    "faqs": [
+      {
+        "question": "Which devices does it bring online?",
+        "answer": "Compatible Smart Locks and the Opener, for remote access, Nuki Web and the Bridge API."
+      },
+      {
+        "question": "Which Wi-Fi does it need?",
+        "answer": "2.4 GHz only, without Wi-Fi 6 or WPA3-only settings; use WPA2 or mixed mode."
+      },
+      {
+        "question": "Does the Ultra need it?",
+        "answer": "No, and Nuki states the Bridge is not compatible with Smart Lock Ultra."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Function",
+        "value": "Wi-Fi bridge for compatible Smart Lock and Opener"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "2.4 GHz only; no Wi-Fi 6, WPA3-only or 5 GHz"
+      },
+      {
+        "label": "Device link",
+        "value": "Bluetooth"
+      },
+      {
+        "label": "Plug types",
+        "value": "C, E, F regional variants"
+      },
+      {
+        "label": "Services",
+        "value": "Remote access, Nuki Web, Bridge API"
+      },
+      {
+        "label": "Not compatible",
+        "value": "Smart Lock Ultra"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Nuki Opener official page",
+        "url": "https://nuki.io/products/opener",
+        "official": true
+      },
+      {
+        "title": "Nuki remote access help article",
+        "url": "https://help.nuki.io/hc/en-001/articles/4402921104145-I-want-to-control-my-Nuki-device-remotely-Which-options-do-I-have",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://media.crystallize.com/nuki-production/24/12/2/133/@3200/nuki-bridge.webp",
+      "alt": "Nuki Bridge in white, plug type variant must be matched to region",
+      "sourceUrl": "https://nuki.io/products/opener"
+    }
+  },
+  {
+    "slug": "nuki-power-pack",
+    "title": "Nuki Power Pack",
+    "brandSlug": "nuki",
+    "productTypeSlug": "home-automation-device",
+    "modelNumber": "Power Pack",
+    "summary": "We recommend the Nuki Power Pack as our rechargeable pick for a compatible Nuki Smart Lock with removable batteries, such as the Go, instead of repeatedly replacing AA cells. We would choose the built-in battery Pro or Ultra instead if you are replacing the lock itself.",
+    "ecosystems": [],
+    "protocols": [],
+    "countriesAvailable": [],
+    "compatibilityNotes": "The Power Pack suits compatible Nuki Smart Locks with removable batteries and charges by USB-C in the lock or removed; it is not for Smart Lock Ultra or Pro models with built-in batteries. Confirm exact lock generation before ordering. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible Nuki Smart Lock with removable batteries",
+      "USB-C charging cable and power source",
+      "Nuki app for battery status"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our rechargeable alternative to AA batteries",
+      "recommendation": "We recommend the Nuki Power Pack as our rechargeable pick for a compatible Nuki Smart Lock with removable batteries, such as the Go, instead of repeatedly replacing AA cells. We would choose the built-in battery Pro or Ultra instead if you are replacing the lock itself.",
+      "bestFor": [
+        "Smart Lock Go and earlier removable-battery models",
+        "Charging in the lock or removed",
+        "Reducing disposable battery changes"
+      ],
+      "notFor": [
+        "Smart Lock Ultra or built-in battery Pro models",
+        "Anyone expecting a lock or radio in the pack",
+        "Incompatible lock generations"
+      ]
+    },
+    "strengths": [
+      "Rechargeable pack for compatible Smart Locks",
+      "USB-C charging in-lock or disassembled per Nuki",
+      "White variant listed on the Go page"
+    ],
+    "considerations": [
+      "Generation fit is mandatory",
+      "Lock is unpowered while pack is removed for charging",
+      "Detailed official specifications are limited"
+    ],
+    "faqs": [
+      {
+        "question": "Which locks can use it?",
+        "answer": "Compatible Nuki Smart Locks with removable batteries, such as the Go; not built-in battery Ultra or Pro models."
+      },
+      {
+        "question": "How does it charge?",
+        "answer": "By USB-C, either in the Smart Lock or removed, per Nuki."
+      },
+      {
+        "question": "Is it a lock?",
+        "answer": "No. It is a rechargeable battery pack accessory."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Function",
+        "value": "Rechargeable battery pack for compatible Smart Locks"
+      },
+      {
+        "label": "Charging",
+        "value": "USB-C, in lock or removed"
+      },
+      {
+        "label": "Fits",
+        "value": "Removable-battery models such as Smart Lock Go"
+      },
+      {
+        "label": "Does not fit",
+        "value": "Built-in battery Ultra and Pro models"
+      },
+      {
+        "label": "Variant",
+        "value": "White listed by Nuki"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Nuki Smart Lock Go official page",
+        "url": "https://nuki.io/en/products/smart-lock-go",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://media.crystallize.com/nuki-production/26/7/13/d1fc86d4/icon_power-pack.svg",
+      "alt": "Official Nuki Power Pack icon illustration; standalone product photo not captured",
+      "sourceUrl": "https://nuki.io/en/products/smart-lock-go"
+    }
+  },
+  {
+    "slug": "nuki-universal-cylinder",
+    "title": "Nuki Universal Cylinder",
+    "brandSlug": "nuki",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "Universal Cylinder",
+    "summary": "We recommend the Nuki Universal Cylinder as our replacement-cylinder pick when the existing cylinder lacks an emergency function or does not suit a Nuki Smart Lock. We would choose keeping the existing cylinder instead if it already has the right profile, dimensions and emergency function.",
+    "ecosystems": [],
+    "protocols": [],
+    "countriesAvailable": [],
+    "compatibilityNotes": "This is a mechanical replacement cylinder designed for Nuki Smart Locks, supplied with new keys and an emergency function so a physical key works from outside with the Smart Lock mounted. Door and cylinder profile and dimensions are mandatory checks, and generation matters: the Ultra is not compatible with older Universal Cylinders. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Door and cylinder profile and dimensions measured",
+      "Compatible Nuki Smart Lock generation confirmed",
+      "Installer or confident cylinder replacement",
+      "New keys supplied with the cylinder"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our emergency-function cylinder pick, dimensions permitting",
+      "recommendation": "We recommend the Nuki Universal Cylinder as our replacement-cylinder pick when the existing cylinder lacks an emergency function or does not suit a Nuki Smart Lock. We would choose keeping the existing cylinder instead if it already has the right profile, dimensions and emergency function.",
+      "bestFor": [
+        "Cylinders without an emergency function",
+        "Physical key fallback with the Smart Lock mounted",
+        "Drill-resistant cylinder body per Nuki"
+      ],
+      "notFor": [
+        "Doors whose cylinder dimensions have not been measured",
+        "Older Universal Cylinder paired with Ultra",
+        "Anyone expecting electronics in the cylinder"
+      ]
+    },
+    "strengths": [
+      "Emergency function for outside key use",
+      "Drill-resistant body",
+      "SKG, EN 1303 and DIN 18252 wording on Nuki Ultra cylinder material",
+      "Designed for Nuki Smart Locks"
+    ],
+    "considerations": [
+      "Mechanical part only, no radio or app",
+      "Profile and length must match the door",
+      "Generation compatibility must be confirmed"
+    ],
+    "faqs": [
+      {
+        "question": "Why replace the cylinder?",
+        "answer": "To gain an emergency function and a cylinder designed for the Nuki Smart Lock, so a physical key still works from outside."
+      },
+      {
+        "question": "Are keys included?",
+        "answer": "Yes, Nuki supplies new keys with the Universal Cylinder."
+      },
+      {
+        "question": "What must be measured?",
+        "answer": "Cylinder profile and dimensions, plus Smart Lock generation compatibility."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Type",
+        "value": "Mechanical replacement cylinder"
+      },
+      {
+        "label": "Emergency function",
+        "value": "Physical key works from outside with Smart Lock mounted"
+      },
+      {
+        "label": "Keys",
+        "value": "New keys supplied"
+      },
+      {
+        "label": "Body",
+        "value": "Drill-resistant per Nuki"
+      },
+      {
+        "label": "Standards",
+        "value": "SKG, EN 1303 and DIN 18252 in Nuki Ultra cylinder material"
+      },
+      {
+        "label": "Compatibility",
+        "value": "Generation-specific; Ultra not compatible with older Universal Cylinders"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Nuki Smart Lock Ultra official page",
+        "url": "https://nuki.io/products/smart-lock-ultra",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://media.crystallize.com/nuki-production/26/9/12/a0984042/@3200/nuki-ultra-cylinder.webp",
+      "alt": "Nuki Universal Cylinder shown with Smart Lock Ultra; lock also pictured",
+      "sourceUrl": "https://nuki.io/products/smart-lock-ultra"
+    }
+  },
+  {
+    "slug": "nuki-smart-module",
+    "title": "Nuki Smart Module",
+    "brandSlug": "nuki",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "Smart Module",
+    "summary": "We recommend the Nuki Smart Module as our invisible-access pick for compatible electromechanical or motorised locks where no visible inside unit is wanted. We would choose a retrofit Smart Lock instead for a standard cylinder door you want to fit yourself.",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "apple-home",
+      "smartthings",
+      "matter"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth",
+      "Thread",
+      "Matter"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "The module is factory-integrated in the door profile by partners or retrofitted in a flush-mounted box by an electrician or Nuki Pro Partner; it is not a DIY retrofit. Exact electromechanical lock model must be checked against supported brands such as Winkhaus, GU, Siegenia, Fuhr, Roto and Maco, and Wi-Fi is 2.4 GHz without Wi-Fi 6, WPA3-only or 5 GHz support. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible electromechanical or motorised lock confirmed",
+      "Electrician, Nuki Pro Partner or factory door integration",
+      "Permanent power via the electromechanical lock",
+      "2.4 GHz Wi-Fi and Matter hub where those routes are used"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our invisible motorised-lock pick, professional installation permitting",
+      "recommendation": "We recommend the Nuki Smart Module as our invisible-access pick for compatible electromechanical or motorised locks where no visible inside unit is wanted. We would choose a retrofit Smart Lock instead for a standard cylinder door you want to fit yourself.",
+      "bestFor": [
+        "New doors with factory-integrated access",
+        "Motorised locks needing invisible smart control",
+        "Permanent power with no battery changes"
+      ],
+      "notFor": [
+        "Standard cylinder doors for DIY fitting",
+        "Unsupported electromechanical lock models",
+        "Renters who cannot alter the door"
+      ]
+    },
+    "strengths": [
+      "Invisible installation in the door profile",
+      "Built-in Wi-Fi, Matter over Thread and Bluetooth",
+      "Remote access, Auto Unlock and digital keys",
+      "Expandable with Nuki Keypads"
+    ],
+    "considerations": [
+      "Professional installation required",
+      "Exact lock model support is mandatory",
+      "Wi-Fi network restrictions apply"
+    ],
+    "faqs": [
+      {
+        "question": "Is it DIY?",
+        "answer": "No. It is factory-integrated or retrofitted by an electrician or Nuki Pro Partner."
+      },
+      {
+        "question": "Which locks does it support?",
+        "answer": "Compatible electromechanical and motorised locks from brands including Winkhaus, GU, Siegenia, Fuhr, Roto and Maco; exact model must be checked."
+      },
+      {
+        "question": "Does it need batteries?",
+        "answer": "No. It is permanently powered via the electromechanical lock."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Installation",
+        "value": "Factory-integrated or flush-mounted box by professional"
+      },
+      {
+        "label": "Power",
+        "value": "Permanent via electromechanical lock"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Wi-Fi 2.4 GHz, Bluetooth, Matter over Thread"
+      },
+      {
+        "label": "Outputs",
+        "value": "Two outputs and one input, configurable"
+      },
+      {
+        "label": "Access",
+        "value": "Remote access, Auto Unlock, digital keys, Keypad expansion"
+      },
+      {
+        "label": "Ecosystems",
+        "value": "Apple Home, Google Home, Alexa, SmartThings via Matter"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Nuki Smart Module official page",
+        "url": "https://nuki.io/en/products/about-smart-module",
+        "official": true
+      },
+      {
+        "title": "Nuki Smart Module announcement",
+        "url": "https://nuki.io/en/company/press-releases/launch-smart-module-and-kp2nfc-white",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://media.crystallize.com/nuki-production/26/10/2/a0d43850/@3200/header_smartmoduleabout.webp",
+      "alt": "Nuki Smart Module invisible installation lifestyle image; module is concealed in the door",
+      "sourceUrl": "https://nuki.io/en/products/about-smart-module"
+    }
+  }
+]

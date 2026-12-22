@@ -1,0 +1,104 @@
+[
+ {
+  "slug": "samsung-galaxy-smarttag2",
+  "title": "Samsung Galaxy SmartTag2",
+  "brandSlug": "samsung-smartthings",
+  "productTypeSlug": "home-automation-device",
+  "modelNumber": "EI-T5600",
+  "summary": "We recommend the Samsung Galaxy SmartTag2 as our pick for Galaxy owners who want a long-life item tracker in SmartThings Find, because Samsung lists up to 500 days on a replaceable CR2032, IP67 resistance and UWB Compass View. We would not choose it for iPhone or non-Galaxy Android homes, where Samsung's own compatibility requirements rule it out.",
+  "ecosystems": [
+   "smartthings"
+  ],
+  "protocols": [
+   "Bluetooth Low Energy 5.3",
+   "UWB",
+   "NFC"
+  ],
+  "countriesAvailable": [
+   "GB"
+  ],
+  "compatibilityNotes": "Samsung requires a Galaxy smartphone or tablet with Android 9 or higher, a Samsung account and registration in SmartThings Find; Compass View requires a UWB-enabled Galaxy smartphone with Android 11 or higher. Lost Mode NFC contact display must be registered beforehand and the finder's phone must support NFC reading and be online. IoT control requires devices registered in the SmartThings app. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+  "setupRequirements": [
+   "Compatible Galaxy device and Samsung account",
+   "SmartThings Find registration",
+   "Replaceable CR2032 battery"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our Galaxy tracker pick, Galaxy phone permitting",
+   "recommendation": "We recommend the Samsung Galaxy SmartTag2 as our pick for Galaxy owners who want a long-life item tracker in SmartThings Find, because Samsung lists up to 500 days on a replaceable CR2032, IP67 resistance and UWB Compass View. We would not choose it for iPhone or non-Galaxy Android homes, where Samsung's own compatibility requirements rule it out.",
+   "bestFor": [
+    "Up to 500 days battery life per Samsung, longer in Power Saving Mode",
+    "IP67 dust and water resistance",
+    "UWB Compass View and Search Nearby on compatible Galaxy phones"
+   ],
+   "notFor": [
+    "iPhone or non-Galaxy Android owners",
+    "Anyone expecting standalone GPS tracking",
+    "Beach, pool or soapy-water use"
+   ]
+  },
+  "strengths": [
+   "Lost Mode NFC contact display for finders",
+   "Ring Your Tag and Search Nearby finding aids",
+   "Simple-click control of registered SmartThings IoT devices"
+  ],
+  "considerations": [
+   "Power Saving Mode disables some features except basic Bluetooth finding",
+   "Battery life is a Samsung lab-simulated value and varies in use",
+   "IP67 resistance can diminish over time"
+  ],
+  "faqs": [
+   {
+    "question": "Does it have GPS?",
+    "answer": "Samsung lists Bluetooth LE and UWB finding through SmartThings Find, not standalone GPS."
+   },
+   {
+    "question": "Which phones work?",
+    "answer": "Galaxy devices with Android 9 or higher; UWB features need a UWB-enabled Galaxy phone with Android 11 or higher."
+   },
+   {
+    "question": "Is the battery replaceable?",
+    "answer": "Yes, one CR2032, with Samsung-rated life up to 500 days."
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Connectivity",
+    "value": "Bluetooth BLE v5.3 and UWB"
+   },
+   {
+    "label": "Range",
+    "value": "Up to 120 m (BLE, Samsung figure)"
+   },
+   {
+    "label": "Battery",
+    "value": "Replaceable CR2032, up to 500 days"
+   },
+   {
+    "label": "Resistance",
+    "value": "IP67 (1 m freshwater, 30 minutes, lab conditions)"
+   },
+   {
+    "label": "Size",
+    "value": "28.8 x 52.44 x 8.0 mm"
+   },
+   {
+    "label": "Weight",
+    "value": "13.75 g"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Samsung Galaxy SmartTag2 official product page",
+    "url": "https://www.samsung.com/uk/business/mobile-accessories/galaxy-smarttag2-white-black-4-pack-ei-t5600kwegeu/",
+    "official": true
+   }
+  ],
+  "image": {
+   "url": "https://images.samsung.com/is/image/samsung/p6pim/hr/ei-t5600bwegeu/gallery/hr-galaxy-smarttag2-ei-t5600-ei-t5600bwegeu-538378256?$Q90_2052_1641_JPG$",
+   "alt": "Samsung Galaxy SmartTag2 in white (official Samsung image)",
+   "sourceUrl": "https://www.samsung.com/uk/business/mobile-accessories/galaxy-smarttag2-white-black-4-pack-ei-t5600kwegeu/"
+  }
+ }
+]
