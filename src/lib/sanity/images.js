@@ -30,6 +30,43 @@ export function sanityImageUrl(source, { width } = {}) {
 }
 
 /**
+ * Card display shape for a Sanity brandProfile logo — same shape
+ * as brandLogoImage() for Supabase logo media, so BrandLogo renders
+ * one component whichever source supplied the logo. Trademark
+ * discipline mirrors normalizeLogo in the directory join: the logo
+ * is exposed only when commercial use is confirmed in its
+ * provenance and it is not AI-generated; otherwise null and the
+ * caller falls back to the honest initial-letter tile. A logo
+ * with no provenance recorded is never shown on a guess.
+ * @param {object|null|undefined} profile Sanity brandProfile.
+ * @param {string} fallbackName Brand name for alt fallback.
+ * @returns {object|null}
+ */
+export function sanityBrandLogo(profile, fallbackName) {
+  const provenance = profile?.logoProvenance ?? null;
+  if (provenance?.commercialUseAllowed !== true) return null;
+  if (provenance?.isAiGenerated === true) return null;
+  const src = sanityImageUrl(profile?.logo, { width: 400 });
+  if (!src) return null;
+  const attributionText =
+    provenance.attributionRequired && provenance.attributionText
+      ? provenance.attributionText
+      : null;
+  const provenanceParts = [];
+  if (provenance.sourceName) provenanceParts.push(`Logo: ${provenance.sourceName}`);
+  if (provenance.licence) provenanceParts.push(provenance.licence);
+  return {
+    src,
+    alt: profile.logo?.alt || `${fallbackName} logo`,
+    isIllustrative: false,
+    illustrativeLabel: null,
+    caption: profile.logo?.caption || null,
+    attributionText,
+    provenanceText: attributionText || provenanceParts.join(" · ") || null,
+  };
+}
+
+/**
  * Card display shape for a Sanity productProfile featured image —
  * same shape as mediaDisplay() for catalogue media, so listing
  * cards render one image component whichever source supplied it.

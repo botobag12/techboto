@@ -44,6 +44,7 @@ import {
   buildProductProfileSummariesQuery,
 } from "./sanity-queries.js";
 import { isValidSlug } from "./normalize.js";
+import { sanityBrandLogo } from "../sanity/images.js";
 
 async function fetchSanityProfile(builder, slug) {
   try {
@@ -402,12 +403,25 @@ export function mergeBrandDirectory({ catalogueBrands = [], brandRows = [], sani
       website_url: profile.officialWebsiteUrl || existing?.website_url || row?.website_url || null,
       country_of_origin: profile.countryOfOrigin || existing?.country_of_origin || row?.country_of_origin || null,
       logo_media: existing?.logo_media ?? row?.logo_media ?? null,
+      // Sanity logo rides along for brands whose only logo lives
+      // in Studio; gated inside sanityBrandLogo, BrandLogo falls
+      // back to it only when no Supabase logo media exists.
+      sanityLogo:
+        existing?.sanityLogo ??
+        sanityBrandLogo(profile, profile.title || existing?.name || row?.name || profile.slug),
       ecosystems: textList(profile.ecosystems),
       countries: textList(profile.countriesServed),
       sanityProfile: true,
     });
   }
-  const basic = (basicListings ?? []).filter((b) => b?.slug && !detailed.has(b.slug));
+  // Basic brands keep their logo too: the brand row was fetched
+  // for these slugs already, so enrich by slug (only slugs in the
+  // smart-home set — a basic listing is in it by definition).
+  // No row / no confirmed logo leaves logo_media null and the
+  // card renders the honest initial tile.
+  const basic = (basicListings ?? [])
+    .filter((b) => b?.slug && !detailed.has(b.slug))
+    .map((b) => ({ ...b, logo_media: b.logo_media ?? rowBySlug.get(b.slug)?.logo_media ?? null }));
   return { detailed: [...detailed.values()], basic };
 }
 

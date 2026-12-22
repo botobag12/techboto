@@ -159,7 +159,27 @@ export function mediaDisplay(media, fallbackName) {
  */
 export function brandLogoImage(brand) {
   const media = brand?.logo_media;
-  if (!media || media.commercial_use_allowed !== true) return null;
+  if (!media || media.commercial_use_allowed !== true) {
+    // Sanity brandProfile logo, already gated on confirmed
+    // commercial use + not AI-generated where it was built
+    // (sanityBrandLogo); re-checked here so a hand-assembled
+    // object can never smuggle an illustrative "logo" through.
+    const sanityLogo = brand?.sanityLogo;
+    if (
+      sanityLogo &&
+      typeof sanityLogo.src === "string" &&
+      sanityLogo.src &&
+      sanityLogo.isIllustrative !== true
+    ) {
+      return {
+        ...sanityLogo,
+        alt: sanityLogo.alt || `${brand.name} logo`,
+        isIllustrative: false,
+        illustrativeLabel: null,
+      };
+    }
+    return null;
+  }
   if (media.is_ai_generated) return null;
   if (media.media_type && media.media_type !== "logo") return null;
   const display = mediaDisplay(media, brand.name);

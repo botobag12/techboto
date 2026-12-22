@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Badge from "@/components/ui/Badge";
+import { brandLogoImage } from "@/lib/products/media";
 
 /**
  * Approved basic listings shown inside the /brands and /products
@@ -38,18 +39,35 @@ export default function BasicListingCards({ listings, heading, description }) {
             listing.entityType === "product" && listing.brandName
               ? `${listing.brandName}${listing.model ? ` · ${listing.model}` : ""}`
               : listing.summary || null;
+          // Brand basics show the real logo when a confirmed logo
+          // media row was merged in; otherwise the honest initial
+          // tile. Product basics have no image data yet.
+          const logo =
+            listing.entityType === "brand" ? brandLogoImage(listing) : null;
           return (
             <Link
               key={`${listing.entityType}-${listing.slug}`}
               href={listing.href}
               className="rounded-xl border border-dashed border-line bg-surface p-3 shadow-sm transition hover:border-brand hover:shadow-md"
             >
-              <span
-                aria-hidden="true"
-                className="flex aspect-square w-full items-center justify-center rounded-lg bg-productImage text-5xl font-bold text-brand"
-              >
-                {listing.name.charAt(0).toUpperCase()}
-              </span>
+              {logo ? (
+                <span className="flex aspect-square w-full items-center justify-center overflow-hidden rounded-lg border border-line bg-white p-6">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={logo.src}
+                    alt=""
+                    loading="lazy"
+                    className="max-h-full max-w-full object-contain"
+                  />
+                </span>
+              ) : (
+                <span
+                  aria-hidden="true"
+                  className="flex aspect-square w-full items-center justify-center rounded-lg bg-productImage text-5xl font-bold text-brand"
+                >
+                  {listing.name.charAt(0).toUpperCase()}
+                </span>
+              )}
               <h3 className="mt-3 line-clamp-2 min-h-10 text-base font-semibold leading-snug text-ink">
                 {listing.name}
               </h3>

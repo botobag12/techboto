@@ -6,6 +6,7 @@ import EmptyState from "@/components/ui/EmptyState";
 import SearchBar from "@/components/layout/SearchBar";
 import JsonLd from "@/components/seo/JsonLd";
 import ProductCard from "@/components/products/ProductCard";
+import BrandLogo from "@/components/products/BrandLogo";
 import FeaturedComparisonCard from "@/components/compare/FeaturedComparisonCard";
 import Reveal from "@/components/Reveal";
 import { pickFeaturedComparisons } from "@/lib/compare/featured";
@@ -448,7 +449,7 @@ export default async function Home() {
         <h2 className="mt-2 text-2xl font-bold md:text-3xl">Smart home brands</h2>
         <p className="mt-2 max-w-2xl text-muted">We recommend starting with the brand profile: history, headquarters, official website and every verified product inside it.</p>
         <div className="mt-8 grid grid-cols-2 gap-4 lg:grid-cols-4">
-          {brands.slice(0,8).map((brand)=>(<Link key={brand.id} href={`/brands/${brand.slug}`} className="rounded-xl border border-line bg-white p-5 shadow-sm transition hover:border-brand hover:shadow-md"><span aria-hidden="true" className="flex h-12 w-12 items-center justify-center rounded-xl bg-brand-soft text-xl font-bold text-brand">{brand.name.charAt(0).toUpperCase()}</span><h3 className="mt-3 text-lg font-bold">{brand.name}</h3><p className="mt-1 line-clamp-3 text-sm text-muted">{brand.description || "Smart home brand profile and verified products."}</p></Link>))}
+          {brandDirectory.detailed.slice(0,8).map((brand)=>(<Link key={brand.id} href={`/brands/${brand.slug}`} className="rounded-xl border border-line bg-white p-5 shadow-sm transition hover:border-brand hover:shadow-md"><BrandLogo brand={brand} /><h3 className="mt-3 text-lg font-bold">{brand.name}</h3><p className="mt-1 line-clamp-3 text-sm text-muted">{brand.description || "Smart home brand profile and verified products."}</p></Link>))}
         </div>
         <BasicListingCards listings={basicBrands} heading="More brands, basic listings" description="Human-approved basic listings from each brand's official website while their detailed TechBoto profile is researched." />
         <Link href="/brands" className="mt-6 inline-block text-sm font-medium text-brand hover:underline">All smart home brands →</Link>
