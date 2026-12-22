@@ -7,7 +7,7 @@ import ListingFilterBar from "@/components/directory/ListingFilterBar";
 import { getBrands, getPublishedProducts } from "@/lib/products/queries";
 import BrandLogo from "@/components/products/BrandLogo";
 import BasicListingCards from "@/components/directory/BasicListingCards";
-import { getBrandDirectoryListing } from "@/lib/directory/service";
+import { getBrandDirectoryListing, listBasicProductListings, mergeBasicListings } from "@/lib/directory/service";
 import {
   applyListingFilters,
   buildListingHref,
@@ -46,6 +46,13 @@ export default async function BrandsPage({ searchParams }) {
   for (const p of products) {
     if (p.brands?.slug) counts[p.brands.slug] = (counts[p.brands.slug] || 0) + 1;
   }
+  const visibleBasicProducts = mergeBasicListings(
+    products,
+    await listBasicProductListings(),
+  ).slice(products.length);
+  for (const listing of visibleBasicProducts) {
+    if (listing.brandSlug) counts[listing.brandSlug] = (counts[listing.brandSlug] || 0) + 1;
+  }
   const filters = parseListingFilters(params);
   const directory = await getBrandDirectoryListing(brands);
   const detailedRows = directory.detailed.map((brand) => ({
@@ -78,7 +85,7 @@ export default async function BrandsPage({ searchParams }) {
       ecosystems: listing.ecosystems ?? [],
       pricePosition: null,
       countries: listing.countries ?? [],
-      productCount: 0,
+      productCount: counts[listing.slug] || 0,
       searchText: [listing.name, listing.summary].filter(Boolean).join(" "),
       sortName: listing.name,
     }));
@@ -131,7 +138,7 @@ export default async function BrandsPage({ searchParams }) {
                   {brand.description || "Smart home brand profile and verified products."}
                 </p>
                 <p className="mt-4 text-sm font-medium text-brand">
-                  {counts[brand.slug] || 0} verified product
+                  {counts[brand.slug] || 0} product
                   {(counts[brand.slug] || 0) === 1 ? "" : "s"} →
                 </p>
               </Link>

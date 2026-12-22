@@ -59,7 +59,15 @@ export default async function ProductsPage({ searchParams }) {
     error = true;
   }
 
-  const brandOptions = brands.map((b) => [b.slug, b.name]);
+  const basicListings = await listBasicProductListings();
+  const brandNameBySlug = new Map(brands.map((b) => [b.slug, b.name]));
+  for (const listing of basicListings) {
+    if (listing.brandSlug && !brandNameBySlug.has(listing.brandSlug)) {
+      brandNameBySlug.set(listing.brandSlug, listing.brandName || listing.brandSlug);
+    }
+  }
+  const brandOptions = [...brandNameBySlug.entries()]
+    .sort((a, b) => a[1].localeCompare(b[1]));
   const filters = parseListingFilters(params, {
     typeSlugs: SMART_HOME_TYPES.map(([slug]) => slug),
     brandSlugs: brandOptions.map(([slug]) => slug),
@@ -84,7 +92,7 @@ export default async function ProductsPage({ searchParams }) {
       sortName: p.name,
     };
   });
-  const basicRows = mergeBasicListings(products, await listBasicProductListings())
+  const basicRows = mergeBasicListings(products, basicListings)
     .slice(products.length)
     .map((listing) => ({
       kind: "basic",

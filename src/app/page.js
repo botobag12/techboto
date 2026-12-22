@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Card from "@/components/ui/Card";
 import BasicListingCards from "@/components/directory/BasicListingCards";
-import { getBrandDirectoryListing } from "@/lib/directory/service";
+import { getBrandDirectoryListing, listBasicProductListings, mergeBasicListings } from "@/lib/directory/service";
 import EmptyState from "@/components/ui/EmptyState";
 import SearchBar from "@/components/layout/SearchBar";
 import JsonLd from "@/components/seo/JsonLd";
@@ -14,7 +14,6 @@ import {
   getBrands,
   getCategories,
   getProductTypes,
-  getPublishedProductCount,
   getPublishedProducts,
 } from "@/lib/products/queries";
 import { SMART_HOME_TYPES } from "@/lib/smart-home";
@@ -105,12 +104,13 @@ export default async function Home() {
   // hides the strip; the page still works.
   let stats = null;
   try {
-    const [productCount, brands] = await Promise.all([
-      getPublishedProductCount(),
+    const [detailedProducts, basicProducts, brands] = await Promise.all([
+      getPublishedProducts({ limit: 1000, sort: "name-asc" }),
+      listBasicProductListings(),
       getBrands(),
     ]);
     stats = {
-      products: productCount,
+      products: mergeBasicListings(detailedProducts, basicProducts).length,
       brands: brands.length,
       categories: SMART_HOME_TYPES.length,
     };

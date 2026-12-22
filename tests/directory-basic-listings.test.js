@@ -42,6 +42,10 @@ test("list functions degrade to empty when the table is absent", () => {
   assert.match(service, /export async function getBasicProductListing/);
   // Error/absent-table path returns [] rather than throwing.
   assert.match(service, /if \(error \|\| !Array\.isArray\(data\)\) return \[\];/);
+  // All approved rows are paged in, never capped at one response:
+  // the basic product catalogue exceeds 1,000 rows.
+  assert.match(service, /\.range\(from, to\)/);
+  assert.doesNotMatch(service, /limit = 500/);
 });
 
 test("merge: detailed/catalogue slug wins, basic never duplicates", () => {
@@ -138,4 +142,23 @@ test("brand listing merges catalogue + Sanity detailed + basic (92 vs 100 fix)",
   assert.match(service, /listSanityBrandProfiles/);
   assert.match(brandsPage, /getBrandDirectoryListing\(brands\)/);
   assert.doesNotMatch(brandsPage, /\.slice\(brands\.length\)/);
+});
+
+test("brand profile shows its basic products, deduped against detailed", () => {
+  const profile = read("src/app/brands/[slug]/page.js");
+  assert.match(service, /brandSlug/);
+  assert.match(service, /query\.eq\("brand_slug", brandSlug\)/);
+  assert.match(profile, /listBasicProductListings\(\{ brandSlug: brand\.slug \}\)/);
+  assert.match(profile, /mergeBasicListings\(allProducts, basicProducts\)/);
+  assert.match(profile, /BasicListingCards/);
+  assert.doesNotMatch(profile, /will\s+appear here as they graduate/);
+});
+
+test("counts and brand filter include basic-only brands/products", () => {
+  const brandsIndex = read("src/app/brands/page.js");
+  const productsIndex = read("src/app/products/page.js");
+  const homepage = read("src/app/page.js");
+  assert.match(brandsIndex, /visibleBasicProducts/);
+  assert.match(productsIndex, /brandNameBySlug/);
+  assert.match(homepage, /mergeBasicListings\(detailedProducts, basicProducts\)\.length/);
 });

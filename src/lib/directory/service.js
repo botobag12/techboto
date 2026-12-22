@@ -169,21 +169,38 @@ async function fetchBasicListing(entityType, slug) {
  * @param {"brand"|"product"} entityType
  * @param {object} [options]
  * @param {number} [options.limit]
+ * @param {string} [options.brandSlug] - Products for one brand only.
  * @returns {Promise<object[]>} approved basic listings, or []
  */
-export async function listBasicListings(entityType, { limit = 500 } = {}) {
+export async function listBasicListings(entityType, { limit, brandSlug } = {}) {
   if (entityType !== "brand" && entityType !== "product") return [];
   try {
     const supabase = getSupabasePublicClient();
-    const { data, error } = await supabase
-      .from("directory_basic_listings")
-      .select(BASIC_LISTING_COLUMNS)
-      .eq("entity_type", entityType)
-      .eq("status", "basic-approved")
-      .order("name", { ascending: true })
-      .limit(Math.min(1000, Math.max(1, limit)));
-    if (error || !Array.isArray(data)) return [];
-    return data.map(basicListingSummary).filter(Boolean);
+    // Fetch every approved row in pages: the basic product catalogue
+    // is well past one Supabase response (1,000 rows), and a single
+    // capped read silently hid every listing after the first page
+    // from /products, its filters and the directory API.
+    const pageSize = 1000;
+    const wanted = limit == null ? Infinity : Math.max(1, limit);
+    const rows = [];
+    while (rows.length < wanted) {
+      const from = rows.length;
+      const to = Math.min(from + pageSize, wanted) - 1;
+      let query = supabase
+        .from("directory_basic_listings")
+        .select(BASIC_LISTING_COLUMNS)
+        .eq("entity_type", entityType)
+        .eq("status", "basic-approved");
+      if (brandSlug) query = query.eq("brand_slug", brandSlug);
+      const { data, error } = await query
+        .order("name", { ascending: true })
+        .order("slug", { ascending: true })
+        .range(from, to);
+      if (error || !Array.isArray(data)) return [];
+      rows.push(...data);
+      if (data.length < to - from + 1) break;
+    }
+    return rows.map(basicListingSummary).filter(Boolean);
   } catch {
     return [];
   }

@@ -11,11 +11,12 @@ import ImageProvenance from "@/components/products/ImageProvenance";
 import { brandLogoImage } from "@/lib/products/media";
 import NoProductsYet from "@/components/products/NoProductsYet";
 import DirectoryProfileSections from "@/components/directory/DirectoryProfileSections";
+import BasicListingCards from "@/components/directory/BasicListingCards";
+import { listBasicProductListings, mergeBasicListings } from "@/lib/directory/service";
 import { getSanityDirectoryProfile } from "@/lib/directory/profile";
 import {
   getBrandBySlug,
   getBrands,
-  getPublishedProductCount,
   getPublishedProducts,
   getBrandProfileExtras,
 } from "@/lib/products/queries";
@@ -100,30 +101,24 @@ async function BrandProducts({ brand, searchParams }) {
   const page = Number.isFinite(pageRaw) && pageRaw > 0 ? pageRaw : 1;
   const basePath = `/brands/${brand.slug}`;
 
-  let products = [];
-  let total = 0;
-  if (!brand.id) {
-    return (
-      <p className="mt-8 border-t border-line pt-5 text-sm text-muted">
-        Detailed profile published. Verified products for {brand.name} will
-        appear here as they graduate from basic listings.
-      </p>
-    );
-  }
+  let allProducts = [];
+  let basicProducts = [];
   try {
-    [products, total] = await Promise.all([
-      getPublishedProducts({
-        brandId: brand.id,
-        sort: "name-asc",
-        limit: PAGE_SIZE,
-        offset: (page - 1) * PAGE_SIZE,
-      }),
-      getPublishedProductCount({ brandId: brand.id }),
+    [allProducts, basicProducts] = await Promise.all([
+      brand.id
+        ? getPublishedProducts({ brandId: brand.id, sort: "name-asc", limit: 1000 })
+        : [],
+      listBasicProductListings({ brandSlug: brand.slug }),
     ]);
   } catch {
-    products = [];
-    total = 0;
+    allProducts = [];
+    basicProducts = [];
   }
+  const visibleBasicProducts = mergeBasicListings(allProducts, basicProducts)
+    .slice(allProducts.length);
+  const total = allProducts.length;
+  const visibleTotal = total + visibleBasicProducts.length;
+  const products = allProducts.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE);
   const totalPages = Math.max(1, Math.ceil(total / PAGE_SIZE));
 
   const buildPageHref = (targetPage) => {
@@ -148,9 +143,9 @@ async function BrandProducts({ brand, searchParams }) {
     <>
       {itemListJsonLd ? <JsonLd data={itemListJsonLd} /> : null}
       <p className="mt-8 border-t border-line pt-5 text-sm text-muted" aria-live="polite">
-        {total === 0
-          ? `No verified smart home products from ${brand.name} listed yet.`
-          : `${total} verified smart home product${total === 1 ? "" : "s"} from ${brand.name}.`}
+        {visibleTotal === 0
+          ? `No smart home products from ${brand.name} listed yet.`
+          : `${visibleTotal} smart home product${visibleTotal === 1 ? "" : "s"} from ${brand.name} — ${total} detailed, ${visibleBasicProducts.length} basic listing${visibleBasicProducts.length === 1 ? "" : "s"}.`}
       </p>
 
       <div className="mt-4">
@@ -160,14 +155,21 @@ async function BrandProducts({ brand, searchParams }) {
               <ProductCard key={product.id} product={product} />
             ))}
           </div>
-        ) : (
+        ) : total === 0 ? null : (
           <NoProductsYet />
         )}
       </div>
 
-      <div className="mt-8">
-        <Pagination page={page} totalPages={totalPages} buildHref={buildPageHref} />
-      </div>
+      {total > PAGE_SIZE ? (
+        <div className="mt-8">
+          <Pagination page={page} totalPages={totalPages} buildHref={buildPageHref} />
+        </div>
+      ) : null}
+      <BasicListingCards
+        listings={visibleBasicProducts}
+        heading={`${brand.name} basic product listings`}
+        description="Human-approved basic listings from the manufacturer's official website while we verify specifications for detailed TechBoto profiles. Basic listings make no compatibility claim."
+      />
     </>
   );
 }
