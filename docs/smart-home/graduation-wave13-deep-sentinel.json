@@ -1,0 +1,997 @@
+[
+  {
+    "slug": "deep-sentinel-ds2-wireless-camera",
+    "title": "Deep Sentinel DS2 Wireless Camera",
+    "brandSlug": "deep-sentinel",
+    "productTypeSlug": "security-camera",
+    "modelNumber": "DS2 Wireless Camera",
+    "summary": "We recommend the Deep Sentinel DS2 Wireless Camera as our pick only for US outdoor areas where live-guard intervention justifies a service contract, provided Deep Sentinel confirms restocking, because its official home page showed the DS2 hardware sold out when checked, and your upload speed meets 5 Mbps plus 1.5 Mbps per camera. We would choose a Deep Sentinel PoE camera instead where cabling is practical and constant power matters.",
+    "ecosystems": [],
+    "protocols": [
+      "Wi-Fi"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Deep Sentinel states the DS2 is an outdoor-only, US-only live-guard system with a 1-year minimum contract, sold-out hardware on its home page when checked, and required upload of 5 Mbps for the hub plus 1.5 Mbps per camera. It works with the Deep Sentinel Smart Hub, supports up to six wireless cameras per hub, and surveillance covers your property, not public streets or sidewalks. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Deep Sentinel Smart Hub and live-guard service contract (1-year minimum stated)",
+      "Upload speed 5 Mbps plus 1.5 Mbps per camera",
+      "Outdoor mounting within 100 ft wireless range stated",
+      "Restock confirmation from Deep Sentinel",
+      "Deep Sentinel app"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Live-guard outdoor pick, sold out when checked",
+      "recommendation": "We recommend the Deep Sentinel DS2 Wireless Camera as our pick only for US outdoor areas where live-guard intervention justifies a service contract, provided Deep Sentinel confirms restocking, because its official home page showed the DS2 hardware sold out when checked, and your upload speed meets 5 Mbps plus 1.5 Mbps per camera. We would choose a Deep Sentinel PoE camera instead where cabling is practical and constant power matters.",
+      "bestFor": [
+        "Outdoor property approaches in the US",
+        "Guard talk-down through two-way audio",
+        "Wire-free fitting with one-screw mount"
+      ],
+      "notFor": [
+        "Indoor surveillance",
+        "Anyone unwilling to sign a service contract",
+        "Low-upload connections",
+        "Anyone needing hardware while sold out"
+      ]
+    },
+    "strengths": [
+      "Full HD 1920x1080 and 130-degree view stated",
+      "IP65 with LED floodlight night vision",
+      "35 ft PIR range and 102dB two-way audio stated",
+      "9600 mAh battery, 2 to 3 months stated"
+    ],
+    "considerations": [
+      "Sold out on Deep Sentinel's page when checked",
+      "Service contract and upload speed are mandatory",
+      "Battery swaps or charging still needed"
+    ],
+    "faqs": [
+      {
+        "question": "Is it sold out?",
+        "answer": "Deep Sentinel's home page showed DS2 hardware sold out when checked; confirm restocking and service terms."
+      },
+      {
+        "question": "What upload speed is needed?",
+        "answer": "Deep Sentinel requires 5 Mbps for the hub plus 1.5 Mbps per camera."
+      },
+      {
+        "question": "Can it watch indoors or a public street?",
+        "answer": "No. Deep Sentinel states surveillance is outdoors only, on your property, and US only."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Resolution",
+        "value": "Full HD 1920x1080"
+      },
+      {
+        "label": "Field of view",
+        "value": "130 degrees"
+      },
+      {
+        "label": "Weather rating",
+        "value": "IP65; -4 to 122 F operating stated"
+      },
+      {
+        "label": "PIR range",
+        "value": "35 ft"
+      },
+      {
+        "label": "Wireless range",
+        "value": "100 ft stated"
+      },
+      {
+        "label": "Battery",
+        "value": "9600 mAh, 2 to 3 months stated; integrated USB charger"
+      },
+      {
+        "label": "Audio",
+        "value": "Two-way 102dB stated; 102dB siren"
+      },
+      {
+        "label": "Dimensions and weight",
+        "value": "2.52 x 6 x 4.25 in, 1.1 lbs"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Deep Sentinel wireless home system official page",
+        "url": "https://www.deepsentinel.com/shop-wireless-home2/",
+        "official": true
+      },
+      {
+        "title": "Deep Sentinel upload requirements",
+        "url": "https://support.deepsentinel.com/hc/en-us/articles/360024347234-ds-internet-upload-speed-test",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.deepsentinel.com/wp-content/uploads/2024/01/Night-Vision-Still-DS2.jpg",
+      "alt": "Deep Sentinel DS2 Wireless Camera",
+      "sourceUrl": "https://www.deepsentinel.com/shop-wireless-home2/"
+    }
+  },
+  {
+    "slug": "deep-sentinel-smart-hub",
+    "title": "Deep Sentinel Smart Hub",
+    "brandSlug": "deep-sentinel",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "Smart Hub",
+    "summary": "We recommend the Deep Sentinel Smart Hub as our pick only as the required brain of a DS2 wireless live-guard system, provided Deep Sentinel confirms restocking, because its official home page showed the DS2 hardware sold out when checked, and your upload speed meets 5 Mbps plus 1.5 Mbps per camera. We would choose a Deep Sentinel PoE Mini-Hub or PoE+ Hub instead for wired PoE cameras.",
+    "ecosystems": [],
+    "protocols": [
+      "Wi-Fi",
+      "Ethernet"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Deep Sentinel states the Smart Hub provides local AI processing, supports six wireless cameras, charges spare batteries and needs 5 Mbps upload plus 1.5 Mbps per camera, within a US-only, outdoor-only live-guard service with a 1-year minimum contract. It is not a general-purpose smart-home hub, so do not assume third-party device compatibility. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "DS2 wireless cameras (up to six)",
+      "Live-guard service contract (1-year minimum stated)",
+      "Upload speed 5 Mbps plus 1.5 Mbps per camera",
+      "Mains power for the hub",
+      "Restock confirmation from Deep Sentinel"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Required DS2 brain, sold out when checked",
+      "recommendation": "We recommend the Deep Sentinel Smart Hub as our pick only as the required brain of a DS2 wireless live-guard system, provided Deep Sentinel confirms restocking, because its official home page showed the DS2 hardware sold out when checked, and your upload speed meets 5 Mbps plus 1.5 Mbps per camera. We would choose a Deep Sentinel PoE Mini-Hub or PoE+ Hub instead for wired PoE cameras.",
+      "bestFor": [
+        "DS2 systems up to six cameras",
+        "Local AI classification per Deep Sentinel",
+        "Spare-battery charging"
+      ],
+      "notFor": [
+        "General smart-home control",
+        "PoE camera systems",
+        "Low-upload connections"
+      ]
+    },
+    "strengths": [
+      "Local AI analyzing 30+ images per second stated",
+      "64GB storage plus cloud stated",
+      "Charges additional batteries"
+    ],
+    "considerations": [
+      "Sold out with DS2 hardware when checked",
+      "Service contract mandatory",
+      "Not a general-purpose hub"
+    ],
+    "faqs": [
+      {
+        "question": "How many cameras does it support?",
+        "answer": "Deep Sentinel states six wireless security cameras plus one hub."
+      },
+      {
+        "question": "What upload speed is needed?",
+        "answer": "5 Mbps for the hub plus 1.5 Mbps per camera, per Deep Sentinel."
+      },
+      {
+        "question": "Is it a smart-home hub?",
+        "answer": "No, it is the AI hub for Deep Sentinel's live-guard camera service."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Camera support",
+        "value": "Up to 6 wireless cameras"
+      },
+      {
+        "label": "Processor and memory",
+        "value": "Local AI; 4GB RAM stated"
+      },
+      {
+        "label": "Storage",
+        "value": "64GB flash; 64GB revolving cloud stated"
+      },
+      {
+        "label": "AI rate",
+        "value": "30+ images per second stated"
+      },
+      {
+        "label": "Dimensions",
+        "value": "5.47 x 4.45 in stated"
+      },
+      {
+        "label": "Battery charging",
+        "value": "Charges additional batteries"
+      },
+      {
+        "label": "Power",
+        "value": "12V output, 100-240V AC stated"
+      },
+      {
+        "label": "Upload requirement",
+        "value": "5 Mbps plus 1.5 Mbps per camera"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Deep Sentinel wireless home system official page",
+        "url": "https://www.deepsentinel.com/shop-wireless-home2/",
+        "official": true
+      },
+      {
+        "title": "Deep Sentinel upload requirements",
+        "url": "https://support.deepsentinel.com/hc/en-us/articles/360024347234-ds-internet-upload-speed-test",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.deepsentinel.com/wp-content/uploads/2019/08/DS-devices-1000x1000_fdffb2c7-0433-4532-b25c-368ccbd1f318_1000x1000.jpg",
+      "alt": "Deep Sentinel Smart Hub",
+      "sourceUrl": "https://www.deepsentinel.com/shop-wireless-home2/"
+    }
+  },
+  {
+    "slug": "deep-sentinel-2k-poe-dome-camera",
+    "title": "Deep Sentinel 2K PoE Dome Camera",
+    "brandSlug": "deep-sentinel",
+    "productTypeSlug": "security-camera",
+    "modelNumber": "DSPOE-4MP-D-C1",
+    "summary": "We recommend the Deep Sentinel 2K PoE Dome Camera as our pick for a wired live-guard view where Cat 5e or better cabling and a PoE switch can be run, provided your upload speed meets 5 Mbps plus 1.5 Mbps per camera and a Deep Sentinel PoE hub and guard service are in place. We would choose the DS2 Wireless Camera instead where cabling is impractical, subject to restock.",
+    "ecosystems": [],
+    "protocols": [
+      "PoE",
+      "Ethernet"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Deep Sentinel identifies this model as DSPOE-4MP-D-C1 and states it works within its PoE live-guard system with a Mini-Hub or PoE+ Hub. PoE means one Ethernet cable carries power and data, cameras and hub must share the local network, and Deep Sentinel requires base upload of 5 Mbps plus 1.5 Mbps per camera for guard streaming. Confirm switch PoE budget, cable runs and service contract before installation. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Deep Sentinel PoE Mini-Hub or PoE+ Hub with guard service",
+      "Cat 5e or better Ethernet cabling to each camera",
+      "PoE switch or injector with sufficient budget",
+      "Upload speed 5 Mbps plus 1.5 Mbps per camera",
+      "Same local network for hub and cameras"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our wired dome pick for guard-monitored sites",
+      "recommendation": "We recommend the Deep Sentinel 2K PoE Dome Camera as our pick for a wired live-guard view where Cat 5e or better cabling and a PoE switch can be run, provided your upload speed meets 5 Mbps plus 1.5 Mbps per camera and a Deep Sentinel PoE hub and guard service are in place. We would choose the DS2 Wireless Camera instead where cabling is impractical, subject to restock.",
+      "bestFor": [
+        "Fixed outdoor or indoor wired views",
+        "Colour night vision with starlight stated",
+        "Guard talk-down at 97dB stated"
+      ],
+      "notFor": [
+        "Sites where cabling is impractical",
+        "Low-upload connections",
+        "Standalone recording without guard service"
+      ]
+    },
+    "strengths": [
+      "2K 2560x1440 at 30 FPS stated",
+      "112-degree view and 160 ft night vision stated",
+      "IP67 and IK10 ratings stated",
+      "Pan and tilt adjustment available"
+    ],
+    "considerations": [
+      "Cabling and PoE switch required",
+      "Guard service and upload speed mandatory",
+      "Exact switch budget must be checked"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a hub and service?",
+        "answer": "Yes, it is part of Deep Sentinel's PoE live-guard system with a Mini-Hub or PoE+ Hub."
+      },
+      {
+        "question": "What cabling is needed?",
+        "answer": "Deep Sentinel's PoE guidance states Cat 5e or better, with hub and cameras on the same network."
+      },
+      {
+        "question": "What upload speed is needed?",
+        "answer": "A base of 5 Mbps plus 1.5 Mbps per camera, per Deep Sentinel."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "DSPOE-4MP-D-C1"
+      },
+      {
+        "label": "Resolution",
+        "value": "2K Ultra HD 2560x1440 at 30 FPS"
+      },
+      {
+        "label": "Field of view",
+        "value": "112 degrees"
+      },
+      {
+        "label": "Night vision",
+        "value": "160 ft; starlight low-light stated"
+      },
+      {
+        "label": "Audio",
+        "value": "Two-way 97dB built-in speaker and mic"
+      },
+      {
+        "label": "Ratings",
+        "value": "IP67 water, IK10 impact; -31 to 149 F stated"
+      },
+      {
+        "label": "Dimensions and weight",
+        "value": "5.63 in wide, 4.86 in tall, 2.09 lbs"
+      },
+      {
+        "label": "Power and data",
+        "value": "Power over Ethernet; confirm switch standard and budget"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Deep Sentinel 2K dome camera specifications",
+        "url": "https://www.deepsentinel.com/2k-dome-camera-specs/",
+        "official": true
+      },
+      {
+        "title": "Deep Sentinel PoE system overview",
+        "url": "https://support.deepsentinel.com/hc/en-us/articles/8751936846099-poe-system-overview",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.deepsentinel.com/wp-content/uploads/2020/09/8mp-d-c1-banner-e1602130609271.jpg.webp",
+      "alt": "Deep Sentinel 2K PoE Dome Camera",
+      "sourceUrl": "https://www.deepsentinel.com/2k-dome-camera-specs/"
+    }
+  },
+  {
+    "slug": "deep-sentinel-2k-poe-bullet-camera",
+    "title": "Deep Sentinel 2K PoE Bullet Camera",
+    "brandSlug": "deep-sentinel",
+    "productTypeSlug": "security-camera",
+    "modelNumber": "2K Bullet Camera (exact model to confirm)",
+    "summary": "We would not choose the Deep Sentinel 2K PoE Bullet Camera until Deep Sentinel confirms its exact model number, because its PoE overview lists a 2K bullet specification without a model we could verify. We recommend the named DSPOE-4MP-D-C1 2K PoE Dome Camera instead where its form factor fits, provided PoE cabling, hub, guard service and upload requirements are met.",
+    "ecosystems": [],
+    "protocols": [
+      "PoE",
+      "Ethernet"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Deep Sentinel's PoE overview lists 2K/4MP bullet specifications including a SmartSens SC4120 sensor and 802.3af PoE, with recommended mounting height of 6 to 8 feet and bullet downtilt of 15 to 20 degrees, but the exact model number must be confirmed with Deep Sentinel, so model-specific compatibility is Unknown. Any PoE camera still needs Cat 5e or better cabling, a Deep Sentinel hub, guard service and 5 Mbps plus 1.5 Mbps per camera upload. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Exact model confirmation from Deep Sentinel",
+      "Deep Sentinel PoE hub with guard service",
+      "Cat 5e or better cabling and 802.3af PoE switch",
+      "Upload speed 5 Mbps plus 1.5 Mbps per camera",
+      "Mounting 6 to 8 ft with 15 to 20 degree downtilt recommended"
+    ],
+    "verdict": {
+      "stance": "insufficient-evidence",
+      "headline": "Exact bullet model unconfirmed",
+      "recommendation": "We would not choose the Deep Sentinel 2K PoE Bullet Camera until Deep Sentinel confirms its exact model number, because its PoE overview lists a 2K bullet specification without a model we could verify. We recommend the named DSPOE-4MP-D-C1 2K PoE Dome Camera instead where its form factor fits, provided PoE cabling, hub, guard service and upload requirements are met.",
+      "bestFor": [
+        "Buyers who confirm the exact model first",
+        "Longer wired sightlines",
+        "Guard-monitored perimeters"
+      ],
+      "notFor": [
+        "Ordering without exact-model confirmation",
+        "Low-upload connections",
+        "Wireless-only sites"
+      ]
+    },
+    "strengths": [
+      "2K/4MP resolution listed by Deep Sentinel",
+      "802.3af PoE listed",
+      "Clear mounting and downtilt guidance"
+    ],
+    "considerations": [
+      "Exact model number unverified",
+      "Field of view and night-vision figures not confirmed here",
+      "Hub, service and upload requirements still apply"
+    ],
+    "faqs": [
+      {
+        "question": "What is the exact model?",
+        "answer": "Deep Sentinel must confirm it; its PoE overview lists the specification without a model we could verify."
+      },
+      {
+        "question": "What PoE standard is listed?",
+        "answer": "Deep Sentinel's PoE overview lists 802.3af for the 2K bullet camera."
+      },
+      {
+        "question": "What upload speed is needed?",
+        "answer": "A base of 5 Mbps plus 1.5 Mbps per camera, per Deep Sentinel."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Resolution",
+        "value": "2K/4MP Ultra HD listed"
+      },
+      {
+        "label": "Sensor",
+        "value": "SmartSens SC4120 listed"
+      },
+      {
+        "label": "PoE standard",
+        "value": "802.3af listed"
+      },
+      {
+        "label": "Mounting height",
+        "value": "6 to 8 ft recommended"
+      },
+      {
+        "label": "Downtilt",
+        "value": "15 to 20 degrees recommended"
+      },
+      {
+        "label": "Model number",
+        "value": "Not confirmed; ask Deep Sentinel"
+      },
+      {
+        "label": "Field of view",
+        "value": "Not stated in the overview checked"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Deep Sentinel PoE system overview",
+        "url": "https://support.deepsentinel.com/hc/en-us/articles/8751936846099-poe-system-overview",
+        "official": true
+      },
+      {
+        "title": "Deep Sentinel upload requirements",
+        "url": "https://support.deepsentinel.com/hc/en-us/articles/360024347234-ds-internet-upload-speed-test",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.deepsentinel.com/wp-content/uploads/2020/09/8mp-d-c1-banner-e1602130609271.jpg.webp",
+      "alt": "Deep Sentinel 2K PoE Bullet Camera",
+      "sourceUrl": "https://support.deepsentinel.com/hc/en-us/articles/8751936846099-poe-system-overview"
+    }
+  },
+  {
+    "slug": "deep-sentinel-poe-mini-hub",
+    "title": "Deep Sentinel PoE Mini-Hub",
+    "brandSlug": "deep-sentinel",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "Mini-Hub",
+    "summary": "We recommend the Deep Sentinel PoE Mini-Hub as our pick for smaller wired live-guard systems, described by Deep Sentinel as ideal for six or fewer PoE cameras, provided cameras and hub share one local network and upload meets 5 Mbps plus 1.5 Mbps per camera. We would choose the PoE+ Hub instead for larger camera counts.",
+    "ecosystems": [],
+    "protocols": [
+      "Ethernet",
+      "PoE system"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Deep Sentinel describes the Mini-Hub as ideal for six or fewer PoE cameras, while its location-stacking guidance states an Intel Mini-Hub supports up to eight cameras per hub, so confirm the exact hub generation and camera limit for your system. Hub and cameras must be on the same LAN through a PoE switch, with Cat 5e or better cabling and guard-service upload of 5 Mbps plus 1.5 Mbps per camera. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "PoE cameras and PoE switch on the same LAN",
+      "Router connection for the hub",
+      "Upload speed 5 Mbps plus 1.5 Mbps per camera",
+      "Deep Sentinel guard service",
+      "Exact generation and camera limit confirmed"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our smaller PoE-system hub pick",
+      "recommendation": "We recommend the Deep Sentinel PoE Mini-Hub as our pick for smaller wired live-guard systems, described by Deep Sentinel as ideal for six or fewer PoE cameras, provided cameras and hub share one local network and upload meets 5 Mbps plus 1.5 Mbps per camera. We would choose the PoE+ Hub instead for larger camera counts.",
+      "bestFor": [
+        "Systems of six or fewer PoE cameras",
+        "Compact hub footprint",
+        "Local SSD plus cloud storage stated"
+      ],
+      "notFor": [
+        "Large camera counts",
+        "Wireless DS2 cameras",
+        "Low-upload connections"
+      ]
+    },
+    "strengths": [
+      "500GB SSD plus cloud video stated",
+      "16GB RAM stated",
+      "Compact 4.60 x 4.40 x 2.00 in stated"
+    ],
+    "considerations": [
+      "Camera-limit figures differ by Deep Sentinel page",
+      "PoE switch and cabling required",
+      "Guard service mandatory"
+    ],
+    "faqs": [
+      {
+        "question": "How many cameras does it support?",
+        "answer": "Deep Sentinel calls it ideal for six or fewer, while stacking guidance states up to eight per Intel Mini-Hub; confirm your generation."
+      },
+      {
+        "question": "Does it power the cameras?",
+        "answer": "Cameras connect through a PoE switch on the same network as the hub, per Deep Sentinel setup guidance."
+      },
+      {
+        "question": "What upload speed is needed?",
+        "answer": "5 Mbps plus 1.5 Mbps per camera, per Deep Sentinel."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Ideal camera count",
+        "value": "Six or fewer PoE cameras stated; up to 8 in stacking guidance"
+      },
+      {
+        "label": "CPU",
+        "value": "Intel Core i7-11655G7 stated"
+      },
+      {
+        "label": "GPU",
+        "value": "Intel Iris Xe Graphics stated"
+      },
+      {
+        "label": "Memory",
+        "value": "16GB DDR4-3200 stated"
+      },
+      {
+        "label": "Storage",
+        "value": "500GB SSD; video also in cloud"
+      },
+      {
+        "label": "Dimensions and weight",
+        "value": "4.60 x 4.40 x 2.00 in, 1.11 lbs"
+      },
+      {
+        "label": "Network",
+        "value": "Same LAN as cameras via PoE switch"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Deep Sentinel 2K dome and hub specifications",
+        "url": "https://www.deepsentinel.com/2k-dome-camera-specs/",
+        "official": true
+      },
+      {
+        "title": "Deep Sentinel PoE system overview",
+        "url": "https://support.deepsentinel.com/hc/en-us/articles/8751936846099-poe-system-overview",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.deepsentinel.com/wp-content/uploads/2023/02/poe_poemini_phone.jpg.webp",
+      "alt": "Deep Sentinel PoE Mini-Hub",
+      "sourceUrl": "https://www.deepsentinel.com/2k-dome-camera-specs/"
+    }
+  },
+  {
+    "slug": "deep-sentinel-poe-plus-hub",
+    "title": "Deep Sentinel PoE+ Hub",
+    "brandSlug": "deep-sentinel",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "PoE+ Hub",
+    "summary": "We recommend the Deep Sentinel PoE+ Hub as our pick for larger wired live-guard systems, described by Deep Sentinel as ideal for six or more PoE cameras, provided you have space and power for a large hub, a PoE switch on the same LAN, and upload of 5 Mbps plus 1.5 Mbps per camera. We would choose the PoE Mini-Hub instead for six or fewer cameras.",
+    "ecosystems": [],
+    "protocols": [
+      "Ethernet",
+      "PoE system"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Deep Sentinel describes the PoE+ Hub as ideal for six or more PoE cameras with 4TB storage, while other Deep Sentinel guidance gives higher per-hub camera limits for PoE hubs, so confirm the exact generation, RAM fitted and camera limit for your system. Cameras and hub must share the local network through a PoE switch with Cat 5e or better cabling, and guard streaming needs 5 Mbps plus 1.5 Mbps per camera upload. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "PoE cameras and PoE switch on the same LAN",
+      "Space and mains power for a large hub",
+      "Upload speed 5 Mbps plus 1.5 Mbps per camera",
+      "Deep Sentinel guard service",
+      "Exact generation, RAM and camera limit confirmed"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our larger PoE-system hub pick",
+      "recommendation": "We recommend the Deep Sentinel PoE+ Hub as our pick for larger wired live-guard systems, described by Deep Sentinel as ideal for six or more PoE cameras, provided you have space and power for a large hub, a PoE switch on the same LAN, and upload of 5 Mbps plus 1.5 Mbps per camera. We would choose the PoE Mini-Hub instead for six or fewer cameras.",
+      "bestFor": [
+        "Six or more PoE cameras",
+        "4TB local storage stated",
+        "GPU-accelerated local AI stated"
+      ],
+      "notFor": [
+        "Small systems better served by Mini-Hub",
+        "Wireless DS2 cameras",
+        "Tight equipment spaces"
+      ]
+    },
+    "strengths": [
+      "4TB hard-drive storage plus cloud stated",
+      "Nvidia GeForce RTX 2060 stated",
+      "Designed for larger camera counts"
+    ],
+    "considerations": [
+      "Large and heavy at 22 lbs stated",
+      "750W power supply stated",
+      "Exact camera limit varies by guidance"
+    ],
+    "faqs": [
+      {
+        "question": "How many cameras does it support?",
+        "answer": "Deep Sentinel calls it ideal for six or more; confirm the exact limit for the generation supplied."
+      },
+      {
+        "question": "Does it power cameras directly?",
+        "answer": "Cameras connect through a PoE switch on the same LAN as the hub."
+      },
+      {
+        "question": "What upload speed is needed?",
+        "answer": "5 Mbps plus 1.5 Mbps per camera, per Deep Sentinel."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Ideal camera count",
+        "value": "Six or more PoE cameras stated"
+      },
+      {
+        "label": "CPU",
+        "value": "Intel Core i7-11700K stated"
+      },
+      {
+        "label": "GPU",
+        "value": "Nvidia EVGA GeForce RTX 2060 stated"
+      },
+      {
+        "label": "Memory",
+        "value": "8GB or 16GB RAM depending on cameras stated"
+      },
+      {
+        "label": "Storage",
+        "value": "4TB hard drive; video also in cloud"
+      },
+      {
+        "label": "Dimensions and weight",
+        "value": "13.98 x 6.89 x 16.54 in, 22 lbs"
+      },
+      {
+        "label": "Power supply",
+        "value": "750W Seasonic 80+ Gold stated"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Deep Sentinel 2K dome and hub specifications",
+        "url": "https://www.deepsentinel.com/2k-dome-camera-specs/",
+        "official": true
+      },
+      {
+        "title": "Deep Sentinel PoE system overview",
+        "url": "https://support.deepsentinel.com/hc/en-us/articles/8751936846099-poe-system-overview",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.deepsentinel.com/wp-content/uploads/2023/02/poe_poemini_phone.jpg.webp",
+      "alt": "Deep Sentinel PoE+ Hub",
+      "sourceUrl": "https://www.deepsentinel.com/2k-dome-camera-specs/"
+    }
+  },
+  {
+    "slug": "deep-sentinel-flashbang-pepper-spray",
+    "title": "Deep Sentinel FlashBang Pepper Spray",
+    "brandSlug": "deep-sentinel",
+    "productTypeSlug": "smart-security-accessory",
+    "modelNumber": "FlashBang Pepper Spray",
+    "summary": "We recommend the Deep Sentinel FlashBang Pepper Spray only as a business last-resort deterrent inside a live-guard PoE system, provided local legality, insurer approval, placement away from staff and customers, and the two-step guard-plus-manager deployment process are all confirmed in writing first. We would choose FlashBang smoke, strobe and siren deterrents instead where pepper spray legality or contamination risk is unacceptable.",
+    "ecosystems": [],
+    "protocols": [
+      "PoE system"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Deep Sentinel states pepper spray deployment requires a two-step process in which a guard initiates and a manager deploys with approval, and encourages checking local regulations before installation despite its own legal review. It integrates with Deep Sentinel's real-time monitoring and PoE camera system, so camera coverage of the deployment area, guard service, upload speed, signage, staff procedures and post-deployment cleanup must all be planned; never treat it as a standalone or home device. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Business premises with Deep Sentinel PoE cameras and live-guard service",
+      "Written local-legality and insurer confirmation",
+      "Placement covering intruder area without exposing staff or customers",
+      "Two-step guard and manager deployment protocol agreed",
+      "Cleanup and re-entry procedure after deployment"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Business-only deterrent, legality first",
+      "recommendation": "We recommend the Deep Sentinel FlashBang Pepper Spray only as a business last-resort deterrent inside a live-guard PoE system, provided local legality, insurer approval, placement away from staff and customers, and the two-step guard-plus-manager deployment process are all confirmed in writing first. We would choose FlashBang smoke, strobe and siren deterrents instead where pepper spray legality or contamination risk is unacceptable.",
+      "bestFor": [
+        "High-risk retail and jewellery premises",
+        "Guard-verified intrusions",
+        "Layered deterrence with smoke and sirens"
+      ],
+      "notFor": [
+        "Homes",
+        "Jurisdictions where deployment is restricted",
+        "Areas routinely occupied by staff or customers"
+      ]
+    },
+    "strengths": [
+      "Two-step guard-plus-manager deployment stated",
+      "Guard-verified threat before deployment",
+      "Integrates with live monitoring per Deep Sentinel"
+    ],
+    "considerations": [
+      "Legality varies and must be checked locally",
+      "Contamination and cleanup after use",
+      "Exact model, capacity and refill details not stated on pages checked"
+    ],
+    "faqs": [
+      {
+        "question": "Who deploys it?",
+        "answer": "Deep Sentinel states a guard initiates and a manager deploys with approval, within seconds."
+      },
+      {
+        "question": "Is it legal everywhere?",
+        "answer": "No assumption is safe: Deep Sentinel encourages checking local regulations before installation."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No, it integrates with Deep Sentinel's monitored PoE camera and live-guard system."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Deterrent",
+        "value": "Pepper spray blast"
+      },
+      {
+        "label": "Deployment",
+        "value": "Two-step: guard initiates, manager deploys"
+      },
+      {
+        "label": "System",
+        "value": "Deep Sentinel PoE cameras with live guards"
+      },
+      {
+        "label": "Intended use",
+        "value": "Business theft deterrence"
+      },
+      {
+        "label": "Legality",
+        "value": "Check local regulations before installation"
+      },
+      {
+        "label": "Model and capacity",
+        "value": "Not stated on pages checked"
+      },
+      {
+        "label": "Placement",
+        "value": "Confirm coverage and exclusion zones with Deep Sentinel"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Deep Sentinel FlashBang official page",
+        "url": "https://www.deepsentinel.com/flashbang/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.deepsentinel.com/wp-content/uploads/2019/08/guards.jpg.webp",
+      "alt": "Deep Sentinel FlashBang Pepper Spray",
+      "sourceUrl": "https://www.deepsentinel.com/flashbang/"
+    }
+  },
+  {
+    "slug": "deep-sentinel-flashbang-smoke-bomb",
+    "title": "Deep Sentinel FlashBang Smoke Bomb",
+    "brandSlug": "deep-sentinel",
+    "productTypeSlug": "smart-security-accessory",
+    "modelNumber": "FlashBang Smoke Bomb",
+    "summary": "We recommend the Deep Sentinel FlashBang Smoke Bomb only as a business deterrent inside a live-guard PoE system, provided placement follows Deep Sentinel's install guidance, the area contains no flammable or combustible goods, and local rules, fire-alarm interaction and insurer approval are confirmed first. We would choose strobe and siren deterrents instead where smoke would endanger occupants, stock or escape routes.",
+    "ecosystems": [],
+    "protocols": [
+      "PoE system",
+      "ONVIF"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Deep Sentinel states smoke deployment requires a two-step guard-plus-manager process and its install guidance requires a designated FlashBang camera and hub, engineering designation before testing, mounting ideally 6 to 10 feet high, never pointing at anything that could catch fire, and never using it where flammable or combustible goods are present, because the smoke system is incendiary based. Confirm legality, fire-alarm interaction, ventilation and cleanup before installation. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Business premises with designated FlashBang camera and PoE hub",
+      "Engineering designation by Deep Sentinel before testing",
+      "Mounting 6 to 10 ft high, clear of flammables",
+      "No flammable or combustible goods in the area",
+      "Local legality, fire-alarm and insurer confirmation"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Business smoke deterrent, placement rules apply",
+      "recommendation": "We recommend the Deep Sentinel FlashBang Smoke Bomb only as a business deterrent inside a live-guard PoE system, provided placement follows Deep Sentinel's install guidance, the area contains no flammable or combustible goods, and local rules, fire-alarm interaction and insurer approval are confirmed first. We would choose strobe and siren deterrents instead where smoke would endanger occupants, stock or escape routes.",
+      "bestFor": [
+        "Guard-verified intrusions in retail premises",
+        "Disorienting intruders within seconds per Deep Sentinel",
+        "Layered deterrence with sirens and strobes"
+      ],
+      "notFor": [
+        "Homes",
+        "Areas with flammable or combustible goods",
+        "Escape routes that must stay clear"
+      ]
+    },
+    "strengths": [
+      "Two-step guard-plus-manager deployment stated",
+      "Dense smoke within seconds stated",
+      "Detailed official install and testing guidance"
+    ],
+    "considerations": [
+      "Incendiary-based system per Deep Sentinel",
+      "Strict placement and clearance rules",
+      "Exact model and canister life not stated on pages checked"
+    ],
+    "faqs": [
+      {
+        "question": "Who deploys it?",
+        "answer": "Deep Sentinel states a guard initiates and a manager deploys with approval."
+      },
+      {
+        "question": "Where can it be mounted?",
+        "answer": "Ideally 6 to 10 feet high, never pointed at anything flammable and never where combustible goods are stored, per Deep Sentinel."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No, it needs a designated FlashBang camera, hub and live-guard service."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Deterrent",
+        "value": "Dense smoke deployment"
+      },
+      {
+        "label": "Deployment",
+        "value": "Two-step: guard initiates, manager deploys"
+      },
+      {
+        "label": "System",
+        "value": "Designated FlashBang camera with PoE Mini or Pro hub"
+      },
+      {
+        "label": "Mounting height",
+        "value": "6 to 10 ft ideal per Deep Sentinel"
+      },
+      {
+        "label": "Restriction",
+        "value": "No flammable or combustible goods in area"
+      },
+      {
+        "label": "Camera configuration",
+        "value": "ONVIF relay settings per Deep Sentinel install guidance"
+      },
+      {
+        "label": "Model and canister",
+        "value": "Not stated on pages checked"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Deep Sentinel FlashBang official page",
+        "url": "https://www.deepsentinel.com/flashbang/",
+        "official": true
+      },
+      {
+        "title": "Deep Sentinel FlashBang smoke install guidance",
+        "url": "https://support.deepsentinel.com/flashbang-smoke-install-testing",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.deepsentinel.com/wp-content/uploads/2019/08/guards.jpg.webp",
+      "alt": "Deep Sentinel FlashBang Smoke Bomb",
+      "sourceUrl": "https://www.deepsentinel.com/flashbang/"
+    }
+  },
+  {
+    "slug": "deep-sentinel-sentinelnow-button",
+    "title": "Deep Sentinel SentinelNow Button",
+    "brandSlug": "deep-sentinel",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "SentinelNow",
+    "summary": "We recommend the Deep Sentinel SentinelNow Button as our pick for businesses wanting on-demand live-guard backup during opening hours, provided a live-guard service plan, monitored cameras covering the button location, and the required gateway are in place. We would choose standard after-hours live-guard monitoring instead where the risk is overnight rather than during trading.",
+    "ecosystems": [],
+    "protocols": [],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Deep Sentinel states pressing the button activates the monitored camera feed and connects a live guard within seconds, and its support guidance requires a configured SentinelNow gateway on the same network as the hub with a static IP before the button can be added, plus a camera with a clear view of the button location and a range test in its final position. Confirm activation allowances, service-plan terms and exact button hardware details, which were not fully stated on the pages checked. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Deep Sentinel live-guard service plan",
+      "SentinelNow gateway on same network as hub with static IP",
+      "Monitored camera with clear view of button location",
+      "Deep Sentinel app for onboarding and range test",
+      "Activation allowance and terms confirmed"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our business-hours guard-backup pick",
+      "recommendation": "We recommend the Deep Sentinel SentinelNow Button as our pick for businesses wanting on-demand live-guard backup during opening hours, provided a live-guard service plan, monitored cameras covering the button location, and the required gateway are in place. We would choose standard after-hours live-guard monitoring instead where the risk is overnight rather than during trading.",
+      "bestFor": [
+        "Suspicious visitors during opening hours",
+        "Safe walks to cars or entrances",
+        "Delivery oversight"
+      ],
+      "notFor": [
+        "Homes without guard service",
+        "Overnight-only risk",
+        "Sites with no camera covering the button"
+      ]
+    },
+    "strengths": [
+      "Guard connection within seconds stated",
+      "Real-time talk-down, alarm or authority contact",
+      "Business-hours coverage gap filled"
+    ],
+    "considerations": [
+      "Gateway and static IP required",
+      "Activation limits and terms must be confirmed",
+      "Exact button specifications not stated on pages checked"
+    ],
+    "faqs": [
+      {
+        "question": "What happens when it is pressed?",
+        "answer": "Deep Sentinel states the monitored feed activates and a live guard joins within seconds to assess and intervene."
+      },
+      {
+        "question": "What hardware is required?",
+        "answer": "A configured SentinelNow gateway on the hub network, monitored cameras and a live-guard service plan."
+      },
+      {
+        "question": "Is it for homes?",
+        "answer": "Deep Sentinel positions it for businesses and business-hours incidents."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Function",
+        "value": "On-demand live-guard activation button"
+      },
+      {
+        "label": "Response",
+        "value": "Guard joins feed within seconds stated"
+      },
+      {
+        "label": "Gateway",
+        "value": "Required, same network as hub, static IP"
+      },
+      {
+        "label": "Camera requirement",
+        "value": "Clear view of button location"
+      },
+      {
+        "label": "Service",
+        "value": "Live-guard service plan required"
+      },
+      {
+        "label": "Onboarding",
+        "value": "Deep Sentinel app with range test"
+      },
+      {
+        "label": "Button specifications",
+        "value": "Not stated on pages checked"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Deep Sentinel SentinelNow official page",
+        "url": "https://www.deepsentinel.com/security-on-demand/",
+        "official": true
+      },
+      {
+        "title": "Deep Sentinel SentinelNow gateway and button guidance",
+        "url": "https://support.deepsentinel.com/how-to-add-sentinel-now-gateway-and-button-in-the-app",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.deepsentinel.com/wp-content/uploads/2019/08/DeepSentinel-Stills_22.jpg.webp",
+      "alt": "Deep Sentinel SentinelNow Button",
+      "sourceUrl": "https://www.deepsentinel.com/security-on-demand/"
+    }
+  }
+]

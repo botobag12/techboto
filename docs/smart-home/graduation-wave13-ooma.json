@@ -1,0 +1,1174 @@
+[
+  {
+    "slug": "ooma-motion-sensor",
+    "title": "Ooma Motion Sensor",
+    "brandSlug": "ooma",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "Motion Sensor",
+    "summary": "We recommend the Ooma Motion Sensor as our pick for room-level movement alerts inside an Ooma Smart Security system, provided you already have or will buy a Telo Base Station, the spot is indoors within about 200 feet of it, and pets will not routinely cross its view. We would choose a door/window sensor instead where you need to know an entry opened, because Ooma states this sensor can be triggered by household pets.",
+    "ecosystems": [],
+    "protocols": [
+      "DECT ULE"
+    ],
+    "countriesAvailable": [
+      "US",
+      "CA"
+    ],
+    "compatibilityNotes": "Ooma states Smart Security devices link to the Telo Base Station by DECT Ultra Low Energy, should be within approximately 200 feet of it, and that older-generation Telo hardware links fewer sensors than updated hardware, so confirm your Telo generation and plan tier. Free self-monitoring gives push notifications and Telo announcements per Ooma; phone-call, SMS, email, siren and professional-monitoring alerts are plan-dependent. No Alexa, Google Home, Apple Home, Matter, Zigbee or Z-Wave integration for this sensor is verified, so treat those as Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Ooma Telo Base Station (required) with active Ooma service",
+      "Ooma Smart Security / Home Security app on iOS or Android",
+      "Sensor within approximately 200 feet of the Telo, away from metal obstruction",
+      "Plan tier confirmed for the alerts and monitoring you expect",
+      "Indoor dry wall or included stand; not weatherproof",
+      "Pair within 10 feet of the Telo, then mount"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our Ooma room-movement pick, pets permitting",
+      "recommendation": "We recommend the Ooma Motion Sensor as our pick for room-level movement alerts inside an Ooma Smart Security system, provided you already have or will buy a Telo Base Station, the spot is indoors within about 200 feet of it, and pets will not routinely cross its view. We would choose a door/window sensor instead where you need to know an entry opened, because Ooma states this sensor can be triggered by household pets.",
+      "bestFor": [
+        "Hallways, large rooms and indoor garage areas",
+        "Dark rooms, using infrared detection",
+        "No-motion alerts configured in the app"
+      ],
+      "notFor": [
+        "Homes with roaming pets in its view",
+        "Outdoor or wet locations",
+        "Standalone use without a Telo and Ooma service"
+      ]
+    },
+    "strengths": [
+      "85-degree field of view and 30-35 foot sensing range stated by Ooma",
+      "Wall, screw or included-stand mounting",
+      "Approximately 1.5-year battery life stated by Ooma",
+      "Low-battery app notifications"
+    ],
+    "considerations": [
+      "No pet immunity: Ooma states pets can trigger it",
+      "New motion signal only every two minutes",
+      "Alerts beyond push/Telo announcements depend on plan tier",
+      "Metal surfaces can block the Telo link"
+    ],
+    "faqs": [
+      {
+        "question": "Does it work without a Telo?",
+        "answer": "No. Ooma Smart Security links sensors to a Telo Base Station; confirm your Telo generation and plan before buying."
+      },
+      {
+        "question": "Will my pet trigger it?",
+        "answer": "Ooma states it can be triggered by household pets and suggests aiming it slightly above the floor; we would not rely on it where pets roam."
+      },
+      {
+        "question": "Can I mount it outdoors?",
+        "answer": "No. Ooma states it is not weatherproof and should be indoors in a dry location."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Detection",
+        "value": "Infrared movement, including in the dark"
+      },
+      {
+        "label": "Field of view",
+        "value": "Approximately 85 degrees"
+      },
+      {
+        "label": "Sensing range",
+        "value": "30-35 feet; 670-900 sq ft coverage stated"
+      },
+      {
+        "label": "Signal interval",
+        "value": "New signal every two minutes once motion is detected"
+      },
+      {
+        "label": "Battery",
+        "value": "CR123A included; approximately 1.5 years stated"
+      },
+      {
+        "label": "Telo link",
+        "value": "DECT ULE; approximately 200 feet maximum recommended"
+      },
+      {
+        "label": "Mounting",
+        "value": "Adhesive, screws/drywall anchors or included stand"
+      },
+      {
+        "label": "Weather resistance",
+        "value": "Not weatherproof; indoor dry use"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Ooma Motion Sensor setup guide",
+        "url": "https://www.ooma.com/home-security/resources/devices/motion-sensors/",
+        "official": true
+      },
+      {
+        "title": "Ooma Smart Security overview",
+        "url": "https://www.ooma.com/home-security/resources/get-started/overview/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.ooma.com/wp-content/themes/ooma/images/home-security/shop/ooma-motion-sensor.jpg",
+      "alt": "Ooma Motion Sensor",
+      "sourceUrl": "https://www.ooma.com/home-security/resources/devices/motion-sensors/"
+    }
+  },
+  {
+    "slug": "ooma-garage-door-sensor",
+    "title": "Ooma Garage Door Sensor",
+    "brandSlug": "ooma",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "Garage Door Sensor (VTech)",
+    "summary": "We recommend the Ooma Garage Door Sensor as our pick for garage-door open/closed and left-open alerts inside an Ooma system, provided you accept that Ooma itself identifies this as third-party VTech hardware, your Telo generation and plan support it, and it can mount inside the door away from direct metal contact. We would choose a standard door/window contact instead for a pedestrian door.",
+    "ecosystems": [],
+    "protocols": [
+      "DECT ULE"
+    ],
+    "countriesAvailable": [
+      "US",
+      "CA"
+    ],
+    "compatibilityNotes": "This is third-party hardware: Ooma labels it the VTech Garage Door Sensor, so exact VTech model, firmware and long-term support must be confirmed with Ooma rather than assumed to be Ooma-made. It pairs to the Telo Base Station, should stay within approximately 200 feet, and metal can block its signal. Alert types and professional monitoring are plan-dependent, and Ooma states police/fire are not dispatched for water alarms (garage dispatch terms must be confirmed for your plan). No third-party platform integration is verified; treat it as Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Ooma Telo Base Station (required) with active Ooma service",
+      "Ooma Smart Security / Home Security app on iOS or Android",
+      "Sensor within approximately 200 feet of the Telo, away from metal obstruction",
+      "Plan tier confirmed for the alerts and monitoring you expect",
+      "Inside face of garage door, dry indoor mounting; not weatherproof",
+      "Two AAA batteries included",
+      "Tilt test at the door to confirm Telo range before fixing"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our Ooma garage pick \u2014 third-party VTech hardware",
+      "recommendation": "We recommend the Ooma Garage Door Sensor as our pick for garage-door open/closed and left-open alerts inside an Ooma system, provided you accept that Ooma itself identifies this as third-party VTech hardware, your Telo generation and plan support it, and it can mount inside the door away from direct metal contact. We would choose a standard door/window contact instead for a pedestrian door.",
+      "bestFor": [
+        "Knowing the garage door opened or closed",
+        "Left-open reminders",
+        "Homes already on Ooma Smart Security"
+      ],
+      "notFor": [
+        "Expecting Ooma-manufactured hardware",
+        "Outdoor or wet mounting",
+        "Direct mounting on metal that blocks the signal"
+      ]
+    },
+    "strengths": [
+      "90-degree tilt detection as the door opens, per Ooma",
+      "Left-open and not-activated app alerts",
+      "Adhesive or screw mounting",
+      "Battery operated, no wiring"
+    ],
+    "considerations": [
+      "Third-party VTech hardware, exact model not stated by Ooma",
+      "Not weatherproof",
+      "Rattling orientation component is normal per Ooma",
+      "Plan tier decides alert and monitoring options"
+    ],
+    "faqs": [
+      {
+        "question": "Who makes it?",
+        "answer": "Ooma identifies it as a VTech garage door sensor. Confirm the exact model and support terms with Ooma before buying."
+      },
+      {
+        "question": "Does it control the garage door?",
+        "answer": "No evidence in Ooma's guide that it opens or closes the door; it reports open/closed state by tilt."
+      },
+      {
+        "question": "Does it need a Telo?",
+        "answer": "Yes. It pairs with the Telo Base Station through the Ooma app and needs active Ooma service for alerts."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Manufacturer",
+        "value": "VTech (third-party hardware sold for Ooma Smart Security)"
+      },
+      {
+        "label": "Detection",
+        "value": "Orientation change; alert at 90-degree turn as door opens"
+      },
+      {
+        "label": "Battery",
+        "value": "Two AAA batteries included; life not stated for this sensor"
+      },
+      {
+        "label": "Telo link",
+        "value": "DECT ULE system link; approximately 200 feet maximum recommended"
+      },
+      {
+        "label": "Mounting",
+        "value": "Double-sided tape or screws, inside of garage door"
+      },
+      {
+        "label": "Weather resistance",
+        "value": "Not weatherproof; indoor dry use"
+      },
+      {
+        "label": "Exact model number",
+        "value": "Not stated by Ooma; Unknown"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Ooma Garage Door Sensor setup guide",
+        "url": "https://www.ooma.com/home-security/resources/devices/garage-door-sensors/",
+        "official": true
+      },
+      {
+        "title": "Ooma Smart Security overview",
+        "url": "https://www.ooma.com/home-security/resources/get-started/overview/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.ooma.com/wp-content/themes/ooma/images/home-security/shop/ooma-garage-sensor.jpg",
+      "alt": "Ooma Garage Door Sensor",
+      "sourceUrl": "https://www.ooma.com/home-security/resources/devices/garage-door-sensors/"
+    }
+  },
+  {
+    "slug": "ooma-water-sensor",
+    "title": "Ooma Water Sensor",
+    "brandSlug": "ooma",
+    "productTypeSlug": "leak-detector",
+    "modelNumber": "Water Sensor",
+    "summary": "We recommend the Ooma Water Sensor as our pick for leak alerts at sinks, water heaters, basements and sump areas inside an Ooma system, provided the gold probe can sit where water will actually reach it, the main unit stays dry, and someone can respond to the alert. We would choose an automatic shut-off valve system instead where stopping the water, not just hearing about it, is the requirement.",
+    "ecosystems": [],
+    "protocols": [
+      "DECT ULE"
+    ],
+    "countriesAvailable": [
+      "US",
+      "CA"
+    ],
+    "compatibilityNotes": "It pairs to the Telo Base Station by the Ooma DECT ULE system link and should be within approximately 200 feet, away from metal obstruction. Ooma states professional monitoring will not dispatch police or fire for a water-sensor alarm, so do not buy it expecting emergency dispatch for flooding. Phone-call, SMS and email alerts are Secure Plan features per Ooma; confirm your plan. No automatic shut-off or third-party platform integration is verified; treat those as Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Ooma Telo Base Station (required) with active Ooma service",
+      "Ooma Smart Security / Home Security app on iOS or Android",
+      "Sensor within approximately 200 feet of the Telo, away from metal obstruction",
+      "Plan tier confirmed for the alerts and monitoring you expect",
+      "Probe positioned where leaking water will contact both gold probes",
+      "Main unit mounted where it will not contact water; not waterproof",
+      "Someone able to respond and shut off water manually"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our Ooma leak-alert pick, response plan required",
+      "recommendation": "We recommend the Ooma Water Sensor as our pick for leak alerts at sinks, water heaters, basements and sump areas inside an Ooma system, provided the gold probe can sit where water will actually reach it, the main unit stays dry, and someone can respond to the alert. We would choose an automatic shut-off valve system instead where stopping the water, not just hearing about it, is the requirement.",
+      "bestFor": [
+        "Under sinks and near water heaters",
+        "Basements and sump-pump areas",
+        "Dryness alerts, such as potted plants, per Ooma"
+      ],
+      "notFor": [
+        "Automatic water shut-off",
+        "Expecting emergency dispatch for flooding",
+        "Main unit placed where it will get wet"
+      ]
+    },
+    "strengths": [
+      "Wet or dry condition detection",
+      "Gold-plated probe that Ooma states will not corrode",
+      "Alert within one minute of probe water contact stated by Ooma",
+      "Approximately 1.5-year battery life stated"
+    ],
+    "considerations": [
+      "Only detects water reaching the probe",
+      "No shut-off valve function verified",
+      "No police/fire dispatch for water alarms per Ooma",
+      "Richer alert types depend on plan tier"
+    ],
+    "faqs": [
+      {
+        "question": "Will Ooma send emergency services for a leak?",
+        "answer": "Ooma states police and fire personnel will not be dispatched if a water sensor triggers; you or your contacts must respond."
+      },
+      {
+        "question": "Does it stop the water?",
+        "answer": "No shut-off function is stated by Ooma. It alerts; manual shut-off is still required."
+      },
+      {
+        "question": "Is it waterproof?",
+        "answer": "No. Ooma states the large device is not waterproof; only the gold-plated probe is meant to contact water."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Detection",
+        "value": "Wet or dry conditions at gold-plated probe"
+      },
+      {
+        "label": "Alert speed",
+        "value": "Within one minute of probe water contact stated"
+      },
+      {
+        "label": "Battery",
+        "value": "Two AAA batteries included; approximately 1.5 years stated"
+      },
+      {
+        "label": "Telo link",
+        "value": "DECT ULE system link; approximately 200 feet maximum recommended"
+      },
+      {
+        "label": "Mounting",
+        "value": "Adhesive pads or screws; probe vertical or horizontal"
+      },
+      {
+        "label": "Water resistance",
+        "value": "Main unit not waterproof; probe gold-plated"
+      },
+      {
+        "label": "Dispatch",
+        "value": "No police/fire dispatch for water alarms per Ooma"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Ooma Water Sensor setup guide",
+        "url": "https://www.ooma.com/home-security/resources/devices/water-sensors/",
+        "official": true
+      },
+      {
+        "title": "Ooma Smart Security overview",
+        "url": "https://www.ooma.com/home-security/resources/get-started/overview/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.ooma.com/wp-content/themes/ooma/images/home-security/shop/ooma-water-sensor.jpg",
+      "alt": "Ooma Water Sensor",
+      "sourceUrl": "https://www.ooma.com/home-security/resources/devices/water-sensors/"
+    }
+  },
+  {
+    "slug": "ooma-siren",
+    "title": "Ooma Siren",
+    "brandSlug": "ooma",
+    "productTypeSlug": "smart-security-accessory",
+    "modelNumber": "Siren",
+    "summary": "We recommend the Ooma Siren as our pick for a loud indoor deterrent inside an Ooma system, provided you subscribe to the Secure Plan Ooma requires for siren alerts, have a free wall outlet within about 200 feet of the Telo, and change the default Alexa PIN. We would choose app and phone alerts alone instead in flats or shared buildings where a 105-decibel siren would cause problems.",
+    "ecosystems": [
+      "alexa"
+    ],
+    "protocols": [
+      "DECT ULE"
+    ],
+    "countriesAvailable": [
+      "US",
+      "CA"
+    ],
+    "compatibilityNotes": "Ooma's setup guide states that if your account is not subscribed to the Secure Plan you will be prompted to upgrade when pairing the Siren, and its overview lists siren alerts as a Secure Plan feature requiring this device. It pairs to the Telo Base Station and is wall-powered, so a power outage disables it unless the Telo and outlet have backup. Ooma states Alexa can silence it with a PIN (default stated in its guide \u2014 change it); no Google Home, Apple Home or Matter support is verified, so treat those as Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Ooma Telo Base Station with active Ooma service",
+      "Secure Plan subscription for siren alerts",
+      "Free indoor wall outlet within approximately 200 feet of the Telo",
+      "Ooma Smart Security app; Alexa skill optional with PIN changed from default"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our loud Ooma deterrent, Secure Plan required",
+      "recommendation": "We recommend the Ooma Siren as our pick for a loud indoor deterrent inside an Ooma system, provided you subscribe to the Secure Plan Ooma requires for siren alerts, have a free wall outlet within about 200 feet of the Telo, and change the default Alexa PIN. We would choose app and phone alerts alone instead in flats or shared buildings where a 105-decibel siren would cause problems.",
+      "bestFor": [
+        "Deterring intruders at the entryway",
+        "Homes wanting an audible alarm, not just phone alerts",
+        "Alexa silencing with a changed PIN"
+      ],
+      "notFor": [
+        "Free-plan-only households",
+        "Outdoor use",
+        "Shared buildings sensitive to loud alarms"
+      ]
+    },
+    "strengths": [
+      "105-decibel alarm stated by Ooma",
+      "Arming and alert grace-period beeps",
+      "App Sound Siren and Silence Siren controls",
+      "Alexa voice silencing per Ooma"
+    ],
+    "considerations": [
+      "Secure Plan required for siren alerts",
+      "Wall-powered; no battery backup stated",
+      "Not weatherproof",
+      "Default Alexa PIN must be changed"
+    ],
+    "faqs": [
+      {
+        "question": "Does it work on the free plan?",
+        "answer": "Ooma lists siren alerts as a Secure Plan feature and prompts an upgrade during pairing if you are not subscribed."
+      },
+      {
+        "question": "How do I silence it?",
+        "answer": "In the Ooma app, or by Alexa voice command with your PIN; change the default PIN Ooma publishes."
+      },
+      {
+        "question": "Does it work in a power outage?",
+        "answer": "It is wall-powered with no battery backup stated, so assume not unless the outlet is on backup power."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Sound level",
+        "value": "105 decibels stated by Ooma"
+      },
+      {
+        "label": "Power",
+        "value": "Wall outlet; no battery stated"
+      },
+      {
+        "label": "Plan requirement",
+        "value": "Secure Plan for siren alerts"
+      },
+      {
+        "label": "Telo link",
+        "value": "DECT ULE system link; outlet within approximately 200 feet of Telo"
+      },
+      {
+        "label": "Voice control",
+        "value": "Amazon Alexa silencing/status per Ooma"
+      },
+      {
+        "label": "Weather resistance",
+        "value": "Not weatherproof; indoor dry use"
+      },
+      {
+        "label": "Controls",
+        "value": "App sound/silence; grace-period beeps"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Ooma Siren setup guide",
+        "url": "https://www.ooma.com/home-security/resources/devices/alarm-siren/",
+        "official": true
+      },
+      {
+        "title": "Ooma DIY home security system",
+        "url": "https://www.ooma.com/home-security/diy-security-system/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.ooma.com/wp-content/themes/ooma/images/home-security/index/ooma-siren-ii.png",
+      "alt": "Ooma Siren",
+      "sourceUrl": "https://www.ooma.com/home-security/resources/devices/alarm-siren/"
+    }
+  },
+  {
+    "slug": "ooma-keypad",
+    "title": "Ooma Keypad",
+    "brandSlug": "ooma",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "Keypad",
+    "summary": "We recommend the Ooma Keypad as our pick for PIN-based arming and disarming inside an Ooma system, provided five PINs are enough for your household and guests, you accept that PINs never expire unless deleted, and panic/monitoring functions match your plan. We would choose app-only control instead where per-person expiring codes are a requirement.",
+    "ecosystems": [],
+    "protocols": [
+      "DECT ULE"
+    ],
+    "countriesAvailable": [
+      "US",
+      "CA"
+    ],
+    "compatibilityNotes": "It pairs wirelessly with and requires an Ooma Telo Base Station, managed in the Smart Security app. Ooma's pages differ on emphasis: the product page lists a panic button to sound sirens, while the setup guide frames panic-to-monitoring as a Professional Monitoring function, so confirm exactly what the panic action does on your plan before relying on it in an emergency. Entry/exit delays default to 60 seconds and are app-configurable. No third-party platform integration is verified; treat it as Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Ooma Telo Base Station (required) with active Ooma service",
+      "Ooma Smart Security / Home Security app on iOS or Android",
+      "Sensor within approximately 200 feet of the Telo, away from metal obstruction",
+      "Plan tier confirmed for the alerts and monitoring you expect",
+      "Indoor mounting preferred; Ooma product page also describes screw mounting outside, setup guide says indoors or dry outdoor location",
+      "Up to five PINs created in the app; delete guest PINs after use",
+      "Plan confirmed for panic and professional-monitoring behaviour"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our Ooma PIN-control pick, five codes maximum",
+      "recommendation": "We recommend the Ooma Keypad as our pick for PIN-based arming and disarming inside an Ooma system, provided five PINs are enough for your household and guests, you accept that PINs never expire unless deleted, and panic/monitoring functions match your plan. We would choose app-only control instead where per-person expiring codes are a requirement.",
+      "bestFor": [
+        "Guests, cleaners and family without the app",
+        "Dead-phone entry without tripping the alarm",
+        "Checking and switching Home/Away/Off modes at the door"
+      ],
+      "notFor": [
+        "Households needing more than five PINs",
+        "Expiring guest codes",
+        "Expecting monitored panic response on a non-monitoring plan"
+      ]
+    },
+    "strengths": [
+      "Five unique PIN codes",
+      "Home, Away and Off mode switching",
+      "Configurable entry/exit timeouts, 60 seconds by default",
+      "Adhesive or screw mounting kit included"
+    ],
+    "considerations": [
+      "PINs never expire unless deleted",
+      "Panic behaviour depends on plan; confirm before relying on it",
+      "Battery only, cannot be plugged in",
+      "Ooma pages differ on outdoor mounting; keep it dry"
+    ],
+    "faqs": [
+      {
+        "question": "How many PINs can I create?",
+        "answer": "Up to five. Ooma states PINs never expire, so delete a guest code when it is no longer needed."
+      },
+      {
+        "question": "Does the panic button call for help?",
+        "answer": "That depends on plan: Ooma describes siren sounding on the product page and monitoring-station panic for Professional Monitoring users. Confirm your plan's behaviour."
+      },
+      {
+        "question": "Does it need a Telo?",
+        "answer": "Yes. Ooma states it pairs wirelessly with and requires the Telo Base Station."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "PIN codes",
+        "value": "Up to five unique PINs; never expire unless deleted"
+      },
+      {
+        "label": "Modes",
+        "value": "Home, Away, Off"
+      },
+      {
+        "label": "Entry/exit delay",
+        "value": "60 seconds by default, app-configurable"
+      },
+      {
+        "label": "Battery",
+        "value": "Single CR123A; 1-2 years depending on use stated (product page also says one-year battery life)"
+      },
+      {
+        "label": "Power",
+        "value": "Battery only; cannot be plugged in"
+      },
+      {
+        "label": "Telo link",
+        "value": "Wireless pairing to Telo Base Station; DECT ULE system"
+      },
+      {
+        "label": "Emergency contacts",
+        "value": "Up to three stated by Ooma"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Ooma Keypad product page",
+        "url": "https://www.ooma.com/home-security/keypad/",
+        "official": true
+      },
+      {
+        "title": "Ooma Keypad setup guide",
+        "url": "https://www.ooma.com/home-security/resources/devices/keypad/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.ooma.com/wp-content/themes/ooma/images/home-security/products/ooma-keypad.png",
+      "alt": "Ooma Keypad",
+      "sourceUrl": "https://www.ooma.com/home-security/keypad/"
+    }
+  },
+  {
+    "slug": "ooma-smoke-detector",
+    "title": "Ooma Smoke Detector",
+    "brandSlug": "ooma",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "Smoke Detector / Smoke Alarm",
+    "summary": "We recommend the Ooma Smoke Detector as our pick for app-alerted smoke warning inside an Ooma system only as a complement to code-required smoke alarms, provided placement follows local fire code and the manufacturer's instructions, you test it as directed, and you replace the whole unit when its sealed battery ends. We would choose a listed standalone smoke alarm instead wherever code, landlord or insurer rules specify alarm type or placement, and we would not remove existing alarms on the strength of this profile.",
+    "ecosystems": [],
+    "protocols": [
+      "DECT ULE"
+    ],
+    "countriesAvailable": [
+      "US",
+      "CA"
+    ],
+    "compatibilityNotes": "Life-safety caveat: Ooma's guide cites NFPA placement guidance (every floor, inside and outside sleeping areas) and weekly testing, but the official pages checked do not state a listing/certification for this exact unit, so listing status is Unknown and must be confirmed before treating it as a code-required alarm. It pairs to the Telo for app alerts; Ooma states Pro Security can call 911 on your behalf, while other alert types are plan-dependent, and during a power outage the alarm still sounds locally but hardware cannot send further notifications until power returns. It detects smoke only \u2014 not carbon monoxide. No third-party platform integration is verified. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Ooma Telo Base Station (required) with active Ooma service",
+      "Ooma Smart Security / Home Security app on iOS or Android",
+      "Sensor within approximately 200 feet of the Telo, away from metal obstruction",
+      "Plan tier confirmed for the alerts and monitoring you expect",
+      "Placement meeting local fire code and manufacturer instructions; ceiling preferred per Ooma",
+      "Test button used as directed; never test with actual flame",
+      "Replacement of whole unit at low-battery chirp / end of sealed battery life",
+      "Existing code-required alarms kept unless this unit's listing is confirmed"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Monitored smoke alerts \u2014 complement, not code substitute",
+      "recommendation": "We recommend the Ooma Smoke Detector as our pick for app-alerted smoke warning inside an Ooma system only as a complement to code-required smoke alarms, provided placement follows local fire code and the manufacturer's instructions, you test it as directed, and you replace the whole unit when its sealed battery ends. We would choose a listed standalone smoke alarm instead wherever code, landlord or insurer rules specify alarm type or placement, and we would not remove existing alarms on the strength of this profile.",
+      "bestFor": [
+        "Ooma homes wanting smoke alerts while away",
+        "Adding monitored warning alongside required alarms",
+        "Sealed long-life battery with no battery swaps"
+      ],
+      "notFor": [
+        "Replacing code-required alarms without confirmed listing",
+        "Carbon monoxide detection",
+        "Expecting app alerts during a power outage without backup"
+      ]
+    },
+    "strengths": [
+      "Local loud alarm plus app alerts per Ooma",
+      "Up to ten-year sealed battery stated",
+      "Hush button silences nuisance alarms for five minutes per Ooma",
+      "NFPA placement guidance reproduced by Ooma"
+    ],
+    "considerations": [
+      "Listing/certification not stated on pages checked; Unknown",
+      "Sealed battery means whole-unit replacement",
+      "911 calling on your behalf is a Pro Security feature",
+      "Notifications stop in a power outage until power returns"
+    ],
+    "faqs": [
+      {
+        "question": "Can it replace my existing smoke alarms?",
+        "answer": "Only if its exact listing and placement satisfy your local fire code and any landlord/insurer rules. Ooma's pages checked do not state a listing, so confirm before removing anything."
+      },
+      {
+        "question": "Does it detect carbon monoxide?",
+        "answer": "No. It is a smoke alarm; CO detection needs a separate CO alarm."
+      },
+      {
+        "question": "What happens in a power outage?",
+        "answer": "Ooma states smoke alarms still emit a loud local alarm, but hardware cannot send additional notifications until power returns."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Detection",
+        "value": "Smoke; local loud alarm"
+      },
+      {
+        "label": "Battery",
+        "value": "Two embedded lithium-ion batteries; up to ten years stated, not replaceable"
+      },
+      {
+        "label": "Mounting",
+        "value": "Wall or ceiling, ceiling preferred; screws/drywall anchors included"
+      },
+      {
+        "label": "Alerts",
+        "value": "App notifications; phone/SMS/email and Pro Security 911 calling plan-dependent"
+      },
+      {
+        "label": "Hush",
+        "value": "Five-minute nuisance-alarm silence per Ooma"
+      },
+      {
+        "label": "Testing",
+        "value": "Test button; NFPA weekly testing cited by Ooma"
+      },
+      {
+        "label": "Listing/certification",
+        "value": "Not stated on official pages checked; Unknown"
+      },
+      {
+        "label": "Telo link",
+        "value": "DECT ULE system link to Telo Base Station"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Ooma Smoke Alarm setup guide",
+        "url": "https://www.ooma.com/home-security/resources/devices/smoke-alarm/",
+        "official": true
+      },
+      {
+        "title": "Ooma Smart Security overview",
+        "url": "https://www.ooma.com/home-security/resources/get-started/overview/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.ooma.com/wp-content/themes/ooma/images/home-security/shop/ooma-smoke-detector.jpg",
+      "alt": "Ooma Smoke Detector",
+      "sourceUrl": "https://www.ooma.com/home-security/resources/devices/smoke-alarm/"
+    }
+  },
+  {
+    "slug": "ooma-smart-cam",
+    "title": "Ooma Smart Cam",
+    "brandSlug": "ooma",
+    "productTypeSlug": "security-camera",
+    "modelNumber": "Smart Cam",
+    "summary": "We recommend the Ooma Smart Cam as our pick for a portable indoor/outdoor camera in an Ooma home only if Ooma confirms current sale, app support, cloud terms and plan entitlements for the exact unit, because much of Ooma's detailed camera material is older launch-era material. We would choose a currently specified camera instead where current cloud retention, facial-recognition terms or voice-control support must be certain today.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi"
+    ],
+    "countriesAvailable": [
+      "US",
+      "CA"
+    ],
+    "compatibilityNotes": "Unlike the DECT sensors, Ooma states Smart Cam connects through Wi-Fi without a base station, while integrating with Smart Security sensors and Remote 911 features that are plan-dependent. Ooma announced Alexa and Google Assistant voice commands limited to Privacy Mode on/off; broader platform control is Unknown. Facial recognition, cloud storage duration and premium features are plan/terms-dependent and must be confirmed currently, including privacy consent for face tagging. Confirm exact generation, because Ooma has sold more than one Smart Cam generation. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Wi-Fi network and Ooma camera/Smart Security app account",
+      "Current sale, generation, cloud retention and plan terms confirmed with Ooma",
+      "Rechargeable battery charging access; power cable and mount included per Ooma",
+      "Privacy consent and settings reviewed for facial recognition / face tagging"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Portable Ooma camera \u2014 confirm current terms first",
+      "recommendation": "We recommend the Ooma Smart Cam as our pick for a portable indoor/outdoor camera in an Ooma home only if Ooma confirms current sale, app support, cloud terms and plan entitlements for the exact unit, because much of Ooma's detailed camera material is older launch-era material. We would choose a currently specified camera instead where current cloud retention, facial-recognition terms or voice-control support must be certain today.",
+      "bestFor": [
+        "Portable indoor/outdoor placement",
+        "Recording through internet/power outages on onboard storage per Ooma",
+        "Motion, sound and moved-camera alerts"
+      ],
+      "notFor": [
+        "Buyers needing certain current cloud/plan terms today",
+        "Broad Alexa/Google camera control beyond Privacy Mode",
+        "Anyone uncomfortable with facial-recognition features"
+      ]
+    },
+    "strengths": [
+      "1080p HD, 130-degree lens and night vision stated at launch",
+      "16GB onboard storage stated by Ooma",
+      "Battery backup and onboard recording during outages per Ooma",
+      "Two-way audio stated by Ooma"
+    ],
+    "considerations": [
+      "Detailed specifications are largely launch-era; confirm current generation",
+      "Cloud and premium features plan-dependent",
+      "Voice control announced only for Privacy Mode",
+      "Facial recognition raises privacy/consent checks"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a Telo Base Station?",
+        "answer": "Ooma states it connects through Wi-Fi without a base station, though Smart Security integration and Remote 911 are plan-dependent."
+      },
+      {
+        "question": "What can Alexa or Google Assistant do?",
+        "answer": "Ooma announced voice commands to turn Privacy Mode on and off; broader control is Unknown."
+      },
+      {
+        "question": "Is cloud storage included?",
+        "answer": "Ooma launch material described free and premium cloud tiers, but current terms must be confirmed before buying."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Resolution",
+        "value": "Full 1080p HD stated at launch"
+      },
+      {
+        "label": "Lens",
+        "value": "130-degree wide-angle stated"
+      },
+      {
+        "label": "Night vision",
+        "value": "Stated by Ooma"
+      },
+      {
+        "label": "Storage",
+        "value": "16GB onboard stated; cloud terms plan-dependent, confirm current"
+      },
+      {
+        "label": "Battery",
+        "value": "Rechargeable internal battery; up to six months typical use stated at launch"
+      },
+      {
+        "label": "Audio",
+        "value": "Two-way audio, microphone and speaker stated"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Wi-Fi, no base station required per Ooma"
+      },
+      {
+        "label": "Weather resistance",
+        "value": "Weather resistant/proof stated; exact IP rating not stated, Unknown"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Ooma Smart Cam smartphone page",
+        "url": "https://www.ooma.com/home-security/camera/smartphone/",
+        "official": true
+      },
+      {
+        "title": "Ooma Smart Cam launch announcement",
+        "url": "https://www.ooma.com/press-release/ooma-introduces-ooma-smart-cam-next-generation-indooroutdoor-video-security-camera-intelligent-enough-recognize-friend-foe/",
+        "official": true
+      },
+      {
+        "title": "Ooma DIY home security system",
+        "url": "https://www.ooma.com/home-security/diy-security-system/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.ooma.com/wp-content/themes/ooma/images/smart-cam/shop/white-camera-front-1pack.jpg",
+      "alt": "Ooma Smart Cam",
+      "sourceUrl": "https://www.ooma.com/home-security/camera/smartphone/"
+    }
+  },
+  {
+    "slug": "ooma-telo-air",
+    "title": "Ooma Telo Air",
+    "brandSlug": "ooma",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "Telo Air",
+    "summary": "We recommend the Ooma Telo Air as our pick for the Telo base-station role where the router is not near a suitable phone/security position, provided home Wi-Fi is strong where it will sit and you accept that phone and security alerts depend on that Wi-Fi, broadband and mains power. We would choose the wired Telo instead where an Ethernet run is easy, and the Telo LTE instead where outage resilience matters most.",
+    "ecosystems": [],
+    "protocols": [
+      "Wi-Fi",
+      "DECT ULE"
+    ],
+    "countriesAvailable": [
+      "US",
+      "CA"
+    ],
+    "compatibilityNotes": "Telo Air is the Wi-Fi-connected Telo variant: Ooma states it connects wirelessly through home Wi-Fi instead of a hardwired router connection, and Smart Security sensors link to the Telo by DECT ULE within approximately 200 feet. Confirm Telo generation, sensor-count limits and plan tier, because Ooma states older Telo hardware links fewer sensors and richer alerts/monitoring are plan-dependent. Address-based 911 depends on the registered e911 address being current. No Matter, Zigbee or Z-Wave hub function is verified; treat those as Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Home broadband and strong Wi-Fi at the Telo Air position",
+      "Mains power; battery backup is a separate accessory",
+      "Ooma account and app for activation and sensor pairing",
+      "Current e911 address registered and kept updated",
+      "Plan tier confirmed for security alerts/monitoring"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our wireless-placement Telo pick, Wi-Fi permitting",
+      "recommendation": "We recommend the Ooma Telo Air as our pick for the Telo base-station role where the router is not near a suitable phone/security position, provided home Wi-Fi is strong where it will sit and you accept that phone and security alerts depend on that Wi-Fi, broadband and mains power. We would choose the wired Telo instead where an Ethernet run is easy, and the Telo LTE instead where outage resilience matters most.",
+      "bestFor": [
+        "Homes where the router is in an awkward spot",
+        "Combining home phone service with Ooma sensors",
+        "App-based setup per Ooma"
+      ],
+      "notFor": [
+        "Weak Wi-Fi at the chosen position",
+        "Expecting service through broadband/power outages without backup",
+        "Using it as a Matter/Zigbee/Z-Wave hub"
+      ]
+    },
+    "strengths": [
+      "Wireless Wi-Fi placement freedom",
+      "Telo base-station role for DECT ULE sensors",
+      "Address-based 911 per Ooma",
+      "Mobile-phone pairing described by Ooma"
+    ],
+    "considerations": [
+      "Depends on Wi-Fi, broadband and mains power",
+      "Sensor limits vary by Telo generation and plan",
+      "Colour variants are not separate models",
+      "Exact Wi-Fi band/standard not stated on pages checked"
+    ],
+    "faqs": [
+      {
+        "question": "How does it differ from the standard Telo?",
+        "answer": "Ooma states Telo Air connects through Wi-Fi, while the base Telo plugs into the router by Ethernet."
+      },
+      {
+        "question": "Does it work during an outage?",
+        "answer": "Assume no without separate battery backup and working broadband/Wi-Fi; Ooma positions Telo LTE for outage resilience."
+      },
+      {
+        "question": "Can sensors connect to it?",
+        "answer": "Yes, as the Telo Base Station for Smart Security, subject to generation sensor limits and plan tier."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Internet connection",
+        "value": "Wi-Fi to home router"
+      },
+      {
+        "label": "Sensor link",
+        "value": "DECT ULE to Ooma Smart Security sensors, approximately 200 feet recommended"
+      },
+      {
+        "label": "Phone service",
+        "value": "Ooma VoIP home phone service; plan/taxes/fees apply"
+      },
+      {
+        "label": "Emergency calling",
+        "value": "Address-based 911; e911 address must be current"
+      },
+      {
+        "label": "Setup",
+        "value": "Ooma app on iOS or Android"
+      },
+      {
+        "label": "Power",
+        "value": "Mains; battery backup separate"
+      },
+      {
+        "label": "Wi-Fi standard/band",
+        "value": "Not stated on official pages checked; Unknown"
+      },
+      {
+        "label": "Variants",
+        "value": "Black/white colour variants, not separate models"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Ooma Telo Air product page",
+        "url": "https://www.ooma.com/telo/wireless-voip-phone-adapter/",
+        "official": true
+      },
+      {
+        "title": "Ooma Telo range",
+        "url": "https://www.ooma.com/telo/",
+        "official": true
+      },
+      {
+        "title": "Ooma Smart Security overview",
+        "url": "https://www.ooma.com/home-security/resources/get-started/overview/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.ooma.com/wp-content/themes/ooma/images/home-phone/telo-choices/img-telo-air@2x.png?v001",
+      "alt": "Ooma Telo Air",
+      "sourceUrl": "https://www.ooma.com/telo/"
+    }
+  },
+  {
+    "slug": "ooma-telo-lte",
+    "title": "Ooma Telo LTE",
+    "brandSlug": "ooma",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "Telo LTE",
+    "summary": "We recommend the Ooma Telo LTE as our pick for Ooma phone and security service where broadband is absent, spotty or outage-prone, provided Ooma confirms LTE coverage at the exact address and you accept the required monthly LTE/Premier plan, data limits for non-Ooma use, and finite battery backup. We would choose Telo Air instead where reliable broadband and Wi-Fi already exist and no cellular plan is wanted.",
+    "ecosystems": [],
+    "protocols": [
+      "LTE",
+      "DECT ULE"
+    ],
+    "countriesAvailable": [
+      "US",
+      "CA"
+    ],
+    "compatibilityNotes": "Ooma states Telo LTE includes an LTE adapter and battery backup, provides unlimited calling and home-security traffic over LTE with a stated 1GB allowance for non-Ooma data, and may not be available in all areas, so coverage and current plan terms are mandatory checks. It remains the Telo base station for DECT ULE sensors within approximately 200 feet; sensor limits and monitoring alerts remain generation/plan-dependent. E911 operates differently from non-internet 911 per Ooma and depends on the registered address. No Matter/Zigbee/Z-Wave hub function is verified. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Ooma LTE coverage confirmed at the exact address",
+      "Required monthly Ooma LTE/Premier plan accepted, plus taxes/fees",
+      "Mains power to charge included battery backup",
+      "Current e911 address registered",
+      "Plan tier confirmed for security monitoring/alerts"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our outage-resilient Ooma pick, coverage permitting",
+      "recommendation": "We recommend the Ooma Telo LTE as our pick for Ooma phone and security service where broadband is absent, spotty or outage-prone, provided Ooma confirms LTE coverage at the exact address and you accept the required monthly LTE/Premier plan, data limits for non-Ooma use, and finite battery backup. We would choose Telo Air instead where reliable broadband and Wi-Fi already exist and no cellular plan is wanted.",
+      "bestFor": [
+        "Homes without broadband or with spotty internet",
+        "Vacation homes and assisted-living settings named by Ooma",
+        "Keeping phone/security running through internet and power outages"
+      ],
+      "notFor": [
+        "Addresses without confirmed LTE coverage",
+        "Buyers unwilling to pay the required monthly plan",
+        "Heavy non-Ooma data use beyond the stated allowance"
+      ]
+    },
+    "strengths": [
+      "LTE connection with no home internet required per Ooma",
+      "Included battery backup, estimated 10 hours stated",
+      "Unlimited home-security traffic over LTE stated",
+      "Address-based 911 with text alerts per Ooma"
+    ],
+    "considerations": [
+      "Coverage not available everywhere; check first",
+      "Monthly plan required",
+      "Finite battery backup",
+      "E911 differs from traditional 911; keep address current"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need home internet?",
+        "answer": "Ooma states the LTE adapter provides the connection and no home internet is required, subject to coverage."
+      },
+      {
+        "question": "How long does battery backup last?",
+        "answer": "Ooma estimates 10 hours for the lithium-ion power bank under normal operating conditions."
+      },
+      {
+        "question": "Is there a data limit?",
+        "answer": "Ooma states 1GB for non-Ooma services, with unlimited calling, administrative and home-security traffic; confirm current terms."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Connection",
+        "value": "LTE cellular via included adapter; coverage check required"
+      },
+      {
+        "label": "Battery backup",
+        "value": "Included lithium-ion power bank; estimated 10 hours stated"
+      },
+      {
+        "label": "Data allowance",
+        "value": "1GB for non-Ooma services stated; unlimited calling/security traffic stated"
+      },
+      {
+        "label": "Phone features",
+        "value": "Premier features, voicemail, caller ID, call waiting stated"
+      },
+      {
+        "label": "Emergency calling",
+        "value": "Location-specific/address-based 911 with text alerts; e911 address required"
+      },
+      {
+        "label": "Sensor link",
+        "value": "DECT ULE to Ooma sensors, approximately 200 feet recommended"
+      },
+      {
+        "label": "Plan",
+        "value": "Monthly LTE/Premier plan required; taxes/fees apply"
+      },
+      {
+        "label": "Availability",
+        "value": "May not be available in all areas per Ooma"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Ooma Telo LTE product page",
+        "url": "https://www.ooma.com/home-phone/ooma-telo-lte/",
+        "official": true
+      },
+      {
+        "title": "Ooma Telo range",
+        "url": "https://www.ooma.com/telo/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.ooma.com/wp-content/themes/ooma/images/telo/shop/ooma-telo-lte-with-battery-backup.jpg?v0.5",
+      "alt": "Ooma Telo LTE with Battery Backup",
+      "sourceUrl": "https://www.ooma.com/telo/"
+    }
+  },
+  {
+    "slug": "ooma-telo-battery-backup",
+    "title": "Ooma Telo Battery Backup",
+    "brandSlug": "ooma",
+    "productTypeSlug": "home-automation-device",
+    "modelNumber": "Telo Battery Backup (TalentCell)",
+    "summary": "We recommend the Ooma Telo Battery Backup as our pick for keeping a Telo running through short power outages, provided you accept that Ooma's build-your-system page identifies the unit as third-party TalentCell hardware, your exact Telo model is supported, and you understand it does not fix a broadband outage. We would choose Telo LTE instead where both power and internet resilience are required.",
+    "ecosystems": [],
+    "protocols": [],
+    "countriesAvailable": [
+      "US",
+      "CA"
+    ],
+    "compatibilityNotes": "Third-party labelling: Ooma's DIY page calls it an Ooma-certified lithium-ion power bank, while its build-your-own-system page names it the TalentCell battery backup, so confirm exact TalentCell model, capacity, connector and Telo compatibility with Ooma. It powers the Telo only; sensors, siren, router and broadband need their own power/connectivity, and Ooma states hardware cannot send further notifications in a power outage without the system running. Runtime estimates vary by bundle/load, so treat any single figure as an estimate. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible Ooma Telo Base Station confirmed",
+      "Mains outlet for charging/pass-through power",
+      "Power switch left on per Ooma guide",
+      "Separate plan for router/broadband outage if alerts must continue",
+      "Periodic charge/runtime checks"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our short-outage Telo pick \u2014 TalentCell hardware",
+      "recommendation": "We recommend the Ooma Telo Battery Backup as our pick for keeping a Telo running through short power outages, provided you accept that Ooma's build-your-system page identifies the unit as third-party TalentCell hardware, your exact Telo model is supported, and you understand it does not fix a broadband outage. We would choose Telo LTE instead where both power and internet resilience are required.",
+      "bestFor": [
+        "Short power outages",
+        "Keeping Telo phone/security base running",
+        "Automatic activation when AC fails per Ooma"
+      ],
+      "notFor": [
+        "Broadband outages without LTE backup",
+        "Long outages beyond finite battery runtime",
+        "Expecting Ooma-manufactured hardware"
+      ]
+    },
+    "strengths": [
+      "Automatic switch to battery when AC fails per Ooma",
+      "Estimated 10 hours in Telo LTE bundle material",
+      "LED power gauge and charging indication in Ooma guide",
+      "Ooma-certified positioning on DIY page"
+    ],
+    "considerations": [
+      "Third-party TalentCell hardware named by Ooma",
+      "Finite runtime; estimates depend on load",
+      "Does not power router, siren or broadband",
+      "Exact capacity/model not stated on pages checked"
+    ],
+    "faqs": [
+      {
+        "question": "Who makes it?",
+        "answer": "Ooma's build-your-system page names TalentCell, while its DIY page calls it Ooma-certified. Confirm exact model and compatibility."
+      },
+      {
+        "question": "How long will it run my Telo?",
+        "answer": "Ooma estimates 10 hours under normal operating conditions in Telo LTE material; actual runtime depends on load and battery age."
+      },
+      {
+        "question": "Does it keep security alerts working?",
+        "answer": "Only if the Telo, sensors, router/broadband or LTE path also stay powered and connected."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Manufacturer",
+        "value": "TalentCell (third-party, named by Ooma); Ooma-certified positioning"
+      },
+      {
+        "label": "Battery type",
+        "value": "Lithium-ion power bank"
+      },
+      {
+        "label": "Runtime",
+        "value": "Estimated 10 hours for Telo under normal conditions stated in LTE material"
+      },
+      {
+        "label": "Activation",
+        "value": "Automatic when AC power fails per Ooma"
+      },
+      {
+        "label": "Indicators",
+        "value": "Charging LED and LED power gauge per Ooma guide"
+      },
+      {
+        "label": "Compatibility",
+        "value": "Ooma Telo Base Station; exact models to confirm"
+      },
+      {
+        "label": "Capacity",
+        "value": "Not stated on official pages checked; Unknown"
+      },
+      {
+        "label": "Broadband backup",
+        "value": "None; power only"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Ooma build your own system",
+        "url": "https://www.ooma.com/home-security/build-your-own-system/",
+        "official": true
+      },
+      {
+        "title": "Ooma DIY home security system",
+        "url": "https://www.ooma.com/home-security/diy-security-system/",
+        "official": true
+      },
+      {
+        "title": "Ooma Telo LTE product page",
+        "url": "https://www.ooma.com/home-phone/ooma-telo-lte/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.ooma.com/wp-content/themes/ooma/images/home-security/shop/ooma-battery-backup.jpg?0.02",
+      "alt": "Ooma Telo Battery Backup",
+      "sourceUrl": "https://www.ooma.com/home-security/build-your-own-system/"
+    }
+  }
+]

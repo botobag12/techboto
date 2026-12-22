@@ -1,0 +1,1305 @@
+[
+  {
+    "slug": "inovelli-blue-series-mmwave-dimmer",
+    "title": "Inovelli Blue Series mmWave Dimmer",
+    "brandSlug": "inovelli",
+    "productTypeSlug": "smart-dimmer",
+    "modelNumber": "VZM32-SN",
+    "summary": "We recommend the Inovelli Blue Series mmWave Dimmer as our pick for a Zigbee room where presence sensing in the switch itself solves lights left on or turning off on a still occupant, because Inovelli documents mmWave presence, leading/trailing-edge dimming and scene/LED features. We would choose the Red Series mmWave Dimmer instead in a Z-Wave home.",
+    "ecosystems": [
+      "smartthings",
+      "home-assistant"
+    ],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "US",
+      "CA"
+    ],
+    "compatibilityNotes": "Blue Series is Zigbee: it needs a compatible Zigbee hub/coordinator (for example SmartThings with Inovelli Edge Driver or Home Assistant Zigbee), not a Thread/Matter or Z-Wave hub. Check gang-box depth, wire fill, line/load/neutral/ground identification and faceplate fit before ordering; Inovelli does not give wiring advice outside its schematics, so use a qualified electrician if unsure. Advanced features are firmware-built and only accessible if the hub/platform supports them. Non-neutral use requires a bypass at the fixture (not included), multi-way non-neutral needs an Aux Switch, and energy monitoring is unavailable non-neutral. Multi-way is Aux-only or another mmWave via Zigbee bindings/multi-taps. Not rated for inductive loads or fans; lighting load limits are mandatory. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible Zigbee hub/coordinator",
+      "Neutral preferred; bypass if non-neutral",
+      "Lighting load within 600W incandescent/300W LED/150W CFL",
+      "Box depth/wire fill checked",
+      "Aux Switch for multi-way where required"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our Zigbee presence-dimmer pick",
+      "recommendation": "We recommend the Inovelli Blue Series mmWave Dimmer as our pick for a Zigbee room where presence sensing in the switch itself solves lights left on or turning off on a still occupant, because Inovelli documents mmWave presence, leading/trailing-edge dimming and scene/LED features. We would choose the Red Series mmWave Dimmer instead in a Z-Wave home.",
+      "bestFor": [
+        "Bathrooms, offices and still-occupant rooms",
+        "Zigbee homes",
+        "Scene and LED notification users"
+      ],
+      "notFor": [
+        "Fans/inductive loads",
+        "Non-neutral without bypass",
+        "Hubs that do not expose mmWave features"
+      ]
+    },
+    "strengths": [
+      "mmWave motion/presence sensing",
+      "Leading and trailing edge dimming",
+      "Non-neutral compatible with bypass",
+      "Lux sensing reported to hub per manual"
+    ],
+    "considerations": [
+      "Beta features may change per Inovelli",
+      "mmWave range falls closer to switch; max about 19.7 ft stated",
+      "Hub support decides feature access"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need neutral?",
+        "answer": "It can work non-neutral only with a bypass at the fixture; multi-way non-neutral also needs an Aux Switch and loses energy monitoring."
+      },
+      {
+        "question": "Can it control a fan?",
+        "answer": "No. Inovelli states not rated for inductive loads or fans."
+      },
+      {
+        "question": "Which hub does it need?",
+        "answer": "A compatible Zigbee hub; Blue is not Thread/Matter or Z-Wave."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "VZM32-SN"
+      },
+      {
+        "label": "Protocol",
+        "value": "Zigbee, 2.4 GHz"
+      },
+      {
+        "label": "Power",
+        "value": "120V AC, 60Hz"
+      },
+      {
+        "label": "Maximum load",
+        "value": "600W incandescent, 300W LED, 150W CFL"
+      },
+      {
+        "label": "mmWave",
+        "value": "2T2R sensor, max range about 19.7 ft (6 m) stated"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "32-95 F (0-35 C)"
+      },
+      {
+        "label": "Range",
+        "value": "Up to 100 m line of sight to hub/closest Zigbee module stated"
+      },
+      {
+        "label": "Neutral",
+        "value": "Recommended; non-neutral needs bypass"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Inovelli Blue Series mmWave Dimmer official product page",
+        "url": "https://inovelli.com/products/zigbee-blue-series-mmwave-presence-sensor-smart-dimmer-switch",
+        "official": true
+      },
+      {
+        "title": "Inovelli Blue Series mmWave manual",
+        "url": "https://help.inovelli.com/en/articles/8807172-blue-series-mmwave-presence-dimmer-switch-manual",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://inovelli.com/cdn/shop/files/BluemmWave-Grey.jpg?v=1712698184&width=2048",
+      "alt": "Inovelli Blue Series mmWave Dimmer",
+      "sourceUrl": "https://inovelli.com/products/zigbee-blue-series-mmwave-presence-sensor-smart-dimmer-switch"
+    }
+  },
+  {
+    "slug": "inovelli-blue-series-on-off-switch",
+    "title": "Inovelli Blue Series On/Off Switch",
+    "brandSlug": "inovelli",
+    "productTypeSlug": "smart-switch",
+    "modelNumber": "VZM30-SN",
+    "summary": "We recommend the Inovelli Blue Series On/Off Switch as our pick for a Zigbee on/off load where humidity-rise automations are useful, provided a neutral wire is present and the load is within rating. We would choose a Blue dimmer instead for dimmable lighting, and not this switch in a non-neutral box.",
+    "ecosystems": [
+      "smartthings",
+      "home-assistant"
+    ],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "US",
+      "CA"
+    ],
+    "compatibilityNotes": "Blue Series is Zigbee: it needs a compatible Zigbee hub/coordinator (for example SmartThings with Inovelli Edge Driver or Home Assistant Zigbee), not a Thread/Matter or Z-Wave hub. Check gang-box depth, wire fill, line/load/neutral/ground identification and faceplate fit before ordering; Inovelli does not give wiring advice outside its schematics, so use a qualified electrician if unsure. Advanced features are firmware-built and only accessible if the hub/platform supports them. A neutral wire is mandatory; it does not work in non-neutral setups. Humidity is a guide within \u00b15% and is meant for rapid-rise automations, not absolute measurement. Inovelli's page carries a Broan/NuTone 696-R02 and 688-K fan incompatibility note (naming VZW30-SN on the Blue page), so verify exact fan model with Inovelli before fan use. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible Zigbee hub/coordinator",
+      "Neutral wire mandatory",
+      "Load within general/resistive/lighting/motor ratings",
+      "Box depth/wire fill checked",
+      "Hub support for humidity/scene features"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our Zigbee on/off pick where neutral exists",
+      "recommendation": "We recommend the Inovelli Blue Series On/Off Switch as our pick for a Zigbee on/off load where humidity-rise automations are useful, provided a neutral wire is present and the load is within rating. We would choose a Blue dimmer instead for dimmable lighting, and not this switch in a non-neutral box.",
+      "bestFor": [
+        "Bathroom/laundry humidity-rise automations",
+        "Non-dimmable loads within rating",
+        "Zigbee homes"
+      ],
+      "notFor": [
+        "Non-neutral boxes",
+        "Dimming",
+        "Absolute humidity measurement"
+      ]
+    },
+    "strengths": [
+      "Humidity sensing under paddle",
+      "1800W general purpose / 15A resistive stated",
+      "1/2 HP motor load stated",
+      "Scene/LED/energy features where hub supports"
+    ],
+    "considerations": [
+      "Neutral mandatory",
+      "Humidity \u00b15% guide only",
+      "Fan-model incompatibility note must be checked"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need neutral?",
+        "answer": "Yes, mandatory. Inovelli says it does not work in non-neutral setups."
+      },
+      {
+        "question": "How accurate is humidity?",
+        "answer": "Within \u00b15% as a guide, best for rapid-rise automations."
+      },
+      {
+        "question": "Can it dim?",
+        "answer": "No, it is an on/off switch; choose a dimmer model for dimming."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "VZM30-SN"
+      },
+      {
+        "label": "Protocol",
+        "value": "Zigbee"
+      },
+      {
+        "label": "Power",
+        "value": "120V or 277V AC, 60Hz"
+      },
+      {
+        "label": "General/resistive load",
+        "value": "1800W / 15A"
+      },
+      {
+        "label": "Lighting load",
+        "value": "960W incandescent, 600W LED/CFL at 120V"
+      },
+      {
+        "label": "Motor load",
+        "value": "1/2 HP stated"
+      },
+      {
+        "label": "Humidity",
+        "value": "Built-in, \u00b15% guide"
+      },
+      {
+        "label": "Neutral",
+        "value": "Required"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Inovelli Blue Series On/Off Switch official product page",
+        "url": "https://inovelli.com/products/blue-series-smart-on-off-switch-w-humidity-sensor",
+        "official": true
+      },
+      {
+        "title": "Inovelli Blue Series On/Off manual",
+        "url": "https://help.inovelli.com/en/articles/10253399-blue-series-on-off-switch-manual",
+        "official": true
+      },
+      {
+        "title": "Inovelli Edge Drivers official list",
+        "url": "https://help.inovelli.com/en/articles/8208104-edge-drivers-smartthings",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://inovelli.com/cdn/shop/files/Blue2-1-White_105d8571-c711-4ce3-9bea-a9eada21b052.jpg?v=1712609857&width=2048",
+      "alt": "Inovelli Blue Series On/Off Switch",
+      "sourceUrl": "https://inovelli.com/products/blue-series-smart-on-off-switch-w-humidity-sensor"
+    }
+  },
+  {
+    "slug": "inovelli-blue-series-fan-switch",
+    "title": "Inovelli Blue Series Fan Switch",
+    "brandSlug": "inovelli",
+    "productTypeSlug": "smart-switch",
+    "modelNumber": "VZM35-SN",
+    "summary": "We recommend the Inovelli Blue Series Fan Switch as our pick for Zigbee speed control of a compatible AC ceiling or exhaust fan, provided total load is within 2.5A, no more than two fans are on the switch, and the fan is not a listed incompatible model. We would choose the Blue canopy module instead where fan and light need separate control from the canopy.",
+    "ecosystems": [
+      "smartthings",
+      "home-assistant"
+    ],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "US",
+      "CA"
+    ],
+    "compatibilityNotes": "Blue Series is Zigbee: it needs a compatible Zigbee hub/coordinator (for example SmartThings with Inovelli Edge Driver or Home Assistant Zigbee), not a Thread/Matter or Z-Wave hub. Check gang-box depth, wire fill, line/load/neutral/ground identification and faceplate fit before ordering; Inovelli does not give wiring advice outside its schematics, so use a qualified electrician if unsure. Advanced features are firmware-built and only accessible if the hub/platform supports them. AC motors only; DC motors are not supported and it is not for lighting loads. Inovelli lists current incompatibility with Broan/NuTone 696-R02 and 688-K fans. Neutral is recommended and mandatory in certain installations per manual, so the exact wiring layout decides. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible Zigbee hub/coordinator",
+      "AC fan motor confirmed, not DC",
+      "Total load within 2.5A, max two fans",
+      "Neutral/layout checked against schematics",
+      "Box depth/wire fill checked"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our Zigbee AC fan-speed pick",
+      "recommendation": "We recommend the Inovelli Blue Series Fan Switch as our pick for Zigbee speed control of a compatible AC ceiling or exhaust fan, provided total load is within 2.5A, no more than two fans are on the switch, and the fan is not a listed incompatible model. We would choose the Blue canopy module instead where fan and light need separate control from the canopy.",
+      "bestFor": [
+        "AC ceiling fans without separate light control",
+        "Compatible exhaust fans",
+        "Zigbee homes"
+      ],
+      "notFor": [
+        "DC motor fans",
+        "Lighting loads",
+        "Broan/NuTone 696-R02 or 688-K"
+      ]
+    },
+    "strengths": [
+      "2.5A maximum, up to two fans stated",
+      "Ceiling/exhaust fan modes",
+      "Zigbee scene/binding paths where supported",
+      "LED notifications"
+    ],
+    "considerations": [
+      "AC-only and model incompatibilities",
+      "Neutral mandatory in some layouts",
+      "Fan light needs separate control"
+    ],
+    "faqs": [
+      {
+        "question": "Can it run a DC fan?",
+        "answer": "No. AC motors only; DC motors are not supported."
+      },
+      {
+        "question": "How many fans?",
+        "answer": "No more than two, and total load must stay within 2.5A."
+      },
+      {
+        "question": "Which fans are incompatible?",
+        "answer": "Inovelli lists Broan/NuTone 696-R02 and 688-K as currently incompatible."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "VZM35-SN"
+      },
+      {
+        "label": "Protocol",
+        "value": "Zigbee, 2.4 GHz"
+      },
+      {
+        "label": "Power",
+        "value": "120V AC, 60Hz"
+      },
+      {
+        "label": "Maximum load",
+        "value": "2.5A, no more than 2 fans"
+      },
+      {
+        "label": "Motor type",
+        "value": "AC only; DC not supported"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "32-95 F (0-35 C)"
+      },
+      {
+        "label": "Range",
+        "value": "Up to 100 m line of sight stated"
+      },
+      {
+        "label": "Neutral",
+        "value": "Recommended; mandatory in certain installations"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Inovelli Blue Series Fan Switch official product page",
+        "url": "https://inovelli.com/products/blue-series-fan-switch-zigbee-3-0",
+        "official": true
+      },
+      {
+        "title": "Inovelli Edge Drivers official list",
+        "url": "https://help.inovelli.com/en/articles/8208104-edge-drivers-smartthings",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://community.inovelli.com/uploads/default/original/2X/d/d4ee9bb4ae16fe417fac1746365557eb5f0b9b06.png",
+      "alt": "Inovelli Blue Series Fan Switch",
+      "sourceUrl": "https://inovelli.com/products/blue-series-fan-switch-zigbee-3-0"
+    }
+  },
+  {
+    "slug": "inovelli-blue-series-fan-light-canopy-module",
+    "title": "Inovelli Blue Series Fan/Light Canopy Module",
+    "brandSlug": "inovelli",
+    "productTypeSlug": "home-automation-device",
+    "modelNumber": "VZM36",
+    "summary": "We recommend the Inovelli Blue Series Fan/Light Canopy Module as our pick where an AC fan and its light must be controlled separately in a Zigbee home, because Inovelli documents individual fan-speed and light-dim endpoints. We would choose the Blue Fan Switch instead where only fan speed at the wall is needed.",
+    "ecosystems": [
+      "smartthings",
+      "home-assistant"
+    ],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "US",
+      "CA"
+    ],
+    "compatibilityNotes": "Blue Series is Zigbee: it needs a compatible Zigbee hub/coordinator (for example SmartThings with Inovelli Edge Driver or Home Assistant Zigbee), not a Thread/Matter or Z-Wave hub. Check gang-box depth, wire fill, line/load/neutral/ground identification and faceplate fit before ordering; Inovelli does not give wiring advice outside its schematics, so use a qualified electrician if unsure. Advanced features are firmware-built and only accessible if the hub/platform supports them. AC motors only; DC not supported. Module needs constant 120V power with line and neutral in the canopy, canopy space for module/wiring/antenna, fan load within 1.2A and light within 300W incandescent/150W LED/100W CFL. A retained wall switch must not cut its power; binding to a Blue switch needs hub/firmware support. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible Zigbee hub/coordinator",
+      "Constant 120V line plus neutral in canopy",
+      "AC fan within 1.2A",
+      "Light within stated wattage",
+      "Canopy space and antenna placement checked"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our Zigbee separate fan-and-light pick",
+      "recommendation": "We recommend the Inovelli Blue Series Fan/Light Canopy Module as our pick where an AC fan and its light must be controlled separately in a Zigbee home, because Inovelli documents individual fan-speed and light-dim endpoints. We would choose the Blue Fan Switch instead where only fan speed at the wall is needed.",
+      "bestFor": [
+        "Fan plus light kit on one circuit",
+        "Zigbee binding with Blue switch",
+        "Pull-chain fans needing smart control"
+      ],
+      "notFor": [
+        "DC motor fans",
+        "No neutral/constant power in canopy",
+        "Canopy with no module space"
+      ]
+    },
+    "strengths": [
+      "Individual fan and light control",
+      "1.2A fan / 150W LED light stated",
+      "Zigbee binding endpoints documented",
+      "Leading/trailing edge light dimming parameters"
+    ],
+    "considerations": [
+      "Canopy fitting and constant power are mandatory",
+      "AC-only",
+      "Wall-switch power plan required"
+    ],
+    "faqs": [
+      {
+        "question": "Can it run a DC fan?",
+        "answer": "No. AC motors only."
+      },
+      {
+        "question": "Does it need constant power?",
+        "answer": "Yes. Inovelli wiring guidance says the module needs constant 120V power or it cannot communicate."
+      },
+      {
+        "question": "What are the load limits?",
+        "answer": "Fan 1.2A; light 300W incandescent, 150W LED, 100W CFL."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "VZM36"
+      },
+      {
+        "label": "Protocol",
+        "value": "Zigbee, 2.4 GHz"
+      },
+      {
+        "label": "Power",
+        "value": "120V AC, 60Hz, constant power"
+      },
+      {
+        "label": "Fan load",
+        "value": "1.2A maximum"
+      },
+      {
+        "label": "Light load",
+        "value": "300W incandescent, 150W LED, 100W CFL"
+      },
+      {
+        "label": "Motor type",
+        "value": "AC only; DC not supported"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "32-95 F (0-35 C)"
+      },
+      {
+        "label": "Neutral",
+        "value": "Line and neutral required in canopy"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Inovelli Blue Series Canopy Module official product page",
+        "url": "https://inovelli.com/products/zigbee-blue-series-smart-fan-light-canopy-module",
+        "official": true
+      },
+      {
+        "title": "Inovelli Blue Series Canopy manual",
+        "url": "https://help.inovelli.com/en/articles/8553458-blue-series-fan-light-canopy-module-manual",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://inovelli.com/cdn/shop/files/Canopy_Module_Front_and_Side_View_Template.jpg?v=1712444997&width=3000",
+      "alt": "Inovelli Blue Series Fan/Light Canopy Module",
+      "sourceUrl": "https://inovelli.com/products/zigbee-blue-series-smart-fan-light-canopy-module"
+    }
+  },
+  {
+    "slug": "inovelli-white-series-on-off-switch",
+    "title": "Inovelli White Series On/Off Switch",
+    "brandSlug": "inovelli",
+    "productTypeSlug": "smart-switch",
+    "modelNumber": "VTM30-SN",
+    "summary": "We recommend the Inovelli White Series On/Off Switch as our pick for a Matter-over-Thread on/off load where a neutral wire is present and the platform exposes the features you need. We would choose the White dimmer route Inovelli suggests instead for a non-neutral lighting box, and not this switch without neutral.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Matter",
+      "Thread"
+    ],
+    "countriesAvailable": [
+      "US",
+      "CA"
+    ],
+    "compatibilityNotes": "White Series is Matter over Thread: it needs a Matter controller and Thread border router, and platform fan/feature profile support varies; check the exact platform before buying. Check gang-box depth, wire fill, line/load/neutral/ground identification and faceplate fit before ordering; Inovelli does not give wiring advice outside its schematics, so use a qualified electrician if unsure. Advanced features are firmware-built and only accessible if the hub/platform supports them. Neutral wire is required; it does not work without one. Product-page and manual load figures differ (page: 1500W general, 300W LED/CFL; manual: 1800W general, 600W LED/CFL), so use the lower figure until Inovelli confirms for your exact unit/firmware. Humidity feature exposure depends on platform. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Matter controller plus Thread border router",
+      "Neutral wire mandatory",
+      "Load within lower stated ratings until confirmed",
+      "Box depth/wire fill checked",
+      "Platform feature support verified"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our Matter on/off pick where neutral exists",
+      "recommendation": "We recommend the Inovelli White Series On/Off Switch as our pick for a Matter-over-Thread on/off load where a neutral wire is present and the platform exposes the features you need. We would choose the White dimmer route Inovelli suggests instead for a non-neutral lighting box, and not this switch without neutral.",
+      "bestFor": [
+        "Matter/Thread homes",
+        "Humidity-sensing on/off loads",
+        "Non-dimmable loads within rating"
+      ],
+      "notFor": [
+        "Non-neutral boxes",
+        "Dimming",
+        "Platforms not exposing needed features"
+      ]
+    },
+    "strengths": [
+      "Matter over Thread",
+      "Built-in humidity sensor",
+      "Scene/LED/energy features where platform supports",
+      "120V or 277V stated"
+    ],
+    "considerations": [
+      "Neutral mandatory",
+      "Page/manual load figures differ",
+      "Matter feature exposure varies"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need neutral?",
+        "answer": "Yes. Inovelli states a neutral wire is required and it cannot work without one."
+      },
+      {
+        "question": "Which load figure should I use?",
+        "answer": "Use the lower product-page figures (1500W general, 300W LED/CFL) until Inovelli confirms, because the manual states higher figures."
+      },
+      {
+        "question": "What hub does it need?",
+        "answer": "A Matter controller with Thread border router; White is not Zigbee or Z-Wave."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "VTM30-SN"
+      },
+      {
+        "label": "Protocol",
+        "value": "Matter over Thread, 2.4 GHz"
+      },
+      {
+        "label": "Power",
+        "value": "120V or 277V AC, 60Hz"
+      },
+      {
+        "label": "General load",
+        "value": "1500W page / 1800W manual - use lower"
+      },
+      {
+        "label": "Lighting load",
+        "value": "960W incandescent 120V; LED/CFL 300W page / 600W manual"
+      },
+      {
+        "label": "Humidity",
+        "value": "Built-in sensor"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "32-95 F (0-35 C)"
+      },
+      {
+        "label": "Neutral",
+        "value": "Required"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Inovelli White Series On/Off official product page",
+        "url": "https://inovelli.com/products/thread-matter-white-series-smart-on-off-switch-w-humidity",
+        "official": true
+      },
+      {
+        "title": "Inovelli White Series On/Off manual",
+        "url": "https://help.inovelli.com/en/articles/12566697-white-series-on-off-switch-manual",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://inovelli.com/cdn/shop/files/White2-1-White.jpg?v=1712611426&width=2048",
+      "alt": "Inovelli White Series On/Off Switch",
+      "sourceUrl": "https://inovelli.com/products/thread-matter-white-series-smart-on-off-switch-w-humidity"
+    }
+  },
+  {
+    "slug": "inovelli-white-series-fan-switch",
+    "title": "Inovelli White Series Fan Switch",
+    "brandSlug": "inovelli",
+    "productTypeSlug": "smart-switch",
+    "modelNumber": "VTM35-SN",
+    "summary": "We recommend the Inovelli White Series Fan Switch as our pick for Matter-over-Thread speed control of a compatible AC fan, provided your platform supports the Matter fan profile and the fan is not a listed incompatible model. We would choose the White canopy module instead where fan and light need separate canopy control, and avoid Amazon Echo for this switch because Inovelli says Echo does not support the Matter fan profile at this time.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Matter",
+      "Thread"
+    ],
+    "countriesAvailable": [
+      "US",
+      "CA"
+    ],
+    "compatibilityNotes": "White Series is Matter over Thread: it needs a Matter controller and Thread border router, and platform fan/feature profile support varies; check the exact platform before buying. Check gang-box depth, wire fill, line/load/neutral/ground identification and faceplate fit before ordering; Inovelli does not give wiring advice outside its schematics, so use a qualified electrician if unsure. Advanced features are firmware-built and only accessible if the hub/platform supports them. AC motors only, DC and lighting not supported, 2.5A maximum and no more than two fans. Non-neutral use has limitations including no exhaust-fan use and reduced speed function per Inovelli guidance; neutral is recommended/mandatory in certain layouts. Broan/NuTone 696-R02 and 688-K are listed incompatible. Amazon Echo is not compatible due to Matter fan profile. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Matter controller plus Thread border router with fan profile",
+      "AC fan confirmed, not DC/lighting",
+      "Load within 2.5A, max two fans",
+      "Neutral/layout checked",
+      "Box depth/wire fill checked"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our Matter AC fan-speed pick, platform permitting",
+      "recommendation": "We recommend the Inovelli White Series Fan Switch as our pick for Matter-over-Thread speed control of a compatible AC fan, provided your platform supports the Matter fan profile and the fan is not a listed incompatible model. We would choose the White canopy module instead where fan and light need separate canopy control, and avoid Amazon Echo for this switch because Inovelli says Echo does not support the Matter fan profile at this time.",
+      "bestFor": [
+        "Matter fan-profile platforms",
+        "AC ceiling fans",
+        "Thread homes"
+      ],
+      "notFor": [
+        "Amazon Echo control",
+        "DC fans or lighting",
+        "Broan/NuTone 696-R02 or 688-K"
+      ]
+    },
+    "strengths": [
+      "Matter over Thread fan control",
+      "2.5A, up to two fans stated",
+      "Ceiling/exhaust modes where layout permits",
+      "LED notifications"
+    ],
+    "considerations": [
+      "Platform fan profile is decisive",
+      "Non-neutral limitations",
+      "Listed fan incompatibilities"
+    ],
+    "faqs": [
+      {
+        "question": "Does it work with Amazon Echo?",
+        "answer": "Inovelli says no at this time because Echo does not support the Matter fan profile."
+      },
+      {
+        "question": "Can it run a DC fan or light?",
+        "answer": "No. AC fan motors only; not rated for DC motors or lighting."
+      },
+      {
+        "question": "Does it need neutral?",
+        "answer": "Neutral is recommended and required for full/exhaust functions; non-neutral use is limited."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "VTM35-SN"
+      },
+      {
+        "label": "Protocol",
+        "value": "Matter over Thread, 2.4 GHz"
+      },
+      {
+        "label": "Power",
+        "value": "120V AC, 60Hz"
+      },
+      {
+        "label": "Maximum load",
+        "value": "2.5A, no more than 2 fans"
+      },
+      {
+        "label": "Motor type",
+        "value": "AC only; DC/lighting not supported"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "32-95 F (0-35 C)"
+      },
+      {
+        "label": "Range",
+        "value": "Up to 100 m line of sight stated"
+      },
+      {
+        "label": "Platform limit",
+        "value": "Amazon Echo not compatible per Inovelli"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Inovelli White Series Fan Switch official product page",
+        "url": "https://inovelli.com/products/thread-matter-white-series-smart-fan-switch-3-speed-ceiling-on-off-exhaust",
+        "official": true
+      },
+      {
+        "title": "Inovelli White Series Fan Switch manual",
+        "url": "https://help.inovelli.com/en/articles/10262447-white-series-fan-switch-manual",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://inovelli.com/cdn/shop/files/WhiteFan-LightCanopyModuleandSwitchHero.jpg?v=1712612910&width=2048",
+      "alt": "Inovelli White Series Fan Switch",
+      "sourceUrl": "https://inovelli.com/products/thread-matter-white-series-smart-fan-switch-3-speed-ceiling-on-off-exhaust"
+    }
+  },
+  {
+    "slug": "inovelli-white-series-fan-light-canopy-module",
+    "title": "Inovelli White Series Fan/Light Canopy Module",
+    "brandSlug": "inovelli",
+    "productTypeSlug": "home-automation-device",
+    "modelNumber": "VTM36",
+    "summary": "We recommend the Inovelli White Series Fan/Light Canopy Module as our pick where an AC fan and light need separate Matter-over-Thread control, provided the platform supports the fan profile and canopy wiring gives constant power with neutral. We would choose the White Fan Switch instead for wall fan-speed control only, and avoid Amazon Echo because Inovelli says it does not support the Matter fan profile for this module.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Matter",
+      "Thread"
+    ],
+    "countriesAvailable": [
+      "US",
+      "CA"
+    ],
+    "compatibilityNotes": "White Series is Matter over Thread: it needs a Matter controller and Thread border router, and platform fan/feature profile support varies; check the exact platform before buying. Check gang-box depth, wire fill, line/load/neutral/ground identification and faceplate fit before ordering; Inovelli does not give wiring advice outside its schematics, so use a qualified electrician if unsure. Advanced features are firmware-built and only accessible if the hub/platform supports them. AC motors only; DC not supported. Needs constant 120V line plus neutral in canopy, space for module/wiring, fan within 1.2A and light within 300W incandescent/150W LED/100W CFL. Inovelli lists Apple, Google, SmartThings, Homey, Home Assistant (Thread border router required, Amazon Echos not approved) and Hubitat excluding C-4, with feature conditions; Echo is not compatible for fan profile. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Matter controller plus Thread border router with fan profile",
+      "Constant 120V line plus neutral in canopy",
+      "AC fan within 1.2A",
+      "Light within stated wattage",
+      "Canopy space checked"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our Matter separate fan-and-light pick",
+      "recommendation": "We recommend the Inovelli White Series Fan/Light Canopy Module as our pick where an AC fan and light need separate Matter-over-Thread control, provided the platform supports the fan profile and canopy wiring gives constant power with neutral. We would choose the White Fan Switch instead for wall fan-speed control only, and avoid Amazon Echo because Inovelli says it does not support the Matter fan profile for this module.",
+      "bestFor": [
+        "Fan plus light kit",
+        "Apple/Google/SmartThings/Home Assistant Thread setups",
+        "Separate fan/light endpoints"
+      ],
+      "notFor": [
+        "DC fans",
+        "Amazon Echo fan control",
+        "No constant power/neutral in canopy"
+      ]
+    },
+    "strengths": [
+      "Individual fan speed and light dim",
+      "Matter over Thread",
+      "1.2A fan / 150W LED light stated",
+      "Leading/trailing edge dimming where platform supports"
+    ],
+    "considerations": [
+      "Fan profile support varies",
+      "Constant power/canopy fit mandatory",
+      "AC-only"
+    ],
+    "faqs": [
+      {
+        "question": "Does it work with Echo?",
+        "answer": "Inovelli says this module is not compatible with Amazon Echo because the platform does not support the Matter fan profile at this time."
+      },
+      {
+        "question": "Can it run a DC fan?",
+        "answer": "No. AC motors only."
+      },
+      {
+        "question": "What power does it need?",
+        "answer": "Constant 120V line and neutral in the canopy."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "VTM36"
+      },
+      {
+        "label": "Protocol",
+        "value": "Matter over Thread, 2.4 GHz"
+      },
+      {
+        "label": "Power",
+        "value": "120V AC, 60Hz, constant power"
+      },
+      {
+        "label": "Fan load",
+        "value": "1.2A maximum"
+      },
+      {
+        "label": "Light load",
+        "value": "300W incandescent, 150W LED, 100W CFL"
+      },
+      {
+        "label": "Motor type",
+        "value": "AC only; DC not supported"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "32-95 F (0-35 C)"
+      },
+      {
+        "label": "Neutral",
+        "value": "Required in canopy"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Inovelli White Series Canopy Module official product page",
+        "url": "https://inovelli.com/products/thread-matter-white-series-smart-fan-light-canopy-module",
+        "official": true
+      },
+      {
+        "title": "Inovelli White Series Canopy manual",
+        "url": "https://help.inovelli.com/en/articles/10826375-white-series-fan-light-canopy-module-manual",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://inovelli.com/cdn/shop/files/White_Series_Canopy_Module_Front_and_Side_View_Template.jpg?v=1712461550&width=3000",
+      "alt": "Inovelli White Series Fan/Light Canopy Module",
+      "sourceUrl": "https://inovelli.com/products/thread-matter-white-series-smart-fan-light-canopy-module"
+    }
+  },
+  {
+    "slug": "inovelli-red-series-smart-dimmer",
+    "title": "Inovelli Red Series Smart Dimmer",
+    "brandSlug": "inovelli",
+    "productTypeSlug": "smart-dimmer",
+    "modelNumber": "VZW31-SN",
+    "summary": "We recommend the Inovelli Red Series Smart Dimmer as our pick for a North American Z-Wave home wanting a 2-in-1 dimmer/on-off switch with scene and LED features, provided the lighting load and gang-box derating are respected. We would choose the Blue 2-in-1 instead in a Zigbee home and the White dimmer in a Matter/Thread home.",
+    "ecosystems": [
+      "smartthings",
+      "home-assistant"
+    ],
+    "protocols": [
+      "Z-Wave 800 Series"
+    ],
+    "countriesAvailable": [
+      "US",
+      "CA"
+    ],
+    "compatibilityNotes": "Red Series is Z-Wave 800 Series: it needs a compatible Z-Wave controller/hub on the correct regional frequency (North American 908.42 MHz where stated; US/Canada installation), not Zigbee or Thread. A controller for another Z-Wave region is not compatible. Check gang-box depth, wire fill, line/load/neutral/ground identification and faceplate fit before ordering; Inovelli does not give wiring advice outside its schematics, so use a qualified electrician if unsure. Advanced features are firmware-built and only accessible if the hub/platform supports them. Lighting only, not fans/motors/outlets/transformers. Non-neutral requires a bypass at the fixture; neutral is recommended and mandatory in certain installations. Maximum incandescent load derates by gang count: 600W single, 500W double, 400W triple; 300W LED, 150W CFL. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible North American Z-Wave controller",
+      "Neutral preferred; bypass if non-neutral",
+      "Lighting load within gang-derated rating",
+      "Box depth/wire fill checked",
+      "Hub support for scenes/parameters"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our Z-Wave 2-in-1 dimmer pick",
+      "recommendation": "We recommend the Inovelli Red Series Smart Dimmer as our pick for a North American Z-Wave home wanting a 2-in-1 dimmer/on-off switch with scene and LED features, provided the lighting load and gang-box derating are respected. We would choose the Blue 2-in-1 instead in a Zigbee home and the White dimmer in a Matter/Thread home.",
+      "bestFor": [
+        "Z-Wave 800 homes",
+        "Dimmable lighting",
+        "Scene/LED notification users"
+      ],
+      "notFor": [
+        "Fans/motors/outlets",
+        "Wrong-region Z-Wave controllers",
+        "Non-neutral without bypass"
+      ]
+    },
+    "strengths": [
+      "Z-Wave 800 Series, 908.42 MHz stated",
+      "Dimmer or on/off mode",
+      "Non-neutral with bypass",
+      "Multi-way options per schematics"
+    ],
+    "considerations": [
+      "Gang derating must be applied",
+      "Bypass may still help flicker/low-load issues",
+      "Hub decides advanced feature access"
+    ],
+    "faqs": [
+      {
+        "question": "What frequency/region?",
+        "answer": "Inovelli states 908.42 MHz for this North American model; a different-region Z-Wave controller is not compatible."
+      },
+      {
+        "question": "Does it need neutral?",
+        "answer": "Recommended; non-neutral works only with a bypass at the fixture and some layouts require neutral."
+      },
+      {
+        "question": "Can it control a fan?",
+        "answer": "No, lighting loads only within rating."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "VZW31-SN"
+      },
+      {
+        "label": "Protocol",
+        "value": "Z-Wave 800 Series"
+      },
+      {
+        "label": "Frequency",
+        "value": "908.42 MHz stated"
+      },
+      {
+        "label": "Power",
+        "value": "120V AC, 60Hz"
+      },
+      {
+        "label": "Maximum load",
+        "value": "600W single/500W double/400W triple incandescent, 300W LED, 150W CFL"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "32-95 F (0-35 C)"
+      },
+      {
+        "label": "Range",
+        "value": "Up to 100 m line of sight stated"
+      },
+      {
+        "label": "Neutral",
+        "value": "Recommended; non-neutral needs bypass"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Inovelli Red Series Smart Dimmer official product page",
+        "url": "https://inovelli.com/products/z-wave-800-red-series-smart-2-1-on-off-dimmer-switch",
+        "official": true
+      },
+      {
+        "title": "Inovelli Edge Drivers official list",
+        "url": "https://help.inovelli.com/en/articles/8208104-edge-drivers-smartthings",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://inovelli.com/cdn/shop/files/Red2-1-Grey.jpg?v=1712610923&width=2048",
+      "alt": "Inovelli Red Series Smart Dimmer",
+      "sourceUrl": "https://inovelli.com/products/z-wave-800-red-series-smart-2-1-on-off-dimmer-switch"
+    }
+  },
+  {
+    "slug": "inovelli-red-series-mmwave-dimmer",
+    "title": "Inovelli Red Series mmWave Dimmer",
+    "brandSlug": "inovelli",
+    "productTypeSlug": "smart-dimmer",
+    "modelNumber": "VZW32-SN",
+    "summary": "We recommend the Inovelli Red Series mmWave Dimmer as our pick for a North American Z-Wave room where in-switch presence sensing is the deciding feature, because Inovelli documents Z-Wave 800, mmWave presence, energy monitoring and leading/trailing-edge dimming. We would choose the Blue mmWave Dimmer instead in a Zigbee home.",
+    "ecosystems": [
+      "smartthings",
+      "home-assistant"
+    ],
+    "protocols": [
+      "Z-Wave 800 Series"
+    ],
+    "countriesAvailable": [
+      "US",
+      "CA"
+    ],
+    "compatibilityNotes": "Red Series is Z-Wave 800 Series: it needs a compatible Z-Wave controller/hub on the correct regional frequency (North American 908.42 MHz where stated; US/Canada installation), not Zigbee or Thread. A controller for another Z-Wave region is not compatible. Check gang-box depth, wire fill, line/load/neutral/ground identification and faceplate fit before ordering; Inovelli does not give wiring advice outside its schematics, so use a qualified electrician if unsure. Advanced features are firmware-built and only accessible if the hub/platform supports them. Lighting only; not fans, outlets, inductive/motor loads, ballasts or transformers. Non-neutral requires bypass, multi-way non-neutral needs Aux, and energy monitoring is unavailable non-neutral. Multi-way is Aux-only or another mmWave via Z-Wave associations/multi-taps. Note Inovelli's product page lists signal frequency as 2.4GHz, which conflicts with Z-Wave operation, so verify regional frequency with Inovelli before purchase; do not assume another region works. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible North American Z-Wave controller",
+      "Neutral preferred; bypass if non-neutral",
+      "Lighting load within 600W incandescent/300W LED/150W CFL",
+      "Box depth/wire fill checked",
+      "Hub support for mmWave/associations"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our Z-Wave presence-dimmer pick",
+      "recommendation": "We recommend the Inovelli Red Series mmWave Dimmer as our pick for a North American Z-Wave room where in-switch presence sensing is the deciding feature, because Inovelli documents Z-Wave 800, mmWave presence, energy monitoring and leading/trailing-edge dimming. We would choose the Blue mmWave Dimmer instead in a Zigbee home.",
+      "bestFor": [
+        "Z-Wave presence-based lighting",
+        "Still-occupant rooms",
+        "Scene/LED users"
+      ],
+      "notFor": [
+        "Fans/outlets/transformers",
+        "Wrong-region Z-Wave",
+        "Non-neutral without bypass"
+      ]
+    },
+    "strengths": [
+      "Z-Wave 800 Series",
+      "mmWave presence/motion sensing",
+      "Energy monitoring where neutral/hub support",
+      "Leading/trailing edge dimming"
+    ],
+    "considerations": [
+      "Page frequency listing conflicts; verify region",
+      "mmWave max range about 19.7 ft stated in manual",
+      "Hub support decides features"
+    ],
+    "faqs": [
+      {
+        "question": "Which hub does it need?",
+        "answer": "A compatible Z-Wave controller on the correct North American frequency; verify before buying because the product page frequency listing appears erroneous."
+      },
+      {
+        "question": "Does it need neutral?",
+        "answer": "Non-neutral is possible only with a bypass; energy monitoring is then unavailable."
+      },
+      {
+        "question": "Can it control fans or outlets?",
+        "answer": "No. Lighting only, not inductive/motor loads."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "VZW32-SN"
+      },
+      {
+        "label": "Protocol",
+        "value": "Z-Wave 800 Series"
+      },
+      {
+        "label": "Power",
+        "value": "120V AC, 60Hz"
+      },
+      {
+        "label": "Maximum load",
+        "value": "600W incandescent, 300W LED, 150W CFL"
+      },
+      {
+        "label": "mmWave",
+        "value": "2T2R sensor, max range about 19.7 ft stated"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "32-95 F (0-35 C)"
+      },
+      {
+        "label": "Range",
+        "value": "Up to 100 m line of sight stated"
+      },
+      {
+        "label": "Neutral",
+        "value": "Recommended; non-neutral needs bypass"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Inovelli Red Series mmWave Dimmer official product page",
+        "url": "https://inovelli.com/products/zwave-800-red-series-mmwave-presence-sensor-smart-dimmer-switch",
+        "official": true
+      },
+      {
+        "title": "Inovelli Red Series mmWave manual",
+        "url": "https://help.inovelli.com/en/articles/8808909-red-series-mmwave-presence-dimmer-switch-manual",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://inovelli.com/cdn/shop/files/Inovelli_Red_Series_mmWave_Right_Facing_Hero.jpg?v=1712447987&width=3840",
+      "alt": "Inovelli Red Series mmWave Dimmer",
+      "sourceUrl": "https://inovelli.com/products/zwave-800-red-series-mmwave-presence-sensor-smart-dimmer-switch"
+    }
+  },
+  {
+    "slug": "inovelli-red-series-on-off-switch",
+    "title": "Inovelli Red Series On/Off Switch",
+    "brandSlug": "inovelli",
+    "productTypeSlug": "smart-switch",
+    "modelNumber": "VZW30-SN",
+    "summary": "We recommend the Inovelli Red Series On/Off Switch as our pick for a North American Z-Wave on/off load with humidity-rise automations, provided neutral is present, load is within rating and the exact fan model is not listed incompatible. We would choose the Red dimmer instead for dimmable lighting.",
+    "ecosystems": [
+      "smartthings",
+      "home-assistant"
+    ],
+    "protocols": [
+      "Z-Wave 800 Series"
+    ],
+    "countriesAvailable": [
+      "US",
+      "CA"
+    ],
+    "compatibilityNotes": "Red Series is Z-Wave 800 Series: it needs a compatible Z-Wave controller/hub on the correct regional frequency (North American 908.42 MHz where stated; US/Canada installation), not Zigbee or Thread. A controller for another Z-Wave region is not compatible. Check gang-box depth, wire fill, line/load/neutral/ground identification and faceplate fit before ordering; Inovelli does not give wiring advice outside its schematics, so use a qualified electrician if unsure. Advanced features are firmware-built and only accessible if the hub/platform supports them. Neutral is mandatory; it does not work non-neutral. Humidity is \u00b15% guide for rapid-rise automations. Current incompatibility with Broan/NuTone 696-R02 and 688-K fans is listed. Product page lists signal as 2.4GHz, conflicting with Z-Wave, so verify North American regional frequency with Inovelli before purchase. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible North American Z-Wave controller",
+      "Neutral wire mandatory",
+      "Load within ratings",
+      "Exact fan model checked",
+      "Box depth/wire fill checked"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our Z-Wave on/off pick where neutral exists",
+      "recommendation": "We recommend the Inovelli Red Series On/Off Switch as our pick for a North American Z-Wave on/off load with humidity-rise automations, provided neutral is present, load is within rating and the exact fan model is not listed incompatible. We would choose the Red dimmer instead for dimmable lighting.",
+      "bestFor": [
+        "Z-Wave on/off loads",
+        "Humidity-rise automations",
+        "General/motor loads within rating"
+      ],
+      "notFor": [
+        "Non-neutral boxes",
+        "Dimming",
+        "Broan/NuTone 696-R02 or 688-K fans"
+      ]
+    },
+    "strengths": [
+      "Z-Wave 800 Series",
+      "Humidity sensing",
+      "1800W general / 15A resistive / 1/2 HP stated",
+      "Scene/LED features where hub supports"
+    ],
+    "considerations": [
+      "Neutral mandatory",
+      "Humidity guide only",
+      "Listed fan incompatibility and page frequency error to verify"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need neutral?",
+        "answer": "Yes, mandatory; non-neutral setups do not work."
+      },
+      {
+        "question": "How accurate is humidity?",
+        "answer": "\u00b15% guide, intended for rapid-rise automations."
+      },
+      {
+        "question": "Which fans are incompatible?",
+        "answer": "Broan/NuTone 696-R02 and 688-K are listed as currently incompatible."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "VZW30-SN"
+      },
+      {
+        "label": "Protocol",
+        "value": "Z-Wave 800 Series"
+      },
+      {
+        "label": "Power",
+        "value": "120V or 277V AC, 60Hz"
+      },
+      {
+        "label": "General/resistive load",
+        "value": "1800W / 15A"
+      },
+      {
+        "label": "Lighting load",
+        "value": "960W incandescent, 600W LED/CFL at 120V"
+      },
+      {
+        "label": "Motor load",
+        "value": "1/2 HP stated"
+      },
+      {
+        "label": "Humidity",
+        "value": "Built-in, \u00b15% guide"
+      },
+      {
+        "label": "Neutral",
+        "value": "Required"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Inovelli Red Series On/Off official product page",
+        "url": "https://inovelli.com/products/red-series-z-wave-smart-on-off-switch",
+        "official": true
+      },
+      {
+        "title": "Inovelli Red Series On/Off manual",
+        "url": "https://help.inovelli.com/en/articles/13639552-red-series-on-off-switch-manual",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://inovelli.com/cdn/shop/files/Red2-1-Black.jpg?v=1712610923&width=2048",
+      "alt": "Inovelli Red Series On/Off Switch",
+      "sourceUrl": "https://inovelli.com/products/red-series-z-wave-smart-on-off-switch"
+    }
+  },
+  {
+    "slug": "inovelli-aux-add-on-switch",
+    "title": "Inovelli Aux/Add-On Switch",
+    "brandSlug": "inovelli",
+    "productTypeSlug": "smart-switch",
+    "modelNumber": "AUX01",
+    "summary": "We recommend the Inovelli Aux/Add-On Switch as our pick for the second location in a multi-way setup with a compatible Inovelli smart switch, because Inovelli documents it mimicking the smart switch for on/off, dimming and scene control on certain models. We would choose a second smart switch instead only where the exact Inovelli schematics and hub binding/scene route support it.",
+    "ecosystems": [],
+    "protocols": [],
+    "countriesAvailable": [
+      "US",
+      "CA"
+    ],
+    "compatibilityNotes": "Non-smart wired accessory: it has no Zigbee, Thread/Matter or Z-Wave radio and does nothing alone. It must be wired to a compatible Inovelli smart switch and that switch programmed for Aux operation where required; exact smart-switch model, neutral/non-neutral layout, traveler wiring and box depth are mandatory checks. Check gang-box depth, wire fill, line/load/neutral/ground identification and faceplate fit before ordering; Inovelli does not give wiring advice outside its schematics, so use a qualified electrician if unsure. Advanced features are firmware-built and only accessible if the hub/platform supports them. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible Inovelli smart switch at main location",
+      "Multi-way wiring per exact schematics",
+      "Smart switch programmed for Aux where required",
+      "Box depth/wire fill checked",
+      "Load controlled by smart switch within its rating"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our multi-way second-location pick",
+      "recommendation": "We recommend the Inovelli Aux/Add-On Switch as our pick for the second location in a multi-way setup with a compatible Inovelli smart switch, because Inovelli documents it mimicking the smart switch for on/off, dimming and scene control on certain models. We would choose a second smart switch instead only where the exact Inovelli schematics and hub binding/scene route support it.",
+      "bestFor": [
+        "3-way/4-way with compatible Inovelli switch",
+        "Dimming/scene mimicry where supported",
+        "Matching paddle look"
+      ],
+      "notFor": [
+        "Standalone load control",
+        "Smart-home radio features alone",
+        "Unlisted smart-switch pairings"
+      ]
+    },
+    "strengths": [
+      "Mimics compatible smart switch behaviour",
+      "Scene control on certain Blue/Red models",
+      "No hub pairing for the Aux itself",
+      "Air-gap/config button form factor"
+    ],
+    "considerations": [
+      "Useless without compatible smart switch",
+      "Programming step required on many models",
+      "Exact pairing/layout must be verified"
+    ],
+    "faqs": [
+      {
+        "question": "Is it smart by itself?",
+        "answer": "No. Inovelli calls it a non-smart add-on; it must be wired to a compatible smart switch."
+      },
+      {
+        "question": "Does it need a hub?",
+        "answer": "Not directly; the paired smart switch needs its Zigbee, Thread/Matter or Z-Wave controller."
+      },
+      {
+        "question": "Will it dim?",
+        "answer": "It mimics the paired smart switch, so dimming/scene behaviour depends on that exact model and programming."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "AUX01"
+      },
+      {
+        "label": "Radio",
+        "value": "None; non-smart wired accessory"
+      },
+      {
+        "label": "Power",
+        "value": "120V AC, 60Hz"
+      },
+      {
+        "label": "Maximum load",
+        "value": "600W incandescent, 300W LED, 150W CFL, 300W inductive stated in manual"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "32-104 F (0-40 C) in manual"
+      },
+      {
+        "label": "Use",
+        "value": "Multi-way with compatible Inovelli smart switch"
+      },
+      {
+        "label": "Programming",
+        "value": "Paired smart switch may need Aux programming"
+      },
+      {
+        "label": "Standalone",
+        "value": "Not for standalone load control"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Inovelli Aux/Add-On Switch manual",
+        "url": "https://help.inovelli.com/en/articles/8479523-aux-add-on-switch-manual",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://inovelli.com/cdn/shop/files/Hotspot_Picture_-_Aux_2dbbf84f-1c24-4e7b-9a4c-22023fdee9c6.jpg?v=1713154514&width=2000",
+      "alt": "Inovelli Aux/Add-On Switch",
+      "sourceUrl": "https://help.inovelli.com/en/articles/8479523-aux-add-on-switch-manual"
+    }
+  }
+]

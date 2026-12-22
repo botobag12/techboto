@@ -1,0 +1,68 @@
+-- TechBoto Smart Home graduation wave 14 (2026-12-22)
+-- notion, yolink, inovelli, feit-electric, wiz: 55 basic products published as detailed Sanity
+-- productProfiles with official-source specifications, compatibility
+-- notes and official product images. Idempotent and reversible: marks
+-- only these basic rows graduated; no deletes.
+
+update public.directory_basic_listings
+set status = 'graduated',
+    graduated_to_slug = slug,
+    updated_at = now()
+where entity_type = 'product'
+  and slug in (
+  'notion-magnet',
+  'yolink-speakerhub',
+  'yolink-local-hub',
+  'yolink-door-sensor',
+  'yolink-motion-sensor',
+  'yolink-temperature-and-humidity-sensor',
+  'yolink-water-leak-sensor-5',
+  'yolink-water-leak-sensor-1',
+  'yolink-water-leak-sensor-2',
+  'yolink-water-leak-sensor-3',
+  'yolink-valve-controller-2',
+  'yolink-x3-valve-controller',
+  'yolink-siren-alarm',
+  'yolink-smart-lock',
+  'yolink-garage-door-controller',
+  'inovelli-blue-series-mmwave-dimmer',
+  'inovelli-blue-series-on-off-switch',
+  'inovelli-blue-series-fan-switch',
+  'inovelli-blue-series-fan-light-canopy-module',
+  'inovelli-white-series-on-off-switch',
+  'inovelli-white-series-fan-switch',
+  'inovelli-white-series-fan-light-canopy-module',
+  'inovelli-red-series-smart-dimmer',
+  'inovelli-red-series-mmwave-dimmer',
+  'inovelli-red-series-on-off-switch',
+  'inovelli-aux-add-on-switch',
+  'feit-electric-br30-tunable-white-smart-bulb',
+  'feit-electric-par38-rgbw-smart-bulb',
+  'feit-electric-indoor-smart-camera',
+  'feit-electric-smart-indoor-pan-and-tilt-camera',
+  'feit-electric-wired-ai-smart-camera-doorbell',
+  'feit-electric-smart-touch-keycard-door-lock',
+  'feit-electric-smart-wifi-motion-sensor',
+  'feit-electric-3-outlet-smart-outdoor-plug',
+  'feit-electric-smart-wifi-plug-with-usb',
+  'feit-electric-smart-dome-path-lights',
+  'feit-electric-smart-spotlights',
+  'feit-electric-smart-landscape-light',
+  'feit-electric-smart-string-light',
+  'feit-electric-smart-strip-light',
+  'feit-electric-smart-dimmer-switch',
+  'wiz-candle-40w-c37-e14',
+  'wiz-bulb-40w-p45-e27',
+  'wiz-bulb-150w-a80-e27',
+  'wiz-filament-bulb-clear-40w-a60-e27',
+  'wiz-filament-globe-clear-40w-g95-e27',
+  'wiz-filament-bulb-clear-40w-st64-e27',
+  'wiz-globe-75w-g95-e27',
+  'wiz-led-strip',
+  'wiz-smart-plug',
+  'wiz-motion-sensor',
+  'wiz-smart-button',
+  'wiz-wizmote',
+  'wiz-gradient-light-bars',
+  'wiz-hdmi-sync-box'
+  );

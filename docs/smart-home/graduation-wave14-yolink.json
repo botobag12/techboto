@@ -1,0 +1,1518 @@
+[
+  {
+    "slug": "yolink-speakerhub",
+    "title": "YoLink SpeakerHub",
+    "brandSlug": "yolink",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "YS1604",
+    "summary": "We recommend the YoLink SpeakerHub as our pick for a first YoLink hub where spoken alerts matter, because YoLink documents prepared scenes playing SpeakerHub messages and Alexa Routine actions from a discovered scene. We would choose the Local Hub instead where separately configured local automations, Local API or Matter paths are the priority, and the plain Hub where no speaker is needed.",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "home-assistant"
+    ],
+    "protocols": [
+      "LoRa (YoLink protocol)",
+      "Wi-Fi 2.4 GHz"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "YoLink devices use YoLink's LoRa-based protocol to a compatible YoLink hub, not standard LoRaWAN, Zigbee or Z-Wave; YoLink states up to 2,034 ft (620 m) open-air range, but actual range depends on walls, terrain, interference and placement, so test at the exact install point. Region variant (for example UC/EC suffixes in manuals) must match your hub and country rules; an unmatched region is Unknown. SpeakerHub needs continuous USB power and a full-time 2.4 GHz Wi-Fi internet connection per YoLink guidance; it is not an offline local speaker, and Home Assistant text-to-speech requires the cloud connection. Alexa exposes a prepared scene as a Routine action, not every sound/message separately. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Continuous USB power with included adapter",
+      "2.4 GHz Wi-Fi with internet",
+      "YoLink app and account",
+      "Compatible YoLink devices within tested radio range",
+      "Scenes created and tested in YoLink before Alexa use"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our YoLink hub pick when alerts should speak",
+      "recommendation": "We recommend the YoLink SpeakerHub as our pick for a first YoLink hub where spoken alerts matter, because YoLink documents prepared scenes playing SpeakerHub messages and Alexa Routine actions from a discovered scene. We would choose the Local Hub instead where separately configured local automations, Local API or Matter paths are the priority, and the plain Hub where no speaker is needed.",
+      "bestFor": [
+        "Spoken leak, door and motion alerts",
+        "First YoLink system",
+        "Alexa Routine scene playback"
+      ],
+      "notFor": [
+        "Offline/local-only control",
+        "Ethernet-only locations",
+        "5 GHz-only Wi-Fi"
+      ]
+    },
+    "strengths": [
+      "Hub plus built-in speaker messaging",
+      "Alexa scene action documented by YoLink",
+      "Long-range LoRa device link under open-air conditions",
+      "Works as the hub for compatible YoLink sensors"
+    ],
+    "considerations": [
+      "No offline speaker function documented",
+      "2.4 GHz Wi-Fi only in YoLink guidance",
+      "Range claim is open-air, not through-building guarantee"
+    ],
+    "faqs": [
+      {
+        "question": "Does it replace a YoLink Hub?",
+        "answer": "Yes, it is a YoLink hub with speaker messaging for compatible devices; confirm each exact device/function is supported."
+      },
+      {
+        "question": "Does it work without internet?",
+        "answer": "No for app, cloud and spoken scene functions described by YoLink; keep it powered and online."
+      },
+      {
+        "question": "Can Alexa play any message?",
+        "answer": "YoLink says a prepared YoLink scene can be a discovered Alexa Routine action; create and test the scene in YoLink first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "YS1604 (region suffixes such as UC/EC in manuals)"
+      },
+      {
+        "label": "Device radio",
+        "value": "LoRa-based YoLink protocol"
+      },
+      {
+        "label": "Network",
+        "value": "2.4 GHz Wi-Fi, internet required"
+      },
+      {
+        "label": "Power",
+        "value": "Continuous USB power, adapter included in kits"
+      },
+      {
+        "label": "Range",
+        "value": "Up to 2,034 ft (620 m) open air stated by YoLink; site-dependent"
+      },
+      {
+        "label": "Speaker function",
+        "value": "Prepared scene messages/tones; Alexa Routine scene action"
+      },
+      {
+        "label": "Local control",
+        "value": "Not an offline local speaker per YoLink Home Assistant guidance"
+      }
+    ],
+    "sources": [
+      {
+        "title": "YoLink with Amazon Alexa official page",
+        "url": "https://shop.yosmart.com/pages/alexa",
+        "official": true
+      },
+      {
+        "title": "YoLink temperature and humidity guide (SpeakerHub power/Wi-Fi)",
+        "url": "https://shop.yosmart.com/pages/temperature-humidity-guide",
+        "official": true
+      },
+      {
+        "title": "About YoLink - how the system works",
+        "url": "https://shop.yosmart.com/pages/explore-home-page",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://shop.yosmart.com/cdn/shop/files/yolink-reviewed-7540099055867-f9ca1c4273ba5fe8b33695557e057ea35e91d2f16cd3aecec3f134eb6a1b2904.png?v=1792109527&width=1400",
+      "alt": "YoLink SpeakerHub",
+      "sourceUrl": "https://shop.yosmart.com/products/ys1604"
+    }
+  },
+  {
+    "slug": "yolink-local-hub",
+    "title": "YoLink Local Hub",
+    "brandSlug": "yolink",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "YS1606",
+    "summary": "We recommend the YoLink Local Hub as our pick only for buyers who will actually configure its separately supported local automations, Local API or Matter path, because YoLink is explicit that it does not make the YoLink Alexa skill, Alexa Routines or the built-in Home Assistant cloud integration work offline. We would choose the SpeakerHub instead for spoken alerts, or the plain Hub for a simple app-alert system.",
+    "ecosystems": [
+      "matter"
+    ],
+    "protocols": [
+      "LoRa (YoLink protocol)",
+      "Ethernet",
+      "Wi-Fi 2.4 GHz",
+      "Wi-Fi 5 GHz",
+      "Matter"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "YoLink devices use YoLink's LoRa-based protocol to a compatible YoLink hub, not standard LoRaWAN, Zigbee or Z-Wave; YoLink states up to 2,034 ft (620 m) open-air range, but actual range depends on walls, terrain, interference and placement, so test at the exact install point. Region variant (for example UC/EC suffixes in manuals) must match your hub and country rules; an unmatched region is Unknown. Local Hub manual (YS1606-UC) states Ethernet plus 2.4/5 GHz Wi-Fi, local automation rules without cloud, Local API and Matter for local events/commands where supported, and a backup battery; apps, alarm strategies, scenes and app-created Smart Automation rules cannot work without internet. Confirm which exact devices/functions Matter exposes before buying for Matter; unconfirmed exposure is Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Ethernet or dual-band Wi-Fi",
+      "5V/2A adapter and included backup battery fitted",
+      "YoLink app for setup",
+      "Local automations/API/Matter configured separately",
+      "Exact Matter device/function confirmation"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our local-control YoLink pick, configuration permitting",
+      "recommendation": "We recommend the YoLink Local Hub as our pick only for buyers who will actually configure its separately supported local automations, Local API or Matter path, because YoLink is explicit that it does not make the YoLink Alexa skill, Alexa Routines or the built-in Home Assistant cloud integration work offline. We would choose the SpeakerHub instead for spoken alerts, or the plain Hub for a simple app-alert system.",
+      "bestFor": [
+        "Local API/Matter experimentation",
+        "Configured local automations",
+        "Ethernet hub placement"
+      ],
+      "notFor": [
+        "Expecting Alexa/Home Assistant cloud paths to become offline",
+        "Spoken alerts",
+        "Plug-and-play simplicity"
+      ]
+    },
+    "strengths": [
+      "Local automation, Local API and Matter paths documented in manual",
+      "Ethernet and dual-band Wi-Fi",
+      "Rechargeable 18650 backup battery, up to 3.5 hours stated in manual",
+      "Sunset/sunrise and scheduling in local automation"
+    ],
+    "considerations": [
+      "Local paths are separately configured, not automatic",
+      "Matter exposure is model/function-specific",
+      "App scenes/alarm strategies still need internet"
+    ],
+    "faqs": [
+      {
+        "question": "Does it make Alexa work offline?",
+        "answer": "No. YoLink states Local Hub does not make the internet-based YoLink skill or Alexa Routines work offline."
+      },
+      {
+        "question": "Does it make Home Assistant local automatically?",
+        "answer": "No. YoLink says the built-in integration remains Cloud Push; use the separate Local API/Matter paths where supported."
+      },
+      {
+        "question": "What backup power is stated?",
+        "answer": "The YS1606-UC manual states a rechargeable 18650 3.6V 2550mAh battery for up to 3.5 hours during outages."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "YS1606 (YS1606-UC manual)"
+      },
+      {
+        "label": "Network",
+        "value": "Ethernet, 2.4 GHz and 5 GHz Wi-Fi"
+      },
+      {
+        "label": "Power",
+        "value": "5V/2A adapter"
+      },
+      {
+        "label": "Backup battery",
+        "value": "18650 Li-ion 3.6V 2550mAh, up to 3.5 hours stated"
+      },
+      {
+        "label": "Local paths",
+        "value": "Local automations, Local API and Matter where supported"
+      },
+      {
+        "label": "Device radio",
+        "value": "LoRa-based YoLink protocol, up to 2,034 ft open air stated"
+      },
+      {
+        "label": "Offline limit",
+        "value": "App, alarm strategies, scenes and app Smart Automation need internet"
+      }
+    ],
+    "sources": [
+      {
+        "title": "YoLink Local Hub manual YS1606-UC",
+        "url": "https://www.yosmart.com/help/docs/products/YS1606-UC/YS1606-UC_instruction.pdf",
+        "official": true
+      },
+      {
+        "title": "YoLink with Amazon Alexa official page",
+        "url": "https://shop.yosmart.com/pages/alexa",
+        "official": true
+      },
+      {
+        "title": "YoLink with Home Assistant official page",
+        "url": "https://shop.yosmart.com/pages/home-assistant",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://shop.yosmart.com/cdn/shop/files/yl-pair-8955301691643-eece432be30840a4cd00c0810df322d5a60df1ef90d712f8f6fa1fed9266434a.webp?v=1792703189&width=1024",
+      "alt": "YoLink Local Hub",
+      "sourceUrl": "https://shop.yosmart.com/products/ys1606"
+    }
+  },
+  {
+    "slug": "yolink-door-sensor",
+    "title": "YoLink Door Sensor",
+    "brandSlug": "yolink",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "YS7704",
+    "summary": "We recommend the YoLink Door Sensor as our pick for open/closed alerts on doors and windows far from Wi-Fi, because YoLink rates it for 5+ years on two AAA batteries and documents hub-based app status and alerts. We would choose a Motion Sensor instead where movement in a room, not opening state, is the event you need.",
+    "ecosystems": [],
+    "protocols": [
+      "LoRa (YoLink protocol)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "A compatible YoLink hub (Hub YS1603, SpeakerHub YS1604 or Local Hub YS1606 where the exact device/function is supported) with continuous power and internet is required for app status, remote alerts and cloud integrations; supported Control-D2D pairs are the exception for a defined local action only. YoLink devices use YoLink's LoRa-based protocol to a compatible YoLink hub, not standard LoRaWAN, Zigbee or Z-Wave; YoLink states up to 2,034 ft (620 m) open-air range, but actual range depends on walls, terrain, interference and placement, so test at the exact install point. Region variant (for example UC/EC suffixes in manuals) must match your hub and country rules; an unmatched region is Unknown. Check frame shape, magnet alignment and mounting gap before fitting; the two pieces must align as the guide directs. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible YoLink hub online",
+      "Door/window frame allowing magnet alignment",
+      "Mounting tape set",
+      "2 AAA batteries (installed in add-on pack)",
+      "YoLink app alarm/notification setup"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our long-battery door/window pick",
+      "recommendation": "We recommend the YoLink Door Sensor as our pick for open/closed alerts on doors and windows far from Wi-Fi, because YoLink rates it for 5+ years on two AAA batteries and documents hub-based app status and alerts. We would choose a Motion Sensor instead where movement in a room, not opening state, is the event you need.",
+      "bestFor": [
+        "Entry doors and windows",
+        "Detached garage/outbuilding openings within tested range",
+        "Long stated battery life"
+      ],
+      "notFor": [
+        "Glass-break detection",
+        "Frames where magnet cannot align",
+        "Use without a YoLink hub"
+      ]
+    },
+    "strengths": [
+      "5+ years on two AAA batteries stated by YoLink",
+      "Open/closed state for alarm strategies",
+      "Magnet and tape included",
+      "Long-range LoRa link under open-air conditions"
+    ],
+    "considerations": [
+      "Alignment decides reliability",
+      "Hub and internet needed for remote alerts",
+      "Does not detect broken glass"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a hub?",
+        "answer": "Yes for app status and alerts; YoLink sells it as an add-on to a compatible system."
+      },
+      {
+        "question": "How long do batteries last?",
+        "answer": "YoLink rates the Door Sensor for 5+ years on two replaceable AAA batteries; actual life varies with use and conditions."
+      },
+      {
+        "question": "Will it detect smashed glass?",
+        "answer": "No, it reports open/closed separation; use a glass-break solution for that risk."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "YS7704"
+      },
+      {
+        "label": "Function",
+        "value": "Door/window open-closed sensing"
+      },
+      {
+        "label": "Battery",
+        "value": "2 AAA, 5+ years stated by YoLink"
+      },
+      {
+        "label": "Mounting",
+        "value": "Magnet plus mounting tape set"
+      },
+      {
+        "label": "Hub",
+        "value": "Compatible YoLink hub required for app/alerts"
+      },
+      {
+        "label": "Range",
+        "value": "Up to 2,034 ft open air system claim; test at install point"
+      },
+      {
+        "label": "In box (add-on)",
+        "value": "Sensor with magnet, installed batteries, tape, quick start guide"
+      }
+    ],
+    "sources": [
+      {
+        "title": "YoLink security and access guide",
+        "url": "https://shop.yosmart.com/pages/security-access-guide",
+        "official": true
+      },
+      {
+        "title": "About YoLink - how the system works",
+        "url": "https://shop.yosmart.com/pages/explore-home-page",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://shop.yosmart.com/cdn/shop/files/yl-pair-4491549540489-0bf8580b033788d77dd2a0a7041f6c973c7ce13b79b7bd1f70d9bcd37063d06e.webp?v=1792703345&width=720",
+      "alt": "YoLink Door Sensor",
+      "sourceUrl": "https://shop.yosmart.com/pages/security-access-guide"
+    }
+  },
+  {
+    "slug": "yolink-motion-sensor",
+    "title": "YoLink Motion Sensor",
+    "brandSlug": "yolink",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "YS7804",
+    "summary": "We recommend the YoLink Motion Sensor as our pick for indoor movement alerts inside a YoLink system, provided placement coverage is checked and pet immunity is not assumed. We would choose the Door Sensor instead for exact entry-point open/closed state, and an outdoor model instead for outside locations.",
+    "ecosystems": [],
+    "protocols": [
+      "LoRa (YoLink protocol)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "A compatible YoLink hub (Hub YS1603, SpeakerHub YS1604 or Local Hub YS1606 where the exact device/function is supported) with continuous power and internet is required for app status, remote alerts and cloud integrations; supported Control-D2D pairs are the exception for a defined local action only. YoLink devices use YoLink's LoRa-based protocol to a compatible YoLink hub, not standard LoRaWAN, Zigbee or Z-Wave; YoLink states up to 2,034 ft (620 m) open-air range, but actual range depends on walls, terrain, interference and placement, so test at the exact install point. Region variant (for example UC/EC suffixes in manuals) must match your hub and country rules; an unmatched region is Unknown. For indoor use only in YoLink's guide; review detection coverage and placement, and do not assume pet immunity. YoSmart guidance cited by YoLink states YS7804 does not support Google Assistant integration, so platform functions are model-specific. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible YoLink hub online",
+      "Indoor placement with reviewed coverage",
+      "Mounting plate",
+      "2 AAA batteries installed",
+      "Alarm strategy/notification setup and test"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our indoor YoLink motion pick",
+      "recommendation": "We recommend the YoLink Motion Sensor as our pick for indoor movement alerts inside a YoLink system, provided placement coverage is checked and pet immunity is not assumed. We would choose the Door Sensor instead for exact entry-point open/closed state, and an outdoor model instead for outside locations.",
+      "bestFor": [
+        "Hallways and rooms",
+        "Alarm-strategy triggers",
+        "Homes already on YoLink"
+      ],
+      "notFor": [
+        "Outdoor use",
+        "Assumed pet immunity",
+        "Google Assistant motion functions"
+      ]
+    },
+    "strengths": [
+      "Indoor motion alerts through hub",
+      "Mounting plate included",
+      "Battery powered",
+      "Alarm strategy integration in YoLink app"
+    ],
+    "considerations": [
+      "Coverage and placement must be verified",
+      "No pet immunity assumed",
+      "Google Assistant not supported for YS7804 per YoLink guidance"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a hub?",
+        "answer": "Yes for app status and alerts."
+      },
+      {
+        "question": "Is it for outdoors?",
+        "answer": "No, YoLink's guide positions YS7804 for indoor use; choose the outdoor model for outside."
+      },
+      {
+        "question": "Will pets trigger it?",
+        "answer": "Do not assume pet immunity; YoLink tells buyers to review coverage and placement for their space."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "YS7804"
+      },
+      {
+        "label": "Use",
+        "value": "Indoor motion sensing"
+      },
+      {
+        "label": "Battery",
+        "value": "2 AAA installed"
+      },
+      {
+        "label": "Mounting",
+        "value": "Mounting plate"
+      },
+      {
+        "label": "Hub",
+        "value": "Compatible YoLink hub required for app/alerts"
+      },
+      {
+        "label": "Range",
+        "value": "Up to 2,034 ft open air system claim; test at install point"
+      },
+      {
+        "label": "Platform note",
+        "value": "Google Assistant integration not supported for YS7804 per YoLink guidance"
+      }
+    ],
+    "sources": [
+      {
+        "title": "YoLink security and access guide",
+        "url": "https://shop.yosmart.com/pages/security-access-guide",
+        "official": true
+      },
+      {
+        "title": "YoLink with Google Home official page",
+        "url": "https://shop.yosmart.com/pages/google",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://shop.yosmart.com/cdn/shop/files/yl-pair-8011965694203-36bf44b64f5794c2fe308ab8dc279c40e75fbcbf6d480c560e9f0f7989d6c940.webp?v=1792703359&width=720",
+      "alt": "YoLink Motion Sensor",
+      "sourceUrl": "https://shop.yosmart.com/pages/security-access-guide"
+    }
+  },
+  {
+    "slug": "yolink-temperature-and-humidity-sensor",
+    "title": "YoLink Temperature and Humidity Sensor",
+    "brandSlug": "yolink",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "YS8003",
+    "summary": "We recommend the YoLink Temperature and Humidity Sensor as our pick for dry indoor rooms where app high/low alerts matter, because YoLink documents configurable thresholds and the manual states typical temperature error of \u00b10.3\u00b0C. We would choose a probe model instead for fridge/freezer measurement, and a display model where in-room reading at a glance is required.",
+    "ecosystems": [
+      "alexa"
+    ],
+    "protocols": [
+      "LoRa (YoLink protocol)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "A compatible YoLink hub (Hub YS1603, SpeakerHub YS1604 or Local Hub YS1606 where the exact device/function is supported) with continuous power and internet is required for app status, remote alerts and cloud integrations; supported Control-D2D pairs are the exception for a defined local action only. YoLink devices use YoLink's LoRa-based protocol to a compatible YoLink hub, not standard LoRaWAN, Zigbee or Z-Wave; YoLink states up to 2,034 ft (620 m) open-air range, but actual range depends on walls, terrain, interference and placement, so test at the exact install point. Region variant (for example UC/EC suffixes in manuals) must match your hub and country rules; an unmatched region is Unknown. Keep it dry and away from direct sun, vents and local heat. Measurement range, body operating range and configurable alert range are separate. Alexa temperature queries/high-low Routine events are documented for YS8003, represented as motion sensors, while humidity-triggered Alexa actions are not supported. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible YoLink hub online",
+      "Dry indoor placement away from sun/vents",
+      "2 AAA batteries installed",
+      "High/low thresholds and alarm strategy set in app",
+      "Notification test"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our indoor room-climate pick",
+      "recommendation": "We recommend the YoLink Temperature and Humidity Sensor as our pick for dry indoor rooms where app high/low alerts matter, because YoLink documents configurable thresholds and the manual states typical temperature error of \u00b10.3\u00b0C. We would choose a probe model instead for fridge/freezer measurement, and a display model where in-room reading at a glance is required.",
+      "bestFor": [
+        "Bedrooms and living areas",
+        "High/low temperature alerts",
+        "Humidity monitoring in app"
+      ],
+      "notFor": [
+        "Fridge probe measurement",
+        "Outdoor/wet locations",
+        "Humidity-triggered Alexa Routines"
+      ]
+    },
+    "strengths": [
+      "Temperature and humidity in one sensor",
+      "Configurable high/low alerts",
+      "Typical \u00b10.3\u00b0C temperature error stated in manual",
+      "62 x 62 x 23.5 mm body stated in manual"
+    ],
+    "considerations": [
+      "Placement biases readings",
+      "Refresh is periodic/event-based to save battery, not continuous",
+      "Alexa humidity triggers not supported"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a hub?",
+        "answer": "Yes for app monitoring and alerts."
+      },
+      {
+        "question": "Can Alexa use humidity to trigger actions?",
+        "answer": "YoLink says humidity-triggered actions are not supported for the YS8003 Alexa integration; temperature queries/events are documented."
+      },
+      {
+        "question": "Is it a freezer probe?",
+        "answer": "No. YoLink directs fridge/freezer users to the wired-probe model; this is for dry indoor rooms."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "YS8003 (YS8003-UC manual)"
+      },
+      {
+        "label": "Measures",
+        "value": "Temperature and humidity"
+      },
+      {
+        "label": "Battery",
+        "value": "2 AAA alkaline installed, 3V DC"
+      },
+      {
+        "label": "Temperature error",
+        "value": "\u00b10.3\u00b0C (\u00b10.54\u00b0F) typical stated"
+      },
+      {
+        "label": "Dimensions",
+        "value": "62 x 62 x 23.5 mm"
+      },
+      {
+        "label": "Alerts",
+        "value": "Configurable high/low thresholds in app"
+      },
+      {
+        "label": "Refresh",
+        "value": "At least hourly or on change criteria/SET press per manual"
+      }
+    ],
+    "sources": [
+      {
+        "title": "YoLink temperature and humidity guide",
+        "url": "https://shop.yosmart.com/pages/temperature-humidity-guide",
+        "official": true
+      },
+      {
+        "title": "YoLink YS8003 manual",
+        "url": "https://www.yosmart.com/help/docs/products/YS8003-UC/YS8003-UC_instruction.pdf",
+        "official": true
+      },
+      {
+        "title": "YoLink with Amazon Alexa official page",
+        "url": "https://shop.yosmart.com/pages/alexa",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://shop.yosmart.com/cdn/shop/files/yl-pair-4491550949513-8790f79ce753d00659c207d555c5e16c994a5853c4ba599e49e8628861eab30a.webp?v=1792703409&width=720",
+      "alt": "YoLink Temperature and Humidity Sensor",
+      "sourceUrl": "https://shop.yosmart.com/pages/temperature-humidity-guide"
+    }
+  },
+  {
+    "slug": "yolink-water-leak-sensor-5",
+    "title": "YoLink Water Leak Sensor 5",
+    "brandSlug": "yolink",
+    "productTypeSlug": "leak-detector",
+    "modelNumber": "YS7986",
+    "summary": "We recommend the YoLink Water Leak Sensor 5 as our pick for a single high-value leak point where a local audible alarm plus advanced temperature alerts matter, because YoLink documents top-and-bottom body detection, a sounder, IP67 housing and app refresh. We would choose Sensor 1 instead for silent multi-point phone alerts, and note Sensor 6 (rope plus humidity) was shown currently unavailable on YoLink's water page, so do not plan a purchase around it.",
+    "ecosystems": [],
+    "protocols": [
+      "LoRa (YoLink protocol)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "A compatible YoLink hub (Hub YS1603, SpeakerHub YS1604 or Local Hub YS1606 where the exact device/function is supported) with continuous power and internet is required for app status, remote alerts and cloud integrations; supported Control-D2D pairs are the exception for a defined local action only. YoLink devices use YoLink's LoRa-based protocol to a compatible YoLink hub, not standard LoRaWAN, Zigbee or Z-Wave; YoLink states up to 2,034 ft (620 m) open-air range, but actual range depends on walls, terrain, interference and placement, so test at the exact install point. Region variant (for example UC/EC suffixes in manuals) must match your hub and country rules; an unmatched region is Unknown. An online YoLink hub is required for app alerts; a sensor alone does not shut off water. Automatic shutoff needs a compatible valve controller/operator and a configured/tested sensor-to-valve action, with Control-D2D direct pairing where supported. IP67 housing; avoid prolonged submersion. Body goes at the detection point. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible YoLink hub online",
+      "Placement at appliance/fixture leak point",
+      "2 AA lithium batteries",
+      "Alert/alarm timing configured",
+      "Optional compatible valve shutoff configured and tested"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our audible body-contact leak pick",
+      "recommendation": "We recommend the YoLink Water Leak Sensor 5 as our pick for a single high-value leak point where a local audible alarm plus advanced temperature alerts matter, because YoLink documents top-and-bottom body detection, a sounder, IP67 housing and app refresh. We would choose Sensor 1 instead for silent multi-point phone alerts, and note Sensor 6 (rope plus humidity) was shown currently unavailable on YoLink's water page, so do not plan a purchase around it.",
+      "bestFor": [
+        "Water heaters and appliances",
+        "Local alarm plus phone alert",
+        "Advanced temperature alerts"
+      ],
+      "notFor": [
+        "Rope-length coverage",
+        "Humidity alerts",
+        "Prolonged submersion"
+      ]
+    },
+    "strengths": [
+      "Audible alarm plus app alert",
+      "High/low and rapid-rise/drop temperature alerts",
+      "App refresh with last-update time",
+      "Find Device repeating beeps"
+    ],
+    "considerations": [
+      "Covers only where water reaches the body",
+      "No humidity alerts (that is Sensor 6, shown unavailable)",
+      "Hub/internet needed for remote alerts"
+    ],
+    "faqs": [
+      {
+        "question": "Does it shut off water alone?",
+        "answer": "No. Add a compatible valve controller/operator and configure/test the shutoff action."
+      },
+      {
+        "question": "Does it have a sounder?",
+        "answer": "Yes, YoLink lists an audible alarm for Sensor 5."
+      },
+      {
+        "question": "What about Sensor 6?",
+        "answer": "YoLink's water page showed Sensor 6 currently unavailable; it is not this model and adds rope/humidity functions."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "YS7986"
+      },
+      {
+        "label": "Detection",
+        "value": "Top and bottom of sensor body"
+      },
+      {
+        "label": "Audible alarm",
+        "value": "Yes"
+      },
+      {
+        "label": "Temperature alerts",
+        "value": "High/low plus rapid-rise and rapid-drop"
+      },
+      {
+        "label": "Batteries",
+        "value": "2 AA lithium"
+      },
+      {
+        "label": "Housing",
+        "value": "IP67; avoid prolonged submersion"
+      },
+      {
+        "label": "Body size",
+        "value": "85.5 x 42 x 31.4 mm"
+      },
+      {
+        "label": "App refresh",
+        "value": "Yes, with last-update time"
+      }
+    ],
+    "sources": [
+      {
+        "title": "YoLink smart water solutions",
+        "url": "https://shop.yosmart.com/pages/yolink-smart-water-solutions",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://shop.yosmart.com/cdn/shop/files/yl-pair-9430259335419-15d76606e9d44731b4784851de4f0c099727eaf6f8e7c702dc00b4c69dd0c41a.webp?v=1792703390&width=1000",
+      "alt": "YoLink Water Leak Sensor 5",
+      "sourceUrl": "https://shop.yosmart.com/pages/yolink-smart-water-solutions"
+    }
+  },
+  {
+    "slug": "yolink-water-leak-sensor-1",
+    "title": "YoLink Water Leak Sensor 1",
+    "brandSlug": "yolink",
+    "productTypeSlug": "leak-detector",
+    "modelNumber": "YS7903",
+    "summary": "We recommend the YoLink Water Leak Sensor 1 as our pick for covering several leak points with phone alerts where a local sounder is not needed, because YoLink documents simple top-and-bottom contact detection and IP68 housing. We would choose Sensor 5 instead where people at home must hear the alarm at the sensor.",
+    "ecosystems": [],
+    "protocols": [
+      "LoRa (YoLink protocol)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "A compatible YoLink hub (Hub YS1603, SpeakerHub YS1604 or Local Hub YS1606 where the exact device/function is supported) with continuous power and internet is required for app status, remote alerts and cloud integrations; supported Control-D2D pairs are the exception for a defined local action only. YoLink devices use YoLink's LoRa-based protocol to a compatible YoLink hub, not standard LoRaWAN, Zigbee or Z-Wave; YoLink states up to 2,034 ft (620 m) open-air range, but actual range depends on walls, terrain, interference and placement, so test at the exact install point. Region variant (for example UC/EC suffixes in manuals) must match your hub and country rules; an unmatched region is Unknown. An online YoLink hub is required for app alerts; a sensor alone does not shut off water. Automatic shutoff needs a compatible valve controller/operator and a configured/tested sensor-to-valve action, with Control-D2D direct pairing where supported. No built-in sounder. Auxiliary temperature display only, not temperature alarms. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible YoLink hub online",
+      "Flat placement where water pools/drips",
+      "2 AAA alkaline batteries",
+      "Phone alert setup and test",
+      "Optional compatible valve shutoff configured and tested"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our silent multi-point leak pick",
+      "recommendation": "We recommend the YoLink Water Leak Sensor 1 as our pick for covering several leak points with phone alerts where a local sounder is not needed, because YoLink documents simple top-and-bottom contact detection and IP68 housing. We would choose Sensor 5 instead where people at home must hear the alarm at the sensor.",
+      "bestFor": [
+        "Under sinks and behind toilets",
+        "Phone-alert-only setups",
+        "Several risk points"
+      ],
+      "notFor": [
+        "Audible local alarm",
+        "Temperature alarms",
+        "Rope coverage"
+      ]
+    },
+    "strengths": [
+      "Top and bottom contact detection",
+      "IP68 housing stated by YoLink",
+      "Simple phone-alert role",
+      "Indoor use per manual"
+    ],
+    "considerations": [
+      "Silent at the sensor",
+      "Auxiliary temperature is not an alarm",
+      "Only detects water reaching the body"
+    ],
+    "faqs": [
+      {
+        "question": "Does it beep?",
+        "answer": "No. YoLink lists no built-in sounder for Sensor 1."
+      },
+      {
+        "question": "Does it need a hub?",
+        "answer": "Yes for app/remote alerts; it does not connect directly to Wi-Fi."
+      },
+      {
+        "question": "Can it trigger shutoff?",
+        "answer": "Only with a compatible valve controller/operator and configured pairing/action, tested after setup."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "YS7903"
+      },
+      {
+        "label": "Detection",
+        "value": "Top and bottom of body"
+      },
+      {
+        "label": "Audible alarm",
+        "value": "No built-in sounder"
+      },
+      {
+        "label": "Temperature",
+        "value": "Auxiliary display only; no temperature alerts"
+      },
+      {
+        "label": "Batteries",
+        "value": "2 AAA alkaline"
+      },
+      {
+        "label": "Housing",
+        "value": "IP68"
+      },
+      {
+        "label": "Body size",
+        "value": "62 x 62 x 23.5 mm"
+      },
+      {
+        "label": "Use",
+        "value": "Indoor"
+      }
+    ],
+    "sources": [
+      {
+        "title": "YoLink smart water solutions",
+        "url": "https://shop.yosmart.com/pages/yolink-smart-water-solutions",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://shop.yosmart.com/cdn/shop/files/yl-pair-4491553931401-0f0b5774af525521743dc45e642ad79470e43e97bdf5d993284729a00c6dd296.webp?v=1792703376&width=640",
+      "alt": "YoLink Water Leak Sensor 1",
+      "sourceUrl": "https://shop.yosmart.com/pages/yolink-smart-water-solutions"
+    }
+  },
+  {
+    "slug": "yolink-water-leak-sensor-2",
+    "title": "YoLink Water Leak Sensor 2",
+    "brandSlug": "yolink",
+    "productTypeSlug": "leak-detector",
+    "modelNumber": "YS7904G",
+    "summary": "We recommend the YoLink Water Leak Sensor 2 as our pick where water may appear along a path rather than at one puck position, because YoLink documents detection along a compatible sensing rope with an audible alarm while the body stays dry. We would choose Sensor 3 instead for one exact probe point, and Sensor 5 for body-contact detection with advanced temperature alerts.",
+    "ecosystems": [],
+    "protocols": [
+      "LoRa (YoLink protocol)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "A compatible YoLink hub (Hub YS1603, SpeakerHub YS1604 or Local Hub YS1606 where the exact device/function is supported) with continuous power and internet is required for app status, remote alerts and cloud integrations; supported Control-D2D pairs are the exception for a defined local action only. YoLink devices use YoLink's LoRa-based protocol to a compatible YoLink hub, not standard LoRaWAN, Zigbee or Z-Wave; YoLink states up to 2,034 ft (620 m) open-air range, but actual range depends on walls, terrain, interference and placement, so test at the exact install point. Region variant (for example UC/EC suffixes in manuals) must match your hub and country rules; an unmatched region is Unknown. An online YoLink hub is required for app alerts; a sensor alone does not shut off water. Automatic shutoff needs a compatible valve controller/operator and a configured/tested sensor-to-valve action, with Control-D2D direct pairing where supported. IP50 body; keep the body dry and accessible, rope along the leak path. Confirm rope length/compatibility for the exact kit. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible YoLink hub online",
+      "Sensing rope laid along leak path",
+      "Body kept dry/accessible",
+      "2 AAA alkaline batteries",
+      "Alert and optional shutoff tested"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our rope-coverage leak pick",
+      "recommendation": "We recommend the YoLink Water Leak Sensor 2 as our pick where water may appear along a path rather than at one puck position, because YoLink documents detection along a compatible sensing rope with an audible alarm while the body stays dry. We would choose Sensor 3 instead for one exact probe point, and Sensor 5 for body-contact detection with advanced temperature alerts.",
+      "bestFor": [
+        "Along appliances and pipe runs",
+        "Audible alarm",
+        "Body away from wet point"
+      ],
+      "notFor": [
+        "Single exact probe point",
+        "Wet/submerged body placement",
+        "Humidity/advanced temperature alerts"
+      ]
+    },
+    "strengths": [
+      "Detection along compatible sensing rope",
+      "Audible alarm",
+      "Body can stay away from wet point",
+      "Repeat-reminder interval"
+    ],
+    "considerations": [
+      "Body is IP50 and must stay dry",
+      "No temperature alerts; auxiliary display only",
+      "Rope routing decides coverage"
+    ],
+    "faqs": [
+      {
+        "question": "Where does detection happen?",
+        "answer": "Along the compatible sensing rope, not only at the body."
+      },
+      {
+        "question": "Can the body get wet?",
+        "answer": "Keep it dry; YoLink lists IP50 body placement."
+      },
+      {
+        "question": "Does it shut off water alone?",
+        "answer": "No, a compatible valve controller/operator and configured action are also needed."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "YS7904G"
+      },
+      {
+        "label": "Detection",
+        "value": "Along compatible sensing rope"
+      },
+      {
+        "label": "Audible alarm",
+        "value": "Yes"
+      },
+      {
+        "label": "Temperature",
+        "value": "Auxiliary display only; no alerts"
+      },
+      {
+        "label": "Batteries",
+        "value": "2 AAA alkaline"
+      },
+      {
+        "label": "Housing",
+        "value": "IP50 body; keep dry"
+      },
+      {
+        "label": "Body size",
+        "value": "62 x 62 x 22 mm"
+      },
+      {
+        "label": "App refresh",
+        "value": "No; event/check-in/SET updates"
+      }
+    ],
+    "sources": [
+      {
+        "title": "YoLink smart water solutions",
+        "url": "https://shop.yosmart.com/pages/yolink-smart-water-solutions",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://shop.yosmart.com/cdn/shop/files/yl-pair-6138090225850-8af6a4816d58332a478c86ba1c812cc4f825f1248490f15d51bf2d3f9b1aa1f6.png?v=1793124402&width=640",
+      "alt": "YoLink Water Leak Sensor 2",
+      "sourceUrl": "https://shop.yosmart.com/pages/yolink-smart-water-solutions"
+    }
+  },
+  {
+    "slug": "yolink-water-leak-sensor-3",
+    "title": "YoLink Water Leak Sensor 3",
+    "brandSlug": "yolink",
+    "productTypeSlug": "leak-detector",
+    "modelNumber": "YS7904W",
+    "summary": "We recommend the YoLink Water Leak Sensor 3 as our pick for reaching one specific leak point with a probe while keeping the sensor body dry, because YoLink documents probe-tip detection with an audible alarm. We would choose Sensor 2 instead where detection must run along a rope path.",
+    "ecosystems": [],
+    "protocols": [
+      "LoRa (YoLink protocol)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "A compatible YoLink hub (Hub YS1603, SpeakerHub YS1604 or Local Hub YS1606 where the exact device/function is supported) with continuous power and internet is required for app status, remote alerts and cloud integrations; supported Control-D2D pairs are the exception for a defined local action only. YoLink devices use YoLink's LoRa-based protocol to a compatible YoLink hub, not standard LoRaWAN, Zigbee or Z-Wave; YoLink states up to 2,034 ft (620 m) open-air range, but actual range depends on walls, terrain, interference and placement, so test at the exact install point. Region variant (for example UC/EC suffixes in manuals) must match your hub and country rules; an unmatched region is Unknown. An online YoLink hub is required for app alerts; a sensor alone does not shut off water. Automatic shutoff needs a compatible valve controller/operator and a configured/tested sensor-to-valve action, with Control-D2D direct pairing where supported. IP50 body; keep body dry, probe at the leak point. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible YoLink hub online",
+      "Probe placed at exact leak point",
+      "Body kept dry/accessible",
+      "2 AAA alkaline batteries",
+      "Alert and optional shutoff tested"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our probe-point leak pick",
+      "recommendation": "We recommend the YoLink Water Leak Sensor 3 as our pick for reaching one specific leak point with a probe while keeping the sensor body dry, because YoLink documents probe-tip detection with an audible alarm. We would choose Sensor 2 instead where detection must run along a rope path.",
+      "bestFor": [
+        "Hard-to-reach drip points",
+        "Audible alarm",
+        "Dry body placement"
+      ],
+      "notFor": [
+        "Area/rope coverage",
+        "Wet body placement",
+        "Advanced temperature alerts"
+      ]
+    },
+    "strengths": [
+      "Probe-tip detection",
+      "Audible alarm",
+      "Body away from wet point",
+      "Repeat-reminder interval"
+    ],
+    "considerations": [
+      "Only the probe tip detects",
+      "IP50 body must stay dry",
+      "No temperature alerts; auxiliary display only"
+    ],
+    "faqs": [
+      {
+        "question": "Where does it detect?",
+        "answer": "At the end of the probe cable."
+      },
+      {
+        "question": "Can the body sit in water?",
+        "answer": "No, keep the IP50 body dry and place only the probe at the point."
+      },
+      {
+        "question": "Does it need a hub?",
+        "answer": "Yes for app/remote alerts."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "YS7904W"
+      },
+      {
+        "label": "Detection",
+        "value": "At probe cable tip"
+      },
+      {
+        "label": "Audible alarm",
+        "value": "Yes"
+      },
+      {
+        "label": "Temperature",
+        "value": "Auxiliary display only; no alerts"
+      },
+      {
+        "label": "Batteries",
+        "value": "2 AAA alkaline"
+      },
+      {
+        "label": "Housing",
+        "value": "IP50 body; keep dry"
+      },
+      {
+        "label": "Body size",
+        "value": "62 x 62 x 22 mm"
+      },
+      {
+        "label": "App refresh",
+        "value": "No; event/check-in/SET updates"
+      }
+    ],
+    "sources": [
+      {
+        "title": "YoLink smart water solutions",
+        "url": "https://shop.yosmart.com/pages/yolink-smart-water-solutions",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://shop.yosmart.com/cdn/shop/files/yl-pair-7837108830459-af77bbc459c4e93302b821eedef8c8086540e912d9c8cd3a294c9210ce76facc.webp?v=1792703376&width=1000",
+      "alt": "YoLink Water Leak Sensor 3",
+      "sourceUrl": "https://shop.yosmart.com/pages/yolink-smart-water-solutions"
+    }
+  },
+  {
+    "slug": "yolink-valve-controller-2",
+    "title": "YoLink Valve Controller 2",
+    "brandSlug": "yolink",
+    "productTypeSlug": "home-automation-device",
+    "modelNumber": "YS5003S",
+    "summary": "We recommend the YoLink Valve Controller 2 as our pick where mains adapter power with AA battery backup suits the valve location, because YoLink documents adapter/AA/both power and position feedback with a compatible feedback-equipped operator/valve and correct wiring. We would choose the X3 instead where battery-only lithium power is required, and neither until valve/operator fit is proven.",
+    "ecosystems": [],
+    "protocols": [
+      "LoRa (YoLink protocol)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "A compatible YoLink hub (Hub YS1603, SpeakerHub YS1604 or Local Hub YS1606 where the exact device/function is supported) with continuous power and internet is required for app status, remote alerts and cloud integrations; supported Control-D2D pairs are the exception for a defined local action only. YoLink devices use YoLink's LoRa-based protocol to a compatible YoLink hub, not standard LoRaWAN, Zigbee or Z-Wave; YoLink states up to 2,034 ft (620 m) open-air range, but actual range depends on walls, terrain, interference and placement, so test at the exact install point. Region variant (for example UC/EC suffixes in manuals) must match your hub and country rules; an unmatched region is Unknown. Valve/plumbing fit is mandatory: use only matched YoLink-approved operators/inline valves, check ball-valve type/size, shaft/handle clearance, manual operation and that the valve turns smoothly and shuts off fully; inline valves need plumbing installation and correct pipe size/material. Position feedback reports mechanism position, not whether a worn valve seals. An online YoLink hub is required for app alerts; a sensor alone does not shut off water. Automatic shutoff needs a compatible valve controller/operator and a configured/tested sensor-to-valve action, with Control-D2D direct pairing where supported. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible YoLink hub for app/remote alerts",
+      "Matched YoLink-approved operator or inline valve",
+      "Valve fit/clearance/manual shutoff verified",
+      "Adapter and/or 4 AA alkaline batteries",
+      "Leak sensor pairing and full shutoff test"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our adapter-plus-backup valve controller pick",
+      "recommendation": "We recommend the YoLink Valve Controller 2 as our pick where mains adapter power with AA battery backup suits the valve location, because YoLink documents adapter/AA/both power and position feedback with a compatible feedback-equipped operator/valve and correct wiring. We would choose the X3 instead where battery-only lithium power is required, and neither until valve/operator fit is proven.",
+      "bestFor": [
+        "Existing compatible ball valve with EVO/Bulldog operator",
+        "Inline valve kits sized to pipe",
+        "Position feedback with compatible hardware"
+      ],
+      "notFor": [
+        "Unverified valve fit",
+        "Battery-only locations with no adapter option",
+        "Assuming feedback proves sealing"
+      ]
+    },
+    "strengths": [
+      "Adapter, AA or both power options",
+      "Battery backup if working batteries installed",
+      "Position feedback with compatible feedback hardware",
+      "Control-D2D local shutoff path where paired/supported"
+    ],
+    "considerations": [
+      "Operator/valve/hub/sensors are separate",
+      "Adapter alone stops in power loss",
+      "Fit and plumbing checks are mandatory"
+    ],
+    "faqs": [
+      {
+        "question": "Is the valve included?",
+        "answer": "No, YoLink prices/describes the controller separately; operator/valve, hub and sensors are separate unless a kit says otherwise."
+      },
+      {
+        "question": "What happens in a power cut?",
+        "answer": "With working AA batteries installed it has battery backup; adapter alone stops with power loss."
+      },
+      {
+        "question": "Does feedback prove no leak?",
+        "answer": "No, YoLink says it reports mechanism position, not whether a worn valve seals."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "YS5003S"
+      },
+      {
+        "label": "Power",
+        "value": "Plug-in adapter, 4 AA alkaline, or both"
+      },
+      {
+        "label": "Outage",
+        "value": "Battery backup if working batteries installed"
+      },
+      {
+        "label": "Position feedback",
+        "value": "Yes with compatible feedback operator/valve and correct wiring"
+      },
+      {
+        "label": "Compatible hardware",
+        "value": "YoLink-approved operators/inline valves only"
+      },
+      {
+        "label": "Hub",
+        "value": "Compatible YoLink hub for app/remote alerts"
+      },
+      {
+        "label": "Fit check",
+        "value": "Ball valve, clearance, pipe size/material for inline models"
+      }
+    ],
+    "sources": [
+      {
+        "title": "YoLink smart water solutions",
+        "url": "https://shop.yosmart.com/pages/yolink-smart-water-solutions",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://shop.yosmart.com/cdn/shop/files/yl-pair-7601442914555-3f24ed1ac10d77255e5ee72041d18a3e36fe54f58643b0ecd4619f1460943db4.webp?v=1792703256&width=640",
+      "alt": "YoLink Valve Controller 2",
+      "sourceUrl": "https://shop.yosmart.com/pages/yolink-smart-water-solutions"
+    }
+  },
+  {
+    "slug": "yolink-x3-valve-controller",
+    "title": "YoLink X3 Valve Controller",
+    "brandSlug": "yolink",
+    "productTypeSlug": "home-automation-device",
+    "modelNumber": "YS5001S",
+    "summary": "We recommend the YoLink X3 Valve Controller as our pick where the valve location has no suitable mains power, because YoLink documents battery-only operation from a replaceable lithium pack and position feedback with compatible feedback hardware. We would choose Valve Controller 2 instead where adapter power with AA backup is available and preferred.",
+    "ecosystems": [],
+    "protocols": [
+      "LoRa (YoLink protocol)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "A compatible YoLink hub (Hub YS1603, SpeakerHub YS1604 or Local Hub YS1606 where the exact device/function is supported) with continuous power and internet is required for app status, remote alerts and cloud integrations; supported Control-D2D pairs are the exception for a defined local action only. YoLink devices use YoLink's LoRa-based protocol to a compatible YoLink hub, not standard LoRaWAN, Zigbee or Z-Wave; YoLink states up to 2,034 ft (620 m) open-air range, but actual range depends on walls, terrain, interference and placement, so test at the exact install point. Region variant (for example UC/EC suffixes in manuals) must match your hub and country rules; an unmatched region is Unknown. Valve/plumbing fit is mandatory: matched YoLink-approved operator/inline valve only, check ball-valve shaft/handle fit, mounting clearance, smooth full shutoff, and pipe size/material for inline plumbing. Feedback is mechanism position, not seal proof. An online YoLink hub is required for app alerts; a sensor alone does not shut off water. Automatic shutoff needs a compatible valve controller/operator and a configured/tested sensor-to-valve action, with Control-D2D direct pairing where supported. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible YoLink hub for app/remote alerts",
+      "Matched YoLink-approved operator or inline valve",
+      "Valve fit/clearance/manual shutoff verified",
+      "Replaceable lithium battery pack fitted/charged",
+      "Leak sensor pairing and full shutoff test"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our battery-only valve controller pick",
+      "recommendation": "We recommend the YoLink X3 Valve Controller as our pick where the valve location has no suitable mains power, because YoLink documents battery-only operation from a replaceable lithium pack and position feedback with compatible feedback hardware. We would choose Valve Controller 2 instead where adapter power with AA backup is available and preferred.",
+      "bestFor": [
+        "Valves without mains power",
+        "EVO/Bulldog operator kits",
+        "Outage-resilient local shutoff when paired"
+      ],
+      "notFor": [
+        "Unverified valve fit",
+        "Expecting mains power option",
+        "Assuming feedback proves sealing"
+      ]
+    },
+    "strengths": [
+      "Replaceable lithium pack, battery-only",
+      "Operates from working lithium pack in outage",
+      "Position feedback with compatible hardware",
+      "Control-D2D local shutoff path where paired/supported"
+    ],
+    "considerations": [
+      "Battery state must be maintained",
+      "Operator/valve/hub/sensors separate",
+      "Fit/plumbing verification mandatory"
+    ],
+    "faqs": [
+      {
+        "question": "How is it powered?",
+        "answer": "Battery only, from a replaceable lithium pack per YoLink."
+      },
+      {
+        "question": "Is the valve included?",
+        "answer": "No, controller only unless a specific kit includes operator/valve, hub and sensors."
+      },
+      {
+        "question": "Will it close without internet?",
+        "answer": "A compatible directly paired sensor/controller can act locally while both have power and radio range; remote alerts still need hub/internet."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "YS5001S"
+      },
+      {
+        "label": "Power",
+        "value": "Battery only, replaceable lithium pack"
+      },
+      {
+        "label": "Outage",
+        "value": "Operates from working lithium pack"
+      },
+      {
+        "label": "Position feedback",
+        "value": "Yes with compatible feedback operator/valve and correct wiring"
+      },
+      {
+        "label": "Compatible hardware",
+        "value": "YoLink-approved operators/inline valves only"
+      },
+      {
+        "label": "Hub",
+        "value": "Compatible YoLink hub for app/remote alerts"
+      },
+      {
+        "label": "Fit check",
+        "value": "Ball valve shaft/handle, clearance, pipe size/material"
+      }
+    ],
+    "sources": [
+      {
+        "title": "YoLink smart water solutions",
+        "url": "https://shop.yosmart.com/pages/yolink-smart-water-solutions",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://shop.yosmart.com/cdn/shop/files/yl-pair-8294398066939-67217bf01966ed298244ed24b72ab0c51b4a3136ef8a4294983e660ab4684154.webp?v=1792703038&width=640",
+      "alt": "YoLink X3 Valve Controller",
+      "sourceUrl": "https://shop.yosmart.com/pages/yolink-smart-water-solutions"
+    }
+  },
+  {
+    "slug": "yolink-siren-alarm",
+    "title": "YoLink Siren Alarm",
+    "brandSlug": "yolink",
+    "productTypeSlug": "smart-security-accessory",
+    "modelNumber": "YS7103",
+    "summary": "We recommend the YoLink Siren Alarm as our pick for making configured YoLink sensor alerts audible indoors, because YoLink documents an indoor siren for compatible sensors/alert actions with adapter power and optional AA backup. We would choose the SpeakerHub instead where spoken, specific messages are more useful than a siren tone.",
+    "ecosystems": [],
+    "protocols": [
+      "LoRa (YoLink protocol)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "A compatible YoLink hub (Hub YS1603, SpeakerHub YS1604 or Local Hub YS1606 where the exact device/function is supported) with continuous power and internet is required for app status, remote alerts and cloud integrations; supported Control-D2D pairs are the exception for a defined local action only. YoLink devices use YoLink's LoRa-based protocol to a compatible YoLink hub, not standard LoRaWAN, Zigbee or Z-Wave; YoLink states up to 2,034 ft (620 m) open-air range, but actual range depends on walls, terrain, interference and placement, so test at the exact install point. Region variant (for example UC/EC suffixes in manuals) must match your hub and country rules; an unmatched region is Unknown. Configure the exact trigger/alarm strategy and test audibility from rooms that matter. It is not a smoke or carbon-monoxide alarm and provides no professional monitoring. Two non-rechargeable AA batteries are needed for optional backup and are not included in the guide contents. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible YoLink hub for app control",
+      "AC/DC adapter and Micro-USB cable",
+      "2 AA batteries if backup wanted (not included)",
+      "Compatible sensor trigger/alarm strategy configured",
+      "Audibility test after setup"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our audible YoLink alert pick",
+      "recommendation": "We recommend the YoLink Siren Alarm as our pick for making configured YoLink sensor alerts audible indoors, because YoLink documents an indoor siren for compatible sensors/alert actions with adapter power and optional AA backup. We would choose the SpeakerHub instead where spoken, specific messages are more useful than a siren tone.",
+      "bestFor": [
+        "Door/motion/leak alarm strategies",
+        "Indoor warning at home",
+        "Backup-battery option"
+      ],
+      "notFor": [
+        "Smoke/CO detection",
+        "Professional monitoring",
+        "Spoken specific messages"
+      ]
+    },
+    "strengths": [
+      "Indoor siren response to configured actions",
+      "Adapter powered with optional AA backup",
+      "Hub app control",
+      "Alarm strategy integration"
+    ],
+    "considerations": [
+      "Trigger setup/testing required",
+      "Backup batteries not included",
+      "Not a life-safety smoke/CO alarm"
+    ],
+    "faqs": [
+      {
+        "question": "Does it detect anything itself?",
+        "answer": "No, it is a siren response device for compatible sensors and configured alert actions."
+      },
+      {
+        "question": "Does it need a hub?",
+        "answer": "Yes for app control; sold separately in add-on form."
+      },
+      {
+        "question": "Is it a smoke alarm?",
+        "answer": "No. YoLink states these products are not smoke or carbon-monoxide alarms."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "YS7103"
+      },
+      {
+        "label": "Function",
+        "value": "Indoor audible siren response"
+      },
+      {
+        "label": "Power",
+        "value": "AC/DC adapter via Micro-USB cable"
+      },
+      {
+        "label": "Backup",
+        "value": "2 AA non-rechargeable batteries, optional/not included"
+      },
+      {
+        "label": "Hub",
+        "value": "Compatible YoLink hub required for app control"
+      },
+      {
+        "label": "Trigger",
+        "value": "Compatible sensors and configured alert actions"
+      },
+      {
+        "label": "Life safety",
+        "value": "Not a smoke or CO alarm"
+      }
+    ],
+    "sources": [
+      {
+        "title": "YoLink security and access guide",
+        "url": "https://shop.yosmart.com/pages/security-access-guide",
+        "official": true
+      },
+      {
+        "title": "YoLink Siren Alarm manual YS7103-UC",
+        "url": "https://www.yosmart.com/help/docs/products/YS7103-UC/YS7103-UC_instruction.pdf",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://shop.yosmart.com/cdn/shop/files/yl-pair-5396954415269-93248bcbbcfa1ac8426cad99c4d78a64fe1904926f88df5ff65b1db051fa278e.webp?v=1792703308&width=720",
+      "alt": "YoLink Siren Alarm",
+      "sourceUrl": "https://shop.yosmart.com/pages/security-access-guide"
+    }
+  },
+  {
+    "slug": "yolink-smart-lock",
+    "title": "YoLink Smart Lock",
+    "brandSlug": "yolink",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "Smart Lock",
+    "summary": "We recommend choosing a specific YoLink keypad or fingerprint deadbolt model only after exact model, door fit and local entry method are confirmed; we would not choose this generic Smart Lock listing as our pick until that variant is named. We would choose the keypad variant for code entry or the fingerprint variant for fingerprint/card entry once fit is proven.",
+    "ecosystems": [],
+    "protocols": [
+      "LoRa (YoLink protocol)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "A compatible YoLink hub (Hub YS1603, SpeakerHub YS1604 or Local Hub YS1606 where the exact device/function is supported) with continuous power and internet is required for app status, remote alerts and cloud integrations; supported Control-D2D pairs are the exception for a defined local action only. YoLink devices use YoLink's LoRa-based protocol to a compatible YoLink hub, not standard LoRaWAN, Zigbee or Z-Wave; YoLink states up to 2,034 ft (620 m) open-air range, but actual range depends on walls, terrain, interference and placement, so test at the exact install point. Region variant (for example UC/EC suffixes in manuals) must match your hub and country rules; an unmatched region is Unknown. YoLink's guide shows two distinct variants (keypad deadbolt and fingerprint deadbolt) with different contents, so exact model compatibility is Unknown from the generic name. Check door thickness, backset, bore holes, handing and clearance against the exact lock guide; local entry is distinct from app access, and fob access needs a compatible fob sold separately. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Exact keypad or fingerprint model confirmed",
+      "Door thickness/backset/bore/handing/clearance verified",
+      "Compatible YoLink hub for app control",
+      "4 AA batteries (type per exact variant)",
+      "Mechanical keys retained for backup"
+    ],
+    "verdict": {
+      "stance": "insufficient-evidence",
+      "headline": "Exact lock variant must be named first",
+      "recommendation": "We recommend choosing a specific YoLink keypad or fingerprint deadbolt model only after exact model, door fit and local entry method are confirmed; we would not choose this generic Smart Lock listing as our pick until that variant is named. We would choose the keypad variant for code entry or the fingerprint variant for fingerprint/card entry once fit is proven.",
+      "bestFor": [
+        "Buyers who first confirm keypad vs fingerprint model",
+        "Doors proven to fit the exact deadbolt",
+        "YoLink hub homes"
+      ],
+      "notFor": [
+        "Buying from the generic name alone",
+        "Unverified door fit",
+        "Assuming fob/app functions on every variant"
+      ]
+    },
+    "strengths": [
+      "Keypad and fingerprint variants documented by YoLink",
+      "Mechanical keys included in both guide listings",
+      "Hub app control path",
+      "Fingerprint variant lists IC cards"
+    ],
+    "considerations": [
+      "Generic listing does not identify exact model",
+      "Door fit is mandatory and variant-specific",
+      "Fob sold separately"
+    ],
+    "faqs": [
+      {
+        "question": "Which model is this?",
+        "answer": "YoLink's guide lists keypad and fingerprint deadbolts separately; the generic name does not identify one exact model."
+      },
+      {
+        "question": "Does app control need a hub?",
+        "answer": "Yes, a YoLink hub is needed for app control and is sold separately."
+      },
+      {
+        "question": "What door checks are mandatory?",
+        "answer": "Thickness, backset, bore holes, handing and clearance against the exact lock installation guide."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Exact model",
+        "value": "Not stated for generic listing; Unknown"
+      },
+      {
+        "label": "Variants in guide",
+        "value": "Keypad deadbolt; fingerprint deadbolt"
+      },
+      {
+        "label": "Batteries",
+        "value": "4 AA (alkaline specified for keypad; exact variant check)"
+      },
+      {
+        "label": "Backup entry",
+        "value": "2 mechanical keys in guide listings"
+      },
+      {
+        "label": "Fingerprint variant",
+        "value": "Fingerprint plus 2 IC cards listed"
+      },
+      {
+        "label": "Hub",
+        "value": "Required for app control, sold separately"
+      },
+      {
+        "label": "Door fit",
+        "value": "Thickness, backset, bore, handing, clearance"
+      }
+    ],
+    "sources": [
+      {
+        "title": "YoLink security and access guide",
+        "url": "https://shop.yosmart.com/pages/security-access-guide",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://shop.yosmart.com/cdn/shop/files/yl-pair-8955719778555-4ba66f034c6fbdb905f89d1ed7bcc16cd9bbaf74cf561c1ba367bb698d3b59b0.webp?v=1792703095&width=720",
+      "alt": "YoLink Smart Lock",
+      "sourceUrl": "https://shop.yosmart.com/pages/security-access-guide"
+    }
+  },
+  {
+    "slug": "yolink-garage-door-controller",
+    "title": "YoLink Garage Door Controller",
+    "brandSlug": "yolink",
+    "productTypeSlug": "home-automation-device",
+    "modelNumber": "Garage Door Controller",
+    "summary": "We recommend choosing YoLink Garage Door Kit 1 (wired controller YS4906) or Kit 2 (Finger controller YS4908) only after exact opener/wall-button compatibility is proven; we would not choose this generic Garage Door Controller listing as our pick until the controller type is named. We would choose Kit 1 for a compatible wired signal connection and Kit 2 where pressing a compatible existing wall button is the documented route.",
+    "ecosystems": [],
+    "protocols": [
+      "LoRa (YoLink protocol)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "A compatible YoLink hub (Hub YS1603, SpeakerHub YS1604 or Local Hub YS1606 where the exact device/function is supported) with continuous power and internet is required for app status, remote alerts and cloud integrations; supported Control-D2D pairs are the exception for a defined local action only. YoLink devices use YoLink's LoRa-based protocol to a compatible YoLink hub, not standard LoRaWAN, Zigbee or Z-Wave; YoLink states up to 2,034 ft (620 m) open-air range, but actual range depends on walls, terrain, interference and placement, so test at the exact install point. Region variant (for example UC/EC suffixes in manuals) must match your hub and country rules; an unmatched region is Unknown. Neither controller is universally compatible per YoLink. Verify exact opener or wall button, button layout/clearance, YS7706 garage door sensor mounting position, and that opener safety sensors remain functional; exact generic-model compatibility is Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Exact Kit 1 YS4906 or Kit 2 YS4908 confirmed",
+      "Opener/wall-button compatibility verified",
+      "Garage Door Sensor YS7706 mounting position",
+      "Compatible YoLink hub with internet for app/alerts",
+      "Safety sensor and manual operation test"
+    ],
+    "verdict": {
+      "stance": "insufficient-evidence",
+      "headline": "Exact garage controller type must be named first",
+      "recommendation": "We recommend choosing YoLink Garage Door Kit 1 (wired controller YS4906) or Kit 2 (Finger controller YS4908) only after exact opener/wall-button compatibility is proven; we would not choose this generic Garage Door Controller listing as our pick until the controller type is named. We would choose Kit 1 for a compatible wired signal connection and Kit 2 where pressing a compatible existing wall button is the documented route.",
+      "bestFor": [
+        "Buyers who confirm wired vs Finger controller",
+        "Openers proven compatible",
+        "YoLink hub homes"
+      ],
+      "notFor": [
+        "Assuming universal opener compatibility",
+        "Unverified wall-button clearance",
+        "Bypassing opener safety sensors"
+      ]
+    },
+    "strengths": [
+      "Two documented controller routes",
+      "Garage door sensor included in kits",
+      "Hub app access and remote alerts",
+      "Wired and Finger options for different openers"
+    ],
+    "considerations": [
+      "Generic name hides two different controllers",
+      "Neither is universally compatible",
+      "Sensor mounting position must suit door"
+    ],
+    "faqs": [
+      {
+        "question": "Which controller is this?",
+        "answer": "YoLink lists Kit 1 wired YS4906 and Kit 2 Finger YS4908 separately; the generic name does not identify one."
+      },
+      {
+        "question": "Is it universally compatible?",
+        "answer": "No. YoLink states neither controller is universally compatible."
+      },
+      {
+        "question": "Does it need a hub?",
+        "answer": "Yes, a YoLink hub with internet is required for app access and remote alerts."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Exact model",
+        "value": "Not stated for generic listing; Unknown"
+      },
+      {
+        "label": "Kit 1",
+        "value": "Garage Door Controller 1 YS4906, wired signal"
+      },
+      {
+        "label": "Kit 2",
+        "value": "Finger Garage Door Controller YS4908, presses wall button"
+      },
+      {
+        "label": "Sensor",
+        "value": "Garage Door Sensor YS7706 in kits"
+      },
+      {
+        "label": "Hub",
+        "value": "Required with internet for app/alerts"
+      },
+      {
+        "label": "Compatibility",
+        "value": "Neither controller universally compatible"
+      },
+      {
+        "label": "Safety",
+        "value": "Opener safety sensors must remain functional"
+      }
+    ],
+    "sources": [
+      {
+        "title": "YoLink security and access guide",
+        "url": "https://shop.yosmart.com/pages/security-access-guide",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://shop.yosmart.com/cdn/shop/files/yl-pair-5008889020553-e0753ca95b26dd5c91a2e863fa4e7072e0f4db9efb529e6e674cba3141567443.webp?v=1792703092&width=720",
+      "alt": "YoLink Garage Door Controller",
+      "sourceUrl": "https://shop.yosmart.com/pages/security-access-guide"
+    }
+  }
+]

@@ -1,0 +1,1105 @@
+[
+  {
+    "slug": "scout-access-sensor",
+    "title": "Scout Access Sensor",
+    "brandSlug": "scout-alarm",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "Access Sensor",
+    "summary": "We recommend the Scout Access Sensor as our pick for monitored open-and-close alerts on secondary doors, windows, cabinets and safes inside a Scout system, provided the magnet can sit within half an inch of the sensor and you do not need a siren or RFID reader at that opening. We would choose a Scout Door Panel instead for a main entrance where key-fob arming and a siren matter.",
+    "ecosystems": [],
+    "protocols": [],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Scout states Access Sensors monitor anything that opens and closes, have no siren or chirp of their own and no RFID reader, so they cannot arm or disarm Scout. They pair with the Scout Hub; Scout's FAQ gives an official hub-to-sensor range of approximately 150 feet and says all Scout sensors are for indoor use only. Confirm hub generation, monitoring plan and adhesive fit before buying. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Scout Hub with active Scout plan",
+      "Indoor door, window, cabinet or safe with aligning surfaces",
+      "Magnet within 1/2 inch of sensor",
+      "Scout app for pairing and alerts"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our secondary-opening pick for Scout homes",
+      "recommendation": "We recommend the Scout Access Sensor as our pick for monitored open-and-close alerts on secondary doors, windows, cabinets and safes inside a Scout system, provided the magnet can sit within half an inch of the sensor and you do not need a siren or RFID reader at that opening. We would choose a Scout Door Panel instead for a main entrance where key-fob arming and a siren matter.",
+      "bestFor": [
+        "Windows and rarely used doors",
+        "Cabinets, drawers and safes",
+        "Peel-and-stick fitting"
+      ],
+      "notFor": [
+        "Main entrances needing RFID arming",
+        "Outdoor openings",
+        "Standalone use without a Scout Hub"
+      ]
+    },
+    "strengths": [
+      "Custom alerts for opening and closing per Scout",
+      "Replaceable adhesive backing",
+      "Around 3 years battery life stated by Scout",
+      "Hub chirp can be enabled in settings"
+    ],
+    "considerations": [
+      "No siren and no RFID reader",
+      "Indoor use only per Scout",
+      "Alignment within half an inch decides reliability"
+    ],
+    "faqs": [
+      {
+        "question": "Does it arm or disarm Scout?",
+        "answer": "No. Scout states Access Sensors have no RFID reader; use a Door Panel, app, keypad, remote or other listed method."
+      },
+      {
+        "question": "Does it need a Scout Hub?",
+        "answer": "Yes, it pairs with the Scout Hub, which Scout describes as required for the sensor system."
+      },
+      {
+        "question": "Where should it go?",
+        "answer": "On doors, windows, cabinets, drawers or safes, with the magnet aligned close to the sensor; Scout says it stays open if the magnet is half an inch or more away."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Detection",
+        "value": "Open/close magnetic contact"
+      },
+      {
+        "label": "Battery",
+        "value": "One CR2; around 3 years stated"
+      },
+      {
+        "label": "Hub range",
+        "value": "Approximately 150 feet official range stated"
+      },
+      {
+        "label": "Siren",
+        "value": "None"
+      },
+      {
+        "label": "RFID reader",
+        "value": "None"
+      },
+      {
+        "label": "Use",
+        "value": "Indoor only"
+      },
+      {
+        "label": "Mounting",
+        "value": "Adhesive, no power tools"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Scout Access Sensor official product page",
+        "url": "https://www.scoutalarm.com/products/access-sensor",
+        "official": true
+      },
+      {
+        "title": "Scout how it works",
+        "url": "https://www.scoutalarm.com/pages/how-it-works",
+        "official": true
+      },
+      {
+        "title": "Scout FAQ",
+        "url": "https://support.scoutalarm.com/en_us/frequently-asked-questions-rJMBfqx3",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.scoutalarm.com/cdn/shop/files/door.jpg?v=1614284154",
+      "alt": "Scout Access Sensor",
+      "sourceUrl": "https://www.scoutalarm.com/pages/how-it-works"
+    }
+  },
+  {
+    "slug": "scout-motion-sensor",
+    "title": "Scout Motion Sensor",
+    "brandSlug": "scout-alarm",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "Motion Sensor",
+    "summary": "We recommend the Scout Motion Sensor as our pick for a room-level second layer in hallways, stairwells and large rooms inside a Scout system, provided pets will not roam its view while armed, because Scout states it is not currently pet friendly. We would choose Scout Access Sensors instead where pets roam or each opening needs its own alert.",
+    "ecosystems": [],
+    "protocols": [],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Scout describes a passive infrared sensor with 25-foot range and 90-degree field of view on its product pages, while its FAQ states 20 to 30 feet depending on obstructions, so plan on the shorter figure where furniture blocks the view. It pairs with the Scout Hub, is for indoor use, and Scout advises mounting 5 to 6 feet up away from HVAC registers and windows to reduce false alarms. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Scout Hub with active Scout plan",
+      "Indoor corner, wall or shelf 5 to 6 feet up recommended",
+      "Clear view of the path an intruder must cross",
+      "Scout app for pairing and mode settings"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our room-level second layer, pets permitting",
+      "recommendation": "We recommend the Scout Motion Sensor as our pick for a room-level second layer in hallways, stairwells and large rooms inside a Scout system, provided pets will not roam its view while armed, because Scout states it is not currently pet friendly. We would choose Scout Access Sensors instead where pets roam or each opening needs its own alert.",
+      "bestFor": [
+        "Hallways and stairwells",
+        "Rooms with many windows",
+        "Darkness, per Scout"
+      ],
+      "notFor": [
+        "Homes where pets roam while armed",
+        "Outdoor use",
+        "Sunlit or HVAC-blasted positions"
+      ]
+    },
+    "strengths": [
+      "PIR sensing day or night per Scout",
+      "90-degree field of view",
+      "Wall, corner or shelf placement",
+      "Around 3 years battery life stated"
+    ],
+    "considerations": [
+      "Not currently pet friendly per Scout",
+      "Range varies with obstructions",
+      "Heat sources and windows can false-trigger it"
+    ],
+    "faqs": [
+      {
+        "question": "Is it pet friendly?",
+        "answer": "No. Scout states its motion sensors are not currently pet friendly."
+      },
+      {
+        "question": "What range should we plan for?",
+        "answer": "Scout markets up to 25 feet; its FAQ states 20 to 30 feet depending on obstructions."
+      },
+      {
+        "question": "Does it need a hub?",
+        "answer": "Yes, it pairs with the Scout Hub and reports through the Scout system."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Sensor type",
+        "value": "Passive infrared (PIR)"
+      },
+      {
+        "label": "Range",
+        "value": "Up to 25 ft marketed; 20-30 ft in FAQ depending on obstructions"
+      },
+      {
+        "label": "Field of view",
+        "value": "90 degrees"
+      },
+      {
+        "label": "Battery",
+        "value": "Two CR2; around 3 years stated"
+      },
+      {
+        "label": "Mounting height",
+        "value": "5-6 ft recommended"
+      },
+      {
+        "label": "Use",
+        "value": "Indoor only"
+      },
+      {
+        "label": "Pet immunity",
+        "value": "Not currently pet friendly per Scout"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Scout Motion Sensor official product page",
+        "url": "https://www.scoutalarm.com/products/motion-sensor",
+        "official": true
+      },
+      {
+        "title": "Scout how it works",
+        "url": "https://www.scoutalarm.com/pages/how-it-works",
+        "official": true
+      },
+      {
+        "title": "Scout FAQ",
+        "url": "https://support.scoutalarm.com/en_us/frequently-asked-questions-rJMBfqx3",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.scoutalarm.com/cdn/shop/files/motion_sens.jpg?v=1614284155",
+      "alt": "Scout Motion Sensor",
+      "sourceUrl": "https://www.scoutalarm.com/pages/how-it-works"
+    }
+  },
+  {
+    "slug": "scout-video-doorbell",
+    "title": "Scout Video Doorbell",
+    "brandSlug": "scout-alarm",
+    "productTypeSlug": "video-doorbell",
+    "modelNumber": "Video Doorbell",
+    "summary": "We recommend the Scout Video Doorbell as our pick for a Scout-app door view with people detection and two-way audio, provided you confirm the Analog or Digital variant matches your existing chime and power arrangement before ordering. We would choose the Scout HD Camera instead for an indoor room view.",
+    "ecosystems": [],
+    "protocols": [
+      "Wi-Fi"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Scout support states the Video Doorbell does not require a Scout Hub, connects directly to home Wi-Fi and plugs into a standard power outlet, while Scout's store lists Analog and Digital variants, so the exact chime type, wiring and power method for your home must be confirmed with Scout before purchase; do not assume battery operation or a particular transformer voltage from this profile. Confirm app recording retention and plan requirements too. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Home Wi-Fi at the door",
+      "Scout app account",
+      "Analog or Digital variant confirmed against existing chime",
+      "Power arrangement confirmed with Scout before fitting"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our Scout door-view pick, variant permitting",
+      "recommendation": "We recommend the Scout Video Doorbell as our pick for a Scout-app door view with people detection and two-way audio, provided you confirm the Analog or Digital variant matches your existing chime and power arrangement before ordering. We would choose the Scout HD Camera instead for an indoor room view.",
+      "bestFor": [
+        "People-detection door alerts",
+        "Two-way talk and pre-recorded messages",
+        "Homes already using the Scout app"
+      ],
+      "notFor": [
+        "Unconfirmed chime or wiring",
+        "Expecting hub-based cellular backup for video",
+        "Anyone needing verified field-of-view or weather rating from Scout's page"
+      ]
+    },
+    "strengths": [
+      "1080p HD recording stated by Scout",
+      "People detection",
+      "Two-way audio and pre-recorded messages",
+      "No Scout Hub required per Scout support"
+    ],
+    "considerations": [
+      "Analog versus Digital variant must match the chime",
+      "Field of view, weather rating and retention not stated on the pages checked",
+      "Wi-Fi and power at the door decide reliability"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a Scout Hub?",
+        "answer": "No. Scout support states it connects directly to home Wi-Fi without a Scout Hub."
+      },
+      {
+        "question": "Which variant should we choose?",
+        "answer": "Confirm Analog or Digital against your existing chime and power arrangement with Scout before ordering."
+      },
+      {
+        "question": "What video does it record?",
+        "answer": "Scout states clear 1080p HD, with people detection and two-way audio through the Scout app."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Resolution",
+        "value": "1080p HD"
+      },
+      {
+        "label": "Detection",
+        "value": "People detection"
+      },
+      {
+        "label": "Audio",
+        "value": "Two-way, plus pre-recorded messages"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Home Wi-Fi, no Scout Hub required"
+      },
+      {
+        "label": "Variants",
+        "value": "Analog and Digital listed by Scout"
+      },
+      {
+        "label": "Power",
+        "value": "Standard power outlet per Scout support; confirm exact wiring"
+      },
+      {
+        "label": "Field of view",
+        "value": "Not stated by Scout on pages checked"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Scout Video Doorbell official product page",
+        "url": "https://www.scoutalarm.com/products/scout-video-doorbell",
+        "official": true
+      },
+      {
+        "title": "Scout overview",
+        "url": "https://support.scoutalarm.com/en_us/scout-overview-BJjhGVdQ6",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.scoutalarm.com/cdn/shop/files/Black_FamilyShot_WhiteBackground_web.jpg?v=1614284140",
+      "alt": "Scout Video Doorbell",
+      "sourceUrl": "https://www.scoutalarm.com/products/scout-video-doorbell"
+    }
+  },
+  {
+    "slug": "scout-hd-camera",
+    "title": "Scout HD Camera",
+    "brandSlug": "scout-alarm",
+    "productTypeSlug": "security-camera",
+    "modelNumber": "HD Camera",
+    "summary": "We recommend the Scout HD Camera as our pick for a mains-powered Scout-app room view with sound detection, provided you have 2.4 GHz Wi-Fi and a socket where it will sit. We would choose the Scout Video Doorbell instead for the front door.",
+    "ecosystems": [],
+    "protocols": [
+      "Wi-Fi 2.4 GHz"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Scout support states the HD Camera does not require a Scout Hub, connects directly to home Wi-Fi, plugs into a standard outlet and only connects to 2.4 GHz Wi-Fi, not 5 GHz or a combined network during pairing. Scout markets indoor/outdoor HD use on the product page while its installation path calls it an indoor camera, so confirm the exact unit's weather rating before outdoor fitting, and confirm clip retention and plan terms. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "2.4 GHz Wi-Fi (not 5 GHz-only)",
+      "Mains socket for power cord",
+      "Scout app for QR-code pairing",
+      "Flat surface or wall/ceiling mounting screws"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our Scout room-view pick on 2.4 GHz Wi-Fi",
+      "recommendation": "We recommend the Scout HD Camera as our pick for a mains-powered Scout-app room view with sound detection, provided you have 2.4 GHz Wi-Fi and a socket where it will sit. We would choose the Scout Video Doorbell instead for the front door.",
+      "bestFor": [
+        "Live and recorded 1080p clips",
+        "Sound detection for off-camera events",
+        "Person-detection notifications per Scout"
+      ],
+      "notFor": [
+        "5 GHz-only Wi-Fi",
+        "Positions with no socket",
+        "Outdoor fitting before weather rating is confirmed"
+      ]
+    },
+    "strengths": [
+      "1080p live feed and recorded clips",
+      "Sound detection",
+      "Two-way audio and digital zoom stated",
+      "Alarm-mode recording choices in the app"
+    ],
+    "considerations": [
+      "Corded power limits placement",
+      "2.4 GHz Wi-Fi only per Scout support",
+      "Indoor versus outdoor rating needs exact-unit confirmation"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a Scout Hub?",
+        "answer": "No. Scout support states it connects directly to home Wi-Fi without a Scout Hub."
+      },
+      {
+        "question": "Which Wi-Fi band does it need?",
+        "answer": "Scout support states it only connects to 2.4 GHz Wi-Fi."
+      },
+      {
+        "question": "How long are clips kept?",
+        "answer": "Scout's FAQ states cloud clips can be downloaded for up to 14 days after the event; confirm your plan."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Resolution",
+        "value": "1080p HD"
+      },
+      {
+        "label": "Audio",
+        "value": "Two-way audio; sound detection"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Wi-Fi 2.4 GHz only per Scout support"
+      },
+      {
+        "label": "Power",
+        "value": "Power cord to standard outlet"
+      },
+      {
+        "label": "Detection",
+        "value": "Motion recording with person-detection notifications stated"
+      },
+      {
+        "label": "Clip retention",
+        "value": "Up to 14 days stated in Scout FAQ; confirm plan"
+      },
+      {
+        "label": "Mounting",
+        "value": "Flat surface, wall or ceiling screws"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Scout HD Camera official product page",
+        "url": "https://www.scoutalarm.com/products/scout-hd-camera",
+        "official": true
+      },
+      {
+        "title": "Scout installation overview",
+        "url": "https://support.scoutalarm.com/en_us/installation-overview-troubleshooting-H1FlR75xn",
+        "official": true
+      },
+      {
+        "title": "Scout FAQ",
+        "url": "https://support.scoutalarm.com/en_us/frequently-asked-questions-rJMBfqx3",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.scoutalarm.com/cdn/shop/files/camera-shelf-tilt-original.png?v=1658166910",
+      "alt": "Scout HD Camera",
+      "sourceUrl": "https://www.scoutalarm.com/pages/how-it-works"
+    }
+  },
+  {
+    "slug": "scout-keypad",
+    "title": "Scout Keypad",
+    "brandSlug": "scout-alarm",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "Keypad",
+    "summary": "We recommend the Scout Keypad as our pick for code-based arming for guests, dog walkers and contractors inside a Scout system, provided Scout confirms restocking, because its official product page showed it out of stock when checked, and confirms battery and hub-generation details. We would choose the Scout Remote Control or Key Fob instead for household members who carry keys.",
+    "ecosystems": [],
+    "protocols": [],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Scout states the wireless Keypad arms and disarms with user codes created in the Scout app, with scheduled and deactivatable codes, and Scout's overview says unlimited user codes can be created. Battery type, radio protocol, dimensions and exact hub-generation compatibility were not stated on the pages checked, so those are Unknown, and restock must be confirmed with Scout before relying on it. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Scout Hub with active Scout plan",
+      "Scout app to create and schedule user codes",
+      "Restock confirmation from Scout",
+      "Battery and hub-generation confirmation from Scout"
+    ],
+    "verdict": {
+      "stance": "insufficient-evidence",
+      "headline": "Useful codes, but restock and specs unconfirmed",
+      "recommendation": "We recommend the Scout Keypad as our pick for code-based arming for guests, dog walkers and contractors inside a Scout system, provided Scout confirms restocking, because its official product page showed it out of stock when checked, and confirms battery and hub-generation details. We would choose the Scout Remote Control or Key Fob instead for household members who carry keys.",
+      "bestFor": [
+        "Guests and contractors needing temporary codes",
+        "Households preferring codes to fobs",
+        "Scheduled access windows"
+      ],
+      "notFor": [
+        "Anyone needing one immediately while out of stock",
+        "Assuming battery or radio details",
+        "Standalone use without Scout"
+      ]
+    },
+    "strengths": [
+      "Custom, scheduled and deactivatable codes per Scout",
+      "Unlimited user codes stated in Scout overview",
+      "Wireless control per Scout"
+    ],
+    "considerations": [
+      "Out of stock on Scout's page when checked",
+      "Battery, protocol and dimensions not stated",
+      "Hub-generation fit must be confirmed"
+    ],
+    "faqs": [
+      {
+        "question": "How are codes managed?",
+        "answer": "In the Scout app, including scheduling codes for set days and times and deactivating them, per Scout."
+      },
+      {
+        "question": "Is it in stock?",
+        "answer": "Scout's product page showed it out of stock when checked; confirm restocking with Scout."
+      },
+      {
+        "question": "Does it replace the app?",
+        "answer": "No, it is an additional arming method alongside the app, fobs, remote and other listed options."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Function",
+        "value": "Arm and disarm with user codes"
+      },
+      {
+        "label": "Codes",
+        "value": "Unlimited user codes stated; scheduled and deactivatable"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Wireless; exact protocol not stated"
+      },
+      {
+        "label": "Battery",
+        "value": "Not stated by Scout on pages checked"
+      },
+      {
+        "label": "Availability",
+        "value": "Out of stock on Scout page when checked"
+      },
+      {
+        "label": "App",
+        "value": "Scout app required for code management"
+      },
+      {
+        "label": "Model number",
+        "value": "Not stated beyond Keypad"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Scout Keypad official product page",
+        "url": "https://www.scoutalarm.com/products/scout-keypad",
+        "official": true
+      },
+      {
+        "title": "Scout overview",
+        "url": "https://support.scoutalarm.com/en_us/scout-overview-BJjhGVdQ6",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.scoutalarm.com/cdn/shop/files/Black_FamilyShot_WhiteBackground_web.jpg?v=1614284140",
+      "alt": "Scout Keypad",
+      "sourceUrl": "https://www.scoutalarm.com/products/scout-keypad"
+    }
+  },
+  {
+    "slug": "scout-water-sensor",
+    "title": "Scout Water Sensor",
+    "brandSlug": "scout-alarm",
+    "productTypeSlug": "leak-detector",
+    "modelNumber": "Water Sensor",
+    "summary": "We recommend the Scout Water Sensor as our pick for leak alerts under sinks, near washing machines and in basements inside a Scout system, provided Scout confirms restocking, because its official product page showed it out of stock when checked. We would choose a shut-off valve system instead where automatic water shut-off, not just an alert, is required.",
+    "ecosystems": [],
+    "protocols": [],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Scout states the sensor detects water presence day or night, uses a tethered electrode or extension probe for varied placements, and notifies you and your trusted network. Installation uses one CR2 battery and four sensing probes, with the wire-connected probe needing a firm connection. It pairs with the Scout Hub, so confirm hub generation, plan alert terms and restock; it alerts, it does not shut off water. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Scout Hub with active Scout plan",
+      "Leak point where water reaches the probes",
+      "Extension probe routed under appliances if needed",
+      "Emergency contact information in the app",
+      "Restock confirmation from Scout"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our Scout leak-alert pick, restock permitting",
+      "recommendation": "We recommend the Scout Water Sensor as our pick for leak alerts under sinks, near washing machines and in basements inside a Scout system, provided Scout confirms restocking, because its official product page showed it out of stock when checked. We would choose a shut-off valve system instead where automatic water shut-off, not just an alert, is required.",
+      "bestFor": [
+        "Under sinks and appliances",
+        "Basements and laundry areas",
+        "Extension-probe placements"
+      ],
+      "notFor": [
+        "Automatic shut-off",
+        "Leaks that never reach the probes",
+        "Anyone needing one while out of stock"
+      ]
+    },
+    "strengths": [
+      "Tethered electrode and extension probe",
+      "Alerts to you and trusted network per Scout",
+      "Wire-free placement"
+    ],
+    "considerations": [
+      "Out of stock on Scout's page when checked",
+      "Alert only, no shut-off",
+      "One sensor covers only where water reaches it"
+    ],
+    "faqs": [
+      {
+        "question": "Does it stop the water?",
+        "answer": "No, it detects and alerts; shut-off needs a separate valve system."
+      },
+      {
+        "question": "Where does it go?",
+        "answer": "Under sinks, near washing machines, in basements or with the extension probe under appliances, per Scout."
+      },
+      {
+        "question": "Is it in stock?",
+        "answer": "Scout's product page showed it out of stock when checked; confirm restocking."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Detection",
+        "value": "Water presence via sensing probes"
+      },
+      {
+        "label": "Probes",
+        "value": "Four probes; tethered electrode / extension probe"
+      },
+      {
+        "label": "Battery",
+        "value": "One CR2"
+      },
+      {
+        "label": "Alerts",
+        "value": "Notification to user and trusted network per Scout"
+      },
+      {
+        "label": "Placement",
+        "value": "Under sinks, washing machines, basements"
+      },
+      {
+        "label": "Availability",
+        "value": "Out of stock on Scout page when checked"
+      },
+      {
+        "label": "Shut-off",
+        "value": "None; alert only"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Scout Water Sensor official product page",
+        "url": "https://www.scoutalarm.com/products/water-sensor",
+        "official": true
+      },
+      {
+        "title": "Scout how it works",
+        "url": "https://www.scoutalarm.com/pages/how-it-works",
+        "official": true
+      },
+      {
+        "title": "Scout installation overview",
+        "url": "https://support.scoutalarm.com/en_us/installation-overview-troubleshooting-H1FlR75xn",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.scoutalarm.com/cdn/shop/files/water_sensor.jpg?v=1614284155",
+      "alt": "Scout Water Sensor",
+      "sourceUrl": "https://www.scoutalarm.com/pages/how-it-works"
+    }
+  },
+  {
+    "slug": "scout-glass-break-sensor",
+    "title": "Scout Glass Break Sensor (GoControl GB00Z-2)",
+    "brandSlug": "scout-alarm",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "GoControl GB00Z-2",
+    "summary": "We recommend the Scout Glass Break Sensor as our pick for covering a room of windows with one sensor, provided you accept this is third-party GoControl GB00Z-2 hardware sold for Scout, your hub is Version 1S, and Scout confirms restocking, because its official page showed it out of stock when checked. We would choose Scout Access Sensors instead where each opening must report separately.",
+    "ecosystems": [
+      "z-wave"
+    ],
+    "protocols": [
+      "Z-Wave"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "This is third-party hardware: Scout support identifies it as the GoControl GB00Z-2, paired through the hub's Z-Wave settings, and states Version 1 hardware is not compatible while Version 1S is required. Scout's store page states sound and vibration detection with 25-foot range, while an older Scout pack guide states 180-degree detection and a 15-foot radius, so plan placement conservatively and confirm the exact supplied model and restock with Scout. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Scout Hub Version 1S (Version 1 not compatible)",
+      "Wall 7 to 10 feet high opposite or adjacent to protected glass",
+      "Mounting screws and anchors supplied per Scout",
+      "Two CR123A batteries",
+      "Restock and exact-model confirmation from Scout"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Third-party GoControl coverage, Version 1S only",
+      "recommendation": "We recommend the Scout Glass Break Sensor as our pick for covering a room of windows with one sensor, provided you accept this is third-party GoControl GB00Z-2 hardware sold for Scout, your hub is Version 1S, and Scout confirms restocking, because its official page showed it out of stock when checked. We would choose Scout Access Sensors instead where each opening must report separately.",
+      "bestFor": [
+        "Rooms with several windows",
+        "Sliding glass doors",
+        "Pairing with Access and Motion sensors"
+      ],
+      "notFor": [
+        "Version 1 Scout hubs",
+        "Detecting quiet opening",
+        "Anyone needing one while out of stock"
+      ]
+    },
+    "strengths": [
+      "Sound and vibration of breaking glass per Scout",
+      "One sensor for multiple windows",
+      "Front-button test with hub chirp"
+    ],
+    "considerations": [
+      "Third-party GoControl hardware, labelled as such",
+      "Out of stock on Scout's page when checked",
+      "Range figures differ between Scout pages"
+    ],
+    "faqs": [
+      {
+        "question": "Who makes it?",
+        "answer": "Scout support identifies it as the GoControl GB00Z-2, third-party hardware sold for Scout systems."
+      },
+      {
+        "question": "Which hubs work?",
+        "answer": "Scout states Version 1S is required and Version 1 hardware is not compatible."
+      },
+      {
+        "question": "What range should we plan for?",
+        "answer": "Scout's store states 25 feet while an older pack guide states a 15-foot radius; place conservatively and confirm with Scout."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Manufacturer and model",
+        "value": "GoControl GB00Z-2 (third-party)"
+      },
+      {
+        "label": "Detection",
+        "value": "Sound and vibration of breaking glass"
+      },
+      {
+        "label": "Range",
+        "value": "25 ft on store page; 15 ft radius in older Scout guide"
+      },
+      {
+        "label": "Battery",
+        "value": "Two CR123A"
+      },
+      {
+        "label": "Mounting height",
+        "value": "7 to 10 ft, opposite or adjacent wall"
+      },
+      {
+        "label": "Hub requirement",
+        "value": "Scout Version 1S; Version 1 not compatible"
+      },
+      {
+        "label": "Availability",
+        "value": "Out of stock on Scout page when checked"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Scout Glass Break Sensor official product page",
+        "url": "https://www.scoutalarm.com/products/glass-break-sensor",
+        "official": true
+      },
+      {
+        "title": "Scout installation overview",
+        "url": "https://support.scoutalarm.com/en_us/installation-overview-troubleshooting-H1FlR75xn",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.scoutalarm.com/cdn/shop/files/Black_FamilyShot_WhiteBackground_web.jpg?v=1614284140",
+      "alt": "Scout Glass Break Sensor",
+      "sourceUrl": "https://www.scoutalarm.com/products/glass-break-sensor"
+    }
+  },
+  {
+    "slug": "scout-door-lock",
+    "title": "Scout Door Lock",
+    "brandSlug": "scout-alarm",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "Door Lock (exact model to confirm)",
+    "summary": "We would not choose the Scout Door Lock until Scout confirms the exact third-party model supplied, because Scout support covers Yale and Kwikset locks while its store page describes a touchscreen lock without naming the model, and that page showed it out of stock when checked. We recommend confirming the exact Yale or Kwikset model, finish and restock with Scout first, and would choose a named Yale or Kwikset model instead once identified.",
+    "ecosystems": [
+      "z-wave"
+    ],
+    "protocols": [
+      "Z-Wave"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "This is third-party hardware: Scout support covers Yale and Kwikset smart door locks paired through Z-Wave, states Version 1 hardware is not compatible with smart door locks, and gives bore sizes of 2-1/8 inch face and 1 inch edge. Scout's store page describes keyless touchpad PIN entry, mode syncing, battery power with 9V charging pins and app control, but does not name the exact model, so model-specific compatibility is Unknown until Scout confirms it. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Scout Hub Version 1S (Version 1 not compatible)",
+      "Door with 2-1/8 inch face bore and 1 inch edge bore per Scout",
+      "Master PIN code created before pairing",
+      "Exact Yale or Kwikset model and restock confirmed with Scout"
+    ],
+    "verdict": {
+      "stance": "insufficient-evidence",
+      "headline": "Exact third-party model unconfirmed",
+      "recommendation": "We would not choose the Scout Door Lock until Scout confirms the exact third-party model supplied, because Scout support covers Yale and Kwikset locks while its store page describes a touchscreen lock without naming the model, and that page showed it out of stock when checked. We recommend confirming the exact Yale or Kwikset model, finish and restock with Scout first, and would choose a named Yale or Kwikset model instead once identified.",
+      "bestFor": [
+        "Buyers who confirm the exact model first",
+        "Keyless PIN entry with mode syncing",
+        "App lock-status checks"
+      ],
+      "notFor": [
+        "Anyone ordering without exact-model confirmation",
+        "Version 1 Scout hubs",
+        "Doors outside the stated bore sizes"
+      ]
+    },
+    "strengths": [
+      "Keyless touchpad and PIN codes per Scout",
+      "Syncs arming with lock engagement per Scout",
+      "9V fail-safe charging pins stated"
+    ],
+    "considerations": [
+      "Third-party Yale or Kwikset hardware; exact model unnamed on store page",
+      "Out of stock on Scout's page when checked",
+      "Dimensions on Scout page are internally inconsistent, so verify fit"
+    ],
+    "faqs": [
+      {
+        "question": "Who makes it?",
+        "answer": "Scout support covers Yale and Kwikset models; confirm which exact model Scout will supply."
+      },
+      {
+        "question": "Which hubs work?",
+        "answer": "Scout states Version 1 hardware is not compatible with smart door locks; Version 1S is required."
+      },
+      {
+        "question": "Is it in stock?",
+        "answer": "Scout's product page showed it out of stock when checked; confirm restocking and model together."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Manufacturer",
+        "value": "Yale or Kwikset (third-party); exact model to confirm"
+      },
+      {
+        "label": "Entry",
+        "value": "Keyless touchpad PIN codes; app control"
+      },
+      {
+        "label": "Power",
+        "value": "Battery with 9V charging pins stated"
+      },
+      {
+        "label": "Bore sizes",
+        "value": "2-1/8 in face, 1 in edge per Scout support"
+      },
+      {
+        "label": "Hub requirement",
+        "value": "Scout Version 1S; Version 1 not compatible"
+      },
+      {
+        "label": "Mode sync",
+        "value": "Arm on lock, disarm on unlock per Scout"
+      },
+      {
+        "label": "Availability",
+        "value": "Out of stock on Scout page when checked"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Scout Door Lock official product page",
+        "url": "https://www.scoutalarm.com/products/door-lock",
+        "official": true
+      },
+      {
+        "title": "Scout installation overview",
+        "url": "https://support.scoutalarm.com/en_us/installation-overview-troubleshooting-H1FlR75xn",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.scoutalarm.com/cdn/shop/files/Black_FamilyShot_WhiteBackground_web.jpg?v=1614284140",
+      "alt": "Scout Door Lock",
+      "sourceUrl": "https://www.scoutalarm.com/products/door-lock"
+    }
+  },
+  {
+    "slug": "scout-remote-control",
+    "title": "Scout Remote Control",
+    "brandSlug": "scout-alarm",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "Remote Control",
+    "summary": "We recommend the Scout Remote Control as our pick for keychain arming, disarming and panic triggering at up to 300 feet stated by Scout, provided everyone carrying one understands the panic function and your hub generation accepts it. We would choose the Scout Key Fob instead for simple tap-to-arm at a Door Panel.",
+    "ecosystems": [],
+    "protocols": [],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Scout's accessories page states the key fob remote arms, disarms and triggers a panic alarm with 300-foot range, and Scout's overview describes lock and unlock buttons for instant arming. Battery type, radio protocol and exact hub-generation compatibility were not stated on the pages checked, so confirm those with Scout; a panic remote should only be carried by people briefed on its use. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Scout Hub with active Scout plan",
+      "Briefing for every carrier on the panic function",
+      "Battery and hub-generation confirmation from Scout"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our keychain panic-and-arm pick for Scout",
+      "recommendation": "We recommend the Scout Remote Control as our pick for keychain arming, disarming and panic triggering at up to 300 feet stated by Scout, provided everyone carrying one understands the panic function and your hub generation accepts it. We would choose the Scout Key Fob instead for simple tap-to-arm at a Door Panel.",
+      "bestFor": [
+        "Arming from driveway or doorway",
+        "Panic triggering",
+        "People who carry keys"
+      ],
+      "notFor": [
+        "Children or guests not briefed on panic use",
+        "Tap-at-panel simplicity",
+        "Assuming battery details"
+      ]
+    },
+    "strengths": [
+      "300-foot range stated by Scout",
+      "Arm, disarm and panic in one remote",
+      "Instant lock/unlock buttons per Scout overview"
+    ],
+    "considerations": [
+      "Panic function needs carrier briefing",
+      "Battery and protocol not stated",
+      "Range in a real building will vary"
+    ],
+    "faqs": [
+      {
+        "question": "What does it do?",
+        "answer": "Scout states it arms, disarms and triggers a panic alarm, with 300-foot range."
+      },
+      {
+        "question": "How is it different from the Key Fob?",
+        "answer": "The Remote Control works at range with buttons; the Key Fob is swiped at a Door Panel."
+      },
+      {
+        "question": "Does it need a Door Panel?",
+        "answer": "Scout describes button arming for the remote, unlike the fob's Door Panel swipe; confirm hub fit with Scout."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Functions",
+        "value": "Arm, disarm, panic alarm"
+      },
+      {
+        "label": "Range",
+        "value": "300 ft stated by Scout"
+      },
+      {
+        "label": "Controls",
+        "value": "Lock and unlock buttons"
+      },
+      {
+        "label": "Form",
+        "value": "Key fob remote"
+      },
+      {
+        "label": "Battery",
+        "value": "Not stated by Scout on pages checked"
+      },
+      {
+        "label": "Protocol",
+        "value": "Not stated by Scout on pages checked"
+      },
+      {
+        "label": "System",
+        "value": "Scout Hub system"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Scout accessories official page",
+        "url": "https://www.scoutalarm.com/pages/accessories",
+        "official": true
+      },
+      {
+        "title": "Scout overview",
+        "url": "https://support.scoutalarm.com/en_us/scout-overview-BJjhGVdQ6",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.scoutalarm.com/cdn/shop/files/Black_FamilyShot_WhiteBackground_web.jpg?v=1614284140",
+      "alt": "Scout Remote Control",
+      "sourceUrl": "https://www.scoutalarm.com/pages/accessories"
+    }
+  },
+  {
+    "slug": "scout-key-fob",
+    "title": "Scout Key Fob",
+    "brandSlug": "scout-alarm",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "Key Fob",
+    "summary": "We recommend the Scout Key Fob as our pick for tap-to-arm access for household members without app access, provided you have a Scout Door Panel, because fobs only work with the Door Panel and each panel already includes two. We would choose the Scout Remote Control instead for arming at range with a panic function.",
+    "ecosystems": [],
+    "protocols": [
+      "RFID"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Scout states key fobs arm and disarm only at a Scout Door Panel, which contains the RFID reader; the Hub and other sensors cannot read them, and other makers' fobs are not supported. Each Door Panel includes two fobs and one RFID sticker, a fob can be registered with multiple door panels, and unlimited fobs can be added per location. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Scout Door Panel with RFID reader",
+      "Scout Hub system with active plan",
+      "Registration of each fob to the location"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our tap-to-arm pick, Door Panel required",
+      "recommendation": "We recommend the Scout Key Fob as our pick for tap-to-arm access for household members without app access, provided you have a Scout Door Panel, because fobs only work with the Door Panel and each panel already includes two. We would choose the Scout Remote Control instead for arming at range with a panic function.",
+      "bestFor": [
+        "Members without app access",
+        "Multiple Door Panels",
+        "Keychain carry"
+      ],
+      "notFor": [
+        "Homes with no Door Panel",
+        "Arming at range",
+        "Third-party fobs"
+      ]
+    },
+    "strengths": [
+      "Swipe-to-arm simplicity",
+      "Works across multiple Door Panels per Scout",
+      "Unlimited fobs per location stated"
+    ],
+    "considerations": [
+      "Useless without a Door Panel",
+      "Two already included per panel, so check need first",
+      "Lost fobs must be removed promptly"
+    ],
+    "faqs": [
+      {
+        "question": "Does it work with the Hub?",
+        "answer": "No. Scout states fobs only work with the Door Panel's RFID reader."
+      },
+      {
+        "question": "How many are included?",
+        "answer": "Each Door Panel includes two key fobs and one RFID sticker, per Scout."
+      },
+      {
+        "question": "Can one fob use several panels?",
+        "answer": "Yes, Scout states a fob can be registered with multiple door panels."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Technology",
+        "value": "RFID, read by Scout Door Panel only"
+      },
+      {
+        "label": "Size",
+        "value": "Approximately 1.5 x 1 inches per Scout FAQ"
+      },
+      {
+        "label": "Included",
+        "value": "Two per Door Panel, plus one RFID sticker"
+      },
+      {
+        "label": "Limit",
+        "value": "Unlimited fobs per location stated"
+      },
+      {
+        "label": "Compatibility",
+        "value": "Scout fobs only; other fobs not supported"
+      },
+      {
+        "label": "Function",
+        "value": "Arm and disarm by swipe"
+      },
+      {
+        "label": "Battery",
+        "value": "Not stated by Scout on pages checked"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Scout accessories official page",
+        "url": "https://www.scoutalarm.com/pages/accessories",
+        "official": true
+      },
+      {
+        "title": "Scout FAQ",
+        "url": "https://support.scoutalarm.com/en_us/frequently-asked-questions-rJMBfqx3",
+        "official": true
+      },
+      {
+        "title": "Scout overview",
+        "url": "https://support.scoutalarm.com/en_us/scout-overview-BJjhGVdQ6",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.scoutalarm.com/cdn/shop/files/Black_FamilyShot_WhiteBackground_web.jpg?v=1614284140",
+      "alt": "Scout Key Fob",
+      "sourceUrl": "https://www.scoutalarm.com/pages/accessories"
+    }
+  }
+]
