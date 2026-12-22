@@ -366,7 +366,7 @@ export async function getDirectoryCategories() {
 export async function listSanityBrandProfiles() {
   try {
     const { query, params } = buildBrandProfilesQuery({ limit: 500 });
-    const rows = await getSanityClient().fetch(query, params, { next: { revalidate: 60 } });
+    const rows = await getSanityClient().fetch(query, params, { next: { revalidate: 86400 } });
     return (Array.isArray(rows) ? rows : []).filter((r) => isValidSlug(r?.slug) && r?.title);
   } catch { return []; }
 }
@@ -449,7 +449,7 @@ export async function listSanityProductProfiles({ brandSlug = null, slugs = null
         offset,
       });
       const page = await getSanityClient().fetch(query, params, {
-        next: { revalidate: 60 },
+        next: { revalidate: 86400 },
       });
       if (!Array.isArray(page) || page.length === 0) break;
       rows.push(...page);

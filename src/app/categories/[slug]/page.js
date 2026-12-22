@@ -21,7 +21,7 @@ import { categoryImage } from "@/lib/categories/images";
 
 // Public pages are static with revalidation (ARCHITECTURE.md §4);
 // on-demand revalidation on admin publish arrives in Phase 4.
-export const revalidate = 60;
+export const revalidate = 86400;
 export const dynamicParams = true;
 
 const PAGE_SIZE = 12;

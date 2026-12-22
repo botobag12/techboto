@@ -12,7 +12,7 @@ import {
   parseListingFilters,
 } from "@/lib/directory/listing-filters";
 
-export const revalidate = 60;
+export const revalidate = 86400;
 export const metadata = {
   title: "Smart Home Categories",
   description:

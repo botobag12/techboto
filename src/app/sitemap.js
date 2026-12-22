@@ -21,7 +21,7 @@ import { getPublishedBlogPosts } from "@/lib/sanity/blog";
 // this file was generated — Google ignores the field site-wide when
 // it is not consistently accurate. Static pages have no stored
 // change date, so they omit it rather than claim a false one.
-export const revalidate = 3600;
+export const revalidate = 86400;
 
 /**
  * @returns {Promise<Array<{ url: string, lastModified?: Date }>>}
@@ -65,7 +65,7 @@ export default async function sitemap() {
   try {
     const { query, params } = buildDirectorySitemapQuery();
     sanityDirectory =
-      (await getSanityClient().fetch(query, params, { next: { revalidate: 3600 } })) ?? sanityDirectory;
+      (await getSanityClient().fetch(query, params, { next: { revalidate: 86400 } })) ?? sanityDirectory;
   } catch {
     // Sanity unreachable: catalogue sitemap only, never invented URLs.
   }

@@ -25,7 +25,7 @@ import {
 // on-demand revalidation on admin publish arrives in Phase 4.
 // Dynamic: Sanity-first brands may not exist in Supabase static
 // params yet, and the product list reads searchParams for paging.
-export const dynamic = "force-dynamic";
+export const revalidate = 86400;
 export const dynamicParams = true;
 
 const PAGE_SIZE = 12;

@@ -7,7 +7,7 @@ import { getBasicBrandListing, getDirectoryBrand } from "@/lib/directory/service
 // detailed profile is published. On-demand rendering; a slug with
 // no approved basic listing 404s, and a slug that has graduated
 // to a detailed profile redirects to it.
-export const revalidate = 60;
+export const revalidate = 86400;
 export const dynamicParams = true;
 
 const BASIC_ROBOTS = { index: false, follow: true };

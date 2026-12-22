@@ -29,7 +29,7 @@ export const metadata = {
   },
 };
 
-export const revalidate = 3600;
+export const revalidate = 86400;
 
 /**
  * /compatibility — pick a product, answer a few questions about
