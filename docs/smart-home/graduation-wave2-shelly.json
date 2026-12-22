@@ -1,0 +1,2189 @@
+[
+ {
+  "slug": "shelly-1-gen4",
+  "title": "Shelly 1 Gen4",
+  "brandSlug": "shelly",
+  "productTypeSlug": "smart-switch",
+  "modelNumber": "S4SW-001X16EU",
+  "summary": "We recommend the Shelly 1 Gen4 where you need one dry-contact (potential-free) channel behind an existing switch, because it can switch a separate low-voltage or mains load circuit and offers Wi-Fi, Zigbee, Bluetooth and Matter in one module. Choose the 1PM Gen4 instead if power metering matters, because this model does not measure the load.",
+  "ecosystems": [
+   "matter",
+   "apple-home",
+   "alexa",
+   "google-home",
+   "smartthings"
+  ],
+  "protocols": [
+   "Wi-Fi",
+   "Zigbee",
+   "Bluetooth",
+   "Matter"
+  ],
+  "countriesAvailable": [
+   "GB"
+  ],
+  "compatibilityNotes": "Matter, Zigbee and Wi-Fi are alternative profiles here, not simultaneous control paths; a Matter ecosystem needs its own compatible controller, and feature exposure varies by platform. The dry contact does not make the module itself low-voltage: its own supply wiring and terminals can still be at mains potential. Mains wiring must be isolated and checked against local regulations; use a qualified electrician if you are not competent to verify live, neutral, earthing, box depth and circuit protection. Compatibility with unlisted loads or ecosystems is Unknown, never assumed.",
+  "setupRequirements": [
+   "Qualified installation in a wall box with live and neutral for 110-240 V AC supply, or a suitable listed DC supply within Shelly's stated ranges",
+   "Load circuit wired separately through the I/O dry-contact terminals, within 16 A at 240 V AC or 10 A at 30 V DC",
+   "External circuit protection as specified by Shelly (EN 60898-1 B/C, max 16 A)",
+   "2.4 GHz Wi-Fi, a Zigbee hub, or a Matter controller depending on the chosen profile; Shelly Smart Control app or web interface for setup"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the Shelly 1 Gen4 where you need one dry-contact (potential-free) channel behind an existing switch, because it can switch a separate low-voltage or mains load circuit and offers Wi-Fi, Zigbee, Bluetooth and Matter in one module. Choose the 1PM Gen4 instead if power metering matters, because this model does not measure the load.",
+   "bestFor": [
+    "Garage-door, gate or boiler dry-contact triggering",
+    "Retrofitting one existing light or appliance circuit while keeping the wall switch",
+    "Mixed Matter/Zigbee/Wi-Fi homes wanting protocol choice"
+   ],
+   "notFor": [
+    "Anyone needing built-in power metering",
+    "No-neutral switch boxes on AC supply",
+    "Loads above the stated current or voltage limits, or unlisted motor loads without checking inrush"
+   ]
+  },
+  "strengths": [
+   "Dry-contact output separates the switched circuit from the module supply",
+   "Wi-Fi, Zigbee, Bluetooth and Matter options",
+   "Schedules, scenes, scripting, MQTT and KNXnet/IP support stated by Shelly",
+   "Internal temperature sensor and overheating protection"
+  ],
+  "considerations": [
+   "Neutral is required for AC operation; many UK switch boxes have no neutral",
+   "No power metering",
+   "Mains terminals in a crowded back box need professional judgement on space and insulation",
+   "Bluetooth is for inclusion/gateway functions, not a substitute for Wi-Fi/Zigbee/Matter control"
+  ],
+  "faqs": [
+   {
+    "question": "Does it measure power?",
+    "answer": "No. Shelly lists no power metering for the 1 Gen4; choose a PM model for measurement."
+   },
+   {
+    "question": "Can it switch a low-voltage circuit?",
+    "answer": "Yes, within Shelly's stated dry-contact limits of 30 V DC and 10 A, but the module's own supply wiring must still be installed safely."
+   },
+   {
+    "question": "Does it need a hub?",
+    "answer": "No for Wi-Fi and the Shelly app or web interface. Zigbee needs a Zigbee coordinator and Matter needs a Matter controller."
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Model",
+    "value": "S4SW-001X16EU"
+   },
+   {
+    "label": "Channels",
+    "value": "1 dry-contact (potential-free) relay"
+   },
+   {
+    "label": "Power supply",
+    "value": "110-240 V AC, 24-48 V DC, or 12 V DC (Shelly stated)"
+   },
+   {
+    "label": "Max switching",
+    "value": "16 A at 240 V AC; 10 A at 30 V DC"
+   },
+   {
+    "label": "Power metering",
+    "value": "No"
+   },
+   {
+    "label": "Wireless",
+    "value": "Wi-Fi 802.11 b/g/n/ax, Bluetooth 5 LE, Zigbee 3.0, Matter"
+   },
+   {
+    "label": "Dimensions",
+    "value": "37 x 42 x 16 mm"
+   },
+   {
+    "label": "Weight",
+    "value": "26 g"
+   },
+   {
+    "label": "Operating temperature",
+    "value": "-20 °C to 40 °C"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Shelly 1 Gen4 official Shelly product page",
+    "url": "https://www.shelly.com/products/shelly-1-gen4",
+    "official": true
+   }
+  ],
+  "image": {
+   "url": "https://www.shelly.com/cdn/shop/files/Shelly-1-Gen4-main-image.png?v=1739456230&width=1000",
+   "alt": "Shelly 1 Gen4",
+   "sourceUrl": "https://www.shelly.com/products/shelly-1-gen4"
+  }
+ },
+ {
+  "slug": "shelly-1pm-gen4",
+  "title": "Shelly 1PM Gen4",
+  "brandSlug": "shelly",
+  "productTypeSlug": "smart-switch",
+  "modelNumber": "S4SW-001P16EU",
+  "summary": "We recommend the Shelly 1PM Gen4 as our default one-channel retrofit switch when you also want power monitoring, because it combines a 16 A relay, metering and Wi-Fi/Zigbee/Bluetooth/Matter choice behind an existing switch or socket. Choose the plain 1 Gen4 instead for a dry-contact or low-voltage switched circuit.",
+  "ecosystems": [
+   "matter",
+   "apple-home",
+   "alexa",
+   "google-home",
+   "smartthings"
+  ],
+  "protocols": [
+   "Wi-Fi",
+   "Zigbee",
+   "Bluetooth",
+   "Matter"
+  ],
+  "countriesAvailable": [
+   "GB"
+  ],
+  "compatibilityNotes": "Matter, Zigbee and Wi-Fi are alternative profiles here, not simultaneous control paths; a Matter ecosystem needs its own compatible controller, and feature exposure varies by platform. Unlike the 1 Gen4, this relay output is not a dry contact for a separate low-voltage circuit. Mains wiring must be isolated and checked against local regulations; use a qualified electrician if you are not competent to verify live, neutral, earthing, box depth and circuit protection. Compatibility with unlisted loads or ecosystems is Unknown, never assumed.",
+  "setupRequirements": [
+   "Qualified installation with live and neutral in a wall box with enough depth",
+   "Single load within 16 A at 240 V AC (10 A at 30 V DC) and suitable for the load type and inrush current",
+   "External protection as specified by Shelly (EN 60898-1 B/C, max 16 A)",
+   "2.4 GHz Wi-Fi, Zigbee hub or Matter controller; Shelly Smart Control app or web interface"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the Shelly 1PM Gen4 as our default one-channel retrofit switch when you also want power monitoring, because it combines a 16 A relay, metering and Wi-Fi/Zigbee/Bluetooth/Matter choice behind an existing switch or socket. Choose the plain 1 Gen4 instead for a dry-contact or low-voltage switched circuit.",
+   "bestFor": [
+    "One lighting or appliance circuit with energy monitoring",
+    "Detecting appliance state from power draw in automations",
+    "Homes choosing between Matter and Zigbee"
+   ],
+   "notFor": [
+    "Dry-contact/low-voltage switching",
+    "No-neutral AC switch boxes",
+    "Sustained loads near 16 A without professional assessment of wiring, terminals and heat"
+   ]
+  },
+  "strengths": [
+   "Power metering with voltage and current measurement",
+   "Four protocol options including Matter and Zigbee",
+   "Overheating, overvoltage, overcurrent and overpower protection stated by Shelly",
+   "Scripting, schedules, MQTT and KNXnet/IP"
+  ],
+  "considerations": [
+   "Neutral required on AC",
+   "Headline 16 A is a maximum, not a target for every load type; motor and capacitive inrush must be checked",
+   "Add-on interface can be at high voltage when powered, per Shelly's caution",
+   "Metering accuracy is not stated as billing-grade; treat it as monitoring data"
+  ],
+  "faqs": [
+   {
+    "question": "What is the difference from Shelly 1 Gen4?",
+    "answer": "The 1PM adds power metering but loses the dry-contact output, so it suits mains loads on the same circuit rather than separate low-voltage control."
+   },
+   {
+    "question": "Can it run without neutral?",
+    "answer": "No on AC supply; Shelly specifies live and neutral terminals."
+   },
+   {
+    "question": "Does it need a hub?",
+    "answer": "No for Wi-Fi/app control; yes, a coordinator or controller is needed for Zigbee or Matter ecosystems."
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Model",
+    "value": "S4SW-001P16EU"
+   },
+   {
+    "label": "Channels",
+    "value": "1 relay with power measurement"
+   },
+   {
+    "label": "Power supply",
+    "value": "110-240 V AC or 24-30 V DC"
+   },
+   {
+    "label": "Max switching",
+    "value": "16 A at 240 V AC; 10 A at 30 V DC"
+   },
+   {
+    "label": "Metering",
+    "value": "Voltage, current and power/energy monitoring"
+   },
+   {
+    "label": "Wireless",
+    "value": "Wi-Fi 802.11 b/g/n/ax, Bluetooth, Zigbee, Matter"
+   },
+   {
+    "label": "Dimensions",
+    "value": "37 x 42 x 16 mm"
+   },
+   {
+    "label": "Weight",
+    "value": "27 g"
+   },
+   {
+    "label": "Operating temperature",
+    "value": "-20 °C to 40 °C"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Shelly 1PM Gen4 official Shelly product page",
+    "url": "https://www.shelly.com/products/shelly-1pm-gen4",
+    "official": true
+   }
+  ],
+  "image": {
+   "url": "https://www.shelly.com/cdn/shop/files/Shelly-1PM-Gen4-main-image.png?v=1739527960&width=1000",
+   "alt": "Shelly 1PM Gen4",
+   "sourceUrl": "https://www.shelly.com/products/shelly-1pm-gen4"
+  }
+ },
+ {
+  "slug": "shelly-2pm-gen4",
+  "title": "Shelly 2PM Gen4",
+  "brandSlug": "shelly",
+  "productTypeSlug": "smart-switch",
+  "modelNumber": "S4SW-002P16EU",
+  "summary": "We recommend the Shelly 2PM Gen4 for a two-gang switch or a motorised cover, because it gives two metered channels and a dedicated cover mode with calibration and slat-tilt control in one module. Choose two separate 1PM modules instead if the circuits are on different phases or need independent placement.",
+  "ecosystems": [
+   "matter",
+   "apple-home",
+   "alexa",
+   "google-home",
+   "smartthings"
+  ],
+  "protocols": [
+   "Wi-Fi",
+   "Zigbee",
+   "Bluetooth",
+   "Matter"
+  ],
+  "countriesAvailable": [
+   "GB"
+  ],
+  "compatibilityNotes": "Matter, Zigbee and Wi-Fi are alternative profiles here, not simultaneous control paths; a Matter ecosystem needs its own compatible controller, and feature exposure varies by platform. Both channels must be on the same phase. Cover mode is for bi-directional AC motors with correctly set electronic or mechanical limit switches; compatibility with a specific motor is Unknown until checked. Mains wiring must be isolated and checked against local regulations; use a qualified electrician if you are not competent to verify live, neutral, earthing, box depth and circuit protection. Compatibility with unlisted loads or ecosystems is Unknown, never assumed.",
+  "setupRequirements": [
+   "Qualified installation with live and neutral; both channels on the same phase",
+   "Each channel within 10 A AC and 16 A total (18 A total peak, Shelly stated)",
+   "For covers: compatible bi-directional AC motor with limit switches set before connection, then calibration",
+   "2.4 GHz Wi-Fi, Zigbee hub or Matter controller; Shelly Smart Control app or web interface"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the Shelly 2PM Gen4 for a two-gang switch or a motorised cover, because it gives two metered channels and a dedicated cover mode with calibration and slat-tilt control in one module. Choose two separate 1PM modules instead if the circuits are on different phases or need independent placement.",
+   "bestFor": [
+    "Double wall switches controlling two lighting circuits",
+    "Roller shutters, blinds, curtains and awnings with AC motors",
+    "Per-channel energy monitoring"
+   ],
+   "notFor": [
+    "Circuits on different phases",
+    "Motors without limit switches or with unconfirmed wiring",
+    "Two sustained high-current loads totalling over 16 A"
+   ]
+  },
+  "strengths": [
+   "Two metered channels in one wall-box module",
+   "Cover mode with position calibration, obstacle detection and venetian slat control",
+   "Matter, Zigbee, Wi-Fi and Bluetooth options",
+   "Overheating, overvoltage, overcurrent and overpower protection"
+  ],
+  "considerations": [
+   "Per-channel limit is 10 A, lower than the 1PM's 16 A",
+   "Same-phase restriction is easy to miss in older wiring",
+   "Cover calibration and motor direction must be verified after installation",
+   "Add-on interface can be at high voltage when powered"
+  ],
+  "faqs": [
+   {
+    "question": "Can it control two separate lights?",
+    "answer": "Yes, as two switch channels on the same phase, each with its own power metering."
+   },
+   {
+    "question": "Can it control blinds?",
+    "answer": "Yes, in cover mode for compatible bi-directional AC motors with limit switches; calibrate position after installation."
+   },
+   {
+    "question": "What is the total current limit?",
+    "answer": "Shelly states 10 A per channel and 16 A total, with 18 A total peak."
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Model",
+    "value": "S4SW-002P16EU"
+   },
+   {
+    "label": "Channels",
+    "value": "2 relays with per-channel power metering; cover mode"
+   },
+   {
+    "label": "Power supply",
+    "value": "110-240 V AC or 24 V DC ±10%"
+   },
+   {
+    "label": "Max switching",
+    "value": "10 A per channel AC, 16 A total, 18 A total peak; 10 A DC"
+   },
+   {
+    "label": "Phase requirement",
+    "value": "Both channels on the same phase"
+   },
+   {
+    "label": "Wireless",
+    "value": "Wi-Fi 802.11 b/g/n/ax, Bluetooth, Zigbee, Matter"
+   },
+   {
+    "label": "Dimensions",
+    "value": "37 x 42 x 16 mm"
+   },
+   {
+    "label": "Weight",
+    "value": "30 g"
+   },
+   {
+    "label": "Operating temperature",
+    "value": "-20 °C to 40 °C"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Shelly 2PM Gen4 official Shelly product page",
+    "url": "https://www.shelly.com/products/shelly-2pm-gen4",
+    "official": true
+   }
+  ],
+  "image": {
+   "url": "https://www.shelly.com/cdn/shop/files/Shelly-2PM-Gen4-main-image.png?v=1747723952&width=1000",
+   "alt": "Shelly 2PM Gen4",
+   "sourceUrl": "https://www.shelly.com/products/shelly-2pm-gen4"
+  }
+ },
+ {
+  "slug": "shelly-1pm-mini-gen4",
+  "title": "Shelly 1PM Mini Gen4",
+  "brandSlug": "shelly",
+  "productTypeSlug": "smart-switch",
+  "modelNumber": "S4SW-001P8EU",
+  "summary": "We recommend the Shelly 1PM Mini Gen4 only where back-box space is the deciding factor and the load is comfortably under 8 A, because it keeps metering and Matter/Zigbee choice in a smaller body. Choose the full-size 1PM Gen4 instead for heaters, sockets or any load approaching the limit.",
+  "ecosystems": [
+   "matter",
+   "apple-home",
+   "alexa",
+   "google-home",
+   "smartthings"
+  ],
+  "protocols": [
+   "Wi-Fi",
+   "Zigbee",
+   "Bluetooth",
+   "Matter"
+  ],
+  "countriesAvailable": [
+   "GB"
+  ],
+  "compatibilityNotes": "Matter, Zigbee and Wi-Fi are alternative profiles here, not simultaneous control paths; a Matter ecosystem needs its own compatible controller, and feature exposure varies by platform. The 8 A ceiling is the key constraint and must include inrush and sustained current. Mains wiring must be isolated and checked against local regulations; use a qualified electrician if you are not competent to verify live, neutral, earthing, box depth and circuit protection. Compatibility with unlisted loads or ecosystems is Unknown, never assumed.",
+  "setupRequirements": [
+   "Qualified installation with live and neutral in a shallow wall box",
+   "Load within 8 A at 240 V AC, with external protection max 10 A as specified by Shelly",
+   "Check load type: Shelly lists resistive, capacitive and inductive loads, but inrush still matters",
+   "2.4 GHz Wi-Fi, Zigbee hub or Matter controller; Shelly Smart Control app or web interface"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the Shelly 1PM Mini Gen4 only where back-box space is the deciding factor and the load is comfortably under 8 A, because it keeps metering and Matter/Zigbee choice in a smaller body. Choose the full-size 1PM Gen4 instead for heaters, sockets or any load approaching the limit.",
+   "bestFor": [
+    "Tight switch boxes controlling lighting",
+    "Small appliances with power monitoring",
+    "Protocol-flexible retrofits"
+   ],
+   "notFor": [
+    "Heaters, kettles or socket circuits near or above 8 A",
+    "No-neutral AC boxes",
+    "Dry-contact switching"
+   ]
+  },
+  "strengths": [
+   "Smallest body in this Shelly switch set at 29 x 34 x 16 mm",
+   "Power metering retained",
+   "Matter, Zigbee, Wi-Fi and Bluetooth",
+   "Overheating, overvoltage, overcurrent and overpower protection"
+  ],
+  "considerations": [
+   "8 A limit is half the full-size 1PM's",
+   "AC-only supply range stated (110-240 V), no DC option listed",
+   "Small terminals and crowded boxes still need careful, qualified wiring"
+  ],
+  "faqs": [
+   {
+    "question": "Why choose Mini over 1PM Gen4?",
+    "answer": "Only for space. You trade the 16 A rating for an 8 A rating in a smaller module."
+   },
+   {
+    "question": "Does it measure power?",
+    "answer": "Yes, Shelly lists power measurement and voltage/current/max-power cutoff protection."
+   },
+   {
+    "question": "Does it need neutral?",
+    "answer": "Yes, it has live and neutral supply terminals."
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Model",
+    "value": "S4SW-001P8EU"
+   },
+   {
+    "label": "Channels",
+    "value": "1 relay with power measurement"
+   },
+   {
+    "label": "Power supply",
+    "value": "110-240 V AC"
+   },
+   {
+    "label": "Max switching",
+    "value": "8 A at 240 V AC"
+   },
+   {
+    "label": "Metering",
+    "value": "Yes, with voltage, current and max-power protection/cutoff"
+   },
+   {
+    "label": "Wireless",
+    "value": "Wi-Fi 802.11 b/g/n/ax, Bluetooth 5.0, Zigbee, Matter"
+   },
+   {
+    "label": "Dimensions",
+    "value": "29 x 34 x 16 mm"
+   },
+   {
+    "label": "Weight",
+    "value": "18 g"
+   },
+   {
+    "label": "Operating temperature",
+    "value": "-20 °C to 40 °C"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Shelly 1PM Mini Gen4 official Shelly product page",
+    "url": "https://www.shelly.com/products/shelly-1pm-mini-gen4",
+    "official": true
+   }
+  ],
+  "image": {
+   "url": "https://www.shelly.com/cdn/shop/files/Shelly-1PM-Mini-Gen4-main-image.png?v=1739957664&width=1000",
+   "alt": "Shelly 1PM Mini Gen4",
+   "sourceUrl": "https://www.shelly.com/products/shelly-1pm-mini-gen4"
+  }
+ },
+ {
+  "slug": "shelly-i4-gen4",
+  "title": "Shelly i4 Gen4",
+  "brandSlug": "shelly",
+  "productTypeSlug": "smart-controller",
+  "modelNumber": "S4SN-0A24X",
+  "summary": "We recommend the Shelly i4 Gen4 as a scene controller, not as a switch: it turns up to four existing switches or buttons into multi-click triggers for other Shelly devices, HTTP or MQTT actions. Choose a relay module instead if anything must be switched directly from that wall box.",
+  "ecosystems": [
+   "matter",
+   "alexa"
+  ],
+  "protocols": [
+   "Wi-Fi",
+   "Zigbee",
+   "Bluetooth",
+   "Matter"
+  ],
+  "countriesAvailable": [
+   "GB"
+  ],
+  "compatibilityNotes": "There is no built-in relay and no load output. Shelly lists Alexa support through a virtual-device routine and lists Google Home and SmartThings as not supported for this model; Apple Home support is Unknown from the official page despite Matter compatibility, so verify before relying on it. Mains wiring must be isolated and checked against local regulations; use a qualified electrician if you are not competent to verify live, neutral, earthing, box depth and circuit protection. Compatibility with unlisted loads or ecosystems is Unknown, never assumed.",
+  "setupRequirements": [
+   "Qualified installation with live and neutral (110-240 V AC); neutral is required",
+   "Up to four existing switches/buttons wired to SW1-SW4",
+   "Other Shelly relays, compatible devices or HTTP/MQTT endpoints to act on the triggers",
+   "2.4 GHz Wi-Fi, Zigbee hub or Matter controller; Shelly Smart Control app or web interface for actions and scenes"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the Shelly i4 Gen4 as a scene controller, not as a switch: it turns up to four existing switches or buttons into multi-click triggers for other Shelly devices, HTTP or MQTT actions. Choose a relay module instead if anything must be switched directly from that wall box.",
+   "bestFor": [
+    "Multi-click scene control from existing wall switches",
+    "Controlling lights or blinds located elsewhere",
+    "Advanced automations using webhooks, MQTT or scripting"
+   ],
+   "notFor": [
+    "Directly switching a light or appliance",
+    "Google Home or SmartThings-led homes, per Shelly's integration listing",
+    "No-neutral switch boxes"
+   ]
+  },
+  "strengths": [
+   "Four inputs with multiple action types per input",
+   "No relay means no load-current limit at this module",
+   "Wi-Fi/Zigbee range extender and BLE gateway functions",
+   "Scripting, webhooks, MQTT and KNXnet/IP"
+  ],
+  "considerations": [
+   "It cannot switch anything by itself; budget for target devices",
+   "Ecosystem exposure is narrower than Shelly's relay modules",
+   "Still a mains-powered device in the wall box despite having no output",
+   "Scene behaviour depends on network/automation availability unless local actions are configured"
+  ],
+  "faqs": [
+   {
+    "question": "Can it turn my light on directly?",
+    "answer": "No. It has no relay; it sends commands to other devices or services that do the switching."
+   },
+   {
+    "question": "How many switches can it read?",
+    "answer": "Four inputs, SW1 to SW4, with multi-click and hold actions configurable in Shelly's system."
+   },
+   {
+    "question": "Does it work with Google Home?",
+    "answer": "Shelly's official page lists Google Smart Home traits as No and SmartThings as No for this model; Alexa is via a virtual-device routine."
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Model",
+    "value": "S4SN-0A24X"
+   },
+   {
+    "label": "Inputs",
+    "value": "4 switch/button inputs (SW1-SW4)"
+   },
+   {
+    "label": "Outputs",
+    "value": "None; no built-in relay"
+   },
+   {
+    "label": "Power supply",
+    "value": "110-240 V AC, 50/60 Hz; neutral required"
+   },
+   {
+    "label": "Power consumption",
+    "value": "Under 1 W"
+   },
+   {
+    "label": "Wireless",
+    "value": "Wi-Fi 802.11 b/g/n/ax, Bluetooth 5.0, Zigbee, Matter"
+   },
+   {
+    "label": "Dimensions",
+    "value": "37 x 42 x 15 mm"
+   },
+   {
+    "label": "Weight",
+    "value": "19 g"
+   },
+   {
+    "label": "Operating temperature",
+    "value": "-20 °C to 40 °C"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Shelly i4 Gen4 official Shelly product page",
+    "url": "https://www.shelly.com/products/shelly-i4-gen4",
+    "official": true
+   }
+  ],
+  "image": {
+   "url": "https://www.shelly.com/cdn/shop/files/Shelly-i4-Gen4_main-image_e2ac5f5f-e1ff-4866-ba2b-a429292dece2.png?v=1791267466&width=1000",
+   "alt": "Shelly i4 Gen4",
+   "sourceUrl": "https://www.shelly.com/products/shelly-i4-gen4"
+  }
+ },
+ {
+  "slug": "shelly-dimmer-0-1-10v-pm-gen4",
+  "title": "Shelly Dimmer 0/1-10V PM Gen4",
+  "brandSlug": "shelly",
+  "productTypeSlug": "smart-switch",
+  "modelNumber": "S4DM-0010WW",
+  "summary": "We recommend the Shelly Dimmer 0/1-10V PM Gen4 only for lighting or equipment that already has a 0-10 V or 1-10 V control input, because it dims via that control signal while metering the mains side. Choose a phase-cut dimmer or smart bulbs instead for ordinary mains dimmable lamps.",
+  "ecosystems": [
+   "matter",
+   "apple-home",
+   "alexa",
+   "google-home",
+   "smartthings"
+  ],
+  "protocols": [
+   "Wi-Fi",
+   "Zigbee",
+   "Bluetooth",
+   "Matter"
+  ],
+  "countriesAvailable": [
+   "GB"
+  ],
+  "compatibilityNotes": "Matter, Zigbee and Wi-Fi are alternative profiles here, not simultaneous control paths; a Matter ecosystem needs its own compatible controller, and feature exposure varies by platform. It is not a universal mains dimmer: the driver must accept 0-10 V or 1-10 V control, and Shelly states current-sourcing/sinking control with 35 mA max control current. Driver compatibility beyond that is Unknown until checked. Mains wiring must be isolated and checked against local regulations; use a qualified electrician if you are not competent to verify live, neutral, earthing, box depth and circuit protection. Compatibility with unlisted loads or ecosystems is Unknown, never assumed.",
+  "setupRequirements": [
+   "Qualified installation with live and neutral (110-240 V AC) and correct separation of mains and low-voltage control wiring",
+   "Compatible 0-10 V or 1-10 V driver(s) within 35 mA total control current; relay load within 13 A",
+   "One- or two-button wall switch wiring if local dimming control is wanted",
+   "2.4 GHz Wi-Fi, Zigbee hub or Matter controller; Shelly app/web interface to set brightness range and fade"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the Shelly Dimmer 0/1-10V PM Gen4 only for lighting or equipment that already has a 0-10 V or 1-10 V control input, because it dims via that control signal while metering the mains side. Choose a phase-cut dimmer or smart bulbs instead for ordinary mains dimmable lamps.",
+   "bestFor": [
+    "LED panels, strips or fittings with 0-10 V/1-10 V drivers",
+    "Commercial or studio lighting retrofits keeping wall switches",
+    "Installations wanting metering alongside dimming"
+   ],
+   "notFor": [
+    "Standard phase-cut (triac) dimmable bulbs with no control input",
+    "Drivers whose control current or wiring type is unconfirmed",
+    "Anyone expecting plug-and-play dimming without driver checks"
+   ]
+  },
+  "strengths": [
+   "Supports both 0-10 V and 1-10 V drivers",
+   "Adjustable brightness range, fade rate, night mode and schedules",
+   "Power measurement on the mains side",
+   "Matter, Zigbee, Wi-Fi, Bluetooth and KNXnet/IP"
+  ],
+  "considerations": [
+   "Specialist product: wrong driver type means no dimming",
+   "Shelly states voltmeter/ammeter accuracy of ±10%, so metering is indicative",
+   "Control wiring polarity and driver behaviour at minimum brightness must be verified",
+   "Add-on interface can be at high voltage when powered"
+  ],
+  "faqs": [
+   {
+    "question": "Will it dim my existing dimmable LED bulbs?",
+    "answer": "Only if their driver has a 0-10 V or 1-10 V control input. It is not a phase-cut mains dimmer."
+   },
+   {
+    "question": "What is the relay rating?",
+    "answer": "Shelly states 13 A max switching current at 240 V AC, with 35 mA max control current for the dimming signal."
+   },
+   {
+    "question": "Can wall switches control it?",
+    "answer": "Yes, Shelly supports one- or dual-button control via existing wall switches."
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Model",
+    "value": "S4DM-0010WW"
+   },
+   {
+    "label": "Control output",
+    "value": "0-10 V / 1-10 V, current sourcing and sinking"
+   },
+   {
+    "label": "Max control current",
+    "value": "35 mA"
+   },
+   {
+    "label": "Relay rating",
+    "value": "13 A at 240 V AC"
+   },
+   {
+    "label": "Power supply",
+    "value": "110-240 V AC, 50/60 Hz"
+   },
+   {
+    "label": "Metering",
+    "value": "Voltage, current and consumption; Shelly states ±10% meter accuracy"
+   },
+   {
+    "label": "Wireless",
+    "value": "Wi-Fi 802.11 b/g/n/ax, Bluetooth 5.0, Zigbee, Matter"
+   },
+   {
+    "label": "Dimensions",
+    "value": "38.5 x 43.5 x 17 mm"
+   },
+   {
+    "label": "Weight",
+    "value": "28.5 g"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Shelly Dimmer 0/1-10V PM Gen4 official Shelly product page",
+    "url": "https://www.shelly.com/products/shelly-dimmer-0-1-10v-pm-gen4",
+    "official": true
+   }
+  ],
+  "image": {
+   "url": "https://www.shelly.com/cdn/shop/files/Shelly-Dimmer-0-1-10V-PM-Gen4_main-image_2.png?v=1776776703&width=1000",
+   "alt": "Shelly Dimmer 0/1-10V PM Gen4",
+   "sourceUrl": "https://www.shelly.com/products/shelly-dimmer-0-1-10v-pm-gen4"
+  }
+ },
+ {
+  "slug": "shelly-em-mini-gen4",
+  "title": "Shelly EM Mini Gen4",
+  "brandSlug": "shelly",
+  "productTypeSlug": "home-automation-device",
+  "modelNumber": "S4EM-001PXCEU16",
+  "summary": "We recommend the Shelly EM Mini Gen4 when you want monitoring without giving any automation the power to switch the load off, because it meters up to 16 A with no relay inside. Choose the 1PM Gen4 instead if you also need on/off control of the same circuit.",
+  "ecosystems": [
+   "matter",
+   "apple-home",
+   "alexa",
+   "google-home",
+   "smartthings"
+  ],
+  "protocols": [
+   "Wi-Fi",
+   "Zigbee",
+   "Bluetooth",
+   "Matter"
+  ],
+  "countriesAvailable": [
+   "GB"
+  ],
+  "compatibilityNotes": "Matter, Zigbee and Wi-Fi are alternative profiles here, not simultaneous control paths; a Matter ecosystem needs its own compatible controller, and feature exposure varies by platform. There is no relay, so it cannot disconnect or protect the load; circuit protection remains the job of the installation's protective devices. Mains wiring must be isolated and checked against local regulations; use a qualified electrician if you are not competent to verify live, neutral, earthing, box depth and circuit protection. Compatibility with unlisted loads or ecosystems is Unknown, never assumed.",
+  "setupRequirements": [
+   "Qualified installation in series with the monitored circuit, live and neutral, within 16 A at 240 V AC",
+   "External protection max 16 A as specified by Shelly",
+   "Space behind a socket/switch or in an enclosure rated for the installation",
+   "2.4 GHz Wi-Fi, Zigbee hub or Matter controller; Shelly app/web interface for data"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the Shelly EM Mini Gen4 when you want monitoring without giving any automation the power to switch the load off, because it meters up to 16 A with no relay inside. Choose the 1PM Gen4 instead if you also need on/off control of the same circuit.",
+   "bestFor": [
+    "Monitoring a fridge, heater or appliance that must stay on",
+    "Energy dashboards without switching risk",
+    "Tight spaces where a clamp meter will not fit"
+   ],
+   "notFor": [
+    "Switching or load shedding",
+    "Whole-home or three-phase monitoring",
+    "Circuits above 16 A"
+   ]
+  },
+  "strengths": [
+   "No relay, so no accidental switch-off",
+   "Compact 29 x 34 x 16 mm body",
+   "Shelly states ±1% voltmeter/ammeter accuracy and at least 10 days of 1-minute data storage",
+   "Matter, Zigbee, Wi-Fi and Bluetooth"
+  ],
+  "considerations": [
+   "In-series mains wiring still needs a qualified installer",
+   "Single circuit only",
+   "Monitoring data is not a substitute for a certified billing meter; billing use is Unknown/not stated",
+   "No clamp, so the conductor must be broken and terminated through the device"
+  ],
+  "faqs": [
+   {
+    "question": "Can it switch the appliance off?",
+    "answer": "No. Shelly states clearly that there is no relay inside; it only measures."
+   },
+   {
+    "question": "What is the maximum current?",
+    "answer": "16 A at up to 240 V AC, with Shelly stating 3840 W max measurement power."
+   },
+   {
+    "question": "How much history is stored on-device?",
+    "answer": "Shelly states at least 10 days at 1-minute resolution, with CSV/JSON export options."
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Model",
+    "value": "S4EM-001PXCEU16"
+   },
+   {
+    "label": "Function",
+    "value": "Energy meter only; no relay"
+   },
+   {
+    "label": "Power supply",
+    "value": "110-240 V AC"
+   },
+   {
+    "label": "Max measurement",
+    "value": "16 A, 240 V AC, 3840 W"
+   },
+   {
+    "label": "Accuracy",
+    "value": "±1% voltmeter and ammeter (Shelly stated)"
+   },
+   {
+    "label": "Data storage",
+    "value": "At least 10 days at 1-minute resolution"
+   },
+   {
+    "label": "Wireless",
+    "value": "Wi-Fi 802.11 b/g/n/ax, Bluetooth 5.0, Zigbee, Matter"
+   },
+   {
+    "label": "Dimensions",
+    "value": "29 x 34 x 16 mm"
+   },
+   {
+    "label": "Weight",
+    "value": "13 g"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Shelly EM Mini Gen4 official Shelly product page",
+    "url": "https://www.shelly.com/products/shelly-em-mini-gen4",
+    "official": true
+   }
+  ],
+  "image": {
+   "url": "https://www.shelly.com/cdn/shop/files/Shelly-EM-Mini-Gen4-main-image.png?v=1767776973&width=1000",
+   "alt": "Shelly EM Mini Gen4",
+   "sourceUrl": "https://www.shelly.com/products/shelly-em-mini-gen4"
+  }
+ },
+ {
+  "slug": "shelly-em-gen4",
+  "title": "Shelly EM Gen4",
+  "brandSlug": "shelly",
+  "productTypeSlug": "home-automation-device",
+  "modelNumber": "S4EM-002CXCEU",
+  "summary": "We recommend the Shelly EM Gen4 for single-phase homes that want clamp-based monitoring of two circuits plus a small dry-contact output for contactor control, because the current transformers avoid breaking the measured conductors. Choose the 3EM-63T Gen3 instead for a three-phase supply.",
+  "ecosystems": [
+   "matter",
+   "apple-home",
+   "alexa",
+   "google-home",
+   "smartthings"
+  ],
+  "protocols": [
+   "Wi-Fi",
+   "Zigbee",
+   "Bluetooth",
+   "Matter"
+  ],
+  "countriesAvailable": [
+   "GB"
+  ],
+  "compatibilityNotes": "Matter, Zigbee and Wi-Fi are alternative profiles here, not simultaneous control paths; a Matter ecosystem needs its own compatible controller, and feature exposure varies by platform. Only Shelly's compatible 50 A (included), 80 A and 120 A current transformers are stated; third-party CT compatibility is Unknown. The 2 A dry contact is for contactor/control duty, not for switching heavy loads directly. Mains wiring must be isolated and checked against local regulations; use a qualified electrician if you are not competent to verify live, neutral, earthing, box depth and circuit protection. Compatibility with unlisted loads or ecosystems is Unknown, never assumed.",
+  "setupRequirements": [
+   "Qualified installation: module powered from 110-240 V AC with 2 A external protection as specified",
+   "Clamps fitted around single conductors (not whole multi-core cables) with correct orientation and phase reference",
+   "Contactor wired by a qualified person if the 2 A dry contact will control a heavy load",
+   "2.4 GHz Wi-Fi, Zigbee hub or Matter controller; Shelly app/web interface"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the Shelly EM Gen4 for single-phase homes that want clamp-based monitoring of two circuits plus a small dry-contact output for contactor control, because the current transformers avoid breaking the measured conductors. Choose the 3EM-63T Gen3 instead for a three-phase supply.",
+   "bestFor": [
+    "Monitoring mains incomer plus a second circuit, solar or EV feed on single phase",
+    "Contactor control of water heating or similar heavy loads",
+    "Longer on-device logging than the Mini"
+   ],
+   "notFor": [
+    "Three-phase supplies",
+    "Direct switching of loads above 2 A through its contact",
+    "Anyone unwilling to open a consumer unit or enclosure for clamp fitting"
+   ]
+  },
+  "strengths": [
+   "Two clamp channels, contactless measurement",
+   "50 A clamp included; 80 A and 120 A options stated",
+   "At least 30 days of 1-minute data logs stated by Shelly",
+   "Active/apparent power and energy plus power factor"
+  ],
+  "considerations": [
+   "Clamp orientation and phase matching errors produce wrong readings",
+   "No-load threshold of 30 VA per phase means tiny loads may not accumulate energy",
+   "Accuracy varies by current range per Shelly's stated figures",
+   "Consumer-unit work is professional territory in most homes"
+  ],
+  "faqs": [
+   {
+    "question": "Does it need the circuit broken to measure?",
+    "answer": "No, it uses current-transformer clamps, but the module itself still needs a mains supply connection installed safely."
+   },
+   {
+    "question": "What can the dry contact switch?",
+    "answer": "Up to 2 A at 240 V AC per Shelly; use a contactor for heavy loads."
+   },
+   {
+    "question": "How many circuits can it monitor?",
+    "answer": "Two single-phase channels with up to two current transformers."
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Model",
+    "value": "S4EM-002CXCEU"
+   },
+   {
+    "label": "Channels",
+    "value": "Single-phase, 2 measurement channels via CT clamps"
+   },
+   {
+    "label": "Current transformers",
+    "value": "50 A included; 80 A and 120 A compatible options"
+   },
+   {
+    "label": "Dry contact",
+    "value": "Max 2 A at 240 V AC"
+   },
+   {
+    "label": "Power supply",
+    "value": "110-240 V AC, 50/60 Hz"
+   },
+   {
+    "label": "Data storage",
+    "value": "At least 30 days at 1-minute resolution"
+   },
+   {
+    "label": "Wireless",
+    "value": "Wi-Fi 802.11 b/g/n/ax, Bluetooth 5 LE, Zigbee, Matter"
+   },
+   {
+    "label": "Dimensions",
+    "value": "37 x 42 x 16 mm"
+   },
+   {
+    "label": "Weight",
+    "value": "26 g"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Shelly EM Gen4 official Shelly product page",
+    "url": "https://www.shelly.com/products/shelly-em-gen4",
+    "official": true
+   }
+  ],
+  "image": {
+   "url": "https://www.shelly.com/cdn/shop/files/Shelly-EM-Gen4_main-image_9e52493f-b7be-457b-8f5e-fa3161edd772.png?v=1774946423&width=1000",
+   "alt": "Shelly EM Gen4",
+   "sourceUrl": "https://www.shelly.com/products/shelly-em-gen4"
+  }
+ },
+ {
+  "slug": "shelly-3em-63t-gen3",
+  "title": "Shelly 3EM-63T Gen3",
+  "brandSlug": "shelly",
+  "productTypeSlug": "home-automation-device",
+  "modelNumber": "S3EM-003CXCEU63",
+  "summary": "We recommend the Shelly 3EM-63T Gen3 for three-phase homes and small commercial supplies up to 63 A per phase, because its flat terminals and breaker-adjacent mounting suit consumer-unit installation. Choose the EM Gen4 instead for single-phase monitoring with Matter and Zigbee, which this Gen3 model does not offer.",
+  "ecosystems": [
+   "alexa",
+   "google-home",
+   "smartthings"
+  ],
+  "protocols": [
+   "Wi-Fi",
+   "Bluetooth"
+  ],
+  "countriesAvailable": [
+   "GB"
+  ],
+  "compatibilityNotes": "No Matter or Zigbee is listed for this model; ecosystems are via Shelly's Alexa, Google Home and SmartThings integrations, and Apple Home support is Unknown/not listed. It is a meter only, with no relay or load control. Mains wiring must be isolated and checked against local regulations; use a qualified electrician if you are not competent to verify live, neutral, earthing, box depth and circuit protection. Compatibility with unlisted loads or ecosystems is Unknown, never assumed.",
+  "setupRequirements": [
+   "Qualified electrician installation at the consumer unit; 220-240 V AC supply between LA and N",
+   "Three-phase or three single-phase circuits within 63 A per phase, flat-terminal (T) variant checked before ordering",
+   "External protection 63 A B/C as specified by Shelly",
+   "2.4 GHz Wi-Fi; Shelly Smart Control app or web interface; Bluetooth for inclusion"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the Shelly 3EM-63T Gen3 for three-phase homes and small commercial supplies up to 63 A per phase, because its flat terminals and breaker-adjacent mounting suit consumer-unit installation. Choose the EM Gen4 instead for single-phase monitoring with Matter and Zigbee, which this Gen3 model does not offer.",
+   "bestFor": [
+    "Three-phase homes, workshops and small commercial units",
+    "Solar/PV-ready monitoring with 4-quadrant measurement",
+    "Monitoring three separate single-phase circuits"
+   ],
+   "notFor": [
+    "Matter or Zigbee-led homes",
+    "Single-phase homes wanting clamp fitting without terminal work",
+    "Supplies above 63 A per phase or below the stated 220 V supply range"
+   ]
+  },
+  "strengths": [
+   "4-quadrant measurement with active/apparent power and energy per phase",
+   "Phase-sequence error detection option",
+   "Real-time clock and up to 7 days of 1-minute logs",
+   "Accuracy Class B (IEC 62053-21) stated by Shelly"
+  ],
+  "considerations": [
+   "No Matter, Zigbee or Apple Home listing",
+   "Flat terminals must match the breaker arrangement; the W wire variant is a different model",
+   "30 VA no-load threshold per channel",
+   "Consumer-unit installation is professional work; do not treat it as a plug-in meter"
+  ],
+  "faqs": [
+   {
+    "question": "Does it support Matter?",
+    "answer": "No Matter support is listed for this Gen3 model; connectivity is Wi-Fi with Bluetooth inclusion."
+   },
+   {
+    "question": "Can it monitor three single-phase circuits instead?",
+    "answer": "Yes, Shelly states it can monitor either a three-phase system or three independent single-phase circuits."
+   },
+   {
+    "question": "Can it switch loads?",
+    "answer": "No, it is an energy meter only with no relay output listed."
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Model",
+    "value": "S3EM-003CXCEU63 (63T flat-terminal variant)"
+   },
+   {
+    "label": "Measurement",
+    "value": "Three-phase or 3 single-phase circuits, up to 63 A per phase"
+   },
+   {
+    "label": "Power supply",
+    "value": "220-240 V AC, 50/60 Hz (between LA and N)"
+   },
+   {
+    "label": "Accuracy",
+    "value": "Class B active energy (IEC 62053-21); ammeters ±1% from 2-63 A (Shelly stated)"
+   },
+   {
+    "label": "Data storage",
+    "value": "At least 7 days at 1-minute resolution"
+   },
+   {
+    "label": "Wireless",
+    "value": "Wi-Fi 802.11 b/g/n, Bluetooth 4.2; no Matter/Zigbee listed"
+   },
+   {
+    "label": "Dimensions",
+    "value": "31 x 54 x 42 mm (63T, without wire)"
+   },
+   {
+    "label": "Weight",
+    "value": "52 g including wire"
+   },
+   {
+    "label": "Mounting",
+    "value": "Above or under DIN-rail circuit breakers"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Shelly 3EM-63T Gen3 official Shelly product page",
+    "url": "https://www.shelly.com/products/shelly-3em-63-gen3",
+    "official": true
+   }
+  ],
+  "image": {
+   "url": "https://www.shelly.com/cdn/shop/files/Shelly-3_-63T-Gen3-main-image.png?v=1737015426&width=1000",
+   "alt": "Shelly 3EM-63T Gen3",
+   "sourceUrl": "https://www.shelly.com/products/shelly-3em-63-gen3"
+  }
+ },
+ {
+  "slug": "shelly-pro-4pm",
+  "title": "Shelly Pro 4PM",
+  "brandSlug": "shelly",
+  "productTypeSlug": "smart-switch",
+  "modelNumber": "SPSW-104PE16EU",
+  "summary": "We recommend the Shelly Pro 4PM for a professionally installed DIN-rail panel where four metered circuits and wired Ethernet matter more than Matter, because LAN plus per-channel metering suits fixed installations. Choose Gen4 wall-box modules instead for Matter/Zigbee or single-room retrofits.",
+  "ecosystems": [
+   "alexa",
+   "google-home",
+   "smartthings"
+  ],
+  "protocols": [
+   "Ethernet",
+   "Wi-Fi",
+   "Bluetooth"
+  ],
+  "countriesAvailable": [
+   "GB"
+  ],
+  "compatibilityNotes": "No Matter, Zigbee or Apple Home support is listed; Shelly lists Google, Alexa and SmartThings integrations. It is a single-phase device: it cannot be used across a three-phase system. Inductive loads need an RC snubber per Shelly. Mains wiring must be isolated and checked against local regulations; use a qualified electrician if you are not competent to verify live, neutral, earthing, box depth and circuit protection. Compatibility with unlisted loads or ecosystems is Unknown, never assumed.",
+  "setupRequirements": [
+   "Qualified electrician installation on DIN rail in a suitable enclosure/consumer unit",
+   "Single-phase supply 110-240 V AC with neutral; each channel within 16 A and 40 A total device maximum",
+   "Circuit protection and conductor sizing verified for the total load, not just per channel",
+   "Ethernet LAN and/or 2.4 GHz Wi-Fi; Shelly app/web interface; LAN cable connected only with power off per Shelly's caution"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the Shelly Pro 4PM for a professionally installed DIN-rail panel where four metered circuits and wired Ethernet matter more than Matter, because LAN plus per-channel metering suits fixed installations. Choose Gen4 wall-box modules instead for Matter/Zigbee or single-room retrofits.",
+   "bestFor": [
+    "Four lighting/heating/appliance circuits in one panel device",
+    "Installations preferring wired Ethernet reliability",
+    "Load shedding and per-channel energy monitoring"
+   ],
+   "notFor": [
+    "Three-phase distribution",
+    "Matter, Zigbee or Apple Home homes",
+    "DIY installation inside a consumer unit without qualifications"
+   ]
+  },
+  "strengths": [
+   "Four channels at 16 A each, 40 A total, each metered",
+   "Ethernet LAN plus Wi-Fi and Bluetooth",
+   "1.8-inch colour display with navigation keys",
+   "Overheating, overvoltage, overcurrent and overpower protection; KNXnet/IP"
+  ],
+  "considerations": [
+   "Older Gen2 platform: no Matter or Zigbee",
+   "Weight is not stated on the official page (Unknown)",
+   "Total 40 A ceiling is easily reached with four heavy loads",
+   "Shelly Europe showed it out of stock when the basic listing was checked; availability is not guaranteed"
+  ],
+  "faqs": [
+   {
+    "question": "Can it be used on three-phase?",
+    "answer": "No. Shelly states it is a single-phase device with four outputs."
+   },
+   {
+    "question": "Does it support Matter?",
+    "answer": "No Matter support is listed; connectivity is Ethernet, Wi-Fi and Bluetooth."
+   },
+   {
+    "question": "What is the total load limit?",
+    "answer": "16 A per channel with a 40 A total device maximum."
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Model",
+    "value": "SPSW-104PE16EU (Pro 4PM V2)"
+   },
+   {
+    "label": "Channels",
+    "value": "4 relays with per-channel power metering"
+   },
+   {
+    "label": "Max switching",
+    "value": "16 A per channel, 40 A total, 240 V AC"
+   },
+   {
+    "label": "Power supply",
+    "value": "110-240 V AC; neutral required"
+   },
+   {
+    "label": "Connectivity",
+    "value": "Ethernet (RJ45), Wi-Fi 802.11 b/g/n, Bluetooth 4.2"
+   },
+   {
+    "label": "Display",
+    "value": "1.8-inch colour LCD"
+   },
+   {
+    "label": "Dimensions",
+    "value": "96 x 53 x 59 mm"
+   },
+   {
+    "label": "Weight",
+    "value": "Unknown (not stated on official page)"
+   },
+   {
+    "label": "Mounting",
+    "value": "DIN rail"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Shelly Pro 4PM official Shelly product page",
+    "url": "https://www.shelly.com/products/shelly-pro-4pm",
+    "official": true
+   }
+  ],
+  "image": {
+   "url": "https://kb.shelly.cloud/__attachments/a_5abd601362a38d3ca159886f259a3a9bb6ee26eb596b9d9b9f37f54b90426486/Shelly%204Pro%20PM%20V2.jpg?cb=a3c5ee6348550c17b0270b901913c772",
+   "alt": "Shelly Pro 4PM",
+   "sourceUrl": "https://www.shelly.com/products/shelly-pro-4pm"
+  }
+ },
+ {
+  "slug": "shelly-plug-m-gen3",
+  "title": "Shelly Plug M Gen3",
+  "brandSlug": "shelly",
+  "productTypeSlug": "home-automation-device",
+  "modelNumber": "S3PL-30110EU",
+  "summary": "We recommend the Shelly Plug M Gen3 where a Type F socket is available and you want Matter control plus metering for a higher-load appliance up to 13 A, because it needs no wiring. Choose a UK-format smart plug instead for standard UK sockets, since this EU plug will not fit them directly.",
+  "ecosystems": [
+   "matter",
+   "apple-home",
+   "alexa",
+   "google-home",
+   "smartthings"
+  ],
+  "protocols": [
+   "Wi-Fi",
+   "Bluetooth",
+   "Matter"
+  ],
+  "countriesAvailable": [
+   "GB"
+  ],
+  "compatibilityNotes": "This is a Type F (Schuko/CEE 7/3) EU plug and socket, not a UK BS 1363 plug: it will not fit a standard UK socket directly. Do not use an unrated travel adapter for sustained or high loads; check the regional variant, socket rating and local rules first. Compatibility with unlisted appliances is Unknown, never assumed. Matter scripting note: Shelly states scripting is only supported when Matter is not enabled. Resistive-load power rating does not transfer directly to motor loads.",
+  "setupRequirements": [
+   "Type F (Schuko) or compatible CEE 7/5 socket on a 220-240 V, 50 Hz supply",
+   "Appliance within 13 A and 3000 W resistive maximum, with inrush checked for motors/compressors",
+   "Indoor use within -20 °C to 40 °C; keep ventilation and avoid covering",
+   "2.4 GHz Wi-Fi; Matter controller for Matter ecosystems or Shelly app/web interface"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the Shelly Plug M Gen3 where a Type F socket is available and you want Matter control plus metering for a higher-load appliance up to 13 A, because it needs no wiring. Choose a UK-format smart plug instead for standard UK sockets, since this EU plug will not fit them directly.",
+   "bestFor": [
+    "Type F homes wanting Matter plus metering",
+    "Heaters, laundry and other higher-load plug-in appliances within rating",
+    "Rentals where wiring changes are not allowed"
+   ],
+   "notFor": [
+    "Standard UK BS 1363 sockets without a proper rated solution",
+    "Outdoor use",
+    "Loads above 13 A or unconfirmed motor inrush"
+   ]
+  },
+  "strengths": [
+   "Matter support with Apple Home, Alexa, Google Home and SmartThings listed",
+   "13 A / 3000 W resistive rating, higher than Plug S",
+   "Power metering, schedules and local actions",
+   "Overheating, overvoltage, overcurrent and overpower protection"
+  ],
+  "considerations": [
+   "EU Type F format is the main UK limitation",
+   "No Zigbee",
+   "Scripting unavailable while Matter is enabled, per Shelly",
+   "Large body (85 mm deep) may block adjacent sockets"
+  ],
+  "faqs": [
+   {
+    "question": "Will it fit a UK socket?",
+    "answer": "No, not directly. It is a Type F Schuko plug for CEE 7/3 or CEE 7/5 sockets; UK homes need a UK-format plug or a properly rated solution."
+   },
+   {
+    "question": "What load can it switch?",
+    "answer": "Up to 13 A and 3000 W for resistive loads per Shelly; check motor inrush separately."
+   },
+   {
+    "question": "Does it need a hub?",
+    "answer": "No for Wi-Fi/Shelly app control; Matter ecosystems need their own Matter controller."
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Model",
+    "value": "S3PL-30110EU"
+   },
+   {
+    "label": "Plug/socket",
+    "value": "CEE 7/7 plug; Type F (CEE 7/3) socket"
+   },
+   {
+    "label": "Power supply",
+    "value": "220-240 V AC, 50 Hz"
+   },
+   {
+    "label": "Max switching",
+    "value": "13 A, 240 V AC, 3000 W resistive"
+   },
+   {
+    "label": "Metering",
+    "value": "Power and energy metering"
+   },
+   {
+    "label": "Wireless",
+    "value": "Wi-Fi 802.11 b/g/n, Bluetooth 4.2, Matter"
+   },
+   {
+    "label": "Dimensions",
+    "value": "46 x 46 x 85 mm"
+   },
+   {
+    "label": "Weight",
+    "value": "73 g"
+   },
+   {
+    "label": "Operating temperature",
+    "value": "-20 °C to 40 °C"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Shelly Plug M Gen3 official Shelly product page",
+    "url": "https://www.shelly.com/products/shelly-plug-m-gen3-white",
+    "official": true
+   }
+  ],
+  "image": {
+   "url": "https://www.shelly.com/cdn/shop/files/Shelly-Plug-M-Gen3-White_main-image.png?v=1769783854&width=1000",
+   "alt": "Shelly Plug M Gen3",
+   "sourceUrl": "https://www.shelly.com/products/shelly-plug-m-gen3-white"
+  }
+ },
+ {
+  "slug": "shelly-plug-pm-gen3",
+  "title": "Shelly Plug PM Gen3",
+  "brandSlug": "shelly",
+  "productTypeSlug": "home-automation-device",
+  "modelNumber": "S3PL-30116EU",
+  "summary": "We recommend the Shelly Plug PM Gen3 for monitoring a fridge, freezer or other must-stay-on appliance on a Type F socket, precisely because it has no relay to switch it off by accident. Choose Plug M or Plug S instead if you need on/off control or Matter.",
+  "ecosystems": [
+   "alexa",
+   "google-home",
+   "smartthings"
+  ],
+  "protocols": [
+   "Wi-Fi",
+   "Bluetooth"
+  ],
+  "countriesAvailable": [
+   "GB"
+  ],
+  "compatibilityNotes": "This is a Type F (Schuko/CEE 7/3) EU plug and socket, not a UK BS 1363 plug: it will not fit a standard UK socket directly. Do not use an unrated travel adapter for sustained or high loads; check the regional variant, socket rating and local rules first. Compatibility with unlisted appliances is Unknown, never assumed. No Matter support is listed; integrations are Alexa, Google Home and SmartThings. It cannot disconnect an overloaded appliance, so overload alerts are notifications, not protection.",
+  "setupRequirements": [
+   "Type F (Schuko) or compatible socket on a 230 V, 50 Hz supply",
+   "Appliance within 16 A and 3680 W resistive maximum",
+   "Indoor use only, per Shelly",
+   "2.4 GHz Wi-Fi; Shelly app/web interface"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the Shelly Plug PM Gen3 for monitoring a fridge, freezer or other must-stay-on appliance on a Type F socket, precisely because it has no relay to switch it off by accident. Choose Plug M or Plug S instead if you need on/off control or Matter.",
+   "bestFor": [
+    "Fridges, freezers and indoor PV monitoring",
+    "Overload alerts without switching risk",
+    "Energy-use analysis of one appliance"
+   ],
+   "notFor": [
+    "Anyone wanting remote on/off control",
+    "Matter or Apple Home homes",
+    "UK BS 1363 sockets or outdoor use"
+   ]
+  },
+  "strengths": [
+   "No relay, so the appliance cannot be switched off by the plug",
+   "16 A / 3680 W resistive monitoring ceiling",
+   "Overload notifications and LED power indication with night mode",
+   "Wi-Fi range extender and BLE gateway functions"
+  ],
+  "considerations": [
+   "Monitoring only: a common buying mistake is expecting switching",
+   "No Matter",
+   "EU Type F format",
+   "Internal temperature sensor is listed as No in specifications despite temperature reporting claims elsewhere on the page; treat thermal protection as Unknown"
+  ],
+  "faqs": [
+   {
+    "question": "Can it turn the appliance off?",
+    "answer": "No. Shelly states it monitors only and has no on/off switching functionality or relay."
+   },
+   {
+    "question": "Does it support Matter?",
+    "answer": "No Matter support is listed for Plug PM Gen3."
+   },
+   {
+    "question": "What is the maximum load?",
+    "answer": "16 A and 3680 W resistive per Shelly, on a 230 V supply."
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Model",
+    "value": "S3PL-30116EU"
+   },
+   {
+    "label": "Function",
+    "value": "Plug-in power monitor only; no relay"
+   },
+   {
+    "label": "Plug/socket",
+    "value": "CEE 7/7 plug; Type F (CEE 7/3) socket"
+   },
+   {
+    "label": "Power supply",
+    "value": "230 V AC, 50 Hz"
+   },
+   {
+    "label": "Max load",
+    "value": "16 A, 3680 W resistive"
+   },
+   {
+    "label": "Metering",
+    "value": "Voltage, current, power and energy"
+   },
+   {
+    "label": "Wireless",
+    "value": "Wi-Fi 802.11 b/g/n, Bluetooth 4.2; no Matter listed"
+   },
+   {
+    "label": "Dimensions",
+    "value": "44 x 44 x 70 mm"
+   },
+   {
+    "label": "Weight",
+    "value": "48 g"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Shelly Plug PM Gen3 official Shelly product page",
+    "url": "https://www.shelly.com/products/shelly-plug-pm-gen3-white",
+    "official": true
+   }
+  ],
+  "image": {
+   "url": "https://www.shelly.com/cdn/shop/files/Shelly-Plug-PM-Gen3-White-main-image-01.png?v=1762776664&width=1000",
+   "alt": "Shelly Plug PM Gen3",
+   "sourceUrl": "https://www.shelly.com/products/shelly-plug-pm-gen3-white"
+  }
+ },
+ {
+  "slug": "shelly-outdoor-plug-s-gen3",
+  "title": "Shelly Outdoor Plug S Gen3",
+  "brandSlug": "shelly",
+  "productTypeSlug": "home-automation-device",
+  "modelNumber": "S3PL-20112EU",
+  "summary": "We recommend the Shelly Outdoor Plug S Gen3 for garden lighting and outdoor appliances on a Type F socket, because IP44 splash protection plus Matter and metering is a combination indoor plugs cannot offer. Choose an indoor plug instead for anything sheltered, and never treat IP44 as waterproof.",
+  "ecosystems": [
+   "matter",
+   "apple-home",
+   "alexa",
+   "google-home",
+   "smartthings"
+  ],
+  "protocols": [
+   "Wi-Fi",
+   "Bluetooth",
+   "Matter"
+  ],
+  "countriesAvailable": [
+   "GB"
+  ],
+  "compatibilityNotes": "This is a Type F (Schuko/CEE 7/3) EU plug and socket, not a UK BS 1363 plug: it will not fit a standard UK socket directly. Do not use an unrated travel adapter for sustained or high loads; check the regional variant, socket rating and local rules first. Compatibility with unlisted appliances is Unknown, never assumed. IP44 means splash resistance, not immersion or jet washing; the protective cover and cable orientation matter. Scripting is only supported when Matter is not enabled, per Shelly.",
+  "setupRequirements": [
+   "Outdoor-rated Type F socket installation on 230 V, 50/60 Hz, fitted so water cannot pool in the socket",
+   "Load within 12 A and 2500 W resistive maximum",
+   "Protective outlet cover used as designed; cable routed to avoid water tracking into the plug",
+   "Wi-Fi coverage at the outdoor location; Matter controller or Shelly app"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the Shelly Outdoor Plug S Gen3 for garden lighting and outdoor appliances on a Type F socket, because IP44 splash protection plus Matter and metering is a combination indoor plugs cannot offer. Choose an indoor plug instead for anything sheltered, and never treat IP44 as waterproof.",
+   "bestFor": [
+    "Garden and patio lighting",
+    "Outdoor appliances within rating in splash-prone locations",
+    "Matter homes wanting outdoor metering"
+   ],
+   "notFor": [
+    "UK BS 1363 outdoor sockets",
+    "Immersion, pressure washing or exposed unprotected mounting",
+    "Loads above 12 A"
+   ]
+  },
+  "strengths": [
+   "IP44 protection with silicone outlet cover",
+   "Matter support plus power metering",
+   "Wide stated ambient range of -25 °C to 51 °C",
+   "Overheating, overvoltage, overcurrent and overpower protection"
+  ],
+  "considerations": [
+   "EU Type F format",
+   "IP44 is splash-only; installation quality decides real weather resistance",
+   "Large 103 mm deep body",
+   "No Zigbee; scripting unavailable with Matter enabled"
+  ],
+  "faqs": [
+   {
+    "question": "Is it fully waterproof?",
+    "answer": "No. IP44 is splash resistance from any direction, not immersion or high-pressure water protection."
+   },
+   {
+    "question": "What load can it handle outdoors?",
+    "answer": "Up to 12 A and 2500 W resistive per Shelly."
+   },
+   {
+    "question": "Will it fit a UK outdoor socket?",
+    "answer": "No, it is a Type F Schuko plug; UK sockets need a UK-format solution."
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Model",
+    "value": "S3PL-20112EU"
+   },
+   {
+    "label": "Ingress protection",
+    "value": "IP44"
+   },
+   {
+    "label": "Plug/socket",
+    "value": "CEE 7/7 plug; Type F (CEE 7/3) socket"
+   },
+   {
+    "label": "Power supply",
+    "value": "230 V AC, 50/60 Hz"
+   },
+   {
+    "label": "Max switching",
+    "value": "12 A, 230 V AC, 2500 W resistive"
+   },
+   {
+    "label": "Metering",
+    "value": "Power metering via Shelly app"
+   },
+   {
+    "label": "Wireless",
+    "value": "Wi-Fi 802.11 b/g/n, Bluetooth 4.2, Matter"
+   },
+   {
+    "label": "Dimensions",
+    "value": "56 x 56 x 103 mm"
+   },
+   {
+    "label": "Weight",
+    "value": "85 g"
+   },
+   {
+    "label": "Operating temperature",
+    "value": "-25 °C to 51 °C"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Shelly Outdoor Plug S Gen3 official Shelly product page",
+    "url": "https://www.shelly.com/products/shelly-outdoor-plug-s-gen3",
+    "official": true
+   }
+  ],
+  "image": {
+   "url": "https://www.shelly.com/cdn/shop/files/Shelly-Outdoor-Plug-Gen3-main-image.png?v=1737622053&width=1000",
+   "alt": "Shelly Outdoor Plug S Gen3",
+   "sourceUrl": "https://www.shelly.com/products/shelly-outdoor-plug-s-gen3"
+  }
+ },
+ {
+  "slug": "shelly-power-strip-4-gen4",
+  "title": "Shelly Power Strip 4 Gen4",
+  "brandSlug": "shelly",
+  "productTypeSlug": "home-automation-device",
+  "modelNumber": "S4PL-00416EU",
+  "summary": "We recommend the Shelly Power Strip 4 Gen4 for a desk or media setup on Type F sockets where four individually metered, individually switched outlets earn their place. Choose single smart plugs instead for one appliance, and never daisy-chain it into another extension lead for high loads.",
+  "ecosystems": [
+   "matter",
+   "apple-home",
+   "alexa",
+   "google-home",
+   "smartthings"
+  ],
+  "protocols": [
+   "Wi-Fi",
+   "Zigbee",
+   "Bluetooth",
+   "Matter"
+  ],
+  "countriesAvailable": [
+   "GB"
+  ],
+  "compatibilityNotes": "This is a Type F (Schuko/CEE 7/3) EU plug and socket, not a UK BS 1363 plug: it will not fit a standard UK socket directly. Do not use an unrated travel adapter for sustained or high loads; check the regional variant, socket rating and local rules first. Compatibility with unlisted appliances is Unknown, never assumed. The 16 A total across all four sockets is the binding limit, even though each socket allows 12 A. Matter, Zigbee and Wi-Fi are alternative profiles here, not simultaneous control paths; a Matter ecosystem needs its own compatible controller, and feature exposure varies by platform.",
+  "setupRequirements": [
+   "Type F wall socket on 220-240 V, 50/60 Hz; 1.5 m cable reach checked",
+   "Combined load within 16 A total and 3680 W; each socket within 12 A",
+   "Indoor, ventilated placement; do not cover or daisy-chain with other extension leads for sustained high loads",
+   "2.4 GHz Wi-Fi, Zigbee hub or Matter controller; Shelly app/web interface"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the Shelly Power Strip 4 Gen4 for a desk or media setup on Type F sockets where four individually metered, individually switched outlets earn their place. Choose single smart plugs instead for one appliance, and never daisy-chain it into another extension lead for high loads.",
+   "bestFor": [
+    "Desk, office and entertainment setups with four devices",
+    "Per-device metering to find standby loads",
+    "Matter or Zigbee homes wanting one strip instead of four plugs"
+   ],
+   "notFor": [
+    "UK BS 1363 sockets",
+    "Four simultaneous high-load appliances",
+    "Outdoor or damp locations"
+   ]
+  },
+  "strengths": [
+   "Four individually controlled and metered sockets",
+   "Matter, Zigbee, Wi-Fi and Bluetooth",
+   "Per-socket LED indication with night mode",
+   "Overheating, overvoltage, overcurrent and overpower protection"
+  ],
+  "considerations": [
+   "16 A total limit is shared, not per socket",
+   "EU Type F sockets and plug",
+   "No USB charging ports listed",
+   "Strip format concentrates heat and cable load in one place; keep total load conservative"
+  ],
+  "faqs": [
+   {
+    "question": "Can each socket run 12 A at once?",
+    "answer": "No. Each socket allows 12 A but the whole strip is limited to 16 A total and 3680 W."
+   },
+   {
+    "question": "Does it support Zigbee as well as Matter?",
+    "answer": "Yes, Shelly lists Wi-Fi, Bluetooth and Zigbee connectivity with Matter compatibility; profiles are alternatives."
+   },
+   {
+    "question": "Are there USB ports?",
+    "answer": "None are listed in the official specifications."
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Model",
+    "value": "S4PL-00416EU"
+   },
+   {
+    "label": "Sockets",
+    "value": "4 Type F (CEE 7/3) sockets, individually switched and metered"
+   },
+   {
+    "label": "Max current",
+    "value": "12 A per socket; 16 A total"
+   },
+   {
+    "label": "Max output power",
+    "value": "3680 W"
+   },
+   {
+    "label": "Power supply",
+    "value": "220-240 V AC, 50/60 Hz; 1.5 m cable"
+   },
+   {
+    "label": "Metering",
+    "value": "Per-socket power metering"
+   },
+   {
+    "label": "Wireless",
+    "value": "Wi-Fi 802.11 b/g/n/ax, Bluetooth 5.0, Zigbee, Matter"
+   },
+   {
+    "label": "Dimensions",
+    "value": "43 x 237 x 56 mm"
+   },
+   {
+    "label": "Weight",
+    "value": "560 g"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Shelly Power Strip 4 Gen4 official Shelly product page",
+    "url": "https://www.shelly.com/products/shelly-power-strip-4-gen4",
+    "official": true
+   }
+  ],
+  "image": {
+   "url": "https://www.shelly.com/cdn/shop/files/Shelly-Power-Strip4-Gen4-White-main-image-01.png?v=1757932096&width=1000",
+   "alt": "Shelly Power Strip 4 Gen4",
+   "sourceUrl": "https://www.shelly.com/products/shelly-power-strip-4-gen4"
+  }
+ },
+ {
+  "slug": "shelly-flood-gen4",
+  "title": "Shelly Flood Gen4",
+  "brandSlug": "shelly",
+  "productTypeSlug": "leak-detector",
+  "modelNumber": "S4SN-0071A",
+  "summary": "We recommend the Shelly Flood Gen4 where a leak could spread along a pipe, plinth or floor run, because its 2 m sensing cable detects water along its length and can extend to 150 m. Choose the Flood S Gen4 instead for a single compact point under one appliance.",
+  "ecosystems": [
+   "matter",
+   "apple-home",
+   "alexa",
+   "google-home",
+   "smartthings"
+  ],
+  "protocols": [
+   "Wi-Fi",
+   "Zigbee",
+   "Bluetooth",
+   "Matter"
+  ],
+  "countriesAvailable": [
+   "GB"
+  ],
+  "compatibilityNotes": "IP44 applies to the main device, which Shelly says must not be directly exposed to rainfall; place it semi-sheltered with only the cable exposed. Detection checks every 5 seconds per Shelly, so alerts are prompt but not literally instantaneous. Ecosystem feature exposure (contact/water sensor) varies by platform.",
+  "setupRequirements": [
+   "4x AA batteries (included per Shelly) and a wall/semi-sheltered mounting spot for the main unit",
+   "Leak cable routed along the risk area, kept off conductive metal surfaces that can cause false alarms",
+   "Wi-Fi coverage, Zigbee hub or Matter controller at the installation point",
+   "Shelly Smart Control app or chosen platform configured for alerts; buzzer alarm mode selected"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the Shelly Flood Gen4 where a leak could spread along a pipe, plinth or floor run, because its 2 m sensing cable detects water along its length and can extend to 150 m. Choose the Flood S Gen4 instead for a single compact point under one appliance.",
+   "bestFor": [
+    "Basements, laundry rooms and under-sink pipe runs",
+    "Holiday homes needing remote leak alerts",
+    "Long or awkward areas a point sensor cannot cover"
+   ],
+   "notFor": [
+    "Direct rain exposure of the main unit",
+    "Single small drip point where Flood S is simpler",
+    "Anyone expecting it to shut off water by itself without a separate valve/relay"
+   ]
+  },
+  "strengths": [
+   "Cable detects along its full length, extendable to 150 m",
+   "Flood and rain modes with three alarm profiles",
+   "Built-in buzzer plus remote notifications",
+   "Matter, Zigbee, Wi-Fi and Bluetooth; approx. 2-year battery life stated"
+  ],
+  "considerations": [
+   "Larger unit (97 x 76 x 25 mm) plus cable management",
+   "Condensation and contact with metal can trigger false alarms; state hold time may need tuning",
+   "No scripting or schedules listed",
+   "Battery life depends on usage and network strength"
+  ],
+  "faqs": [
+   {
+    "question": "How long is the sensing cable?",
+    "answer": "2 m included, extendable with additional cables up to 150 m per Shelly."
+   },
+   {
+    "question": "Can it live outdoors in rain?",
+    "answer": "The main device is IP44 and Shelly says it must not be directly exposed to rainfall; shelter the unit and expose only the cable for rain detection."
+   },
+   {
+    "question": "How fast does it detect?",
+    "answer": "Shelly states it checks flood status every 5 seconds to preserve battery life."
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Model",
+    "value": "S4SN-0071A"
+   },
+   {
+    "label": "Detection",
+    "value": "2 m leak-sensor cable, extendable to 150 m"
+   },
+   {
+    "label": "Ingress protection",
+    "value": "IP44 (main device; not for direct rainfall)"
+   },
+   {
+    "label": "Battery",
+    "value": "4x AA 1.5 V; approx. 2 years estimated"
+   },
+   {
+    "label": "Alarm",
+    "value": "Built-in buzzer; Intense, Normal and Economic profiles"
+   },
+   {
+    "label": "Modes",
+    "value": "Flood detection and rain detection"
+   },
+   {
+    "label": "Wireless",
+    "value": "Wi-Fi 802.11 b/g/n/ax, Bluetooth 5 LE, Zigbee, Matter"
+   },
+   {
+    "label": "Dimensions",
+    "value": "97 x 76 x 25 mm"
+   },
+   {
+    "label": "Weight",
+    "value": "185 g with batteries"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Shelly Flood Gen4 official Shelly product page",
+    "url": "https://www.shelly.com/products/shelly-flood-gen4",
+    "official": true
+   }
+  ],
+  "image": {
+   "url": "https://cdn.shopify.com/s/files/1/0838/7546/3501/files/Shelly-Flood-Gen4-main-image-02_1.png?v=1758026506",
+   "alt": "Shelly Flood Gen4",
+   "sourceUrl": "https://www.shelly.com/products/shelly-flood-gen4"
+  }
+ },
+ {
+  "slug": "shelly-flood-s-gen4",
+  "title": "Shelly Flood S Gen4",
+  "brandSlug": "shelly",
+  "productTypeSlug": "leak-detector",
+  "modelNumber": "S4SN-0071Z",
+  "summary": "We recommend the Shelly Flood S Gen4 as the default point leak sensor under appliances and sinks, because its triple-pad stainless-steel base, IP67 rating and Matter/Zigbee choice cover the common cases in a slim body. Choose the cable-based Flood Gen4 instead for long runs or large areas.",
+  "ecosystems": [
+   "matter",
+   "apple-home",
+   "alexa",
+   "google-home",
+   "smartthings"
+  ],
+  "protocols": [
+   "Wi-Fi",
+   "Zigbee",
+   "Bluetooth",
+   "Matter"
+  ],
+  "countriesAvailable": [
+   "GB"
+  ],
+  "compatibilityNotes": "Ecosystem exposure varies: Shelly lists Alexa as a contact sensor and SmartThings as battery/water sensor. Detection checks every 5 seconds per Shelly. It alerts and can trigger automations, but shutting off water needs a separate compatible valve.",
+  "setupRequirements": [
+   "Flat surface at the lowest likely leak point, pads facing the surface as designed",
+   "CR123A battery (included); plan replacement around Shelly's approx. 2-year estimate",
+   "Wi-Fi coverage, Zigbee hub or Matter controller at the spot, including under-appliance signal check",
+   "Shelly app or platform alerts configured; alarm profile selected"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the Shelly Flood S Gen4 as the default point leak sensor under appliances and sinks, because its triple-pad stainless-steel base, IP67 rating and Matter/Zigbee choice cover the common cases in a slim body. Choose the cable-based Flood Gen4 instead for long runs or large areas.",
+   "bestFor": [
+    "Under washing machines, dishwashers and fridges",
+    "Under sinks, valves and toilet bases",
+    "Clean or low-conductivity water such as condensate, per Shelly"
+   ],
+   "notFor": [
+    "Long pipe runs or whole-room coverage",
+    "Anyone expecting built-in water shutoff",
+    "Locations with no Wi-Fi/Zigbee/Matter coverage"
+   ]
+  },
+  "strengths": [
+   "IP67 protection",
+   "Large-surface triple-pad detection including low-conductivity water",
+   "Slim 23 mm height slides under appliances",
+   "Flood/rain modes, buzzer and three alarm profiles"
+  ],
+  "considerations": [
+   "Point detection only; water must reach the pads",
+   "CR123A is a less common battery size than AA",
+   "No scripting or schedules listed",
+   "False alarms possible in high humidity without state-hold tuning"
+  ],
+  "faqs": [
+   {
+    "question": "What battery does it use?",
+    "answer": "One CR123A, included, with approx. 2 years estimated life depending on usage and network strength."
+   },
+   {
+    "question": "Is it waterproof?",
+    "answer": "Shelly rates it IP67, suitable for splash- and spill-prone areas; it is a leak sensor, not a device to submerge deliberately."
+   },
+   {
+    "question": "Flood S or Flood Gen4?",
+    "answer": "Flood S for a compact point sensor; Flood Gen4 when the sensing cable's length coverage matters."
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Model",
+    "value": "S4SN-0071Z"
+   },
+   {
+    "label": "Detection",
+    "value": "Triple-pad stainless-steel point sensor"
+   },
+   {
+    "label": "Ingress protection",
+    "value": "IP67"
+   },
+   {
+    "label": "Battery",
+    "value": "1x CR123A included; approx. 2 years estimated"
+   },
+   {
+    "label": "Alarm",
+    "value": "Built-in buzzer; Intense, Normal and Economic profiles"
+   },
+   {
+    "label": "Modes",
+    "value": "Flood detection and rain detection"
+   },
+   {
+    "label": "Wireless",
+    "value": "Wi-Fi 6 (802.11 b/g/n/ax), Bluetooth 5 LE, Zigbee 3.0, Matter-over-Wi-Fi"
+   },
+   {
+    "label": "Dimensions",
+    "value": "23 x 77 mm (height x diameter)"
+   },
+   {
+    "label": "Weight",
+    "value": "70 g with battery"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Shelly Flood S Gen4 official Shelly product page",
+    "url": "https://www.shelly.com/products/shelly-flood-s-gen4",
+    "official": true
+   }
+  ],
+  "image": {
+   "url": "https://www.shelly.com/cdn/shop/files/Shelly-Flood-S_main-image.png?v=1776239045&width=1000",
+   "alt": "Shelly Flood S Gen4",
+   "sourceUrl": "https://www.shelly.com/products/shelly-flood-s-gen4"
+  }
+ },
+ {
+  "slug": "shelly-presence-gen4",
+  "title": "Shelly Presence Gen4",
+  "brandSlug": "shelly",
+  "productTypeSlug": "smart-sensor",
+  "modelNumber": "S4SN-0U61X",
+  "summary": "We recommend the Shelly Presence Gen4 for rooms where people sit still, such as offices and living rooms, because mmWave zone detection with a light sensor enables automations a PIR motion sensor cannot sustain. Choose a simple motion sensor instead for hallways and brief pass-through lighting.",
+  "ecosystems": [
+   "matter",
+   "apple-home",
+   "alexa",
+   "google-home",
+   "smartthings"
+  ],
+  "protocols": [
+   "Wi-Fi",
+   "Zigbee",
+   "Bluetooth",
+   "Matter"
+  ],
+  "countriesAvailable": [
+   "GB"
+  ],
+  "compatibilityNotes": "Matter is Matter-over-Wi-Fi; Zigbee is an alternative profile. Platform exposure varies: Shelly lists Alexa motion, Google occupancy and SmartThings presence traits, so zone-level features may only be available in Shelly's own interface/app. It cannot detect through walls or solid obstructions.",
+  "setupRequirements": [
+   "Dedicated stable 5 V USB-C supply (1 A); Shelly warns against multi-port/fast chargers whose output fluctuates",
+   "Placement around 2 m high with clear view of the room; wall, corner, shelf or adhesive mounting",
+   "Room within stated coverage (up to 42 m²; max room height 5 m) and zones configured in Shelly interface",
+   "2.4 GHz Wi-Fi, Zigbee hub or Matter controller; Shelly app/web interface for zones and presets"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the Shelly Presence Gen4 for rooms where people sit still, such as offices and living rooms, because mmWave zone detection with a light sensor enables automations a PIR motion sensor cannot sustain. Choose a simple motion sensor instead for hallways and brief pass-through lighting.",
+   "bestFor": [
+    "Home offices and living rooms with still occupants",
+    "Zone-based lighting in open-plan spaces",
+    "Pet/robot-vacuum filtering via sensitivity settings"
+   ],
+   "notFor": [
+    "Battery-powered or wire-free placement",
+    "Through-wall detection",
+    "Homes wanting zone data inside every third-party ecosystem"
+   ]
+  },
+  "strengths": [
+   "Still-presence detection up to 3 m and up to 10 zones",
+   "Tracks up to 10 people per Shelly's specifications",
+   "Built-in light sensor reporting dark, twilight and bright",
+   "Matter-over-Wi-Fi, Zigbee, Wi-Fi 6 and Bluetooth"
+  ],
+  "considerations": [
+   "Needs continuous USB-C power and a suitable dedicated adapter",
+   "Placement, tilt and sensitivity tuning decide real performance",
+   "Radar coverage figures are maximums under stated mounting conditions",
+   "No camera, so it reports presence/zones, not identity"
+  ],
+  "faqs": [
+   {
+    "question": "Does it detect someone sitting still?",
+    "answer": "Yes, Shelly states still detection up to 3 m, with wider moving-presence coverage depending on mounting."
+   },
+   {
+    "question": "How is it powered?",
+    "answer": "5 V DC via USB-C at 1 A, continuously; it is not battery powered."
+   },
+   {
+    "question": "Can it see through walls?",
+    "answer": "No. Shelly states it cannot detect objects behind walls or solid obstructions."
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Model",
+    "value": "S4SN-0U61X"
+   },
+   {
+    "label": "Sensor",
+    "value": "60-64 GHz mmWave radar plus light sensor"
+   },
+   {
+    "label": "Coverage",
+    "value": "Up to 42 m²; up to 10 zones; up to 10 people"
+   },
+   {
+    "label": "Still detection",
+    "value": "Up to 3 m"
+   },
+   {
+    "label": "Power supply",
+    "value": "5 V DC via USB-C, 1 A; 2.5 W nominal"
+   },
+   {
+    "label": "Wireless",
+    "value": "Wi-Fi 6, Bluetooth 5 LE, Zigbee 3.0, Matter-over-Wi-Fi"
+   },
+   {
+    "label": "Dimensions",
+    "value": "64 x 41 x 26 mm without stand; 73 x 41 x 37 mm with stand"
+   },
+   {
+    "label": "Weight",
+    "value": "42 g without stand; 85 g with stand"
+   },
+   {
+    "label": "Operating temperature",
+    "value": "-20 °C to 40 °C"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Shelly Presence Gen4 official Shelly product page",
+    "url": "https://www.shelly.com/products/shelly-presence-gen4-white",
+    "official": true
+   }
+  ],
+  "image": {
+   "url": "https://www.shelly.com/cdn/shop/files/Shelly-Presence-Gen4_Plug_Play_White_main_image_01.png?v=1775217127&width=1000",
+   "alt": "Shelly Presence Gen4",
+   "sourceUrl": "https://www.shelly.com/products/shelly-presence-gen4-white"
+  }
+ },
+ {
+  "slug": "shelly-plug-s-gen3",
+  "title": "Shelly Plug S Gen3",
+  "brandSlug": "shelly",
+  "productTypeSlug": "home-automation-device",
+  "modelNumber": "S3PL-00112EU",
+  "summary": "We recommend the Shelly Plug S Gen3 for everyday Type F appliances up to 12 A where compact size, Matter and metering matter, because it is the smaller sibling of Plug M. Choose Plug M Gen3 instead for loads up to 13 A, and a UK-format plug for UK sockets.",
+  "ecosystems": [
+   "matter",
+   "apple-home",
+   "alexa",
+   "google-home",
+   "smartthings"
+  ],
+  "protocols": [
+   "Wi-Fi",
+   "Bluetooth",
+   "Matter"
+  ],
+  "countriesAvailable": [
+   "GB"
+  ],
+  "compatibilityNotes": "This is a Type F (Schuko/CEE 7/3) EU plug and socket, not a UK BS 1363 plug: it will not fit a standard UK socket directly. Do not use an unrated travel adapter for sustained or high loads; check the regional variant, socket rating and local rules first. Compatibility with unlisted appliances is Unknown, never assumed. Shelly states Matter requires firmware 1.6.0 or newer on this Gen3 model, and scripting is only supported when Matter is not enabled. The black variant showed out of stock on Shelly Europe when the basic listing was checked.",
+  "setupRequirements": [
+   "Type F (Schuko) or compatible socket on 220-230 V, 50/60 Hz",
+   "Appliance within 12 A and 2500 W resistive maximum; inrush checked for motors",
+   "Firmware updated to 1.6.0 or newer before Matter setup",
+   "2.4 GHz Wi-Fi; Matter controller or Shelly app/web interface"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the Shelly Plug S Gen3 for everyday Type F appliances up to 12 A where compact size, Matter and metering matter, because it is the smaller sibling of Plug M. Choose Plug M Gen3 instead for loads up to 13 A, and a UK-format plug for UK sockets.",
+   "bestFor": [
+    "Lamps, fans and everyday appliances on Type F sockets",
+    "Compact metering plug for Matter homes",
+    "Rentals avoiding wiring changes"
+   ],
+   "notFor": [
+    "UK BS 1363 sockets",
+    "Heaters or appliances above 12 A/2500 W resistive",
+    "Outdoor use"
+   ]
+  },
+  "strengths": [
+   "Compact 44 x 44 x 70 mm body",
+   "Matter support (firmware 1.6.0+) plus metering",
+   "Overheating, overvoltage, overcurrent and overpower protection",
+   "LED indication with night mode"
+  ],
+  "considerations": [
+   "EU Type F format",
+   "Lower 12 A ceiling than Plug M's 13 A",
+   "No Zigbee",
+   "Scripting unavailable while Matter is enabled"
+  ],
+  "faqs": [
+   {
+    "question": "What model number is it?",
+    "answer": "Shelly's knowledge base lists device name Shelly Plug S Gen3 with model S3PL-00112EU (also called Plug S MTR Gen3)."
+   },
+   {
+    "question": "Does Matter work out of the box?",
+    "answer": "Shelly states Matter support from firmware 1.6.0 or newer, so update firmware first."
+   },
+   {
+    "question": "Plug S or Plug M?",
+    "answer": "Plug S for compact everyday loads up to 12 A; Plug M for up to 13 A."
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Model",
+    "value": "S3PL-00112EU"
+   },
+   {
+    "label": "Plug/socket",
+    "value": "CEE 7/7 plug; Type F (CEE 7/3) socket"
+   },
+   {
+    "label": "Power supply",
+    "value": "220-230 V AC, 50/60 Hz"
+   },
+   {
+    "label": "Max switching",
+    "value": "12 A, 230 V AC, 2500 W resistive"
+   },
+   {
+    "label": "Metering",
+    "value": "Power and energy metering"
+   },
+   {
+    "label": "Wireless",
+    "value": "Wi-Fi 802.11 b/g/n, Bluetooth 4.2, Matter (firmware 1.6.0+)"
+   },
+   {
+    "label": "Dimensions",
+    "value": "44 x 44 x 70 mm"
+   },
+   {
+    "label": "Weight",
+    "value": "60 g"
+   },
+   {
+    "label": "Operating temperature",
+    "value": "-20 °C to 40 °C"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Shelly Plug S Gen3 official Shelly product page",
+    "url": "https://www.shelly.com/products/shelly-plug-s-gen3-2",
+    "official": true
+   },
+   {
+    "title": "Shelly Plug S MTR Gen3 official knowledge base",
+    "url": "https://kb.shelly.cloud/knowledge-base/shelly-plug-s-mtr-gen3",
+    "official": true
+   }
+  ],
+  "image": {
+   "url": "https://kb.shelly.cloud/__attachments/a_f3f1616af9609035bbbfa0ac0ba03f37abd5df45ec4c50ead26d48f580d63430/Shelly%20Plug%20S%20MTR%20Gen3.jpg?cb=8afbbd9e6bf9a68614ff1da5cfff516d",
+   "alt": "Shelly Plug S Gen3",
+   "sourceUrl": "https://www.shelly.com/products/shelly-plug-s-gen3-2"
+  }
+ }
+]

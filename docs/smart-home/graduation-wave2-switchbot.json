@@ -1,0 +1,2102 @@
+[
+ {
+  "slug": "switchbot-bot",
+  "title": "SwitchBot Bot",
+  "brandSlug": "switchbot",
+  "productTypeSlug": "home-automation-device",
+  "modelNumber": "SWITCHBOT-S1",
+  "summary": "We recommend the SwitchBot Bot for making one existing rocker switch or one-way button smart without rewiring, because it sticks beside the switch and presses it mechanically. Add a SwitchBot hub if you want remote or voice control; without one, control is Bluetooth-only in the app.",
+  "ecosystems": [
+   "matter",
+   "apple-home",
+   "alexa",
+   "google-home",
+   "smartthings"
+  ],
+  "protocols": [
+   "Bluetooth",
+   "Matter (via SwitchBot Matter hub)"
+  ],
+  "countriesAvailable": [
+   "GB",
+   "US"
+  ],
+  "compatibilityNotes": "SwitchBot states compatibility with most rocker switches and one-way buttons, not every switch: check the arm can reach and press your switch and that there is flat space beside it for the adhesive mount. Matter/Apple Home, Alexa, Google Home and SmartThings routes depend on a compatible SwitchBot hub; unlisted switch types are Unknown, never assumed compatible.",
+  "setupRequirements": [
+   "Flat surface beside the switch or button for the 3M adhesive mount",
+   "SwitchBot app and Bluetooth for local control",
+   "Compatible SwitchBot hub on 2.4GHz Wi-Fi for remote, voice and Matter control"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the SwitchBot Bot for making one existing rocker switch or one-way button smart without rewiring, because it sticks beside the switch and presses it mechanically. Add a SwitchBot hub if you want remote or voice control; without one, control is Bluetooth-only in the app.",
+   "bestFor": [
+    "Rentals and older appliances with a physical button",
+    "Coffee machines, garage-door buttons and light switches you cannot rewire",
+    "A single switch you want on timers"
+   ],
+   "notFor": [
+    "Switches with no flat mounting space beside them",
+    "Anyone wanting remote control with no hub",
+    "Appliances whose state must be sensed, not just pressed"
+   ]
+  },
+  "strengths": [
+   "No wiring or tools; adhesive installation",
+   "Works on existing switches and appliance buttons",
+   "Timers in the SwitchBot app",
+   "Long stated battery life"
+  ],
+  "considerations": [
+   "Bluetooth-only without a hub",
+   "Fit depends on switch shape, travel and mounting space",
+   "It presses a switch; it cannot report the appliance's true state by itself"
+  ],
+  "faqs": [
+   {
+    "question": "Does the Bot need a hub?",
+    "answer": "No for Bluetooth app control nearby. A compatible SwitchBot hub is needed for remote control, voice assistants and Matter/Apple Home."
+   },
+   {
+    "question": "Which switches does it fit?",
+    "answer": "SwitchBot says most rocker switches and one-way buttons. Compatibility with an unlisted or unusual switch is Unknown until checked against SwitchBot's guidance."
+   },
+   {
+    "question": "How is it powered?",
+    "answer": "A replaceable CR2 3V battery; SwitchBot states up to 300 days with typical usage on the international product page."
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Model",
+    "value": "SWITCHBOT-S1"
+   },
+   {
+    "label": "Dimensions",
+    "value": "43 x 37 x 24 mm"
+   },
+   {
+    "label": "Weight",
+    "value": "42 g"
+   },
+   {
+    "label": "Power",
+    "value": "CR2 3V battery"
+   },
+   {
+    "label": "Connectivity",
+    "value": "Bluetooth Low Energy (BLE 2402-2480 MHz)"
+   },
+   {
+    "label": "Battery life",
+    "value": "Up to 300 days typical usage (SwitchBot stated)"
+   },
+   {
+    "label": "Operating temperature",
+    "value": "10°C to 45°C"
+   },
+   {
+    "label": "Mounting",
+    "value": "Adhesive 3M sticker beside switch/button"
+   }
+  ],
+  "sources": [
+   {
+    "title": "SwitchBot Bot official product page",
+    "url": "https://www.switch-bot.com/products/switchbot-bot",
+    "official": true
+   },
+   {
+    "title": "SwitchBot Bot official safety and compliance specifications",
+    "url": "https://support.switch-bot.com/hc/en-us/articles/360046732214-Safety-and-Compliance-Information-for-SwitchBot-Bot",
+    "official": true
+   }
+  ],
+  "image": {
+   "url": "https://www.switch-bot.com/cdn/shop/products/switchbot-bot-185899.jpg?v=1774938707",
+   "alt": "SwitchBot Bot",
+   "sourceUrl": "https://www.switch-bot.com/products/switchbot-bot"
+  }
+ },
+ {
+  "slug": "switchbot-curtain-3",
+  "title": "SwitchBot Curtain 3",
+  "brandSlug": "switchbot",
+  "productTypeSlug": "home-automation-device",
+  "modelNumber": "Unknown",
+  "summary": "We recommend the SwitchBot Curtain 3 (Rod type) for renters and anyone keeping existing curtains, because it clips onto a 10-40 mm rod and moves curtains up to 15 kg without drilling. Choose the correct Rod, U-rail or I-rail variant for your track, and add a SwitchBot hub for voice and Matter control.",
+  "ecosystems": [
+   "matter",
+   "apple-home",
+   "alexa",
+   "google-home",
+   "smartthings"
+  ],
+  "protocols": [
+   "Bluetooth",
+   "Matter (via SwitchBot Matter hub)"
+  ],
+  "countriesAvailable": [
+   "GB",
+   "US"
+  ],
+  "compatibilityNotes": "This listing is the Rod type: SwitchBot states 10-40 mm curtain rods and up to 15 kg for the rod version (other rail variants differ). Measure rod diameter, curtain weight and track length first; a single unit is recommended by SwitchBot for tracks up to 3 m. Voice, remote and Matter/Apple Home need a compatible SwitchBot hub; solar panel is sold separately.",
+  "setupRequirements": [
+   "Existing curtain rod 10-40 mm (Rod type) and curtains up to 15 kg",
+   "SwitchBot app and Bluetooth",
+   "Compatible SwitchBot hub for voice, remote and Matter control",
+   "USB-C charging, or optional Solar Panel 3 sold separately"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the SwitchBot Curtain 3 (Rod type) for renters and anyone keeping existing curtains, because it clips onto a 10-40 mm rod and moves curtains up to 15 kg without drilling. Choose the correct Rod, U-rail or I-rail variant for your track, and add a SwitchBot hub for voice and Matter control.",
+   "bestFor": [
+    "Rentals where drilling is not allowed",
+    "Heavy or blackout curtains on an existing rod",
+    "Waking to gradually opening curtains on a schedule"
+   ],
+   "notFor": [
+    "Curtains over the stated weight or rods outside 10-40 mm",
+    "Tracks needing the U-rail or I-rail variant instead",
+    "Anyone expecting voice/Matter control with no hub"
+   ]
+  },
+  "strengths": [
+   "Retrofit fit on existing rods, no screws or drilling",
+   "QuietDrift mode stated as low as 25 dB",
+   "Touch & Go manual pull support",
+   "Optional solar charging"
+  ],
+  "considerations": [
+   "Correct rail variant must be chosen before ordering",
+   "Hub required for voice and Matter",
+   "Quiet mode uses more battery; SwitchBot suggests pairing it with solar"
+  ],
+  "faqs": [
+   {
+    "question": "Does Curtain 3 need a hub?",
+    "answer": "App control works over Bluetooth; voice assistants, remote access and Matter/Apple Home require a compatible SwitchBot hub."
+   },
+   {
+    "question": "What size rod does the Rod type fit?",
+    "answer": "SwitchBot states 10-40 mm curtain rods and curtains up to 15 kg for this version."
+   },
+   {
+    "question": "Is the solar panel included?",
+    "answer": "No. SwitchBot lists the solar panel as sold separately; the unit charges by USB-C."
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Dimensions",
+    "value": "84 x 73 x 205 mm"
+   },
+   {
+    "label": "Weight",
+    "value": "980 g listed on UK page; 572 g net weight in international specs"
+   },
+   {
+    "label": "Rod compatibility",
+    "value": "10-40 mm rods (Rod type)"
+   },
+   {
+    "label": "Maximum curtain weight",
+    "value": "15 kg (Rod type)"
+   },
+   {
+    "label": "Battery",
+    "value": "Built-in 18650 lithium, 3350 mAh"
+   },
+   {
+    "label": "Charging",
+    "value": "DC 5V 1A via USB-C"
+   },
+   {
+    "label": "Noise",
+    "value": "25 dB in QuietDrift mode (SwitchBot stated)"
+   },
+   {
+    "label": "Operating temperature",
+    "value": "-20°C to 60°C"
+   }
+  ],
+  "sources": [
+   {
+    "title": "SwitchBot Curtain 3 Rod Type official UK product page",
+    "url": "https://uk.switch-bot.com/products/switchbot-curtain-3-rod-type-1",
+    "official": true
+   }
+  ],
+  "image": {
+   "url": "https://uk.switch-bot.com/cdn/shop/files/1x_7_700x700.png?v=1750936394",
+   "alt": "SwitchBot Curtain 3",
+   "sourceUrl": "https://uk.switch-bot.com/products/switchbot-curtain-3-rod-type-1"
+  }
+ },
+ {
+  "slug": "switchbot-blind-tilt",
+  "title": "SwitchBot Blind Tilt",
+  "brandSlug": "switchbot",
+  "productTypeSlug": "home-automation-device",
+  "modelNumber": "Unknown",
+  "summary": "We recommend the SwitchBot Blind Tilt for existing wand-controlled horizontal blinds, because it motorizes tilt in 2-degree steps and includes a solar panel so you keep your current blinds. It only tilts; it does not raise or lower blinds, and voice or remote control needs a SwitchBot hub.",
+  "ecosystems": [
+   "alexa",
+   "google-home",
+   "smartthings"
+  ],
+  "protocols": [
+   "Bluetooth",
+   "Matter (via SwitchBot Hub 2 or other Matter hub)"
+  ],
+  "countriesAvailable": [
+   "GB",
+   "US"
+  ],
+  "compatibilityNotes": "SwitchBot states compatibility with wand-control horizontal blinds; cord-controlled, vertical or cordless blinds are not the target fitting and compatibility is Unknown unless SwitchBot lists your blind type. Alexa, Google Home and SmartThings voice/remote control need a SwitchBot hub; SwitchBot also states Matter/Apple Home via Hub 2.",
+  "setupRequirements": [
+   "Existing wand-controlled horizontal blinds",
+   "SwitchBot app and Bluetooth for local control",
+   "SwitchBot hub for voice, remote and Matter/Apple Home control",
+   "Window light for the included solar panel, or USB-C charging"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the SwitchBot Blind Tilt for existing wand-controlled horizontal blinds, because it motorizes tilt in 2-degree steps and includes a solar panel so you keep your current blinds. It only tilts; it does not raise or lower blinds, and voice or remote control needs a SwitchBot hub.",
+   "bestFor": [
+    "Keeping existing horizontal blinds and adding scheduled tilt",
+    "Light control through the day with the built-in light sensor",
+    "Rentals where replacing blinds is not an option"
+   ],
+   "notFor": [
+    "Blinds that need raising and lowering, not just tilting",
+    "Vertical, cord-controlled or non-wand blinds",
+    "Voice control with no hub"
+   ]
+  },
+  "strengths": [
+   "Solar panel included with 2000 mAh battery",
+   "Precise 2-degree tilt adjustment",
+   "Built-in light sensor for automatic adjustment",
+   "Manual control still possible with auto-sync"
+  ],
+  "considerations": [
+   "Tilt only; no lift function",
+   "Wand fitting must match your blinds",
+   "Hub needed beyond Bluetooth range"
+  ],
+  "faqs": [
+   {
+    "question": "Does Blind Tilt raise blinds?",
+    "answer": "No. It rotates the tilt wand to adjust slat angle; it does not lift or lower the blind."
+   },
+   {
+    "question": "Does it need a hub?",
+    "answer": "Bluetooth app control works nearby. Voice, remote access and Matter/Apple Home require a compatible SwitchBot hub."
+   },
+   {
+    "question": "How is it powered?",
+    "answer": "A built-in 2000 mAh lithium battery with included solar panel, or USB-C charging at 5V 1A."
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Dimensions",
+    "value": "48.8 x 29.2 x 144.2 mm"
+   },
+   {
+    "label": "Weight",
+    "value": "130 g"
+   },
+   {
+    "label": "Fitting",
+    "value": "Wand-control horizontal blinds"
+   },
+   {
+    "label": "Tilt precision",
+    "value": "Adjustments to the closest 2 degrees"
+   },
+   {
+    "label": "Battery",
+    "value": "2000 mAh lithium, solar panel included"
+   },
+   {
+    "label": "Charging",
+    "value": "USB-C, DC 5V 1A"
+   },
+   {
+    "label": "Material",
+    "value": "ABS with anti-UV coating"
+   },
+   {
+    "label": "Operating temperature",
+    "value": "-10°C to 45°C"
+   }
+  ],
+  "sources": [
+   {
+    "title": "SwitchBot Blind Tilt official EU product page",
+    "url": "https://eu.switch-bot.com/products/switchbot-blind-tilt",
+    "official": true
+   },
+   {
+    "title": "SwitchBot Blind Tilt official specifications page",
+    "url": "https://www.switch-bot.com/pages/switchbot-blind-tilt",
+    "official": true
+   }
+  ],
+  "image": {
+   "url": "https://eu.switch-bot.com/cdn/shop/products/switchbot-blind-tilt-759881_700x700.jpg?v=1720764804",
+   "alt": "SwitchBot Blind Tilt",
+   "sourceUrl": "https://eu.switch-bot.com/products/switchbot-blind-tilt"
+  }
+ },
+ {
+  "slug": "switchbot-roller-shade",
+  "title": "SwitchBot Roller Shade",
+  "brandSlug": "switchbot",
+  "productTypeSlug": "home-automation-device",
+  "modelNumber": "Unknown",
+  "summary": "We recommend the SwitchBot Roller Shade for windows 22.8 to 72.8 inches wide where you want a complete motorised shade with replaceable fabric, because the retractable box adjusts to your measured width. Measure carefully and choose the right size band; Matter and Apple Home need a SwitchBot Hub 2 or compatible Matter hub.",
+  "ecosystems": [
+   "matter",
+   "apple-home",
+   "alexa",
+   "google-home"
+  ],
+  "protocols": [
+   "Bluetooth",
+   "Matter (via SwitchBot Hub 2 or compatible Matter hub)"
+  ],
+  "countriesAvailable": [
+   "GB",
+   "US"
+  ],
+  "compatibilityNotes": "Four size bands cover 22.8-31.5, 31.5-43.3, 43.3-55.1 and 55.1-72.8 inches; windows outside that range are not covered. Fabric is cut to fit during installation, so measuring errors matter. SwitchBot states Matter/Apple Home integration with Hub 2 (sold separately); voice routes depend on the hub and platform.",
+  "setupRequirements": [
+   "Window width within 22.8-72.8 inches and correct size band",
+   "SwitchBot app for setup and control",
+   "SwitchBot Hub 2 or compatible Matter hub for Matter/Apple Home",
+   "Optional solar panel sold separately, or periodic charging"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the SwitchBot Roller Shade for windows 22.8 to 72.8 inches wide where you want a complete motorised shade with replaceable fabric, because the retractable box adjusts to your measured width. Measure carefully and choose the right size band; Matter and Apple Home need a SwitchBot Hub 2 or compatible Matter hub.",
+   "bestFor": [
+    "A complete motorised shade rather than a retrofit motor",
+    "Bedrooms wanting scheduled open and close",
+    "Grouping up to 8 shades together"
+   ],
+   "notFor": [
+    "Windows narrower or wider than the stated range",
+    "Anyone unwilling to measure and cut fabric to fit",
+    "Matter/Apple Home with no hub"
+   ]
+  },
+  "strengths": [
+   "Adjustable retractable box for fit",
+   "Replaceable fabrics",
+   "Group control for up to 8 blinds",
+   "Silent mode stated as low as 30 dB"
+  ],
+  "considerations": [
+   "Size band and fabric cutting are one-way decisions",
+   "Hub needed for Matter/Apple Home",
+   "Battery life depends on fabric weight and use"
+  ],
+  "faqs": [
+   {
+    "question": "What widths does it cover?",
+    "answer": "SwitchBot lists four sizes covering 22.8 to 72.8 inches in total; pick the band your window falls in."
+   },
+   {
+    "question": "Does it need a hub?",
+    "answer": "App, remote and wired control work without one; SwitchBot states Matter and Apple Home integration requires Hub 2 or a compatible Matter hub."
+   },
+   {
+    "question": "How long does the battery last?",
+    "answer": "SwitchBot states up to about 8 months single-device and about 6 months grouped, based on its lab conditions of one open-close cycle per day."
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Window widths",
+    "value": "22.8-72.8 inches across S/M/L/XL sizes"
+   },
+   {
+    "label": "Group control",
+    "value": "Up to 8 blinds per group"
+   },
+   {
+    "label": "Battery life",
+    "value": "Up to about 8 months single, 6 months grouped (SwitchBot lab conditions)"
+   },
+   {
+    "label": "Noise",
+    "value": "As low as 30 dB in silent mode (SwitchBot stated)"
+   },
+   {
+    "label": "Control",
+    "value": "App, voice via hub, remote, wired controller"
+   },
+   {
+    "label": "Fabric",
+    "value": "Replaceable, cut to fit"
+   },
+   {
+    "label": "Solar",
+    "value": "Optional solar panel sold separately"
+   },
+   {
+    "label": "Matter",
+    "value": "Via SwitchBot Hub 2 or compatible Matter hub"
+   }
+  ],
+  "sources": [
+   {
+    "title": "SwitchBot Roller Shade official US product page",
+    "url": "https://us.switch-bot.com/products/switchbot-roller-shade",
+    "official": true
+   },
+   {
+    "title": "SwitchBot Roller Shade battery life official support article",
+    "url": "https://support.switch-bot.com/hc/en-us/articles/28494986314903-Battery-Life-of-SwitchBot-Roller-Shade",
+    "official": true
+   }
+  ],
+  "image": {
+   "url": "https://cdn.shopify.com/s/files/1/0335/7333/9269/files/Roller_Shade-_1x_1.png?v=1760687980",
+   "alt": "SwitchBot Roller Shade",
+   "sourceUrl": "https://us.switch-bot.com/products/switchbot-roller-shade"
+  }
+ },
+ {
+  "slug": "switchbot-hub-mini-matter-enabled",
+  "title": "SwitchBot Hub Mini Matter Enabled",
+  "brandSlug": "switchbot",
+  "productTypeSlug": "smart-hub",
+  "modelNumber": "Unknown",
+  "summary": "We recommend the SwitchBot Hub Mini Matter Enabled as the entry hub for a small SwitchBot setup, because it bridges supported SwitchBot Bluetooth devices and infrared appliances into Apple Home via Matter. Choose Hub 3 instead if you need more than its small sub-device limit or built-in sensors.",
+  "ecosystems": [
+   "matter",
+   "apple-home",
+   "alexa",
+   "google-home",
+   "smartthings"
+  ],
+  "protocols": [
+   "Wi-Fi",
+   "Bluetooth",
+   "Infrared",
+   "Matter"
+  ],
+  "countriesAvailable": [
+   "GB",
+   "US"
+  ],
+  "compatibilityNotes": "Matter bridging is device-specific: SwitchBot lists supported sub-devices and a limit of 4 sub-devices synchronised to third-party services for this model. Using Matter also requires a third-party Matter controller such as HomePod mini or Google Nest Hub. Infrared control of TVs and lights may be on/off only; air conditioning supports mode and temperature per SwitchBot. Unlisted devices are Unknown.",
+  "setupRequirements": [
+   "2.4GHz Wi-Fi network",
+   "USB-C power, 5V 1A adapter output",
+   "SwitchBot app",
+   "Third-party Matter controller for Apple Home/Google Home Matter use"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the SwitchBot Hub Mini Matter Enabled as the entry hub for a small SwitchBot setup, because it bridges supported SwitchBot Bluetooth devices and infrared appliances into Apple Home via Matter. Choose Hub 3 instead if you need more than its small sub-device limit or built-in sensors.",
+   "bestFor": [
+    "A first SwitchBot hub for a few Bluetooth devices",
+    "Adding infrared air conditioning or TV control to Apple Home",
+    "Small setups that do not need sensors or a display"
+   ],
+   "notFor": [
+    "More than 4 Matter sub-devices",
+    "Built-in temperature, humidity or light sensing",
+    "Ethernet connection"
+   ]
+  },
+  "strengths": [
+   "Matter bridge for supported SwitchBot and IR devices",
+   "Compact design",
+   "Infrared blaster for existing appliances",
+   "Scene automation in the SwitchBot app"
+  ],
+  "considerations": [
+   "Only 4 Matter sub-devices to third-party services",
+   "No built-in sensors, display or smart buttons",
+   "IR device control can be limited to on/off"
+  ],
+  "faqs": [
+   {
+    "question": "How many Matter sub-devices does it support?",
+    "answer": "SwitchBot's hub comparison lists 4 sub-devices synchronised with third-party services for Hub Mini Matter Enabled, versus 30 for Hub 3."
+   },
+   {
+    "question": "Does it have temperature sensing?",
+    "answer": "No. SwitchBot's comparison table lists no temperature, humidity or light sensor on this model."
+   },
+   {
+    "question": "What else is needed for Matter?",
+    "answer": "A third-party Matter controller such as HomePod mini or Google Nest Hub, plus the SwitchBot app and 2.4GHz Wi-Fi."
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Dimensions",
+    "value": "65 x 65 x 20 mm"
+   },
+   {
+    "label": "Power",
+    "value": "USB-C, 5V 1A adapter output"
+   },
+   {
+    "label": "Matter sub-devices",
+    "value": "4 to third-party services (SwitchBot stated)"
+   },
+   {
+    "label": "Infrared",
+    "value": "Yes, IR remote learning/control"
+   },
+   {
+    "label": "Sensors",
+    "value": "None built in"
+   },
+   {
+    "label": "Wi-Fi",
+    "value": "2.4GHz"
+   },
+   {
+    "label": "Bluetooth",
+    "value": "Yes, for SwitchBot Bluetooth devices"
+   },
+   {
+    "label": "Smart buttons",
+    "value": "None"
+   }
+  ],
+  "sources": [
+   {
+    "title": "SwitchBot Hub Mini Matter Enabled official US product page",
+    "url": "https://us.switch-bot.com/products/switchbot-hub-mini-matter-enabled",
+    "official": true
+   },
+   {
+    "title": "SwitchBot official hub comparison support article",
+    "url": "https://support.switch-bot.com/hc/en-us/articles/13569889726743-Differences-Between-Hub-Mini-Hub-2-Hub-Mini-Matter-Enabled-Hub-3-and-Hub-4",
+    "official": true
+   }
+  ],
+  "image": {
+   "url": "https://us.switch-bot.com/cdn/shop/files/output_8_700x700.png?v=1709879667",
+   "alt": "SwitchBot Hub Mini Matter Enabled",
+   "sourceUrl": "https://us.switch-bot.com/products/switchbot-hub-mini-matter-enabled"
+  }
+ },
+ {
+  "slug": "switchbot-hub-3",
+  "title": "SwitchBot Hub 3",
+  "brandSlug": "switchbot",
+  "productTypeSlug": "smart-hub",
+  "modelNumber": "Unknown",
+  "summary": "We recommend the SwitchBot Hub 3 as our pick for a SwitchBot-led Matter home, because it bridges up to 30 sub-devices and adds temperature, humidity and light sensing, a display, dial and scene buttons. Choose the Hub Mini Matter Enabled instead for a very small setup with no need for sensors or physical controls.",
+  "ecosystems": [
+   "matter",
+   "apple-home",
+   "alexa",
+   "google-home",
+   "smartthings"
+  ],
+  "protocols": [
+   "Wi-Fi",
+   "Bluetooth",
+   "Infrared",
+   "Matter"
+  ],
+  "countriesAvailable": [
+   "GB",
+   "US"
+  ],
+  "compatibilityNotes": "Matter bridging remains device-specific; confirm each SwitchBot or third-party Matter device is supported before assuming it appears in Apple Home, Alexa, Google Home or SmartThings. CO2 display requires a Meter Pro CO2 Monitor, and some bedside-alarm features require a SwitchBot Lock. Buy the GB or US regional plug variant.",
+  "setupRequirements": [
+   "2.4GHz Wi-Fi network",
+   "USB-C power, 5V 2A adapter output",
+   "SwitchBot app",
+   "Third-party Matter controller for Matter platforms"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the SwitchBot Hub 3 as our pick for a SwitchBot-led Matter home, because it bridges up to 30 sub-devices and adds temperature, humidity and light sensing, a display, dial and scene buttons. Choose the Hub Mini Matter Enabled instead for a very small setup with no need for sensors or physical controls.",
+   "bestFor": [
+    "SwitchBot homes with many Bluetooth sub-devices",
+    "Physical scene buttons and dial control by the bed or door",
+    "Room temperature, humidity and light-based automations"
+   ],
+   "notFor": [
+    "A minimal hub with no display or sensors needed",
+    "Ethernet or PoE connection",
+    "CO2 monitoring without buying a Meter Pro CO2"
+   ]
+  },
+  "strengths": [
+   "Up to 30 Matter sub-devices",
+   "Built-in temperature, humidity and light sensing",
+   "Display, dial and programmable scene buttons",
+   "Infrared control for existing appliances"
+  ],
+  "considerations": [
+   "Larger and more complex than Hub Mini",
+   "CO2 and some alarm features need extra SwitchBot devices",
+   "2.4GHz Wi-Fi only for setup"
+  ],
+  "faqs": [
+   {
+    "question": "How many sub-devices can Hub 3 bridge?",
+    "answer": "SwitchBot states up to 30 sub-devices synchronised with third-party services such as Apple Home or Google Home."
+   },
+   {
+    "question": "Does Hub 3 measure CO2 itself?",
+    "answer": "No. SwitchBot states CO2 tracking requires a Meter Pro CO2 Monitor; Hub 3 itself senses temperature, humidity and light."
+   },
+   {
+    "question": "What Wi-Fi does it need?",
+    "answer": "SwitchBot's setup guide requires a 2.4GHz Wi-Fi network."
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Dimensions",
+    "value": "126 x 94 x 38 mm"
+   },
+   {
+    "label": "Weight",
+    "value": "190 g"
+   },
+   {
+    "label": "Matter sub-devices",
+    "value": "Up to 30 (SwitchBot stated)"
+   },
+   {
+    "label": "Power",
+    "value": "USB-C, 5V 2A adapter output"
+   },
+   {
+    "label": "Sensors",
+    "value": "Temperature, humidity, ambient light"
+   },
+   {
+    "label": "Controls",
+    "value": "Display, dial, programmable scene buttons"
+   },
+   {
+    "label": "Infrared",
+    "value": "Yes"
+   },
+   {
+    "label": "Wi-Fi",
+    "value": "2.4GHz"
+   }
+  ],
+  "sources": [
+   {
+    "title": "SwitchBot Hub 3 official US product page",
+    "url": "https://us.switch-bot.com/products/switchbot-hub-3",
+    "official": true
+   },
+   {
+    "title": "SwitchBot Hub 3 official EU product page",
+    "url": "https://eu.switch-bot.com/products/switchbot-hub-3",
+    "official": true
+   },
+   {
+    "title": "SwitchBot official hub comparison support article",
+    "url": "https://support.switch-bot.com/hc/en-us/articles/13569889726743-Differences-Between-Hub-Mini-Hub-2-Hub-Mini-Matter-Enabled-Hub-3-and-Hub-4",
+    "official": true
+   }
+  ],
+  "image": {
+   "url": "https://cdn.shopify.com/s/files/1/0522/2458/9999/files/Hub3_JP_1600x1600_02_2x_c8b7ba78-a7f0-4e2e-9fc6-c9990c598a99.webp?v=1747106437",
+   "alt": "SwitchBot Hub 3",
+   "sourceUrl": "https://us.switch-bot.com/products/switchbot-hub-3"
+  }
+ },
+ {
+  "slug": "switchbot-meter-plus",
+  "title": "SwitchBot Meter Plus",
+  "brandSlug": "switchbot",
+  "productTypeSlug": "smart-sensor",
+  "modelNumber": "Unknown",
+  "summary": "We recommend the SwitchBot Meter Plus for a room where you want an easy-to-read temperature and humidity display with logged data, because its 3-inch screen and stated Swiss sensor accuracy suit bedrooms, greenhouses and wine storage. Add a SwitchBot hub if you want phone alerts away from Bluetooth range.",
+  "ecosystems": [
+   "alexa",
+   "google-home",
+   "smartthings"
+  ],
+  "protocols": [
+   "Bluetooth",
+   "Matter (via SwitchBot Matter hub)"
+  ],
+  "countriesAvailable": [
+   "GB",
+   "US"
+  ],
+  "compatibilityNotes": "Phone notifications and remote access require a SwitchBot hub; without one it is a Bluetooth display and logger. Voice-assistant and Matter routes depend on the hub model and platform, and CO2 is not measured. Accuracy figures are SwitchBot's stated sensor specifications, not a guarantee in every placement.",
+  "setupRequirements": [
+   "SwitchBot app and Bluetooth for setup and nearby readings",
+   "SwitchBot hub for remote alerts and voice/Matter routes",
+   "Wall, magnetic surface or flat surface for placement"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the SwitchBot Meter Plus for a room where you want an easy-to-read temperature and humidity display with logged data, because its 3-inch screen and stated Swiss sensor accuracy suit bedrooms, greenhouses and wine storage. Add a SwitchBot hub if you want phone alerts away from Bluetooth range.",
+   "bestFor": [
+    "Bedrooms, nurseries, greenhouses and wine cellars",
+    "Checking conditions at a glance on a large display",
+    "Exporting logged temperature and humidity data as CSV"
+   ],
+   "notFor": [
+    "CO2 or air-quality measurement",
+    "Remote alerts with no hub",
+    "Outdoor use in rain; choose the Indoor/Outdoor model instead"
+   ]
+  },
+  "strengths": [
+   "3-inch display with adjustable angle",
+   "Stated accuracy of ±0.2°C and ±2% RH",
+   "Up to 68 days on-board and 2 years in-app storage",
+   "Dewpoint and VPD readings"
+  ],
+  "considerations": [
+   "Hub required for phone alerts",
+   "No CO2 sensing",
+   "Placement near heat or direct sun will skew readings"
+  ],
+  "faqs": [
+   {
+    "question": "Does Meter Plus need a hub?",
+    "answer": "Not for the display and Bluetooth app readings. SwitchBot states a hub is required for phone push notifications."
+   },
+   {
+    "question": "How accurate is it?",
+    "answer": "SwitchBot states ±0.2°C/±0.4°F and ±2% RH from its Swiss-made sensor, updating four times per second."
+   },
+   {
+    "question": "Can I export the data?",
+    "answer": "Yes. SwitchBot states data can be exported as CSV, with up to 68 days on-board storage."
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Dimensions",
+    "value": "79 x 64.5 x 17.5-21.6 mm"
+   },
+   {
+    "label": "Weight",
+    "value": "64 g"
+   },
+   {
+    "label": "Display",
+    "value": "3-inch screen, 2/42/65 degree angles"
+   },
+   {
+    "label": "Temperature accuracy",
+    "value": "±0.2°C (SwitchBot stated)"
+   },
+   {
+    "label": "Humidity accuracy",
+    "value": "±2% RH (SwitchBot stated)"
+   },
+   {
+    "label": "Storage",
+    "value": "68 days on-board, 2 years in-app"
+   },
+   {
+    "label": "Range",
+    "value": "394 ft / 120 m without obstacles (SwitchBot stated)"
+   },
+   {
+    "label": "Connectivity",
+    "value": "Bluetooth; hub for remote alerts"
+   }
+  ],
+  "sources": [
+   {
+    "title": "SwitchBot Meter Plus official product page",
+    "url": "https://www.switch-bot.com/products/switchbot-meter-plus",
+    "official": true
+   }
+  ],
+  "image": {
+   "url": "https://www.switch-bot.com/cdn/shop/files/switchbot-meter-plus-372590_700x700.jpg?v=1720774317",
+   "alt": "SwitchBot Meter Plus",
+   "sourceUrl": "https://www.switch-bot.com/products/switchbot-meter-plus"
+  }
+ },
+ {
+  "slug": "switchbot-meter-pro-co2-monitor",
+  "title": "SwitchBot Meter Pro (CO2 Monitor)",
+  "brandSlug": "switchbot",
+  "productTypeSlug": "smart-sensor",
+  "modelNumber": "Unknown",
+  "summary": "We recommend the SwitchBot Meter Pro (CO2 Monitor) for bedrooms and offices where stale air is the problem, because it shows CO2, temperature, humidity, time and comfort level together and can alert you to ventilate. Power it by USB-C for frequent CO2 updates; on batteries, updates are far less frequent and app alerts need a hub.",
+  "ecosystems": [
+   "alexa",
+   "google-home",
+   "smartthings"
+  ],
+  "protocols": [
+   "Bluetooth",
+   "Matter (via SwitchBot Matter hub; CO2 may not transfer)"
+  ],
+  "countriesAvailable": [
+   "GB",
+   "US"
+  ],
+  "compatibilityNotes": "App alerts, weather forecast and third-party services require a SwitchBot hub, and SwitchBot support notes the CO2 value is not supported through some Matter routes, so check your platform before assuming CO2 appears there. Charging adapter is not included. It measures CO2, not PM2.5 or VOCs.",
+  "setupRequirements": [
+   "2 AA batteries or USB-C power with 5V 1A adapter (adapter not included)",
+   "SwitchBot app and Bluetooth for setup",
+   "SwitchBot hub for app alerts and third-party services",
+   "Well-ventilated spot for CO2 calibration"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the SwitchBot Meter Pro (CO2 Monitor) for bedrooms and offices where stale air is the problem, because it shows CO2, temperature, humidity, time and comfort level together and can alert you to ventilate. Power it by USB-C for frequent CO2 updates; on batteries, updates are far less frequent and app alerts need a hub.",
+   "bestFor": [
+    "Bedrooms and offices where ventilation matters",
+    "A single display for CO2, temperature and humidity",
+    "Threshold alerts by buzzer, screen and app"
+   ],
+   "notFor": [
+    "PM2.5, VOC or full air-quality measurement",
+    "Frequent CO2 updates on battery power alone",
+    "CO2 readings inside every Matter platform"
+   ]
+  },
+  "strengths": [
+   "NDIR CO2 sensing, 400-9999 ppm range",
+   "Large 5-in-1 display",
+   "38 days local and 2 years app storage",
+   "Wall mount and adjustable bracket included"
+  ],
+  "considerations": [
+   "Battery mode updates CO2 every 30 minutes by default",
+   "Hub required for app alerts",
+   "Adapter not included for USB-C power"
+  ],
+  "faqs": [
+   {
+    "question": "How often does CO2 update?",
+    "answer": "SwitchBot states every 30 minutes on batteries by default, every 1 minute on USB-C power, with shorter intervals configurable in the app."
+   },
+   {
+    "question": "Does it need a hub?",
+    "answer": "Not for the display and buzzer. SwitchBot states app alerts and weather forecast require a hub."
+   },
+   {
+    "question": "What does it measure?",
+    "answer": "CO2 by NDIR sensor plus temperature, humidity, time/date and comfort level. It does not measure PM2.5."
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Dimensions",
+    "value": "92 x 79 x 25 mm"
+   },
+   {
+    "label": "Weight",
+    "value": "154 g with batteries"
+   },
+   {
+    "label": "CO2 range",
+    "value": "400-9999 ppm, NDIR"
+   },
+   {
+    "label": "CO2 accuracy",
+    "value": "±(50 ppm + 5% of reading) at 25°C/50% RH (SwitchBot stated)"
+   },
+   {
+    "label": "Power",
+    "value": "2 AA batteries or USB-C 5V 1A"
+   },
+   {
+    "label": "Battery life",
+    "value": "About 1 year on AA batteries (SwitchBot stated)"
+   },
+   {
+    "label": "Storage",
+    "value": "38 days local, 2 years app"
+   },
+   {
+    "label": "Connectivity",
+    "value": "Bluetooth, 120 m range without obstacles"
+   }
+  ],
+  "sources": [
+   {
+    "title": "SwitchBot Meter Pro CO2 Monitor official product page",
+    "url": "https://www.switch-bot.com/products/switchbot-meter-pro-co2-monitor",
+    "official": true
+   }
+  ],
+  "image": {
+   "url": "https://www.switch-bot.com/cdn/shop/files/Meter_Pro_CO2_Global_Amazon_Images_1600x2000_00_PC_700x700.jpg?v=1731932961",
+   "alt": "SwitchBot Meter Pro (CO2 Monitor)",
+   "sourceUrl": "https://www.switch-bot.com/products/switchbot-meter-pro-co2-monitor"
+  }
+ },
+ {
+  "slug": "switchbot-indoor-outdoor-thermo-hygrometer",
+  "title": "SwitchBot Indoor/Outdoor Thermo-Hygrometer",
+  "brandSlug": "switchbot",
+  "productTypeSlug": "smart-sensor",
+  "modelNumber": "Unknown",
+  "summary": "We recommend the SwitchBot Indoor/Outdoor Thermo-Hygrometer for greenhouses, bathrooms, fridges and outdoor spots, because its IP65 sealing and small lanyard design go where a display meter cannot. There is no screen, so readings are in the app, and remote alerts need a SwitchBot hub.",
+  "ecosystems": [
+   "alexa",
+   "google-home",
+   "smartthings"
+  ],
+  "protocols": [
+   "Bluetooth",
+   "Matter (via SwitchBot Matter hub)"
+  ],
+  "countriesAvailable": [
+   "GB",
+   "US"
+  ],
+  "compatibilityNotes": "IP65 covers dust and water splashes/rain, not submersion. Phone alerts, unlimited cloud storage and voice/Matter routes require a compatible SwitchBot hub and platform. Bluetooth range figures assume no obstacles; fridges, metal enclosures and walls reduce it, and performance there is Unknown until placed.",
+  "setupRequirements": [
+   "SwitchBot app and Bluetooth for nearby readings",
+   "SwitchBot hub for remote alerts and cloud history",
+   "Lanyard hanging point or flat placement"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the SwitchBot Indoor/Outdoor Thermo-Hygrometer for greenhouses, bathrooms, fridges and outdoor spots, because its IP65 sealing and small lanyard design go where a display meter cannot. There is no screen, so readings are in the app, and remote alerts need a SwitchBot hub.",
+   "bestFor": [
+    "Greenhouses, bathrooms, attics and crawlspaces",
+    "Fridge, humidor, guitar case and wine storage monitoring",
+    "Outdoor temperature and humidity logging"
+   ],
+   "notFor": [
+    "A visible display in the room",
+    "Submersion or pressure-washing exposure",
+    "Remote alerts with no hub"
+   ]
+  },
+  "strengths": [
+   "IP65 dust and water resistance",
+   "Swiss Sensirion sensor with 4-second sampling",
+   "Up to 68 days on-board storage and CSV export",
+   "Compact 20 g design with lanyard"
+  ],
+  "considerations": [
+   "No display; app only",
+   "Hub required for push notifications",
+   "Bluetooth range drops through walls and enclosures"
+  ],
+  "faqs": [
+   {
+    "question": "Is it waterproof?",
+    "answer": "SwitchBot rates it IP65 for dust and water splashes/rain. That is not a submersion rating."
+   },
+   {
+    "question": "Does it need a hub?",
+    "answer": "Not for Bluetooth readings nearby. SwitchBot states push notifications require a SwitchBot hub."
+   },
+   {
+    "question": "How accurate is it?",
+    "answer": "SwitchBot states up to ±1.8% RH and ±0.36°F with a 4-second sampling interval."
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Dimensions",
+    "value": "60 x 28 x 20 mm"
+   },
+   {
+    "label": "Weight",
+    "value": "20 g without batteries"
+   },
+   {
+    "label": "Ingress protection",
+    "value": "IP65"
+   },
+   {
+    "label": "Accuracy",
+    "value": "±1.8% RH, ±0.36°F (SwitchBot stated)"
+   },
+   {
+    "label": "Sampling interval",
+    "value": "4 seconds"
+   },
+   {
+    "label": "Storage",
+    "value": "68 days on-board, 2 years in-app"
+   },
+   {
+    "label": "Range",
+    "value": "394 ft without obstacles (SwitchBot stated)"
+   },
+   {
+    "label": "Battery life",
+    "value": "Up to 2 years (SwitchBot stated)"
+   }
+  ],
+  "sources": [
+   {
+    "title": "SwitchBot Indoor/Outdoor Thermo-Hygrometer official product page",
+    "url": "https://www.switch-bot.com/products/switchbot-indoor-outdoor-thermo-hygrometer",
+    "official": true
+   }
+  ],
+  "image": {
+   "url": "https://www.switch-bot.com/cdn/shop/files/switchbot-indooroutdoor-thermo-hygrometer-893751.jpg?v=1721717404",
+   "alt": "SwitchBot Indoor/Outdoor Thermo-Hygrometer",
+   "sourceUrl": "https://www.switch-bot.com/products/switchbot-indoor-outdoor-thermo-hygrometer"
+  }
+ },
+ {
+  "slug": "switchbot-motion-sensor",
+  "title": "SwitchBot Motion Sensor",
+  "brandSlug": "switchbot",
+  "productTypeSlug": "smart-sensor",
+  "modelNumber": "Unknown",
+  "summary": "We recommend the SwitchBot Motion Sensor for hallway and room lighting automation in a SwitchBot home, because it combines wide motion coverage with a light sensor so lights only trigger when it is dark. Remote alerts and Alexa voice alarms need a SwitchBot hub, and it detects movement, not still presence.",
+  "ecosystems": [
+   "matter",
+   "apple-home",
+   "alexa"
+  ],
+  "protocols": [
+   "Bluetooth",
+   "Matter (via SwitchBot Matter hub)"
+  ],
+  "countriesAvailable": [
+   "GB",
+   "US"
+  ],
+  "compatibilityNotes": "Matter/Apple Home and Alexa features depend on a compatible SwitchBot hub; Google Home and SmartThings are not listed for this model in the source data, so treat them as Unknown. PIR motion sensing can miss a still occupant; for seated presence choose the mmWave Presence Sensor instead.",
+  "setupRequirements": [
+   "SwitchBot app and Bluetooth for setup",
+   "SwitchBot hub for remote alerts, Alexa and Matter/Apple Home",
+   "Magnetic base mounting point with clear view of the area"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the SwitchBot Motion Sensor for hallway and room lighting automation in a SwitchBot home, because it combines wide motion coverage with a light sensor so lights only trigger when it is dark. Remote alerts and Alexa voice alarms need a SwitchBot hub, and it detects movement, not still presence.",
+   "bestFor": [
+    "Hallway, stair and bathroom light automation",
+    "Triggering a SwitchBot Bot or light when dark",
+    "Away-from-home movement notifications with a hub"
+   ],
+   "notFor": [
+    "Detecting a still, seated person",
+    "Google Home or SmartThings as the main platform",
+    "Outdoor use; no weather rating is stated"
+   ]
+  },
+  "strengths": [
+   "30 ft range, 110° horizontal and 55° vertical coverage",
+   "Built-in light sensor with app threshold",
+   "Battery life stated up to 3 years",
+   "Magnetic base for quick installation"
+  ],
+  "considerations": [
+   "Hub required for alerts and voice alarms",
+   "Movement only, not stationary presence",
+   "Sensitivity and placement need tuning to avoid false triggers"
+  ],
+  "faqs": [
+   {
+    "question": "Does it need a hub?",
+    "answer": "Local linkage can work over Bluetooth, but SwitchBot states remote alerts and Alexa integration require a SwitchBot hub."
+   },
+   {
+    "question": "What area does it cover?",
+    "answer": "SwitchBot states up to 30 feet, 110 degrees horizontally and 55 degrees vertically."
+   },
+   {
+    "question": "Will it detect someone sitting still?",
+    "answer": "It is a motion sensor, so a still occupant may not trigger it. SwitchBot's mmWave Presence Sensor is the model aimed at stationary detection."
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Detection range",
+    "value": "Up to 30 ft / 9.1 m"
+   },
+   {
+    "label": "Detection angle",
+    "value": "110° horizontal, 55° vertical"
+   },
+   {
+    "label": "Light sensor",
+    "value": "Built in, threshold set in app"
+   },
+   {
+    "label": "Battery life",
+    "value": "Up to 3 years (SwitchBot stated)"
+   },
+   {
+    "label": "Battery type",
+    "value": "AAA dry batteries recommended by SwitchBot support"
+   },
+   {
+    "label": "Mounting",
+    "value": "Magnetic base"
+   },
+   {
+    "label": "Connectivity",
+    "value": "Bluetooth; Matter via SwitchBot hub"
+   },
+   {
+    "label": "Alerts",
+    "value": "Phone and Alexa voice alarms via hub"
+   }
+  ],
+  "sources": [
+   {
+    "title": "SwitchBot Motion Sensor official UK product page",
+    "url": "https://uk.switch-bot.com/products/motion-sensor",
+    "official": true
+   }
+  ],
+  "image": {
+   "url": "https://uk.switch-bot.com/cdn/shop/files/switchbot-motion-sensor-657065.jpg?v=1721715851",
+   "alt": "SwitchBot Motion Sensor",
+   "sourceUrl": "https://uk.switch-bot.com/products/motion-sensor"
+  }
+ },
+ {
+  "slug": "switchbot-contact-sensor",
+  "title": "SwitchBot Contact Sensor",
+  "brandSlug": "switchbot",
+  "productTypeSlug": "smart-sensor",
+  "modelNumber": "Unknown",
+  "summary": "We recommend the SwitchBot Contact Sensor for doors and windows in a SwitchBot home, because it adds motion and light sensing to open/close detection, so one sensor can drive entry lighting and alerts. Phone notifications and voice alarms need a SwitchBot hub, and the magnet must align within 30 mm.",
+  "ecosystems": [
+   "matter",
+   "apple-home",
+   "alexa",
+   "google-home"
+  ],
+  "protocols": [
+   "Bluetooth",
+   "Matter (via SwitchBot Matter hub)"
+  ],
+  "countriesAvailable": [
+   "GB",
+   "US"
+  ],
+  "compatibilityNotes": "The magnet must be aligned with the main body and within 30 mm (1.2 inches) when closed, which rules out some wide or uneven frames. Matter/Apple Home, Alexa and Google routes depend on a compatible SwitchBot hub; SmartThings is not listed in the source data and is Unknown for this model.",
+  "setupRequirements": [
+   "Door or window frame with space for sensor and magnet within 30 mm",
+   "SwitchBot app and Bluetooth for setup",
+   "SwitchBot hub for notifications, voice alarms and Matter"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the SwitchBot Contact Sensor for doors and windows in a SwitchBot home, because it adds motion and light sensing to open/close detection, so one sensor can drive entry lighting and alerts. Phone notifications and voice alarms need a SwitchBot hub, and the magnet must align within 30 mm.",
+   "bestFor": [
+    "Front doors, windows, fridges and pet cages",
+    "Entry lighting when a door opens in the dark",
+    "Knowing when someone leaves or arrives, with a hub"
+   ],
+   "notFor": [
+    "Frames where sensor and magnet cannot align closely",
+    "Alerts with no hub",
+    "SmartThings-led setups"
+   ]
+  },
+  "strengths": [
+   "Open/close plus motion and light sensing",
+   "Entry/exit recognition with a hub",
+   "Phone notifications and Alexa voice alarms via hub",
+   "Compact sensor and magnet"
+  ],
+  "considerations": [
+   "Magnet alignment and 30 mm gap limit",
+   "Hub required for remote features",
+   "Frequent triggering shortens battery life"
+  ],
+  "faqs": [
+   {
+    "question": "Does it need a hub?",
+    "answer": "SwitchBot states phone notifications, voice alarms and ecosystem automations require a SwitchBot hub."
+   },
+   {
+    "question": "How close must the magnet be?",
+    "answer": "SwitchBot states the magnet should align with the bottom of the main body, less than 30 mm apart when closed."
+   },
+   {
+    "question": "What else does it sense?",
+    "answer": "Built-in motion detection up to 5 m at 90 degrees horizontal and 55 degrees vertical, plus a light sensor."
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Sensor dimensions",
+    "value": "70.5 x 25.5 x 23 mm"
+   },
+   {
+    "label": "Magnet dimensions",
+    "value": "35 x 12 x 12.5 mm"
+   },
+   {
+    "label": "Weight",
+    "value": "49 g sensor with batteries, 13 g magnet"
+   },
+   {
+    "label": "Magnet gap",
+    "value": "Less than 30 mm when closed"
+   },
+   {
+    "label": "Motion range",
+    "value": "Up to 5 m, 90° horizontal, 55° vertical"
+   },
+   {
+    "label": "Light sensor",
+    "value": "Built in"
+   },
+   {
+    "label": "Connectivity",
+    "value": "Bluetooth; Matter via SwitchBot hub"
+   },
+   {
+    "label": "Alerts",
+    "value": "Phone and Alexa voice alarms via hub"
+   }
+  ],
+  "sources": [
+   {
+    "title": "SwitchBot Contact Sensor official product page",
+    "url": "https://www.switch-bot.com/products/contact-sensor",
+    "official": true
+   }
+  ],
+  "image": {
+   "url": "https://www.switch-bot.com/cdn/shop/files/switchbot-contact-sensor-817664.jpg?v=1721717281",
+   "alt": "SwitchBot Contact Sensor",
+   "sourceUrl": "https://www.switch-bot.com/products/contact-sensor"
+  }
+ },
+ {
+  "slug": "switchbot-plug-mini",
+  "title": "SwitchBot Plug Mini",
+  "brandSlug": "switchbot",
+  "productTypeSlug": "home-automation-device",
+  "modelNumber": "Unknown",
+  "summary": "We recommend the SwitchBot Plug Mini for lamps and small appliances you want on schedules with energy monitoring, because it works over Wi-Fi with no hub and reports consumption in the app. Buy the correct regional plug variant for GB or US sockets and check the load rating for your variant before connecting high-draw appliances.",
+  "ecosystems": [
+   "alexa",
+   "google-home",
+   "smartthings"
+  ],
+  "protocols": [
+   "Wi-Fi",
+   "Bluetooth"
+  ],
+  "countriesAvailable": [
+   "GB",
+   "US"
+  ],
+  "compatibilityNotes": "Plug format, voltage and load rating are region-specific: the US variant is for US sockets and 100-125V, so do not use it in GB, and GB buyers need the UK variant. Apple Home/Matter depends on the specific variant (a separate HomeKit-enabled model exists; EU Plug Mini acts as a Matter bridge), so treat Apple Home as Unknown for the standard model. Indoor, dry use only.",
+  "setupRequirements": [
+   "Correct GB or US regional variant for your sockets and voltage",
+   "2.4GHz Wi-Fi network",
+   "SwitchBot app",
+   "Appliance within the variant's stated load rating"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the SwitchBot Plug Mini for lamps and small appliances you want on schedules with energy monitoring, because it works over Wi-Fi with no hub and reports consumption in the app. Buy the correct regional plug variant for GB or US sockets and check the load rating for your variant before connecting high-draw appliances.",
+   "bestFor": [
+    "Lamps, chargers and small appliances on timers",
+    "Tracking energy use of one appliance",
+    "Voice control with Alexa, Google Home or SmartThings"
+   ],
+   "notFor": [
+    "High-draw or motor loads beyond the variant rating",
+    "Outdoor or wet locations",
+    "Apple Home on the standard variant"
+   ]
+  },
+  "strengths": [
+   "No hub required",
+   "Energy monitoring with data export",
+   "Schedules and timers",
+   "Overload protection and V-0 flame-retardant materials"
+  ],
+  "considerations": [
+   "Regional variants are not interchangeable",
+   "2.4GHz Wi-Fi only",
+   "Indoor dry use only"
+  ],
+  "faqs": [
+   {
+    "question": "Does Plug Mini need a hub?",
+    "answer": "No. SwitchBot states it connects directly over 2.4GHz Wi-Fi for app and voice control."
+   },
+   {
+    "question": "Can I use a US Plug Mini in the UK?",
+    "answer": "No. Buy the regional variant for your sockets and voltage; plug format and ratings differ by region."
+   },
+   {
+    "question": "Does it monitor energy?",
+    "answer": "Yes. SwitchBot states real-time and historical consumption in the app, with data export."
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Connectivity",
+    "value": "Wi-Fi 2.4GHz and Bluetooth"
+   },
+   {
+    "label": "Hub required",
+    "value": "No"
+   },
+   {
+    "label": "Energy monitoring",
+    "value": "Yes, with export"
+   },
+   {
+    "label": "Voice control",
+    "value": "Alexa, Google Assistant, Siri Shortcuts, SmartThings"
+   },
+   {
+    "label": "Safety",
+    "value": "Overload protection, V-0 flame-retardant materials"
+   },
+   {
+    "label": "Use",
+    "value": "Indoor, dry locations"
+   },
+   {
+    "label": "Regional variants",
+    "value": "Separate US, UK and EU plug versions; ratings vary"
+   },
+   {
+    "label": "Model number",
+    "value": "Unknown for GB variant; check regional listing"
+   }
+  ],
+  "sources": [
+   {
+    "title": "SwitchBot Plug Mini official US product page",
+    "url": "https://us.switch-bot.com/products/switchbot-plug-mini",
+    "official": true
+   }
+  ],
+  "image": {
+   "url": "https://us.switch-bot.com/cdn/shop/files/PlugminiGlobal-1.jpg?v=1721708449",
+   "alt": "SwitchBot Plug Mini",
+   "sourceUrl": "https://us.switch-bot.com/products/switchbot-plug-mini"
+  }
+ },
+ {
+  "slug": "switchbot-lock-ultra",
+  "title": "SwitchBot Lock Ultra",
+  "brandSlug": "switchbot",
+  "productTypeSlug": "smart-lock",
+  "modelNumber": "Unknown",
+  "summary": "We recommend the SwitchBot Lock Ultra for keeping your existing door hardware while adding smart locking, because it retrofits most single deadbolts and, with an adapter, Jimmy Proof and mortise locks, with a rechargeable main battery plus backup pack. Confirm your lock type and regional variant first, and budget for a keypad or hub depending on how you want to unlock.",
+  "ecosystems": [
+   "matter",
+   "apple-home",
+   "alexa",
+   "google-home"
+  ],
+  "protocols": [
+   "Bluetooth",
+   "Matter (via SwitchBot Matter hub)"
+  ],
+  "countriesAvailable": [
+   "GB",
+   "US"
+  ],
+  "compatibilityNotes": "SwitchBot states fit for most single deadbolts and Jimmy Proof/mortise locks with an adapter; other lock types are Unknown until checked, and UK/EU/US variants differ, so order the regional version. Fingerprint and PIN entry need a compatible SwitchBot keypad sold separately, and remote/Matter/voice control needs a compatible hub. It mounts inside; your existing exterior lock and key remain.",
+  "setupRequirements": [
+   "Compatible single deadbolt, or Jimmy Proof/mortise lock with adapter kit",
+   "Correct GB or US regional variant",
+   "SwitchBot app and Bluetooth for setup",
+   "Keypad for fingerprint/PIN and hub for remote, voice and Matter, as needed"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the SwitchBot Lock Ultra for keeping your existing door hardware while adding smart locking, because it retrofits most single deadbolts and, with an adapter, Jimmy Proof and mortise locks, with a rechargeable main battery plus backup pack. Confirm your lock type and regional variant first, and budget for a keypad or hub depending on how you want to unlock.",
+   "bestFor": [
+    "Rentals and homes keeping existing door hardware",
+    "Backup-battery peace of mind",
+    "Auto-locking with app control"
+   ],
+   "notFor": [
+    "Doors whose lock type SwitchBot does not list",
+    "Fingerprint entry with no keypad budget",
+    "Replacing the exterior lock cylinder itself"
+   ]
+  },
+  "strengths": [
+   "Retrofit fit keeping original lock and key",
+   "Main rechargeable pack plus CR123A backup",
+   "Auto-locking and tamper alerts",
+   "Manual thumbturn remains"
+  ],
+  "considerations": [
+   "Keypad and hub are separate purchases for full features",
+   "Lock-type and regional variant checks are essential",
+   "Indoor unit only; operating range -10°C to 45°C"
+  ],
+  "faqs": [
+   {
+    "question": "Does Lock Ultra replace my lock?",
+    "answer": "No. It mounts over the inside thumbturn and you keep your original exterior lock and key."
+   },
+   {
+    "question": "What locks does it fit?",
+    "answer": "SwitchBot states most single deadbolts, and Jimmy Proof and mortise locks with an adapter. Unlisted lock types are Unknown."
+   },
+   {
+    "question": "How long does the battery last?",
+    "answer": "SwitchBot states up to 9 months for the 4200 mAh main pack at 10 locks/unlocks per day, with a CR123A backup pack for emergency unlocks."
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Dimensions",
+    "value": "122 x 62.6 x 66.8 mm"
+   },
+   {
+    "label": "Weight",
+    "value": "367 g with batteries"
+   },
+   {
+    "label": "Main battery",
+    "value": "3 x 18350 rechargeable, 4200 mAh total"
+   },
+   {
+    "label": "Backup battery",
+    "value": "CR123A, 1400 mAh"
+   },
+   {
+    "label": "Battery life",
+    "value": "Up to 9 months at 10 uses/day (SwitchBot stated)"
+   },
+   {
+    "label": "Materials",
+    "value": "Magnesium aluminium alloy, PC+ABS"
+   },
+   {
+    "label": "Operating environment",
+    "value": "Indoor, -10°C to 45°C, 10-90% RH"
+   },
+   {
+    "label": "Installation",
+    "value": "Screws or adhesive mounting"
+   }
+  ],
+  "sources": [
+   {
+    "title": "SwitchBot Lock Ultra official product page",
+    "url": "https://www.switch-bot.com/products/switchbot-lock-ultra",
+    "official": true
+   }
+  ],
+  "image": {
+   "url": "https://www.switch-bot.com/cdn/shop/files/137_2x_669beaae-2da9-40b3-b415-21b6fb2ed67f.png?v=1751444052",
+   "alt": "SwitchBot Lock Ultra",
+   "sourceUrl": "https://www.switch-bot.com/products/switchbot-lock-ultra"
+  }
+ },
+ {
+  "slug": "switchbot-pan-tilt-cam-2k",
+  "title": "SwitchBot Pan/Tilt Cam 2K",
+  "brandSlug": "switchbot",
+  "productTypeSlug": "security-camera",
+  "modelNumber": "Unknown",
+  "summary": "We recommend the SwitchBot Pan/Tilt Cam 2K for indoor pet, baby and room monitoring, because its 360-degree pan, 115-degree tilt, motion tracking and local microSD recording cover a room from one camera. It is indoor-only and mains-powered, and Apple Home is not listed, so choose it for Alexa or Google Home viewing.",
+  "ecosystems": [
+   "alexa",
+   "google-home"
+  ],
+  "protocols": [
+   "Wi-Fi"
+  ],
+  "countriesAvailable": [
+   "GB",
+   "US"
+  ],
+  "compatibilityNotes": "Indoor use only. Smart integration listed by SwitchBot is Alexa and Google Assistant; Apple Home, SmartThings and Matter are Unknown/not listed for this model. Local recording needs a microSD card sold separately (up to 256GB); cloud storage is the alternative. Check regional plug variant for the power adapter.",
+  "setupRequirements": [
+   "Indoor placement on a flat surface or ceiling mount",
+   "Mains power, 5V 2A with 6.56 ft cable",
+   "Wi-Fi and SwitchBot app",
+   "microSD card up to 256GB for local recording, sold separately"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the SwitchBot Pan/Tilt Cam 2K for indoor pet, baby and room monitoring, because its 360-degree pan, 115-degree tilt, motion tracking and local microSD recording cover a room from one camera. It is indoor-only and mains-powered, and Apple Home is not listed, so choose it for Alexa or Google Home viewing.",
+   "bestFor": [
+    "Pet and baby monitoring",
+    "Covering a whole room from one camera",
+    "Local recording without relying only on cloud"
+   ],
+   "notFor": [
+    "Outdoor surveillance",
+    "Apple Home camera setups",
+    "Battery or wire-free placement"
+   ]
+  },
+  "strengths": [
+   "2K video with f/2.0 lens",
+   "360° horizontal and 115° vertical movement",
+   "Motion and human tracking",
+   "Two-way audio and privacy mode"
+  ],
+  "considerations": [
+   "Indoor and mains-powered only",
+   "microSD card not included",
+   "No Apple Home listing"
+  ],
+  "faqs": [
+   {
+    "question": "Can it be used outdoors?",
+    "answer": "No. SwitchBot lists Pan/Tilt Cam 2K as indoor use only."
+   },
+   {
+    "question": "How does recording work?",
+    "answer": "24/7 and event recording to a microSD card up to 256GB sold separately, or cloud storage."
+   },
+   {
+    "question": "Which voice platforms work?",
+    "answer": "SwitchBot lists Alexa and Google Assistant for smart integration."
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Resolution",
+    "value": "2K"
+   },
+   {
+    "label": "Pan/tilt",
+    "value": "360° horizontal, 115° vertical"
+   },
+   {
+    "label": "Lens",
+    "value": "f/2.0 aperture"
+   },
+   {
+    "label": "Night vision",
+    "value": "8 IR LEDs, up to 10 m (SwitchBot stated)"
+   },
+   {
+    "label": "Power",
+    "value": "5V 2A, 6.56 ft cable"
+   },
+   {
+    "label": "Storage",
+    "value": "microSD up to 256GB (not included) or cloud"
+   },
+   {
+    "label": "Audio",
+    "value": "Two-way, microphone and speaker"
+   },
+   {
+    "label": "Use",
+    "value": "Indoor only"
+   }
+  ],
+  "sources": [
+   {
+    "title": "SwitchBot Pan/Tilt Cam 2K official product page",
+    "url": "https://www.switch-bot.com/pages/switchbot-pan-tilt-cam-2k",
+    "official": true
+   }
+  ],
+  "image": {
+   "url": "https://cdn.shopify.com/s/files/1/0335/7333/9269/t/24/assets/switchbot-pantilt-cam-2k-1661502705289_1200x.png?v=1661502707",
+   "alt": "SwitchBot Pan/Tilt Cam 2K",
+   "sourceUrl": "https://www.switch-bot.com/pages/switchbot-pan-tilt-cam-2k"
+  }
+ },
+ {
+  "slug": "switchbot-outdoor-spotlight-cam-2k",
+  "title": "SwitchBot Outdoor Spotlight Cam 2K",
+  "brandSlug": "switchbot",
+  "productTypeSlug": "security-camera",
+  "modelNumber": "Unknown",
+  "summary": "We recommend the SwitchBot Outdoor Spotlight Cam 2K for a wire-free outdoor camera with a deterrent spotlight, because its IP65 body, 10,000 mAh battery and human/pet detection suit driveways and doors without wiring. Battery life depends heavily on event frequency, and Apple Home is not listed.",
+  "ecosystems": [
+   "alexa",
+   "google-home"
+  ],
+  "protocols": [
+   "Wi-Fi",
+   "Bluetooth (standby with SwitchBot hub)"
+  ],
+  "countriesAvailable": [
+   "GB",
+   "US"
+  ],
+  "compatibilityNotes": "IP65 covers rain and dust, not submersion. SwitchBot's up-to-180-day battery figure assumes about 10 events per day; busy scenes drain it faster, and the longer hub standby figure needs a SwitchBot hub. Local recording needs a FAT32 microSD card up to 256GB sold separately. Apple Home, SmartThings and Matter are Unknown/not listed.",
+  "setupRequirements": [
+   "Outdoor mounting point within Wi-Fi range",
+   "SwitchBot app for setup",
+   "microSD card up to 256GB for local storage, sold separately",
+   "Optional solar panel or DC 5V 2A charging"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the SwitchBot Outdoor Spotlight Cam 2K for a wire-free outdoor camera with a deterrent spotlight, because its IP65 body, 10,000 mAh battery and human/pet detection suit driveways and doors without wiring. Battery life depends heavily on event frequency, and Apple Home is not listed.",
+   "bestFor": [
+    "Driveways, doors and gardens without wiring",
+    "Spotlight deterrence and colour night vision",
+    "Human and pet detection to cut false alerts"
+   ],
+   "notFor": [
+    "Continuous 24/7 recording expectations from a battery camera",
+    "Apple Home setups",
+    "Very busy scenes with constant events"
+   ]
+  },
+  "strengths": [
+   "2K video with spotlight colour night vision",
+   "IP65 weather resistance",
+   "10,000 mAh rechargeable battery",
+   "Local microSD and cloud storage options"
+  ],
+  "considerations": [
+   "Battery life falls with frequent events",
+   "microSD card not included",
+   "No Apple Home listing"
+  ],
+  "faqs": [
+   {
+    "question": "How long does the battery last?",
+    "answer": "SwitchBot states up to 180 days standalone based on about 10 events per day; more events shorten that."
+   },
+   {
+    "question": "Is it weatherproof?",
+    "answer": "SwitchBot rates it IP65, suitable for rain and dust outdoors, not submersion."
+   },
+   {
+    "question": "How is video stored?",
+    "answer": "Locally on a FAT32 microSD card up to 256GB sold separately, or in cloud storage."
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Dimensions",
+    "value": "86 x 86 x 83 mm"
+   },
+   {
+    "label": "Weight",
+    "value": "320 g"
+   },
+   {
+    "label": "Resolution",
+    "value": "2K"
+   },
+   {
+    "label": "Battery",
+    "value": "10,000 mAh rechargeable"
+   },
+   {
+    "label": "Ingress protection",
+    "value": "IP65"
+   },
+   {
+    "label": "Night vision",
+    "value": "850 nm infrared plus LED spotlight colour"
+   },
+   {
+    "label": "Storage",
+    "value": "microSD up to 256GB FAT32 (not included) or cloud"
+   },
+   {
+    "label": "Power",
+    "value": "DC 5V 2A charging; optional solar panel"
+   }
+  ],
+  "sources": [
+   {
+    "title": "SwitchBot Outdoor Spotlight Cam 2K official product page",
+    "url": "https://www.switch-bot.com/products/switchbot-outdoor-spotlight-cam",
+    "official": true
+   },
+   {
+    "title": "SwitchBot Outdoor Spotlight Cam battery saving official support article",
+    "url": "https://support.switch-bot.com/hc/en-us/articles/23990579894679-About-the-Battery-Saving-Mode-of-SwitchBot-Outdoor-Spotlight-Cam-2K",
+    "official": true
+   }
+  ],
+  "image": {
+   "url": "https://www.switch-bot.com/cdn/shop/files/switchbot-outdoor-spotlight-cam-780120_700x700.jpg?v=1721923602",
+   "alt": "SwitchBot Outdoor Spotlight Cam 2K",
+   "sourceUrl": "https://www.switch-bot.com/products/switchbot-outdoor-spotlight-cam"
+  }
+ },
+ {
+  "slug": "switchbot-water-leak-detector",
+  "title": "SwitchBot Water Leak Detector",
+  "brandSlug": "switchbot",
+  "productTypeSlug": "leak-detector",
+  "modelNumber": "Unknown",
+  "summary": "We recommend the SwitchBot Water Leak Detector under sinks, boilers and appliances, because it connects directly to Wi-Fi with no hub and sends phone alerts for drips, immersion and rising water. Place it where water will actually reach it, and choose the sensor-cable edition for awkward spots.",
+  "ecosystems": [
+   "alexa"
+  ],
+  "protocols": [
+   "Wi-Fi",
+   "Bluetooth",
+   "Matter (via SwitchBot Hub 3 only)"
+  ],
+  "countriesAvailable": [
+   "GB",
+   "US"
+  ],
+  "compatibilityNotes": "No hub is needed for Wi-Fi alerts, but Matter/Apple Home availability is Hub 3 only per SwitchBot support, and other platforms beyond Alexa are Unknown/not listed. IP67 covers immersion within its rating, but alerting still depends on Wi-Fi coverage at the leak point and battery state. Standard and sensor-cable editions differ; pick the edition that reaches the risk area.",
+  "setupRequirements": [
+   "2.4GHz Wi-Fi coverage at the placement point",
+   "SwitchBot app for alerts",
+   "Flat placement where leaking water will reach the detector, or sensor-cable edition",
+   "Hub 3 only if Matter/Apple Home is required"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the SwitchBot Water Leak Detector under sinks, boilers and appliances, because it connects directly to Wi-Fi with no hub and sends phone alerts for drips, immersion and rising water. Place it where water will actually reach it, and choose the sensor-cable edition for awkward spots.",
+   "bestFor": [
+    "Under sinks, washing machines, boilers and water heaters",
+    "Phone alerts with no hub purchase",
+    "Wet rooms thanks to IP67 sealing"
+   ],
+   "notFor": [
+    "Matter/Apple Home without a Hub 3",
+    "Spots with no Wi-Fi coverage",
+    "Shutting off water automatically; it alerts, it does not close a valve"
+   ]
+  },
+  "strengths": [
+   "No hub needed for Wi-Fi alerts",
+   "Detects dripping, immersion and water level",
+   "IP67 waterproof rating",
+   "Battery life stated up to 2 years"
+  ],
+  "considerations": [
+   "Alert only; no automatic shutoff",
+   "Wi-Fi dependent",
+   "Matter route is Hub 3 only"
+  ],
+  "faqs": [
+   {
+    "question": "Does it need a hub?",
+    "answer": "No for Wi-Fi phone alerts. SwitchBot support lists Matter availability with Hub 3 only."
+   },
+   {
+    "question": "What does it detect?",
+    "answer": "SwitchBot states dripping water, immersion and water levels."
+   },
+   {
+    "question": "How long does the battery last?",
+    "answer": "SwitchBot states up to 2 years on a single battery."
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Dimensions",
+    "value": "78 x 29 x 32 mm"
+   },
+   {
+    "label": "Ingress protection",
+    "value": "IP67"
+   },
+   {
+    "label": "Detection",
+    "value": "Dripping water, immersion, water level"
+   },
+   {
+    "label": "Connectivity",
+    "value": "Wi-Fi direct; Matter via Hub 3 only"
+   },
+   {
+    "label": "Battery life",
+    "value": "Up to 2 years (SwitchBot stated)"
+   },
+   {
+    "label": "Operating temperature",
+    "value": "0°C to 40°C"
+   },
+   {
+    "label": "Operating humidity",
+    "value": "10-90% non-condensing"
+   },
+   {
+    "label": "Editions",
+    "value": "Standard and sensor-cable editions"
+   }
+  ],
+  "sources": [
+   {
+    "title": "SwitchBot Water Leak Detector official product page",
+    "url": "https://www.switch-bot.com/products/switchbot-water-leak-detector",
+    "official": true
+   },
+   {
+    "title": "SwitchBot Water Leak Detector operating ranges official support article",
+    "url": "https://support.switch-bot.com/hc/en-us/articles/28805658373527-Operating-and-Storage-Temperature-and-Humidity-Ranges-for-SwitchBot-Water-Leak-Detector",
+    "official": true
+   }
+  ],
+  "image": {
+   "url": "https://www.switch-bot.com/cdn/shop/files/switchbot-water-leak-detector-458084_700x700.jpg?v=1717034864",
+   "alt": "SwitchBot Water Leak Detector",
+   "sourceUrl": "https://www.switch-bot.com/products/switchbot-water-leak-detector"
+  }
+ },
+ {
+  "slug": "switchbot-universal-remote",
+  "title": "SwitchBot Universal Remote",
+  "brandSlug": "switchbot",
+  "productTypeSlug": "smart-controller",
+  "modelNumber": "Unknown",
+  "summary": "We recommend the SwitchBot Universal Remote for a living room full of infrared kit plus supported SwitchBot devices, because one handheld remote with a touch wheel replaces several remotes and works offline after setup. A compatible SwitchBot hub is required, and Matter control is Apple Home-focused, so check your platform first.",
+  "ecosystems": [
+   "matter",
+   "apple-home"
+  ],
+  "protocols": [
+   "Infrared",
+   "Bluetooth",
+   "Matter (via SwitchBot Hub 2 or Hub Mini Matter Enabled)"
+  ],
+  "countriesAvailable": [
+   "GB",
+   "US"
+  ],
+  "compatibilityNotes": "A SwitchBot Hub 2 or Hub Mini Matter Enabled is required. SwitchBot lists supported SwitchBot devices (Bot, Curtain, Curtain 3, Blind Tilt, Plug Mini, Color Bulb, LED Strip Light, K10+) and notes Matter currently works with the Apple Home app, not Alexa or Google Home. Infrared needs line of sight within range; unlisted IR models are Unknown until checked in SwitchBot's library.",
+  "setupRequirements": [
+   "Compatible SwitchBot Hub 2 or Hub Mini Matter Enabled",
+   "SwitchBot app for setup",
+   "Infrared appliances within 10 m line of sight",
+   "USB-C charging, 5V 1A"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the SwitchBot Universal Remote for a living room full of infrared kit plus supported SwitchBot devices, because one handheld remote with a touch wheel replaces several remotes and works offline after setup. A compatible SwitchBot hub is required, and Matter control is Apple Home-focused, so check your platform first.",
+   "bestFor": [
+    "Consolidating TV, air conditioning, fan and projector remotes",
+    "Controlling supported SwitchBot curtains, blinds and Bot from the sofa",
+    "Households that prefer physical buttons to voice control"
+   ],
+   "notFor": [
+    "Alexa or Google Home Matter control of the remote",
+    "Rooms where IR line of sight is blocked",
+    "No-hub setups"
+   ]
+  },
+  "strengths": [
+   "83,934 supported IR remote models in SwitchBot's library",
+   "19 buttons plus touch wheel",
+   "Offline control after setup and Find My Remote",
+   "2000 mAh battery, stated up to 150 days"
+  ],
+  "considerations": [
+   "Hub required",
+   "Matter limited to Apple Home at present per SwitchBot",
+   "IR range and line-of-sight limits"
+  ],
+  "faqs": [
+   {
+    "question": "Does the Universal Remote need a hub?",
+    "answer": "Yes. SwitchBot states a Hub 2 or Hub Mini Matter Enabled is required."
+   },
+   {
+    "question": "What can it control?",
+    "answer": "Infrared appliances such as TVs, air conditioners, fans and projectors, plus listed SwitchBot Bluetooth devices including Bot, Curtain 3 and Blind Tilt."
+   },
+   {
+    "question": "How long does the battery last?",
+    "answer": "SwitchBot states up to 150 days from the 2000 mAh battery."
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Dimensions",
+    "value": "50 x 27 x 190 mm"
+   },
+   {
+    "label": "Weight",
+    "value": "133 g"
+   },
+   {
+    "label": "Battery",
+    "value": "2000 mAh Li-ion, up to 150 days stated"
+   },
+   {
+    "label": "Charging",
+    "value": "USB-C, DC 5V 1A"
+   },
+   {
+    "label": "Infrared range",
+    "value": "10 m"
+   },
+   {
+    "label": "Bluetooth",
+    "value": "BLE 4.2 or above, up to 50 m without obstacles"
+   },
+   {
+    "label": "Controls",
+    "value": "19 buttons and touch wheel"
+   },
+   {
+    "label": "IR library",
+    "value": "83,934 supported remote models (SwitchBot stated)"
+   }
+  ],
+  "sources": [
+   {
+    "title": "SwitchBot Universal Remote official US product page",
+    "url": "https://us.switch-bot.com/products/switchbot-universal-remote",
+    "official": true
+   }
+  ],
+  "image": {
+   "url": "https://www.switchbot.jp/cdn/shop/files/UniversalRemote-JP_1x_b1690aeb-71fa-4a7b-aada-71029f6dadd8_1200x1200.png?v=1714120299",
+   "alt": "SwitchBot Universal Remote",
+   "sourceUrl": "https://us.switch-bot.com/products/switchbot-universal-remote"
+  }
+ },
+ {
+  "slug": "switchbot-mmwave-presence-sensor",
+  "title": "SwitchBot mmWave Presence Sensor",
+  "brandSlug": "switchbot",
+  "productTypeSlug": "smart-sensor",
+  "modelNumber": "Unknown",
+  "summary": "We recommend the SwitchBot mmWave Presence Sensor for bathrooms, offices and reading corners where lights must not switch off on a still occupant, because it combines mmWave radar, PIR and light sensing in a battery unit. Apple Home needs a SwitchBot Matter hub, and placement and sensitivity tuning decide how well it separates people from pets and fans.",
+  "ecosystems": [
+   "matter",
+   "apple-home",
+   "alexa",
+   "google-home",
+   "smartthings"
+  ],
+  "protocols": [
+   "Bluetooth",
+   "Matter (via SwitchBot Matter hub)"
+  ],
+  "countriesAvailable": [
+   "GB",
+   "US"
+  ],
+  "compatibilityNotes": "Apple Home is via a SwitchBot Matter hub; Alexa, Google Home and SmartThings routes depend on the hub and platform. Local linkage without a hub is limited to supported SwitchBot devices and up to 2 automations per SwitchBot. Detection ranges assume suitable placement; pets, fans and air conditioning can still cause false triggers despite AI anti-interference.",
+  "setupRequirements": [
+   "SwitchBot app and Bluetooth for setup",
+   "SwitchBot Matter hub for Apple Home and complex automations",
+   "Magnetic base placement with adjustable angle",
+   "2 AAA batteries"
+  ],
+  "verdict": {
+   "stance": "recommended-with-conditions",
+   "headline": "Our pick, with the checks below",
+   "recommendation": "We recommend the SwitchBot mmWave Presence Sensor for bathrooms, offices and reading corners where lights must not switch off on a still occupant, because it combines mmWave radar, PIR and light sensing in a battery unit. Apple Home needs a SwitchBot Matter hub, and placement and sensitivity tuning decide how well it separates people from pets and fans.",
+   "bestFor": [
+    "Bathrooms, studies and offices with seated occupants",
+    "Lighting that stays on while someone is still",
+    "Battery placement with no power cable"
+   ],
+   "notFor": [
+    "Outdoor use beyond its IP55 rating",
+    "Complex automations with no hub",
+    "Rooms where pets roam freely and false triggers matter"
+   ]
+  },
+  "strengths": [
+   "mmWave plus PIR plus light sensing",
+   "120° detection, 8 m moving and 5 m stationary stated",
+   "Up to 2 years battery life stated",
+   "IP55 protection and magnetic base"
+  ],
+  "considerations": [
+   "Hub needed for Apple Home and richer automations",
+   "Placement and sensitivity tuning required",
+   "AAA batteries rather than USB power"
+  ],
+  "faqs": [
+   {
+    "question": "Does it detect a still person?",
+    "answer": "Yes, that is its purpose: SwitchBot states stationary detection up to 5 m and moving detection up to 8 m at 120 degrees."
+   },
+   {
+    "question": "Does it need a hub?",
+    "answer": "Local linkage with supported SwitchBot devices works without one for up to 2 automations; Apple Home via Matter and complex scenes need a SwitchBot hub."
+   },
+   {
+    "question": "How is it powered?",
+    "answer": "2 AAA batteries, with battery life stated up to 2 years."
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Dimensions",
+    "value": "54 x 54 x 28 mm"
+   },
+   {
+    "label": "Weight",
+    "value": "38 g"
+   },
+   {
+    "label": "Detection",
+    "value": "120°, 8 m moving, 5 m stationary"
+   },
+   {
+    "label": "Sensors",
+    "value": "mmWave radar, PIR, light"
+   },
+   {
+    "label": "Power",
+    "value": "2 AAA batteries, up to 2 years stated"
+   },
+   {
+    "label": "Ingress protection",
+    "value": "IP55"
+   },
+   {
+    "label": "Operating temperature",
+    "value": "0-40°C"
+   },
+   {
+    "label": "Range",
+    "value": "Up to 100 m open air (SwitchBot stated)"
+   }
+  ],
+  "sources": [
+   {
+    "title": "SwitchBot mmWave Presence Sensor official US product page",
+    "url": "https://us.switch-bot.com/products/switchbot-mmwave-presence-sensor",
+    "official": true
+   }
+  ],
+  "image": {
+   "url": "https://us.switch-bot.com/cdn/shop/files/01.jpg?v=1761127927",
+   "alt": "SwitchBot mmWave Presence Sensor",
+   "sourceUrl": "https://us.switch-bot.com/products/switchbot-mmwave-presence-sensor"
+  }
+ }
+]

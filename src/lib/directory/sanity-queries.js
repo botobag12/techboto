@@ -52,7 +52,7 @@ const PRODUCT_PROFILE_PROJECTION = `_id, _updatedAt, title, "slug": slug.current
   brandSlug, productTypeSlug, modelNumber, manufacturerPartNumber,
   gtin, productLine, generation, releaseYear, aliases,
   summary, body, ecosystems, protocols, countriesAvailable,
-  regionalVariants, compatibilityNotes, setupRequirements,
+  regionalVariants, specifications, compatibilityNotes, setupRequirements,
   relatedProductSlugs, alternativeProductSlugs, relatedBrandSlugs,
   relatedCategorySlugs, relatedGuideSlugs,
   ${EDITORIAL_PROJECTION}`;
@@ -133,17 +133,18 @@ export function buildProductProfilesQuery({ brandSlug = null, limit = 100, offse
  * @param {object} [input]
  * @param {string|null} [input.brandSlug]
  * @param {number} [input.limit]
+ * @param {number} [input.offset]
  * @returns {{query: string, params: object}}
  */
-export function buildProductProfileSummariesQuery({ brandSlug = null, limit = 500 } = {}) {
+export function buildProductProfileSummariesQuery({ brandSlug = null, limit = 500, offset = 0 } = {}) {
   return {
     query: `*[_type == "productProfile" && (!defined($brandSlug) || brandSlug == $brandSlug)]
-      | order(title asc) [0...$end] {
+      | order(title asc) [$offset...$end] {
       _id, title, "slug": slug.current, brandSlug, productTypeSlug,
       modelNumber, summary, ecosystems, protocols, countriesAvailable,
       verificationStatus
     }`,
-    params: { brandSlug, end: Math.min(1000, Math.max(1, limit)) },
+    params: { brandSlug, offset, end: offset + Math.min(1000, Math.max(1, limit)) },
   };
 }
 

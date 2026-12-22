@@ -425,9 +425,22 @@ export async function getBrandDirectoryListing(catalogueBrands) {
 /** Published Sanity product profile summaries (detailed tier), [] on failure. */
 export async function listSanityProductProfiles({ brandSlug = null } = {}) {
   try {
-    const { query, params } = buildProductProfileSummariesQuery({ brandSlug, limit: 1000 });
-    const rows = await getSanityClient().fetch(query, params, { next: { revalidate: 60 } });
-    return (Array.isArray(rows) ? rows : []).filter((r) => isValidSlug(r?.slug) && r?.title);
+    const pageSize = 1000;
+    const rows = [];
+    for (let offset = 0; ; offset += pageSize) {
+      const { query, params } = buildProductProfileSummariesQuery({
+        brandSlug,
+        limit: pageSize,
+        offset,
+      });
+      const page = await getSanityClient().fetch(query, params, {
+        next: { revalidate: 60 },
+      });
+      if (!Array.isArray(page) || page.length === 0) break;
+      rows.push(...page);
+      if (page.length < pageSize) break;
+    }
+    return rows.filter((r) => isValidSlug(r?.slug) && r?.title);
   } catch { return []; }
 }
 

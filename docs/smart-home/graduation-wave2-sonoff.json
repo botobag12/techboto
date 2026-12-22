@@ -1,0 +1,2093 @@
+[
+  {
+    "slug": "sonoff-smart-roller-shutter-switch-mini-rbs",
+    "title": "SONOFF Smart Roller Shutter Switch",
+    "brandSlug": "sonoff",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "MINI-RBS",
+    "summary": "We recommend the SONOFF MINI-RBS for a Matter-over-Wi-Fi roller shutter or blind with a 4- or 5-wire AC motor drawing under 1A, because it adds percentage position, schedules and deviation calibration behind the existing switch. Choose a different controller if your motor exceeds 1A, is DC, or you have no Matter hub for Apple Home, Alexa or Google Home.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Matter",
+      "Wi-Fi"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "Matter integration requires a Matter hub. SONOFF specifies a 4-wire or 5-wire AC motor under 1A; neutral and live are needed to power the module. Regional box fit and motor wiring must be checked before ordering. Compatibility with unlisted hubs, platforms and loads is Unknown and must not be assumed.",
+    "setupRequirements": [
+      "Live and neutral wiring and a suitable wall/junction box (EU 60mm type cited by SONOFF)",
+      "4- or 5-wire AC roller shutter/blind motor under 1A",
+      "2.4GHz Wi-Fi",
+      "Matter hub for Matter platforms; eWeLink app for SONOFF setup",
+      "Qualified electrician where local rules require one"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the SONOFF MINI-RBS for a Matter-over-Wi-Fi roller shutter or blind with a 4- or 5-wire AC motor drawing under 1A, because it adds percentage position, schedules and deviation calibration behind the existing switch. Choose a different controller if your motor exceeds 1A, is DC, or you have no Matter hub for Apple Home, Alexa or Google Home.",
+      "bestFor": [
+        "Motorised roller shutters and blinds needing percentage control",
+        "Matter homes wanting one module across Apple, Alexa or Google",
+        "Retrofits keeping an external switch"
+      ],
+      "notFor": [
+        "Motors at or above 1A or DC motors",
+        "Homes with no neutral at the switch point",
+        "Anyone expecting Matter control without a Matter hub"
+      ]
+    },
+    "strengths": [
+      "Percentage adjustment, schedules and deviation calibration",
+      "Compact 39.5 x 33 x 16.8mm module for small boxes",
+      "Works with or without an external S1/S2 switch",
+      "Automatic stop after 2 minutes in one direction"
+    ],
+    "considerations": [
+      "1A ceiling is strict and excludes many larger motors",
+      "Matter platforms need a separate Matter hub",
+      "Switch mode must match the connected switch type"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a Matter hub?",
+        "answer": "Yes for Apple Home, Alexa or Google Home Matter integration; SONOFF states a Matter hub is required."
+      },
+      {
+        "question": "What motor can it control?",
+        "answer": "A 4-wire or 5-wire AC motor with maximum current under 1A, per SONOFF's official specification."
+      },
+      {
+        "question": "Can it work without a wall switch?",
+        "answer": "Yes. SONOFF says S1/S2 need not be connected for app or automation control."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "MINI-RBS"
+      },
+      {
+        "label": "Rating",
+        "value": "100-240V~ 50/60Hz, 1A max"
+      },
+      {
+        "label": "Wireless",
+        "value": "Matter over Wi-Fi IEEE 802.11 b/g/n 2.4GHz"
+      },
+      {
+        "label": "Motor type",
+        "value": "4-wire or 5-wire AC, under 1A"
+      },
+      {
+        "label": "Dimensions",
+        "value": "39.5 x 33 x 16.8mm"
+      },
+      {
+        "label": "Weight",
+        "value": "25.1g"
+      },
+      {
+        "label": "Control",
+        "value": "Percentage position, schedules, deviation calibration"
+      },
+      {
+        "label": "External switch",
+        "value": "Optional S1/S2"
+      }
+    ],
+    "sources": [
+      {
+        "title": "SONOFF Smart Roller Shutter Switch official product page",
+        "url": "https://sonoff.tech/en-tr/products/sonoff-smart-roller-shutter-switch-mini-rbs",
+        "official": true
+      },
+      {
+        "title": "SONOFF MINI-RBS official specifications",
+        "url": "https://help.sonoff.tech/docs/mini-rbs",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0742/9963/8001/files/MINI-RBS-2-PC.avif",
+      "alt": "SONOFF Smart Roller Shutter Switch",
+      "sourceUrl": "https://sonoff.tech/en-tr/products/sonoff-smart-roller-shutter-switch-mini-rbs"
+    }
+  },
+  {
+    "slug": "sonoff-switchman-zigbee-smart-wall-switch-zbm5",
+    "title": "SONOFF SwitchMan Zigbee Smart Wall Switch",
+    "brandSlug": "sonoff",
+    "productTypeSlug": "smart-switch",
+    "modelNumber": "ZBM5",
+    "summary": "We recommend the SONOFF ZBM5 where you want a physical Zigbee wall switch and cannot be sure a neutral is present, because it supports neutral and no-neutral wiring and becomes a Zigbee router only in neutral mode. Do not choose it until you have matched the 120, 86 or 80 type and gang count to your wall box and region.",
+    "ecosystems": [
+      "home-assistant"
+    ],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "Requires a compatible Zigbee hub/gateway, or Home Assistant via a SONOFF ZBDongle. Apple Home is via a separate Matter bridge, not native. In no-neutral mode minimum load is 3W, inductive loads such as fans are not supported, and it is not a router. Choose 120/86/80 type for your box; GB/US availability in this listing does not mean every type fits both regions. Compatibility with unlisted hubs, platforms and loads is Unknown and must not be assumed.",
+    "setupRequirements": [
+      "Matching 120, 86 or 80 wall box and 1/2/3-gang variant",
+      "Live wiring; neutral optional but required for router mode",
+      "Compatible Zigbee hub or ZBDongle with Home Assistant",
+      "eWeLink app for SONOFF hub setup",
+      "Qualified electrician where local rules require one"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the SONOFF ZBM5 where you want a physical Zigbee wall switch and cannot be sure a neutral is present, because it supports neutral and no-neutral wiring and becomes a Zigbee router only in neutral mode. Do not choose it until you have matched the 120, 86 or 80 type and gang count to your wall box and region.",
+      "bestFor": [
+        "Homes unsure whether a neutral is in the switch box",
+        "Zigbee homes wanting a real wall switch, not a module",
+        "Neutral-wired rooms that can also strengthen the mesh"
+      ],
+      "notFor": [
+        "No-neutral rooms needing fan/inductive control or smart bulbs",
+        "Wall boxes that do not match any ZBM5 type",
+        "Homes with no Zigbee hub"
+      ]
+    },
+    "strengths": [
+      "Neutral and no-neutral modes in one switch family",
+      "Detach relay mode for smart scenes",
+      "Router function in neutral mode",
+      "Timer and schedule support"
+    ],
+    "considerations": [
+      "Router benefit disappears in no-neutral mode",
+      "3W minimum load in no-neutral mode",
+      "Type, gang and region must be matched carefully"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a neutral?",
+        "answer": "No, it supports no-neutral mode, but neutral mode is required for Zigbee router operation."
+      },
+      {
+        "question": "Does it need a hub?",
+        "answer": "Yes, a compatible Zigbee gateway, or Home Assistant via a ZBDongle."
+      },
+      {
+        "question": "What is the load limit?",
+        "answer": "SONOFF rates it 100-240V, 10A max resistive total, with LED limits of 400W at 240V; check your variant."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "ZBM5 (120W/86W/80W variants)"
+      },
+      {
+        "label": "Rating",
+        "value": "100-240V~ 50/60Hz, 10A max resistive total"
+      },
+      {
+        "label": "LED load",
+        "value": "400W at 240V / 200W at 100V max total"
+      },
+      {
+        "label": "Minimum load",
+        "value": "3W in no-neutral mode"
+      },
+      {
+        "label": "Wireless",
+        "value": "Zigbee 3.0"
+      },
+      {
+        "label": "Dimensions",
+        "value": "120 type 120 x 74 x 39.4mm; 86 type 87 x 87 x 40.2mm; 80 type 86 x 71 x 40.3mm"
+      },
+      {
+        "label": "Gangs",
+        "value": "1, 2 or 3 depending on variant"
+      },
+      {
+        "label": "Router",
+        "value": "Yes in neutral mode; no in no-neutral mode"
+      }
+    ],
+    "sources": [
+      {
+        "title": "SONOFF SwitchMan Zigbee Smart Wall Switch official product page",
+        "url": "https://sonoff.tech/en-tr/products/sonoff-switchman-zigbee-smart-wall-switch-zbm5",
+        "official": true
+      },
+      {
+        "title": "SONOFF ZBM5 official specifications",
+        "url": "https://help.sonoff.tech/docs/zbm5",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://sonoff.tech/cdn/shop/files/ZBM5-120-1.avif?v=1793333130&width=1600",
+      "alt": "SONOFF SwitchMan Zigbee Smart Wall Switch",
+      "sourceUrl": "https://sonoff.tech/en-tr/products/sonoff-switchman-zigbee-smart-wall-switch-zbm5"
+    }
+  },
+  {
+    "slug": "sonoff-mini-extreme-wi-fi-smart-switch-minir4",
+    "title": "SONOFF MINI Extreme Wi-Fi Smart Switch",
+    "brandSlug": "sonoff",
+    "productTypeSlug": "smart-switch",
+    "modelNumber": "MINIR4",
+    "summary": "We recommend the SONOFF MINIR4 for a neutral-wired light or resistive load up to 10A where you want to keep the existing switch and use eWeLink, Alexa or Google Assistant without a hub. Choose the Matter MINIR4M instead if native Matter or Apple Home matters, because this MINIR4 is Wi-Fi/eWeLink, not Matter.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "eWeLink-Remote"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "No hub is needed for eWeLink/Alexa/Google control, but neutral is required and it is not a Matter device. Avoid inductive loads above the rating. It can act as an eWeLink-Remote gateway for R5/S-MATE sub-devices. Not waterproof. Compatibility with unlisted hubs, platforms and loads is Unknown and must not be assumed.",
+    "setupRequirements": [
+      "Live and neutral in the mounting box",
+      "2.4GHz Wi-Fi and eWeLink app",
+      "Load within 10A resistive rating",
+      "Existing momentary/rocker/SPDT/latching switch if manual control is wanted",
+      "Qualified electrician where local rules require one"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the SONOFF MINIR4 for a neutral-wired light or resistive load up to 10A where you want to keep the existing switch and use eWeLink, Alexa or Google Assistant without a hub. Choose the Matter MINIR4M instead if native Matter or Apple Home matters, because this MINIR4 is Wi-Fi/eWeLink, not Matter.",
+      "bestFor": [
+        "Keeping a traditional switch while adding app/voice control",
+        "Small EU/86 mounting boxes",
+        "Smart bulbs needing detach relay mode"
+      ],
+      "notFor": [
+        "No-neutral switch boxes",
+        "Apple Home or Matter-first homes",
+        "Outdoor or humid locations without protection"
+      ]
+    },
+    "strengths": [
+      "Very compact module with detach relay mode",
+      "Supports several external switch types",
+      "eWeLink-Remote gateway for R5 and S-MATE",
+      "Delay power-on state after outages"
+    ],
+    "considerations": [
+      "Neutral required",
+      "No native Matter or Apple Home",
+      "10A resistive ceiling; check inductive loads"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a hub?",
+        "answer": "No hub is required for eWeLink, Alexa or Google Assistant control."
+      },
+      {
+        "question": "What load can it switch?",
+        "answer": "Up to 10A resistive, 2400W at 240V per SONOFF; avoid inductive loads exceeding the rating."
+      },
+      {
+        "question": "Can I keep my wall switch?",
+        "answer": "Yes, it supports traditional and several other external switch types, including two-way control."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "MINIR4"
+      },
+      {
+        "label": "Rating",
+        "value": "100-240V~ 50/60Hz, 10A max resistive"
+      },
+      {
+        "label": "Max load",
+        "value": "2400W at 240V"
+      },
+      {
+        "label": "Wireless",
+        "value": "Wi-Fi 2.4GHz and eWeLink-Remote gateway"
+      },
+      {
+        "label": "Chip",
+        "value": "ESP32-D0WD-V3"
+      },
+      {
+        "label": "Dimensions",
+        "value": "39.5 x 33 x 16.8mm"
+      },
+      {
+        "label": "Weight",
+        "value": "26.7g"
+      },
+      {
+        "label": "Neutral",
+        "value": "Required"
+      }
+    ],
+    "sources": [
+      {
+        "title": "SONOFF MINI Extreme Wi-Fi Smart Switch official product page",
+        "url": "https://sonoff.tech/en-tr/products/sonoff-mini-extreme-wi-fi-smart-switch-minir4",
+        "official": true
+      },
+      {
+        "title": "SONOFF MINIR4 official specifications",
+        "url": "https://help.sonoff.tech/docs/minir4",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://sonoff.tech/cdn/shop/files/MINIR4-1920px_02_e90f6de6-0b21-4cb9-ac6c-ce6310b01652.jpg?v=1747971890&width=1384",
+      "alt": "SONOFF MINI Extreme Wi-Fi Smart Switch",
+      "sourceUrl": "https://sonoff.tech/en-tr/products/sonoff-mini-extreme-wi-fi-smart-switch-minir4"
+    }
+  },
+  {
+    "slug": "sonoff-mini-dry-wi-fi-smart-switch-mini-d",
+    "title": "SONOFF MINI Dry Wi-Fi Smart Switch",
+    "brandSlug": "sonoff",
+    "productTypeSlug": "smart-switch",
+    "modelNumber": "MINI-D",
+    "summary": "We recommend the SONOFF MINI-D for garage doors, boilers and other dry-contact inputs, because its isolated NO/NC relay and Matter support solve a job ordinary live-output switches cannot. Do not use it as a normal mains light switch: its output is for dry-contact/DC loads only, with DC motors or solenoids capped at 8W.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "home-assistant"
+    ],
+    "protocols": [
+      "Matter",
+      "Wi-Fi"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "No hub is needed in eWeLink, but a Matter hub is needed for Matter platforms. Never connect AC and DC power at the same time, and never connect an AC load to the output. High-power loads need a suitable contactor. Compatibility with unlisted hubs, platforms and loads is Unknown and must not be assumed.",
+    "setupRequirements": [
+      "AC 110-240V or DC 12-48V power (not both)",
+      "Dry-contact input device, or DC load up to 8W, or a contactor for larger loads",
+      "2.4GHz Wi-Fi",
+      "Matter hub for Apple Home/Alexa/Google/Home Assistant Matter control",
+      "Competent installer for garage/boiler/access wiring"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the SONOFF MINI-D for garage doors, boilers and other dry-contact inputs, because its isolated NO/NC relay and Matter support solve a job ordinary live-output switches cannot. Do not use it as a normal mains light switch: its output is for dry-contact/DC loads only, with DC motors or solenoids capped at 8W.",
+      "bestFor": [
+        "Garage door openers with dry-contact terminals",
+        "Boiler/thermostat dry-contact control",
+        "Low-power DC motors and solenoid valves up to 8W"
+      ],
+      "notFor": [
+        "Ordinary mains lighting circuits",
+        "AC loads on the output terminal",
+        "Anyone unsure whether their device has a dry-contact input"
+      ]
+    },
+    "strengths": [
+      "Isolated NO and NC dry-contact output",
+      "AC or DC power options",
+      "Matter plus eWeLink control",
+      "Contactor control for larger systems"
+    ],
+    "considerations": [
+      "Strict 8W cap for direct DC motor/solenoid loads",
+      "AC output loads are prohibited",
+      "Matter platforms still need a Matter hub"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a hub?",
+        "answer": "No for eWeLink; yes, a Matter-compatible hub is needed for Matter platforms."
+      },
+      {
+        "question": "Can it power a mains light directly?",
+        "answer": "No. SONOFF states the output supports DC/dry-contact use only and AC loads must not be connected."
+      },
+      {
+        "question": "What power can it use?",
+        "answer": "AC 110-240V or DC 12-48V, but not both at once."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "MINI-D"
+      },
+      {
+        "label": "Power input",
+        "value": "AC 110-240V or DC 12-48V (not both)"
+      },
+      {
+        "label": "Output",
+        "value": "Dry contact, NO and NC"
+      },
+      {
+        "label": "Relay rating",
+        "value": "2A (SONOFF stated)"
+      },
+      {
+        "label": "Direct DC load",
+        "value": "Motors/solenoids up to 8W"
+      },
+      {
+        "label": "Wireless",
+        "value": "Matter over Wi-Fi"
+      },
+      {
+        "label": "Dimensions",
+        "value": "Unknown"
+      },
+      {
+        "label": "Hub",
+        "value": "Not required for eWeLink; Matter hub required for Matter platforms"
+      }
+    ],
+    "sources": [
+      {
+        "title": "SONOFF MINI Dry Wi-Fi Smart Switch official product page",
+        "url": "https://sonoff.tech/en-tr/products/sonoff-mini-dry-wi-fi-smart-switch-mini-d",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://sonoff.tech/cdn/shop/files/MINI-D-1.jpg?v=1747992916&width=1920",
+      "alt": "SONOFF MINI Dry Wi-Fi Smart Switch",
+      "sourceUrl": "https://sonoff.tech/en-tr/products/sonoff-mini-dry-wi-fi-smart-switch-mini-d"
+    }
+  },
+  {
+    "slug": "sonoff-zbmini-extreme-zigbee-smart-switch-zbminil2",
+    "title": "SONOFF ZBMINI Extreme Zigbee Smart Switch (No Neutral)",
+    "brandSlug": "sonoff",
+    "productTypeSlug": "smart-switch",
+    "modelNumber": "ZBMINIL2",
+    "summary": "We recommend the SONOFF ZBMINIL2 for older no-neutral lighting circuits in a Zigbee home, because it handles loads from 3W without an anti-flicker module and keeps the existing switch. Choose the neutral-required ZBMINIR2 instead if you have a neutral and want a mesh router or a 10A rating, because this model is a 6A end device.",
+    "ecosystems": [
+      "alexa",
+      "smartthings",
+      "home-assistant"
+    ],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "A Zigbee hub is required. It is an end device, not a router. Do not connect an external anti-flicker/flash-suppression module; SONOFF warns it may damage the device. Voice control depends on the hub/account route used. Compatibility with unlisted hubs, platforms and loads is Unknown and must not be assumed.",
+    "setupRequirements": [
+      "No-neutral lighting circuit within 6A rating",
+      "Compatible Zigbee 3.0 hub (for example SONOFF hub, compatible Echo, or ZBDongle with Home Assistant)",
+      "EU/86/120 mounting box with room for the module",
+      "Existing rocker or push switch if manual control is wanted",
+      "Qualified electrician where local rules require one"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the SONOFF ZBMINIL2 for older no-neutral lighting circuits in a Zigbee home, because it handles loads from 3W without an anti-flicker module and keeps the existing switch. Choose the neutral-required ZBMINIR2 instead if you have a neutral and want a mesh router or a 10A rating, because this model is a 6A end device.",
+      "bestFor": [
+        "Older homes without neutral at the switch",
+        "Low-wattage LED lighting from 3W",
+        "Home Assistant Zigbee homes via ZHA or Zigbee2MQTT"
+      ],
+      "notFor": [
+        "Circuits needing a Zigbee router/repeater",
+        "Loads above 6A",
+        "Homes with no Zigbee hub"
+      ]
+    },
+    "strengths": [
+      "No neutral required and no anti-flicker module needed",
+      "Works from 3W light loads",
+      "Two-way control and timers/scenes",
+      "Home Assistant via ZHA or Zigbee2MQTT"
+    ],
+    "considerations": [
+      "End device only, so it does not extend the mesh",
+      "6A ceiling is lower than the neutral model",
+      "Hub-dependent for smart control"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a neutral or hub?",
+        "answer": "No neutral is needed, but a Zigbee hub is required."
+      },
+      {
+        "question": "Can it act as a Zigbee router?",
+        "answer": "No. SONOFF specifies it as an end device that does not relay signals."
+      },
+      {
+        "question": "What is the maximum load?",
+        "answer": "6A; SONOFF lists it for resistive loads such as LED, incandescent and tungsten lighting."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "ZBMINIL2"
+      },
+      {
+        "label": "Rating",
+        "value": "100-240V~ 50/60Hz, 6A max"
+      },
+      {
+        "label": "Minimum light load",
+        "value": "3W without anti-flicker module"
+      },
+      {
+        "label": "Wireless",
+        "value": "Zigbee 3.0"
+      },
+      {
+        "label": "Zigbee role",
+        "value": "End device, not router"
+      },
+      {
+        "label": "Dimensions",
+        "value": "39.5 x 32 x 18.4mm"
+      },
+      {
+        "label": "Neutral",
+        "value": "Not required"
+      },
+      {
+        "label": "Mounting boxes",
+        "value": "EU/86/120 types"
+      }
+    ],
+    "sources": [
+      {
+        "title": "SONOFF ZBMINI Extreme Zigbee Smart Switch (No Neutral) official product page",
+        "url": "https://sonoff.tech/en-pl/products/sonoff-zbmini-extreme-zigbee-smart-switch-zbminil2",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://sonoff.tech/cdn/shop/files/ZBMINIL2-1920PX-V2_01_8f1aa47c-953c-4e04-89ab-a7d773abec06.jpg?v=1747818856&width=1920",
+      "alt": "SONOFF ZBMINI Extreme Zigbee Smart Switch (No Neutral)",
+      "sourceUrl": "https://sonoff.tech/en-pl/products/sonoff-zbmini-extreme-zigbee-smart-switch-zbminil2"
+    }
+  },
+  {
+    "slug": "sonoff-zbmini-extreme-zigbee-smart-switch-zbminir2",
+    "title": "SONOFF ZBMINI Extreme Zigbee Smart Switch (Neutral Required)",
+    "brandSlug": "sonoff",
+    "productTypeSlug": "smart-switch",
+    "modelNumber": "ZBMINIR2",
+    "summary": "We recommend the SONOFF ZBMINIR2 as our default Zigbee retrofit module where a neutral is present, because it switches up to 10A, keeps the existing switch and doubles as a router for up to 64 end devices. Choose ZBMINIL2 instead if there is no neutral, accepting its lower rating and end-device role.",
+    "ecosystems": [
+      "home-assistant"
+    ],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "Live and neutral plus a Zigbee gateway are required. Voice control depends on adding it to a compatible hub and binding the third-party account in eWeLink. Apple Home is via a separate Matter bridge, not native. Compatibility with unlisted hubs, platforms and loads is Unknown and must not be assumed.",
+    "setupRequirements": [
+      "Live and neutral in the switch box",
+      "Compatible Zigbee gateway, or ZBDongle with Home Assistant",
+      "EU/86/120 mounting box",
+      "Load within 10A rating",
+      "Qualified electrician where local rules require one"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the SONOFF ZBMINIR2 as our default Zigbee retrofit module where a neutral is present, because it switches up to 10A, keeps the existing switch and doubles as a router for up to 64 end devices. Choose ZBMINIL2 instead if there is no neutral, accepting its lower rating and end-device role.",
+      "bestFor": [
+        "Neutral-wired lighting retrofits",
+        "Strengthening a Zigbee mesh while adding a switch",
+        "Home Assistant homes via ZHA or Zigbee2MQTT"
+      ],
+      "notFor": [
+        "No-neutral switch boxes",
+        "Loads above 10A",
+        "Homes wanting native Matter without a bridge"
+      ]
+    },
+    "strengths": [
+      "Router for up to 64 Zigbee end devices",
+      "Detach mode keeps smart bulbs powered",
+      "Supports momentary, rocker, SPDT and door-contact switches",
+      "Delay power-on protection"
+    ],
+    "considerations": [
+      "Neutral and hub are both mandatory",
+      "Voice route depends on hub/account binding",
+      "Apple Home needs a separate Matter bridge"
+    ],
+    "faqs": [
+      {
+        "question": "Does it require neutral and a hub?",
+        "answer": "Yes, both live/neutral wiring and a Zigbee gateway are required."
+      },
+      {
+        "question": "What load can it support?",
+        "answer": "Up to 10A, per SONOFF, for household lighting and small appliances within rating."
+      },
+      {
+        "question": "Does it extend Zigbee coverage?",
+        "answer": "Yes, it acts as a router/repeater supporting up to 64 end devices."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "ZBMINIR2"
+      },
+      {
+        "label": "Rating",
+        "value": "100-240V~ 50/60Hz, 10A max"
+      },
+      {
+        "label": "Wireless",
+        "value": "Zigbee 3.0"
+      },
+      {
+        "label": "Zigbee role",
+        "value": "Router, up to 64 end devices"
+      },
+      {
+        "label": "Dimensions",
+        "value": "39.5 x 33 x 16.8mm"
+      },
+      {
+        "label": "Neutral",
+        "value": "Required"
+      },
+      {
+        "label": "Mounting boxes",
+        "value": "EU/86/120 types"
+      },
+      {
+        "label": "External switches",
+        "value": "Momentary, rocker, SPDT, door-contact and similar"
+      }
+    ],
+    "sources": [
+      {
+        "title": "SONOFF ZBMINI Extreme Zigbee Smart Switch (Neutral Required) official product page",
+        "url": "https://sonoff.tech/en-tr/products/sonoff-zbmini-extreme-zigbee-smart-switch-zbminir2",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://sonoff.tech/cdn/shop/files/ZBMINIR2-01.webp?v=1748486509&width=3840",
+      "alt": "SONOFF ZBMINI Extreme Zigbee Smart Switch (Neutral Required)",
+      "sourceUrl": "https://sonoff.tech/en-tr/products/sonoff-zbmini-extreme-zigbee-smart-switch-zbminir2"
+    }
+  },
+  {
+    "slug": "sonoff-iplug-wi-fi-smart-plug-s60-series",
+    "title": "SONOFF iPlug Wi-Fi Smart Plug S60 Series",
+    "brandSlug": "sonoff",
+    "productTypeSlug": "home-automation-device",
+    "modelNumber": "S60 Series",
+    "summary": "We recommend the SONOFF S60 iPlug for GB Type G sockets where energy monitoring matters, because it reports daily, monthly and yearly use and can cut power on overload without a hub. Buy the exact regional variant: Type G is 13A, Type E/F is 16A, and neither is a US plug, so do not treat this as a universal travel plug.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "2.4GHz Wi-Fi only; no hub needed for eWeLink/Alexa/Google. Type G (S60TPG) is rated 13A/3250W and Type E/F (S60TPF) 16A/4000W at 250V, so the headline overload figure is variant-dependent. SONOFF advises against plugging in a power strip. Apple Home requires a separate CUBE Matter bridge. Compatibility with unlisted hubs, platforms and loads is Unknown and must not be assumed.",
+    "setupRequirements": [
+      "Matching Type G (GB) or Type E/F socket; no US variant in this listing",
+      "2.4GHz Wi-Fi and eWeLink app",
+      "Appliance with a mechanical on/off behaviour within the variant rating",
+      "Alexa/Google account for voice control if wanted"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the SONOFF S60 iPlug for GB Type G sockets where energy monitoring matters, because it reports daily, monthly and yearly use and can cut power on overload without a hub. Buy the exact regional variant: Type G is 13A, Type E/F is 16A, and neither is a US plug, so do not treat this as a universal travel plug.",
+      "bestFor": [
+        "Energy monitoring for a single appliance",
+        "Schedules and countdowns without wiring",
+        "Overload power-off protection"
+      ],
+      "notFor": [
+        "US sockets",
+        "Power strips or loads above the variant rating",
+        "Appliances that do not restart when power returns"
+      ]
+    },
+    "strengths": [
+      "Daily/monthly/yearly energy history",
+      "Overload, surge and short-circuit protection claims by SONOFF",
+      "eWeLink LAN control",
+      "Child-protection shutter design"
+    ],
+    "considerations": [
+      "Regional plug and rating differences are easy to miss",
+      "2.4GHz Wi-Fi only",
+      "No native Matter/Apple Home without a bridge"
+    ],
+    "faqs": [
+      {
+        "question": "Which rating applies in the UK?",
+        "answer": "The Type G S60TPG is rated 250V, 13A, 3250W max; the 16A figure belongs to the Type E/F variant."
+      },
+      {
+        "question": "Does it need a hub?",
+        "answer": "No for eWeLink, Alexa or Google control over 2.4GHz Wi-Fi."
+      },
+      {
+        "question": "Can I plug a power strip into it?",
+        "answer": "SONOFF does not suggest it, because combined loads can exceed the plug rating unnoticed."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "S60 Series (S60TPG Type G; S60TPF Type E/F)"
+      },
+      {
+        "label": "Type G rating",
+        "value": "250V~ 50/60Hz, 13A, 3250W max"
+      },
+      {
+        "label": "Type E/F rating",
+        "value": "250V~ 50/60Hz, 16A, 4000W max"
+      },
+      {
+        "label": "Wireless",
+        "value": "Wi-Fi IEEE 802.11 b/g/n 2.4GHz"
+      },
+      {
+        "label": "Type G dimensions",
+        "value": "58 x 58 x 42mm"
+      },
+      {
+        "label": "Type E/F dimensions",
+        "value": "50 x 50 x 61.5mm"
+      },
+      {
+        "label": "Energy monitoring",
+        "value": "Daily, monthly and yearly cumulative use"
+      },
+      {
+        "label": "Hub",
+        "value": "Not required for eWeLink/Alexa/Google"
+      }
+    ],
+    "sources": [
+      {
+        "title": "SONOFF iPlug Wi-Fi Smart Plug S60 Series official product page",
+        "url": "https://sonoff.tech/en-us/products/sonoff-iplug-wi-fi-smart-plug-s60-series",
+        "official": true
+      },
+      {
+        "title": "SONOFF S60TPG official specifications",
+        "url": "https://help.sonoff.tech/docs/s60tpg",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://sonoff.tech/cdn/shop/files/S60-01_83e63962-715a-4a12-bfbc-49b6ff0922c3.webp?v=1749200460&width=3840",
+      "alt": "SONOFF iPlug Wi-Fi Smart Plug S60 Series",
+      "sourceUrl": "https://sonoff.tech/en-us/products/sonoff-iplug-wi-fi-smart-plug-s60-series"
+    }
+  },
+  {
+    "slug": "sonoff-zigbee-wireless-switch-snzb-01p",
+    "title": "SONOFF Zigbee Wireless Switch",
+    "brandSlug": "sonoff",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "SNZB-01P",
+    "summary": "We recommend the SONOFF SNZB-01P as a stick-on Zigbee button for scenes, two-way lighting or an emergency alert, because single, double and long presses give three actions from one battery button. It is not a standalone switch: without a compatible Zigbee hub it controls nothing.",
+    "ecosystems": [
+      "alexa",
+      "home-assistant",
+      "smartthings"
+    ],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "Requires a Zigbee 3.0 hub; Alexa routines require a SONOFF Zigbee hub. Via a Matter bridge, SONOFF states press types are supported on Apple platforms but not other platforms. Hub-specific button exposure varies. Compatibility with unlisted hubs, platforms and loads is Unknown and must not be assumed.",
+    "setupRequirements": [
+      "Compatible Zigbee 3.0 hub such as SONOFF NSPanel Pro, ZB Bridge Pro or ZBDongle-E",
+      "CR2477 battery",
+      "eWeLink or hub app to assign press actions",
+      "Flat surface or portable placement"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the SONOFF SNZB-01P as a stick-on Zigbee button for scenes, two-way lighting or an emergency alert, because single, double and long presses give three actions from one battery button. It is not a standalone switch: without a compatible Zigbee hub it controls nothing.",
+      "bestFor": [
+        "Bedside or hallway scene control",
+        "Emergency alert button for a family member",
+        "Adding two-way control without wiring"
+      ],
+      "notFor": [
+        "Homes with no Zigbee hub",
+        "Anyone wanting a wired load switch",
+        "Matter-bridge users outside Apple expecting all press types"
+      ]
+    },
+    "strengths": [
+      "Three press actions in one button",
+      "Manufacturer-stated battery life up to 5 years",
+      "Alexa routine triggering via SONOFF hub",
+      "Portable or stick-on placement"
+    ],
+    "considerations": [
+      "Completely hub-dependent",
+      "Press-type support varies by platform/bridge",
+      "Battery life depends on use and conditions"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a hub?",
+        "answer": "Yes, a Zigbee 3.0 hub is required; Alexa routines need a SONOFF Zigbee hub."
+      },
+      {
+        "question": "How many actions does it offer?",
+        "answer": "Single press, double press and long press can each be assigned."
+      },
+      {
+        "question": "What battery does it use?",
+        "answer": "A CR2477, with manufacturer-stated life up to 5 years under SONOFF lab conditions."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "SNZB-01P"
+      },
+      {
+        "label": "Wireless",
+        "value": "Zigbee 3.0"
+      },
+      {
+        "label": "Actions",
+        "value": "Single, double and long press"
+      },
+      {
+        "label": "Battery",
+        "value": "CR2477"
+      },
+      {
+        "label": "Battery life",
+        "value": "Up to 5 years (manufacturer-stated, conditions apply)"
+      },
+      {
+        "label": "Press life",
+        "value": "Approximately 100,000 presses (SONOFF stated)"
+      },
+      {
+        "label": "Sensor",
+        "value": "None; mechanical button"
+      },
+      {
+        "label": "Dimensions",
+        "value": "Unknown"
+      }
+    ],
+    "sources": [
+      {
+        "title": "SONOFF Zigbee Wireless Switch official product page",
+        "url": "https://sonoff.tech/en-tr/products/sonoff-zigbee-wireless-switch-snzb-01p",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://sonoff.tech/cdn/shop/files/SNZB-01P-01.webp?v=1748318564&width=2208",
+      "alt": "SONOFF Zigbee Wireless Switch",
+      "sourceUrl": "https://sonoff.tech/en-tr/products/sonoff-zigbee-wireless-switch-snzb-01p"
+    }
+  },
+  {
+    "slug": "sonoff-snzb-02d-zigbee-lcd-temperature-humidity-sensor",
+    "title": "SONOFF SNZB-02D Zigbee LCD Temperature Humidity Sensor",
+    "brandSlug": "sonoff",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "SNZB-02D",
+    "summary": "We recommend the SONOFF SNZB-02D where you want to read temperature and humidity at a glance and automate from the same sensor, because its LCD, stated ±0.2°C/±2% RH accuracy and 5-second reporting suit comfort control. Choose the SNZB-02WD instead for bathrooms or splash-prone rooms, as this model has no stated IP rating.",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "home-assistant"
+    ],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "Requires a Zigbee 3.0 gateway. Alexa/Google voice query and app history depend on the hub/account route; Home Assistant route stated by SONOFF is via eWeLink add-on, so check your integration before assuming direct pairing. Apple Home is via a separate Matter bridge. Compatibility with unlisted hubs, platforms and loads is Unknown and must not be assumed.",
+    "setupRequirements": [
+      "Compatible Zigbee 3.0 gateway",
+      "eWeLink app for alerts/history where using a SONOFF gateway",
+      "Indoor placement away from direct heat/sun for representative readings",
+      "Battery: Unknown from official page checked"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the SONOFF SNZB-02D where you want to read temperature and humidity at a glance and automate from the same sensor, because its LCD, stated ±0.2°C/±2% RH accuracy and 5-second reporting suit comfort control. Choose the SNZB-02WD instead for bathrooms or splash-prone rooms, as this model has no stated IP rating.",
+      "bestFor": [
+        "Rooms where a visible display matters",
+        "Humidifier/fan scenes from humidity thresholds",
+        "Checking history and exporting data"
+      ],
+      "notFor": [
+        "Bathrooms/greenhouses needing splash resistance",
+        "Homes with no Zigbee gateway",
+        "Anyone needing a stated IP rating"
+      ]
+    },
+    "strengths": [
+      "Large LCD with battery/condition icons",
+      "Stated ±0.2°C and ±2% RH accuracy",
+      "5-second fastest reporting on change",
+      "Up to 6 months cloud history/export in eWeLink"
+    ],
+    "considerations": [
+      "No IP rating stated for this model",
+      "Gateway/account route affects features",
+      "Range claim is open-space only"
+    ],
+    "faqs": [
+      {
+        "question": "How accurate is it?",
+        "answer": "SONOFF states ±0.2°C/±0.4°F and ±2% RH."
+      },
+      {
+        "question": "How often does it report?",
+        "answer": "As fast as every 5 seconds on change, and at least hourly if unchanged."
+      },
+      {
+        "question": "Does it need a hub?",
+        "answer": "Yes, a Zigbee 3.0 gateway is required for app/automation use."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "SNZB-02D"
+      },
+      {
+        "label": "Wireless",
+        "value": "Zigbee 3.0"
+      },
+      {
+        "label": "Temperature accuracy",
+        "value": "±0.2°C / ±0.4°F (manufacturer-stated)"
+      },
+      {
+        "label": "Humidity accuracy",
+        "value": "±2% RH (manufacturer-stated)"
+      },
+      {
+        "label": "Reporting",
+        "value": "5 seconds fastest on change; hourly if unchanged"
+      },
+      {
+        "label": "Display",
+        "value": "LCD with temperature, humidity, condition and battery icons"
+      },
+      {
+        "label": "History",
+        "value": "Up to 6 months cloud storage/export in eWeLink"
+      },
+      {
+        "label": "IP rating",
+        "value": "Unknown / not stated"
+      }
+    ],
+    "sources": [
+      {
+        "title": "SONOFF SNZB-02D Zigbee LCD Temperature Humidity Sensor official product page",
+        "url": "https://sonoff.tech/en-tr/products/sonoff-snzb-02d-zigbee-lcd-smart-temperature-humidity-sensor",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://sonoff.tech/cdn/shop/files/SNZB-2D-web_01.jpg?v=1748596076&width=1920",
+      "alt": "SONOFF SNZB-02D Zigbee LCD Temperature Humidity Sensor",
+      "sourceUrl": "https://sonoff.tech/en-tr/products/sonoff-snzb-02d-zigbee-lcd-smart-temperature-humidity-sensor"
+    }
+  },
+  {
+    "slug": "sonoff-snzb-02wd-ip65-zigbee-lcd-temperature-humidity-sensor",
+    "title": "SONOFF SNZB-02WD IP65 Zigbee LCD Temperature Humidity Sensor",
+    "brandSlug": "sonoff",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "SNZB-02WD",
+    "summary": "We recommend the SONOFF SNZB-02WD for bathrooms, kitchens and greenhouses where splashes and humidity would rule out a normal display sensor, because its IP65 housing and 2.2-inch LCD keep readings visible. Do not place it outdoors in rain or submerge it; SONOFF explicitly limits IP65 here to splash scenarios.",
+    "ecosystems": [
+      "home-assistant"
+    ],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "Requires a Zigbee 3.0 hub such as iHost, NSPanel Pro, ZBBridge-P/U or ZBDongle-E/P. Home Assistant is via ZBDongle. IP65 does not permit submersion, high-pressure jets or direct rain. Low temperatures near -20°C can increase deviation and affect battery/screen. Compatibility with unlisted hubs, platforms and loads is Unknown and must not be assumed.",
+    "setupRequirements": [
+      "Compatible Zigbee 3.0 hub",
+      "eWeLink app for history/scenes where using SONOFF gateway",
+      "Splash-prone but not rain-exposed placement",
+      "Zigbee router nearby if walls weaken signal"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the SONOFF SNZB-02WD for bathrooms, kitchens and greenhouses where splashes and humidity would rule out a normal display sensor, because its IP65 housing and 2.2-inch LCD keep readings visible. Do not place it outdoors in rain or submerge it; SONOFF explicitly limits IP65 here to splash scenarios.",
+      "bestFor": [
+        "Bathrooms and kitchens",
+        "Greenhouses and humid rooms",
+        "Visible readings plus automation triggers"
+      ],
+      "notFor": [
+        "Outdoor rain-exposed mounting",
+        "Submersion or pressure washing",
+        "Homes with no Zigbee hub"
+      ]
+    },
+    "strengths": [
+      "IP65 splash-resistant housing with breathable membrane",
+      "2.2-inch LCD",
+      "Stated ±0.2°C and ±2% RH accuracy",
+      "180-day history/export in eWeLink"
+    ],
+    "considerations": [
+      "Not for rain, submersion or jets despite IP65 label",
+      "Extreme cold affects accuracy, battery and screen",
+      "Hub-dependent"
+    ],
+    "faqs": [
+      {
+        "question": "Can it be used outdoors?",
+        "answer": "Only in splash scenarios; SONOFF says avoid rain exposure, submersion and high-pressure jets."
+      },
+      {
+        "question": "Which hubs are listed?",
+        "answer": "SONOFF iHost, NSPanel Pro, ZBBridge-P, ZBBridge-U, ZBDongle-E and ZBDongle-P."
+      },
+      {
+        "question": "How accurate is it?",
+        "answer": "SONOFF states ±0.2°C and ±2% RH, with larger deviation possible near -20°C."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "SNZB-02WD"
+      },
+      {
+        "label": "Wireless",
+        "value": "Zigbee 3.0"
+      },
+      {
+        "label": "Display",
+        "value": "2.2-inch LCD"
+      },
+      {
+        "label": "Ingress rating",
+        "value": "IP65 splash-resistant; not for submersion/rain/jets"
+      },
+      {
+        "label": "Temperature accuracy",
+        "value": "±0.2°C (manufacturer-stated)"
+      },
+      {
+        "label": "Humidity accuracy",
+        "value": "±2% RH (manufacturer-stated)"
+      },
+      {
+        "label": "History",
+        "value": "Up to 180 days in eWeLink with export"
+      },
+      {
+        "label": "Battery",
+        "value": "Unknown from official page checked"
+      }
+    ],
+    "sources": [
+      {
+        "title": "SONOFF SNZB-02WD IP65 Zigbee LCD Temperature Humidity Sensor official product page",
+        "url": "https://sonoff.tech/en-tr/products/snzb-02wd-ip65-zigbee-lcd-smart-temperature-humidity-sensor",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://sonoff.tech/cdn/shop/files/02WD-W-01.png?v=1748935765&width=1920",
+      "alt": "SONOFF SNZB-02WD IP65 Zigbee LCD Temperature Humidity Sensor",
+      "sourceUrl": "https://sonoff.tech/en-tr/products/snzb-02wd-ip65-zigbee-lcd-smart-temperature-humidity-sensor"
+    }
+  },
+  {
+    "slug": "sonoff-zigbee-temperature-humidity-sensor-snzb-02p",
+    "title": "SONOFF Zigbee Temperature and Humidity Sensor",
+    "brandSlug": "sonoff",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "SNZB-02P",
+    "summary": "We recommend the SONOFF SNZB-02P as the discreet sensor for automations rather than display, because it keeps the stated ±0.2°C/±2% RH accuracy and 5-second reporting in a screenless CR2477 design. Choose SNZB-02D if you want readings on the device, or SNZB-02WD for splash-prone rooms.",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "Requires a Zigbee 3.0 hub. SONOFF lists iHost, NSPanel Pro, ZB Bridge Pro, ZBDongle-E, Echo 4th Gen and SmartThings Hub V3; feature depth varies by hub. Apple Home is via a separate Matter bridge. Compatibility with unlisted hubs, platforms and loads is Unknown and must not be assumed.",
+    "setupRequirements": [
+      "Compatible Zigbee 3.0 hub",
+      "CR2477 battery",
+      "eWeLink or hub app for alerts/history",
+      "Indoor placement for representative readings"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the SONOFF SNZB-02P as the discreet sensor for automations rather than display, because it keeps the stated ±0.2°C/±2% RH accuracy and 5-second reporting in a screenless CR2477 design. Choose SNZB-02D if you want readings on the device, or SNZB-02WD for splash-prone rooms.",
+      "bestFor": [
+        "Discreet room climate automation",
+        "SmartThings/Echo Zigbee homes listed by SONOFF",
+        "Long battery intervals"
+      ],
+      "notFor": [
+        "Anyone wanting an on-device display",
+        "Splash-prone rooms",
+        "Homes with no Zigbee hub"
+      ]
+    },
+    "strengths": [
+      "Stated ±0.2°C and ±2% RH accuracy",
+      "5-second fastest reporting",
+      "Manufacturer-stated battery life up to 4 years",
+      "6-month cloud history/export in eWeLink"
+    ],
+    "considerations": [
+      "No display",
+      "Features vary by hub platform",
+      "Battery claim is condition-dependent"
+    ],
+    "faqs": [
+      {
+        "question": "Does it have a display?",
+        "answer": "No, it is screenless; readings are in the app/hub or by voice query where supported."
+      },
+      {
+        "question": "Which third-party hubs are listed?",
+        "answer": "SONOFF lists Echo 4th Gen and SmartThings Hub V3 alongside its own hubs/dongle."
+      },
+      {
+        "question": "What battery does it use?",
+        "answer": "CR2477, with manufacturer-stated life up to 4 years under lab conditions."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "SNZB-02P"
+      },
+      {
+        "label": "Wireless",
+        "value": "Zigbee 3.0"
+      },
+      {
+        "label": "Temperature accuracy",
+        "value": "±0.2°C / ±0.4°F (manufacturer-stated)"
+      },
+      {
+        "label": "Humidity accuracy",
+        "value": "±2% RH (manufacturer-stated)"
+      },
+      {
+        "label": "Reporting",
+        "value": "5 seconds fastest on change; hourly if unchanged"
+      },
+      {
+        "label": "Battery",
+        "value": "CR2477"
+      },
+      {
+        "label": "Battery life",
+        "value": "Up to 4 years (manufacturer-stated, conditions apply)"
+      },
+      {
+        "label": "Display",
+        "value": "None"
+      }
+    ],
+    "sources": [
+      {
+        "title": "SONOFF Zigbee Temperature and Humidity Sensor official product page",
+        "url": "https://sonoff.tech/en-tr/products/sonoff-zigbee-temperature-and-humidity-sensor-snzb-02p",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://sonoff.tech/cdn/shop/files/SNZB-02P-01.webp?v=1748598961&width=3840",
+      "alt": "SONOFF Zigbee Temperature and Humidity Sensor",
+      "sourceUrl": "https://sonoff.tech/en-tr/products/sonoff-zigbee-temperature-and-humidity-sensor-snzb-02p"
+    }
+  },
+  {
+    "slug": "sonoff-zigbee-motion-sensor-snzb-03p",
+    "title": "SONOFF Zigbee Motion Sensor",
+    "brandSlug": "sonoff",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "SNZB-03P",
+    "summary": "We recommend the SONOFF SNZB-03P for indoor hallway, stair and entry lighting, because its PIR detection, ambient-light check and local Zigbee scenes keep working when Wi-Fi is down. Do not buy it as an outdoor or presence sensor: it is not waterproof, detects movement rather than still occupants, and pets can trigger it.",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "smartthings",
+      "home-assistant"
+    ],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "Requires a Zigbee hub. Local scenes, ambient-light features and eWeLink platform integrations need specified SONOFF gateways (ZBBridge-P/NSPanel Pro/iHost); Home Assistant needs a dongle via ZHA/Zigbee2MQTT, with SONOFF noting a ZHA script. IFTTT needs eWeLink Advanced Plan. Compatibility with unlisted hubs, platforms and loads is Unknown and must not be assumed.",
+    "setupRequirements": [
+      "Compatible Zigbee 3.0 hub",
+      "CR2477 battery",
+      "Indoor mounting away from sunlight, heat and glass/acrylic barriers",
+      "SONOFF gateway for local-scene/platform features as specified"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the SONOFF SNZB-03P for indoor hallway, stair and entry lighting, because its PIR detection, ambient-light check and local Zigbee scenes keep working when Wi-Fi is down. Do not buy it as an outdoor or presence sensor: it is not waterproof, detects movement rather than still occupants, and pets can trigger it.",
+      "bestFor": [
+        "Hallway and staircase light automation",
+        "Entry notifications and camera/alarm triggers",
+        "Local scenes during Wi-Fi outages"
+      ],
+      "notFor": [
+        "Outdoor use",
+        "Still-person presence detection",
+        "Pet-free triggering guarantees"
+      ]
+    },
+    "strengths": [
+      "6m, 110° PIR detection",
+      "Ambient light detection for day/night logic",
+      "Adjustable detection duration from 5 seconds",
+      "Manufacturer-stated battery life over 3 years"
+    ],
+    "considerations": [
+      "Indoor only and not waterproof",
+      "Pets, sunlight and heat changes can false-trigger",
+      "Some features are gateway/plan dependent"
+    ],
+    "faqs": [
+      {
+        "question": "What is its range and angle?",
+        "answer": "SONOFF states up to 6m (20ft) and 110° horizontal field of view."
+      },
+      {
+        "question": "Can it be used outdoors?",
+        "answer": "No, SONOFF says it is not waterproof and is mainly for indoor use."
+      },
+      {
+        "question": "Will scenes work if Wi-Fi is down?",
+        "answer": "Local Zigbee scenes can continue if hub and devices stay powered, with a specified SONOFF gateway."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "SNZB-03P"
+      },
+      {
+        "label": "Sensor",
+        "value": "PIR motion with ambient light detection"
+      },
+      {
+        "label": "Detection range",
+        "value": "Up to 6m / 20ft"
+      },
+      {
+        "label": "Detection angle",
+        "value": "110°"
+      },
+      {
+        "label": "Wireless",
+        "value": "Zigbee 3.0"
+      },
+      {
+        "label": "Battery",
+        "value": "CR2477"
+      },
+      {
+        "label": "Battery life",
+        "value": "Over 3 years (manufacturer-stated lab conditions)"
+      },
+      {
+        "label": "Use",
+        "value": "Indoor; not waterproof"
+      }
+    ],
+    "sources": [
+      {
+        "title": "SONOFF Zigbee Motion Sensor official product page",
+        "url": "https://sonoff.tech/en-tr/products/sonoff-zigbee-motion-sensor-snzb-03p",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://sonoff.tech/cdn/shop/files/SNZB-03-01.webp?v=1748421211&width=3840",
+      "alt": "SONOFF Zigbee Motion Sensor",
+      "sourceUrl": "https://sonoff.tech/en-tr/products/sonoff-zigbee-motion-sensor-snzb-03p"
+    }
+  },
+  {
+    "slug": "sonoff-zigbee-door-window-sensor-snzb-04p",
+    "title": "SONOFF Zigbee Door/Window Sensor",
+    "brandSlug": "sonoff",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "SNZB-04P",
+    "summary": "We recommend the SONOFF SNZB-04P for indoor doors and windows where tamper alerts and local scenes matter, because it combines contact sensing with removal detection in a long-life battery design. Keep it indoors and align the magnet within 20mm; it is not an outdoor gate sensor.",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "smartthings",
+      "home-assistant"
+    ],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "Requires a Zigbee 3.0 hub. Door-left-open alerts and local/platform features need specified SONOFF gateways; SmartThings needs cloud-to-cloud or driver route; Home Assistant needs a dongle. Apple Home is via a separate Matter bridge. Indoor only. Compatibility with unlisted hubs, platforms and loads is Unknown and must not be assumed.",
+    "setupRequirements": [
+      "Compatible Zigbee 3.0 hub",
+      "CR2477 battery",
+      "Door/window surfaces allowing under 20mm closed gap",
+      "3M adhesive mounting indoors"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the SONOFF SNZB-04P for indoor doors and windows where tamper alerts and local scenes matter, because it combines contact sensing with removal detection in a long-life battery design. Keep it indoors and align the magnet within 20mm; it is not an outdoor gate sensor.",
+      "bestFor": [
+        "Entry-door lighting and alerts",
+        "Tamper-aware window monitoring",
+        "Local scenes without internet"
+      ],
+      "notFor": [
+        "Outdoor gates or rain exposure",
+        "Frames where the magnet cannot align within 20mm",
+        "Homes with no Zigbee hub"
+      ]
+    },
+    "strengths": [
+      "Tamper alert if removed",
+      "Local Zigbee scene control",
+      "Door-left-open notification with specified gateway",
+      "Manufacturer-stated battery life over 5 years"
+    ],
+    "considerations": [
+      "Indoor only",
+      "Alignment gap is critical",
+      "Some features depend on gateway/platform route"
+    ],
+    "faqs": [
+      {
+        "question": "How close must the magnet be?",
+        "answer": "Keep the closed gap under 20mm, per SONOFF."
+      },
+      {
+        "question": "Can it be used outdoors?",
+        "answer": "No, SONOFF specifies indoor use only."
+      },
+      {
+        "question": "What does the tamper button do?",
+        "answer": "It can trigger an intrusion alert/siren and app notification if the sensor is removed."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "SNZB-04P"
+      },
+      {
+        "label": "Sensor",
+        "value": "Magnetic door/window contact with tamper alert"
+      },
+      {
+        "label": "Wireless",
+        "value": "Zigbee 3.0"
+      },
+      {
+        "label": "Battery",
+        "value": "CR2477"
+      },
+      {
+        "label": "Battery life",
+        "value": "Over 5 years (manufacturer-stated lab conditions)"
+      },
+      {
+        "label": "Closed gap",
+        "value": "Under 20mm"
+      },
+      {
+        "label": "Mounting",
+        "value": "3M adhesive"
+      },
+      {
+        "label": "Use",
+        "value": "Indoor only"
+      }
+    ],
+    "sources": [
+      {
+        "title": "SONOFF Zigbee Door/Window Sensor official product page",
+        "url": "https://sonoff.tech/en-tr/products/sonoff-zigbee-door-window-sensor-snzb-04p",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://sonoff.tech/cdn/shop/files/SNZB-04P-1920px---DIVI_01_01.jpg?v=1748327730&width=1920",
+      "alt": "SONOFF Zigbee Door/Window Sensor",
+      "sourceUrl": "https://sonoff.tech/en-tr/products/sonoff-zigbee-door-window-sensor-snzb-04p"
+    }
+  },
+  {
+    "slug": "sonoff-zigbee-water-leak-sensor-snzb-05p",
+    "title": "SONOFF Zigbee Water Leak Sensor",
+    "brandSlug": "sonoff",
+    "productTypeSlug": "leak-detector",
+    "modelNumber": "SNZB-05P",
+    "summary": "We recommend the SONOFF SNZB-05P under sinks, water heaters and washing machines, because it detects liquid from 0.5mm, repeats alerts every 10 minutes on newer firmware and can extend coverage with detection cables. It warns and triggers scenes; it does not shut off water unless you pair it with a compatible valve.",
+    "ecosystems": [
+      "smartthings",
+      "home-assistant"
+    ],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "Requires a Zigbee 3.0 hub; Home Assistant via ZHA/Zigbee2MQTT needs a dongle, SmartThings needs gateway/driver route. Detection cables are separate/kit items. Recommended cable humidity is 0-80% RH non-condensing to avoid false detection. Apple Home is via a separate Matter bridge. Compatibility with unlisted hubs, platforms and loads is Unknown and must not be assumed.",
+    "setupRequirements": [
+      "Compatible Zigbee 3.0 hub",
+      "CR2477 battery",
+      "Placement where leaks pool or drip",
+      "Optional detection cable for wide/narrow coverage"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the SONOFF SNZB-05P under sinks, water heaters and washing machines, because it detects liquid from 0.5mm, repeats alerts every 10 minutes on newer firmware and can extend coverage with detection cables. It warns and triggers scenes; it does not shut off water unless you pair it with a compatible valve.",
+      "bestFor": [
+        "Under-sink and appliance leak alerts",
+        "Basements, attics and water-heater areas",
+        "Local gateway alarm during Wi-Fi outage"
+      ],
+      "notFor": [
+        "Automatic water shutoff without a separate valve",
+        "Homes with no Zigbee hub",
+        "Persistently condensing locations for the cable"
+      ]
+    },
+    "strengths": [
+      "0.5mm liquid-level detection",
+      "IP67 design for damp areas",
+      "Daisy-chain detection cables with no stated length limit",
+      "Repeat alerts every 10 minutes while wet (firmware V1.0.2+)"
+    ],
+    "considerations": [
+      "Cables cost extra unless in a kit",
+      "No built-in shutoff valve",
+      "Hub/platform route affects alert options"
+    ],
+    "faqs": [
+      {
+        "question": "How little water triggers it?",
+        "answer": "SONOFF states liquid levels as low as 0.5mm."
+      },
+      {
+        "question": "Is it waterproof?",
+        "answer": "SONOFF rates it IP67 for dust and temporary immersion in damp/leak-prone areas."
+      },
+      {
+        "question": "Can coverage be extended?",
+        "answer": "Yes, detection cables can be daisy-chained with no total length limit stated by SONOFF."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "SNZB-05P"
+      },
+      {
+        "label": "Sensor",
+        "value": "Elevated probe plus concave drip collection"
+      },
+      {
+        "label": "Detection level",
+        "value": "As low as 0.5mm"
+      },
+      {
+        "label": "Ingress rating",
+        "value": "IP67"
+      },
+      {
+        "label": "Wireless",
+        "value": "Zigbee 3.0"
+      },
+      {
+        "label": "Battery",
+        "value": "CR2477"
+      },
+      {
+        "label": "Battery life",
+        "value": "Over 5 years (manufacturer-stated)"
+      },
+      {
+        "label": "Extension",
+        "value": "Optional detection cables, daisy-chainable"
+      }
+    ],
+    "sources": [
+      {
+        "title": "SONOFF Zigbee Water Leak Sensor official product page",
+        "url": "https://sonoff.tech/en-tr/products/sonoff-zigbee-water-leak-sensor-snzb-05p",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://sonoff.tech/cdn/shop/files/SNZB-05P-01.webp?v=1748251087&width=3840",
+      "alt": "SONOFF Zigbee Water Leak Sensor",
+      "sourceUrl": "https://sonoff.tech/en-tr/products/sonoff-zigbee-water-leak-sensor-snzb-05p"
+    }
+  },
+  {
+    "slug": "sonoff-ihost-smart-home-hub",
+    "title": "SONOFF iHost Smart Home Hub",
+    "brandSlug": "sonoff",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "iHost",
+    "summary": "We recommend the SONOFF iHost for a SONOFF-led Zigbee home that values local control and data, because it runs scenes locally for up to 128 Zigbee devices and expands with add-ons such as Node-RED. Do not choose it expecting eWeLink cloud sync for local Zigbee devices or native Thread; SONOFF states local devices/data do not sync to eWeLink, and Thread access was described as a future USB accessory.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Zigbee",
+      "Wi-Fi",
+      "Ethernet",
+      "Matter",
+      "eWeLink-Remote"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "Third-party Zigbee support expands via Zigbee2CUBE and is list-dependent. Matter hub/bridge and Homebridge features depend on firmware/add-ons; check current firmware before relying on a specific platform. Local Zigbee devices cannot be synchronised in the eWeLink app. Choose RV1109 2GB or RV1126 4GB variant deliberately. Compatibility with unlisted hubs, platforms and loads is Unknown and must not be assumed.",
+    "setupRequirements": [
+      "Ethernet connection to home LAN for console/setup",
+      "DC 5V 2A USB-C power",
+      "Compatible Zigbee/LAN/eWeLink-Remote devices",
+      "Web browser for centre console; TF card for add-ons/storage expansion as needed"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the SONOFF iHost for a SONOFF-led Zigbee home that values local control and data, because it runs scenes locally for up to 128 Zigbee devices and expands with add-ons such as Node-RED. Do not choose it expecting eWeLink cloud sync for local Zigbee devices or native Thread; SONOFF states local devices/data do not sync to eWeLink, and Thread access was described as a future USB accessory.",
+      "bestFor": [
+        "Local-first SONOFF Zigbee automation",
+        "Node-RED and add-on experimentation",
+        "Keeping automation data on the local network"
+      ],
+      "notFor": [
+        "Anyone wanting local Zigbee devices in eWeLink cloud app",
+        "Native Thread border-router needs",
+        "Set-and-forget users unwilling to manage firmware/add-ons"
+      ]
+    },
+    "strengths": [
+      "Up to 128 Zigbee sub-devices (32 direct children)",
+      "Local scenes, security modes and data storage",
+      "Matter bridge and add-ons including Node-RED/Homebridge",
+      "ONVIF/RTSP camera viewing on console"
+    ],
+    "considerations": [
+      "Platform bridging is firmware/add-on dependent",
+      "No eWeLink sync for local devices",
+      "Two hardware variants with different CPU/RAM"
+    ],
+    "faqs": [
+      {
+        "question": "How many Zigbee devices can it handle?",
+        "answer": "Up to 128 sub-devices, with a maximum of 32 direct children, per SONOFF."
+      },
+      {
+        "question": "Does it need the cloud?",
+        "answer": "Local automation and data storage are designed to work without cloud dependency."
+      },
+      {
+        "question": "Can local devices appear in eWeLink?",
+        "answer": "No. SONOFF states local devices/data are not synchronised to eWeLink or any cloud."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "iHost (AIBridge-26 family; variants vary)"
+      },
+      {
+        "label": "Variants",
+        "value": "RV1109 DDR4 2GB or RV1126 DDR4 4GB"
+      },
+      {
+        "label": "Zigbee capacity",
+        "value": "Up to 128 sub-devices; 32 direct children max"
+      },
+      {
+        "label": "Power",
+        "value": "DC 5V 2A via USB-C"
+      },
+      {
+        "label": "Network",
+        "value": "Ethernet RJ45 10/100M; LAN device support"
+      },
+      {
+        "label": "Dimensions",
+        "value": "120 x 135.5 x 41mm"
+      },
+      {
+        "label": "Scenes",
+        "value": "Up to 300 scenes; 100 rooms; 50 groups"
+      },
+      {
+        "label": "Add-ons",
+        "value": "eWeLink Smart Home, Homebridge, Node-RED and others"
+      }
+    ],
+    "sources": [
+      {
+        "title": "SONOFF iHost Smart Home Hub official product page",
+        "url": "https://sonoff.tech/en-tr/products/sonoff-ihost-smart-home-hub",
+        "official": true
+      },
+      {
+        "title": "SONOFF iHost official specifications",
+        "url": "https://help.sonoff.tech/docs/ihost",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://sonoff.tech/cdn/shop/files/ihost-W-01_726cb990-d678-4e52-bcf1-746abb341d85.jpg?v=1749004531&width=3200",
+      "alt": "SONOFF iHost Smart Home Hub",
+      "sourceUrl": "https://sonoff.tech/en-tr/products/sonoff-ihost-smart-home-hub"
+    }
+  },
+  {
+    "slug": "sonoff-cam-pan-tilt-2-cam-pt2",
+    "title": "SONOFF CAM Pan-Tilt 2 Indoor Security Camera",
+    "brandSlug": "sonoff",
+    "productTypeSlug": "security-camera",
+    "modelNumber": "CAM-PT2",
+    "summary": "We recommend the SONOFF CAM Pan-Tilt 2 for one indoor room you need to sweep rather than a fixed view, because 340° pan, 180° tilt, presets, privacy position and microSD recording cover nursery/living-room monitoring in eWeLink. Choose a higher-resolution fixed camera if facial detail at distance matters more than movement; this is 1080P with a stated 8-10m effective range.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "2.4GHz Wi-Fi only and indoor use. Alexa/Google live view and two-way audio on smart displays are limited to listed Echo Show/Nest Hub models. Cloud storage is a separate plan; microSD is up to 128GB. Home Assistant/Scrypted integration details were not established from the official page checked, so treat them as Unknown. Compatibility with unlisted hubs, platforms and loads is Unknown and must not be assumed.",
+    "setupRequirements": [
+      "2.4GHz Wi-Fi and eWeLink app",
+      "DC 5V 2A USB-C power",
+      "Tabletop, wall or ceiling placement indoors",
+      "Optional microSD up to 128GB for local recording"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the SONOFF CAM Pan-Tilt 2 for one indoor room you need to sweep rather than a fixed view, because 340° pan, 180° tilt, presets, privacy position and microSD recording cover nursery/living-room monitoring in eWeLink. Choose a higher-resolution fixed camera if facial detail at distance matters more than movement; this is 1080P with a stated 8-10m effective range.",
+      "bestFor": [
+        "Nursery and living-room sweep coverage",
+        "Preset views for entry/crib/room",
+        "Privacy lens-hide position when not monitoring"
+      ],
+      "notFor": [
+        "Outdoor surveillance",
+        "5GHz-only Wi-Fi networks",
+        "Long-range identification beyond stated range"
+      ]
+    },
+    "strengths": [
+      "340° horizontal and 180° vertical movement",
+      "Up to six preset points",
+      "AI human detection and activity zones",
+      "940nm IR plus white-light colour night vision"
+    ],
+    "considerations": [
+      "1080P only",
+      "Smart-display support is model-limited",
+      "Cloud features need a plan"
+    ],
+    "faqs": [
+      {
+        "question": "What resolution and movement does it offer?",
+        "answer": "1080P with 340° horizontal rotation and 180° vertical adjustment."
+      },
+      {
+        "question": "Does it support local storage?",
+        "answer": "Yes, microSD up to 128GB, plus optional cloud storage."
+      },
+      {
+        "question": "Which Wi-Fi does it use?",
+        "answer": "2.4GHz Wi-Fi for setup and operation."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "CAM-PT2"
+      },
+      {
+        "label": "Resolution",
+        "value": "1080P Full HD"
+      },
+      {
+        "label": "Movement",
+        "value": "340° horizontal, 180° vertical; up to 6 presets"
+      },
+      {
+        "label": "Wireless",
+        "value": "Wi-Fi IEEE 802.11 b/g/n 2.4GHz"
+      },
+      {
+        "label": "Power",
+        "value": "5V 2A via USB-C"
+      },
+      {
+        "label": "Storage",
+        "value": "microSD up to 128GB; optional cloud plan"
+      },
+      {
+        "label": "Night vision",
+        "value": "Two 940nm IR lights plus two white lights"
+      },
+      {
+        "label": "Dimensions",
+        "value": "Ø74 x 119mm"
+      },
+      {
+        "label": "Weight",
+        "value": "193g excluding accessories"
+      }
+    ],
+    "sources": [
+      {
+        "title": "SONOFF CAM Pan-Tilt 2 Indoor Security Camera official product page",
+        "url": "https://sonoff.tech/en-tr/products/sonoff-cam-pan-tilt-2-smart-indoor-home-security-camera-cam-pt2",
+        "official": true
+      },
+      {
+        "title": "SONOFF CAM-PT2 official specifications",
+        "url": "https://help.sonoff.tech/docs/cam-pt2",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://sonoff.tech/cdn/shop/files/CAM-PT2-1_d609eab6-aa27-4861-adea-698793cdbfcb.jpg?v=1750928119&width=1920",
+      "alt": "SONOFF CAM Pan-Tilt 2 Indoor Security Camera",
+      "sourceUrl": "https://sonoff.tech/en-tr/products/sonoff-cam-pan-tilt-2-smart-indoor-home-security-camera-cam-pt2"
+    }
+  },
+  {
+    "slug": "sonoff-cam-slim-gen2-cam-s2",
+    "title": "SONOFF CAM Slim Gen2 Security Camera",
+    "brandSlug": "sonoff",
+    "productTypeSlug": "security-camera",
+    "modelNumber": "CAM-S2",
+    "summary": "We recommend the SONOFF CAM Slim Gen2 for a fixed indoor view where sleep mode and privacy zones matter, because it pairs 1080P, AI human detection and microSD recording in a small eWeLink camera. Choose CAM-PT2 instead if you need to pan across a room; this model's lens angle is fixed/manual.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "2.4GHz Wi-Fi only; 5GHz is not supported. Alexa/Google feed and two-way audio require a compatible smart display and are not supported on Google TV/Chromecast per SONOFF. Cloud is an optional plan; microSD up to 128GB. Indoor use; outdoor rating Unknown/not stated. Compatibility with unlisted hubs, platforms and loads is Unknown and must not be assumed.",
+    "setupRequirements": [
+      "2.4GHz Wi-Fi and eWeLink app",
+      "DC 5V 1A USB-C power",
+      "Indoor placement/mounting with fixed view",
+      "Optional microSD up to 128GB"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the SONOFF CAM Slim Gen2 for a fixed indoor view where sleep mode and privacy zones matter, because it pairs 1080P, AI human detection and microSD recording in a small eWeLink camera. Choose CAM-PT2 instead if you need to pan across a room; this model's lens angle is fixed/manual.",
+      "bestFor": [
+        "Fixed entry, desk or room monitoring",
+        "Privacy zones and sleep mode",
+        "Local recording without cloud plan"
+      ],
+      "notFor": [
+        "Rooms needing pan-tilt coverage",
+        "5GHz-only networks",
+        "Outdoor use"
+      ]
+    },
+    "strengths": [
+      "AI human detection with custom alert zones",
+      "Sleep mode and privacy zones",
+      "Six 940nm IR lights, F2.0 aperture",
+      "Two-way audio in app"
+    ],
+    "considerations": [
+      "Fixed view",
+      "1080P only",
+      "Smart-display limitations apply"
+    ],
+    "faqs": [
+      {
+        "question": "Does it support 5GHz Wi-Fi?",
+        "answer": "No, SONOFF states 2.4GHz only."
+      },
+      {
+        "question": "What storage does it support?",
+        "answer": "microSD up to 128GB locally, plus optional cloud storage."
+      },
+      {
+        "question": "How does privacy mode work?",
+        "answer": "Sleep mode turns monitoring off and privacy zones block selected areas from recording."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "CAM-S2"
+      },
+      {
+        "label": "Resolution",
+        "value": "1920 x 1080 (1080P)"
+      },
+      {
+        "label": "Lens",
+        "value": "3.8mm focal length; F2.0 aperture stated on product page"
+      },
+      {
+        "label": "Wireless",
+        "value": "Wi-Fi 2.4GHz only"
+      },
+      {
+        "label": "Power",
+        "value": "5V 1A via USB-C"
+      },
+      {
+        "label": "Storage",
+        "value": "microSD up to 128GB; optional cloud plan"
+      },
+      {
+        "label": "Night vision",
+        "value": "Six invisible 940nm IR lights with IR-CUT"
+      },
+      {
+        "label": "Dimensions",
+        "value": "48 x 46 x 86.5mm"
+      },
+      {
+        "label": "Weight",
+        "value": "65g excluding accessories"
+      }
+    ],
+    "sources": [
+      {
+        "title": "SONOFF CAM Slim Gen2 Security Camera official product page",
+        "url": "https://sonoff.tech/en-tr/products/sonoff-cam-slim-gen2-smart-home-security-camera",
+        "official": true
+      },
+      {
+        "title": "SONOFF CAM-S2 official specifications",
+        "url": "https://help.sonoff.tech/docs/cam-s2",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://sonoff.tech/cdn/shop/files/1800x650px.x.jpg?v=1747290090&width=1800",
+      "alt": "SONOFF CAM Slim Gen2 Security Camera",
+      "sourceUrl": "https://sonoff.tech/en-tr/products/sonoff-cam-slim-gen2-smart-home-security-camera"
+    }
+  },
+  {
+    "slug": "sonoff-basicr4-wi-fi-smart-switch",
+    "title": "SONOFF BASICR4 Wi-Fi Smart Switch",
+    "brandSlug": "sonoff",
+    "productTypeSlug": "smart-switch",
+    "modelNumber": "BASICR4",
+    "summary": "We recommend the SONOFF BASICR4 for a simple inline Wi-Fi switch job up to 10A where Magic Switch Mode and thermal protection matter, because it keeps app control available when the wall switch is off and needs no hub. Choose a MINI module instead for a behind-switch retrofit, or a Matter model for native Apple Home; BASICR4 reaches Matter platforms only via a separate CUBE bridge.",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "eWeLink-Remote"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "Neutral/live inline wiring within 10A rating; installation must leave no exposed parts and SONOFF calls for a 10A MCB/RCBO before it. Alexa/Google/SmartThings routes are account/cloud dependent as listed in the basic record; Apple Home/Matter requires CUBE bridge. Not a behind-switch module. Compatibility with unlisted hubs, platforms and loads is Unknown and must not be assumed.",
+    "setupRequirements": [
+      "Inline live/neutral wiring within rating",
+      "2.4GHz Wi-Fi and eWeLink app",
+      "10A MCB/RCBO protection as SONOFF directs",
+      "Suitable enclosure/location with no exposed parts",
+      "Qualified electrician where local rules require one"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the SONOFF BASICR4 for a simple inline Wi-Fi switch job up to 10A where Magic Switch Mode and thermal protection matter, because it keeps app control available when the wall switch is off and needs no hub. Choose a MINI module instead for a behind-switch retrofit, or a Matter model for native Apple Home; BASICR4 reaches Matter platforms only via a separate CUBE bridge.",
+      "bestFor": [
+        "Inline control of lights, fans or appliances within rating",
+        "App control even when wall switch is off",
+        "eWeLink-Remote two-way control with S-MATE2/R5"
+      ],
+      "notFor": [
+        "Behind-switch retrofits needing a MINI module",
+        "Loads above 10A/2400W at 240V",
+        "Native Matter/Apple Home without a bridge"
+      ]
+    },
+    "strengths": [
+      "Magic Switch Mode",
+      "Built-in thermal protection with automatic cut-off",
+      "eWeLink-Remote gateway function",
+      "Group control by room/scene"
+    ],
+    "considerations": [
+      "Inline form factor needs suitable space/enclosure",
+      "No native Matter",
+      "Wiring safety requirements are strict"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a hub?",
+        "answer": "No hub is needed for eWeLink Wi-Fi control; Matter/Apple Home needs a separate CUBE bridge."
+      },
+      {
+        "question": "What is its rating?",
+        "answer": "100-240V, max 10A in and out, 2400W at 240V per SONOFF."
+      },
+      {
+        "question": "What is Magic Switch Mode?",
+        "answer": "It lets you control lights from the app even if the traditional wall switch is off."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "BASICR4"
+      },
+      {
+        "label": "Input",
+        "value": "100-240V~ 50/60Hz, max 10A"
+      },
+      {
+        "label": "Output",
+        "value": "100-240V~ 50/60Hz, max 10A"
+      },
+      {
+        "label": "Max power",
+        "value": "2400W at 240V"
+      },
+      {
+        "label": "Wireless",
+        "value": "Wi-Fi 2.4GHz and eWeLink-Remote gateway"
+      },
+      {
+        "label": "Chip",
+        "value": "ESP32-C3FN4"
+      },
+      {
+        "label": "Dimensions",
+        "value": "88 x 39 x 24mm"
+      },
+      {
+        "label": "Protection",
+        "value": "Built-in thermal monitoring/cut-off; CE/FCC/ETL stated by SONOFF"
+      }
+    ],
+    "sources": [
+      {
+        "title": "SONOFF BASICR4 Wi-Fi Smart Switch official product page",
+        "url": "https://sonoff.tech/en-uk/products/sonoff-basicr4-wi-fi-smart-switch",
+        "official": true
+      },
+      {
+        "title": "SONOFF BASICR4 official specifications",
+        "url": "https://help.sonoff.tech/docs/basicr4",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://sonoff.tech/cdn/shop/files/sonoff-basicr4-wi-fi-smart-switch-1.jpg?v=1748420670&width=1000",
+      "alt": "SONOFF BASICR4 Wi-Fi Smart Switch",
+      "sourceUrl": "https://sonoff.tech/en-uk/products/sonoff-basicr4-wi-fi-smart-switch"
+    }
+  }
+]

@@ -179,6 +179,35 @@ export default defineType({
       of: [{ type: "string" }],
     }),
     defineField({
+      name: "specifications",
+      title: "Specifications (official-source)",
+      group: "editorial",
+      description:
+        "Manufacturer-stated specifications for readers. Compatibility verdicts still come only from the deterministic checker over verified structured specs; missing information stays Unknown.",
+      type: "array",
+      of: [
+        {
+          type: "object",
+          fields: [
+            defineField({
+              name: "label",
+              title: "Specification",
+              type: "string",
+              validation: (rule) => rule.required().max(100),
+            }),
+            defineField({
+              name: "value",
+              title: "Value",
+              type: "string",
+              validation: (rule) => rule.required().max(300),
+            }),
+          ],
+          preview: { select: { title: "label", subtitle: "value" } },
+        },
+      ],
+      validation: (rule) => rule.max(24),
+    }),
+    defineField({
       name: "compatibilityNotes",
       title: "Compatibility notes",
       group: "editorial",

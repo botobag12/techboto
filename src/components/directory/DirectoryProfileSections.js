@@ -27,6 +27,10 @@ export default function DirectoryProfileSections({ profile, name }) {
   const considerations = profile.considerations ?? [];
   const faqs = (profile.faqs ?? []).filter((f) => f?.question && f?.answer);
   const sources = (profile.sources ?? []).filter((s) => s?.url);
+  const specifications = (profile.specifications ?? []).filter(
+    (s) => s?.label && s?.value,
+  );
+  const setupRequirements = (profile.setupRequirements ?? []).filter(Boolean);
 
   return (
     <section aria-label={`${name} detailed profile`} className="mt-10">
@@ -76,6 +80,34 @@ export default function DirectoryProfileSections({ profile, name }) {
       {profile.body?.length ? (
         <div className="mt-6">
           <PortableText value={profile.body} />
+        </div>
+      ) : null}
+
+      {specifications.length ? (
+        <div className="mt-8">
+          <h2 className="text-xl font-bold text-ink">Specifications</h2>
+          <dl className="mt-3 overflow-hidden rounded-xl border border-line bg-white">
+            {specifications.map((spec) => (
+              <div
+                key={`${spec.label}-${spec.value}`}
+                className="grid gap-1 border-b border-line px-4 py-3 last:border-b-0 sm:grid-cols-[220px_1fr] sm:gap-4"
+              >
+                <dt className="text-sm font-semibold text-ink">{spec.label}</dt>
+                <dd className="text-sm leading-relaxed text-muted">{spec.value}</dd>
+              </div>
+            ))}
+          </dl>
+        </div>
+      ) : null}
+
+      {setupRequirements.length ? (
+        <div className="mt-8">
+          <h2 className="text-xl font-bold text-ink">Setup requirements</h2>
+          <ul className="mt-2 list-disc space-y-1 pl-5 leading-relaxed text-muted">
+            {setupRequirements.map((item) => (
+              <li key={item}>{item}</li>
+            ))}
+          </ul>
         </div>
       ) : null}
 

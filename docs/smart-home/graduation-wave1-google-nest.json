@@ -1,0 +1,2210 @@
+[
+  {
+    "slug": "google-nest-home-speaker",
+    "title": "Google Home Speaker",
+    "brandSlug": "google-nest",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "Unknown",
+    "summary": "We recommend the Google Home Speaker as the Google Home speaker to choose for a new setup, because it combines Gemini for Home with a Matter hub and Thread border router in one device. The fuller Gemini Live experience requires a Google Home Premium subscription, so judge it on the basic voice and smart-home control you keep without one.",
+    "ecosystems": [
+      "google-home",
+      "matter"
+    ],
+    "protocols": [
+      "Wi-Fi 6",
+      "Bluetooth 5.4",
+      "Thread",
+      "Matter"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "Works with Google Home and Matter, and works as a hub for Matter with Google Home. It pairs with a Google TV Streamer for surround sound and groups with Nest speakers, Nest displays and Google Cast-enabled devices. Device-by-device Matter support remains model-specific; missing compatibility information stays Unknown, never assumed compatible.",
+    "setupRequirements": [
+      "Google Home app and Google account",
+      "Wi-Fi and internet connection",
+      "Mains power via the supplied USB-C power adapter",
+      "Google Home Premium subscription for Gemini Live and other Premium features"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for a new Google Home speaker, with a subscription caveat",
+      "recommendation": "We would choose the Google Home Speaker over the older Nest Mini and Nest Audio for a new Google Home setup, because only it adds a Thread border router to the Matter hub role. We would not buy it expecting the full Gemini Live conversation without budgeting for Google Home Premium.",
+      "bestFor": [
+        "Matter hub and Thread 1.3 border router built in",
+        "58 mm full-range driver with 360-degree sound",
+        "Microphone mute toggle and light ring showing listening state"
+      ],
+      "notFor": [
+        "Gemini Live and more capable Gemini features require Google Home Premium",
+        "No display, so camera feeds and visual controls need another device",
+        "Mains-powered only; there is no battery option"
+      ]
+    },
+    "strengths": [
+      "Matter hub and Thread 1.3 border router built in",
+      "58 mm full-range driver with 360-degree sound",
+      "Microphone mute toggle and light ring showing listening state"
+    ],
+    "considerations": [
+      "Gemini Live and more capable Gemini features require Google Home Premium",
+      "No display, so camera feeds and visual controls need another device",
+      "Mains-powered only; there is no battery option"
+    ],
+    "faqs": [
+      {
+        "_key": "google-nest-home-speaker-faq0",
+        "question": "Does it need a subscription?",
+        "answer": "Basic Gemini help, smart-home control and tasks remain after any trial ends. Google states Gemini Live and other Google Home Premium features require a subscription."
+      },
+      {
+        "_key": "google-nest-home-speaker-faq1",
+        "question": "Is it a Thread border router?",
+        "answer": "Yes. Google lists a Thread 1.3 border router and Matter hub support, unlike the Nest Mini and Nest Audio."
+      },
+      {
+        "_key": "google-nest-home-speaker-faq2",
+        "question": "Can it pair for stereo or TV sound?",
+        "answer": "Google says two can pair with a Google TV Streamer for spatial surround sound, and it works in speaker groups with Nest speakers, displays and Cast-enabled devices."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Driver",
+        "value": "58 mm full-range driver, omni-directional 360-degree sound"
+      },
+      {
+        "label": "Microphones",
+        "value": "3 far-field microphones"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Wi-Fi 6 802.11ax (2.4/5 GHz), Bluetooth 5.4"
+      },
+      {
+        "label": "Smart-home hub",
+        "value": "Matter hub with Thread 1.3 border router"
+      },
+      {
+        "label": "Processor and memory",
+        "value": "Quad-core A55 2.0 GHz with NPU, 1 GB LPDDR4, 4 GB eMMC"
+      },
+      {
+        "label": "Dimensions",
+        "value": "3.4 in high x 4.2 in diameter"
+      },
+      {
+        "label": "Weight",
+        "value": "0.9 lb including captive cable, excluding power adapter"
+      },
+      {
+        "label": "Power",
+        "value": "30W USB-C USB-PD PPS adapter"
+      }
+    ],
+    "sources": [
+      {
+        "_key": "google-nest-home-speaker-src0",
+        "title": "Google Home Speaker official page",
+        "url": "https://store.google.com/ie/product/google_home_speaker?hl=en-GB",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "google-nest-home-speaker-src1",
+        "title": "Google Home Speaker official tech specs",
+        "url": "https://store.google.com/us/product/google_home_speaker_specs?hl=en-US",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "image": {
+      "url": "https://lh3.googleusercontent.com/AOgFg70MAxA2xU4VDQR2tcgyPR_2yE25xY7EIWK7zOVOcKoMbJ7eQ653QUoKI5Tl0leXlsJtKK_3YQBBcufWNXGuAyzbGnkihCc0=s3000-w3000-e365-rw-v0-nu",
+      "alt": "Google Home Speaker in Porcelain",
+      "sourceUrl": "https://store.google.com/ie/product/google_home_speaker?hl=en-GB"
+    }
+  },
+  {
+    "slug": "google-nest-hub-2nd-gen",
+    "title": "Google Nest Hub (2nd gen)",
+    "brandSlug": "google-nest",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "Unknown",
+    "summary": "We recommend the Nest Hub (2nd gen) as the bedside Google Home display, because its 7-inch screen, Matter hub and Thread border router cover control and routines without a camera in the bedroom. Sleep Sensing is a preview feature with language and country limits, so do not buy it solely for sleep tracking without checking availability where you live.",
+    "ecosystems": [
+      "google-home",
+      "matter"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth 5.0",
+      "Thread",
+      "Matter",
+      "Chromecast built in"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "Matter hub for Google Home with a built-in Thread border router. It can show compatible Nest camera and doorbell feeds, but has no camera of its own, so it cannot make video calls. Sleep Sensing is only on this model and is not available in all languages or countries.",
+    "setupRequirements": [
+      "Google Home app and Google account",
+      "Wi-Fi and internet connection",
+      "Mains power via 15W adapter",
+      "Bedside placement within Motion Sense range for Sleep Sensing"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for a bedside display, with Sleep Sensing caveats",
+      "recommendation": "We would choose the Nest Hub (2nd gen) for a bedroom or desk where a camera-free display matters, and the Nest Hub Max where video calls and a bigger screen matter more. Its hub and Thread roles make it more than a clock, but Sleep Sensing should be treated as a bonus, not the reason to buy.",
+      "bestFor": [
+        "Camera-free design suited to bedrooms",
+        "Matter hub and Thread border router built in",
+        "Quick Gestures and Sleep Sensing via Motion Sense radar"
+      ],
+      "notFor": [
+        "No camera, so no video calls or home monitoring from this device",
+        "Sleep Sensing is a preview and is not available in all countries or languages",
+        "7-inch 1024 x 600 display is modest for video"
+      ]
+    },
+    "strengths": [
+      "Camera-free design suited to bedrooms",
+      "Matter hub and Thread border router built in",
+      "Quick Gestures and Sleep Sensing via Motion Sense radar"
+    ],
+    "considerations": [
+      "No camera, so no video calls or home monitoring from this device",
+      "Sleep Sensing is a preview and is not available in all countries or languages",
+      "7-inch 1024 x 600 display is modest for video"
+    ],
+    "faqs": [
+      {
+        "_key": "google-nest-hub-2nd-gen-faq0",
+        "question": "Does it have a camera?",
+        "answer": "No. Google deliberately left the camera out; Sleep Sensing uses low-energy Motion Sense radar and sound and light sensors instead."
+      },
+      {
+        "_key": "google-nest-hub-2nd-gen-faq1",
+        "question": "Is Sleep Sensing a medical feature?",
+        "answer": "No. Google states it is not intended to diagnose, cure, mitigate, prevent or treat any disease or condition."
+      },
+      {
+        "_key": "google-nest-hub-2nd-gen-faq2",
+        "question": "Can it control Matter devices?",
+        "answer": "Yes. Google lists Matter support, hub operation for Google Home and a built-in Thread border router."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Display",
+        "value": "7-inch touchscreen, 1024 x 600"
+      },
+      {
+        "label": "Speaker",
+        "value": "Full-range speaker with 43.5 mm driver"
+      },
+      {
+        "label": "Microphones",
+        "value": "3 far-field microphones"
+      },
+      {
+        "label": "Connectivity",
+        "value": "802.11b/g/n/ac Wi-Fi (2.4/5 GHz), Bluetooth 5.0, Chromecast built in"
+      },
+      {
+        "label": "Smart-home hub",
+        "value": "Matter hub with Thread border router (802.15.4 at 2.4 GHz)"
+      },
+      {
+        "label": "Processor",
+        "value": "Quad-core 64-bit 1.9 GHz ARM CPU with ML hardware engine"
+      },
+      {
+        "label": "Dimensions",
+        "value": "177.4 x 120.4 x 69.5 mm"
+      },
+      {
+        "label": "Weight",
+        "value": "558 g"
+      },
+      {
+        "label": "Power",
+        "value": "15W power adapter"
+      }
+    ],
+    "sources": [
+      {
+        "_key": "google-nest-hub-2nd-gen-src0",
+        "title": "Google Nest Hub (2nd gen) official page",
+        "url": "https://store.google.com/ca/product/nest_hub_2nd_gen?hl=en-GB",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "google-nest-hub-2nd-gen-src1",
+        "title": "Google Nest Hub (2nd gen) official tech specs",
+        "url": "https://store.google.com/product/nest_hub_2nd_gen_specs?hl=en-US",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "google-nest-hub-2nd-gen-src2",
+        "title": "Sleep Sensing on Nest Hub (2nd gen) - Google Help",
+        "url": "https://support.google.com/googlehome/answer/10357288?hl=en-GB",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "image": {
+      "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Nest_Hub_all_colors_1.width-1200.format-webp.webp",
+      "alt": "Google Nest Hub (2nd gen) smart display",
+      "sourceUrl": "https://blog.google/products-and-platforms/devices/google-nest/new-nest-hub-soli/"
+    }
+  },
+  {
+    "slug": "google-nest-hub-max",
+    "title": "Google Nest Hub Max",
+    "brandSlug": "google-nest",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "Unknown",
+    "summary": "We recommend the Nest Hub Max where a kitchen or family-room display must also make video calls and check in on the room, because its 10-inch screen, stereo speakers and built-in Nest Cam do jobs the smaller Hub cannot. Continuous recording for that camera needs Google Home Premium, and Face Match availability varies by country.",
+    "ecosystems": [
+      "google-home",
+      "matter"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth 5.0",
+      "Thread",
+      "Matter",
+      "Chromecast built in"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "Matter hub for Google Home with a built-in Thread border router. The built-in Nest Cam supports live view and motion and sound alerts; Google states continuous video recording requires a Google Home Premium subscription. Check Face Match and camera feature availability in your country before relying on them.",
+    "setupRequirements": [
+      "Google Home app and Google account",
+      "Wi-Fi and internet connection",
+      "Mains power",
+      "Google Home Premium subscription for continuous camera recording"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for a shared-room display with a camera",
+      "recommendation": "We would choose the Nest Hub Max over the Nest Hub (2nd gen) for a kitchen or living room, because the larger display, stereo sound and built-in camera are genuinely useful there. We would keep it out of bedrooms where its camera is a drawback, and we would not assume recording history is included without a subscription.",
+      "bestFor": [
+        "10-inch HD touchscreen with stereo speakers and woofer",
+        "Built-in Nest Cam for video calls and check-ins",
+        "Matter hub and Thread border router built in"
+      ],
+      "notFor": [
+        "Camera makes it a poor fit for private rooms",
+        "Continuous video recording requires Google Home Premium",
+        "Older Wi-Fi standard than the Google Home Speaker"
+      ]
+    },
+    "strengths": [
+      "10-inch HD touchscreen with stereo speakers and woofer",
+      "Built-in Nest Cam for video calls and check-ins",
+      "Matter hub and Thread border router built in"
+    ],
+    "considerations": [
+      "Camera makes it a poor fit for private rooms",
+      "Continuous video recording requires Google Home Premium",
+      "Older Wi-Fi standard than the Google Home Speaker"
+    ],
+    "faqs": [
+      {
+        "_key": "google-nest-hub-max-faq0",
+        "question": "Can it make video calls?",
+        "answer": "Yes, Google lists video calling with Google Meet using the 6.5-megapixel camera with auto-framing."
+      },
+      {
+        "_key": "google-nest-hub-max-faq1",
+        "question": "Does the camera record continuously for free?",
+        "answer": "No. Google states continuous video recording requires a Google Home Premium subscription; live view and alerts are the included baseline."
+      },
+      {
+        "_key": "google-nest-hub-max-faq2",
+        "question": "Is it a Matter hub?",
+        "answer": "Yes, with a built-in Thread border router, so it can connect Matter and Thread devices for Google Home."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Display",
+        "value": "10-inch HD touchscreen, 1280 x 800"
+      },
+      {
+        "label": "Camera",
+        "value": "6.5-megapixel camera, 127-degree field of view, auto-framing"
+      },
+      {
+        "label": "Speakers",
+        "value": "Stereo system: 2 x 18 mm 10W tweeters, 1 x 75 mm 30W woofer"
+      },
+      {
+        "label": "Connectivity",
+        "value": "802.11b/g/n/ac Wi-Fi (2.4/5 GHz), Bluetooth 5.0, Chromecast built in"
+      },
+      {
+        "label": "Smart-home hub",
+        "value": "Matter hub with Thread border router (802.15.4 at 2.4 GHz)"
+      },
+      {
+        "label": "Voice assistant",
+        "value": "Gemini for Home"
+      }
+    ],
+    "sources": [
+      {
+        "_key": "google-nest-hub-max-src0",
+        "title": "Google Nest Hub Max official page",
+        "url": "https://store.google.com/gb/product/google_nest_hub_max?hl=en-GB",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "google-nest-hub-max-src1",
+        "title": "Google Nest Hub Max official tech specs",
+        "url": "https://store.google.com/us/product/google_nest_hub_max_tech_specs?hl=en-US",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "image": {
+      "url": "https://lh3.googleusercontent.com/OaY_5SLH_G-lPM7KN5l_GYd1lFHeXQJ9WVtU92M2-KCffQcsb41C-_Ge6kpvixLktbHD8_jB4LWt2UsLhTw-de1vFl6ohtOT_Cir=s3000-w3000-e365-rw-v0-nu",
+      "alt": "Google Nest Hub Max smart display",
+      "sourceUrl": "https://store.google.com/gb/product/google_nest_hub_max?hl=en-GB"
+    }
+  },
+  {
+    "slug": "google-nest-tv-streamer-4k",
+    "title": "Google TV Streamer (4K)",
+    "brandSlug": "google-nest",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "Unknown",
+    "summary": "We recommend the Google TV Streamer (4K) as the living-room hub for a Google Home household, because it is the rare streamer that also acts as a Matter hub and Thread border router with a home panel on the TV. Budget separately for an HDMI 2.1 cable, which Google does not include.",
+    "ecosystems": [
+      "google-home",
+      "matter"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth 5.1",
+      "Thread",
+      "Matter",
+      "Ethernet",
+      "HDMI"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "Matter and Google Home hub with Thread border router; the home panel controls compatible smart-home devices from the TV. Streaming services and some features require subscriptions and compatible apps. It groups with Nest speakers and pairs with Pixel Buds, per Google.",
+    "setupRequirements": [
+      "TV with HDMI input and an HDMI 2.1 cable (sold separately)",
+      "Google Home app and Google account",
+      "Wi-Fi or Ethernet connection",
+      "Subscriptions for paid streaming services you use"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for a TV that should also run the smart home",
+      "recommendation": "We would choose the Google TV Streamer (4K) over a plain streamer in a Google Home household, because the Matter hub, Thread border router and Ethernet port remove separate boxes. If you only stream and control nothing, its hub features are wasted.",
+      "bestFor": [
+        "Matter hub and Thread border router built into a 4K streamer",
+        "32 GB storage and 4 GB memory for apps",
+        "Ethernet port for a wired connection"
+      ],
+      "notFor": [
+        "HDMI 2.1 cable is not included",
+        "Home panel value depends on having compatible Google Home or Matter devices",
+        "Paid streaming services still need their own subscriptions"
+      ]
+    },
+    "strengths": [
+      "Matter hub and Thread border router built into a 4K streamer",
+      "32 GB storage and 4 GB memory for apps",
+      "Ethernet port for a wired connection"
+    ],
+    "considerations": [
+      "HDMI 2.1 cable is not included",
+      "Home panel value depends on having compatible Google Home or Matter devices",
+      "Paid streaming services still need their own subscriptions"
+    ],
+    "faqs": [
+      {
+        "_key": "google-nest-tv-streamer-4k-faq0",
+        "question": "Does it replace a smart-home hub?",
+        "answer": "For Google Home it acts as a Matter hub with a Thread border router, so compatible Matter and Thread devices can connect through it."
+      },
+      {
+        "_key": "google-nest-tv-streamer-4k-faq1",
+        "question": "Is an HDMI cable included?",
+        "answer": "No. Google states an HDMI 2.1 cable is required and sold separately."
+      },
+      {
+        "_key": "google-nest-tv-streamer-4k-faq2",
+        "question": "Can it show camera feeds?",
+        "answer": "The home panel lets you view cameras and control compatible devices on the TV, per Google."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Video",
+        "value": "Up to 4K HDR with Dolby Vision"
+      },
+      {
+        "label": "Audio",
+        "value": "Dolby Atmos"
+      },
+      {
+        "label": "Storage and memory",
+        "value": "32 GB storage, 4 GB memory"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Wi-Fi 802.11ac, Bluetooth 5.1, Ethernet port"
+      },
+      {
+        "label": "Smart-home hub",
+        "value": "Matter hub with Thread border router (802.15.4 at 2.4 GHz)"
+      },
+      {
+        "label": "Remote",
+        "value": "Voice remote with customisable button and find-my-remote"
+      },
+      {
+        "label": "Casting",
+        "value": "Chromecast built in"
+      }
+    ],
+    "sources": [
+      {
+        "_key": "google-nest-tv-streamer-4k-src0",
+        "title": "Google TV Streamer (4K) official page",
+        "url": "https://store.google.com/gb/product/google_tv_streamer?hl=en-GB",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "image": {
+      "url": "https://lh3.googleusercontent.com/blo-VUx0lXb5naZhl554wald75ckQOgQAggJ8Fy_XkKkTOFzFkFzPWCqmItQEVLUFVvv8YBYkvONvuhf6gKYuq6mTGFnfVWfliw=s3000-w3000-e365-rw-v0-nu",
+      "alt": "Google TV Streamer (4K) with voice remote",
+      "sourceUrl": "https://store.google.com/gb/product/google_tv_streamer?hl=en-GB"
+    }
+  },
+  {
+    "slug": "google-nest-wifi-pro",
+    "title": "Google Nest Wifi Pro",
+    "brandSlug": "google-nest",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "Unknown",
+    "summary": "We recommend Nest Wifi Pro for a Google Home household replacing its router, because tri-band Wi-Fi 6E plus a Matter hub and Thread border router consolidate networking and smart-home duties. It cannot mesh with older Nest Wifi or Google Wifi, and it does not replace your modem, so plan on a clean swap.",
+    "ecosystems": [
+      "google-home",
+      "matter"
+    ],
+    "protocols": [
+      "Wi-Fi 6E",
+      "Bluetooth Low Energy",
+      "Thread",
+      "Matter",
+      "Ethernet"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "Google states Nest Wifi Pro cannot be combined in a mesh network with previous-generation Nest Wifi or Google Wifi routers or points. Only Wi-Fi 6E devices can use the 6 GHz band; other devices still connect on 2.4 or 5 GHz. Regional 6 GHz rules apply, so buy the model sold for your country.",
+    "setupRequirements": [
+      "Existing modem or internet connection (it is not a modem)",
+      "Google Home app and Google account",
+      "Ethernet cable to the modem for the first router",
+      "Additional Nest Wifi Pro routers for larger homes"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for Google Home networking, as a clean replacement",
+      "recommendation": "We would choose Nest Wifi Pro when the whole mesh is being replaced in a Google Home household, because the Thread border router and Matter support are built in. We would not buy one unit expecting it to extend an older Nest Wifi network; Google says that combination does not work.",
+      "bestFor": [
+        "Tri-band Wi-Fi 6E with a dedicated 6 GHz band",
+        "Matter support and Thread border router built in",
+        "Up to 120 square metres of coverage per router, per Google"
+      ],
+      "notFor": [
+        "Not compatible with older Nest Wifi or Google Wifi mesh hardware",
+        "Does not function as a modem",
+        "6 GHz benefits need Wi-Fi 6E client devices and regional availability"
+      ]
+    },
+    "strengths": [
+      "Tri-band Wi-Fi 6E with a dedicated 6 GHz band",
+      "Matter support and Thread border router built in",
+      "Up to 120 square metres of coverage per router, per Google"
+    ],
+    "considerations": [
+      "Not compatible with older Nest Wifi or Google Wifi mesh hardware",
+      "Does not function as a modem",
+      "6 GHz benefits need Wi-Fi 6E client devices and regional availability"
+    ],
+    "faqs": [
+      {
+        "_key": "google-nest-wifi-pro-faq0",
+        "question": "Can it extend my Nest Wifi network?",
+        "answer": "No. Google states Nest Wifi Pro is not compatible with previous generations of Nest or Google Wifi routers or points."
+      },
+      {
+        "_key": "google-nest-wifi-pro-faq1",
+        "question": "Does it replace my modem?",
+        "answer": "No. The first router connects to your existing modem; extra routers act as mesh points."
+      },
+      {
+        "_key": "google-nest-wifi-pro-faq2",
+        "question": "Do all devices get Wi-Fi 6E speeds?",
+        "answer": "Only Wi-Fi 6E devices can use the 6 GHz band. Other devices still work on the 2.4 and 5 GHz bands."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Wi-Fi",
+        "value": "Wi-Fi 6E, 802.11ax, AXE5400, combined speeds up to 4.2 Gbps in the UK listing"
+      },
+      {
+        "label": "Bands",
+        "value": "Tri-band 2.4, 5 and 6 GHz"
+      },
+      {
+        "label": "Coverage",
+        "value": "Up to 120 square metres per router, per Google"
+      },
+      {
+        "label": "Ports",
+        "value": "2 Ethernet ports per router, 1 Gbps wired speeds"
+      },
+      {
+        "label": "Smart-home connectivity",
+        "value": "Thread border router, Matter, Bluetooth Low Energy"
+      },
+      {
+        "label": "Processor and memory",
+        "value": "Dual-core 64-bit ARM CPU, 1 GB RAM, 4 GB flash"
+      },
+      {
+        "label": "Power",
+        "value": "22.5W (10V/2.25A)"
+      }
+    ],
+    "sources": [
+      {
+        "_key": "google-nest-wifi-pro-src0",
+        "title": "Google Nest Wifi Pro official page",
+        "url": "https://store.google.com/gb/product/nest_wifi_pro?hl=en-GB",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "google-nest-wifi-pro-src1",
+        "title": "Compare Nest Wifi routers - Google Store",
+        "url": "https://store.google.com/magazine/compare_routers?hl=en-US",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "image": {
+      "url": "https://lh3.googleusercontent.com/8WZX3PU-zdKnYLS2-S6_CTwj7x4m4SY4icWp9LXT7TWebne7elpZyilx4IVvYx2qZ8iOOBN7BJUIEprM4EShd_YCTXIYsCRKW5kE=s1600-w1600-e365-rw-v0-nu",
+      "alt": "Google Nest Wifi Pro router in Snow",
+      "sourceUrl": "https://store.google.com/gb/product/nest_wifi_pro?hl=en-GB"
+    }
+  },
+  {
+    "slug": "google-nest-wifi",
+    "title": "Google Nest Wifi",
+    "brandSlug": "google-nest",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "Unknown",
+    "summary": "We do not recommend buying Google Nest Wifi new today except to maintain an existing Nest Wifi mesh, because Google's own comparison lists it as only available via ADT in the US and it lacks the Wi-Fi 6E, Matter and Thread roles of Nest Wifi Pro. Existing owners should keep using it; new buyers should start with the Pro.",
+    "ecosystems": [
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Ethernet"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Dual-band AC2200 mesh managed in the Google Home app. Google states it is not compatible with Nest Wifi Pro, so the two generations cannot be mixed in one mesh. Availability is restricted: Google's US comparison says only available via ADT.",
+    "setupRequirements": [
+      "Existing modem or internet connection",
+      "Google Home app and Google account",
+      "Ethernet cable to the modem for the router",
+      "Matching Nest Wifi routers or points to expand the same mesh"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Keep existing systems; do not start a new mesh with it",
+      "recommendation": "We would only choose Nest Wifi to replace a failed unit in an existing Nest Wifi mesh. For a new network we recommend Nest Wifi Pro instead, because it adds Wi-Fi 6E and the Matter and Thread hub roles this model does not offer in Google's listing.",
+      "bestFor": [
+        "Simple Google Home app setup and management",
+        "Dual-band mesh with automatic updates, per Google",
+        "Two Ethernet ports per router"
+      ],
+      "notFor": [
+        "Google lists US availability as only via ADT",
+        "Not compatible with Nest Wifi Pro in one mesh",
+        "No Wi-Fi 6E and no Thread border router role in Google's comparison"
+      ]
+    },
+    "strengths": [
+      "Simple Google Home app setup and management",
+      "Dual-band mesh with automatic updates, per Google",
+      "Two Ethernet ports per router"
+    ],
+    "considerations": [
+      "Google lists US availability as only via ADT",
+      "Not compatible with Nest Wifi Pro in one mesh",
+      "No Wi-Fi 6E and no Thread border router role in Google's comparison"
+    ],
+    "faqs": [
+      {
+        "_key": "google-nest-wifi-faq0",
+        "question": "Can I mix it with Nest Wifi Pro?",
+        "answer": "No. Google states Nest Wifi is not compatible with Nest Wifi Pro."
+      },
+      {
+        "_key": "google-nest-wifi-faq1",
+        "question": "Is it still sold by Google?",
+        "answer": "Google's US router comparison lists Nest Wifi as only available via ADT, so treat retail stock as legacy or channel-specific."
+      },
+      {
+        "_key": "google-nest-wifi-faq2",
+        "question": "Should existing owners replace it now?",
+        "answer": "Not on compatibility grounds alone. It remains a Google Home app managed mesh; replace it when you want Wi-Fi 6E or Thread and Matter hub features."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Wi-Fi",
+        "value": "Dual-band 2.4 and 5 GHz, AC2200 per router"
+      },
+      {
+        "label": "Top speed",
+        "value": "Up to 2.2 Gbps combined, per Google"
+      },
+      {
+        "label": "Coverage",
+        "value": "Up to 2200 sq ft per router, per Google"
+      },
+      {
+        "label": "Ports",
+        "value": "2 Ethernet ports per router"
+      },
+      {
+        "label": "Security",
+        "value": "WPA3, automatic software and security updates"
+      },
+      {
+        "label": "Setup",
+        "value": "Google Home app"
+      },
+      {
+        "label": "Materials",
+        "value": "Router enclosure 45% post-consumer recycled plastic; point 40%"
+      }
+    ],
+    "sources": [
+      {
+        "_key": "google-nest-wifi-src0",
+        "title": "Compare Nest Wifi routers - Google Store",
+        "url": "https://store.google.com/magazine/compare_routers?hl=en-US",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "image": {
+      "url": "https://lh3.googleusercontent.com/HpBntj3DqZxfvLpsiZmxoywl7N3UID3y_qTFXeJvvfipps9whfPQkLAqJkgTGG8g0UwEF2Qe8vf4ledqd_jvVgZHHbip3hxzu6g=s0",
+      "alt": "Google Nest Wifi router",
+      "sourceUrl": "https://store.google.com/magazine/compare_routers?hl=en-US"
+    }
+  },
+  {
+    "slug": "google-nest-cam-indoor-wired-3rd-gen",
+    "title": "Google Nest Cam Indoor (wired, 3rd gen)",
+    "brandSlug": "google-nest",
+    "productTypeSlug": "security-camera",
+    "modelNumber": "Unknown",
+    "summary": "We recommend the Nest Cam Indoor (wired, 3rd gen) as the indoor Nest camera to buy, because 2K HDR video and a 152-degree field of view are a clear step up from the 1080p battery model and wired power removes charging. Included history is only six hours of short event previews, so longer history and Gemini features need Google Home Premium.",
+    "ecosystems": [
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth Low Energy"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "Requires the Google Home app and a Google account; Google states it is not compatible with the Nest app or home.nest.com. Built-in intelligent alerts cover people, animals and vehicles. Gemini features and longer video history require Google Home Premium and roll out by region.",
+    "setupRequirements": [
+      "Google Home app and Google account",
+      "Wi-Fi with at least 3.3 Mbps for 2K resolution, per Google",
+      "Indoor mains outlet within the 3 m cable reach",
+      "Google Home Premium for longer history and Gemini features"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for indoor monitoring, with a history caveat",
+      "recommendation": "We would choose this over the battery Nest Cam for a fixed indoor position, because wired power and 2K HDR remove the two biggest compromises. We would not buy it expecting days of included recording; Google includes six hours of 10-second event previews.",
+      "bestFor": [
+        "2K HDR video with 152-degree diagonal field of view",
+        "Wired power, so no battery charging routine",
+        "Built-in person, animal and vehicle alerts"
+      ],
+      "notFor": [
+        "Included history is six hours of 10-second event previews",
+        "Google Home app only; not compatible with the Nest app",
+        "Indoor use only"
+      ]
+    },
+    "strengths": [
+      "2K HDR video with 152-degree diagonal field of view",
+      "Wired power, so no battery charging routine",
+      "Built-in person, animal and vehicle alerts"
+    ],
+    "considerations": [
+      "Included history is six hours of 10-second event previews",
+      "Google Home app only; not compatible with the Nest app",
+      "Indoor use only"
+    ],
+    "faqs": [
+      {
+        "_key": "google-nest-cam-indoor-wired-3rd-gen-faq0",
+        "question": "Does it work with the Nest app?",
+        "answer": "No. Google states it requires the Google Home app and is not compatible with the Nest app or home.nest.com."
+      },
+      {
+        "_key": "google-nest-cam-indoor-wired-3rd-gen-faq1",
+        "question": "What recording is included?",
+        "answer": "Six hours of event video previews with clips up to 10 seconds. Longer history requires Google Home Premium."
+      },
+      {
+        "_key": "google-nest-cam-indoor-wired-3rd-gen-faq2",
+        "question": "Can it be used outdoors?",
+        "answer": "No. Google lists this model for indoor use; the wired Outdoor 2nd gen is the outdoor counterpart."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Video",
+        "value": "2K HDR, 16:9 aspect ratio"
+      },
+      {
+        "label": "Field of view",
+        "value": "152 degrees diagonal"
+      },
+      {
+        "label": "Zoom",
+        "value": "6x digital zoom"
+      },
+      {
+        "label": "Alerts",
+        "value": "Built-in intelligent alerts for people, animals and vehicles"
+      },
+      {
+        "label": "Included history",
+        "value": "6 hours of event video previews, clips up to 10 seconds"
+      },
+      {
+        "label": "Power",
+        "value": "Wired, 3.0 m (10 ft) cable, 5V 1.5A 7.5W adapter"
+      },
+      {
+        "label": "Use",
+        "value": "Indoor only"
+      },
+      {
+        "label": "App",
+        "value": "Google Home app required"
+      }
+    ],
+    "sources": [
+      {
+        "_key": "google-nest-cam-indoor-wired-3rd-gen-src0",
+        "title": "Google Nest Cam Indoor (wired, 3rd gen) official page",
+        "url": "https://store.google.com/product/nest_cam_indoor_wired_3rd_gen?hl=en-US",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "google-nest-cam-indoor-wired-3rd-gen-src1",
+        "title": "Compare Nest cameras - Google Store",
+        "url": "https://store.google.com/magazine/compare_cameras?hl=en-US",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "image": {
+      "url": "https://lh3.googleusercontent.com/LIRA0ijMXBrOTCUDChN0sZGyWzVj_f5CWK5M6xS_LV5iclW39HVKHMY1KGSo4ue29i-AdinBBM0upFk4ESa_ZWDTtywj-wNyrQ=s3000-w3000-e365-rw-v0-nu",
+      "alt": "Google Nest Cam Indoor (wired, 3rd gen)",
+      "sourceUrl": "https://store.google.com/product/nest_cam_indoor_wired_3rd_gen?hl=en-US"
+    }
+  },
+  {
+    "slug": "google-nest-cam-outdoor-wired-2nd-gen",
+    "title": "Google Nest Cam Outdoor (wired, 2nd gen)",
+    "brandSlug": "google-nest",
+    "productTypeSlug": "security-camera",
+    "modelNumber": "Unknown",
+    "summary": "We recommend the Nest Cam Outdoor (wired, 2nd gen) as the outdoor Nest camera for a fixed position with power nearby, because 2K HDR, a 152-degree view and IP65 weather resistance beat the battery model on the things that matter outdoors. Included history is six hours of short previews, so plan on Google Home Premium for longer retention.",
+    "ecosystems": [
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth Low Energy"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "Google Home app camera with built-in person, animal and vehicle alerts. It plugs into a weatherproof outdoor outlet or an indoor outlet via its cable; Google notes it reuses the previous wired model's mounting holes. Gemini features and longer history require Google Home Premium and vary by region.",
+    "setupRequirements": [
+      "Google Home app and Google account",
+      "Wi-Fi with at least 3.3 Mbps for 2K resolution, per Google",
+      "Weatherproof outdoor outlet or indoor outlet within cable reach",
+      "Wall mounting hardware and drilling for installation"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for a fixed outdoor position with power",
+      "recommendation": "We would choose the wired Outdoor 2nd gen over the battery Nest Cam wherever a cable can reach, because constant power enables the better sensor without charging gaps. Where no outlet is reachable, the battery model remains the practical choice despite 1080p video.",
+      "bestFor": [
+        "2K HDR video with 152-degree diagonal field of view",
+        "IP65 weather resistance, per Google",
+        "Wired power with an 18 ft (5.5 m) cable"
+      ],
+      "notFor": [
+        "Needs a reachable outlet; it is not battery powered",
+        "Included history is six hours of 10-second event previews",
+        "Longer history and Gemini features require Google Home Premium"
+      ]
+    },
+    "strengths": [
+      "2K HDR video with 152-degree diagonal field of view",
+      "IP65 weather resistance, per Google",
+      "Wired power with an 18 ft (5.5 m) cable"
+    ],
+    "considerations": [
+      "Needs a reachable outlet; it is not battery powered",
+      "Included history is six hours of 10-second event previews",
+      "Longer history and Gemini features require Google Home Premium"
+    ],
+    "faqs": [
+      {
+        "_key": "google-nest-cam-outdoor-wired-2nd-gen-faq0",
+        "question": "Is it weatherproof?",
+        "answer": "Google rates it IP65 for dust and water resistance when it leaves the factory, while noting it is not waterproof and resistance can decrease with wear or damage."
+      },
+      {
+        "_key": "google-nest-cam-outdoor-wired-2nd-gen-faq1",
+        "question": "What power does it need?",
+        "answer": "A wired connection via its 5.5 m cable to a weatherproof outdoor or indoor outlet; the adapter is 12V, 0.75A, 9W."
+      },
+      {
+        "_key": "google-nest-cam-outdoor-wired-2nd-gen-faq2",
+        "question": "What recording is included?",
+        "answer": "Six hours of event video previews with clips up to 10 seconds; longer history requires Google Home Premium."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Video",
+        "value": "2K HDR, 16:9 aspect ratio"
+      },
+      {
+        "label": "Field of view",
+        "value": "152 degrees diagonal"
+      },
+      {
+        "label": "Zoom",
+        "value": "6x digital zoom"
+      },
+      {
+        "label": "Weather resistance",
+        "value": "IP65"
+      },
+      {
+        "label": "Alerts",
+        "value": "Built-in intelligent alerts for people, animals and vehicles"
+      },
+      {
+        "label": "Included history",
+        "value": "6 hours of event video previews, clips up to 10 seconds"
+      },
+      {
+        "label": "Power",
+        "value": "Wired, 5.5 m (18 ft) cable, 12V 0.75A 9W adapter"
+      },
+      {
+        "label": "Use",
+        "value": "Outdoor"
+      }
+    ],
+    "sources": [
+      {
+        "_key": "google-nest-cam-outdoor-wired-2nd-gen-src0",
+        "title": "Google Nest Cam Outdoor (wired, 2nd gen) official page",
+        "url": "https://store.google.com/gb/product/nest_cam_outdoor_wired_2nd_gen?hl=en-GB",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "google-nest-cam-outdoor-wired-2nd-gen-src1",
+        "title": "Compare Nest cameras - Google Store",
+        "url": "https://store.google.com/magazine/compare_cameras?hl=en-US",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "image": {
+      "url": "https://lh3.googleusercontent.com/SBOL6pK4C6M9XZJTZk8iKGNI7p-UnltzffNCDeJxRft79A7mtXUFHQ4Ktsyhu0Hc12BFRnNoNDQpxJQWluqMibc1UxvxJVTnbzga=s3000-w3000-e365-rw-v0-nu",
+      "alt": "Google Nest Cam Outdoor (wired, 2nd gen)",
+      "sourceUrl": "https://store.google.com/gb/product/nest_cam_outdoor_wired_2nd_gen?hl=en-GB"
+    }
+  },
+  {
+    "slug": "google-nest-cam-battery",
+    "title": "Google Nest Cam (battery)",
+    "brandSlug": "google-nest",
+    "productTypeSlug": "security-camera",
+    "modelNumber": "Unknown",
+    "summary": "We recommend the Nest Cam (battery) only where wiring is impractical, because its flexibility indoors or outdoors is real but its 1080p video and charging routine now trail Google's wired 2K models. Included history is three hours of event video; longer retention needs Google Home Premium.",
+    "ecosystems": [
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth Low Energy"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "Google Home app camera with built-in person, animal and vehicle alerts and a magnetic mount. Optional weatherproof cables and a stand are sold separately. Wireless bands vary by region: Google lists 2.4 GHz only in Europe, Canada and Australia, and 2.4 plus 5 GHz in the US, Mexico, India and Japan.",
+    "setupRequirements": [
+      "Google Home app and Google account",
+      "Wi-Fi internet connection; at least 2 Mbps upload per camera recommended by Google",
+      "Periodic recharging via the magnetic connector, or an optional weatherproof cable",
+      "Magnetic mount placement or optional stand"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Choose it for placement freedom, not picture quality",
+      "recommendation": "We would choose the battery Nest Cam for a rental, a temporary position or a spot with no outlet, and the wired 2K models everywhere else. Buy it knowing battery life depends on activity and settings, and that continuous recording requires a subscription and wired power options.",
+      "bestFor": [
+        "Battery powered for indoor or outdoor placement",
+        "IP54 weather resistance and magnetic mount",
+        "1080p HDR video with night vision"
+      ],
+      "notFor": [
+        "1080p video trails the wired 2K models",
+        "Recharging is part of ownership unless you add a weatherproof cable",
+        "Included history is three hours of event-based video"
+      ]
+    },
+    "strengths": [
+      "Battery powered for indoor or outdoor placement",
+      "IP54 weather resistance and magnetic mount",
+      "1080p HDR video with night vision"
+    ],
+    "considerations": [
+      "1080p video trails the wired 2K models",
+      "Recharging is part of ownership unless you add a weatherproof cable",
+      "Included history is three hours of event-based video"
+    ],
+    "faqs": [
+      {
+        "_key": "google-nest-cam-battery-faq0",
+        "question": "Can it record continuously?",
+        "answer": "Google states that with Google Home Premium the camera streams video to the cloud; on battery alone, expect event-based recording rather than continuous capture."
+      },
+      {
+        "_key": "google-nest-cam-battery-faq1",
+        "question": "Is it suitable outdoors?",
+        "answer": "Yes. Google rates it IP54 and lists indoor or outdoor use, with a magnetic mount."
+      },
+      {
+        "_key": "google-nest-cam-battery-faq2",
+        "question": "What history is included?",
+        "answer": "Three hours of event-based video history; longer history requires Google Home Premium."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Video",
+        "value": "Up to 1080p at 30 fps, HDR, H.264"
+      },
+      {
+        "label": "Sensor",
+        "value": "2-megapixel colour sensor"
+      },
+      {
+        "label": "Field of view",
+        "value": "130 degrees diagonal, 16:9"
+      },
+      {
+        "label": "Zoom",
+        "value": "6x digital zoom"
+      },
+      {
+        "label": "Night vision",
+        "value": "Up to 6.10 m illumination, 6 infrared LEDs"
+      },
+      {
+        "label": "Weather resistance",
+        "value": "IP54"
+      },
+      {
+        "label": "Power",
+        "value": "Built-in rechargeable 6 Ah, 3.65V lithium-ion battery"
+      },
+      {
+        "label": "Weight",
+        "value": "398 g"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "-20 to 40 degrees C"
+      }
+    ],
+    "sources": [
+      {
+        "_key": "google-nest-cam-battery-src0",
+        "title": "Google Nest Cam (battery) official page",
+        "url": "https://store.google.com/gb/product/nest_cam_battery?hl=en-GB",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "google-nest-cam-battery-src1",
+        "title": "Google Nest Cam (battery) official tech specs",
+        "url": "https://store.google.com/gb/product/nest_cam_battery_specs?hl=en-GB",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "image": {
+      "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/Nest_Cam_battery_Outdoor_16x9.jpg",
+      "alt": "Google Nest Cam (battery) mounted outdoors",
+      "sourceUrl": "https://store.google.com/gb/product/nest_cam_battery?hl=en-GB"
+    }
+  },
+  {
+    "slug": "google-nest-cam-floodlight-wired",
+    "title": "Google Nest Cam with floodlight",
+    "brandSlug": "google-nest",
+    "productTypeSlug": "security-camera",
+    "modelNumber": "Unknown",
+    "summary": "We recommend the Nest Cam with floodlight where one hardwired fixture must replace an existing floodlight and watch a driveway or garden, because its two adjustable lights and 180-degree motion detection are the point of the product. Its 1080p camera is a generation behind Google's wired 2K cameras, so do not buy it for video quality alone.",
+    "ecosystems": [
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth Low Energy"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "Google Home app camera with built-in person, animal and vehicle alerts. It must be hardwired to 100-240V AC, 50/60 Hz, so it suits an existing floodlight circuit; professional installation may be required by local rules. Longer video history requires Google Home Premium.",
+    "setupRequirements": [
+      "Google Home app and Google account",
+      "Hardwired 100-240V AC, 50/60 Hz connection at the mounting point",
+      "Wi-Fi internet connection",
+      "Installation in line with local electrical rules"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick when the floodlight itself is the requirement",
+      "recommendation": "We would choose this over a plain camera only when bright, motion-triggered lighting is wanted at the same mounting point. If you already have lighting, the wired Outdoor 2nd gen gives 2K HDR video instead of 1080p.",
+      "bestFor": [
+        "Two adjustable floodlights, 2400 lumens maximum",
+        "180-degree floodlight motion detection up to 7.5 m",
+        "1080p HDR video with night vision and intelligent alerts"
+      ],
+      "notFor": [
+        "1080p video, behind the wired 2K Nest Cams",
+        "Must be hardwired; no battery or plug-in option",
+        "Included history is three hours of event-based video"
+      ]
+    },
+    "strengths": [
+      "Two adjustable floodlights, 2400 lumens maximum",
+      "180-degree floodlight motion detection up to 7.5 m",
+      "1080p HDR video with night vision and intelligent alerts"
+    ],
+    "considerations": [
+      "1080p video, behind the wired 2K Nest Cams",
+      "Must be hardwired; no battery or plug-in option",
+      "Included history is three hours of event-based video"
+    ],
+    "faqs": [
+      {
+        "_key": "google-nest-cam-floodlight-wired-faq0",
+        "question": "Does it plug in?",
+        "answer": "No. Google states it must be hardwired for power at 100-240V AC, 50/60 Hz."
+      },
+      {
+        "_key": "google-nest-cam-floodlight-wired-faq1",
+        "question": "How bright are the lights?",
+        "answer": "Two lights with adjustable brightness, 2400 lumens maximum at 4000K, per Google."
+      },
+      {
+        "_key": "google-nest-cam-floodlight-wired-faq2",
+        "question": "What history is included?",
+        "answer": "Three hours of event-based video history with clips up to five minutes; longer history requires Google Home Premium."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Video",
+        "value": "1080p HDR, 16:9 aspect ratio"
+      },
+      {
+        "label": "Sensor",
+        "value": "1/2.8-inch, 2-megapixel sensor"
+      },
+      {
+        "label": "Field of view",
+        "value": "130 degrees diagonal"
+      },
+      {
+        "label": "Zoom",
+        "value": "6x digital zoom"
+      },
+      {
+        "label": "Lighting",
+        "value": "Two adjustable lights, 2400 lumens maximum, 4000K"
+      },
+      {
+        "label": "Motion detection",
+        "value": "Camera 110 degrees up to 7.5 m; floodlight two sensors, 180 degrees up to 7.5 m"
+      },
+      {
+        "label": "Weather resistance",
+        "value": "IP54"
+      },
+      {
+        "label": "Power",
+        "value": "Hardwired 100-240V AC, 50/60 Hz"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "-20 to 40 degrees C"
+      }
+    ],
+    "sources": [
+      {
+        "_key": "google-nest-cam-floodlight-wired-src0",
+        "title": "Google Nest Cam with floodlight official page",
+        "url": "https://store.google.com/gb/product/nest_cam_floodlight?hl=en-GB",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "google-nest-cam-floodlight-wired-src1",
+        "title": "Google Nest Cam with floodlight official tech specs",
+        "url": "https://store.google.com/us/product/nest_cam_floodlight_specs?hl=en-US",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "image": {
+      "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Nest_Cam_with_Floodlight_US_SKU_night_close__.width-1300.jpg",
+      "alt": "Google Nest Cam with floodlight mounted outdoors at night",
+      "sourceUrl": "https://blog.google/products-and-platforms/devices/google-nest/nest-cam-floodlight-smarter-floodlight-your-home/"
+    }
+  },
+  {
+    "slug": "google-nest-doorbell-wired-3rd-gen",
+    "title": "Google Nest Doorbell (wired, 3rd gen)",
+    "brandSlug": "google-nest",
+    "productTypeSlug": "security-camera",
+    "modelNumber": "G6PPP",
+    "summary": "We recommend the Nest Doorbell (wired, 3rd gen) for US and Canadian homes with suitable doorbell wiring, because 2K HDR video and a 166-degree square view are built for seeing visitors and parcels together. It is not sold for the UK, and many homes will need a transformer upgrade before it can be installed.",
+    "ecosystems": [
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth Low Energy"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Google states this model is available in the US and Canada only. It requires a 16-24 VAC, 10-40 VA, 50/60 Hz doorbell transformer and a compatible chime; Google warns many homes need a transformer upgrade and advises professional help where requirements are not met. It fits the 2nd gen wired backplate. Longer history and Gemini features require Google Home Premium.",
+    "setupRequirements": [
+      "US or Canadian installation with compatible doorbell wiring",
+      "16-24 VAC, 10-40 VA, 50/60 Hz transformer",
+      "Google Home app, Google account and Wi-Fi",
+      "At least 3.3 Mbps connectivity for 2K resolution, per Google"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for wired doorbells in the US and Canada",
+      "recommendation": "We would choose the wired 3rd gen over the battery doorbell where wiring meets Google's transformer requirements, because constant power and 2K HDR remove charging and improve the view. UK buyers should not import it expecting local support; Google sells it for the US and Canada only.",
+      "bestFor": [
+        "2K HDR video with 166-degree diagonal, 1:1 view",
+        "Package, person, animal and vehicle alerts built in",
+        "IP65 weather resistance and constant wired power"
+      ],
+      "notFor": [
+        "US and Canada only; not a UK model",
+        "Many homes need a doorbell transformer upgrade",
+        "Included history is six hours of 10-second event previews"
+      ]
+    },
+    "strengths": [
+      "2K HDR video with 166-degree diagonal, 1:1 view",
+      "Package, person, animal and vehicle alerts built in",
+      "IP65 weather resistance and constant wired power"
+    ],
+    "considerations": [
+      "US and Canada only; not a UK model",
+      "Many homes need a doorbell transformer upgrade",
+      "Included history is six hours of 10-second event previews"
+    ],
+    "faqs": [
+      {
+        "_key": "google-nest-doorbell-wired-3rd-gen-faq0",
+        "question": "Is it available in the UK?",
+        "answer": "No. Google states the wired 3rd gen doorbell is available in the US and Canada only."
+      },
+      {
+        "_key": "google-nest-doorbell-wired-3rd-gen-faq1",
+        "question": "What wiring does it need?",
+        "answer": "A 16-24 VAC, 10-40 VA, 50/60 Hz doorbell transformer. Google advises professional help if your system does not meet the requirements."
+      },
+      {
+        "_key": "google-nest-doorbell-wired-3rd-gen-faq2",
+        "question": "What history is included?",
+        "answer": "Six hours of event video previews with clips up to 10 seconds; longer history requires Google Home Premium."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Video",
+        "value": "2K HDR"
+      },
+      {
+        "label": "Field of view",
+        "value": "166 degrees diagonal, 1:1 aspect ratio"
+      },
+      {
+        "label": "Alerts",
+        "value": "Built-in package, person, animal and vehicle alerts"
+      },
+      {
+        "label": "Included history",
+        "value": "6 hours of event video previews, clips up to 10 seconds"
+      },
+      {
+        "label": "Power",
+        "value": "16-24 VAC, 10-40 VA, 50/60 Hz doorbell transformer"
+      },
+      {
+        "label": "Weather resistance",
+        "value": "IP65"
+      },
+      {
+        "label": "Model number",
+        "value": "G6PPP"
+      },
+      {
+        "label": "Availability",
+        "value": "US and Canada only, per Google"
+      }
+    ],
+    "sources": [
+      {
+        "_key": "google-nest-doorbell-wired-3rd-gen-src0",
+        "title": "Google Nest Doorbell (wired, 3rd gen) official page",
+        "url": "https://store.google.com/product/nest_doorbell_wired_3rd_gen?hl=en-US",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "google-nest-doorbell-wired-3rd-gen-src1",
+        "title": "Nest doorbell transformer requirements - Google Help",
+        "url": "https://support.google.com/googlehome/answer/12628491",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "image": {
+      "url": "https://lh3.googleusercontent.com/8zBlyncXmo-Drto6HDXiHCA02Yti3QdioaPDh-MEO790juVJ7o_xvv3GDucUAtqdryiQC1goJyupkX43I6mryN2HKhZUfkrxxQ=s3000-w3000-e365-rw-v0-nu",
+      "alt": "Google Nest Doorbell (wired, 3rd gen)",
+      "sourceUrl": "https://store.google.com/product/nest_doorbell_wired_3rd_gen?hl=en-US"
+    }
+  },
+  {
+    "slug": "google-nest-thermostat",
+    "title": "Google Nest Thermostat",
+    "brandSlug": "google-nest",
+    "productTypeSlug": "smart-thermostat",
+    "modelNumber": "Unknown",
+    "summary": "We recommend the Nest Thermostat as the straightforward Google thermostat for North American 24V systems, because it covers heating and cooling essentials in the Google Home app without the Learning model's complexity. It is not compatible with the Nest Temperature Sensor, and some systems still need a C wire or Nest Power Connector.",
+    "ecosystems": [
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth Low Energy"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Google states it works with most 24V heating and cooling systems, including furnaces, air conditioners, boilers and heat pumps, and is designed to work without a common C wire in most homes. Google also notes some heating-only, cooling-only, zone-controlled and heat pump systems require a Nest Power Connector or C wire. It is not compatible with the Nest Temperature Sensor and is not a UK Heat Link model.",
+    "setupRequirements": [
+      "Compatible 24V heating and cooling system; check compatibility before buying",
+      "Google Home app and Google account",
+      "Wi-Fi internet connection",
+      "C wire or Nest Power Connector where Google's compatibility check requires one"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for simple North American heating and cooling control",
+      "recommendation": "We would choose the Nest Thermostat for a North American home that wants schedules and app control without room sensors. If hot and cold spots matter, choose a Learning Thermostat instead, because this model cannot use the Nest Temperature Sensor.",
+      "bestFor": [
+        "Works with most 24V heating and cooling systems, per Google",
+        "Designed to work without a C wire in most homes",
+        "Google Home app control with motion and humidity sensing"
+      ],
+      "notFor": [
+        "Not compatible with the Nest Temperature Sensor",
+        "Some systems require a C wire or Nest Power Connector",
+        "North American 24V model; not for UK Heat Link systems"
+      ]
+    },
+    "strengths": [
+      "Works with most 24V heating and cooling systems, per Google",
+      "Designed to work without a C wire in most homes",
+      "Google Home app control with motion and humidity sensing"
+    ],
+    "considerations": [
+      "Not compatible with the Nest Temperature Sensor",
+      "Some systems require a C wire or Nest Power Connector",
+      "North American 24V model; not for UK Heat Link systems"
+    ],
+    "faqs": [
+      {
+        "_key": "google-nest-thermostat-faq0",
+        "question": "Does it work without a C wire?",
+        "answer": "Google designs it to work without a common wire in most homes, but some systems require a Nest Power Connector or C wire, so check compatibility first."
+      },
+      {
+        "_key": "google-nest-thermostat-faq1",
+        "question": "Can it use room temperature sensors?",
+        "answer": "No. Google lists the Nest Thermostat as not compatible with the Nest Temperature Sensor."
+      },
+      {
+        "_key": "google-nest-thermostat-faq2",
+        "question": "Is it suitable for UK central heating?",
+        "answer": "No. This is a 24V North American model; UK systems use the Heat Link models instead."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Display",
+        "value": "2.4-inch QVGA IPS LCD, 240 x 320, mirrored glass lens"
+      },
+      {
+        "label": "Sensors",
+        "value": "Motion, temperature, humidity, capacitive touch, ambient light"
+      },
+      {
+        "label": "Connectivity",
+        "value": "802.11b/g/n 2.4 GHz and 802.11a/n 5 GHz Wi-Fi"
+      },
+      {
+        "label": "Power",
+        "value": "From HVAC system wires, with 2 AAA alkaline battery backup"
+      },
+      {
+        "label": "Compatibility",
+        "value": "Most 24V heating and cooling systems, per Google"
+      },
+      {
+        "label": "Dimensions",
+        "value": "84 mm diameter, 27.25 mm depth"
+      },
+      {
+        "label": "Weight",
+        "value": "139 g"
+      },
+      {
+        "label": "Room sensors",
+        "value": "Not compatible with Nest Temperature Sensor"
+      }
+    ],
+    "sources": [
+      {
+        "_key": "google-nest-thermostat-src0",
+        "title": "Google Nest Thermostat official tech specs",
+        "url": "https://store.google.com/us/product/nest_thermostat_specs?hl=en-US",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "google-nest-thermostat-src1",
+        "title": "Google Nest Thermostat official page",
+        "url": "https://store.google.com/ca/product/nest_thermostat?hl=en-GB",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "image": {
+      "url": "https://lh3.googleusercontent.com/Ze7tRA66qrSOg-TBEe5W6y1EZu5Tg3IV6UiaS8PuuaJmbbSq2nBypdmXWFL__KWUShgtdlwk0ZpwzLf6VsIyvRJDO8I8KgADIA=s0",
+      "alt": "Google Nest Thermostat",
+      "sourceUrl": "https://store.google.com/ca/product/nest_thermostat?hl=en-GB"
+    }
+  },
+  {
+    "slug": "google-nest-temperature-sensor-2nd-gen",
+    "title": "Google Nest Temperature Sensor (2nd gen)",
+    "brandSlug": "google-nest",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "Unknown",
+    "summary": "We recommend the Nest Temperature Sensor (2nd gen) only as an add-on to a compatible Learning Thermostat or Thermostat E, because it does nothing on its own but lets that thermostat prioritise the room you are actually in. It does not work with the standard Nest Thermostat, so check your thermostat model first.",
+    "ecosystems": [
+      "google-home"
+    ],
+    "protocols": [
+      "Bluetooth Low Energy"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Google requires a compatible, installed Nest thermostat: Nest Learning Thermostat (4th gen), Nest Learning Thermostat (3rd gen) or Nest Thermostat E. Up to six sensors per thermostat and 18 per home are supported. It is not compatible with the standard Nest Thermostat.",
+    "setupRequirements": [
+      "Compatible installed Nest Learning Thermostat (3rd or 4th gen) or Nest Thermostat E",
+      "Google Home app setup",
+      "Indoor placement on a wall or shelf",
+      "Replaceable CR2 3V lithium battery, included"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Buy it to fix a hot or cold room, not as a standalone sensor",
+      "recommendation": "We would add these sensors where a compatible thermostat sits in a hallway but comfort matters in a bedroom or nursery. We would not buy one for a standard Nest Thermostat or as a general temperature logger, because Google requires a compatible thermostat for it to work at all.",
+      "bestFor": [
+        "Lets a compatible thermostat prioritise a chosen room",
+        "Up to six sensors per thermostat, per Google",
+        "Battery life up to three years, per Google"
+      ],
+      "notFor": [
+        "Useless without a compatible Nest thermostat",
+        "Not compatible with the standard Nest Thermostat",
+        "Measures temperature only, not humidity or occupancy"
+      ]
+    },
+    "strengths": [
+      "Lets a compatible thermostat prioritise a chosen room",
+      "Up to six sensors per thermostat, per Google",
+      "Battery life up to three years, per Google"
+    ],
+    "considerations": [
+      "Useless without a compatible Nest thermostat",
+      "Not compatible with the standard Nest Thermostat",
+      "Measures temperature only, not humidity or occupancy"
+    ],
+    "faqs": [
+      {
+        "_key": "google-nest-temperature-sensor-2nd-gen-faq0",
+        "question": "Which thermostats does it work with?",
+        "answer": "Google lists the Nest Learning Thermostat (4th gen), Nest Learning Thermostat (3rd gen) and Nest Thermostat E."
+      },
+      {
+        "_key": "google-nest-temperature-sensor-2nd-gen-faq1",
+        "question": "Does it work with the Nest Thermostat?",
+        "answer": "No. Google lists the standard Nest Thermostat as not compatible with the Temperature Sensor."
+      },
+      {
+        "_key": "google-nest-temperature-sensor-2nd-gen-faq2",
+        "question": "How many can I add?",
+        "answer": "Up to six per connected thermostat and up to 18 per home, per Google."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Sensor",
+        "value": "Temperature"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Bluetooth Low Energy"
+      },
+      {
+        "label": "Power",
+        "value": "One replaceable CR2 3V lithium battery, included"
+      },
+      {
+        "label": "Battery life",
+        "value": "Up to 3 years, per Google"
+      },
+      {
+        "label": "Compatibility",
+        "value": "Nest Learning Thermostat 3rd/4th gen and Nest Thermostat E"
+      },
+      {
+        "label": "Limits",
+        "value": "Up to 6 per thermostat, 18 per home"
+      },
+      {
+        "label": "Dimensions",
+        "value": "55.4 mm diameter, 21.6 mm depth"
+      },
+      {
+        "label": "Weight",
+        "value": "37 g"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "0 to 40 degrees C, indoor use only"
+      }
+    ],
+    "sources": [
+      {
+        "_key": "google-nest-temperature-sensor-2nd-gen-src0",
+        "title": "Google Nest Temperature Sensor (2nd gen) official page",
+        "url": "https://store.google.com/ca/product/nest_temperature_sensor_2nd_gen?hl=en-GB",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "image": {
+      "url": "https://storage.googleapis.com/support-kms-prod/zLEgCEwQOoWhapLLUYvly8tnTHhy4NVBym0g",
+      "alt": "Google Nest Temperature Sensor (2nd gen)",
+      "sourceUrl": "https://store.google.com/ca/product/nest_temperature_sensor_2nd_gen?hl=en-GB"
+    }
+  },
+  {
+    "slug": "google-nest-learning-thermostat-3rd-gen",
+    "title": "Google Nest Learning Thermostat (3rd gen)",
+    "brandSlug": "google-nest",
+    "productTypeSlug": "smart-thermostat",
+    "modelNumber": "Unknown",
+    "summary": "We recommend the UK Nest Learning Thermostat (3rd gen) only while Google still sells it and only for compatible UK heating systems, because Google has said it will not launch new Nest thermostats in Europe and this model continues while supplies last. Existing owners keep app control and security updates, per Google, but new buyers should weigh that end-of-line status.",
+    "ecosystems": [
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "European model engineered for UK and European heating: it requires a Heat Link, controls heating and domestic hot water on selected systems, supports OpenTherm and works with combi, system and heat-only boilers, heat pumps and hydronic underfloor systems, per Google. It is not the North American 24V model. Google says the 3rd gen and Thermostat E continue to be sold in Europe while supplies last, with security updates and Nest and Home app control.",
+    "setupRequirements": [
+      "Compatible UK central heating system; check compatibility before buying",
+      "Heat Link installation at the boiler or wiring centre",
+      "Wi-Fi internet connection and Google account",
+      "Professional installation where local rules or system complexity require it"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Capable UK thermostat, but end-of-line in Europe",
+      "recommendation": "We would choose the Learning Thermostat (3rd gen) for a UK home that wants hot-water control and room-sensor support from Google today, with eyes open about its status. Google will not launch new Nest thermostats in Europe, so anyone wanting a long product roadmap should compare current European alternatives before committing.",
+      "bestFor": [
+        "Heating and domestic hot water control on selected UK systems",
+        "Heat Link with OpenTherm support",
+        "Works with Nest Temperature Sensors"
+      ],
+      "notFor": [
+        "Sold in Europe only while supplies last; no new European Nest thermostats planned",
+        "Requires Heat Link installation",
+        "Hot-water control depends on system compatibility"
+      ]
+    },
+    "strengths": [
+      "Heating and domestic hot water control on selected UK systems",
+      "Heat Link with OpenTherm support",
+      "Works with Nest Temperature Sensors"
+    ],
+    "considerations": [
+      "Sold in Europe only while supplies last; no new European Nest thermostats planned",
+      "Requires Heat Link installation",
+      "Hot-water control depends on system compatibility"
+    ],
+    "faqs": [
+      {
+        "_key": "google-nest-learning-thermostat-3rd-gen-faq0",
+        "question": "Is Google discontinuing it in Europe?",
+        "answer": "Google says it will no longer launch new Nest thermostats in Europe, and the 3rd gen continues to be sold while supplies last, with security updates and app control continuing."
+      },
+      {
+        "_key": "google-nest-learning-thermostat-3rd-gen-faq1",
+        "question": "Does it control hot water?",
+        "answer": "The European model controls heating and domestic hot water on selected systems; Google notes hot-water control depends on system compatibility."
+      },
+      {
+        "_key": "google-nest-learning-thermostat-3rd-gen-faq2",
+        "question": "Is it the same as the US model?",
+        "answer": "No. The European version requires a Heat Link and is engineered for European heating systems; the North American version uses 24V wiring without a Heat Link."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Display",
+        "value": "24-bit colour LCD, 480 x 480, 229 ppi"
+      },
+      {
+        "label": "Sensors",
+        "value": "Temperature, humidity, proximity, occupancy, ambient light"
+      },
+      {
+        "label": "Heating control",
+        "value": "Via Heat Link; heating and domestic hot water on selected systems"
+      },
+      {
+        "label": "Boiler compatibility",
+        "value": "Combi, system and heat-only boilers, heat pumps, hydronic underfloor, per Google"
+      },
+      {
+        "label": "OpenTherm",
+        "value": "Supported on the European model"
+      },
+      {
+        "label": "Heat Link power",
+        "value": "100-240V AC, 50/60 Hz input; 12V DC to thermostat"
+      },
+      {
+        "label": "Dimensions",
+        "value": "83 mm diameter assembled unit"
+      },
+      {
+        "label": "Weight",
+        "value": "243.7 g assembled unit"
+      },
+      {
+        "label": "Room sensors",
+        "value": "Works with Nest Temperature Sensor"
+      }
+    ],
+    "sources": [
+      {
+        "_key": "google-nest-learning-thermostat-3rd-gen-src0",
+        "title": "Google Nest Learning Thermostat (3rd gen) official tech specs",
+        "url": "https://store.google.com/gb/product/nest_learning_thermostat_3rd_gen_specs?hl=en-GB",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "google-nest-learning-thermostat-3rd-gen-src1",
+        "title": "Nest thermostat support changes for Europe - Google Help",
+        "url": "https://support.google.com/googlehome/thread/429613486/support-changes-to-our-earliest-generation-nest-learning-th",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "image": {
+      "url": "https://storage.googleapis.com/support-kms-prod/21741f30-0c43-48c8-ac5b-dfeb6e7dc25f",
+      "alt": "Google Nest Learning Thermostat (3rd gen)",
+      "sourceUrl": "https://store.google.com/gb/product/nest_learning_thermostat_3rd_gen?hl=en-GB"
+    }
+  },
+  {
+    "slug": "google-nest-thermostat-e",
+    "title": "Google Nest Thermostat E",
+    "brandSlug": "google-nest",
+    "productTypeSlug": "smart-thermostat",
+    "modelNumber": "Unknown",
+    "summary": "We recommend the UK Nest Thermostat E only while supplies last and only where its simpler Heat Link E installation fits the heating system, because Google will not launch new Nest thermostats in Europe. It remains a sensible Google option for UK heating today, but its end-of-line status should be part of the decision.",
+    "ecosystems": [
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "European model with Heat Link E connecting to the heating system to switch or modulate heat; Google states it is compatible with almost all central heating systems and to check compatibility. It works with the Nest Temperature Sensor. Google says the Thermostat E continues to be sold in Europe while supplies last, with security updates and Nest and Home app control. It is not the North American model.",
+    "setupRequirements": [
+      "Compatible UK central heating system; check compatibility before buying",
+      "Heat Link E installed where the current wired thermostat sits",
+      "Wi-Fi internet connection and Google account",
+      "Table or wall placement for the thermostat unit"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Simpler UK option, with the same end-of-line caveat",
+      "recommendation": "We would choose the Thermostat E where the Learning Thermostat's display and hot-water features are not needed and the Heat Link E can replace the existing wired thermostat. We would not choose it expecting future European Nest models to upgrade into; Google has closed that roadmap.",
+      "bestFor": [
+        "Heat Link E replaces the existing wired thermostat position",
+        "Thermostat unit can sit on a table or desk",
+        "Works with Nest Temperature Sensors"
+      ],
+      "notFor": [
+        "Sold in Europe only while supplies last; no new European Nest thermostats planned",
+        "Fewer features than the Learning Thermostat (3rd gen)",
+        "Compatibility still needs checking against your heating system"
+      ]
+    },
+    "strengths": [
+      "Heat Link E replaces the existing wired thermostat position",
+      "Thermostat unit can sit on a table or desk",
+      "Works with Nest Temperature Sensors"
+    ],
+    "considerations": [
+      "Sold in Europe only while supplies last; no new European Nest thermostats planned",
+      "Fewer features than the Learning Thermostat (3rd gen)",
+      "Compatibility still needs checking against your heating system"
+    ],
+    "faqs": [
+      {
+        "_key": "google-nest-thermostat-e-faq0",
+        "question": "Is Google discontinuing it in Europe?",
+        "answer": "Google says it will no longer launch new Nest thermostats in Europe, and the Thermostat E continues to be sold while supplies last, with security updates and app control continuing."
+      },
+      {
+        "_key": "google-nest-thermostat-e-faq1",
+        "question": "How does installation work?",
+        "answer": "Google says the Heat Link E goes where your current wired thermostat is, and the Thermostat E itself can be placed on a table or desk."
+      },
+      {
+        "_key": "google-nest-thermostat-e-faq2",
+        "question": "Can it use room sensors?",
+        "answer": "Yes. Google lists the Thermostat E as compatible with the Nest Temperature Sensor (2nd gen)."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Display",
+        "value": "Frosted display showing temperature up close"
+      },
+      {
+        "label": "Heating control",
+        "value": "Via Heat Link E, switching or modulating heat"
+      },
+      {
+        "label": "Compatibility",
+        "value": "Almost all central heating systems, per Google; check before buying"
+      },
+      {
+        "label": "Placement",
+        "value": "Table, desk or wall"
+      },
+      {
+        "label": "Room sensors",
+        "value": "Works with Nest Temperature Sensor"
+      },
+      {
+        "label": "App control",
+        "value": "Nest app and Google Home app, per Google"
+      },
+      {
+        "label": "Availability",
+        "value": "Europe while supplies last, per Google"
+      }
+    ],
+    "sources": [
+      {
+        "_key": "google-nest-thermostat-e-src0",
+        "title": "Google Nest Thermostat E official page",
+        "url": "https://store.google.com/gb/product/nest_thermostat_e?hl=en-GB",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "google-nest-thermostat-e-src1",
+        "title": "Nest thermostat support changes for Europe - Google Help",
+        "url": "https://support.google.com/googlehome/thread/429613486/support-changes-to-our-earliest-generation-nest-learning-th",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "image": {
+      "url": "https://lh3.googleusercontent.com/_hSx7g8WiFls25jVJIQvowxatmAse7T2YF3y2qkxQanEz-2cLCXw6i9TpG5sbr46d_SQ=w1520",
+      "alt": "Google Nest Thermostat E",
+      "sourceUrl": "https://store.google.com/gb/product/nest_thermostat_e?hl=en-GB"
+    }
+  },
+  {
+    "slug": "google-nest-protect-2nd-gen",
+    "title": "Google Nest Protect (2nd gen)",
+    "brandSlug": "google-nest",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "Unknown",
+    "summary": "We do not recommend buying a Nest Protect (2nd gen) as a new alarm today, because Google states sales of Nest Protect alarms have been discontinued and points owners of expiring units to a compatible replacement. Existing in-date units should be kept until their expiry; the CO sensor lasts up to 10 years from manufacture, so check the date on the unit.",
+    "ecosystems": [
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "802.15.4",
+      "Bluetooth Low Energy"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "Google states sales have been discontinued. Battery and wired models exist; the wired model needs mains wiring with battery backup. Regional certifications differ: Google lists EN 14604 and EN 50291-1 for Europe and UL standards for the US. Replace the alarm by its expiry date rather than relying on app features.",
+    "setupRequirements": [
+      "In-date unit; check manufacture and expiry dates before relying on it",
+      "Wi-Fi connection for phone alerts",
+      "Ceiling or wall placement per local smoke alarm guidance",
+      "Mains wiring for the wired model"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Discontinued: keep in-date units, replace expiring ones",
+      "recommendation": "We would not choose Nest Protect for a new installation because Google no longer sells it. If you already own one that is within its service life, its voice alerts and phone notifications remain useful; once it approaches expiry, follow Google's guidance toward a compatible replacement alarm.",
+      "bestFor": [
+        "Split-Spectrum smoke sensor with voice alerts",
+        "Carbon monoxide sensor with up to 10-year life from manufacture",
+        "Phone alerts and automatic self-testing, per Google"
+      ],
+      "notFor": [
+        "Sales discontinued by Google",
+        "CO sensor life is capped at up to 10 years from manufacture",
+        "Regional certification and wired or battery variants must match your home"
+      ]
+    },
+    "strengths": [
+      "Split-Spectrum smoke sensor with voice alerts",
+      "Carbon monoxide sensor with up to 10-year life from manufacture",
+      "Phone alerts and automatic self-testing, per Google"
+    ],
+    "considerations": [
+      "Sales discontinued by Google",
+      "CO sensor life is capped at up to 10 years from manufacture",
+      "Regional certification and wired or battery variants must match your home"
+    ],
+    "faqs": [
+      {
+        "_key": "google-nest-protect-2nd-gen-faq0",
+        "question": "Is Nest Protect still sold?",
+        "answer": "No. Google states sales of Nest Protect alarms have been discontinued and names a compatible replacement for expiring units."
+      },
+      {
+        "_key": "google-nest-protect-2nd-gen-faq1",
+        "question": "How long does it last?",
+        "answer": "Google states the electrochemical CO sensor lasts up to 10 years from the date of manufacture, so check the expiry date on your unit."
+      },
+      {
+        "_key": "google-nest-protect-2nd-gen-faq2",
+        "question": "What is the difference between models?",
+        "answer": "The battery model uses six AA lithium batteries; the wired model is mains powered with three AA backup batteries."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Sensors",
+        "value": "Split-Spectrum smoke, electrochemical CO, temperature, humidity, occupancy"
+      },
+      {
+        "label": "CO sensor life",
+        "value": "Up to 10 years from date of manufacture"
+      },
+      {
+        "label": "Battery model",
+        "value": "Six long-life AA lithium batteries"
+      },
+      {
+        "label": "Wired model",
+        "value": "Mains powered with three AA backup batteries"
+      },
+      {
+        "label": "Wireless",
+        "value": "802.11b/g/n 2.4 GHz Wi-Fi, 802.15.4, Bluetooth Low Energy"
+      },
+      {
+        "label": "Audio",
+        "value": "80 dB speaker at 1 m; 85 dB horn at 3 m"
+      },
+      {
+        "label": "Dimensions",
+        "value": "134 x 134 x 39.5 mm"
+      },
+      {
+        "label": "Weight",
+        "value": "379 g battery model; 375 g wired model"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "4 to 38 degrees C"
+      }
+    ],
+    "sources": [
+      {
+        "_key": "google-nest-protect-2nd-gen-src0",
+        "title": "Google Nest Protect official page",
+        "url": "https://store.google.com/ca/product/nest_protect_2nd_gen?hl=en-GB",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "google-nest-protect-2nd-gen-src1",
+        "title": "Google Nest Protect official tech specs",
+        "url": "https://store.google.com/gb/product/nest_protect_2nd_gen_specs?hl=en-GB",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "image": {
+      "url": "https://lh3.googleusercontent.com/1crGcadcAvCaM3vElrJMTYKSiFBXygmAJZaGGnNWb2G1Ag3SL9Oy4mYMuQR5oi_3Swc=c0xffffff-rj",
+      "alt": "Google Nest Protect (2nd gen) smoke and carbon monoxide alarm",
+      "sourceUrl": "https://store.google.com/ca/product/nest_protect_2nd_gen?hl=en-GB"
+    }
+  },
+  {
+    "slug": "google-nest-audio",
+    "title": "Google Nest Audio",
+    "brandSlug": "google-nest",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "Unknown",
+    "summary": "We recommend the Nest Audio for music-first rooms in an existing Google Home setup, because its woofer and tweeter remain the fuller-sounding option beside the Nest Mini. It is a Matter hub but has no Thread border router, so a new smart-home build should anchor on the Google Home Speaker, a Nest Hub or Nest Wifi Pro instead.",
+    "ecosystems": [
+      "google-home",
+      "matter"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth",
+      "Matter"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "Matter hub for Google Home, per Google's speaker comparison, but no Thread border router. It groups with other Nest speakers and displays for multi-room audio and pairs with a second Nest Audio for stereo. Advanced Gemini features require Google Home Premium.",
+    "setupRequirements": [
+      "Google Home app and Google account",
+      "Wi-Fi and internet connection",
+      "Mains power; no battery",
+      "A Thread border router elsewhere if you use Thread devices"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Keep for music; anchor new Thread homes elsewhere",
+      "recommendation": "We would choose Nest Audio where sound quality in one room matters most and a Thread border router already exists elsewhere. For a first smart-home hub we recommend the Google Home Speaker instead, because it adds Thread to the same Matter hub role.",
+      "bestFor": [
+        "75 mm woofer and 19 mm tweeter for fuller sound",
+        "Matter hub for Google Home",
+        "Stereo pairing and speaker groups"
+      ],
+      "notFor": [
+        "No Thread border router",
+        "Mains-powered only",
+        "Advanced Gemini features require Google Home Premium"
+      ]
+    },
+    "strengths": [
+      "75 mm woofer and 19 mm tweeter for fuller sound",
+      "Matter hub for Google Home",
+      "Stereo pairing and speaker groups"
+    ],
+    "considerations": [
+      "No Thread border router",
+      "Mains-powered only",
+      "Advanced Gemini features require Google Home Premium"
+    ],
+    "faqs": [
+      {
+        "_key": "google-nest-audio-faq0",
+        "question": "Is it a Matter hub?",
+        "answer": "Yes, Google lists Nest Audio as a Matter hub, but it has no Thread border router."
+      },
+      {
+        "_key": "google-nest-audio-faq1",
+        "question": "Can two form a stereo pair?",
+        "answer": "Yes, Google supports pairing two Nest Audio speakers for stereo and grouping speakers for multi-room audio."
+      },
+      {
+        "_key": "google-nest-audio-faq2",
+        "question": "Does it need a subscription?",
+        "answer": "Basic voice help and media playback are included; advanced Gemini features require Google Home Premium."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Speakers",
+        "value": "75 mm woofer and 19 mm tweeter"
+      },
+      {
+        "label": "Microphones",
+        "value": "3 far-field microphones"
+      },
+      {
+        "label": "Processor",
+        "value": "Quad-core A53 1.8 GHz"
+      },
+      {
+        "label": "Dimensions",
+        "value": "175 mm high x 124 mm wide x 78 mm deep"
+      },
+      {
+        "label": "Smart-home hub",
+        "value": "Matter hub; no Thread border router"
+      },
+      {
+        "label": "Power",
+        "value": "Mains powered, no battery"
+      },
+      {
+        "label": "Voice assistant",
+        "value": "Gemini for Home"
+      }
+    ],
+    "sources": [
+      {
+        "_key": "google-nest-audio-src0",
+        "title": "Google Nest and Home device specifications - Google Help",
+        "url": "https://support.google.com/googlehome/answer/7072284",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "google-nest-audio-src1",
+        "title": "Compare Nest speakers - Google Store",
+        "url": "https://store.google.com/gb/magazine/compare_speakers?hl=en-GB",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "image": {
+      "url": "https://lh3.googleusercontent.com/LoQk6gVvAFgEv1sb8qpFVBCBro3q5lF1yu73OPW5yX0pLQTfujtWjRFPEt0PY5hXrbE=s0",
+      "alt": "Google Nest Audio smart speaker",
+      "sourceUrl": "https://store.google.com/us/product/nest_audio?hl=en-US"
+    }
+  },
+  {
+    "slug": "google-nest-mini-2nd-gen",
+    "title": "Google Nest Mini (2nd gen)",
+    "brandSlug": "google-nest",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "Unknown",
+    "summary": "We recommend the Nest Mini (2nd gen) only as a small voice-control point in rooms where sound quality does not matter, because Google's newer Google Home Speaker offers a larger driver and a Thread border router that the Mini lacks. Existing Minis remain useful Matter hubs; new buyers should compare against the Home Speaker first.",
+    "ecosystems": [
+      "google-home",
+      "matter"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth",
+      "Matter"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "Matter hub for Google Home, per Google's speaker comparison, but no Thread border router. It groups with other Nest speakers and displays. Advanced Gemini features, including sound detection for smoke alarms and glass breaking, require Google Home Premium, per Google.",
+    "setupRequirements": [
+      "Google Home app and Google account",
+      "Wi-Fi and internet connection",
+      "Mains power via the supplied adapter; no battery",
+      "A Thread border router elsewhere if you use Thread devices"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Fine as a voice point; superseded as a hub",
+      "recommendation": "We would keep existing Nest Minis as bedroom or hallway voice points, and choose the Google Home Speaker for any new room where music or Thread devices matter. The Mini's 40 mm driver is the limiting factor Google itself highlights against its successor.",
+      "bestFor": [
+        "Compact design with wall-mount option",
+        "Matter hub for Google Home",
+        "Voice control, timers and speaker groups"
+      ],
+      "notFor": [
+        "40 mm driver; Google positions the Home Speaker as far stronger for bass",
+        "No Thread border router",
+        "Advanced Gemini and sound detection require Google Home Premium"
+      ]
+    },
+    "strengths": [
+      "Compact design with wall-mount option",
+      "Matter hub for Google Home",
+      "Voice control, timers and speaker groups"
+    ],
+    "considerations": [
+      "40 mm driver; Google positions the Home Speaker as far stronger for bass",
+      "No Thread border router",
+      "Advanced Gemini and sound detection require Google Home Premium"
+    ],
+    "faqs": [
+      {
+        "_key": "google-nest-mini-2nd-gen-faq0",
+        "question": "Is it a Matter hub?",
+        "answer": "Yes, Google lists the Nest Mini as a Matter hub, but it has no Thread border router."
+      },
+      {
+        "_key": "google-nest-mini-2nd-gen-faq1",
+        "question": "How does it compare with the Google Home Speaker?",
+        "answer": "Google lists a 40 mm driver for the Mini against 58 mm for the Home Speaker, which also adds a Thread border router."
+      },
+      {
+        "_key": "google-nest-mini-2nd-gen-faq2",
+        "question": "Does it need a subscription?",
+        "answer": "Basic voice help and media playback are included; advanced Gemini features require Google Home Premium."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Speaker",
+        "value": "40 mm full-range driver, 360-degree sound"
+      },
+      {
+        "label": "Microphones",
+        "value": "3 far-field microphones"
+      },
+      {
+        "label": "Lights",
+        "value": "4 LED lights on top"
+      },
+      {
+        "label": "Smart-home hub",
+        "value": "Matter hub; no Thread border router"
+      },
+      {
+        "label": "Weight",
+        "value": "180 g including captive cable"
+      },
+      {
+        "label": "Power",
+        "value": "Mains powered, no battery"
+      },
+      {
+        "label": "Voice assistant",
+        "value": "Gemini for Home"
+      }
+    ],
+    "sources": [
+      {
+        "_key": "google-nest-mini-2nd-gen-src0",
+        "title": "Google Nest and Home device specifications - Google Help",
+        "url": "https://support.google.com/googlehome/answer/7072284",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "google-nest-mini-2nd-gen-src1",
+        "title": "Compare Nest speakers - Google Store",
+        "url": "https://store.google.com/gb/magazine/compare_speakers?hl=en-GB",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "image": {
+      "url": "https://lh3.googleusercontent.com/7pq6Fhyz_qUGO8ORh6y0Bn6g7lRSBg3yHkNBXmt51g-mc2Viuv6LMjk4E0NXZGI7Rk4=c0xffffff-rj-sc0xffffffff",
+      "alt": "Google Nest Mini (2nd gen) smart speaker",
+      "sourceUrl": "https://store.google.com/de/product/google_nest_mini?hl=de"
+    }
+  }
+]

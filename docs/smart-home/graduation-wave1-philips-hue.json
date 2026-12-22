@@ -1,0 +1,2396 @@
+[
+  {
+    "slug": "philips-hue-bridge-pro",
+    "title": "Philips Hue Bridge Pro",
+    "brandSlug": "philips-hue",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": null,
+    "summary": "We recommend the Bridge Pro as the hub to buy for a Hue home that will grow, because it supports 150+ lights and 50+ accessories, connects by Ethernet or Wi-Fi, and adds MotionAware. For a small flat with a handful of bulbs, the standard Bridge still covers the essentials.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Zigbee",
+      "Matter",
+      "Wi-Fi",
+      "Ethernet"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "This is the hub itself: Hue lights and accessories connect to it over Zigbee, and it exposes them to Matter, Apple Home, Alexa, Google Home and SmartThings. Non-Hue Zigbee devices are not officially supported through a Hue Bridge, so treat third-party Zigbee compatibility as Unknown. Buy the regional version for your country so the power adapter plug matches.",
+    "setupRequirements": [
+      "Hue app account",
+      "Ethernet connection to router or Wi-Fi network",
+      "Mains socket with the regional power adapter",
+      "Hue lights or accessories to pair"
+    ],
+    "verdict": {
+      "stance": "recommended",
+      "headline": "Our pick for a growing Hue system",
+      "recommendation": "We recommend the Bridge Pro over the standard Bridge if you expect more than 50 lights, many accessories, or want MotionAware and Wi-Fi placement freedom.",
+      "bestFor": [
+        "Large Hue installations",
+        "MotionAware without separate indoor motion sensors",
+        "Homes without a spare Ethernet port near the hub"
+      ],
+      "notFor": [
+        "Small single-room Hue setups",
+        "Anyone expecting it to bridge non-Hue Zigbee brands officially"
+      ]
+    },
+    "strengths": [
+      "150+ lights and 50+ accessories",
+      "Ethernet or Wi-Fi router connection",
+      "MotionAware turns groups of lights into motion areas",
+      "Hue Sync and security integration",
+      "Zigbee Trust Centre encryption"
+    ],
+    "considerations": [
+      "MotionAware needs three or four lights in the same room to form a motion area",
+      "Regional power adapter plug must match your country",
+      "Capacity claims are Philips Hue's; exact scene and accessory limits vary by setup"
+    ],
+    "faqs": [
+      {
+        "_key": "philips-hue-bridge-pro-faq0",
+        "question": "Do I need a Bridge Pro or will the standard Bridge do?",
+        "answer": "Choose Bridge Pro for more than 50 lights, more than 12 accessories, Wi-Fi placement or MotionAware. Below that, the standard Bridge covers core Hue control."
+      },
+      {
+        "_key": "philips-hue-bridge-pro-faq1",
+        "question": "Does it need Ethernet?",
+        "answer": "No. Philips Hue states Bridge Pro connects to the router by Ethernet cable or Wi-Fi, unlike the standard Bridge which is Ethernet only."
+      },
+      {
+        "_key": "philips-hue-bridge-pro-faq2",
+        "question": "Does it support Matter?",
+        "answer": "Yes. The Bridge exposes connected Hue lights and accessories to Matter controllers; Philips Hue notes the Play HDMI sync box and the Tap dial switch dial do not support Matter."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Lights supported",
+        "value": "150+"
+      },
+      {
+        "label": "Accessories supported",
+        "value": "50+"
+      },
+      {
+        "label": "Scenes",
+        "value": "500 (Philips Hue claim)"
+      },
+      {
+        "label": "Network connection",
+        "value": "Ethernet or Wi-Fi"
+      },
+      {
+        "label": "Device protocol",
+        "value": "Zigbee"
+      },
+      {
+        "label": "Matter",
+        "value": "Yes, via Bridge"
+      },
+      {
+        "label": "MotionAware",
+        "value": "Yes; needs 3-4 lights per motion area"
+      },
+      {
+        "label": "Encryption",
+        "value": "AES-128 with Zigbee Trust Centre"
+      },
+      {
+        "label": "Power adapter",
+        "value": "Regional plug; check GB/US version"
+      },
+      {
+        "label": "Dimensions",
+        "value": "Unknown"
+      }
+    ],
+    "sources": [
+      {
+        "_key": "philips-hue-bridge-pro-src0",
+        "title": "Philips Hue Bridge Pro official page",
+        "url": "https://www.philips-hue.com/en-gb/p/hue-bridge-pro/8720169155091",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "philips-hue-bridge-pro-src1",
+        "title": "Philips Hue Bridge guide",
+        "url": "https://www.philips-hue.com/en-us/explore-hue/faq/controls/what-is-the-hue-bridge",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "image": {
+      "url": "https://www.assets.signify.com/is/image/Signify/8720169155091-929003582606-Hue-Bridge-UK-RTP?wid=800&hei=800&qlt=82",
+      "alt": "Philips Hue Bridge Pro",
+      "sourceUrl": "https://www.philips-hue.com/en-gb/p/hue-bridge-pro/8720169155091"
+    }
+  },
+  {
+    "slug": "philips-hue-play-gradient-lightstrip-65-inch",
+    "title": "Philips Hue Play Gradient Lightstrip 65 inch",
+    "brandSlug": "philips-hue",
+    "productTypeSlug": "smart-lighting",
+    "modelNumber": null,
+    "summary": "We recommend this cut-to-size gradient strip for a 65-inch class TV only as part of a sync setup, because the strip alone does not react to the picture: you also need a Hue Sync TV app, Hue screen sync or an HDMI sync box, and a Bridge for the full system. Check your TV size and regional plug before ordering.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Bluetooth",
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "Hue Bridge required for the full system and Matter/Apple Home/SmartThings exposure. Content sync additionally requires a compatible Hue Sync TV app, Hue screen sync or Hue Play HDMI sync box; the strip by itself is ambient lighting. This UK listing is 220-240 V, so do not import it into a 120 V country expecting the included supply to suit; buy the regional version. Bluetooth control is in-room only; a Hue Bridge is required for Matter, Apple Home, SmartThings, automations, accessories and full Hue features. Alexa and Google Home are the Bluetooth voice routes Philips Hue lists.",
+    "setupRequirements": [
+      "Hue Bridge",
+      "Hue Sync TV app, Hue screen sync or Hue Play HDMI sync box for content sync",
+      "TV up to 85 inches per Philips Hue UK listing",
+      "Mains socket with regional power supply",
+      "Included brackets; strip can be cut to size"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for TV sync, with the extra hardware priced in",
+      "recommendation": "We recommend it for Hue owners who will also run a sync source; without one, we would choose a simpler ambient strip instead.",
+      "bestFor": [
+        "Gradient wall-washing behind a large TV",
+        "Cut-to-size fit with included brackets",
+        "Chromasync colour matching with other Hue lights"
+      ],
+      "notFor": [
+        "Anyone expecting picture sync from the strip alone",
+        "TVs or regions where the plug and voltage do not match"
+      ]
+    },
+    "strengths": [
+      "RGBWWIC gradient effects",
+      "Cut to size for the TV",
+      "Deep dimming for dark scenes",
+      "Sync via TV app, screen sync or HDMI sync box"
+    ],
+    "considerations": [
+      "Sync device and Hue app required for content matching",
+      "Not extendable",
+      "UK version is 220-240 V and IP20 indoor only"
+    ],
+    "faqs": [
+      {
+        "_key": "philips-hue-play-gradient-lightstrip-65-inch-faq0",
+        "question": "Does it sync to my TV on its own?",
+        "answer": "No. Philips Hue states a sync device and the Hue app are required; use the Hue Sync TV app, Hue screen sync or an HDMI sync box."
+      },
+      {
+        "_key": "philips-hue-play-gradient-lightstrip-65-inch-faq1",
+        "question": "What TV size is it for?",
+        "answer": "Philips Hue UK lists this 65-inch model as suitable for TVs up to 85 inches and cuttable to size with included brackets."
+      },
+      {
+        "_key": "philips-hue-play-gradient-lightstrip-65-inch-faq2",
+        "question": "Can I extend it?",
+        "answer": "No. The official specification for this model lists extendibility as No."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "TV size",
+        "value": "65-inch model; suitable for TVs up to 85 inches (Philips Hue UK)"
+      },
+      {
+        "label": "Strip length",
+        "value": "2,500 mm"
+      },
+      {
+        "label": "Light technology",
+        "value": "RGBWWIC gradient"
+      },
+      {
+        "label": "Colour temperature",
+        "value": "1000-20000 K"
+      },
+      {
+        "label": "CRI",
+        "value": ">80"
+      },
+      {
+        "label": "Mains power (UK)",
+        "value": "220-240 V"
+      },
+      {
+        "label": "IP rating",
+        "value": "IP20, indoor dry location"
+      },
+      {
+        "label": "Extendable",
+        "value": "No"
+      },
+      {
+        "label": "Cuttable",
+        "value": "Yes"
+      },
+      {
+        "label": "Lumen output",
+        "value": "Unknown"
+      }
+    ],
+    "sources": [
+      {
+        "_key": "philips-hue-play-gradient-lightstrip-65-inch-src0",
+        "title": "Philips Hue Play Gradient Lightstrip 65 inch official page",
+        "url": "https://www.philips-hue.com/en-gb/p/lightstrips-philips-hue-play-gradient-lightstrip-65/8721103168320",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "philips-hue-play-gradient-lightstrip-65-inch-src1",
+        "title": "Signify official specification leaflet 8721103168320",
+        "url": "http://docs.signify.com/assets/Leaflet/Hue/en_GB/GB.en_GB.8721103168320.pdf",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "image": {
+      "url": "https://www.assets.signify.com/is/image/Signify/8721103168320-929004447602-Hue-Play-gradient-strip-light-65inch-UK-RTP?wid=800&hei=800&qlt=82",
+      "alt": "Philips Hue Play Gradient Lightstrip 65 inch",
+      "sourceUrl": "https://www.philips-hue.com/en-gb/p/lightstrips-philips-hue-play-gradient-lightstrip-65/8721103168320"
+    }
+  },
+  {
+    "slug": "philips-hue-lightstrip-plus",
+    "title": "Philips Hue Lightstrip Plus",
+    "brandSlug": "philips-hue",
+    "productTypeSlug": "smart-lighting",
+    "modelNumber": null,
+    "summary": "We recommend the Lightstrip Plus as the default Hue strip for shelves, cabinets and coves, because the 2 m base kit is bright, cuttable and extendable to 10 m with Lightstrip Plus extensions. It shows one colour at a time, so choose a gradient strip if you want multiple colours along the run.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Bluetooth",
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "Bridge optional for basic Bluetooth control; Hue Bridge required for Matter, Apple Home, SmartThings, automations and accessories. Extensions must be Lightstrip Plus V4 extensions; other Hue strips are not interchangeable. Check the regional power adapter plug, even though the supply itself is rated 100-240 V. Bluetooth control is in-room only; a Hue Bridge is required for Matter, Apple Home, SmartThings, automations, accessories and full Hue features. Alexa and Google Home are the Bluetooth voice routes Philips Hue lists.",
+    "setupRequirements": [
+      "Mains socket with included regional power supply",
+      "Hue app for Bluetooth control, or Hue Bridge for full features",
+      "Lightstrip Plus V4 1 m extensions if extending beyond 2 m",
+      "Clean dry indoor surface for adhesive mounting"
+    ],
+    "verdict": {
+      "stance": "recommended",
+      "headline": "Our pick for general-purpose Hue strip lighting",
+      "recommendation": "We recommend the Lightstrip Plus for most indoor accent runs, and a gradient model only where multi-colour effects are the point.",
+      "bestFor": [
+        "Under-cabinet and shelf lighting",
+        "Long runs up to 10 m with extensions",
+        "Bright functional accent light"
+      ],
+      "notFor": [
+        "Multi-colour gradient effects",
+        "Outdoor or wet locations"
+      ]
+    },
+    "strengths": [
+      "2 m base kit, extendable to 10 m",
+      "1,700 lm at 4000 K",
+      "Cuttable on marked lines",
+      "Bluetooth or Bridge control"
+    ],
+    "considerations": [
+      "Single colour at a time",
+      "IP20 indoor only",
+      "Extensions are model-specific"
+    ],
+    "faqs": [
+      {
+        "_key": "philips-hue-lightstrip-plus-faq0",
+        "question": "Can I extend it?",
+        "answer": "Yes, to 10 m total using Lightstrip Plus 1 m extensions. Philips Hue states it can only be extended with the Bluetooth-compatible Lightstrip Plus version."
+      },
+      {
+        "_key": "philips-hue-lightstrip-plus-faq1",
+        "question": "Do I need a Bridge?",
+        "answer": "Not for basic Bluetooth app control of up to 10 lights in a room. A Bridge unlocks automations, accessories, Matter, Apple Home and SmartThings."
+      },
+      {
+        "_key": "philips-hue-lightstrip-plus-faq2",
+        "question": "Can I cut it?",
+        "answer": "Yes, on the marked lines. A cut-off piece cannot simply be rejoined to another base unit."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Base length",
+        "value": "2 m"
+      },
+      {
+        "label": "Maximum length",
+        "value": "10 m with extensions"
+      },
+      {
+        "label": "Lumen output",
+        "value": "1,700 lm at 4000 K; 1,140 lm at 2700 K"
+      },
+      {
+        "label": "Colour temperature",
+        "value": "2000-6500 K"
+      },
+      {
+        "label": "Power",
+        "value": "20 W"
+      },
+      {
+        "label": "Mains power",
+        "value": "100-240 V, regional plug"
+      },
+      {
+        "label": "IP rating",
+        "value": "IP20, indoor"
+      },
+      {
+        "label": "Lifetime",
+        "value": "25,000 hours"
+      },
+      {
+        "label": "Material",
+        "value": "Silicone"
+      },
+      {
+        "label": "CRI",
+        "value": ">80"
+      }
+    ],
+    "sources": [
+      {
+        "_key": "philips-hue-lightstrip-plus-src0",
+        "title": "Signify official specification leaflet 8718699703585",
+        "url": "https://www.assets.signify.com/is/content/Signify/SG.en_SG.8718699703585",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "philips-hue-lightstrip-plus-src1",
+        "title": "Philips Hue lightstrips guide",
+        "url": "https://www.philips-hue.com/en-sg/products/smart-lightstrips",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "image": {
+      "url": "https://www.assets.signify.com/is/image/Signify/8718699703424-carousel-APP_04?wid=800&hei=800&qlt=82",
+      "alt": "Philips Hue Lightstrip Plus",
+      "sourceUrl": "https://www.assets.signify.com/is/content/Signify/SG.en_SG.8718699703585"
+    }
+  },
+  {
+    "slug": "philips-hue-go-portable-table-lamp",
+    "title": "Philips Hue Go Portable Table Lamp",
+    "brandSlug": "philips-hue",
+    "productTypeSlug": "smart-lighting",
+    "modelNumber": null,
+    "summary": "We recommend the Hue Go portable table lamp for light you move between rooms and the garden, because it is rechargeable, rated for outdoor use and works by Bluetooth or through a Bridge. Treat the up-to-48-hour battery claim as a dim-setting figure, not full-brightness runtime.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Bluetooth",
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "Bridge optional for Bluetooth control; Hue Bridge required for Matter, Apple Home, SmartThings and automations. The charging base is for indoor charging and the regional plug differs by country, so buy the GB or US version for your sockets. Bluetooth control is in-room only; a Hue Bridge is required for Matter, Apple Home, SmartThings, automations, accessories and full Hue features. Alexa and Google Home are the Bluetooth voice routes Philips Hue lists.",
+    "setupRequirements": [
+      "Included charging base and regional power adapter",
+      "Hue app for Bluetooth control, or Hue Bridge for full features",
+      "Indoor socket for charging"
+    ],
+    "verdict": {
+      "stance": "recommended",
+      "headline": "Our pick for movable Hue light",
+      "recommendation": "We recommend it where a fixed lamp cannot go: bedside, patio table and reading corner in one lamp.",
+      "bestFor": [
+        "Indoor-to-outdoor movable light",
+        "Up to 48 hours on a charge at dim settings",
+        "White and colour light with on-lamp control"
+      ],
+      "notFor": [
+        "Main room lighting",
+        "Leaving the charging base outdoors"
+      ]
+    },
+    "strengths": [
+      "Rechargeable with included charging base",
+      "IP54 lamp for outdoor use",
+      "370 lm at 2700 K, 530 lm at 4000 K",
+      "Bluetooth and Bridge compatible"
+    ],
+    "considerations": [
+      "Battery life falls sharply at higher brightness",
+      "Charging base must stay indoors",
+      "Accent brightness, not a ceiling-light replacement"
+    ],
+    "faqs": [
+      {
+        "_key": "philips-hue-go-portable-table-lamp-faq0",
+        "question": "How long does the battery last?",
+        "answer": "Philips Hue states up to 48 hours on a single charge; that is at dim settings, so expect far less at full brightness."
+      },
+      {
+        "_key": "philips-hue-go-portable-table-lamp-faq1",
+        "question": "Can I use it outdoors?",
+        "answer": "Yes, the lamp is rated IP54 and for outdoor use. Bring it back inside to charge on the included base."
+      },
+      {
+        "_key": "philips-hue-go-portable-table-lamp-faq2",
+        "question": "Do I need a Bridge?",
+        "answer": "No for Bluetooth control. A Bridge adds automations, accessories, Matter, Apple Home and SmartThings."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Lumen output",
+        "value": "370 lm at 2700 K; 530 lm at 4000 K"
+      },
+      {
+        "label": "Colour temperature",
+        "value": "2000-6500 K"
+      },
+      {
+        "label": "Battery",
+        "value": "Rechargeable; up to 48 hours at dim settings"
+      },
+      {
+        "label": "IP rating",
+        "value": "IP54 lamp; charging base indoor"
+      },
+      {
+        "label": "Power",
+        "value": "6 W; mains 100-240 V (US listing)"
+      },
+      {
+        "label": "Dimensions",
+        "value": "350 x 142 x 142 mm"
+      },
+      {
+        "label": "Weight",
+        "value": "1.277 kg"
+      },
+      {
+        "label": "Lifetime",
+        "value": "20,000 hours"
+      },
+      {
+        "label": "Material",
+        "value": "Metal with silicone grip"
+      },
+      {
+        "label": "CRI",
+        "value": "80 or above"
+      }
+    ],
+    "sources": [
+      {
+        "_key": "philips-hue-go-portable-table-lamp-src0",
+        "title": "Philips Hue Go portable table lamp official page",
+        "url": "https://www.philips-hue.com/en-us/p/hue-white-and-color-ambiance-go-portable-table-lamp/046677576448",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "philips-hue-go-portable-table-lamp-src1",
+        "title": "Signify official specification leaflet 046677576448",
+        "url": "https://www.assets.signify.com/is/content/Signify/US.en_US.046677576448",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "image": {
+      "url": "https://www.assets.signify.com/is/image/Signify/8719514404571-929003128401-Hue_Belle-portable-lamp-white-EU-UK-RTP?wid=800&hei=800&qlt=82",
+      "alt": "Philips Hue Go Portable Table Lamp",
+      "sourceUrl": "https://www.philips-hue.com/en-us/p/hue-white-and-color-ambiance-go-portable-table-lamp/046677576448"
+    }
+  },
+  {
+    "slug": "philips-hue-signe-gradient-floor-lamp",
+    "title": "Philips Hue Signe Gradient Floor Lamp",
+    "brandSlug": "philips-hue",
+    "productTypeSlug": "smart-lighting",
+    "modelNumber": null,
+    "summary": "We recommend the Signe gradient floor lamp as a statement accent for a living room or bedroom wall, because its slim column blends multiple colours into a gradient wash. It is a wall-washing accent first, so we would not rely on it as a room's only light.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Bluetooth",
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "Bridge optional for Bluetooth control; Hue Bridge required for Matter, Apple Home, SmartThings, automations and accessories. This is a mains lamp with a regional plug, so match the GB or US version to your sockets and place it facing a wall for the gradient effect. Bluetooth control is in-room only; a Hue Bridge is required for Matter, Apple Home, SmartThings, automations, accessories and full Hue features. Alexa and Google Home are the Bluetooth voice routes Philips Hue lists.",
+    "setupRequirements": [
+      "Mains socket with regional plug",
+      "Hue app for Bluetooth control, or Hue Bridge for full features",
+      "Wall behind the lamp for the gradient wash"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for gradient wall wash, not sole room light",
+      "recommendation": "We recommend the Signe where the gradient wall effect is the point, paired with other lights for general illumination.",
+      "bestFor": [
+        "Gradient colour wash on a wall",
+        "Slim floor-lamp footprint",
+        "Bedroom sunrise-style scenes"
+      ],
+      "notFor": [
+        "Sole lighting for a large room",
+        "Homes wanting a traditional shaded floor lamp"
+      ]
+    },
+    "strengths": [
+      "Blends white and coloured light in a gradient",
+      "Bluetooth and Bridge compatible",
+      "Instant wireless dimming",
+      "Slim black or white designs"
+    ],
+    "considerations": [
+      "Accent positioning matters; it paints the wall behind it",
+      "Regional plug must match",
+      "Exact lumen output varies by colour temperature"
+    ],
+    "faqs": [
+      {
+        "_key": "philips-hue-signe-gradient-floor-lamp-faq0",
+        "question": "Does it need a Bridge?",
+        "answer": "No for Bluetooth app control. A Bridge unlocks automations, accessories, Matter, Apple Home and SmartThings."
+      },
+      {
+        "_key": "philips-hue-signe-gradient-floor-lamp-faq1",
+        "question": "Where should it go?",
+        "answer": "Facing a wall, so the gradient light washes across it; Philips Hue designs Signe lamps to paint the wall behind them."
+      },
+      {
+        "_key": "philips-hue-signe-gradient-floor-lamp-faq2",
+        "question": "Is it bright enough alone?",
+        "answer": "Philips Hue lists 1,800 lm at 2700 K and 2,550 lm at 4000 K for the fixture, but as a directional wall wash we still recommend pairing it with general room lighting."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Height",
+        "value": "145.8 cm"
+      },
+      {
+        "label": "Base footprint",
+        "value": "11.1 x 11.1 cm"
+      },
+      {
+        "label": "Cable length",
+        "value": "2 m"
+      },
+      {
+        "label": "Lumen output",
+        "value": "1,800 lm at 2700 K; 2,550 lm at 4000 K"
+      },
+      {
+        "label": "Colour temperature",
+        "value": "2000-6500 K"
+      },
+      {
+        "label": "Light type",
+        "value": "White and colour gradient"
+      },
+      {
+        "label": "Control",
+        "value": "Bluetooth or Hue Bridge"
+      },
+      {
+        "label": "Lifespan",
+        "value": "About 10 years (Philips Hue)"
+      },
+      {
+        "label": "IP rating",
+        "value": "Unknown"
+      },
+      {
+        "label": "Power",
+        "value": "Unknown"
+      }
+    ],
+    "sources": [
+      {
+        "_key": "philips-hue-signe-gradient-floor-lamp-src0",
+        "title": "Philips Hue Signe gradient floor lamp official page",
+        "url": "https://www.philips-hue.com/en-gb/p/hue-white-and-colour-ambiance-signe-gradient-floor-lamp/8718696176283",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "image": {
+      "url": "https://www.assets.signify.com/is/image/Signify/8718696176283-915005987801-Hue_Gradient-Signe-floor-black-UK-RTP-TRN?wid=800&hei=800&qlt=82",
+      "alt": "Philips Hue Signe Gradient Floor Lamp",
+      "sourceUrl": "https://www.philips-hue.com/en-gb/p/hue-white-and-colour-ambiance-signe-gradient-floor-lamp/8718696176283"
+    }
+  },
+  {
+    "slug": "philips-hue-bloom-table-lamp",
+    "title": "Philips Hue Bloom Table Lamp",
+    "brandSlug": "philips-hue",
+    "productTypeSlug": "smart-lighting",
+    "modelNumber": null,
+    "summary": "We recommend the Bloom as a small plug-in accent for a shelf or behind a TV, because it casts a coloured wash without taking up lamp space. At 500 lm it is mood lighting, so we would not choose it for reading or task light.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Bluetooth",
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "Bridge optional for Bluetooth control; Hue Bridge required for Matter, Apple Home, SmartThings and automations. It plugs into a socket with a regional adapter (Type C and Type G on the UK listing), so check the plug for your country. Bluetooth control is in-room only; a Hue Bridge is required for Matter, Apple Home, SmartThings, automations, accessories and full Hue features. Alexa and Google Home are the Bluetooth voice routes Philips Hue lists.",
+    "setupRequirements": [
+      "Mains socket with regional power adapter",
+      "Hue app for Bluetooth control, or Hue Bridge for full features",
+      "Shelf or surface facing a wall for indirect light"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for a compact colour accent",
+      "recommendation": "We recommend the Bloom for indirect colour on a wall, and a brighter lamp where you need usable light.",
+      "bestFor": [
+        "Shelf and sideboard accent light",
+        "Behind-TV colour wash",
+        "Small footprint"
+      ],
+      "notFor": [
+        "Reading or task lighting",
+        "Portable or battery use"
+      ]
+    },
+    "strengths": [
+      "Compact plug-in design",
+      "White and colour light",
+      "Bluetooth instant control",
+      "Bridge unlocks full Hue features"
+    ],
+    "considerations": [
+      "500 lm accent output only",
+      "Mains powered, not portable",
+      "IP20 indoor only"
+    ],
+    "faqs": [
+      {
+        "_key": "philips-hue-bloom-table-lamp-faq0",
+        "question": "Do I need a Bridge?",
+        "answer": "No for Bluetooth control in one room. Add a Bridge for automations, accessories, Matter, Apple Home and SmartThings."
+      },
+      {
+        "_key": "philips-hue-bloom-table-lamp-faq1",
+        "question": "How bright is it?",
+        "answer": "Philips Hue lists 500 lm at 4000 K and 460 lm at 2700 K, which suits accent rather than task lighting."
+      },
+      {
+        "_key": "philips-hue-bloom-table-lamp-faq2",
+        "question": "Is it battery powered?",
+        "answer": "No. It plugs into a socket with the included regional adapter."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Lumen output",
+        "value": "500 lm at 4000 K; 460 lm at 2700 K"
+      },
+      {
+        "label": "Colour temperature",
+        "value": "2000-6500 K"
+      },
+      {
+        "label": "Power",
+        "value": "6 W"
+      },
+      {
+        "label": "Dimensions",
+        "value": "101 x 126 x 129 mm"
+      },
+      {
+        "label": "Cable length",
+        "value": "2 m"
+      },
+      {
+        "label": "IP rating",
+        "value": "IP20, indoor"
+      },
+      {
+        "label": "Lifetime",
+        "value": "25,000 hours"
+      },
+      {
+        "label": "Plug (UK listing)",
+        "value": "Type C and Type G adapters"
+      },
+      {
+        "label": "CRI",
+        "value": ">80"
+      },
+      {
+        "label": "Weight",
+        "value": "0.452 kg"
+      }
+    ],
+    "sources": [
+      {
+        "_key": "philips-hue-bloom-table-lamp-src0",
+        "title": "Philips Hue Bloom table lamp official page",
+        "url": "https://www.philips-hue.com/en-gb/p/hue-white-and-colour-ambiance-bloom-table-lamp/8718699770983",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "philips-hue-bloom-table-lamp-src1",
+        "title": "Signify official specification leaflet 8718699770983",
+        "url": "https://www.assets.signify.com/is/content/Signify/GB.en_GB.8718699770983",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "image": {
+      "url": "https://www.assets.signify.com/is/image/Signify/929002376501_p2-APP?wid=800&hei=800&qlt=82",
+      "alt": "Philips Hue Bloom Table Lamp",
+      "sourceUrl": "https://www.philips-hue.com/en-gb/p/hue-white-and-colour-ambiance-bloom-table-lamp/8718699770983"
+    }
+  },
+  {
+    "slug": "philips-hue-play-light-bar",
+    "title": "Philips Hue Play Light Bar",
+    "brandSlug": "philips-hue",
+    "productTypeSlug": "smart-lighting",
+    "modelNumber": null,
+    "summary": "We recommend the Play light bar for behind-TV and desk accent light in an existing Hue system, because one power supply can run up to three bars and the mounts suit upright, horizontal or TV-back placement. A Hue Bridge is required, so we would not buy it as a standalone Bluetooth light.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "Hue Bridge required. Philips Hue lists this bar as Bridge-required, so do not plan on Bluetooth-only control; Matter, Apple Home, Alexa, Google Home and SmartThings come through the Bridge. The included power supply supports up to three Play light bars. Check the regional plug on the power supply.",
+    "setupRequirements": [
+      "Hue Bridge",
+      "Mains socket with included regional power supply",
+      "Included mounts for upright, horizontal or TV-back placement"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for Hue owners, not a standalone light",
+      "recommendation": "We recommend it inside a Bridge-based Hue system, especially in pairs or threes on one power supply.",
+      "bestFor": [
+        "Behind-TV accent light",
+        "Desk and shelf colour wash",
+        "Expanding to three bars on one supply"
+      ],
+      "notFor": [
+        "Bluetooth-only setups without a Bridge",
+        "Outdoor use"
+      ]
+    },
+    "strengths": [
+      "Power supply connects up to three bars",
+      "Upright, horizontal or TV-back mounting",
+      "White and colour light",
+      "Instant wireless dimming via Hue system"
+    ],
+    "considerations": [
+      "Hue Bridge required",
+      "Single bar is an accent, not room lighting",
+      "IP20 indoor only"
+    ],
+    "faqs": [
+      {
+        "_key": "philips-hue-play-light-bar-faq0",
+        "question": "Does it work without a Bridge?",
+        "answer": "No. Philips Hue states a Philips Hue Bridge is required for the Play light bar."
+      },
+      {
+        "_key": "philips-hue-play-light-bar-faq1",
+        "question": "How many bars per power supply?",
+        "answer": "The included power supply can connect up to three Play light bars."
+      },
+      {
+        "_key": "philips-hue-play-light-bar-faq2",
+        "question": "How bright is one bar?",
+        "answer": "Philips Hue lists 500 lm at 4000 K and 490 lm at 2700 K per bar."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Lumen output",
+        "value": "500 lm at 4000 K; 490 lm at 2700 K"
+      },
+      {
+        "label": "Colour temperature",
+        "value": "2000-6500 K"
+      },
+      {
+        "label": "Power",
+        "value": "6.6 W per bar"
+      },
+      {
+        "label": "Length",
+        "value": "254 mm"
+      },
+      {
+        "label": "Cable length",
+        "value": "2 m"
+      },
+      {
+        "label": "IP rating",
+        "value": "IP20, indoor"
+      },
+      {
+        "label": "Lifetime",
+        "value": "25,000 hours"
+      },
+      {
+        "label": "Bars per power supply",
+        "value": "Up to 3"
+      },
+      {
+        "label": "Bridge",
+        "value": "Required"
+      },
+      {
+        "label": "Mounting",
+        "value": "Upright, horizontal or TV back with included mounts"
+      }
+    ],
+    "sources": [
+      {
+        "_key": "philips-hue-play-light-bar-src0",
+        "title": "Philips Hue Play light bar official page",
+        "url": "https://www.philips-hue.com/en-us/p/hue-white-and-color-ambiance-play-light-bar-single-pack/7820130U7",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "philips-hue-play-light-bar-src1",
+        "title": "Signify official specification leaflet 78201/31/U7",
+        "url": "https://www.assets.signify.com/is/content/Signify/CA.en_CA.7820131U7",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "image": {
+      "url": "https://www.assets.signify.com/is/image/Signify/7820330U7-Carousel-AlternativeProduct-APP-03?wid=800&hei=800&qlt=82",
+      "alt": "Philips Hue Play Light Bar",
+      "sourceUrl": "https://www.philips-hue.com/en-us/p/hue-white-and-color-ambiance-play-light-bar-single-pack/7820130U7"
+    }
+  },
+  {
+    "slug": "philips-hue-dimmer-switch",
+    "title": "Philips Hue Dimmer Switch",
+    "brandSlug": "philips-hue",
+    "productTypeSlug": "smart-dimmer",
+    "modelNumber": null,
+    "summary": "We recommend the Dimmer Switch as the default physical control for a Hue room, because it dims, toggles scenes and mounts on a wall or magnetic surface with no wiring. Full room and zone control needs a Bridge, which is how we would use it.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "Hue Bridge required for full functionality: Philips Hue states a Bridge is required for this latest model, and with a Bridge it can control up to 50 Hue lights in up to two Rooms or a Zone. Standalone direct-to-light control exists but is limited, so treat ecosystem control (Matter, Apple Home, Alexa, Google Home, SmartThings) as Bridge-dependent. Indoor use only.",
+    "setupRequirements": [
+      "Hue Bridge for full functionality",
+      "Hue lights to control",
+      "Wall or magnetic surface for mounting, or use as a remote",
+      "CR2032 battery (latest generation with Hue logo button)"
+    ],
+    "verdict": {
+      "stance": "recommended",
+      "headline": "Our pick for everyday Hue room control",
+      "recommendation": "We recommend one per main room in a Bridge-based system, so guests are not dependent on the app.",
+      "bestFor": [
+        "Wall control without wiring",
+        "Scene toggling by time of day",
+        "Remote control anywhere in the home"
+      ],
+      "notFor": [
+        "Outdoor mounting",
+        "Controlling non-Hue lights directly"
+      ]
+    },
+    "strengths": [
+      "No-wire installation",
+      "Smooth dimming",
+      "Battery powered",
+      "Mounts on walls or magnetic surfaces",
+      "Scene access from the switch"
+    ],
+    "considerations": [
+      "Full features need a Bridge",
+      "Indoor use only",
+      "Battery type depends on generation; latest uses CR2032"
+    ],
+    "faqs": [
+      {
+        "_key": "philips-hue-dimmer-switch-faq0",
+        "question": "Does it need a Bridge?",
+        "answer": "Philips Hue states a Bridge is required for the latest model. With a Bridge it controls up to 50 lights in up to two Rooms or a Zone; standalone mode is limited to direct light control."
+      },
+      {
+        "_key": "philips-hue-dimmer-switch-faq1",
+        "question": "What battery does it use?",
+        "answer": "The newer generation with the Philips Hue logo on the front button uses a CR2032 coin cell; the older generation uses CR2450."
+      },
+      {
+        "_key": "philips-hue-dimmer-switch-faq2",
+        "question": "Can I use it outdoors?",
+        "answer": "No. Philips Hue states dimmer switches are made for indoor use only, though they can control outdoor Hue lights from inside."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Power",
+        "value": "Battery; CR2032 on latest generation"
+      },
+      {
+        "label": "Installation",
+        "value": "No-wire; wall or magnetic mount"
+      },
+      {
+        "label": "Control with Bridge",
+        "value": "Up to 50 Hue lights, up to two Rooms or a Zone"
+      },
+      {
+        "label": "Bridge",
+        "value": "Required for full functionality"
+      },
+      {
+        "label": "Use",
+        "value": "Indoor only"
+      },
+      {
+        "label": "Dimming",
+        "value": "Smooth wireless dimming"
+      },
+      {
+        "label": "Scenes",
+        "value": "Toggle scenes and time-of-day light"
+      },
+      {
+        "label": "Dimensions",
+        "value": "Unknown"
+      },
+      {
+        "label": "Battery life",
+        "value": "Unknown"
+      },
+      {
+        "label": "IP rating",
+        "value": "Unknown"
+      }
+    ],
+    "sources": [
+      {
+        "_key": "philips-hue-dimmer-switch-src0",
+        "title": "Philips Hue Dimmer Switch official page",
+        "url": "https://www.philips-hue.com/en-gb/p/hue-dimmer-switch-latest-model/8719514274617",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "philips-hue-dimmer-switch-src1",
+        "title": "Philips Hue dimmer switch support",
+        "url": "https://www.philips-hue.com/en-us/explore-hue/blog/dimmer-switch-installation",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "image": {
+      "url": "https://www.assets.signify.com/is/image/Signify/hue_dimmerswitch_v2_p1?wid=800&hei=800&qlt=82",
+      "alt": "Philips Hue Dimmer Switch",
+      "sourceUrl": "https://www.philips-hue.com/en-gb/p/hue-dimmer-switch-latest-model/8719514274617"
+    }
+  },
+  {
+    "slug": "philips-hue-tap-dial-switch",
+    "title": "Philips Hue Tap Dial Switch",
+    "brandSlug": "philips-hue",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": null,
+    "summary": "We recommend the Tap dial switch where one control point must run several rooms, because its buttons cover up to three Rooms or a Zone and the dial gives fine dimming. Note the dial itself does not support Matter, so Matter-only households should check what will be exposed.",
+    "ecosystems": [
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "Hue Bridge required for full features, including turning off all lights in a Room, Zone or house. Philips Hue states the dial on the Tap dial switch does not support Matter, so we do not list Matter for this product; Apple Home, Alexa, Google Home and SmartThings control comes through the Bridge. Indoor use; mount on a wall or magnetic surface or use as a remote.",
+    "setupRequirements": [
+      "Hue Bridge for full functionality",
+      "Hue lights in up to three Rooms or a Zone",
+      "Wall or magnetic surface, or use as a remote",
+      "CR2032 coin-cell battery"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for multi-room control, with a Matter caveat",
+      "recommendation": "We recommend it for Bridge-based Hue homes that want button-plus-dial control, not for Matter-first setups.",
+      "bestFor": [
+        "Controlling up to three Rooms from one switch",
+        "Dial dimming with speed-sensitive response",
+        "Scene cycling per button"
+      ],
+      "notFor": [
+        "Matter-only control of the dial",
+        "Single-light rooms where a Dimmer Switch is simpler"
+      ]
+    },
+    "strengths": [
+      "Buttons for up to three Rooms or a Zone",
+      "Rotating dial for dimming",
+      "No-wire, battery powered",
+      "Wall, magnetic or remote use"
+    ],
+    "considerations": [
+      "Dial does not support Matter",
+      "Full features need a Bridge",
+      "CR2032 battery replacements"
+    ],
+    "faqs": [
+      {
+        "_key": "philips-hue-tap-dial-switch-faq0",
+        "question": "Does it support Matter?",
+        "answer": "Philips Hue states the dial on the Tap dial switch does not support Matter, so we do not list Matter for this product."
+      },
+      {
+        "_key": "philips-hue-tap-dial-switch-faq1",
+        "question": "Does it need a Bridge?",
+        "answer": "A Bridge unlocks the full feature set, including switching off a whole Room, Zone or house. Philips Hue lists a Bridge as required on the product page."
+      },
+      {
+        "_key": "philips-hue-tap-dial-switch-faq2",
+        "question": "What battery does it use?",
+        "answer": "A CR2032 coin-cell battery, replaced from the compartment on the back."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Rooms controlled",
+        "value": "Up to three Rooms or a Zone"
+      },
+      {
+        "label": "Dial",
+        "value": "Dims and brightens; faster turn, faster change"
+      },
+      {
+        "label": "Power",
+        "value": "Battery; CR2032"
+      },
+      {
+        "label": "Installation",
+        "value": "No-wire; wall or magnetic mount"
+      },
+      {
+        "label": "Bridge",
+        "value": "Required for full functionality"
+      },
+      {
+        "label": "Matter",
+        "value": "Dial does not support Matter"
+      },
+      {
+        "label": "Colours",
+        "value": "Black or white"
+      },
+      {
+        "label": "Dimensions",
+        "value": "Unknown"
+      },
+      {
+        "label": "Battery life",
+        "value": "Unknown"
+      },
+      {
+        "label": "IP rating",
+        "value": "Unknown"
+      }
+    ],
+    "sources": [
+      {
+        "_key": "philips-hue-tap-dial-switch-src0",
+        "title": "Philips Hue Tap dial switch official page",
+        "url": "https://www.philips-hue.com/en-gb/p/hue-tap-dial-switch/8719514440937",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "philips-hue-tap-dial-switch-src1",
+        "title": "Philips Hue and Matter",
+        "url": "https://www.philips-hue.com/en-my/explore-hue/works-with/matter",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "image": {
+      "url": "https://www.assets.signify.com/is/image/Signify/8719514440937-929003500201-Philips-Hue-Tap-dial-switch-EU-Black-RTP?wid=800&hei=800&qlt=82",
+      "alt": "Philips Hue Tap Dial Switch",
+      "sourceUrl": "https://www.philips-hue.com/en-gb/p/hue-tap-dial-switch/8719514440937"
+    }
+  },
+  {
+    "slug": "philips-hue-motion-sensor",
+    "title": "Philips Hue Motion Sensor",
+    "brandSlug": "philips-hue",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": null,
+    "summary": "We recommend the indoor Motion sensor for hallways, bathrooms and stairs, because its daylight sensor stops lights firing when the room is already bright and day/night settings keep night trips gentle. A Hue Bridge is required.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "Hue Bridge required: Philips Hue states this product requires a connection to the Hue Bridge. It triggers Hue lights through the Bridge; ecosystem exposure (Matter, Apple Home, Alexa, Google Home, SmartThings) is via the Bridge. Indoor use only; for outdoors choose the Outdoor sensor.",
+    "setupRequirements": [
+      "Hue Bridge",
+      "Hue lights to trigger",
+      "Indoor wall, ceiling or shelf placement",
+      "Battery (included in typical packs; check regional box)"
+    ],
+    "verdict": {
+      "stance": "recommended",
+      "headline": "Our pick for indoor Hue automation",
+      "recommendation": "We recommend it wherever lights should come on by themselves indoors, with daylight sensing to avoid wasteful triggering.",
+      "bestFor": [
+        "Hallways, bathrooms and stairs",
+        "Day and night light settings",
+        "Daylight-aware triggering"
+      ],
+      "notFor": [
+        "Outdoor placement",
+        "Setups without a Hue Bridge"
+      ]
+    },
+    "strengths": [
+      "Integrated daylight sensor",
+      "Battery powered and wireless",
+      "Day and night scenes",
+      "Adjustable sensitivity and duration in the app"
+    ],
+    "considerations": [
+      "Hue Bridge required",
+      "Indoor only",
+      "Battery replacement roughly every two years or more"
+    ],
+    "faqs": [
+      {
+        "_key": "philips-hue-motion-sensor-faq0",
+        "question": "Does it need a Bridge?",
+        "answer": "Yes. Philips Hue states the motion sensor requires a connection to the Hue Bridge."
+      },
+      {
+        "_key": "philips-hue-motion-sensor-faq1",
+        "question": "Will it turn lights on in daylight?",
+        "answer": "The integrated daylight sensor can prevent triggering when there is enough daylight, and sensitivity is adjustable in the Hue app."
+      },
+      {
+        "_key": "philips-hue-motion-sensor-faq2",
+        "question": "How long does the battery last?",
+        "answer": "Philips Hue states a minimum of two years, with battery status shown in the app."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Sensor type",
+        "value": "Indoor motion with daylight sensing"
+      },
+      {
+        "label": "Power",
+        "value": "Battery; minimum two-year life (Philips Hue)"
+      },
+      {
+        "label": "Bridge",
+        "value": "Required"
+      },
+      {
+        "label": "Day/night settings",
+        "value": "Separate day and night light behaviour"
+      },
+      {
+        "label": "Duration",
+        "value": "Adjustable; one minute to one hour per Philips Hue guide"
+      },
+      {
+        "label": "Mounting",
+        "value": "Shelf, wall or ceiling"
+      },
+      {
+        "label": "Colour",
+        "value": "White"
+      },
+      {
+        "label": "Material",
+        "value": "Synthetic"
+      },
+      {
+        "label": "Detection range",
+        "value": "Unknown"
+      },
+      {
+        "label": "IP rating",
+        "value": "Unknown"
+      }
+    ],
+    "sources": [
+      {
+        "_key": "philips-hue-motion-sensor-src0",
+        "title": "Philips Hue Motion sensor official page",
+        "url": "https://www.philips-hue.com/en-sg/p/hue-motion-sensor/8719514342149",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "philips-hue-motion-sensor-src1",
+        "title": "Philips Hue motion sensor guide",
+        "url": "https://www.philips-hue.com/en-ca/products/smart-light-accessories/what-can-you-do-with-philips-hue-motion-sensor",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "image": {
+      "url": "https://www.assets.signify.com/is/image/Signify/8719514342125-929003067501-Philips-Hue_Motion-Sensor-EU-APP-TRN_01?wid=800&hei=800&qlt=82",
+      "alt": "Philips Hue Motion Sensor",
+      "sourceUrl": "https://www.philips-hue.com/en-sg/p/hue-motion-sensor/8719514342149"
+    }
+  },
+  {
+    "slug": "philips-hue-outdoor-sensor",
+    "title": "Philips Hue Outdoor Sensor",
+    "brandSlug": "philips-hue",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": null,
+    "summary": "We recommend the Outdoor sensor for paths, driveways and gardens with Hue outdoor lights, because it is weatherproof, battery powered and has a dusk-to-dawn sensor so lights only fire when it is dark. A Hue Bridge is required.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "Hue Bridge required to trigger Hue lights and for ecosystem exposure through the Bridge (Matter, Apple Home, Alexa, Google Home, SmartThings). It is IP54 weatherproof for outdoor placement; the indoor Motion sensor is not a substitute outside.",
+    "setupRequirements": [
+      "Hue Bridge",
+      "Hue outdoor lights to trigger",
+      "Outdoor mounting position covering the approach area",
+      "Two AAA batteries"
+    ],
+    "verdict": {
+      "stance": "recommended",
+      "headline": "Our pick for outdoor Hue automation",
+      "recommendation": "We recommend it for security and convenience lighting outside, paired with Hue outdoor fixtures.",
+      "bestFor": [
+        "Paths, driveways and gardens",
+        "Dusk-to-dawn aware triggering",
+        "Wireless outdoor placement"
+      ],
+      "notFor": [
+        "Indoor rooms where the smaller indoor sensor fits better",
+        "Setups without a Hue Bridge"
+      ]
+    },
+    "strengths": [
+      "IP54 weatherproof",
+      "Battery powered and wireless",
+      "Integrated dusk-to-dawn sensor",
+      "Automates outdoor Hue lights"
+    ],
+    "considerations": [
+      "Hue Bridge required",
+      "AAA batteries to replace",
+      "Placement determines coverage; range figure Unknown"
+    ],
+    "faqs": [
+      {
+        "_key": "philips-hue-outdoor-sensor-faq0",
+        "question": "Does it need a Bridge?",
+        "answer": "Yes. Philips Hue states the outdoor sensor requires a connection to the Hue Bridge to trigger your lights."
+      },
+      {
+        "_key": "philips-hue-outdoor-sensor-faq1",
+        "question": "Is it weatherproof?",
+        "answer": "Yes. Philips Hue rates it IP54, protected against water splashed from any direction."
+      },
+      {
+        "_key": "philips-hue-outdoor-sensor-faq2",
+        "question": "What batteries does it use?",
+        "answer": "Two AAA batteries, per Philips Hue support."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Sensor type",
+        "value": "Outdoor motion with dusk-to-dawn sensing"
+      },
+      {
+        "label": "IP rating",
+        "value": "IP54"
+      },
+      {
+        "label": "Power",
+        "value": "Battery; two AAA"
+      },
+      {
+        "label": "Bridge",
+        "value": "Required"
+      },
+      {
+        "label": "Installation",
+        "value": "Wireless outdoor mounting"
+      },
+      {
+        "label": "Daylight sensing",
+        "value": "Integrated dusk-to-dawn sensor"
+      },
+      {
+        "label": "Colour",
+        "value": "Unknown"
+      },
+      {
+        "label": "Detection range",
+        "value": "Unknown"
+      },
+      {
+        "label": "Battery life",
+        "value": "Unknown"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "Unknown"
+      }
+    ],
+    "sources": [
+      {
+        "_key": "philips-hue-outdoor-sensor-src0",
+        "title": "Philips Hue Outdoor sensor official page",
+        "url": "https://www.philips-hue.com/en-gb/p/-/8719514342262",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "philips-hue-outdoor-sensor-src1",
+        "title": "Philips Hue motion sensor guide",
+        "url": "https://www.philips-hue.com/en-ca/products/smart-light-accessories/what-can-you-do-with-philips-hue-motion-sensor",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "image": {
+      "url": "https://www.assets.signify.com/is/image/Signify/8718699625474%20EU-Carousel-MainProduct-RTP_01?wid=800&hei=800&qlt=82",
+      "alt": "Philips Hue Outdoor Sensor",
+      "sourceUrl": "https://www.philips-hue.com/en-gb/p/-/8719514342262"
+    }
+  },
+  {
+    "slug": "philips-hue-smart-button",
+    "title": "Philips Hue Smart Button",
+    "brandSlug": "philips-hue",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": null,
+    "summary": "We recommend the Smart button as a simple one-press control for a bedside, desk or doorway, because it triggers scenes by time of day, cycles selections and dims on press-and-hold. A Hue Bridge is required, and this larger latest model is indoor IP20.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "Hue Bridge required: Philips Hue states a Bridge is required for the Smart button. Ecosystem exposure (Matter, Apple Home, Alexa, Google Home, SmartThings) is through the Bridge. The latest model is IP20 indoor only, unlike the earlier IP44 Smart button, so do not mount this version outdoors.",
+    "setupRequirements": [
+      "Hue Bridge",
+      "Hue lights or automations to trigger",
+      "CR2032 button-cell battery"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for one-press Hue control indoors",
+      "recommendation": "We recommend it for simple scene and automation triggering, and the Dimmer Switch where you want dedicated dimming buttons.",
+      "bestFor": [
+        "Bedside and desk scene control",
+        "Starting automations with one press",
+        "Press-and-hold dimming"
+      ],
+      "notFor": [
+        "Outdoor mounting of this IP20 model",
+        "Setups without a Hue Bridge"
+      ]
+    },
+    "strengths": [
+      "Triggers scenes by time of day or cycles a selection",
+      "Press and hold to dim and brighten",
+      "Can start an automation",
+      "Battery powered, 45 mm diameter"
+    ],
+    "considerations": [
+      "Hue Bridge required",
+      "Latest model is IP20 indoor only",
+      "One button means fewer direct controls than a Dimmer Switch"
+    ],
+    "faqs": [
+      {
+        "_key": "philips-hue-smart-button-faq0",
+        "question": "Does it need a Bridge?",
+        "answer": "Yes. Philips Hue states a Bridge is required for the Smart button."
+      },
+      {
+        "_key": "philips-hue-smart-button-faq1",
+        "question": "What battery does it use?",
+        "answer": "A CR2032 button-cell battery."
+      },
+      {
+        "_key": "philips-hue-smart-button-faq2",
+        "question": "Can I use it outdoors?",
+        "answer": "No for this latest model: Philips Hue states it is IP20 and made for indoor use only, unlike the earlier IP44 version."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Diameter",
+        "value": "45 mm"
+      },
+      {
+        "label": "Power",
+        "value": "Battery; CR2032"
+      },
+      {
+        "label": "Bridge",
+        "value": "Required"
+      },
+      {
+        "label": "IP rating",
+        "value": "IP20, indoor only (latest model)"
+      },
+      {
+        "label": "Actions",
+        "value": "Press for scenes/automations; press and hold to dim"
+      },
+      {
+        "label": "Controls",
+        "value": "Any Hue light via Bridge"
+      },
+      {
+        "label": "Colour",
+        "value": "White (UK listing)"
+      },
+      {
+        "label": "Battery life",
+        "value": "Unknown"
+      },
+      {
+        "label": "Mounting",
+        "value": "Unknown"
+      },
+      {
+        "label": "Weight",
+        "value": "Unknown"
+      }
+    ],
+    "sources": [
+      {
+        "_key": "philips-hue-smart-button-src0",
+        "title": "Philips Hue Smart button official page",
+        "url": "https://www.philips-hue.com/en-gb/p/smart-button-smart-button/8721103038616",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "philips-hue-smart-button-src1",
+        "title": "Philips Hue Smart button support",
+        "url": "https://www.philips-hue.com/en-ca/support/product/smart-button/100021",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "image": {
+      "url": "https://www.assets.signify.com/is/image/Signify/8721103038616-929004582201-Hue-Smart-button-white-EU-RTP?wid=800&hei=800&qlt=82",
+      "alt": "Philips Hue Smart Button",
+      "sourceUrl": "https://www.philips-hue.com/en-gb/p/smart-button-smart-button/8721103038616"
+    }
+  },
+  {
+    "slug": "philips-hue-secure-wired-camera",
+    "title": "Philips Hue Secure Wired Camera",
+    "brandSlug": "philips-hue",
+    "productTypeSlug": "security-camera",
+    "modelNumber": null,
+    "summary": "We recommend the Secure wired camera for Hue households that want camera alerts tied into their lights, because it adds 1080p live view, motion alerts and light alarms in the Hue app. It is not an Apple Home camera, and video history and smarter alerts need a Secure plan, so check those two points first.",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "Bridge optional for basic camera use over Wi-Fi; a Hue Bridge and Hue lights are required for light alarms and full security integration. Philips Hue support states Secure cameras work with Alexa, Google Assistant and SmartThings for live view, and Apple Home and HomeKit Secure Video are not supported, so we do not list Apple Home or Matter. The camera is IP65 but the power supply is IP20 and must stay dry; buy the regional plug version.",
+    "setupRequirements": [
+      "Wi-Fi network (2.4 GHz and 5 GHz)",
+      "Mains socket for the IP20 power supply, kept dry",
+      "Hue app account",
+      "Hue Bridge and Hue lights for light alarms",
+      "Secure plan for video history and advanced alerts"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for Hue-linked security, with plan and Apple caveats",
+      "recommendation": "We recommend it inside a Hue system; for Apple Home recording or plan-free history, choose a different camera.",
+      "bestFor": [
+        "Hue light and sound alarms",
+        "1080p live stream with motion alerts",
+        "End-to-end encryption"
+      ],
+      "notFor": [
+        "Apple Home or HomeKit Secure Video households",
+        "Anyone unwilling to pay for a Secure plan for history"
+      ]
+    },
+    "strengths": [
+      "1080p HD video, 141.2-degree field of view",
+      "IP65 camera with wall mount included",
+      "Two-way talk and sound alarm",
+      "Works without a Bridge for basic use"
+    ],
+    "considerations": [
+      "Apple Home not supported",
+      "Video history and smart alerts need a Secure plan",
+      "Power supply is IP20 and must stay dry"
+    ],
+    "faqs": [
+      {
+        "_key": "philips-hue-secure-wired-camera-faq0",
+        "question": "Does it need a Bridge?",
+        "answer": "No for basic camera use over Wi-Fi. A Bridge and Hue lights are needed for light alarms and the full security feature set."
+      },
+      {
+        "_key": "philips-hue-secure-wired-camera-faq1",
+        "question": "Does it work with Apple Home?",
+        "answer": "No. Philips Hue support states Apple Home and HomeKit Secure Video are not supported; Alexa, Google Assistant and SmartThings live view are supported."
+      },
+      {
+        "_key": "philips-hue-secure-wired-camera-faq2",
+        "question": "Do I need a subscription?",
+        "answer": "Live view and motion alerts work without one, but video history, activity zones and smarter alerts are Secure plan features after the trial."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Video resolution",
+        "value": "1080p HD"
+      },
+      {
+        "label": "Field of view",
+        "value": "141.2 degrees"
+      },
+      {
+        "label": "IP rating",
+        "value": "IP65 camera; IP20 power supply"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Wi-Fi 2.4 GHz and 5 GHz; Zigbee"
+      },
+      {
+        "label": "Audio",
+        "value": "Two-way talk; 78 dB sound alarm"
+      },
+      {
+        "label": "Night vision",
+        "value": "Yes, infrared LED"
+      },
+      {
+        "label": "Power",
+        "value": "Mains 100-240 V via adapter; regional plug"
+      },
+      {
+        "label": "Encryption",
+        "value": "End-to-end encryption"
+      },
+      {
+        "label": "Mounting",
+        "value": "Wall mount included"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "-20 C to 45 C"
+      }
+    ],
+    "sources": [
+      {
+        "_key": "philips-hue-secure-wired-camera-src0",
+        "title": "Philips Hue Secure wired camera official page",
+        "url": "https://www.philips-hue.com/en-gb/p/hue-secure-wired-camera/8719514492875",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "philips-hue-secure-wired-camera-src1",
+        "title": "Signify official specification leaflet 8719514492875",
+        "url": "https://www.assets.signify.com/is/content/Signify/GB.en_GB.8719514492875",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "image": {
+      "url": "https://www.assets.signify.com/is/image/Signify/8719514492714-929003562503-Hue-Secure-Cam-Wired-Black-UK-RTP?wid=800&hei=800&qlt=82",
+      "alt": "Philips Hue Secure Wired Camera",
+      "sourceUrl": "https://www.philips-hue.com/en-gb/p/hue-secure-wired-camera/8719514492875"
+    }
+  },
+  {
+    "slug": "philips-hue-secure-contact-sensor",
+    "title": "Philips Hue Secure Contact Sensor",
+    "brandSlug": "philips-hue",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": null,
+    "summary": "We recommend the Secure contact sensor for doors, windows, cabinets and safes in a Hue system, because it sends alerts and can turn lights on when opened. A Hue Bridge is required, and it is an indoor IP20 sensor.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "Hue Bridge required: Philips Hue states a Bridge is required for the Secure contact sensor. Alerts, light triggers and ecosystem exposure through the Bridge (Matter, Apple Home, Alexa, Google Home, SmartThings) depend on that Bridge connection. Keep sensor and magnet within the 2 cm mounting distance and indoors (IP20).",
+    "setupRequirements": [
+      "Hue Bridge",
+      "Door, window, cabinet or safe with room for sensor and magnet within 2 cm",
+      "Included adhesive backing, or screws (not included)",
+      "CR2 battery"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for opening alerts in a Hue home",
+      "recommendation": "We recommend it where an opening alert or light trigger matters, inside a Bridge-based Hue system.",
+      "bestFor": [
+        "Door and window opening alerts",
+        "Cabinet and safe monitoring",
+        "Triggering lights when opened"
+      ],
+      "notFor": [
+        "Outdoor gates or wet locations",
+        "Setups without a Hue Bridge"
+      ]
+    },
+    "strengths": [
+      "Adhesive mounting included",
+      "Real-time notifications",
+      "Can turn on Hue lights when opened",
+      "Two-year battery life claim"
+    ],
+    "considerations": [
+      "Hue Bridge required",
+      "IP20 indoor only",
+      "Magnet alignment within 2 cm matters"
+    ],
+    "faqs": [
+      {
+        "_key": "philips-hue-secure-contact-sensor-faq0",
+        "question": "Does it need a Bridge?",
+        "answer": "Yes. Philips Hue states a Bridge is required for the Secure contact sensor."
+      },
+      {
+        "_key": "philips-hue-secure-contact-sensor-faq1",
+        "question": "Where can I put it?",
+        "answer": "On doors, windows, cabinets and safes with the included adhesive backing, keeping sensor and magnet within 2 cm."
+      },
+      {
+        "_key": "philips-hue-secure-contact-sensor-faq2",
+        "question": "What battery does it use?",
+        "answer": "A CR2 battery, with a two-year battery lifetime per Philips Hue specifications."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Sensor type",
+        "value": "Contact (open/close)"
+      },
+      {
+        "label": "Battery",
+        "value": "CR2; two-year lifetime"
+      },
+      {
+        "label": "Bridge",
+        "value": "Required"
+      },
+      {
+        "label": "IP rating",
+        "value": "IP20, indoor"
+      },
+      {
+        "label": "Dimensions",
+        "value": "70 x 22 x 20 mm"
+      },
+      {
+        "label": "Magnet distance",
+        "value": "Within 2 cm"
+      },
+      {
+        "label": "Mounting",
+        "value": "Adhesive tape included; screws not included"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "-20 C to 45 C"
+      },
+      {
+        "label": "Colour",
+        "value": "White"
+      },
+      {
+        "label": "Weight",
+        "value": "28 g sensor; 6 g magnet"
+      }
+    ],
+    "sources": [
+      {
+        "_key": "philips-hue-secure-contact-sensor-src0",
+        "title": "Philips Hue Secure contact sensor official page",
+        "url": "https://www.philips-hue.com/en-us/p/hue-secure-contact-sensor/046677580995",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "philips-hue-secure-contact-sensor-src1",
+        "title": "Signify official specification leaflet 046677580995",
+        "url": "https://www.assets.signify.com/is/content/Signify/US.en_US.046677580995",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "image": {
+      "url": "https://www.assets.signify.com/is/image/Signify/046677580995-929003563901-PIM?wid=800&hei=800&qlt=82",
+      "alt": "Philips Hue Secure Contact Sensor",
+      "sourceUrl": "https://www.philips-hue.com/en-us/p/hue-secure-contact-sensor/046677580995"
+    }
+  },
+  {
+    "slug": "philips-hue-play-hdmi-sync-box-8k",
+    "title": "Philips Hue Play HDMI Sync Box 8K",
+    "brandSlug": "philips-hue",
+    "productTypeSlug": "home-automation-device",
+    "modelNumber": null,
+    "summary": "We recommend the Play HDMI sync box 8K for gamers and home-cinema Hue owners, because it syncs up to 10 colour-capable Hue lights to HDMI sources at 8K 60Hz and 4K 120Hz over HDMI 2.1. It needs a Bridge for the entertainment area and does not support Matter.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "Hue Bridge required to create an Entertainment area and sync up to 10 colour-capable Hue lights; Philips Hue notes that without a Bridge only one compatible Hue strip light can sync. Philips Hue states the Play HDMI sync box does not support Matter. Sources must connect by HDMI, so built-in TV apps will not sync through this box; use a Hue Sync TV app route for those. Check the regional power adapter.",
+    "setupRequirements": [
+      "Hue Bridge",
+      "Up to 10 colour-capable Hue lights",
+      "HDMI sources and TV with HDMI 2.1 for 8K 60Hz or 4K 120Hz",
+      "Wi-Fi network and Hue app",
+      "Mains socket with regional adapter"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for HDMI-source light sync",
+      "recommendation": "We recommend it for console, streamer and Blu-ray setups; for built-in TV apps, choose the Hue Sync TV app route instead.",
+      "bestFor": [
+        "4K 120Hz gaming light sync",
+        "8K 60Hz home cinema",
+        "Up to four HDMI devices"
+      ],
+      "notFor": [
+        "Syncing built-in TV apps through HDMI",
+        "Matter-based control"
+      ]
+    },
+    "strengths": [
+      "HDMI 2.1 certified",
+      "8K 60Hz and 4K 120Hz sync",
+      "Up to 10 Hue lights",
+      "Connect up to four HDMI devices"
+    ],
+    "considerations": [
+      "Hue Bridge required for entertainment areas",
+      "No Matter support",
+      "Only HDMI-connected sources sync"
+    ],
+    "faqs": [
+      {
+        "_key": "philips-hue-play-hdmi-sync-box-8k-faq0",
+        "question": "Does it need a Bridge?",
+        "answer": "Yes for an Entertainment area with up to 10 lights. Philips Hue notes that without a Bridge you can sync one compatible Hue strip light."
+      },
+      {
+        "_key": "philips-hue-play-hdmi-sync-box-8k-faq1",
+        "question": "Will it sync my TV's built-in apps?",
+        "answer": "No. It syncs HDMI-connected devices such as consoles, streamers and set-top boxes; built-in apps need a Hue Sync TV app route."
+      },
+      {
+        "_key": "philips-hue-play-hdmi-sync-box-8k-faq2",
+        "question": "Does it support Matter?",
+        "answer": "No. Philips Hue states the Play HDMI sync box does not support Matter."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "HDMI",
+        "value": "HDMI 2.1 certified"
+      },
+      {
+        "label": "Maximum sync",
+        "value": "8K at 60Hz; 4K at 120Hz"
+      },
+      {
+        "label": "HDMI devices",
+        "value": "Up to 4"
+      },
+      {
+        "label": "Lights synced",
+        "value": "Up to 10 colour-capable Hue lights with Bridge"
+      },
+      {
+        "label": "Bridge",
+        "value": "Required for Entertainment area"
+      },
+      {
+        "label": "Matter",
+        "value": "Not supported"
+      },
+      {
+        "label": "Colour",
+        "value": "Black"
+      },
+      {
+        "label": "Dimensions",
+        "value": "Unknown"
+      },
+      {
+        "label": "Power",
+        "value": "Unknown; regional adapter"
+      },
+      {
+        "label": "VRR support",
+        "value": "Unknown"
+      }
+    ],
+    "sources": [
+      {
+        "_key": "philips-hue-play-hdmi-sync-box-8k-src0",
+        "title": "Philips Hue Play HDMI sync box 8K official page",
+        "url": "https://www.philips-hue.com/en-us/p/hue-play-hdmi-sync-box-8k/046677579753",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "philips-hue-play-hdmi-sync-box-8k-src1",
+        "title": "Philips Hue sync guide",
+        "url": "https://www.philips-hue.com/en-us/explore-hue/blog/connect-hue-sync-with-netflix",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "image": {
+      "url": "https://www.assets.signify.com/is/image/Signify/046677579753-929003499602-Philips-Hue-Sync-Box-gen-2-NAM-DPP_01?wid=800&hei=800&qlt=82",
+      "alt": "Philips Hue Play HDMI Sync Box 8K",
+      "sourceUrl": "https://www.philips-hue.com/en-us/p/hue-play-hdmi-sync-box-8k/046677579753"
+    }
+  },
+  {
+    "slug": "philips-hue-white-ambiance-a19-60w",
+    "title": "Philips Hue White Ambiance A19 60W",
+    "brandSlug": "philips-hue",
+    "productTypeSlug": "smart-lighting",
+    "modelNumber": null,
+    "summary": "We recommend this A19 White ambiance bulb for US E26 lamps where warm-to-cool white is enough, because it gives 806 lm with Bluetooth control now and full Hue features through a Bridge. It has no colour, and the E26 fitting and US listing make it the wrong import for UK B22 or E27 homes.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Bluetooth",
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Fitting is A19 shape with E26 screw base for the US market; check your lamp holder before ordering and do not force it into E27 or B22 fittings. Bridge optional for Bluetooth control; Hue Bridge required for Matter, Apple Home, SmartThings and automations. Bluetooth control is in-room only; a Hue Bridge is required for Matter, Apple Home, SmartThings, automations, accessories and full Hue features. Alexa and Google Home are the Bluetooth voice routes Philips Hue lists.",
+    "setupRequirements": [
+      "E26 screw lamp holder",
+      "Hue app for Bluetooth control, or Hue Bridge for full features",
+      "US mains supply for this listing"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for US E26 warm-to-cool white",
+      "recommendation": "We recommend it for US E26 fittings where colour is not needed, and the White and colour version where it is.",
+      "bestFor": [
+        "Bedrooms and living rooms needing tunable white",
+        "Bluetooth start with Bridge upgrade path",
+        "806 lm general lighting"
+      ],
+      "notFor": [
+        "UK B22 or E27 fittings",
+        "Anyone wanting colour light"
+      ]
+    },
+    "strengths": [
+      "Warm-to-cool white light",
+      "Up to 806 lm, 60 W equivalent class",
+      "Bluetooth instant control",
+      "Bridge unlocks full Hue features"
+    ],
+    "considerations": [
+      "No colour output",
+      "E26 US fitting only on this listing",
+      "Full features need a Bridge"
+    ],
+    "faqs": [
+      {
+        "_key": "philips-hue-white-ambiance-a19-60w-faq0",
+        "question": "What fitting is it?",
+        "answer": "A19 shape with an E26 screw base, sold for the US market. Check your holder; it is not a UK B22 or E27 bulb."
+      },
+      {
+        "_key": "philips-hue-white-ambiance-a19-60w-faq1",
+        "question": "Does it do colour?",
+        "answer": "No. White ambiance means warm-to-cool white light only."
+      },
+      {
+        "_key": "philips-hue-white-ambiance-a19-60w-faq2",
+        "question": "Do I need a Bridge?",
+        "answer": "No for Bluetooth control in one room. A Bridge adds automations, accessories, Matter, Apple Home and SmartThings."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Shape and fitting",
+        "value": "A19, E26 screw"
+      },
+      {
+        "label": "Lumen output",
+        "value": "Up to 806 lm"
+      },
+      {
+        "label": "Equivalence",
+        "value": "60 W class"
+      },
+      {
+        "label": "Light type",
+        "value": "White ambiance, warm-to-cool white"
+      },
+      {
+        "label": "Colour output",
+        "value": "None"
+      },
+      {
+        "label": "Control",
+        "value": "Bluetooth or Hue Bridge"
+      },
+      {
+        "label": "Countries",
+        "value": "US listing"
+      },
+      {
+        "label": "Colour temperature range",
+        "value": "Unknown"
+      },
+      {
+        "label": "Power",
+        "value": "Unknown"
+      },
+      {
+        "label": "Lifetime",
+        "value": "Unknown"
+      }
+    ],
+    "sources": [
+      {
+        "_key": "philips-hue-white-ambiance-a19-60w-src0",
+        "title": "Philips Hue White ambiance A19 E26 official page",
+        "url": "https://www.philips-hue.com/en-us/p/hue-white-ambiance-a19-e26-smart-bulb-60-w/046677549602",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "image": {
+      "url": "https://www.assets.signify.com/is/image/Signify/046677549602-929002226703-Hue_WA-7_5W-A19-E26-CA-RTP-TRN?wid=800&hei=800&qlt=82",
+      "alt": "Philips Hue White Ambiance A19 60W",
+      "sourceUrl": "https://www.philips-hue.com/en-us/p/hue-white-ambiance-a19-e26-smart-bulb-60-w/046677549602"
+    }
+  },
+  {
+    "slug": "philips-hue-white-and-colour-ambiance-gu10",
+    "title": "Philips Hue White and Colour Ambiance GU10",
+    "brandSlug": "philips-hue",
+    "productTypeSlug": "smart-lighting",
+    "modelNumber": null,
+    "summary": "We recommend the GU10 White and colour ambiance spotlight for UK GU10 downlights where colour scenes matter, because it adds colour and ultra-low dimming to existing spotlight fittings. At 400 lm per bulb it suits grouped spotlights, not a single-bulb room.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Bluetooth",
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Fitting is GU10 twist-lock for UK spotlight holders; check your fitting is GU10 and not MR16/GU5.3 before ordering. Bridge optional for Bluetooth control; Hue Bridge required for Matter, Apple Home, SmartThings and automations. This listing is GB, so check voltage and pack variant for other countries. Bluetooth control is in-room only; a Hue Bridge is required for Matter, Apple Home, SmartThings, automations, accessories and full Hue features. Alexa and Google Home are the Bluetooth voice routes Philips Hue lists.",
+    "setupRequirements": [
+      "GU10 spotlight fitting",
+      "Hue app for Bluetooth control, or Hue Bridge for full features",
+      "UK mains supply for this listing"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for colour in UK GU10 downlights",
+      "recommendation": "We recommend it in grouped GU10 fittings, and the White ambiance GU10 where colour will not be used.",
+      "bestFor": [
+        "Kitchen and bathroom spotlight groups",
+        "Colour scenes from existing downlights",
+        "Ultra-low dimming for night use"
+      ],
+      "notFor": [
+        "MR16/GU5.3 fittings",
+        "Single-bulb main room lighting"
+      ]
+    },
+    "strengths": [
+      "White and colour light",
+      "400 lm per bulb",
+      "Ultra-low dimming",
+      "Bluetooth and Bridge compatible"
+    ],
+    "considerations": [
+      "400 lm suits groups, not solo use",
+      "GU10 fitting must match exactly",
+      "Full features need a Bridge"
+    ],
+    "faqs": [
+      {
+        "_key": "philips-hue-white-and-colour-ambiance-gu10-faq0",
+        "question": "What fitting is it?",
+        "answer": "GU10 twist-lock, for GU10 spotlight holders. It will not fit MR16/GU5.3 holders."
+      },
+      {
+        "_key": "philips-hue-white-and-colour-ambiance-gu10-faq1",
+        "question": "How bright is one bulb?",
+        "answer": "Philips Hue lists 400 lumens, designed for multiple spotlights grouped together."
+      },
+      {
+        "_key": "philips-hue-white-and-colour-ambiance-gu10-faq2",
+        "question": "Do I need a Bridge?",
+        "answer": "No for Bluetooth control. A Bridge adds automations, accessories, Matter, Apple Home and SmartThings."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Fitting",
+        "value": "GU10 twist-lock"
+      },
+      {
+        "label": "Lumen output",
+        "value": "400 lm"
+      },
+      {
+        "label": "Light type",
+        "value": "White and colour ambiance"
+      },
+      {
+        "label": "Dimming",
+        "value": "Ultra-low dimming"
+      },
+      {
+        "label": "Control",
+        "value": "Bluetooth or Hue Bridge"
+      },
+      {
+        "label": "Lifespan",
+        "value": "About 10 years (Philips Hue)"
+      },
+      {
+        "label": "Countries",
+        "value": "GB listing"
+      },
+      {
+        "label": "Colour temperature range",
+        "value": "Unknown"
+      },
+      {
+        "label": "Power",
+        "value": "Unknown"
+      },
+      {
+        "label": "Beam angle",
+        "value": "Unknown"
+      }
+    ],
+    "sources": [
+      {
+        "_key": "philips-hue-white-and-colour-ambiance-gu10-src0",
+        "title": "Philips Hue GU10 White and colour ambiance official page",
+        "url": "https://www.philips-hue.com/en-gb/p/hue-white-and-colour-ambiance-gu10-smart-spotlight/8720169229754",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "image": {
+      "url": "https://www.assets.signify.com/is/image/Signify/8720169229754-929003666501-Philips-Hue-WCA-GU10-1P-EU-RTP?wid=800&hei=800&qlt=82",
+      "alt": "Philips Hue White and Colour Ambiance GU10",
+      "sourceUrl": "https://www.philips-hue.com/en-gb/p/hue-white-and-colour-ambiance-gu10-smart-spotlight/8720169229754"
+    }
+  },
+  {
+    "slug": "philips-hue-twilight-sleep-and-wake-up-light",
+    "title": "Philips Hue Twilight Sleep and Wake-Up Light",
+    "brandSlug": "philips-hue",
+    "productTypeSlug": "smart-lighting",
+    "modelNumber": null,
+    "summary": "We recommend the Twilight for bedside sleep and wake routines, because its dual light sources combine a swivelling front reading light with a ColourCast gradient back light and one-touch sleep automation. Button customisation and full automations need a Bridge.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Bluetooth",
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "Bluetooth control works without a Bridge, but Philips Hue states settings and button customisation need a Bridge; a Bridge is also required for Matter, Apple Home, SmartThings and whole-home button control. It is a mains bedside lamp with a regional plug, so match the GB or US version to your sockets. Bluetooth control is in-room only; a Hue Bridge is required for Matter, Apple Home, SmartThings, automations, accessories and full Hue features. Alexa and Google Home are the Bluetooth voice routes Philips Hue lists.",
+    "setupRequirements": [
+      "Mains socket with regional plug",
+      "Hue app for Bluetooth control",
+      "Hue Bridge for button customisation, settings and full automations",
+      "Bedside surface with wall behind for gradient projection"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for a Hue bedside routine lamp",
+      "recommendation": "We recommend it for sleep and wake automations in a Hue bedroom, ideally with a Bridge.",
+      "bestFor": [
+        "Wake-up and sleep automations",
+        "Bedside reading plus gradient ambience",
+        "One-touch Go to sleep button"
+      ],
+      "notFor": [
+        "Portable or battery use",
+        "Anyone wanting a plain lamp with no routines"
+      ]
+    },
+    "strengths": [
+      "Dual light source with swivelling front light",
+      "ColourCast gradient projection",
+      "Ultra-low dimming",
+      "Six sunlight-themed scenes",
+      "1,380 lm at 4000 K"
+    ],
+    "considerations": [
+      "Button customisation needs a Bridge",
+      "Mains powered, IP20 indoor",
+      "Regional plug must match"
+    ],
+    "faqs": [
+      {
+        "_key": "philips-hue-twilight-sleep-and-wake-up-light-faq0",
+        "question": "Does it need a Bridge?",
+        "answer": "Bluetooth control works without one, but Philips Hue states you cannot adjust settings or customise the buttons without a Bridge."
+      },
+      {
+        "_key": "philips-hue-twilight-sleep-and-wake-up-light-faq1",
+        "question": "What do the two buttons do?",
+        "answer": "By default one cycles six sunlight-themed scenes and the Hue button starts a Go to sleep automation; with a Bridge both can be customised."
+      },
+      {
+        "_key": "philips-hue-twilight-sleep-and-wake-up-light-faq2",
+        "question": "How bright is it?",
+        "answer": "Philips Hue specifications list 1,380 lm at 4000 K, with ultra-low dimming for night use."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Lumen output",
+        "value": "1,380 lm at 4000 K"
+      },
+      {
+        "label": "Colour temperature",
+        "value": "2000-6500 K"
+      },
+      {
+        "label": "Light sources",
+        "value": "Dual: swivelling front light and gradient back light"
+      },
+      {
+        "label": "Power",
+        "value": "13.4 W; regional plug"
+      },
+      {
+        "label": "Dimensions",
+        "value": "330 x 159 x 164 mm"
+      },
+      {
+        "label": "Cable length",
+        "value": "2 m"
+      },
+      {
+        "label": "IP rating",
+        "value": "IP20, indoor"
+      },
+      {
+        "label": "Lifetime",
+        "value": "25,000 hours"
+      },
+      {
+        "label": "CRI",
+        "value": ">80"
+      },
+      {
+        "label": "Control",
+        "value": "Bluetooth or Hue Bridge; two on-lamp buttons"
+      }
+    ],
+    "sources": [
+      {
+        "_key": "philips-hue-twilight-sleep-and-wake-up-light-src0",
+        "title": "Philips Hue Twilight official page",
+        "url": "https://www.philips-hue.com/en-us/p/sleep-and-wake-up-light-twilight-sleep-and-wake-up-light-white/046677585600",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      },
+      {
+        "_key": "philips-hue-twilight-sleep-and-wake-up-light-src1",
+        "title": "Philips Hue Twilight support",
+        "url": "https://www.philips-hue.com/en-nz/support/product/twilight/100039",
+        "official": true,
+        "accessedAt": "2026-12-21"
+      }
+    ],
+    "image": {
+      "url": "https://www.assets.signify.com/is/image/Signify/046677585600-929003711401-Hue-Twilight-bedside-lamp-white-NAM-RTP?wid=800&hei=800&qlt=82",
+      "alt": "Philips Hue Twilight Sleep and Wake-Up Light",
+      "sourceUrl": "https://www.philips-hue.com/en-us/p/sleep-and-wake-up-light-twilight-sleep-and-wake-up-light-white/046677585600"
+    }
+  }
+]

@@ -1,0 +1,2138 @@
+[
+  {
+    "slug": "ikea-kajplats-led-bulb-e27-1055-lumen-colour",
+    "title": "IKEA KAJPLATS LED Bulb E27 1055 Lumen Colour and White Spectrum",
+    "brandSlug": "ikea",
+    "productTypeSlug": "smart-bulb",
+    "modelNumber": "LED2405G8 (GB article 506.114.61)",
+    "summary": "We recommend the KAJPLATS E27 1055 lumen colour bulb for a main lamp or pendant where you want colour as well as white light, because IKEA specifies 1055 lm, 2200-6500 K plus colour and CRI 90 in a standard 60 mm globe. Choose a white-spectrum-only bulb instead if colour will never be used, and do not buy it expecting app control without a Thread Border Router.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Matter",
+      "Thread"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Matter over Thread, not Wi-Fi and not a native Zigbee bulb: IKEA states KAJPLATS can only join a Matter system with a Matter hub/Thread Border Router (for example DIRIGERA), or pair directly to an IKEA remote such as BILRESA without a hub. IKEA lists compatibility with Amazon, Apple, Google, Homey and Samsung systems; feature exposure varies by ecosystem and unlisted systems are Unknown. Buy the regional article for your fitting and voltage; E27/E14/GU10 are not interchangeable and a wall dimmer must not be assumed compatible (Unknown unless IKEA states it).",
+    "setupRequirements": [
+      "Matching E27 socket with power left on",
+      "Thread Border Router / Matter hub for app and voice control, or an IKEA BILRESA-type remote for direct pairing",
+      "Matter QR code from the packaging for hub setup",
+      "Hub and remote are sold separately for this single-bulb listing"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for colour in an E27 lamp, with a hub check",
+      "recommendation": "We recommend it for E27 lamps and pendants that need full colour and tunable white from one bulb. The condition is infrastructure: app and voice control need a Matter hub/Thread Border Router, while a BILRESA remote alone gives direct local control.",
+      "bestFor": [
+        "E27 table lamps and pendants needing colour scenes",
+        "Matter homes that already have a Thread Border Router",
+        "Rooms where 1055 lm is the right main-light output"
+      ],
+      "notFor": [
+        "Fittings other than E27",
+        "Homes with no Thread Border Router and no IKEA remote",
+        "Enclosed fixtures with less clearance than the 60 x 110 mm globe"
+      ]
+    },
+    "strengths": [
+      "1055 lm output with colour and 2200-6500 K white spectrum (IKEA rated)",
+      "CRI 90 and 7.8 W rated power",
+      "Matter over Thread plus direct pairing to IKEA remotes",
+      "Standard 60 mm globe shape"
+    ],
+    "considerations": [
+      "Hub and remote sold separately",
+      "Colour output at saturated colours is not separately specified by IKEA (Unknown)",
+      "Standby power is 0.2 W because the radio stays powered"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need an IKEA hub?",
+        "answer": "No. IKEA states it can pair directly to an IKEA remote without a hub, but phone, voice and automation control need a Matter hub with a Thread Border Router, which can be DIRIGERA or a compatible third-party hub."
+      },
+      {
+        "question": "Will it fit my E27 fitting?",
+        "answer": "Only if your lamp or downlight takes E27 and has clearance for the bulb dimensions in the specifications. Check the fitting printed on your existing bulb before ordering."
+      },
+      {
+        "question": "What colour temperature range does IKEA specify?",
+        "answer": "IKEA lists 2200, 2700, 4000 and 6500 K white settings plus colour; the default is 2700 K at 1055 lm."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model identifier",
+        "value": "LED2405G8"
+      },
+      {
+        "label": "Fitting",
+        "value": "E27"
+      },
+      {
+        "label": "Rated luminous flux",
+        "value": "1055 lm"
+      },
+      {
+        "label": "Colour",
+        "value": "Colour and white spectrum, 2200-6500 K"
+      },
+      {
+        "label": "Rated power",
+        "value": "7.8 W; standby 0.2 W"
+      },
+      {
+        "label": "Colour rendering index",
+        "value": "90"
+      },
+      {
+        "label": "Dimensions",
+        "value": "60 mm diameter x 110 mm"
+      },
+      {
+        "label": "LED lifetime",
+        "value": "25,000 hours (IKEA stated)"
+      },
+      {
+        "label": "Radio",
+        "value": "Matter over Thread"
+      }
+    ],
+    "sources": [
+      {
+        "title": "IKEA KAJPLATS LED Bulb E27 1055 Lumen Colour and White Spectrum official IKEA product page",
+        "url": "https://www.ikea.com/gb/en/p/kajplats-led-bulb-e27-1055-lumen-smart-colour-and-white-spectrum-globe-opal-white-50611461",
+        "official": true
+      },
+      {
+        "title": "IKEA smart lighting support: KAJPLATS and Matter",
+        "url": "https://www.ikea.com/nl/en/customer-service/product-support/smart-lighting/smart-lighting-support-pubd8491250",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.ikea.com/gb/en/images/products/kajplats-led-bulb-e27-1055-lumen-smart-colour-and-white-spectrum-globe-opal-white__1566511_pe1027733_s5.jpg",
+      "alt": "IKEA KAJPLATS LED Bulb E27 1055 Lumen Colour and White Spectrum",
+      "sourceUrl": "https://www.ikea.com/gb/en/p/kajplats-led-bulb-e27-1055-lumen-smart-colour-and-white-spectrum-globe-opal-white-50611461"
+    }
+  },
+  {
+    "slug": "ikea-kajplats-led-bulb-gu10-470-lumen-colour",
+    "title": "IKEA KAJPLATS LED Bulb GU10 470 Lumen Colour and White Spectrum",
+    "brandSlug": "ikea",
+    "productTypeSlug": "smart-bulb",
+    "modelNumber": "LED2410R5 (GB article 206.114.72)",
+    "summary": "We recommend the KAJPLATS GU10 470 lm colour bulb for existing GU10 downlights where colour scenes matter more than maximum brightness, because it adds Matter colour and tunable white in the standard 50 mm spotlight format. Choose a higher-lumen white GU10 instead for task lighting, since 470 lm and a 46 degree beam are modest for a kitchen worktop.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Matter",
+      "Thread"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Matter over Thread, not Wi-Fi and not a native Zigbee bulb: IKEA states KAJPLATS can only join a Matter system with a Matter hub/Thread Border Router (for example DIRIGERA), or pair directly to an IKEA remote such as BILRESA without a hub. IKEA lists compatibility with Amazon, Apple, Google, Homey and Samsung systems; feature exposure varies by ecosystem and unlisted systems are Unknown. Buy the regional article for your fitting and voltage; E27/E14/GU10 are not interchangeable and a wall dimmer must not be assumed compatible (Unknown unless IKEA states it).",
+    "setupRequirements": [
+      "Matching GU10 socket with power left on",
+      "Thread Border Router / Matter hub for app and voice control, or an IKEA BILRESA-type remote for direct pairing",
+      "Matter QR code from the packaging for hub setup",
+      "Hub and remote are sold separately for this single-bulb listing"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for colour GU10 downlights, not for bright task light",
+      "recommendation": "We recommend it to convert GU10 downlights to Matter colour control without changing fittings. Check brightness first: 470 lm per spot means several fittings are needed for a bright room.",
+      "bestFor": [
+        "GU10 ceiling spots in living rooms and bedrooms",
+        "Colour scenes across a group of downlights",
+        "Matter homes with a Thread Border Router already in place"
+      ],
+      "notFor": [
+        "Bright kitchen or bathroom task lighting from few fittings",
+        "MR16/GU5.3 or other non-GU10 fittings",
+        "App control with no Thread Border Router and no IKEA remote"
+      ]
+    },
+    "strengths": [
+      "Colour and 2200-6500 K white spectrum in a GU10 spotlight",
+      "46 degree beam angle and 650 cd luminous intensity (IKEA rated)",
+      "Matter over Thread plus direct IKEA remote pairing",
+      "50 mm diameter standard spotlight size"
+    ],
+    "considerations": [
+      "470 lm is modest output for task areas",
+      "Hub and remote sold separately",
+      "Check downlight depth and clearance; exact can compatibility is Unknown"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need an IKEA hub?",
+        "answer": "No. IKEA states it can pair directly to an IKEA remote without a hub, but phone, voice and automation control need a Matter hub with a Thread Border Router, which can be DIRIGERA or a compatible third-party hub."
+      },
+      {
+        "question": "Will it fit my GU10 fitting?",
+        "answer": "Only if your lamp or downlight takes GU10 and has clearance for the bulb dimensions in the specifications. Check the fitting printed on your existing bulb before ordering."
+      },
+      {
+        "question": "How bright is it?",
+        "answer": "IKEA rates it at 470 lm with a 46 degree beam and 650 cd intensity, so plan on multiple fittings for a bright room."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model identifier",
+        "value": "LED2410R5"
+      },
+      {
+        "label": "Fitting",
+        "value": "GU10"
+      },
+      {
+        "label": "Rated luminous flux",
+        "value": "470 lm"
+      },
+      {
+        "label": "Colour",
+        "value": "Colour and white spectrum, 2200-6500 K"
+      },
+      {
+        "label": "Rated power",
+        "value": "4.9 W; standby 0.2 W"
+      },
+      {
+        "label": "Beam angle",
+        "value": "46 degrees"
+      },
+      {
+        "label": "Luminous intensity",
+        "value": "650 cd"
+      },
+      {
+        "label": "Diameter",
+        "value": "50 mm"
+      },
+      {
+        "label": "LED lifetime",
+        "value": "25,000 hours (IKEA stated)"
+      }
+    ],
+    "sources": [
+      {
+        "title": "IKEA KAJPLATS LED Bulb GU10 470 Lumen Colour and White Spectrum official IKEA product page",
+        "url": "https://www.ikea.com/gb/en/p/kajplats-led-bulb-gu10-470-lm-smart-colour-and-white-spectrum-20611472",
+        "official": true
+      },
+      {
+        "title": "IKEA smart lighting support: KAJPLATS and Matter",
+        "url": "https://www.ikea.com/nl/en/customer-service/product-support/smart-lighting/smart-lighting-support-pubd8491250",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.ikea.com/gb/en/images/products/kajplats-led-bulb-gu10-470-lm-smart-colour-and-white-spectrum__1609359_pe1046371_s5.jpg",
+      "alt": "IKEA KAJPLATS LED Bulb GU10 470 Lumen Colour and White Spectrum",
+      "sourceUrl": "https://www.ikea.com/gb/en/p/kajplats-led-bulb-gu10-470-lm-smart-colour-and-white-spectrum-20611472"
+    }
+  },
+  {
+    "slug": "ikea-kajplats-led-bulb-e14-806-lumen-colour",
+    "title": "IKEA KAJPLATS LED Bulb E14 806 Lumen Colour and White Spectrum",
+    "brandSlug": "ikea",
+    "productTypeSlug": "smart-bulb",
+    "modelNumber": "LED2409G6 (GB article 406.114.66)",
+    "summary": "We recommend the KAJPLATS E14 806 lm colour bulb for small E14 lamps where a normal globe will not fit, because IKEA specifies 806 lm, colour and 2200-6500 K white in a compact 45 mm globe. Choose the E27 version instead where the fitting allows it and you want the higher 1055 lm output.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Matter",
+      "Thread"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Matter over Thread, not Wi-Fi and not a native Zigbee bulb: IKEA states KAJPLATS can only join a Matter system with a Matter hub/Thread Border Router (for example DIRIGERA), or pair directly to an IKEA remote such as BILRESA without a hub. IKEA lists compatibility with Amazon, Apple, Google, Homey and Samsung systems; feature exposure varies by ecosystem and unlisted systems are Unknown. Buy the regional article for your fitting and voltage; E27/E14/GU10 are not interchangeable and a wall dimmer must not be assumed compatible (Unknown unless IKEA states it). IKEA notes E14 variants are sold as E12/E17 in some markets, so the regional fitting must match exactly.",
+    "setupRequirements": [
+      "Matching E14 socket with power left on",
+      "Thread Border Router / Matter hub for app and voice control, or an IKEA BILRESA-type remote for direct pairing",
+      "Matter QR code from the packaging for hub setup",
+      "Hub and remote are sold separately for this single-bulb listing"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for small E14 lamps that need colour",
+      "recommendation": "We recommend it where the 45 mm globe solves a real fit problem in an E14 lamp. It still needs a Thread Border Router for app control, or a BILRESA remote for direct control.",
+      "bestFor": [
+        "Small E14 bedside and desk lamps",
+        "Shades with limited bulb clearance",
+        "Colour scenes in a compact fitting"
+      ],
+      "notFor": [
+        "E27, E12 or E17 sockets (fitting must match exactly)",
+        "Rooms needing more than 806 lm from one bulb",
+        "App control with no Thread Border Router and no IKEA remote"
+      ]
+    },
+    "strengths": [
+      "806 lm from a compact 45 x 80 mm globe",
+      "Colour plus 2200-6500 K white spectrum, CRI 90",
+      "Matter over Thread and direct IKEA remote pairing",
+      "5.9 W rated power"
+    ],
+    "considerations": [
+      "Hub and remote sold separately",
+      "Lower output than the 1055 lm E27 colour bulb",
+      "Regional E14/E12/E17 variants are not interchangeable"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need an IKEA hub?",
+        "answer": "No. IKEA states it can pair directly to an IKEA remote without a hub, but phone, voice and automation control need a Matter hub with a Thread Border Router, which can be DIRIGERA or a compatible third-party hub."
+      },
+      {
+        "question": "Will it fit my E14 fitting?",
+        "answer": "Only if your lamp or downlight takes E14 and has clearance for the bulb dimensions in the specifications. Check the fitting printed on your existing bulb before ordering."
+      },
+      {
+        "question": "Why choose this over the E27 colour bulb?",
+        "answer": "Fit. This 45 mm E14 globe suits small lamps; the E27 version is brighter at 1055 lm but needs an E27 socket and more clearance."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model identifier",
+        "value": "LED2409G6"
+      },
+      {
+        "label": "Fitting",
+        "value": "E14"
+      },
+      {
+        "label": "Rated luminous flux",
+        "value": "806 lm"
+      },
+      {
+        "label": "Colour",
+        "value": "Colour and white spectrum, 2200-6500 K"
+      },
+      {
+        "label": "Rated power",
+        "value": "5.9 W; standby 0.2 W"
+      },
+      {
+        "label": "Colour rendering index",
+        "value": "90"
+      },
+      {
+        "label": "Dimensions",
+        "value": "45 mm diameter x 80 mm"
+      },
+      {
+        "label": "LED lifetime",
+        "value": "25,000 hours (IKEA stated)"
+      },
+      {
+        "label": "Radio",
+        "value": "Matter over Thread"
+      }
+    ],
+    "sources": [
+      {
+        "title": "IKEA KAJPLATS LED Bulb E14 806 Lumen Colour and White Spectrum official IKEA product page",
+        "url": "https://www.ikea.com/gb/en/p/kajplats-led-bulb-e14-806-lumen-smart-colour-and-white-spectrum-globe-opal-white-40611466",
+        "official": true
+      },
+      {
+        "title": "IKEA smart lighting support: KAJPLATS and Matter",
+        "url": "https://www.ikea.com/nl/en/customer-service/product-support/smart-lighting/smart-lighting-support-pubd8491250",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.ikea.com/gb/en/images/products/kajplats-led-bulb-e14-806-lumen-smart-colour-and-white-spectrum-globe-opal-white__1618735_pe1050534_s5.jpg",
+      "alt": "IKEA KAJPLATS LED Bulb E14 806 Lumen Colour and White Spectrum",
+      "sourceUrl": "https://www.ikea.com/gb/en/p/kajplats-led-bulb-e14-806-lumen-smart-colour-and-white-spectrum-globe-opal-white-40611466"
+    }
+  },
+  {
+    "slug": "ikea-kajplats-led-bulb-e27-806-lumen-clear-globe",
+    "title": "IKEA KAJPLATS LED Bulb E27 806 Lumen Clear Globe White Spectrum",
+    "brandSlug": "ikea",
+    "productTypeSlug": "smart-bulb",
+    "modelNumber": "LED2401G5 (GB article 106.114.82)",
+    "summary": "We recommend the KAJPLATS clear globe E27 806 lm bulb where the bulb itself is on show, because the 95 mm clear glass globe is the point of the design and it still gives tunable white Matter control. Choose an opal colour bulb instead if you want colour or a diffused look, because this model is white spectrum only.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Matter",
+      "Thread"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Matter over Thread, not Wi-Fi and not a native Zigbee bulb: IKEA states KAJPLATS can only join a Matter system with a Matter hub/Thread Border Router (for example DIRIGERA), or pair directly to an IKEA remote such as BILRESA without a hub. IKEA lists compatibility with Amazon, Apple, Google, Homey and Samsung systems; feature exposure varies by ecosystem and unlisted systems are Unknown. Buy the regional article for your fitting and voltage; E27/E14/GU10 are not interchangeable and a wall dimmer must not be assumed compatible (Unknown unless IKEA states it).",
+    "setupRequirements": [
+      "Matching E27 socket with power left on",
+      "Thread Border Router / Matter hub for app and voice control, or an IKEA BILRESA-type remote for direct pairing",
+      "Matter QR code from the packaging for hub setup",
+      "Hub and remote are sold separately for this single-bulb listing"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick when the bulb is part of the look",
+      "recommendation": "We recommend it for open pendants and exposed-bulb lamps where a clear 95 mm globe looks right. It is white spectrum only, so it is the wrong choice for colour scenes.",
+      "bestFor": [
+        "Open pendants and exposed-bulb fixtures",
+        "Tunable white from warm to cool in a decorative globe",
+        "Matter homes with a Thread Border Router"
+      ],
+      "notFor": [
+        "Anyone wanting colour light",
+        "Small shades that cannot clear a 95 mm globe",
+        "Fittings other than E27"
+      ]
+    },
+    "strengths": [
+      "95 mm clear glass globe for exposed fixtures",
+      "806 lm white spectrum, 2200-6500 K settings",
+      "4.9 W rated power",
+      "Matter over Thread plus direct IKEA remote pairing"
+    ],
+    "considerations": [
+      "No colour output",
+      "Large globe needs shade and fixture clearance",
+      "Hub and remote sold separately"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need an IKEA hub?",
+        "answer": "No. IKEA states it can pair directly to an IKEA remote without a hub, but phone, voice and automation control need a Matter hub with a Thread Border Router, which can be DIRIGERA or a compatible third-party hub."
+      },
+      {
+        "question": "Will it fit my E27 fitting?",
+        "answer": "Only if your lamp or downlight takes E27 and has clearance for the bulb dimensions in the specifications. Check the fitting printed on your existing bulb before ordering."
+      },
+      {
+        "question": "Does it change colour?",
+        "answer": "No. IKEA specifies white spectrum only (2200, 2700, 4000 and 6500 K settings); choose a KAJPLATS colour model for colour scenes."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model identifier",
+        "value": "LED2401G5"
+      },
+      {
+        "label": "Fitting",
+        "value": "E27"
+      },
+      {
+        "label": "Rated luminous flux",
+        "value": "806 lm"
+      },
+      {
+        "label": "Colour",
+        "value": "White spectrum only, 2200-6500 K"
+      },
+      {
+        "label": "Rated power",
+        "value": "4.9 W; standby 0.2 W"
+      },
+      {
+        "label": "Globe",
+        "value": "Clear glass, 95 mm diameter"
+      },
+      {
+        "label": "LED lifetime",
+        "value": "25,000 hours (IKEA stated)"
+      },
+      {
+        "label": "Radio",
+        "value": "Matter over Thread"
+      }
+    ],
+    "sources": [
+      {
+        "title": "IKEA KAJPLATS LED Bulb E27 806 Lumen Clear Globe White Spectrum official IKEA product page",
+        "url": "https://www.ikea.com/gb/en/p/kajplats-led-bulb-e27-806-lumen-smart-white-spectrum-clear-globe-10611482",
+        "official": true
+      },
+      {
+        "title": "IKEA smart lighting support: KAJPLATS and Matter",
+        "url": "https://www.ikea.com/nl/en/customer-service/product-support/smart-lighting/smart-lighting-support-pubd8491250",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.ikea.com/gb/en/images/products/kajplats-led-bulb-e27-806-lumen-smart-white-spectrum-clear-globe__1464428_pe994716_s5.jpg",
+      "alt": "IKEA KAJPLATS LED Bulb E27 806 Lumen Clear Globe White Spectrum",
+      "sourceUrl": "https://www.ikea.com/gb/en/p/kajplats-led-bulb-e27-806-lumen-smart-white-spectrum-clear-globe-10611482"
+    }
+  },
+  {
+    "slug": "ikea-myggbett-door-window-sensor",
+    "title": "IKEA MYGGBETT Door/Window Sensor",
+    "brandSlug": "ikea",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "E2492 / E2705 type (US article 606.176.41)",
+    "summary": "We recommend the MYGGBETT door/window sensor for covering doors and windows in a Matter home, because it reports open/closed state over Thread and runs on one replaceable AAA battery that IKEA rates at about 15 months. Choose a different sensor if you need a built-in siren or outdoor classification, neither of which IKEA specifies here.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Matter",
+      "Thread"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Matter over Thread: phone notifications and automations need a Matter hub/Thread Border Router (DIRIGERA or compatible third-party hub); IKEA also documents direct pairing to IKEA smart products without a system. IKEA lists Amazon, Apple, Google, Homey and Samsung compatibility; how each ecosystem exposes open/closed automations varies and unlisted systems are Unknown. Regional article numbers differ; buy the US article for US support.",
+    "setupRequirements": [
+      "1 x AAA/HR03 battery, sold separately (IKEA recommends LADDA rechargeable)",
+      "Thread Border Router / Matter hub for app notifications and automations",
+      "Flat mounting surface with the sensor and magnet aligned as instructed",
+      "Matter QR code from the packaging"
+    ],
+    "verdict": {
+      "stance": "recommended",
+      "headline": "Our pick for Matter door and window sensing",
+      "recommendation": "We recommend MYGGBETT as the straightforward Matter contact sensor for doors and windows, provided a Thread Border Router is already in the home or planned. The single AAA cell avoids coin-cell replacements.",
+      "bestFor": [
+        "Door and window open/closed notifications",
+        "Triggering lights or scenes when a door opens",
+        "Homes that prefer AAA batteries over coin cells"
+      ],
+      "notFor": [
+        "Outdoor gates or wet locations (no IP classification stated; Unknown)",
+        "Anyone needing a standalone siren",
+        "Homes with no Thread Border Router and no IKEA product to pair directly"
+      ]
+    },
+    "strengths": [
+      "Open/closed sensing with phone notification via a hub",
+      "One AAA battery, about 15 months per IKEA",
+      "Direct pairing to IKEA smart products without a system",
+      "Compact 82 x 17 mm sensor body"
+    ],
+    "considerations": [
+      "Battery sold separately",
+      "No IP/outdoor classification stated by IKEA (Unknown)",
+      "Alignment and gap between sensor and magnet must follow the manual"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a hub?",
+        "answer": "For phone notifications and automations, yes: a Matter hub/Thread Border Router such as DIRIGERA. IKEA also documents direct pairing to IKEA smart products without a smart system."
+      },
+      {
+        "question": "What battery does it use?",
+        "answer": "One AAA/HR03 battery, sold separately. IKEA recommends a LADDA rechargeable and states about 15 months per charge."
+      },
+      {
+        "question": "Is it suitable outdoors?",
+        "answer": "IKEA does not state an IP classification in the sources checked, so outdoor suitability is Unknown; treat it as an indoor sensor."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Type",
+        "value": "E2492 / E2705 (regional variant)"
+      },
+      {
+        "label": "Sensing",
+        "value": "Door/window open and closed"
+      },
+      {
+        "label": "Power",
+        "value": "1 x AAA/HR03, sold separately"
+      },
+      {
+        "label": "Battery life",
+        "value": "About 15 months (IKEA stated, LADDA)"
+      },
+      {
+        "label": "Dimensions",
+        "value": "82 mm long x 17 mm wide (sensor)"
+      },
+      {
+        "label": "Radio range",
+        "value": "10 m in open air (IKEA stated)"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "0 to 40 C"
+      },
+      {
+        "label": "Material",
+        "value": "ABS plastic"
+      }
+    ],
+    "sources": [
+      {
+        "title": "IKEA MYGGBETT Door/Window Sensor official IKEA product page",
+        "url": "https://www.ikea.com/us/en/p/myggbett-door-window-sensor-smart-60617641/",
+        "official": true
+      },
+      {
+        "title": "IKEA MYGGBETT official manual",
+        "url": "https://www.ikea.com/pdoc/00019_2664591_3_2.pdf",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.ikea.com/us/en/images/products/myggbett-door-window-sensor-smart__1420257_pe977237_s5.jpg",
+      "alt": "IKEA MYGGBETT Door/Window Sensor",
+      "sourceUrl": "https://www.ikea.com/us/en/p/myggbett-door-window-sensor-smart-60617641/"
+    }
+  },
+  {
+    "slug": "ikea-timmerflotte-temperature-humidity-sensor",
+    "title": "IKEA TIMMERFLOTTE Temperature/Humidity Sensor",
+    "brandSlug": "ikea",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "E2314 (US article 506.189.57)",
+    "summary": "We recommend the TIMMERFLOTTE sensor for room-by-room temperature and humidity monitoring in a Matter home, because it reports both values over Thread, shows a reading on the device at a button press, and IKEA rates its two AAA batteries at about 24 months. Choose ALPSTUGA instead if you also need CO2 or PM2.5, which this sensor does not measure.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Matter",
+      "Thread"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Matter over Thread: app history and automations need a Matter hub/Thread Border Router (DIRIGERA or compatible third-party hub). IKEA lists Amazon, Apple, Google, Homey and Samsung compatibility; displayed values and automation triggers vary by ecosystem and unlisted systems are Unknown. IKEA does not publish accuracy figures in the sources checked, so measurement accuracy is Unknown.",
+    "setupRequirements": [
+      "2 x AAA/HR03 batteries, sold separately (IKEA recommends LADDA rechargeable)",
+      "Thread Border Router / Matter hub for app readings and automations",
+      "Indoor placement away from direct heat or sun for sensible readings",
+      "Matter QR code from the packaging"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for temperature and humidity in each room",
+      "recommendation": "We recommend TIMMERFLOTTE for spreading temperature and humidity sensing across rooms in a Matter home. It is not an air-quality sensor: there is no CO2 or particle measurement.",
+      "bestFor": [
+        "Checking temperature differences between rooms",
+        "Humidity-triggered automations via a hub",
+        "A press-to-read display without opening an app"
+      ],
+      "notFor": [
+        "CO2 or PM2.5 monitoring",
+        "Outdoor use (no IP classification stated; Unknown)",
+        "Anyone needing published measurement accuracy (Unknown)"
+      ]
+    },
+    "strengths": [
+      "Temperature and humidity in one sensor",
+      "On-device reading at a button press",
+      "About 24 months on 2 x AAA per IKEA",
+      "Matter over Thread"
+    ],
+    "considerations": [
+      "Batteries sold separately",
+      "Accuracy not published by IKEA (Unknown)",
+      "Needs a Thread Border Router for app use"
+    ],
+    "faqs": [
+      {
+        "question": "What does it measure?",
+        "answer": "Temperature and humidity only. Press the button to see temperature, then humidity, on the device."
+      },
+      {
+        "question": "Does it need a hub?",
+        "answer": "For app readings, history and automations, yes: a Matter hub/Thread Border Router such as DIRIGERA."
+      },
+      {
+        "question": "How long do the batteries last?",
+        "answer": "IKEA states about 24 months on two new LADDA AAA/HR03 rechargeable batteries, sold separately."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Type",
+        "value": "E2314"
+      },
+      {
+        "label": "Measures",
+        "value": "Temperature and humidity"
+      },
+      {
+        "label": "Display",
+        "value": "On-device reading at a button press"
+      },
+      {
+        "label": "Power",
+        "value": "2 x AAA/HR03, sold separately"
+      },
+      {
+        "label": "Battery life",
+        "value": "About 24 months (IKEA stated, LADDA)"
+      },
+      {
+        "label": "Dimensions",
+        "value": "65 mm wide x 18 mm high"
+      },
+      {
+        "label": "Radio range",
+        "value": "10 m in open air (IKEA stated)"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "0 to 40 C"
+      }
+    ],
+    "sources": [
+      {
+        "title": "IKEA TIMMERFLOTTE Temperature/Humidity Sensor official IKEA product page",
+        "url": "https://www.ikea.com/us/en/p/timmerflotte-temperature-humidity-sensor-smart-50618957/",
+        "official": true
+      },
+      {
+        "title": "IKEA TIMMERFLOTTE official manual",
+        "url": "https://www.ikea.com/pdoc/00019_2662110_1_2.pdf",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.ikea.com/us/en/images/products/timmerflotte-temperature-humidity-sensor-smart__1402991_pe969207_s5.jpg",
+      "alt": "IKEA TIMMERFLOTTE Temperature/Humidity Sensor",
+      "sourceUrl": "https://www.ikea.com/us/en/p/timmerflotte-temperature-humidity-sensor-smart-50618957/"
+    }
+  },
+  {
+    "slug": "ikea-alpstuga-air-quality-sensor",
+    "title": "IKEA ALPSTUGA Air Quality Sensor",
+    "brandSlug": "ikea",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "E2495 (US article 706.093.96)",
+    "summary": "We recommend the ALPSTUGA air quality sensor for a bedroom or home office where stale air is the problem, because it measures CO2 and PM2.5 as well as temperature and humidity, with a clock display. Budget for a USB-C cable and charger, which IKEA sells separately, and do not treat it as a calibrated instrument because IKEA does not publish accuracy figures.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Matter",
+      "Thread"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Matter over Thread: app readings and automations need a Matter hub/Thread Border Router (DIRIGERA or compatible third-party hub); the on-device display works from USB-C power. IKEA lists Amazon, Apple, Google, Homey and Samsung compatibility; which measurements each ecosystem exposes varies and unlisted systems are Unknown. Sensor accuracy is not published by IKEA (Unknown).",
+    "setupRequirements": [
+      "USB-C cable and 5 V USB charger, both sold separately",
+      "Thread Border Router / Matter hub for app readings and automations",
+      "Indoor placement with clearance around the sensor as instructed",
+      "Matter QR code from the packaging"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for CO2 and particle awareness at home",
+      "recommendation": "We recommend ALPSTUGA where CO2 and PM2.5 trends will actually change behaviour, such as ventilating a bedroom or office. It needs separate USB-C power parts and its readings should be treated as trends, not laboratory values.",
+      "bestFor": [
+        "Bedrooms and home offices where ventilation matters",
+        "CO2, PM2.5, temperature and humidity in one unit",
+        "A bedside clock display as a secondary function"
+      ],
+      "notFor": [
+        "Anyone needing certified or calibrated measurements (accuracy Unknown)",
+        "Battery-powered or portable use (mains USB-C only)",
+        "Homes unwilling to add a Thread Border Router for app use"
+      ]
+    },
+    "strengths": [
+      "CO2 and PM2.5 plus temperature and humidity",
+      "On-device display cycling readings and time",
+      "Mains powered, so no battery changes",
+      "Matter over Thread"
+    ],
+    "considerations": [
+      "USB-C cable and charger sold separately",
+      "Accuracy not published by IKEA (Unknown)",
+      "IKEA guidance thresholds are 1000 ppm CO2 and 15 ug/m3 PM2.5; allow settling time after plug-in"
+    ],
+    "faqs": [
+      {
+        "question": "What does it measure?",
+        "answer": "Carbon dioxide (CO2), PM2.5 particles, temperature and humidity, shown one at a time on the display, which can also show the time."
+      },
+      {
+        "question": "Is a cable included?",
+        "answer": "No. IKEA states the USB-C cable and USB charger are sold separately; the manual specifies 5.0 V DC, 1.0 A input."
+      },
+      {
+        "question": "Does it work without a hub?",
+        "answer": "The display works from USB-C power. App readings and automations need a Matter hub/Thread Border Router."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Type",
+        "value": "E2495"
+      },
+      {
+        "label": "Measures",
+        "value": "CO2, PM2.5, temperature, humidity"
+      },
+      {
+        "label": "Particle detection range",
+        "value": "0-1000 ug/m3 (IKEA manual)"
+      },
+      {
+        "label": "Display",
+        "value": "Readings plus optional time display"
+      },
+      {
+        "label": "Power",
+        "value": "USB-C, 5.0 V DC 1.0 A; cable/charger sold separately"
+      },
+      {
+        "label": "Dimensions",
+        "value": "40 x 40 x 90 mm"
+      },
+      {
+        "label": "Radio range",
+        "value": "10 m outdoors (IKEA manual)"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "0 to 40 C"
+      }
+    ],
+    "sources": [
+      {
+        "title": "IKEA ALPSTUGA Air Quality Sensor official IKEA product page",
+        "url": "https://www.ikea.com/us/en/p/alpstuga-air-quality-sensor-smart-70609396/",
+        "official": true
+      },
+      {
+        "title": "IKEA ALPSTUGA official manual",
+        "url": "https://www.ikea.com/dk/da/manuals/alpstuga-luftkvalitetssensor-smart__AA-2664585-1-2.pdf",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.ikea.com/us/en/images/products/alpstuga-air-quality-sensor-smart__1515884_pe1011656_s5.jpg",
+      "alt": "IKEA ALPSTUGA Air Quality Sensor",
+      "sourceUrl": "https://www.ikea.com/us/en/p/alpstuga-air-quality-sensor-smart-70609396/"
+    }
+  },
+  {
+    "slug": "ikea-klippbok-water-leak-sensor",
+    "title": "IKEA KLIPPBOK Water Leak Sensor",
+    "brandSlug": "ikea",
+    "productTypeSlug": "leak-detector",
+    "modelNumber": "E2493 (US article 506.177.69)",
+    "summary": "We recommend the KLIPPBOK water leak sensor under sinks and beside appliances, because it sounds a local alarm on contact with water even before any hub is involved, and adds phone notification through a Matter system. It is not waterproof and must not be submerged, so place it where leaks pool rather than where it will sit in standing water.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Matter",
+      "Thread"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Matter over Thread: phone notifications need a Matter hub/Thread Border Router (DIRIGERA or compatible third-party hub); the audible alarm works on the device itself. IKEA lists Amazon, Apple, Google, Homey and Samsung compatibility; alert behaviour varies by ecosystem and unlisted systems are Unknown. The casing is not waterproof per IKEA.",
+    "setupRequirements": [
+      "2 x AAA/HR03 batteries, sold separately (IKEA recommends LADDA rechargeable)",
+      "Thread Border Router / Matter hub for phone notifications",
+      "Flat floor placement with metal prongs facing down where leaks would pool",
+      "Matter QR code from the packaging"
+    ],
+    "verdict": {
+      "stance": "recommended",
+      "headline": "Our pick for leak warning under sinks and appliances",
+      "recommendation": "We recommend KLIPPBOK because the local alarm does not depend on your network, while a hub adds the phone alert when you are away. Keep it out of standing water: IKEA states the casing is not waterproof.",
+      "bestFor": [
+        "Under kitchen and bathroom sinks",
+        "Beside washing machines and water heaters",
+        "Homes that want a local alarm plus a phone alert"
+      ],
+      "notFor": [
+        "Submerged or outdoor placement",
+        "Anyone expecting it to shut off water automatically (no valve control stated)",
+        "Locations where an audible alarm would never be heard and no hub is present"
+      ]
+    },
+    "strengths": [
+      "Audible alarm on water contact, continuous then interval",
+      "Phone notification via a Matter hub",
+      "About 24 months on 2 x AAA per IKEA",
+      "Small 70 x 40 x 17 mm body with silicone feet"
+    ],
+    "considerations": [
+      "Batteries sold separately",
+      "Casing is not waterproof; do not submerge",
+      "Low-battery warning sound every 5 hours per IKEA"
+    ],
+    "faqs": [
+      {
+        "question": "Does it alarm without a hub?",
+        "answer": "Yes. IKEA states it sounds an alarm when both metal prongs contact water; a hub adds phone notification."
+      },
+      {
+        "question": "How do I test it?",
+        "answer": "IKEA instructs placing it prongs-down in a bowl with 1-2 mm of water."
+      },
+      {
+        "question": "How long do batteries last?",
+        "answer": "IKEA states about 24 months on two new LADDA AAA/HR03 batteries, sold separately, with a low-battery warning sound and red LED."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Type",
+        "value": "E2493"
+      },
+      {
+        "label": "Sensing",
+        "value": "Water contact via two metal prongs"
+      },
+      {
+        "label": "Alarm",
+        "value": "Continuous for 5 minutes, then intervals (IKEA manual)"
+      },
+      {
+        "label": "Power",
+        "value": "2 x AAA/HR03, sold separately"
+      },
+      {
+        "label": "Battery life",
+        "value": "About 24 months (IKEA stated, LADDA)"
+      },
+      {
+        "label": "Dimensions",
+        "value": "70 x 40 x 17 mm"
+      },
+      {
+        "label": "Radio range",
+        "value": "10 m in open air (IKEA stated)"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "0 to 40 C"
+      }
+    ],
+    "sources": [
+      {
+        "title": "IKEA KLIPPBOK Water Leak Sensor official IKEA product page",
+        "url": "https://www.ikea.com/us/en/p/klippbok-water-leak-sensor-smart-50617769",
+        "official": true
+      },
+      {
+        "title": "IKEA KLIPPBOK official manual",
+        "url": "https://www.ikea.com/pdoc/00019_2664572_2_2.pdf",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.ikea.com/us/en/images/products/klippbok-water-leak-sensor-smart__1420217_pe977208_s5.jpg",
+      "alt": "IKEA KLIPPBOK Water Leak Sensor",
+      "sourceUrl": "https://www.ikea.com/us/en/p/klippbok-water-leak-sensor-smart-50617769"
+    }
+  },
+  {
+    "slug": "ikea-bilresa-remote-control-dual-button",
+    "title": "IKEA BILRESA Remote Control Dual Button",
+    "brandSlug": "ikea",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "BILRESA dual button (US article 806.178.76; type E2489/E2622 by variant)",
+    "summary": "We recommend the BILRESA dual-button remote as the simple wall or bedside control for IKEA smart lights, because its two buttons support single, multi and long presses and it can pair directly to IKEA products with no hub at all. Choose the scroll-wheel version instead if you want dimming by wheel or control of three separate groups.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Matter",
+      "Thread"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Matter over Thread when joined to a smart system: that needs a hub and app from the same manufacturer, with a Thread Border Router for phone control. Direct pairing to IKEA smart products needs no hub, up to 10 products per remote. Which press types each third-party ecosystem exposes varies and unlisted systems are Unknown.",
+    "setupRequirements": [
+      "2 x AAA/HR03 batteries, sold separately (IKEA recommends LADDA rechargeable)",
+      "IKEA smart products for direct pairing, or a Matter hub/Thread Border Router for system control",
+      "Hold within 5 cm of the product during direct pairing",
+      "Matter QR code from the packaging for hub setup"
+    ],
+    "verdict": {
+      "stance": "recommended",
+      "headline": "Our pick for simple two-button light control",
+      "recommendation": "We recommend the dual-button BILRESA where two clear buttons beat an app: bedside, hallway or a child's room. It controls IKEA products directly with no hub, and joins a Matter system when you want scenes.",
+      "bestFor": [
+        "Bedside and hallway light control without a phone",
+        "Direct control of up to 10 IKEA smart products",
+        "Scene triggers in a Matter system"
+      ],
+      "notFor": [
+        "Wheel dimming or three-group control (choose scroll wheel)",
+        "Controlling non-IKEA products directly with no hub (Unknown)",
+        "Anyone expecting batteries in the box"
+      ]
+    },
+    "strengths": [
+      "Two buttons with single, multi and long press",
+      "Direct pairing without a hub, up to 10 IKEA products",
+      "About 24 months on 2 x AAA per IKEA",
+      "Matter over Thread for system use"
+    ],
+    "considerations": [
+      "Batteries sold separately",
+      "Press-type support varies by ecosystem",
+      "Direct pairing is documented for IKEA products; other brands Unknown"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a hub?",
+        "answer": "No for direct pairing to IKEA smart products (up to 10). A hub and app are needed to use it inside IKEA Home smart or another Matter system."
+      },
+      {
+        "question": "What can the buttons do?",
+        "answer": "IKEA states single, multi and long presses can control different products or scenes, depending on setup."
+      },
+      {
+        "question": "What batteries does it take?",
+        "answer": "Two AAA/HR03, sold separately; IKEA states about 24 months on new LADDA rechargeables."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Controls",
+        "value": "2 buttons; single, multi and long press"
+      },
+      {
+        "label": "Direct pairing",
+        "value": "Up to 10 IKEA smart products, no hub"
+      },
+      {
+        "label": "Power",
+        "value": "2 x AAA/HR03, sold separately"
+      },
+      {
+        "label": "Battery life",
+        "value": "About 24 months (IKEA stated, LADDA)"
+      },
+      {
+        "label": "Dimensions",
+        "value": "70 x 40 x 19 mm"
+      },
+      {
+        "label": "Material",
+        "value": "ABS plastic"
+      },
+      {
+        "label": "Radio",
+        "value": "Matter over Thread"
+      },
+      {
+        "label": "Pairing window",
+        "value": "15 minutes (system) / 30 seconds (direct)"
+      }
+    ],
+    "sources": [
+      {
+        "title": "IKEA BILRESA Remote Control Dual Button official IKEA product page",
+        "url": "https://www.ikea.com/us/en/p/bilresa-remote-control-white-smart-dual-button-80617876/",
+        "official": true
+      },
+      {
+        "title": "IKEA BILRESA dual button official manual",
+        "url": "https://www.ikea.com/pdoc/00019_2664471_4_2.pdf",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.ikea.com/us/en/images/products/bilresa-remote-control-white-smart-dual-button__1402959_pe969197_s5.jpg",
+      "alt": "IKEA BILRESA Remote Control Dual Button",
+      "sourceUrl": "https://www.ikea.com/us/en/p/bilresa-remote-control-white-smart-dual-button-80617876/"
+    }
+  },
+  {
+    "slug": "ikea-bilresa-remote-control-scroll-wheel",
+    "title": "IKEA BILRESA Remote Control Scroll Wheel",
+    "brandSlug": "ikea",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "BILRESA scroll wheel (US article 706.174.57; type E2489/E2622 by variant)",
+    "summary": "We recommend the BILRESA scroll-wheel remote for a living room where dimming by feel matters, because the wheel dims and changes colour while the remote manages three separate product groups. Choose the dual-button version instead for a simpler two-button control in a bedroom or hallway.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Matter",
+      "Thread"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Matter over Thread when joined to a smart system: that needs a hub and app from the same manufacturer, with a Thread Border Router for phone control. Direct pairing to IKEA smart products needs no hub, up to 10 products per group across 3 groups. Which wheel and press actions each third-party ecosystem exposes varies and unlisted systems are Unknown.",
+    "setupRequirements": [
+      "2 x AAA/HR03 batteries, sold separately (IKEA recommends LADDA rechargeable)",
+      "IKEA smart products for direct pairing, or a Matter hub/Thread Border Router for system control",
+      "Hold within 5 cm of the product during direct pairing",
+      "Matter QR code from the packaging for hub setup"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for wheel dimming across three groups",
+      "recommendation": "We recommend the scroll-wheel BILRESA where one remote must dim lights and switch between three groups. Confirm your ecosystem exposes the wheel actions you want, because that support varies.",
+      "bestFor": [
+        "Living-room dimming without a phone",
+        "Three light groups from one remote",
+        "Direct pairing to IKEA products with no hub"
+      ],
+      "notFor": [
+        "Simple on/off-only needs (dual button is clearer)",
+        "Direct control of non-IKEA products with no hub (Unknown)",
+        "Anyone expecting batteries in the box"
+      ]
+    },
+    "strengths": [
+      "Scroll wheel for dimming, press for on/off and colour steps",
+      "3 product groups, up to 10 IKEA products per group direct-paired",
+      "About 24 months on 2 x AAA per IKEA",
+      "Matter over Thread for system use"
+    ],
+    "considerations": [
+      "Batteries sold separately",
+      "Wheel/press exposure varies by ecosystem",
+      "Group switching is an extra step versus a single-button remote"
+    ],
+    "faqs": [
+      {
+        "question": "How many groups can it control?",
+        "answer": "IKEA states up to 3 groups of products, with a maximum of 10 IKEA smart products per group when direct-paired."
+      },
+      {
+        "question": "Does it need a hub?",
+        "answer": "No for direct pairing to IKEA smart products. A hub and app are needed inside IKEA Home smart or another Matter system."
+      },
+      {
+        "question": "What does the wheel do?",
+        "answer": "For lights, IKEA documents scroll to dim, single-press on/off, double-press next colour and triple-press previous colour."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Controls",
+        "value": "Scroll wheel plus press, multi-press and long-press"
+      },
+      {
+        "label": "Groups",
+        "value": "Up to 3 product groups"
+      },
+      {
+        "label": "Direct pairing",
+        "value": "Up to 10 IKEA smart products per group, no hub"
+      },
+      {
+        "label": "Power",
+        "value": "2 x AAA/HR03, sold separately"
+      },
+      {
+        "label": "Battery life",
+        "value": "About 24 months (IKEA stated, LADDA)"
+      },
+      {
+        "label": "Dimensions",
+        "value": "70 x 45 x 20 mm"
+      },
+      {
+        "label": "Material",
+        "value": "ABS plastic"
+      },
+      {
+        "label": "Radio",
+        "value": "Matter over Thread"
+      }
+    ],
+    "sources": [
+      {
+        "title": "IKEA BILRESA Remote Control Scroll Wheel official IKEA product page",
+        "url": "https://www.ikea.com/us/en/p/bilresa-remote-control-white-smart-scroll-wheel-70617457/",
+        "official": true
+      },
+      {
+        "title": "IKEA BILRESA scroll wheel official manual",
+        "url": "https://www.ikea.com/pt/pt/manuals/bilresa-comando-branco-smart-roda-de-scroll__AA-2668729-4-2.pdf",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.ikea.com/us/en/images/products/bilresa-remote-control-white-smart-scroll-wheel__1402955_pe969196_s5.jpg",
+      "alt": "IKEA BILRESA Remote Control Scroll Wheel",
+      "sourceUrl": "https://www.ikea.com/us/en/p/bilresa-remote-control-white-smart-scroll-wheel-70617457/"
+    }
+  },
+  {
+    "slug": "ikea-grillplats-smart-plug",
+    "title": "IKEA GRILLPLATS Smart Plug",
+    "brandSlug": "ikea",
+    "productTypeSlug": "home-automation-device",
+    "modelNumber": "E2491-NA (US article 706.247.40)",
+    "summary": "We recommend the GRILLPLATS smart plug for lamps and smaller appliances in a Matter home, because it adds remote switching and power-usage tracking with a clear IKEA load limit: 1800 W / 15 A resistive and only 300 W for motor loads in the US version. Do not use it for large motor loads or outdoors; it is an indoor, dry-area plug.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Matter",
+      "Thread"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Matter over Thread: app and voice control need a Matter hub/Thread Border Router (DIRIGERA or compatible third-party hub); IKEA also documents direct pairing with an IKEA remote, up to 10 plugs per remote. Energy data exposure varies by ecosystem and unlisted systems are Unknown. Regional versions differ sharply (US 120 V/1800 W; GB 3120 W/13 A; EU 3680 W/16 A), so buy the plug type and limit for your country and never use a travel adapter to get around it.",
+    "setupRequirements": [
+      "US 120 V wall outlet (this article); regional versions differ",
+      "Thread Border Router / Matter hub for app, voice and energy data",
+      "Connected load within 1800 W resistive / 300 W motor limits",
+      "Matter QR code from the packaging"
+    ],
+    "verdict": {
+      "stance": "recommended",
+      "headline": "Our pick for Matter switching with energy tracking",
+      "recommendation": "We recommend GRILLPLATS for lamps, fans within the motor limit and smaller appliances where seeing power usage matters. The load limits are the condition: 300 W maximum for motor loads in the US manual.",
+      "bestFor": [
+        "Remote switching of lamps and smaller appliances",
+        "Tracking power usage of a connected device",
+        "Direct remote control with no hub via IKEA remote pairing"
+      ],
+      "notFor": [
+        "Large motor loads over 300 W (US version)",
+        "Outdoor or damp locations",
+        "Use outside its regional plug and voltage version"
+      ]
+    },
+    "strengths": [
+      "Power-usage tracking stated by IKEA",
+      "1800 W / 15 A resistive limit (US)",
+      "Overheat shut-off when ambient temperature exceeds the limit",
+      "Matter over Thread plus direct remote pairing"
+    ],
+    "considerations": [
+      "Indoor dry areas only",
+      "Energy data exposure varies by ecosystem",
+      "Regional limits and plug types differ; check the article number"
+    ],
+    "faqs": [
+      {
+        "question": "What can I plug into it?",
+        "answer": "In the US version IKEA rates it at 1800 W / 15 A resistive load and a maximum 300 W motor load. Check your appliance specification plate first."
+      },
+      {
+        "question": "Does it track energy?",
+        "answer": "IKEA states it lets you keep track of power usage; where that data appears depends on the hub and app you use."
+      },
+      {
+        "question": "Does it need a hub?",
+        "answer": "For app and voice control, yes: a Matter hub/Thread Border Router. IKEA also documents direct pairing with an IKEA remote."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Type",
+        "value": "E2491-NA (US version)"
+      },
+      {
+        "label": "Input",
+        "value": "120 V, 50/60 Hz"
+      },
+      {
+        "label": "Max output",
+        "value": "1800 W / 15 A resistive; 300 W motor load"
+      },
+      {
+        "label": "Energy tracking",
+        "value": "Power usage tracking (IKEA stated)"
+      },
+      {
+        "label": "Use",
+        "value": "Indoors, dry areas only"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "0 to 40 C"
+      },
+      {
+        "label": "Radio range",
+        "value": "10 m in open air (IKEA stated)"
+      },
+      {
+        "label": "Material",
+        "value": "Polycarbonate plastic"
+      }
+    ],
+    "sources": [
+      {
+        "title": "IKEA GRILLPLATS Smart Plug official IKEA product page",
+        "url": "https://www.ikea.com/us/en/p/grillplats-plug-smart-70624740/",
+        "official": true
+      },
+      {
+        "title": "IKEA GRILLPLATS official manual (US)",
+        "url": "https://www.ikea.com/us/en/manuals/grillplats-plug-with-remote-control-smart__AA-2694437-2-100.pdf",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.ikea.com/us/en/images/products/grillplats-plug-smart__1570372_pe1029861_s5.jpg",
+      "alt": "IKEA GRILLPLATS Smart Plug",
+      "sourceUrl": "https://www.ikea.com/us/en/p/grillplats-plug-smart-70624740/"
+    }
+  },
+  {
+    "slug": "ikea-tofsmygga-outdoor-smart-plug",
+    "title": "IKEA TOFSMYGGA Outdoor Smart Plug",
+    "brandSlug": "ikea",
+    "productTypeSlug": "home-automation-device",
+    "modelNumber": "E2435-NA (US article 906.220.66)",
+    "summary": "We recommend the TOFSMYGGA outdoor smart plug for garden lights and outdoor equipment in a Matter home, because its two outlets can be controlled separately and the US version is IP65-rated when the lid is closed. Keep the load limits in view: 1800 W / 15 A resistive and 300 W maximum for motor loads, and only connect equipment designed for outdoor use.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Matter",
+      "Thread"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Matter over Thread: app, timers and voice control need a Matter hub/Thread Border Router (DIRIGERA or compatible third-party hub); IKEA also documents direct pairing with a remote or motion sensor, up to 10 plugs per controller. Regional versions differ (US IP65/120 V/1800 W; EU IP44/220-240 V/3680 W), so buy the version for your country. Unlisted ecosystems are Unknown.",
+    "setupRequirements": [
+      "US 120 V outdoor-rated outlet (this article); regional versions differ",
+      "Thread Border Router / Matter hub for app control and timers",
+      "Outdoor-rated connected equipment within 1800 W resistive / 300 W motor limits",
+      "Lid kept closed for the IP65 limit"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for two separately controlled outdoor outlets",
+      "recommendation": "We recommend TOFSMYGGA where two outdoor circuits need separate Matter control, such as string lights and a pump within the motor limit. The IP65 limit applies only with the lid closed.",
+      "bestFor": [
+        "Garden and patio lighting on timers",
+        "Two outdoor outlets controlled separately",
+        "Direct remote or motion-sensor pairing without a hub"
+      ],
+      "notFor": [
+        "Motor loads over 300 W (US version)",
+        "Indoor equipment used outdoors",
+        "Use outside its regional plug, voltage and IP version"
+      ]
+    },
+    "strengths": [
+      "Two separately controlled outlets",
+      "IP65 when lid is closed (US version)",
+      "Operating range -25 to 40 C (IKEA manual)",
+      "Matter over Thread plus direct pairing"
+    ],
+    "considerations": [
+      "IP classification depends on lid closure and regional version",
+      "Only for equipment designed for outdoor use",
+      "Energy-data exposure varies by ecosystem (Unknown per system)"
+    ],
+    "faqs": [
+      {
+        "question": "Is it waterproof?",
+        "answer": "The US version is IP65-rated only when the lid is closed, per IKEA. The EU version is IP44, so check your regional article."
+      },
+      {
+        "question": "Can the two outlets be controlled separately?",
+        "answer": "Yes. IKEA states the two outlets can be controlled separately."
+      },
+      {
+        "question": "What load can it handle?",
+        "answer": "US version: 1800 W / 15 A resistive and 300 W maximum motor load, per the IKEA manual."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Type",
+        "value": "E2435-NA (US version)"
+      },
+      {
+        "label": "Outlets",
+        "value": "2, controlled separately"
+      },
+      {
+        "label": "Input",
+        "value": "120 V, 50/60 Hz"
+      },
+      {
+        "label": "Max output",
+        "value": "1800 W / 15 A resistive; 300 W motor load"
+      },
+      {
+        "label": "IP class",
+        "value": "IP65 with lid closed (US version)"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "-25 to 40 C"
+      },
+      {
+        "label": "Radio range",
+        "value": "10 m in open air (IKEA stated)"
+      },
+      {
+        "label": "Material",
+        "value": "Polycarbonate plastic"
+      }
+    ],
+    "sources": [
+      {
+        "title": "IKEA TOFSMYGGA Outdoor Smart Plug official IKEA product page",
+        "url": "https://www.ikea.com/us/en/p/tofsmygga-plug-black-outdoor-smart-90622066/",
+        "official": true
+      },
+      {
+        "title": "IKEA TOFSMYGGA official manual (US)",
+        "url": "https://www.ikea.com/us/en/manuals/tofsmygga-plug-black-outdoor-smart__AA-2692477-2-100.pdf",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.ikea.com/us/en/images/products/tofsmygga-plug-black-outdoor-smart__1479270_pe999953_s5.jpg",
+      "alt": "IKEA TOFSMYGGA Outdoor Smart Plug",
+      "sourceUrl": "https://www.ikea.com/us/en/p/tofsmygga-plug-black-outdoor-smart-90622066/"
+    }
+  },
+  {
+    "slug": "ikea-dubbelkisel-driver-wireless-control-30w",
+    "title": "IKEA DUBBELKISEL Driver for Wireless Control 30 W",
+    "brandSlug": "ikea",
+    "productTypeSlug": "smart-lighting",
+    "modelNumber": "E2512 type (US article 806.229.10)",
+    "summary": "We recommend the DUBBELKISEL 30 W driver for new IKEA integrated cabinet or wardrobe lighting in a Matter home, because it brings that lighting into Matter over Thread instead of the older TRÅDFRI route. It is not a complete kit: IKEA states the power cord and remote are sold separately, and total connected load must stay within 30 W.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Matter",
+      "Thread"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Matter over Thread: app and voice control need a Matter hub/Thread Border Router (DIRIGERA or compatible third-party hub); a BILRESA-type remote can be paired for direct control. It is for IKEA integrated lighting products; compatibility with non-IKEA strips or drivers is Unknown. Regional input voltage differs (EU version 220-240 V; US article input not stated in sources checked, Unknown), so buy the regional article and matching cord.",
+    "setupRequirements": [
+      "IKEA integrated lighting units, up to 8, total load within 30 W",
+      "Power supply cord sold separately (ANSLUTA in the US listing; FÖRNIMMA in EU listings)",
+      "Thread Border Router / Matter hub for app control, or IKEA remote for direct control",
+      "Mounting space inside cabinet/wardrobe using the two hooks"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for new Matter cabinet lighting",
+      "recommendation": "We recommend DUBBELKISEL for new IKEA integrated lighting where Matter control is the goal. Add up the whole system first: driver, cord, lights and remote or hub are separate parts.",
+      "bestFor": [
+        "New IKEA kitchen, wardrobe and cabinet lighting",
+        "Matter control of integrated lighting",
+        "Up to 8 lighting units within 30 W total"
+      ],
+      "notFor": [
+        "Non-IKEA LED strips (compatibility Unknown)",
+        "Loads over 30 W total on one driver",
+        "Anyone expecting cord and remote in the box"
+      ]
+    },
+    "strengths": [
+      "Matter over Thread for integrated IKEA lighting",
+      "30 W total, up to 8 units, up to 10 drivers in one installation",
+      "24 V output (EU specification)",
+      "Slim 205 x 55 x 18 mm body with mounting hooks"
+    ],
+    "considerations": [
+      "Power cord and remote sold separately",
+      "Standby/off consumption under 0.35 W",
+      "Regional input voltage and cord type differ; US input Unknown in sources checked"
+    ],
+    "faqs": [
+      {
+        "question": "What else do I need to buy?",
+        "answer": "IKEA states the power supply cord is sold separately and the remote control is sold separately; app control needs a Matter hub/Thread Border Router."
+      },
+      {
+        "question": "How many lights can it run?",
+        "answer": "IKEA states up to 8 units as long as total wattage does not exceed 30 W, and up to 10 drivers in one installation."
+      },
+      {
+        "question": "Will it work with my existing LED strip?",
+        "answer": "It is specified for IKEA integrated lighting. Compatibility with non-IKEA strips is Unknown; do not assume it."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Type",
+        "value": "E2512"
+      },
+      {
+        "label": "Max total load",
+        "value": "30 W"
+      },
+      {
+        "label": "Connected units",
+        "value": "Up to 8 lighting units (IKEA stated)"
+      },
+      {
+        "label": "Output voltage",
+        "value": "24 V (EU specification)"
+      },
+      {
+        "label": "Input",
+        "value": "Regional; EU 220-240 V, US article Unknown in sources checked"
+      },
+      {
+        "label": "Standby/off consumption",
+        "value": "Under 0.35 W"
+      },
+      {
+        "label": "Dimensions",
+        "value": "205 x 55 x 18 mm"
+      },
+      {
+        "label": "Radio",
+        "value": "Matter over Thread"
+      }
+    ],
+    "sources": [
+      {
+        "title": "IKEA DUBBELKISEL Driver for Wireless Control 30 W official IKEA product page",
+        "url": "https://www.ikea.com/us/en/p/dubbelkisel-driver-for-wireless-control-smart-white-80622910/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.ikea.com/us/en/images/products/dubbelkisel-driver-for-wireless-control-smart-white__1526800_pe1013974_s5.jpg",
+      "alt": "IKEA DUBBELKISEL Driver for Wireless Control 30 W",
+      "sourceUrl": "https://www.ikea.com/us/en/p/dubbelkisel-driver-for-wireless-control-smart-white-80622910/"
+    }
+  },
+  {
+    "slug": "ikea-tradfri-driver-wireless-control-30w",
+    "title": "IKEA TRÅDFRI Driver for Wireless Control 30 W",
+    "brandSlug": "ikea",
+    "productTypeSlug": "smart-lighting",
+    "modelNumber": "TRÅDFRI driver 30 W (US article 603.426.61)",
+    "summary": "We recommend the TRÅDFRI 30 W driver only where you are extending an existing IKEA Home smart / DIRIGERA integrated-lighting setup, because it is the older-generation driver and is not a native Matter device. For a new installation in a Matter home, choose DUBBELKISEL instead.",
+    "ecosystems": [
+      "apple-home",
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Not native Matter: IKEA positions this driver for DIRIGERA hub and the IKEA Home smart app, with voice control through DIRIGERA integrations (Alexa, Apple Home, Google Home). Direct Matter pairing is not stated and SmartThings support is Unknown. It is for IKEA integrated lighting; non-IKEA strip compatibility is Unknown. US article input is 100-120 V with ANSLUTA cord sold separately; EU versions are 220-240 V with FÖRNIMMA cord.",
+    "setupRequirements": [
+      "IKEA integrated lighting units, up to 9, total load within 30 W",
+      "ANSLUTA power cord sold separately (US article)",
+      "DIRIGERA hub and IKEA Home smart app for app/voice control, or IKEA steering device",
+      "Mounting space for a 285 x 55 x 18 mm driver"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Only for extending an existing DIRIGERA setup",
+      "recommendation": "We recommend TRÅDFRI 30 W to match existing IKEA integrated lighting on DIRIGERA. For new Matter-first installations we would choose DUBBELKISEL, because this driver does not join Matter directly.",
+      "bestFor": [
+        "Extending existing IKEA integrated lighting",
+        "DIRIGERA homes already using TRÅDFRI drivers",
+        "Up to 9 units within 30 W total"
+      ],
+      "notFor": [
+        "New Matter-first installations (choose DUBBELKISEL)",
+        "Direct Matter pairing expectations",
+        "Non-IKEA LED strips (compatibility Unknown)"
+      ]
+    },
+    "strengths": [
+      "30 W total, up to 9 units, up to 10 drivers in one installation",
+      "24 V output",
+      "Works with DIRIGERA and IKEA Home smart app",
+      "Flashing indication when maximum wattage is exceeded"
+    ],
+    "considerations": [
+      "Not a native Matter device",
+      "Power cord sold separately",
+      "Standby/off consumption under 0.3 W; regional voltage/cord differ"
+    ],
+    "faqs": [
+      {
+        "question": "Is it Matter compatible?",
+        "answer": "IKEA does not present this driver as a native Matter device; it is for DIRIGERA and the IKEA Home smart app, with voice assistants through DIRIGERA integrations."
+      },
+      {
+        "question": "How many lights can it run?",
+        "answer": "IKEA states up to 9 units as long as total wattage does not exceed 30 W."
+      },
+      {
+        "question": "What cord does the US version need?",
+        "answer": "IKEA US states it is completed with an ANSLUTA power cord, sold separately; input is 100-120 V."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Article",
+        "value": "603.426.61 (US version)"
+      },
+      {
+        "label": "Max total load",
+        "value": "30 W"
+      },
+      {
+        "label": "Connected units",
+        "value": "Up to 9 units (IKEA stated)"
+      },
+      {
+        "label": "Input",
+        "value": "100-120 V (US article)"
+      },
+      {
+        "label": "Output voltage",
+        "value": "24 V"
+      },
+      {
+        "label": "Standby/off consumption",
+        "value": "Under 0.3 W"
+      },
+      {
+        "label": "Dimensions",
+        "value": "285 x 55 x 18 mm"
+      },
+      {
+        "label": "Control",
+        "value": "DIRIGERA / IKEA Home smart; not native Matter"
+      }
+    ],
+    "sources": [
+      {
+        "title": "IKEA TRÅDFRI Driver for Wireless Control 30 W official IKEA product page",
+        "url": "https://www.ikea.com/us/en/p/tradfri-driver-for-wireless-control-smart-gray-60342661/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.ikea.com/us/en/images/products/tradfri-driver-for-wireless-control-smart-gray__0625253_pe692161_s5.jpg",
+      "alt": "IKEA TRÅDFRI Driver for Wireless Control 30 W",
+      "sourceUrl": "https://www.ikea.com/us/en/p/tradfri-driver-for-wireless-control-smart-gray-60342661/"
+    }
+  },
+  {
+    "slug": "ikea-varmblixt-led-table-wall-lamp-smart",
+    "title": "IKEA VARMBLIXT LED Table/Wall Lamp Smart",
+    "brandSlug": "ikea",
+    "productTypeSlug": "smart-lighting",
+    "modelNumber": "E2499 type (GB article 906.231.60)",
+    "summary": "We recommend the VARMBLIXT smart lamp as a decorative accent light, because the 30 cm white glass disc gives colour and white spectrum control and IKEA includes a pre-paired remote, so it works before any hub is added. Do not choose it as a room's main light: IKEA's own figures are for accent output, and hub control is a separate purchase.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Matter",
+      "Thread"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Matter over Thread for system control: app and voice need a Matter hub/Thread Border Router (DIRIGERA or compatible third-party hub), sold separately; the included pre-paired BILRESA-type remote works without a hub. IKEA lists Amazon, Apple, Google, Homey and Samsung compatibility for its Matter range; feature exposure varies and unlisted systems are Unknown. Wall-mounting screws are not included per IKEA's VARMBLIXT listings.",
+    "setupRequirements": [
+      "Mains socket within the 1.9 m cord reach",
+      "2 x AAA/HR03 batteries for the included remote, sold separately",
+      "Thread Border Router / Matter hub only if app/voice control is wanted",
+      "Wall fixings if wall-mounting (screws not included)"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick as a colour accent lamp, not main lighting",
+      "recommendation": "We recommend VARMBLIXT for mood and accent light on a table or wall, helped by the included pre-paired remote. Treat brightness as accent-level and add a hub only if app control matters.",
+      "bestFor": [
+        "Bedside or hallway accent light",
+        "Colour scenes from an included remote",
+        "Table or wall mounting"
+      ],
+      "notFor": [
+        "Main room lighting",
+        "Anyone expecting a hub in the box",
+        "Wall mounting with no fixings to hand"
+      ]
+    },
+    "strengths": [
+      "Colour and white spectrum in a 30 cm glass disc",
+      "Pre-paired remote control included",
+      "Matter over Thread for system control",
+      "Table or wall placement"
+    ],
+    "considerations": [
+      "Hub sold separately; remote batteries sold separately",
+      "IKEA figures differ by document (manual max 800 lm; EU rated flux 180 lm), so exact usable output is uncertain",
+      "Cord length 1.9 m limits placement"
+    ],
+    "faqs": [
+      {
+        "question": "Is a remote included?",
+        "answer": "Yes. IKEA states the remote control is included and pre-paired; its 2 x AAA batteries are sold separately. The hub is sold separately."
+      },
+      {
+        "question": "How bright is it?",
+        "answer": "IKEA documents differ: the manual states max lumen output 800 lm, while EU product data lists rated luminous flux 180 lm at 3.0 W. Treat it as accent lighting rather than a main light."
+      },
+      {
+        "question": "Can it go on a wall?",
+        "answer": "Yes, it is a table/wall lamp; IKEA listings state screws for wall mounting are not included."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Type",
+        "value": "E2499"
+      },
+      {
+        "label": "Diameter",
+        "value": "30 cm"
+      },
+      {
+        "label": "Height",
+        "value": "12 cm"
+      },
+      {
+        "label": "Cord length",
+        "value": "1.9 m"
+      },
+      {
+        "label": "Colour",
+        "value": "Colour and white spectrum"
+      },
+      {
+        "label": "Output",
+        "value": "Manual max 800 lm; EU rated flux 180 lm (IKEA documents differ)"
+      },
+      {
+        "label": "Rated power",
+        "value": "3.0 W (EU product data)"
+      },
+      {
+        "label": "LED lifetime",
+        "value": "25,000 hours (IKEA stated)"
+      },
+      {
+        "label": "Radio",
+        "value": "Matter over Thread; remote included"
+      }
+    ],
+    "sources": [
+      {
+        "title": "IKEA VARMBLIXT LED Table/Wall Lamp Smart official IKEA product page",
+        "url": "https://www.ikea.com/gb/en/p/varmblixt-led-table-wall-lamp-dimmable-smart-white-glass-colour-and-white-spectrum-90623160/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.ikea.com/gb/en/images/products/varmblixt-led-table-wall-lamp-dimmable-smart-white-glass-colour-and-white-spectrum__1484709_pe1001666_s5.jpg",
+      "alt": "IKEA VARMBLIXT LED Table/Wall Lamp Smart",
+      "sourceUrl": "https://www.ikea.com/gb/en/p/varmblixt-led-table-wall-lamp-dimmable-smart-white-glass-colour-and-white-spectrum-90623160/"
+    }
+  },
+  {
+    "slug": "ikea-jetstroem-led-ceiling-light-panel-smart",
+    "title": "IKEA JETSTRÖM LED Ceiling Light Panel Smart",
+    "brandSlug": "ikea",
+    "productTypeSlug": "smart-lighting",
+    "modelNumber": "L2208 type (GB article 905.560.28)",
+    "summary": "We recommend the JETSTRÖM 100x40 cm panel where a kitchen or utility room needs strong, even ceiling light, because IKEA specifies up to 5100 lm with 2200/2700/4000 K white settings. It is an older-generation IKEA Home smart light, not a native Matter device, so app and voice control run through DIRIGERA and both remote and hub are sold separately.",
+    "ecosystems": [
+      "apple-home",
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Not native Matter in the sources checked: IKEA GB positions JETSTRÖM for DIRIGERA hub and the IKEA Home smart app, with Alexa, Apple Home and Google Home through integrations; direct Matter pairing and SmartThings support are Unknown. A remote can control up to 10 smart light sources. Do not use with a standard wall dimmer; IKEA's manual warns it will not operate properly on one. GB article is 220-240 V; regional versions differ.",
+    "setupRequirements": [
+      "Ceiling mounting and mains wiring for a 100 x 40 cm panel (professional installation where required)",
+      "DIRIGERA hub for app/voice control, sold separately",
+      "IKEA remote for direct control, sold separately",
+      "No standard wall dimmer in the circuit"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for bright even ceiling light in a DIRIGERA home",
+      "recommendation": "We recommend JETSTRÖM for output and even diffusion in kitchens and utility spaces. The condition is ecosystem: it belongs to the DIRIGERA generation, so Matter-first homes should check that route suits them.",
+      "bestFor": [
+        "Kitchens and utility rooms needing high output",
+        "Even ceiling light over a work area",
+        "DIRIGERA homes wanting app timers and scenes"
+      ],
+      "notFor": [
+        "Native Matter-only setups (direct pairing Unknown)",
+        "Circuits with a standard wall dimmer",
+        "Anyone expecting remote or hub in the box"
+      ]
+    },
+    "strengths": [
+      "Up to 5100 lm (IKEA stated)",
+      "2200, 2700 and 4000 K white settings",
+      "100 x 40 cm panel, 5.5 cm thick",
+      "Remote can control up to 10 smart light sources"
+    ],
+    "considerations": [
+      "Remote and hub sold separately",
+      "Not a native Matter device in sources checked",
+      "42 W rated power at full output"
+    ],
+    "faqs": [
+      {
+        "question": "Is it Matter compatible?",
+        "answer": "IKEA GB presents it for DIRIGERA and the IKEA Home smart app, with voice assistants through integrations. Native Matter pairing is not stated in the sources checked, so treat it as Unknown."
+      },
+      {
+        "question": "How bright is it?",
+        "answer": "IKEA specifies up to 5100 lm at 42 W, with colour temperature switchable between 2200, 2700 and 4000 K."
+      },
+      {
+        "question": "Can I use my wall dimmer?",
+        "answer": "No. IKEA's manual warns not to use it with standard dimmers; dimming is wireless via remote or hub."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Type",
+        "value": "L2208"
+      },
+      {
+        "label": "Dimensions",
+        "value": "100 x 40 cm, 5.5 cm thick"
+      },
+      {
+        "label": "Max luminous flux",
+        "value": "5100 lm (IKEA stated)"
+      },
+      {
+        "label": "Colour temperature",
+        "value": "2200 / 2700 / 4000 K"
+      },
+      {
+        "label": "Rated power",
+        "value": "42 W"
+      },
+      {
+        "label": "Input",
+        "value": "220-240 V AC, 50-60 Hz (GB/EU manual)"
+      },
+      {
+        "label": "LED lifetime",
+        "value": "About 25,000 hours (IKEA stated)"
+      },
+      {
+        "label": "Control",
+        "value": "DIRIGERA / IKEA remote; remote and hub sold separately"
+      }
+    ],
+    "sources": [
+      {
+        "title": "IKEA JETSTRÖM LED Ceiling Light Panel Smart official IKEA product page",
+        "url": "https://www.ikea.com/gb/en/p/jetstroem-led-ceiling-light-panel-smart-dimmable-white-spectrum-90556028/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.ikea.com/gb/en/images/products/jetstroem-led-ceiling-light-panel-smart-dimmable-white-spectrum__1216581_pe912440_s5.jpg",
+      "alt": "IKEA JETSTRÖM LED Ceiling Light Panel Smart",
+      "sourceUrl": "https://www.ikea.com/gb/en/p/jetstroem-led-ceiling-light-panel-smart-dimmable-white-spectrum-90556028/"
+    }
+  },
+  {
+    "slug": "ikea-starkvind-table-air-purifier-smart",
+    "title": "IKEA STARKVIND Table with Air Purifier Smart",
+    "brandSlug": "ikea",
+    "productTypeSlug": "home-automation-device",
+    "modelNumber": "Unknown model type (GB article 004.619.73)",
+    "summary": "We recommend the STARKVIND table air purifier for a living room or bedroom up to about 20 square metres where a separate purifier box would be in the way, because it hides an EPA 12 particle filter in a side table with manual, auto and DIRIGERA app control. It is not a native Matter device, and filter replacement about every six months is part of owning it.",
+    "ecosystems": [
+      "apple-home",
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Not native Matter in the sources checked: full app control is through DIRIGERA hub and the IKEA Home smart app; manual and auto modes work on the unit. Voice-assistant and SmartThings exposure beyond IKEA's stated integrations is Unknown. Particle filter is included; the additional gas filter is sold separately on this article. Regional voltage/plug versions differ; this is the GB article.",
+    "setupRequirements": [
+      "Mains socket within the 1.5 m cord reach",
+      "DIRIGERA hub only if app control, timers and scenes are wanted",
+      "Space for a 54 cm diameter, 55 cm high side table",
+      "Replacement particle filter about every 6 months (IKEA recommendation)"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick where the purifier should disappear into furniture",
+      "recommendation": "We recommend STARKVIND where a side table is wanted anyway and the room is within IKEA's roughly 20 square metre guidance. Budget for filters and do not buy it expecting native Matter.",
+      "bestFor": [
+        "Living rooms and bedrooms up to about 20 m2",
+        "Homes that dislike a separate purifier box",
+        "Auto mode based on PM2.5 sensing"
+      ],
+      "notFor": [
+        "Large open-plan spaces over IKEA's room-size guidance",
+        "Native Matter-only setups",
+        "Anyone unwilling to replace filters"
+      ]
+    },
+    "strengths": [
+      "EPA 12 particle filter included, 99.5% efficiency stated by IKEA",
+      "CADR 55-270 m3/h with particle filter (IKEA technical data)",
+      "5 fan speeds plus auto mode",
+      "Manual, auto or DIRIGERA app control"
+    ],
+    "considerations": [
+      "Gas filter sold separately on this article",
+      "Noise 24-53 dB with particle filter (IKEA stated)",
+      "Filter replacement recommended within 6 months"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a hub?",
+        "answer": "No for manual or auto mode. DIRIGERA hub and the IKEA Home smart app add full control, timers and scenes."
+      },
+      {
+        "question": "What filter is included?",
+        "answer": "IKEA states a particle filter (EPA 12) is included; a gas filter can be added and is sold separately on this article."
+      },
+      {
+        "question": "What room size is it for?",
+        "answer": "IKEA states it purifies air in a space of up to 20 square metres depending on fan speed, with CADR 55-270 m3/h using the particle filter."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Article",
+        "value": "004.619.73 (GB version)"
+      },
+      {
+        "label": "Dimensions",
+        "value": "54 cm diameter x 55 cm high"
+      },
+      {
+        "label": "Cord length",
+        "value": "1.5 m"
+      },
+      {
+        "label": "Recommended room size",
+        "value": "Up to 20 m2 (IKEA stated)"
+      },
+      {
+        "label": "CADR",
+        "value": "55-270 m3/h particle filter; 50-240 m3/h with gas filter"
+      },
+      {
+        "label": "Filter",
+        "value": "EPA 12 particle filter included; gas filter sold separately"
+      },
+      {
+        "label": "Noise",
+        "value": "24-53 dB with particle filter (IKEA stated)"
+      },
+      {
+        "label": "Max power",
+        "value": "33 W"
+      },
+      {
+        "label": "Fan speeds",
+        "value": "5 plus auto mode"
+      }
+    ],
+    "sources": [
+      {
+        "title": "IKEA STARKVIND Table with Air Purifier Smart official IKEA product page",
+        "url": "https://www.ikea.com/gb/en/p/starkvind-table-with-air-purifier-stained-oak-veneer-white-smart-00461973/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.ikea.com/gb/en/images/products/starkvind-table-with-air-purifier-stained-oak-veneer-white-smart__0978608_pe814181_s5.jpg",
+      "alt": "IKEA STARKVIND Table with Air Purifier Smart",
+      "sourceUrl": "https://www.ikea.com/gb/en/p/starkvind-table-with-air-purifier-stained-oak-veneer-white-smart-00461973/"
+    }
+  },
+  {
+    "slug": "ikea-mittled-led-kitchen-worktop-lighting-strip",
+    "title": "IKEA MITTLED LED Kitchen Worktop Lighting Strip",
+    "brandSlug": "ikea",
+    "productTypeSlug": "smart-lighting",
+    "modelNumber": "Unknown model type (GB article 805.285.83)",
+    "summary": "We recommend the MITTLED 60 cm worktop strip as part of a planned IKEA kitchen lighting system, not as a standalone smart light, because the strip itself has no radio: IKEA states it must be completed with a driver, VÅGDAL connection cord and FÖRNIMMA power cord, all sold separately. With a DUBBELKISEL driver it becomes Matter-controlled; with a TRÅDFRI driver it belongs to the DIRIGERA generation.",
+    "ecosystems": [],
+    "protocols": [],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "The strip has no built-in radio or ecosystem support of its own. IKEA GB states it is dimmable with a BILRESA remote (sold separately) and must be completed with a DUBBELKISEL driver, VÅGDAL connection cord and FÖRNIMMA power supply cord, sold separately; older guidance also references TRÅDFRI drivers. Ecosystem compatibility therefore depends entirely on the driver chosen and is Unknown for the strip alone. IP20 only, so keep it away from direct water.",
+    "setupRequirements": [
+      "Driver sold separately (DUBBELKISEL for Matter, or TRÅDFRI for DIRIGERA generation)",
+      "VÅGDAL connection cord and FÖRNIMMA power supply cord, sold separately",
+      "BILRESA remote or hub depending on driver, sold separately",
+      "METOD-dimensioned under-cabinet mounting; IP20 dry location"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Recommended only as part of a complete IKEA lighting system",
+      "recommendation": "We recommend MITTLED 60 cm when the driver, cords and control are planned and bought together. On its own it does nothing: there is no plug, driver or radio in the strip.",
+      "bestFor": [
+        "Under-cabinet worktop lighting in IKEA kitchens",
+        "Systems built around DUBBELKISEL or TRÅDFRI drivers",
+        "Warm white task light at CRI over 90"
+      ],
+      "notFor": [
+        "Anyone wanting a plug-and-play smart strip",
+        "Wet locations (IP20)",
+        "Non-IKEA driver systems (compatibility Unknown)"
+      ]
+    },
+    "strengths": [
+      "480 lm from a 60 cm strip (IKEA stated)",
+      "2700 K warm white, CRI over 90",
+      "Dimensioned for METOD cabinets",
+      "Dimmable via BILRESA remote with the right driver"
+    ],
+    "considerations": [
+      "Driver, connection cord and power cord all sold separately",
+      "No built-in radio; smart features depend on driver",
+      "IP20 only"
+    ],
+    "faqs": [
+      {
+        "question": "Is the strip itself smart?",
+        "answer": "No. It has no radio; smart control comes from the separate driver (DUBBELKISEL for Matter or TRÅDFRI for DIRIGERA) and a remote or hub."
+      },
+      {
+        "question": "What else must I buy?",
+        "answer": "IKEA GB states it must be completed with a DUBBELKISEL driver, VÅGDAL connection cord and FÖRNIMMA power supply cord, all sold separately, and is dimmable with a BILRESA remote sold separately."
+      },
+      {
+        "question": "How bright is the 60 cm strip?",
+        "answer": "IKEA specifies 480 lm at 5.5 W, 2700 K warm white with CRI over 90, approved for IP20."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Article",
+        "value": "805.285.83 (GB version)"
+      },
+      {
+        "label": "Length",
+        "value": "60 cm"
+      },
+      {
+        "label": "Dimensions",
+        "value": "60 x 2 x 1.4 cm"
+      },
+      {
+        "label": "Luminous flux",
+        "value": "480 lm (IKEA stated)"
+      },
+      {
+        "label": "Power",
+        "value": "5.5 W"
+      },
+      {
+        "label": "Light colour",
+        "value": "Warm white 2700 K"
+      },
+      {
+        "label": "Colour rendering index",
+        "value": "Over 90"
+      },
+      {
+        "label": "Protection",
+        "value": "IP20"
+      },
+      {
+        "label": "Built-in radio",
+        "value": "None; control via separate driver/remote"
+      }
+    ],
+    "sources": [
+      {
+        "title": "IKEA MITTLED LED Kitchen Worktop Lighting Strip official IKEA product page",
+        "url": "https://www.ikea.com/gb/en/p/mittled-led-kitchen-worktop-lighting-strip-dimmable-white-80528583/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.ikea.com/gb/en/images/products/mittled-led-kitchen-worktop-lighting-strip-dimmable-white__0869936_pe781531_s5.jpg",
+      "alt": "IKEA MITTLED LED Kitchen Worktop Lighting Strip",
+      "sourceUrl": "https://www.ikea.com/gb/en/p/mittled-led-kitchen-worktop-lighting-strip-dimmable-white-80528583/"
+    }
+  }
+]

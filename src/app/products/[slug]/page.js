@@ -32,6 +32,8 @@ import {
 import { mediaDisplay, productImageSrc } from "@/lib/products/media";
 import ImageProvenance from "@/components/products/ImageProvenance";
 import DirectoryProfileSections from "@/components/directory/DirectoryProfileSections";
+import SanityProductProfilePage from "@/components/directory/SanityProductProfilePage";
+import { sanityImageUrl } from "@/lib/sanity/images";
 import { getSanityDirectoryProfile } from "@/lib/directory/profile";
 
 // Public pages are static with revalidation (ARCHITECTURE.md §4);
@@ -80,7 +82,30 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }) {
   const { slug } = await params;
   try {
-    const product = await getPublishedProductBySlug(slug);
+    const [product, profile] = await Promise.all([
+      getPublishedProductBySlug(slug),
+      getSanityDirectoryProfile("product", slug),
+    ]);
+    if (!product && profile) {
+      const title = profile.seoTitle || `${profile.title} — specs, compatibility and our verdict`;
+      const description =
+        profile.seoDescription ||
+        profile.summary ||
+        `Specifications, compatibility notes and our verdict for ${profile.title} on TechBoto.`;
+      const imageUrl = sanityImageUrl(profile.featuredImage, { width: 1200 });
+      return {
+        title,
+        description,
+        alternates: { canonical: `/products/${slug}` },
+        openGraph: {
+          title: `${title} | TechBoto`,
+          description,
+          url: `/products/${slug}`,
+          type: "website",
+          images: [{ url: imageUrl || DEFAULT_OG_IMAGE }],
+        },
+      };
+    }
     if (!product) return { title: "Product not found" };
     const brandName = product.brands ? product.brands.name : null;
     const title = [brandName, product.name, product.model]
@@ -158,6 +183,7 @@ export default async function ProductPage({ params }) {
       </div>
     );
   }
+  if (!product && profile) return <SanityProductProfilePage profile={profile} />;
   if (!product) notFound();
 
   const [category, productType, definitions, specRows, sources, related, primaryMedia, sameType, activeRules] =

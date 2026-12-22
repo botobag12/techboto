@@ -1,0 +1,2139 @@
+[
+  {
+    "slug": "aqara-hub-m100",
+    "title": "Aqara Hub M100",
+    "brandSlug": "aqara",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "HM-G02E",
+    "summary": "We recommend the Aqara Hub M100 for a small Aqara-led Matter home, because it bridges supported Aqara Zigbee devices, controls Thread devices and acts as a Thread border router from one USB-A dongle. Choose a larger hub instead if you need Ethernet, an infrared blaster or more than its stated device capacity.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Zigbee",
+      "Thread",
+      "Wi-Fi",
+      "Bluetooth",
+      "Matter"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "Matter bridging and Thread border routing are model- and firmware-specific; confirm each Aqara device is supported before assuming it will appear in Apple Home, Alexa, Google Home or SmartThings. Compatibility with unlisted devices is Unknown, never assumed. Regional model suffixes vary (HM-G02E is listed on Aqara's global specs; other suffixes exist), so buy the GB or US regional version.",
+    "setupRequirements": [
+      "USB-A power source supplying 5V 0.5A (over 2.5W)",
+      "2.4GHz Wi-Fi network",
+      "Aqara Home app",
+      "Supported Aqara Zigbee or Thread devices to bridge or control"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Aqara Hub M100 for a small Aqara-led Matter home, because it bridges supported Aqara Zigbee devices, controls Thread devices and acts as a Thread border router from one USB-A dongle. Choose a larger hub instead if you need Ethernet, an infrared blaster or more than its stated device capacity.",
+      "bestFor": [
+        "Small Matter homes built around Aqara sensors and switches",
+        "Adding a Thread border router without another mains-powered box",
+        "Rentals where a USB-powered hub is easier to place"
+      ],
+      "notFor": [
+        "Homes needing Ethernet or PoE for the hub",
+        "Large device counts beyond the stated Zigbee and Thread capacity",
+        "Anyone expecting every older Aqara model to bridge to Matter"
+      ]
+    },
+    "strengths": [
+      "Matter bridge, Matter controller and Thread border router in one compact dongle",
+      "Supports Zigbee and Thread child devices at the same time",
+      "Local automations for supported devices",
+      "USB-A power from a charger, router or similar port"
+    ],
+    "considerations": [
+      "No Ethernet port; it relies on 2.4GHz Wi-Fi",
+      "Capacity is limited compared with Aqara's larger hubs",
+      "Bridging support is device-specific and must be checked model by model"
+    ],
+    "faqs": [
+      {
+        "question": "Does the Hub M100 replace a Thread border router?",
+        "answer": "Yes. Aqara lists it as a Thread border router as well as a Matter bridge and controller for supported devices."
+      },
+      {
+        "question": "How many devices can it handle?",
+        "answer": "Aqara states support for up to 20 Zigbee and 20 Thread devices; treat that as the ceiling when planning a larger home."
+      },
+      {
+        "question": "Does it need an Aqara account?",
+        "answer": "Setup and Aqara-specific features use the Aqara Home app; third-party Matter ecosystems also need their own controller."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "HM-G02E (regional suffixes vary)"
+      },
+      {
+        "label": "Wireless protocols",
+        "value": "Zigbee/Thread IEEE 802.15.4, Wi-Fi IEEE 802.11 b/g/n/ax 2.4GHz (Wi-Fi 6), BLE 5.2"
+      },
+      {
+        "label": "Supported devices",
+        "value": "Up to 20 Zigbee and 20 Thread devices (Aqara stated)"
+      },
+      {
+        "label": "Power input",
+        "value": "5V 0.5A via USB-A (male)"
+      },
+      {
+        "label": "Dimensions",
+        "value": "108 x 30 x 8 mm"
+      },
+      {
+        "label": "Weight",
+        "value": "40 g (global specs; some regional store listings differ)"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "-10°C to 40°C"
+      },
+      {
+        "label": "Operating humidity",
+        "value": "0-95% RH, no condensation"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Aqara Hub M100 official product page",
+        "url": "https://us.aqara.com/products/hub-m100",
+        "official": true
+      },
+      {
+        "title": "Aqara Hub M100 official specifications",
+        "url": "https://eu.aqara.com/pages/product-specs/hub-m-100",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://eu.aqara.com/cdn/shop/files/Aqara_Smart_Hub_M100_1.webp?v=1744793607&width=1600",
+      "alt": "Aqara Hub M100",
+      "sourceUrl": "https://us.aqara.com/products/hub-m100"
+    }
+  },
+  {
+    "slug": "aqara-presence-sensor-fp2",
+    "title": "Aqara Presence Sensor FP2",
+    "brandSlug": "aqara",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "PS-S02D/PS-S02E",
+    "summary": "We recommend the Aqara Presence Sensor FP2 for one open-plan room where zone-level presence matters, because its mmWave radar can divide a room into up to 30 zones and track up to five people. We would not choose it where you cannot run constant USB power or want a simple battery motion sensor.",
+    "ecosystems": [
+      "apple-home",
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "This is a Wi-Fi sensor, not Zigbee, Thread or native Matter; it does not need an Aqara hub. Aqara lists Apple Home, Alexa, Google Home and IFTTT exposure, with some features (such as the light sensor) varying by platform. SmartThings and Matter compatibility are Unknown from the official listing and should not be assumed. Regional models are PS-S02D and PS-S02E.",
+    "setupRequirements": [
+      "Constant USB-C power (5V 1A); it is a wired sensor",
+      "2.4GHz Wi-Fi network",
+      "Aqara Home app for zone setup",
+      "Wall or ceiling mounting position with a clear view of the room"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Aqara Presence Sensor FP2 for one open-plan room where zone-level presence matters, because its mmWave radar can divide a room into up to 30 zones and track up to five people. We would not choose it where you cannot run constant USB power or want a simple battery motion sensor.",
+      "bestFor": [
+        "Zone-based lighting in a living room, office or open-plan space",
+        "Detecting still occupants that a PIR sensor would miss",
+        "Fall-detection notifications from a ceiling mount (not a medical device)"
+      ],
+      "notFor": [
+        "Battery-only or wire-free installations",
+        "Small, cluttered rooms where radar reflections are hard to tune out",
+        "Anyone needing native Matter or Thread"
+      ]
+    },
+    "strengths": [
+      "Up to 30 configurable zones in a room of up to 40 m²",
+      "Multi-person detection for up to five people",
+      "Built-in light sensor for brightness-aware automations",
+      "IPX5 rating for humid rooms such as bathrooms"
+    ],
+    "considerations": [
+      "Must be constantly powered by USB-C",
+      "Zone and interference tuning takes patience",
+      "Fall detection needs ceiling mounting and disables most other features in that mode"
+    ],
+    "faqs": [
+      {
+        "question": "Does the FP2 need an Aqara hub?",
+        "answer": "No. It connects over 2.4GHz Wi-Fi and is set up in the Aqara Home app."
+      },
+      {
+        "question": "Can it run on batteries?",
+        "answer": "No. Aqara states it is a wired sensor that should be constantly powered via USB-C."
+      },
+      {
+        "question": "Is fall detection a medical alert?",
+        "answer": "No. Aqara states it is not a medical device and is for notification purposes only, and it requires ceiling mounting."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "PS-S02D / PS-S02E (regional variants)"
+      },
+      {
+        "label": "Detection",
+        "value": "60-64GHz mmWave radar, up to 30 zones, up to 5 people"
+      },
+      {
+        "label": "Coverage",
+        "value": "Rooms up to 40 m² (Aqara stated)"
+      },
+      {
+        "label": "Wireless protocols",
+        "value": "Wi-Fi IEEE 802.11 b/g/n 2.4GHz, Bluetooth 4.2"
+      },
+      {
+        "label": "Power input",
+        "value": "5V 1A via USB-C"
+      },
+      {
+        "label": "Dimensions",
+        "value": "64 x 64 x 29.5 mm"
+      },
+      {
+        "label": "Protection rating",
+        "value": "IPX5"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "-10°C to 40°C"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Aqara Presence Sensor FP2 official product page",
+        "url": "https://us.aqara.com/collections/all-products/products/presence-sensor-fp2",
+        "official": true
+      },
+      {
+        "title": "Aqara Presence Sensor FP2 official specifications",
+        "url": "https://www.aqara.com/en/product/presence-sensor-fp2/specs/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://us.aqara.com/cdn/shop/files/Aqara_Presence_Sensor_FP2_ab47cc99-0c1f-4acf-9ac2-18eeab7e569b.webp?v=1728699325&width=800",
+      "alt": "Aqara Presence Sensor FP2",
+      "sourceUrl": "https://us.aqara.com/collections/all-products/products/presence-sensor-fp2"
+    }
+  },
+  {
+    "slug": "aqara-presence-multi-sensor-fp300",
+    "title": "Aqara Presence Multi-Sensor FP300",
+    "brandSlug": "aqara",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "PS-S04D/PS-S04E",
+    "summary": "We recommend the Aqara Presence Multi-Sensor FP300 as the battery presence sensor to choose first, because it combines PIR and mmWave detection with light, temperature and humidity sensing and works over Zigbee or Matter over Thread. Pick the FP2 instead if you need multi-zone or multi-person tracking.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Zigbee",
+      "Thread",
+      "Bluetooth",
+      "Matter"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "Choose one protocol mode: Zigbee mode needs a compatible Aqara hub and unlocks Aqara's detailed settings, while Thread mode needs a Matter controller and Thread border router. Feature exposure varies by ecosystem, and Aqara notes some limitations by platform (including Alexa), so check the exact sensors your platform will see. Unlisted platform support is Unknown. Regional models are PS-S04D and PS-S04E, with different box contents.",
+    "setupRequirements": [
+      "Either a compatible Aqara hub (Zigbee mode) or a Matter controller with Thread border router (Thread mode)",
+      "Aqara Home app for Zigbee-mode configuration",
+      "Wall, ceiling, corner or magnetic mounting position"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Aqara Presence Multi-Sensor FP300 as the battery presence sensor to choose first, because it combines PIR and mmWave detection with light, temperature and humidity sensing and works over Zigbee or Matter over Thread. Pick the FP2 instead if you need multi-zone or multi-person tracking.",
+      "bestFor": [
+        "Battery-powered presence detection without running a cable",
+        "Rooms where temperature, humidity and light data are also useful",
+        "Homes that may move between Aqara Zigbee and Matter over Thread"
+      ],
+      "notFor": [
+        "Multi-zone mapping or tracking several people separately",
+        "Fall detection",
+        "Homes with neither an Aqara hub nor a Thread border router"
+      ]
+    },
+    "strengths": [
+      "Five-in-one sensing: PIR, mmWave, light, temperature and humidity",
+      "Dual Zigbee and Thread protocol support",
+      "Long stated battery life on two CR2450 cells",
+      "Compact wireless mounting with an adjustable bracket"
+    ],
+    "considerations": [
+      "No zone positioning, multi-person tracking or fall detection",
+      "Detailed settings are tied to Zigbee mode with an Aqara hub",
+      "Battery life depends on protocol, settings and reporting frequency"
+    ],
+    "faqs": [
+      {
+        "question": "Does the FP300 need a hub?",
+        "answer": "In Zigbee mode it needs a compatible Aqara hub. In Thread mode it needs a Matter controller and a Thread border router instead."
+      },
+      {
+        "question": "How long do the batteries last?",
+        "answer": "Aqara states up to 3 years in Zigbee mode and up to 2 years in Thread mode on two CR2450 batteries, depending on settings and use."
+      },
+      {
+        "question": "Can it replace an FP2?",
+        "answer": "Only for single-area presence. It has no multi-zone mapping, multi-person tracking or fall detection."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "PS-S04D / PS-S04E (regional variants)"
+      },
+      {
+        "label": "Sensors",
+        "value": "PIR, 60GHz mmWave, light, temperature, humidity"
+      },
+      {
+        "label": "Detection range",
+        "value": "Up to 6 m, 120° field of view (Aqara stated)"
+      },
+      {
+        "label": "Wireless protocols",
+        "value": "Thread, Zigbee, Bluetooth"
+      },
+      {
+        "label": "Battery",
+        "value": "2 x CR2450; up to 3 years Zigbee / 2 years Thread (Aqara stated)"
+      },
+      {
+        "label": "Dimensions",
+        "value": "42 x 42 x 50 mm"
+      },
+      {
+        "label": "Weight",
+        "value": "82 g"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "-10°C to 50°C"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Aqara Presence Multi-Sensor FP300 official product page",
+        "url": "https://us.aqara.com/products/presence-multi-sensor-fp300",
+        "official": true
+      },
+      {
+        "title": "Aqara Presence Multi-Sensor FP300 official page",
+        "url": "https://www.aqara.com/product/presence-multi-sensor-fp300",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://us.aqara.com/cdn/shop/files/1-_1_1_c3bedaab-f389-4d23-a7a9-715fccea0eb3.webp?v=1752219468&width=800",
+      "alt": "Aqara Presence Multi-Sensor FP300",
+      "sourceUrl": "https://us.aqara.com/products/presence-multi-sensor-fp300"
+    }
+  },
+  {
+    "slug": "aqara-doorbell-camera-hub-g410",
+    "title": "Aqara Doorbell Camera Hub G410",
+    "brandSlug": "aqara",
+    "productTypeSlug": "security-camera",
+    "modelNumber": null,
+    "summary": "We recommend the Aqara Doorbell Camera Hub G410 if you want the doorbell to double as your Matter and Aqara Zigbee hub, because it combines 2K video, mmWave presence detection and on-device face recognition with an indoor chime-hub. Hardwire it if you can; battery mode gives up continuous recording and RTSP.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Zigbee",
+      "Thread",
+      "Bluetooth",
+      "Matter"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "The chime unit is the hub: it acts as a Matter controller, Thread border router and hub for Aqara Zigbee devices. HomeKit Secure Video caps resolution at 1200p, RTSP is wired-only, and continuous recording needs wired power and a microSD card. Face-recognition and announcement features vary by ecosystem; unlisted integrations are Unknown. Check regional power and doorbell-transformer requirements for GB versus US wiring before ordering.",
+    "setupRequirements": [
+      "2.4/5GHz Wi-Fi network",
+      "Either 6 x AA batteries or 12-24V AC/DC doorbell wiring",
+      "Indoor USB-C power for the chime-hub (5V 1A)",
+      "microSD card up to 512GB for local recording (not included)",
+      "Aqara Home app"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Aqara Doorbell Camera Hub G410 if you want the doorbell to double as your Matter and Aqara Zigbee hub, because it combines 2K video, mmWave presence detection and on-device face recognition with an indoor chime-hub. Hardwire it if you can; battery mode gives up continuous recording and RTSP.",
+      "bestFor": [
+        "Front doors where a separate hub and chime are unwelcome",
+        "Apple Home households wanting HomeKit Secure Video",
+        "Local microSD recording without relying only on cloud storage"
+      ],
+      "notFor": [
+        "Anyone unwilling to place and power the indoor chime-hub",
+        "Battery-only installs expecting 24/7 continuous recording",
+        "Doors where the wide body will not fit the frame or trim"
+      ]
+    },
+    "strengths": [
+      "2K video with a 175° field of view and 4:3 aspect ratio",
+      "mmWave presence and lingering detection to cut false alerts",
+      "On-device face recognition",
+      "Built-in Matter controller, Thread border router and Aqara Zigbee hub"
+    ],
+    "considerations": [
+      "Battery life and recording features depend heavily on power mode",
+      "HomeKit Secure Video resolution is capped below the camera's 2K",
+      "microSD card and any cloud plan are separate purchases"
+    ],
+    "faqs": [
+      {
+        "question": "Does the G410 need a separate Aqara hub?",
+        "answer": "No. The included indoor chime-hub is itself a Matter controller, Thread border router and Aqara Zigbee hub."
+      },
+      {
+        "question": "Can it record continuously?",
+        "answer": "Aqara states 24/7 continuous recording needs wired power and a microSD card up to 512GB, purchased separately."
+      },
+      {
+        "question": "What resolution do you get in Apple Home?",
+        "answer": "With HomeKit Secure Video the maximum resolution is 1200p, below the camera's 2K headline."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Video",
+        "value": "2K, 175° wide-angle lens, 4:3 aspect ratio, infrared night vision"
+      },
+      {
+        "label": "Detection",
+        "value": "mmWave radar presence and lingering detection, on-device face recognition"
+      },
+      {
+        "label": "Wireless protocols",
+        "value": "Zigbee/Thread IEEE 802.15.4, Wi-Fi 2.4/5GHz, Bluetooth"
+      },
+      {
+        "label": "Power",
+        "value": "6 x LR6 AA batteries or 12-24V AC 0.2A / 12-24V DC 0.5A; chime-hub 5V 1A USB-C"
+      },
+      {
+        "label": "Local storage",
+        "value": "microSD, Class 10 or above, up to 512GB (not included)"
+      },
+      {
+        "label": "Dimensions",
+        "value": "Doorbell 141.5 x 65 x 30.4 mm; chime-hub 65.2 x 65 x 28.4 mm"
+      },
+      {
+        "label": "Weight",
+        "value": "538 g"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "Doorbell -18°C to 50°C; chime-hub 0°C to 40°C"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Aqara Doorbell Camera Hub G410 official product page",
+        "url": "https://www.aqara.com/product/doorbell-camera-hub-g410/",
+        "official": true
+      },
+      {
+        "title": "Aqara Doorbell Camera Hub G410 official specifications",
+        "url": "https://www.aqara.com/en/product/doorbell-camera-hub-g410-specs/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://aqara-offical-web-1300889962.cos.ap-guangzhou.myqcloud.com/global/G410/01.png",
+      "alt": "Aqara Doorbell Camera Hub G410",
+      "sourceUrl": "https://www.aqara.com/product/doorbell-camera-hub-g410/"
+    }
+  },
+  {
+    "slug": "aqara-camera-hub-g5-pro",
+    "title": "Aqara Camera Hub G5 Pro",
+    "brandSlug": "aqara",
+    "productTypeSlug": "security-camera",
+    "modelNumber": "CH-C03D/CH-C03E (PoE); CH-C07D/CH-C07E (Wi-Fi)",
+    "summary": "We recommend the Aqara Camera Hub G5 Pro for an outdoor camera that also extends your Aqara Zigbee and Thread network, and we would choose the PoE version wherever you can run Ethernet. The Wi-Fi version is the flexible option, but it still needs constant USB-C power, so it is not a battery camera.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Ethernet",
+      "Zigbee",
+      "Thread",
+      "Bluetooth",
+      "Matter"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "Wi-Fi and PoE are separate hardware variants with different model numbers; the PoE version has no Wi-Fi. It bridges connected Aqara devices to Matter ecosystems and acts as a Zigbee and Thread hub, but bridging remains device-specific. Local storage capacity varies by sales channel and region, so confirm the eMMC size on the exact listing; unlisted platform features are Unknown.",
+    "setupRequirements": [
+      "Constant power: USB-C 5V 2A, or PoE (48V 0.27A) on the PoE variant",
+      "Dual-band 2.4/5GHz Wi-Fi (Wi-Fi variant) or Ethernet (PoE variant)",
+      "Aqara Home app",
+      "Wall, ceiling or flat-surface mounting position"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Aqara Camera Hub G5 Pro for an outdoor camera that also extends your Aqara Zigbee and Thread network, and we would choose the PoE version wherever you can run Ethernet. The Wi-Fi version is the flexible option, but it still needs constant USB-C power, so it is not a battery camera.",
+      "bestFor": [
+        "Outdoor coverage that also strengthens a Zigbee and Thread mesh",
+        "Homes wanting local AI detection and RTSP or NAS recording",
+        "Cold or exposed locations within its stated temperature range"
+      ],
+      "notFor": [
+        "Battery-camera placements with no power nearby",
+        "Anyone expecting microSD expansion",
+        "Buyers who do not check Wi-Fi versus PoE variant and storage size"
+      ]
+    },
+    "strengths": [
+      "4MP 2.6K video with colour night vision and a built-in spotlight",
+      "Local visual and audio AI detection",
+      "Zigbee hub, Thread border router and Matter bridging outdoors",
+      "IP65 rating and stated operation down to -30°C"
+    ],
+    "considerations": [
+      "Needs constant power in both variants",
+      "Storage size varies by channel and region",
+      "PoE and Wi-Fi versions are not interchangeable after purchase"
+    ],
+    "faqs": [
+      {
+        "question": "Which version should you buy, Wi-Fi or PoE?",
+        "answer": "We recommend PoE where Ethernet is available for power and data stability; choose Wi-Fi only where cabling is impractical."
+      },
+      {
+        "question": "Does it take a microSD card?",
+        "answer": "No. It uses built-in eMMC storage, with RTSP and SMB NAS options for network recording; confirm the eMMC size for your region and channel."
+      },
+      {
+        "question": "Can it act as a hub for other devices?",
+        "answer": "Yes. Aqara lists Zigbee and Thread hub functions and Matter bridging for connected Aqara devices."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "CH-C03D/CH-C03E (PoE); CH-C07D/CH-C07E (Wi-Fi)"
+      },
+      {
+        "label": "Resolution",
+        "value": "Quad HD 2688 x 1520 (4MP 2.6K)"
+      },
+      {
+        "label": "Image sensor",
+        "value": "1/1.8 inch, f/1.0 aperture"
+      },
+      {
+        "label": "Field of view",
+        "value": "133° diagonal (H112°, V60.3°)"
+      },
+      {
+        "label": "Power input",
+        "value": "USB-C 5V 2A; PoE variant also 48V 0.27A"
+      },
+      {
+        "label": "Weather rating",
+        "value": "IP65"
+      },
+      {
+        "label": "Dimensions",
+        "value": "70.5 x 70.5 x 89 mm (stand not included)"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "-30°C to 50°C"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Aqara Camera Hub G5 Pro official product page",
+        "url": "https://us.aqara.com/products/camera-hub-g5-pro",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://us.aqara.com/cdn/shop/files/g5-black-wifi.webp?v=1748514684&width=800",
+      "alt": "Aqara Camera Hub G5 Pro",
+      "sourceUrl": "https://us.aqara.com/products/camera-hub-g5-pro"
+    }
+  },
+  {
+    "slug": "aqara-smart-lock-u100",
+    "title": "Aqara Smart Lock U100",
+    "brandSlug": "aqara",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "SDL-D01",
+    "summary": "We recommend the Aqara Smart Lock U100 for a US single-cylinder deadbolt if fingerprint and Apple Home Key entry matter more than native Matter over Thread, because remote features and Matter run through a compatible Aqara hub. Check your backset and door thickness first; this is not a UK multipoint or euro-cylinder lock.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Zigbee",
+      "Bluetooth",
+      "NFC",
+      "Matter"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "It is a Zigbee lock: an Aqara Zigbee 3.0 hub is required for remote unlock, automations and Matter, and a Matter controller is also needed for Matter ecosystems. Apple Home remote features need an Apple home hub. SmartThings support is Unknown from the official listing. US deadbolt fitting only; do not assume GB door compatibility.",
+    "setupRequirements": [
+      "US single-cylinder deadbolt with 60 or 70 mm backset",
+      "Wooden door 35-55 mm thick with a 54 mm hole",
+      "Aqara Zigbee 3.0 hub for remote, automation and Matter features",
+      "4 x AA batteries",
+      "Aqara Home app"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Aqara Smart Lock U100 for a US single-cylinder deadbolt if fingerprint and Apple Home Key entry matter more than native Matter over Thread, because remote features and Matter run through a compatible Aqara hub. Check your backset and door thickness first; this is not a UK multipoint or euro-cylinder lock.",
+      "bestFor": [
+        "US deadbolts where fingerprint entry is the priority",
+        "Apple Home households wanting Home Key tap entry",
+        "Guest access with permanent, periodic and one-time codes"
+      ],
+      "notFor": [
+        "UK multipoint, euro-cylinder or mortise doors",
+        "Homes wanting native Matter over Thread with no Aqara hub",
+        "Doors outside the stated backset, thickness or hole dimensions"
+      ]
+    },
+    "strengths": [
+      "Fingerprint reader storing up to 50 fingerprints",
+      "Apple Home Key, keypad codes, NFC tags and mechanical key",
+      "Gyroscope auto-lock after the door closes",
+      "IP65-rated outer panel"
+    ],
+    "considerations": [
+      "Matter and remote features depend on a compatible Aqara hub",
+      "Battery powered, with USB-C emergency power rather than charging",
+      "Regional US deadbolt format only"
+    ],
+    "faqs": [
+      {
+        "question": "Does the U100 need an Aqara hub?",
+        "answer": "For remote unlock, automations and Matter, yes: Aqara requires a Zigbee 3.0 hub, and Matter also needs a Matter controller."
+      },
+      {
+        "question": "Will it fit a UK front door?",
+        "answer": "Do not assume so. It is built for US single-cylinder deadbolts with the stated backset and door dimensions, not UK multipoint locks."
+      },
+      {
+        "question": "What happens if the batteries run flat?",
+        "answer": "Use the mechanical key or the USB-C emergency power port on the outer panel."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "SDL-D01 (kit: DL-D01D)"
+      },
+      {
+        "label": "Unlock methods",
+        "value": "Fingerprint (up to 50), keypad codes, Apple Home Key, NFC tags, app, mechanical key"
+      },
+      {
+        "label": "Wireless protocols",
+        "value": "Zigbee, Bluetooth, NFC; Matter via compatible Aqara hub"
+      },
+      {
+        "label": "Battery",
+        "value": "4 x AA; up to 8 months at 8 fingerprint unlocks per day (Aqara stated)"
+      },
+      {
+        "label": "Door requirements",
+        "value": "60 or 70 mm backset; 35-55 mm door; 54 mm hole"
+      },
+      {
+        "label": "Dimensions",
+        "value": "Inner panel 140.2 x 76.2 x 29 mm; outer panel 134.2 x 73.2 x 81.4 mm"
+      },
+      {
+        "label": "Protection rating",
+        "value": "IP65 (outer panel)"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "-31°F to 150°F (outer panel, Aqara stated)"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Aqara Smart Lock U100 official product page",
+        "url": "https://www.aqara.com/us/product/smart-lock-u100",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.aqara.com/wp-content/uploads/2023/12/U100-2-2048x1834.png",
+      "alt": "Aqara Smart Lock U100",
+      "sourceUrl": "https://www.aqara.com/us/product/smart-lock-u100"
+    }
+  },
+  {
+    "slug": "aqara-smart-lock-u200",
+    "title": "Aqara Smart Lock U200",
+    "brandSlug": "aqara",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": null,
+    "summary": "We recommend the Aqara Smart Lock U200 for renters and euro-cylinder doors that pass Aqara's compatibility checks, because it retrofits over a compatible existing cylinder or deadbolt and adds a fingerprint keypad with Apple Home Key over Matter over Thread. Confirm the emergency-function cylinder requirement before ordering, especially on UK multipoint doors.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Thread",
+      "Bluetooth",
+      "NFC",
+      "Matter"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "Matter over Thread needs a Thread-enabled Matter controller and border router for each ecosystem; Aqara hub features and remote access through Aqara Home need a compatible Aqara hub. Euro profile and select Scandi cylinders need an emergency function so a key can turn from outside while a key is inside; US fitting is for single-cylinder deadbolts. UK multipoint compatibility is Unknown unless your exact cylinder and door setup meet Aqara's requirements.",
+    "setupRequirements": [
+      "Compatible euro profile or Scandi cylinder with emergency function, or US single-cylinder deadbolt",
+      "Thread-enabled Matter controller and border router for Matter ecosystems",
+      "Compatible Aqara hub for Aqara Home remote features",
+      "Keypad mounting position outside the door",
+      "Aqara Home app for setup"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Aqara Smart Lock U200 for renters and euro-cylinder doors that pass Aqara's compatibility checks, because it retrofits over a compatible existing cylinder or deadbolt and adds a fingerprint keypad with Apple Home Key over Matter over Thread. Confirm the emergency-function cylinder requirement before ordering, especially on UK multipoint doors.",
+      "bestFor": [
+        "Rentals where replacing the whole lock is not allowed",
+        "Euro-cylinder doors that meet the emergency-function requirement",
+        "Apple Home households wanting Home Key without a new deadbolt"
+      ],
+      "notFor": [
+        "UK multipoint doors whose cylinder does not meet Aqara's requirements",
+        "Anyone who cannot mount the separate outdoor keypad",
+        "Homes with no Thread border router or Aqara hub for remote control"
+      ]
+    },
+    "strengths": [
+      "Retrofit fit over compatible existing cylinders and deadbolts",
+      "Fingerprint, PIN, NFC and Apple Home Key entry",
+      "Matter over Thread support",
+      "Rechargeable lock battery with AA alternative; keypad battery or wired options"
+    ],
+    "considerations": [
+      "Cylinder compatibility is the make-or-break check",
+      "Separate keypad is large and must be mounted outside",
+      "Keypad is IPX5, not fully weatherproof like Aqara's IP65 locks"
+    ],
+    "faqs": [
+      {
+        "question": "Does the U200 replace your lock cylinder?",
+        "answer": "No. It retrofits over a compatible existing cylinder or deadbolt, which is why cylinder type and emergency function matter."
+      },
+      {
+        "question": "Does it work on UK multipoint doors?",
+        "answer": "Only if the exact euro cylinder meets Aqara's requirements, including the emergency function; otherwise treat compatibility as Unknown."
+      },
+      {
+        "question": "What hub does it need?",
+        "answer": "Matter ecosystems need a Thread-enabled Matter controller and border router; Aqara Home remote features need a compatible Aqara hub."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Unlock methods",
+        "value": "Fingerprint, PIN codes, NFC, Apple Home Key, app, mechanical key"
+      },
+      {
+        "label": "Wireless protocols",
+        "value": "Thread, Bluetooth 5.1, NFC; Matter over Thread"
+      },
+      {
+        "label": "Lock battery",
+        "value": "Aqara rechargeable Li-ion 7.4V or 4 x LR6 AA; up to 6 months (Aqara stated)"
+      },
+      {
+        "label": "Keypad power",
+        "value": "4 x AAA or 12-24V AC/DC wired input"
+      },
+      {
+        "label": "Keypad rating",
+        "value": "IPX5"
+      },
+      {
+        "label": "Dimensions",
+        "value": "Lock 62.3 x 60.6 x 152.5 mm; keypad 42.7 x 33 x 146 mm"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "-15°C to 66°C"
+      },
+      {
+        "label": "Operating humidity",
+        "value": "0-93% RH, no condensation"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Aqara Smart Lock U200 official product page",
+        "url": "https://us.aqara.com/products/smart-lock-u200",
+        "official": true
+      },
+      {
+        "title": "Aqara Smart Lock U200 official specifications",
+        "url": "https://eu.aqara.com/pages/product-specs/smart-lock-u-200",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://us.aqara.com/cdn/shop/files/Aqara-Smart-Lock-U200-Black.webp?v=1729060781&width=800",
+      "alt": "Aqara Smart Lock U200",
+      "sourceUrl": "https://us.aqara.com/products/smart-lock-u200"
+    }
+  },
+  {
+    "slug": "aqara-smart-lock-u300",
+    "title": "Aqara Smart Lock U300",
+    "brandSlug": "aqara",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": null,
+    "summary": "We recommend the Aqara Smart Lock U300 for interior and secondary doors that use a lever latch rather than a deadbolt, because it puts fingerprint, keypad, NFC and Apple Home Key entry into one Matter over Thread lever lock. It is a US-format lever lock, so confirm latch, backset and door thickness before considering it elsewhere.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Thread",
+      "Bluetooth",
+      "NFC",
+      "Matter"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Matter over Thread requires a Thread-enabled Matter controller and border router for each ecosystem; fuller Aqara features may need a compatible Aqara hub. It replaces a lever latch set, not a deadbolt or UK multipoint mechanism, and the outer panel is IPX4 rather than IP65. Unlisted door hardware compatibility is Unknown.",
+    "setupRequirements": [
+      "Lever latch door within the stated 35-55 mm thickness range",
+      "Thread-enabled Matter controller and border router",
+      "4 x AA batteries",
+      "Aqara Home app for setup and fingerprint enrolment"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Aqara Smart Lock U300 for interior and secondary doors that use a lever latch rather than a deadbolt, because it puts fingerprint, keypad, NFC and Apple Home Key entry into one Matter over Thread lever lock. It is a US-format lever lock, so confirm latch, backset and door thickness before considering it elsewhere.",
+      "bestFor": [
+        "Garage-to-house and secondary doors with lever latches",
+        "Apple Home households wanting Home Key on a lever lock",
+        "Homes that want Matter over Thread without an Aqara Zigbee hub"
+      ],
+      "notFor": [
+        "Primary deadbolt or UK multipoint front doors",
+        "Fully exposed exterior doors needing a higher weather rating",
+        "Doors outside the stated thickness or latch format"
+      ]
+    },
+    "strengths": [
+      "Fingerprint reader built into the lever handle",
+      "Apple Home Key, PIN, NFC, app and mechanical key entry",
+      "Matter over Thread with up to 10 months stated battery life",
+      "Stores up to 50 fingerprints and 75 codes"
+    ],
+    "considerations": [
+      "IPX4 outer panel is splash-resistant, not IP65",
+      "Lever-latch format limits where it can be used",
+      "Advanced settings and user management vary by platform"
+    ],
+    "faqs": [
+      {
+        "question": "Is the U300 a deadbolt?",
+        "answer": "No. It is a lever lock for latch doors, so it does not replace a deadbolt or a UK multipoint lock."
+      },
+      {
+        "question": "Does it need an Aqara hub?",
+        "answer": "Matter control needs a Thread-enabled Matter controller and border router; some Aqara-specific features may need a compatible Aqara hub."
+      },
+      {
+        "question": "How long do the batteries last?",
+        "answer": "Aqara states up to 10 months on four AA batteries, based on its stated usage assumption."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Unlock methods",
+        "value": "Fingerprint (up to 50), PIN codes (up to 75), NFC, Apple Home Key, app, mechanical key"
+      },
+      {
+        "label": "Wireless protocols",
+        "value": "Thread, Bluetooth 5.1, NFC; Matter over Thread"
+      },
+      {
+        "label": "Battery",
+        "value": "4 x AA (6V); up to 10 months (Aqara stated)"
+      },
+      {
+        "label": "Emergency power",
+        "value": "2 x USB-C emergency ports (5V)"
+      },
+      {
+        "label": "Door thickness",
+        "value": "35-55 mm"
+      },
+      {
+        "label": "Dimensions",
+        "value": "Outer panel 140 x 76 x 73.5 mm; inner panel 159 x 74.5 x 76 mm"
+      },
+      {
+        "label": "Protection rating",
+        "value": "IPX4 (outer panel)"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "Outer panel -30°C to 55°C; inner panel -10°C to 55°C"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Aqara Smart Lock U300 official product page",
+        "url": "https://us.aqara.com/products/smart-lock-u300",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://us.aqara.com/cdn/shop/files/Aqara-Smart-Lock-U300-Black.webp?v=1729060782&width=800",
+      "alt": "Aqara Smart Lock U300",
+      "sourceUrl": "https://us.aqara.com/products/smart-lock-u300"
+    }
+  },
+  {
+    "slug": "aqara-smart-lock-u400",
+    "title": "Aqara Smart Lock U400",
+    "brandSlug": "aqara",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "DL-D06E/DL-D16E/DL-D06D/DL-D16D/DL-D17D/DL-D15D",
+    "summary": "We recommend the Aqara Smart Lock U400 only if hands-free UWB unlocking with a compatible iPhone or Apple Watch is the feature you are buying for, because that is what separates it from Aqara's other deadbolts. Otherwise the fingerprint, Home Key and Matter over Thread package is strong, but check the exact kit version and your Thread hub first.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Thread",
+      "Bluetooth",
+      "NFC",
+      "UWB",
+      "Matter"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "UWB hands-free unlocking works with select iPhone and Apple Watch models and requires a Thread-enabled Apple home hub; Samsung Wallet Digital Home Key requires SmartThings setup. Matter ecosystems each need a Thread-enabled Matter controller. It fits single-cylinder deadbolts, and the six model numbers cover different kits (including versions bundled with a Hub M100 or a second battery), so the box contents depend on the exact version and channel. UK multipoint compatibility is Unknown and should not be assumed.",
+    "setupRequirements": [
+      "US single-cylinder deadbolt",
+      "Thread-enabled Matter controller for your ecosystem",
+      "Thread-enabled Apple home hub and compatible iPhone or Apple Watch for UWB unlocking",
+      "Rechargeable Li-ion battery (included; quantity varies by kit)",
+      "Aqara Home app"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Aqara Smart Lock U400 only if hands-free UWB unlocking with a compatible iPhone or Apple Watch is the feature you are buying for, because that is what separates it from Aqara's other deadbolts. Otherwise the fingerprint, Home Key and Matter over Thread package is strong, but check the exact kit version and your Thread hub first.",
+      "bestFor": [
+        "Apple households wanting hands-free approach unlocking",
+        "US deadbolts where fingerprint and Home Key are also wanted",
+        "SmartThings homes wanting Samsung Wallet Digital Home Key"
+      ],
+      "notFor": [
+        "Anyone without a compatible UWB phone or watch and Apple home hub",
+        "UK multipoint or euro-cylinder doors",
+        "Buyers who do not check which kit version they are ordering"
+      ]
+    },
+    "strengths": [
+      "UWB hands-free unlocking on approach with compatible Apple devices",
+      "Fingerprint reader storing up to 50 fingerprints",
+      "Apple Home Key and Samsung Wallet Digital Home Key",
+      "Matter over Thread, gyro auto-lock and rekeyable design"
+    ],
+    "considerations": [
+      "Headline UWB feature is ecosystem- and device-specific",
+      "Kit contents vary across the six model numbers",
+      "US deadbolt format only"
+    ],
+    "faqs": [
+      {
+        "question": "What does UWB unlocking need?",
+        "answer": "A compatible iPhone or Apple Watch and a Thread-enabled Apple home hub, such as a HomePod mini or Apple TV 4K, per Aqara."
+      },
+      {
+        "question": "Which U400 version should you order?",
+        "answer": "Check the model number: Aqara lists versions sold alone, with a Hub M100, and with a second battery, through different channels."
+      },
+      {
+        "question": "Will it fit a UK front door?",
+        "answer": "Do not assume so. It is made for single-cylinder deadbolts, not UK multipoint locks."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "DL-D06E, DL-D16E, DL-D06D, DL-D16D, DL-D17D, DL-D15D (kit variants)"
+      },
+      {
+        "label": "Unlock methods",
+        "value": "UWB approach, fingerprint (up to 50), Apple Home Key, Samsung Wallet Digital Home Key, PIN, NFC, app, mechanical key"
+      },
+      {
+        "label": "Wireless protocols",
+        "value": "Matter over Thread, UWB, NFC, Bluetooth"
+      },
+      {
+        "label": "Battery",
+        "value": "Rechargeable Li-ion (quantity varies by kit)"
+      },
+      {
+        "label": "Dimensions",
+        "value": "Inner panel 178 x 76 x 46.9 mm; outer panel 167 x 76 x 25.5 mm"
+      },
+      {
+        "label": "Protection rating",
+        "value": "IP65 (outer panel)"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "-18°C to 55°C"
+      },
+      {
+        "label": "Operating humidity",
+        "value": "0-95% RH, no condensation"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Aqara Smart Lock U400 official product page",
+        "url": "https://www.aqara.com/us/product/smart-lock-u400/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.aqara.com/wp-content/uploads/2026/01/smart-lock-u400-1.png",
+      "alt": "Aqara Smart Lock U400",
+      "sourceUrl": "https://www.aqara.com/us/product/smart-lock-u400/"
+    }
+  },
+  {
+    "slug": "aqara-motion-and-light-sensor-p2",
+    "title": "Aqara Motion and Light Sensor P2",
+    "brandSlug": "aqara",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": null,
+    "summary": "We recommend the Aqara Motion and Light Sensor P2 as the straightforward Matter motion sensor to buy first, because its PIR and independent light sensor work natively over Thread without an Aqara hub. Choose a presence sensor instead if you need to detect people sitting still.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Thread",
+      "Bluetooth",
+      "Matter"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "Native Matter over Thread needs a Matter controller and Thread border router in your chosen ecosystem; Aqara-specific settings need a compatible Aqara hub such as the Hub M3. Aqara notes the light sensor is not supported in Alexa, and feature exposure varies by platform. Unlisted platform support is Unknown.",
+    "setupRequirements": [
+      "Matter controller and Thread border router",
+      "2 x CR2450 batteries (included)",
+      "Wall, ceiling or desktop mounting position",
+      "Compatible Aqara hub only for Aqara-specific settings"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Aqara Motion and Light Sensor P2 as the straightforward Matter motion sensor to buy first, because its PIR and independent light sensor work natively over Thread without an Aqara hub. Choose a presence sensor instead if you need to detect people sitting still.",
+      "bestFor": [
+        "Hallways, bathrooms and utility rooms needing motion plus light levels",
+        "Matter homes that do not want another Zigbee hub",
+        "Lighting automations that should only fire when it is dark"
+      ],
+      "notFor": [
+        "Detecting still occupants at a desk or sofa",
+        "Alexa households relying on the light sensor value",
+        "Homes with no Thread border router"
+      ]
+    },
+    "strengths": [
+      "Independent light sensor usable apart from motion detection",
+      "Wide 170° detection angle and up to 7 m range (Aqara stated)",
+      "Native Matter over Thread",
+      "Up to 2 years stated battery life"
+    ],
+    "considerations": [
+      "PIR detects movement, not stationary presence",
+      "Light sensor unavailable in some ecosystems, including Alexa",
+      "Sensitivity and timeout customisation is tied to Aqara hub use"
+    ],
+    "faqs": [
+      {
+        "question": "Does the P2 need an Aqara hub?",
+        "answer": "Not for Matter use: it needs a Matter controller and Thread border router. Aqara-specific settings need a compatible Aqara hub."
+      },
+      {
+        "question": "Can the light sensor trigger automations on its own?",
+        "answer": "Yes, Aqara lists it as an independent sensor, but note Alexa does not support its light-sensor functionality."
+      },
+      {
+        "question": "Is it a presence sensor?",
+        "answer": "No. It is a PIR motion sensor, so it will not reliably detect someone sitting still."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Sensors",
+        "value": "PIR motion and independent light sensor"
+      },
+      {
+        "label": "Detection range",
+        "value": "Up to 7 m; 170° horizontal, 45° vertical (Aqara stated)"
+      },
+      {
+        "label": "Wireless protocols",
+        "value": "Thread, Bluetooth 5.0; Matter over Thread"
+      },
+      {
+        "label": "Battery",
+        "value": "2 x CR2450; up to 2 years (Aqara stated)"
+      },
+      {
+        "label": "Dimensions",
+        "value": "33.1 x 33.1 x 41.6 mm"
+      },
+      {
+        "label": "Weight",
+        "value": "34 g"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "-10°C to 55°C"
+      },
+      {
+        "label": "Operating humidity",
+        "value": "0-95% RH, non-condensing"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Aqara Motion and Light Sensor P2 official product page",
+        "url": "https://eu.aqara.com/products/aqara-motion-and-light-sensor-p2",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://eu.aqara.com/cdn/shop/files/219b45612996db834c82e10435f6dcc7_e15c1a62-dfa1-44d6-bcfc-8f1bb9fe7bf0.png?v=1719542740&width=1920",
+      "alt": "Aqara Motion and Light Sensor P2",
+      "sourceUrl": "https://eu.aqara.com/products/aqara-motion-and-light-sensor-p2"
+    }
+  },
+  {
+    "slug": "aqara-water-leak-sensor",
+    "title": "Aqara Water Leak Sensor",
+    "brandSlug": "aqara",
+    "productTypeSlug": "leak-detector",
+    "modelNumber": null,
+    "summary": "We recommend the Aqara Water Leak Sensor for under-sink, appliance and basement leak alerts inside an Aqara hub home, because it is small, IP67-rated and can trigger a hub alarm and phone notification. It does not shut off water by itself, and it is useless without a compatible Aqara hub.",
+    "ecosystems": [
+      "apple-home",
+      "alexa"
+    ],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "An Aqara hub is required; it does not pair directly with Apple Home, Alexa or other hubs, and Matter, Google Home and SmartThings exposure depends on the hub and is otherwise Unknown. Automatic shutoff needs a separate compatible valve controller. Confirm whether you are buying the original sensor or the newer T1 variant, as model numbers and Zigbee versions differ.",
+    "setupRequirements": [
+      "Compatible Aqara hub",
+      "Aqara Home app",
+      "Flat surface where leaking water will reach the sensor contacts",
+      "CR2032 battery (included)"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Aqara Water Leak Sensor for under-sink, appliance and basement leak alerts inside an Aqara hub home, because it is small, IP67-rated and can trigger a hub alarm and phone notification. It does not shut off water by itself, and it is useless without a compatible Aqara hub.",
+      "bestFor": [
+        "Under sinks, washing machines, dishwashers and water heaters",
+        "Aqara homes wanting a hub alarm as well as a phone alert",
+        "Pairing with a separate valve controller for shutoff automations"
+      ],
+      "notFor": [
+        "Homes with no Aqara hub",
+        "Anyone expecting the sensor alone to stop a leak",
+        "Outdoor or continuously submerged placement"
+      ]
+    },
+    "strengths": [
+      "IP67 dust and water resistance",
+      "Detects water at 0.5 mm depth (Aqara stated)",
+      "Hub alarm and push notification",
+      "Up to 2 years stated battery life"
+    ],
+    "considerations": [
+      "Aqara hub required; no direct Matter or Thread",
+      "No built-in shutoff valve",
+      "Original and T1 variants are easy to confuse when ordering"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a hub?",
+        "answer": "Yes. Aqara states an Aqara hub is required and sold separately."
+      },
+      {
+        "question": "Can it turn the water off?",
+        "answer": "Not by itself. Aqara pairs it with a separate Valve Controller T1 for automatic shutoff."
+      },
+      {
+        "question": "Where should it go?",
+        "answer": "Flat on the floor where a leak will reach it first, such as under a sink or beside an appliance."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Detection",
+        "value": "Water contact; alerts at 0.5 mm water depth (Aqara stated)"
+      },
+      {
+        "label": "Wireless protocol",
+        "value": "Zigbee"
+      },
+      {
+        "label": "Hub required",
+        "value": "Yes, compatible Aqara hub"
+      },
+      {
+        "label": "Battery",
+        "value": "CR2032; up to 2 years (Aqara stated)"
+      },
+      {
+        "label": "Protection rating",
+        "value": "IP67"
+      },
+      {
+        "label": "Dimensions",
+        "value": "50 x 50 x 15 mm"
+      },
+      {
+        "label": "Weight",
+        "value": "20 g"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "-10°C to 55°C"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Aqara Water Leak Sensor official product page",
+        "url": "https://eu.aqara.com/en-eu/products/aqara-water-leak-sensor",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://eu.aqara.com/cdn/shop/files/Aqara_Water_Leak_Sensor-_banner_2.webp?v=1735628573&width=1920",
+      "alt": "Aqara Water Leak Sensor",
+      "sourceUrl": "https://eu.aqara.com/en-eu/products/aqara-water-leak-sensor"
+    }
+  },
+  {
+    "slug": "aqara-temperature-and-humidity-sensor",
+    "title": "Aqara Temperature and Humidity Sensor",
+    "brandSlug": "aqara",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": null,
+    "summary": "We recommend the Aqara Temperature and Humidity Sensor as a cheap way to add room climate data to an Aqara hub home, because it also reports atmospheric pressure and runs for up to two years on one cell. Choose the Climate Sensor W100 instead if you want a display, buttons or Matter over Thread.",
+    "ecosystems": [
+      "apple-home",
+      "alexa"
+    ],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "An Aqara Zigbee hub is required and hubs from other brands are not supported, per Aqara. Apple Home and Alexa exposure runs through that hub; Matter, Google Home and SmartThings support is Unknown from the official listing and should not be assumed. Confirm the exact variant when ordering, as Aqara also sells a T1 version.",
+    "setupRequirements": [
+      "Compatible Aqara Zigbee hub",
+      "Aqara Home app",
+      "Indoor placement within range of the hub",
+      "CR2032 battery (included, per official specifications)"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Aqara Temperature and Humidity Sensor as a cheap way to add room climate data to an Aqara hub home, because it also reports atmospheric pressure and runs for up to two years on one cell. Choose the Climate Sensor W100 instead if you want a display, buttons or Matter over Thread.",
+      "bestFor": [
+        "Room-by-room temperature and humidity automations",
+        "Triggering fans, humidifiers or heating from climate thresholds",
+        "Aqara homes wanting pressure data as well as temperature and humidity"
+      ],
+      "notFor": [
+        "Homes with no Aqara hub",
+        "Anyone wanting an on-device display",
+        "Outdoor or wet-environment monitoring"
+      ]
+    },
+    "strengths": [
+      "Temperature accuracy of ±0.3°C and humidity accuracy of ±3% RH (Aqara stated)",
+      "Also measures atmospheric pressure",
+      "Very small 36 mm square body",
+      "Up to 2 years stated battery life"
+    ],
+    "considerations": [
+      "Aqara hub required; no native Matter or Thread",
+      "No display; readings live in apps",
+      "Placement near heat sources or direct sun will skew readings"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a hub?",
+        "answer": "Yes. Aqara requires an Aqara Zigbee hub and states hubs from other brands are not supported."
+      },
+      {
+        "question": "What does it measure?",
+        "answer": "Temperature, humidity and atmospheric pressure, with historical data in the Aqara Home app."
+      },
+      {
+        "question": "How accurate is it?",
+        "answer": "Aqara states ±0.3°C for temperature and ±3% RH for humidity."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Measurements",
+        "value": "Temperature, humidity, atmospheric pressure"
+      },
+      {
+        "label": "Accuracy",
+        "value": "Temperature ±0.3°C; humidity ±3% RH (Aqara stated)"
+      },
+      {
+        "label": "Wireless protocol",
+        "value": "Zigbee"
+      },
+      {
+        "label": "Hub required",
+        "value": "Yes, Aqara Zigbee hub"
+      },
+      {
+        "label": "Battery",
+        "value": "CR2032; up to 2 years (Aqara stated)"
+      },
+      {
+        "label": "Dimensions",
+        "value": "36 x 36 x 9 mm"
+      },
+      {
+        "label": "Weight",
+        "value": "11 g"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "-20°C to 50°C"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Aqara Temperature and Humidity Sensor official product page",
+        "url": "https://eu.aqara.com/products/aqara-temperature-and-humidity-sensor",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://eu.aqara.com/cdn/shop/files/Aqara_Temperature_and_Humidity_Sensor_-_banner_2.webp?v=1736490058&width=1920",
+      "alt": "Aqara Temperature and Humidity Sensor",
+      "sourceUrl": "https://eu.aqara.com/products/aqara-temperature-and-humidity-sensor"
+    }
+  },
+  {
+    "slug": "aqara-led-bulb-t2-e27",
+    "title": "Aqara LED Bulb T2 E27",
+    "brandSlug": "aqara",
+    "productTypeSlug": "smart-lighting",
+    "modelNumber": null,
+    "summary": "We recommend the Aqara LED Bulb T2 E27 for E27 fittings where you want to keep your options open, because it can run over Matter over Thread or Zigbee through an Aqara hub. Order the RGB CCT version for colour or the White CCT version for tunable white only, and check your fitting first: many UK homes use B22 bayonet instead of E27 screw.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Thread",
+      "Zigbee",
+      "Bluetooth",
+      "Matter"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Thread mode needs a Matter controller and Thread border router; Zigbee mode needs a compatible Aqara hub and is where Aqara-specific features and Apple Adaptive Lighting currently live, as Aqara states Adaptive Lighting is not supported in Thread mode. E27, GU10 and North American E26 versions are different SKUs, as are RGB CCT and White CCT; unlisted dimmer-switch compatibility is Unknown.",
+    "setupRequirements": [
+      "E27 screw fitting (not B22 bayonet or GU10)",
+      "Either a Matter controller with Thread border router, or a compatible Aqara hub for Zigbee mode",
+      "Aqara Home app for Zigbee-mode features"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Aqara LED Bulb T2 E27 for E27 fittings where you want to keep your options open, because it can run over Matter over Thread or Zigbee through an Aqara hub. Order the RGB CCT version for colour or the White CCT version for tunable white only, and check your fitting first: many UK homes use B22 bayonet instead of E27 screw.",
+      "bestFor": [
+        "E27 lamps and pendants in Matter or Aqara Zigbee homes",
+        "Homes that may switch between Thread and Zigbee later",
+        "Colour or tunable-white lighting with high colour rendering"
+      ],
+      "notFor": [
+        "B22 bayonet fittings common in UK ceiling lights",
+        "Enclosed or dimmer-controlled fittings without checking compatibility",
+        "Anyone expecting Adaptive Lighting in Thread mode today"
+      ]
+    },
+    "strengths": [
+      "Dual Thread and Zigbee connectivity in one bulb",
+      "1100 lm at 6500K and CRI above 90 (Aqara stated)",
+      "RGB CCT version adds colour and a 2000-9000K white range",
+      "Power-off memory and MARS support with compatible Aqara switches"
+    ],
+    "considerations": [
+      "Two light types and several bases make ordering easy to get wrong",
+      "Some features are Zigbee-mode only",
+      "Standby draw of 0.4W per bulb adds up across many fittings"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need an Aqara hub?",
+        "answer": "Not in Thread mode, which needs a Matter controller and Thread border router. Zigbee mode needs a compatible Aqara hub."
+      },
+      {
+        "question": "Which version gives colour?",
+        "answer": "The RGB CCT version. The White CCT version is tunable white only, from 2700K to 6500K."
+      },
+      {
+        "question": "Will it fit a UK ceiling light?",
+        "answer": "Only if the fitting is E27 screw. Many UK fittings are B22 bayonet, which this bulb does not fit."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Fitting",
+        "value": "E27 screw; RGB CCT and White CCT versions"
+      },
+      {
+        "label": "Brightness",
+        "value": "1100 lm at 6500K; 950 lm at 2700K (Aqara stated)"
+      },
+      {
+        "label": "Colour temperature",
+        "value": "RGB CCT 2000-9000K plus colour; White CCT 2700-6500K"
+      },
+      {
+        "label": "Power",
+        "value": "10.5W; 0.4W standby; 75W equivalent"
+      },
+      {
+        "label": "Colour rendering",
+        "value": "CRI above 90"
+      },
+      {
+        "label": "Beam angle",
+        "value": "200°"
+      },
+      {
+        "label": "Rated parameters",
+        "value": "100-240V AC, 50/60Hz"
+      },
+      {
+        "label": "Dimensions",
+        "value": "60 x 108 mm; 145 g"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Aqara LED Bulb T2 E27 official product page",
+        "url": "https://eu.aqara.com/products/aqara-led-bulb-t2-e27",
+        "official": true
+      },
+      {
+        "title": "Aqara LED Bulb T2 E27 official specifications",
+        "url": "https://eu.aqara.com/pages/product-specs/aqara-led-bulb-t-2-e-27",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://eu.aqara.com/cdn/shop/files/Aqara_led_smart_bulb_T2_-_banner_1.webp?v=1736415290&width=1920",
+      "alt": "Aqara LED Bulb T2 E27",
+      "sourceUrl": "https://eu.aqara.com/products/aqara-led-bulb-t2-e27"
+    }
+  },
+  {
+    "slug": "aqara-led-strip-t2",
+    "title": "Aqara LED Strip T2",
+    "brandSlug": "aqara",
+    "productTypeSlug": "smart-lighting",
+    "modelNumber": "LS-L05D (3m) / LS-L06D (5m) / LS-L07D (10m)",
+    "summary": "We recommend the Aqara LED Strip T2 for segmented colour effects over Matter over Thread or Zigbee, because each length is a complete kit with controller and power adapter. Measure first and order the right length: brightness is stated as a single 1750 lm figure and rated power stays 24W across lengths, so longer runs spread the same power further.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Thread",
+      "Zigbee",
+      "Bluetooth",
+      "Matter"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "Thread mode needs a Matter controller and Thread border router; Aqara-specific features need a compatible Aqara hub on the firmware Aqara specifies. The 3m, 5m and 10m versions are separate models, and the power adapter plug is regional, so order the GB or US version. Extension and joining of multiple strips is Unknown from the official listing and should not be assumed.",
+    "setupRequirements": [
+      "Mains socket for the included regional power adapter",
+      "Either a Matter controller with Thread border router, or a compatible Aqara hub for Zigbee mode",
+      "Measured run length: 3m, 5m or 10m version",
+      "Clean, dry mounting surface for clips and adhesive"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Aqara LED Strip T2 for segmented colour effects over Matter over Thread or Zigbee, because each length is a complete kit with controller and power adapter. Measure first and order the right length: brightness is stated as a single 1750 lm figure and rated power stays 24W across lengths, so longer runs spread the same power further.",
+      "bestFor": [
+        "TV, shelf and under-cabinet accent lighting with segmented effects",
+        "Matter homes wanting colour plus 2000-9000K tunable white",
+        "Homes that may move between Thread and Zigbee"
+      ],
+      "notFor": [
+        "Outdoor or wet locations",
+        "Runs longer than 10m from one controller",
+        "Anyone expecting to extend a shorter strip later"
+      ]
+    },
+    "strengths": [
+      "Segmented RGB plus tunable-white control with dynamic effects",
+      "2000-9000K white range and 16 million colours",
+      "Dual Thread and Zigbee connectivity",
+      "Cut-to-length design with clips and end cap included"
+    ],
+    "considerations": [
+      "Rated power is constant across lengths, so output per metre falls on longer strips",
+      "Controller and power adapter need somewhere to live",
+      "Regional adapter plug must match your country"
+    ],
+    "faqs": [
+      {
+        "question": "Can you extend it later?",
+        "answer": "Aqara lists 3m, 5m and 10m models and does not state extension support, so treat extension as Unknown and order the length you need."
+      },
+      {
+        "question": "Does it need an Aqara hub?",
+        "answer": "Not in Thread mode, which needs a Matter controller and Thread border router. Aqara-specific features need a compatible Aqara hub."
+      },
+      {
+        "question": "Is it suitable outdoors?",
+        "answer": "Aqara does not list an outdoor or water-resistance rating for it, so treat outdoor use as unsuitable."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "LS-L05D (3m) / LS-L06D (5m) / LS-L07D (10m)"
+      },
+      {
+        "label": "Lengths",
+        "value": "3m, 5m or 10m; 13.5 x 5.6 mm strip profile"
+      },
+      {
+        "label": "Brightness",
+        "value": "1750 lm (Aqara stated)"
+      },
+      {
+        "label": "Colour temperature",
+        "value": "2000-9000K plus RGB"
+      },
+      {
+        "label": "Wireless protocols",
+        "value": "Thread, Zigbee, Bluetooth"
+      },
+      {
+        "label": "Input power",
+        "value": "24V DC 1A; rated power 24W across all lengths"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "-10°C to 40°C"
+      },
+      {
+        "label": "Operating humidity",
+        "value": "0-85% RH, no condensation"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Aqara LED Strip T2 official product page",
+        "url": "https://www.aqara.com/products/led-strip-t2",
+        "official": true
+      },
+      {
+        "title": "Aqara LED Strip T2 official store page",
+        "url": "https://us.aqara.com/products/led-strip-t2",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.aqara.com/wp-content/uploads/2026/10/Group-2090055330.png",
+      "alt": "Aqara LED Strip T2",
+      "sourceUrl": "https://www.aqara.com/products/led-strip-t2"
+    }
+  },
+  {
+    "slug": "aqara-light-switch-h2-eu",
+    "title": "Aqara Light Switch H2 EU",
+    "brandSlug": "aqara",
+    "productTypeSlug": "smart-switch",
+    "modelNumber": null,
+    "summary": "We recommend the Aqara Light Switch H2 EU for European System 55 wall boxes, because it works with or without a neutral wire and offers Matter over Thread or Zigbee. We would not order it for a typical UK home without an electrician confirming the back box and frame fit, as UK switch plates and boxes follow a different format.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Thread",
+      "Zigbee",
+      "Bluetooth",
+      "Matter"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "This is an EU-format switch for 55mm frames and 200-240V wiring, in 2-button/1-channel and 4-button/2-channel versions. Thread mode needs a Matter controller and Thread border router; Zigbee mode and features such as MARS and wireless-switch conversion need a compatible Aqara hub and Aqara Home. Power monitoring needs neutral wiring. UK back-box and faceplate compatibility is Unknown until checked against your installation.",
+    "setupRequirements": [
+      "EU System 55 wall box and frame",
+      "200-240V AC wiring; neutral optional, required for power monitoring",
+      "Either a Matter controller with Thread border router, or a compatible Aqara hub",
+      "Qualified electrician for mains wiring work"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Aqara Light Switch H2 EU for European System 55 wall boxes, because it works with or without a neutral wire and offers Matter over Thread or Zigbee. We would not order it for a typical UK home without an electrician confirming the back box and frame fit, as UK switch plates and boxes follow a different format.",
+      "bestFor": [
+        "European homes with System 55 switch frames",
+        "No-neutral lighting circuits within the stated minimum load",
+        "Homes wanting wireless scene buttons on the same plate"
+      ],
+      "notFor": [
+        "Typical UK back boxes and faceplates without a fit check",
+        "Loads below the 5W no-neutral minimum or above the 8A resistive rating",
+        "Anyone expecting power monitoring without a neutral wire"
+      ]
+    },
+    "strengths": [
+      "Works with neutral or no-neutral wiring",
+      "Matter over Thread or Zigbee in one switch",
+      "Overheat and overload protection",
+      "Buttons can convert to wireless scene controls in Aqara Home"
+    ],
+    "considerations": [
+      "EU 55mm format is the main barrier outside continental Europe",
+      "Best features are split between Thread and Zigbee modes",
+      "Mains installation needs competent electrical work"
+    ],
+    "faqs": [
+      {
+        "question": "Will it fit a UK light switch box?",
+        "answer": "Do not assume so. It is built for EU System 55 frames, so a UK installation needs an electrician to confirm box, frame and wiring fit first."
+      },
+      {
+        "question": "Does it need a neutral wire?",
+        "answer": "No, it supports no-neutral wiring with a 5W minimum load, but power monitoring and some protections need a neutral."
+      },
+      {
+        "question": "Does it need an Aqara hub?",
+        "answer": "Thread mode needs a Matter controller and Thread border router; Zigbee mode and Aqara Home features need a compatible Aqara hub."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Versions",
+        "value": "2 buttons / 1 channel; 4 buttons / 2 channels"
+      },
+      {
+        "label": "Electrical rating",
+        "value": "200-240V AC, 50/60Hz, max 8A resistive load"
+      },
+      {
+        "label": "Minimum load",
+        "value": "5W without neutral; unlimited stated with neutral"
+      },
+      {
+        "label": "Wireless protocols",
+        "value": "Thread, Zigbee, Bluetooth; Matter over Thread"
+      },
+      {
+        "label": "Frame",
+        "value": "EU System 55, 55mm frames"
+      },
+      {
+        "label": "Dimensions",
+        "value": "86 x 86 x 45 mm; 192 g"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "0°C to 40°C"
+      },
+      {
+        "label": "Operating humidity",
+        "value": "0-95% RH, no condensation"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Aqara Light Switch H2 EU official product page",
+        "url": "https://eu.aqara.com/products/aqara-light-switch-h2",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://eu.aqara.com/cdn/shop/files/Aqara_Light_Switch_H2_banner_2.webp?v=1737432612&width=1920",
+      "alt": "Aqara Light Switch H2 EU",
+      "sourceUrl": "https://eu.aqara.com/products/aqara-light-switch-h2"
+    }
+  },
+  {
+    "slug": "aqara-wireless-mini-switch",
+    "title": "Aqara Wireless Mini Switch",
+    "brandSlug": "aqara",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "WXKG11LM",
+    "summary": "We recommend the Aqara Wireless Mini Switch as a simple stick-anywhere button inside an Aqara hub home, because single, double and long presses give you three scene triggers with no wiring. It is not a Matter button and does nothing without a compatible Aqara hub.",
+    "ecosystems": [
+      "apple-home",
+      "alexa"
+    ],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "An Aqara hub is required and hubs from other brands are not supported. Apple Home and Alexa actions run through that hub; Matter, Google Home and SmartThings support is Unknown from the official listing. Do not confuse it with the newer Wireless Mini Switch T1, which is a different model.",
+    "setupRequirements": [
+      "Compatible Aqara hub",
+      "Aqara Home app",
+      "CR2032 battery (included)",
+      "Surface for the sticker mount, or keep it loose as a remote"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Aqara Wireless Mini Switch as a simple stick-anywhere button inside an Aqara hub home, because single, double and long presses give you three scene triggers with no wiring. It is not a Matter button and does nothing without a compatible Aqara hub.",
+      "bestFor": [
+        "Bedside, hallway and desk scene control",
+        "Emergency or doorbell button duties through an Aqara hub",
+        "Rentals where wiring changes are not allowed"
+      ],
+      "notFor": [
+        "Homes with no Aqara hub",
+        "Anyone wanting a native Matter button",
+        "Outdoor or wet locations"
+      ]
+    },
+    "strengths": [
+      "Three actions from one button: single, double and long press",
+      "No wiring; sticker mounting",
+      "Up to 2 years stated battery life and 50,000 presses",
+      "Compact 45 mm square body"
+    ],
+    "considerations": [
+      "Aqara hub required; no Matter or Thread",
+      "Only one physical button",
+      "Actions available in other ecosystems depend on the hub"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a hub?",
+        "answer": "Yes. Aqara requires an Aqara hub and states hubs from other brands are not supported."
+      },
+      {
+        "question": "How many actions can it trigger?",
+        "answer": "Three: single press, double press and long press, each assignable in the Aqara Home app."
+      },
+      {
+        "question": "How long does the battery last?",
+        "answer": "Aqara states up to 2 years on the included CR2032 cell."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "WXKG11LM"
+      },
+      {
+        "label": "Actions",
+        "value": "Single press, double press, long press"
+      },
+      {
+        "label": "Wireless protocol",
+        "value": "Zigbee"
+      },
+      {
+        "label": "Hub required",
+        "value": "Yes, compatible Aqara hub"
+      },
+      {
+        "label": "Battery",
+        "value": "CR2032; up to 2 years (Aqara stated)"
+      },
+      {
+        "label": "Dimensions",
+        "value": "45 x 45 x 12 mm"
+      },
+      {
+        "label": "Weight",
+        "value": "18.4 g"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "-10°C to 50°C"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Aqara Wireless Mini Switch official product page",
+        "url": "https://eu.aqara.com/products/aqara-wireless-mini-switch",
+        "official": true
+      },
+      {
+        "title": "Aqara Wireless Mini Switch official specifications",
+        "url": "https://www.aqara.com/us/product/wireless-mini-switch/specs/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://us.aqara.com/cdn/shop/files/Aqara-Wireless-Mini-Switch.webp?v=1729060742&width=1200",
+      "alt": "Aqara Wireless Mini Switch",
+      "sourceUrl": "https://eu.aqara.com/products/aqara-wireless-mini-switch"
+    }
+  },
+  {
+    "slug": "aqara-smart-plug",
+    "title": "Aqara Smart Plug",
+    "brandSlug": "aqara",
+    "productTypeSlug": "home-automation-device",
+    "modelNumber": null,
+    "summary": "We recommend the US Aqara Smart Plug for energy monitoring and appliance control inside an Aqara hub home, because it handles up to 15A and reports power use. It is a US outlet format and a Zigbee device, so it is the wrong plug for UK sockets and for homes without an Aqara hub.",
+    "ecosystems": [
+      "apple-home",
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "An Aqara Zigbee hub is required; it does not connect directly to Apple Home, Alexa or Google Home, and Matter or SmartThings exposure depends on the hub and is otherwise Unknown. The US version is rated 100-125V and 15A; the EU version is a different plug with different ratings, and neither fits UK BS 1363 sockets.",
+    "setupRequirements": [
+      "US wall outlet (100-125V)",
+      "Compatible Aqara Zigbee hub",
+      "Aqara Home app",
+      "Appliance within the 15A / 1875W rating"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the US Aqara Smart Plug for energy monitoring and appliance control inside an Aqara hub home, because it handles up to 15A and reports power use. It is a US outlet format and a Zigbee device, so it is the wrong plug for UK sockets and for homes without an Aqara hub.",
+      "bestFor": [
+        "Energy monitoring for US appliances within its rating",
+        "Schedules and timers for lamps, fans and similar loads",
+        "Extending an Aqara Zigbee mesh from a mains-powered device"
+      ],
+      "notFor": [
+        "UK or EU sockets",
+        "Homes with no Aqara hub",
+        "Loads above 15A or 1875W"
+      ]
+    },
+    "strengths": [
+      "Energy monitoring with daily and monthly power data",
+      "15A / 1875W rating for higher-power US appliances",
+      "Overheat and overload protection",
+      "Timer, schedule and voice control through the hub"
+    ],
+    "considerations": [
+      "Aqara hub required; no direct Matter or Wi-Fi",
+      "US plug format only",
+      "Bulky body can crowd the second outlet"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a hub?",
+        "answer": "Yes. Aqara requires a compatible Aqara Zigbee hub for control and energy data."
+      },
+      {
+        "question": "What is the maximum load?",
+        "answer": "15A and 1875W on the US version; Aqara states it does not support appliances over 15A."
+      },
+      {
+        "question": "Will it work in the UK?",
+        "answer": "No. It is a US outlet format rated for 100-125V, not a UK BS 1363 plug."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Plug format",
+        "value": "US outlet; separate EU version exists"
+      },
+      {
+        "label": "Electrical rating",
+        "value": "100-125V AC, 60Hz, 15A, max 1875W"
+      },
+      {
+        "label": "Wireless protocol",
+        "value": "Zigbee"
+      },
+      {
+        "label": "Hub required",
+        "value": "Yes, compatible Aqara Zigbee hub"
+      },
+      {
+        "label": "Energy monitoring",
+        "value": "Power consumption data, daily and monthly"
+      },
+      {
+        "label": "Dimensions",
+        "value": "67 x 47 x 35 mm"
+      },
+      {
+        "label": "Weight",
+        "value": "88 g"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "-10°C to 40°C"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Aqara Smart Plug official product page",
+        "url": "https://us.aqara.com/products/smart-plug",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://us.aqara.com/cdn/shop/files/Aqara-Smart-Plug-US.webp?v=1729060742&width=800",
+      "alt": "Aqara Smart Plug",
+      "sourceUrl": "https://us.aqara.com/products/smart-plug"
+    }
+  },
+  {
+    "slug": "aqara-climate-sensor-w100",
+    "title": "Aqara Climate Sensor W100",
+    "brandSlug": "aqara",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "TH-S04D/TH-S04E",
+    "summary": "We recommend the Aqara Climate Sensor W100 if you want climate readings you can see at a glance plus three programmable buttons, because it combines a 3.4-inch LCD with Matter over Thread or Zigbee. Choose the basic Aqara temperature sensor instead if you only need data in an app.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Thread",
+      "Zigbee",
+      "Bluetooth",
+      "Matter"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Thread mode needs a Matter controller and Thread border router; Zigbee mode needs a compatible Aqara hub and is required for linking a second sensor and for some HVAC control, with IR air-conditioner control needing a Hub M3. Button actions are disabled when paired with an Aqara thermostat, per Aqara. Regional models TH-S04D and TH-S04E differ in box contents; unlisted platform feature exposure is Unknown.",
+    "setupRequirements": [
+      "Either a Matter controller with Thread border router, or a compatible Aqara hub for Zigbee mode",
+      "2 x CR2450 batteries",
+      "Desktop stand, magnetic surface or wall bracket depending on version",
+      "Aqara Home app for configuration"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Aqara Climate Sensor W100 if you want climate readings you can see at a glance plus three programmable buttons, because it combines a 3.4-inch LCD with Matter over Thread or Zigbee. Choose the basic Aqara temperature sensor instead if you only need data in an app.",
+      "bestFor": [
+        "Nurseries, bedrooms and offices wanting a visible climate display",
+        "Scene control from the three buttons alongside sensing",
+        "Monitoring two areas by linking a second Aqara sensor in Zigbee mode"
+      ],
+      "notFor": [
+        "Anyone wanting the smallest or cheapest climate sensor",
+        "HVAC control without the required hub or thermostat pairing",
+        "Outdoor use"
+      ]
+    },
+    "strengths": [
+      "3.4-inch LCD showing temperature and humidity",
+      "Three buttons with up to nine actions",
+      "Temperature accuracy of ±0.2°C and humidity accuracy of ±2% RH (Aqara stated)",
+      "Dual Thread and Zigbee connectivity"
+    ],
+    "considerations": [
+      "Large 86 mm square body compared with basic sensors",
+      "Second-sensor linking and some HVAC features are Zigbee-mode only",
+      "Button actions switch off when paired with an Aqara thermostat"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a hub?",
+        "answer": "Thread mode needs a Matter controller and Thread border router; Zigbee mode needs a compatible Aqara hub."
+      },
+      {
+        "question": "Can it show two rooms at once?",
+        "answer": "Yes, in Zigbee mode it can link an additional Aqara temperature and humidity sensor and show its readings in a secondary area."
+      },
+      {
+        "question": "How long do the batteries last?",
+        "answer": "Aqara states up to 2.4 years in Zigbee mode and 2.3 years in Thread mode on two CR2450 batteries."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "TH-S04D / TH-S04E (regional variants)"
+      },
+      {
+        "label": "Display",
+        "value": "3.4-inch LCD"
+      },
+      {
+        "label": "Accuracy",
+        "value": "Temperature ±0.2°C; humidity ±2% RH (Aqara stated)"
+      },
+      {
+        "label": "Buttons",
+        "value": "3 buttons, up to 9 actions (single, double, long press)"
+      },
+      {
+        "label": "Wireless protocols",
+        "value": "Thread, Zigbee, Bluetooth; Matter over Thread"
+      },
+      {
+        "label": "Battery",
+        "value": "2 x CR2450; up to 2.4 years Zigbee / 2.3 years Thread (Aqara stated)"
+      },
+      {
+        "label": "Dimensions",
+        "value": "86 x 86 x 13.65 mm; 180 g"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "-20°C to 60°C"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Aqara Climate Sensor W100 official product page",
+        "url": "https://eu.aqara.com/en-eu/products/aqara-climate-sensor-w100",
+        "official": true
+      },
+      {
+        "title": "Aqara Climate Sensor W100 official specifications",
+        "url": "https://www.aqara.com/eu/product/climate-sensor-w100-specs/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://eu.aqara.com/cdn/shop/files/Climate_Sensor_W100_1.webp?v=1744774759&width=1024",
+      "alt": "Aqara Climate Sensor W100",
+      "sourceUrl": "https://eu.aqara.com/en-eu/products/aqara-climate-sensor-w100"
+    }
+  }
+]
