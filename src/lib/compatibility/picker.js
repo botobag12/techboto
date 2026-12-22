@@ -1,4 +1,5 @@
 import { productCardImage } from "../products/media.js";
+import { sanityProfileCardImage } from "../sanity/images.js";
 
 /**
  * The compatibility picker's view of one product: the smallest
@@ -24,6 +25,9 @@ export function compatibilityProductView(product) {
     category_id: product.category_id,
     product_type_id: product.product_type_id,
     brandName: product.brands?.name ?? null,
+    brandSlug: product.brands?.slug ?? null,
+    productTypeSlug: product.typeSlug ?? null,
+    source: "catalogue",
     image: image ? { src: image.src, alt: image.alt } : null,
   };
 }
@@ -61,4 +65,23 @@ export function pickProductState(state, product) {
  */
 export function closeModalState(state) {
   return { ...state, modalOpen: false };
+}
+
+/** Picker view for a Sanity detailed productProfile (all 1,534). */
+export function compatibilitySanityProductView(profile) {
+  const image = sanityProfileCardImage(profile, profile.title);
+  return {
+    id: profile._id ?? profile.slug,
+    name: profile.title,
+    slug: profile.slug,
+    model: profile.modelNumber ?? null,
+    category_id: "smart-home",
+    product_type_id: profile.productTypeSlug ?? "home-automation-device",
+    productTypeSlug: profile.productTypeSlug ?? "home-automation-device",
+    brandName: profile.brandSlug ? profile.brandSlug.replace(/-/g, " ") : null,
+    brandSlug: profile.brandSlug ?? null,
+    source: "sanity",
+    summary: profile.summary ?? null,
+    image: image ? { src: image.src, alt: image.alt } : null,
+  };
 }

@@ -4,6 +4,8 @@ import Badge from "@/components/ui/Badge";
 import DirectoryProfileSections from "@/components/directory/DirectoryProfileSections";
 import { sanityImageUrl } from "@/lib/sanity/images";
 import { productImageObjectPosition } from "@/lib/products/media";
+import CompatibilityModal from "@/components/compatibility/CompatibilityModal";
+import { getSmartHomeWorkflow } from "@/lib/compatibility/smart-home";
 
 /**
  * Detailed product page for a published Sanity productProfile that
@@ -109,6 +111,15 @@ export default function SanityProductProfilePage({ profile }) {
               ))}
             </dl>
           ) : null}
+          <div className="mt-6">
+            <CompatibilityModal
+              product={{ slug: profile.slug, name: profile.title, image: imageSrc ? { src: imageSrc, alt: profile.featuredImage?.alt || profile.title } : null }}
+              categoryId="smart-home"
+              workflow={getSmartHomeWorkflow(profile.productTypeSlug)}
+              deviceProfiles={[]}
+              rulesExist
+            />
+          </div>
           <p className="mt-5 text-sm leading-relaxed text-muted">
             Compatibility notes below explain requirements and limits. Where
             structured compatibility information is missing, TechBoto keeps the

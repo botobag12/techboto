@@ -18,7 +18,7 @@ import {
   profileSummary,
   profilesForCategory,
 } from "@/lib/compatibility/device-profiles";
-import { getWorkflowForCategory } from "@/lib/compatibility/workflows";
+import { getSmartHomeWorkflow } from "@/lib/compatibility/smart-home";
 import { buildCompatibilityHref } from "@/lib/compatibility/share";
 
 /**
@@ -66,6 +66,8 @@ export default function CompatibilityChecker({
   deviceProfiles = [],
 }) {
   const [categoryFilter, setCategoryFilter] = useState("all");
+  const [search, setSearch] = useState("");
+  const [showCount, setShowCount] = useState(48);
   // One product at a time: which product is selected, and whether
   // the modal is open for it. Clicking a product selects it AND
   // opens the modal right away (see pickProduct) — the button never
@@ -116,11 +118,8 @@ export default function CompatibilityChecker({
     [categories, selectedProduct],
   );
   const workflow = useMemo(
-    () =>
-      selectedCategory
-        ? getWorkflowForCategory(selectedCategory.slug)
-        : null,
-    [selectedCategory],
+    () => (selectedProduct ? getSmartHomeWorkflow(selectedProduct.productTypeSlug) : null),
+    [selectedProduct],
   );
   // Saved devices that can host this product: laptops only make
   // sense for computer-accessories products. For every other
@@ -139,11 +138,12 @@ export default function CompatibilityChecker({
   );
 
   const visibleProducts = useMemo(() => {
-    if (categoryFilter === "all") return products;
-    return products.filter(
-      (product) => product.category_id === categoryFilter,
-    );
-  }, [products, categoryFilter]);
+    const q = search.trim().toLowerCase();
+    return products.filter((product) =>
+      (categoryFilter === "all" || product.productTypeSlug === categoryFilter) &&
+      (!q || `${product.name} ${product.brandName ?? ""} ${product.productTypeSlug ?? ""}`.toLowerCase().includes(q)));
+  }, [products, categoryFilter, search]);
+  const typeOptions = useMemo(() => [...new Set(products.map((p) => p.productTypeSlug).filter(Boolean))].sort(), [products]);
 
   /**
    * Run the check for the current product and answers.
@@ -262,10 +262,7 @@ export default function CompatibilityChecker({
     setSelectedProfileId(null);
     // Keep answers that the new product's category also asks
     // for; drop the rest.
-    const nextWorkflow = getWorkflowForCategory(
-      categories.find((category) => category.id === product.category_id)
-        ?.slug ?? "",
-    );
+    const nextWorkflow = getSmartHomeWorkflow(product.productTypeSlug);
     const kept = {};
     if (nextWorkflow) {
       for (const field of nextWorkflow.fields) {
@@ -375,47 +372,29 @@ export default function CompatibilityChecker({
         <h2 id="pick-product" className="text-xl font-semibold text-ink">
           1. Pick a product
         </h2>
-        <div className="mt-3 flex flex-wrap gap-2" role="group" aria-label="Filter by category">
-          <button
-            type="button"
-            onClick={() => setCategoryFilter("all")}
-            aria-pressed={categoryFilter === "all"}
-            className={`rounded-full border px-3 py-1 text-sm ${
-              categoryFilter === "all"
-                ? "border-brand bg-brand text-white"
-                : "border-line bg-white text-ink"
-            }`}
-          >
-            All categories
-          </button>
-          {categories.map((category) => (
-            <button
-              key={category.id}
-              type="button"
-              onClick={() => setCategoryFilter(category.id)}
-              aria-pressed={categoryFilter === category.id}
-              className={`rounded-full border px-3 py-1 text-sm ${
-                categoryFilter === category.id
-                  ? "border-brand bg-brand text-white"
-                  : "border-line bg-white text-ink"
-              }`}
-            >
-              {category.name}
-            </button>
-          ))}
+        <div className="mt-3 flex flex-wrap items-center gap-2">
+          <input type="search" value={search} onChange={(e) => { setSearch(e.target.value); setShowCount(48); }}
+            placeholder="Search 1,534 products or brands…" aria-label="Search products"
+            className="w-full max-w-md rounded-md border border-line bg-white px-3 py-2 text-sm text-ink" />
+          <select value={categoryFilter} onChange={(e) => { setCategoryFilter(e.target.value); setShowCount(48); }}
+            aria-label="Filter by product type" className="rounded-md border border-line bg-white px-3 py-2 text-sm text-ink">
+            <option value="all">All product types</option>
+            {typeOptions.map((type) => <option key={type} value={type}>{type.replace(/-/g, " ")}</option>)}
+          </select>
+          <span className="text-sm text-muted">{visibleProducts.length} products</span>
         </div>
 
         {visibleProducts.length === 0 ? (
           <div className="mt-4">
             <EmptyState
-              title="No products in this category yet"
-              description="There are no published products to check here yet."
+              title="No products match"
+              description="Try a different search or product type."
             />
           </div>
         ) : (
           <Reveal>
           <ul className="mt-4 grid grid-cols-2 gap-3 lg:grid-cols-3">
-            {visibleProducts.map((product) => {
+            {visibleProducts.slice(0, showCount).map((product) => {
               const isSelected = product.slug === selectedSlug;
               return (
                 <li key={product.id}>
@@ -439,8 +418,8 @@ export default function CompatibilityChecker({
                           </span>
                         ) : null}
                       </span>
-                      <span className="mt-1 block text-sm text-muted">
-                        {[product.brandName, typeNames[product.product_type_id]]
+                      <span className="mt-1 block text-sm capitalize text-muted">
+                        {[product.brandName, (product.productTypeSlug ?? "").replace(/-/g, " ")]
                           .filter(Boolean)
                           .join(" · ")}
                       </span>
@@ -453,6 +432,12 @@ export default function CompatibilityChecker({
               );
             })}
           </ul>
+          {visibleProducts.length > showCount ? (
+            <button type="button" onClick={() => setShowCount((c) => c + 48)}
+              className="mt-4 rounded-md border border-line bg-white px-4 py-2 text-sm font-medium text-ink">
+              Show more products
+            </button>
+          ) : null}
           </Reveal>
         )}
       </section>
@@ -465,6 +450,12 @@ export default function CompatibilityChecker({
               Specs for a previous product read as still loading
               until the new product's fetch lands — never stale. */}
           <div ref={showcaseRef}>
+            {selectedProduct.source === "sanity" ? (
+              <div className="mt-8 rounded-xl border border-line bg-surface p-5">
+                <p className="font-semibold text-ink">{selectedProduct.name}</p>
+                {selectedProduct.summary ? <p className="mt-2 text-sm leading-relaxed text-muted">{selectedProduct.summary}</p> : null}
+              </div>
+            ) : (
             <SelectedProductShowcase
               product={selectedProduct}
               specsStatus={
@@ -483,12 +474,13 @@ export default function CompatibilityChecker({
                   : {}
               }
             />
+            )}
           </div>
 
           {/* Step 2 — your machine */}
           <section aria-labelledby="your-machine" className="mt-10">
             <h2 id="your-machine" className="text-xl font-semibold text-ink">
-              2. Tell us about your machine
+              2. Tell us about your home
             </h2>
             <p className="mt-1 text-sm text-muted">{workflow.intro}</p>
             <p className="mt-3 flex items-center gap-3 text-sm text-muted">

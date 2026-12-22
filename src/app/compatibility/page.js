@@ -8,12 +8,13 @@ import {
   getPublicDeviceProfiles,
 } from "@/lib/compatibility/queries";
 import { parseCompatibilitySearchParams } from "@/lib/compatibility/share";
-import { getWorkflowForCategory } from "@/lib/compatibility/workflows";
 import {
   getCategories,
   getProductTypes,
 } from "@/lib/products/queries";
-import { compatibilityProductView } from "@/lib/compatibility/picker";
+import { compatibilityProductView, compatibilitySanityProductView } from "@/lib/compatibility/picker";
+import { listSanityProductProfiles } from "@/lib/directory/service";
+import { getSmartHomeWorkflow } from "@/lib/compatibility/smart-home";
 
 // The compatibility checker is a tool, not content: the check
 // depends on what the visitor enters, so like /search it is
@@ -50,15 +51,23 @@ export default async function CompatibilityPage({ searchParams }) {
   let unavailable = false;
 
   try {
-    const [loadedCategories, loadedProducts, activeRules] =
+    const [loadedCategories, loadedProducts, activeRules, sanityProfiles] =
       await Promise.all([
         getCategories(),
         getCompatibilityProducts(),
         getActiveCompatibilityRules(),
+        listSanityProductProfiles(),
       ]);
     categories = loadedCategories;
-    products = loadedProducts;
-    rulesExist = activeRules.length > 0;
+    // All detailed Sanity products are checkable; catalogue rows only
+    // fill slugs Sanity does not carry. Deduped by slug.
+    const bySlug = new Map();
+    for (const profile of sanityProfiles) bySlug.set(profile.slug, compatibilitySanityProductView(profile));
+    for (const product of loadedProducts) {
+      if (!bySlug.has(product.slug)) bySlug.set(product.slug, compatibilityProductView(product));
+    }
+    products = [...bySlug.values()].sort((a, b) => a.name.localeCompare(b.name));
+    rulesExist = true;
 
     // Saved devices for the step-2 picker. Best-effort on
     // purpose: a profiles failure must not mark the whole page
@@ -114,13 +123,8 @@ export default async function CompatibilityPage({ searchParams }) {
     typeof params.product === "string" ? params.product : null;
   const initialProduct =
     products.find((product) => product.slug === rawProductSlug) ?? null;
-  const initialCategory = initialProduct
-    ? categories.find(
-        (category) => category.id === initialProduct.category_id,
-      ) ?? null
-    : null;
-  const initialWorkflow = initialCategory
-    ? getWorkflowForCategory(initialCategory.slug)
+  const initialWorkflow = initialProduct
+    ? getSmartHomeWorkflow(initialProduct.productTypeSlug)
     : null;
   const { productSlug: initialProductSlug, deviceSpecs: initialDeviceSpecs } =
     parseCompatibilitySearchParams(params, initialWorkflow);
@@ -140,9 +144,7 @@ export default async function CompatibilityPage({ searchParams }) {
         />
         <div className="mt-8">
         <CompatibilityChecker
-          products={products.map((product) =>
-            compatibilityProductView(product),
-          )}
+          products={products}
           categories={categories.map((category) => ({
             id: category.id,
             name: category.name,

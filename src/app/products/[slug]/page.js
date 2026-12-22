@@ -16,7 +16,7 @@ import {
   getActiveCompatibilityRules,
   getPublicDeviceProfiles,
 } from "@/lib/compatibility/queries";
-import { getWorkflowForCategory } from "@/lib/compatibility/workflows";
+import { getSmartHomeWorkflow } from "@/lib/compatibility/smart-home";
 import {
   getCategoryById,
   getPrimaryMedia,
@@ -215,8 +215,8 @@ export default async function ProductPage({ params }) {
   } catch {
     deviceProfiles = [];
   }
-  const rulesExist = activeRules.length > 0;
-  const workflow = category ? getWorkflowForCategory(category.slug) : null;
+  const rulesExist = true;
+  const workflow = getSmartHomeWorkflow(profile?.productTypeSlug);
 
   const values = formatSpecValues(definitions, specRows);
   // Key features — the "at a glance" summary: only the product type's

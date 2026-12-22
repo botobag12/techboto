@@ -53,6 +53,9 @@ test("compatibilityProductView passes the thumbnail image through", () => {
     category_id: "22222222-2222-4222-8222-222222222222",
     product_type_id: "33333333-3333-4333-8333-333333333333",
     brandName: "Anker",
+    brandSlug: "anker",
+    productTypeSlug: null,
+    source: "catalogue",
     image: {
       src: "/images/products/anker-565-usb-c-hub.webp",
       alt: "Anker 565 USB-C Hub",

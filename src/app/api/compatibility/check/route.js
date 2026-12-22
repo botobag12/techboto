@@ -5,7 +5,9 @@ import {
   getActiveCompatibilityRules,
   getCompatibilityProduct,
 } from "@/lib/compatibility/queries";
-import { getWorkflowForCategory } from "@/lib/compatibility/workflows";
+import { getWorkflowForCategory, sanitiseDeviceSpecs } from "@/lib/compatibility/workflows";
+import { evaluateSmartHomeCompatibility, getSmartHomeWorkflow } from "@/lib/compatibility/smart-home";
+import { getSanityDirectoryProfile } from "@/lib/directory/profile";
 import { compatibilityCheckSchema } from "@/lib/compatibility/validation";
 import { getCategoryById } from "@/lib/products/queries";
 
@@ -49,6 +51,13 @@ export async function POST(request) {
   }
 
   const { productSlug, deviceSpecs } = parsed.data;
+  // Sanity detailed profiles (all 1,534) use per-type smart-home rules.
+  const profile = await getSanityDirectoryProfile("product", productSlug);
+  if (profile) {
+    const workflow = getSmartHomeWorkflow(profile.productTypeSlug);
+    const result = evaluateSmartHomeCompatibility(profile, sanitiseDeviceSpecs(deviceSpecs, workflow));
+    return Response.json({ ok: true, result });
+  }
   let loaded;
   try {
     loaded = await getCompatibilityProduct(productSlug);
@@ -96,52 +105,3 @@ export async function POST(request) {
   return Response.json({ ok: true, result });
 }
 
-/**
- * Keep only the device values the workflow asks for, and only
- * values the field allows. Anything else is dropped — the engine
- * then reports that feature as Unknown rather than guessing.
- * @param {Record<string, unknown>} deviceSpecs
- * @param {import("@/lib/compatibility/workflows").CategoryWorkflow|null} workflow
- * @returns {Record<string, unknown>}
- */
-function sanitiseDeviceSpecs(deviceSpecs, workflow) {
-  if (!workflow) return {};
-  const clean = {};
-  for (const field of workflow.fields) {
-    const value = deviceSpecs[field.key];
-    if (value === undefined || value === null || value === "") continue;
-    switch (field.type) {
-      case "select": {
-        if (typeof value === "string" && field.options?.includes(value)) {
-          clean[field.key] = value;
-        }
-        break;
-      }
-      case "multiselect": {
-        if (Array.isArray(value)) {
-          const valid = value.filter(
-            (item) =>
-              typeof item === "string" && field.options?.includes(item),
-          );
-          if (valid.length > 0) clean[field.key] = valid;
-        }
-        break;
-      }
-      case "number": {
-        if (typeof value === "number" && Number.isFinite(value)) {
-          if (field.min !== undefined && value < field.min) break;
-          if (field.max !== undefined && value > field.max) break;
-          clean[field.key] = value;
-        }
-        break;
-      }
-      case "boolean": {
-        if (typeof value === "boolean") clean[field.key] = value;
-        break;
-      }
-      default:
-        break;
-    }
-  }
-  return clean;
-}

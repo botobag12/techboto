@@ -22,6 +22,9 @@ import {
 } from "@/lib/products/queries";
 import { productCardImage, productImageObjectPosition } from "@/lib/products/media";
 import { PRICE_POSITION_LABELS } from "@/components/products/ProductCard";
+import { getSanityDirectoryProfile } from "@/lib/directory/profile";
+import { compareSanityProfiles } from "@/lib/compare/sanity";
+import { sanityImageUrl } from "@/lib/sanity/images";
 
 // Compare pages are user-generated (any 2–4 products can be
 // compared), so they are noindex like /search and excluded from the
@@ -241,7 +244,53 @@ export default async function CompareDetailPage({ params }) {
       </div>
     );
   }
-  if (!products || products.some((product) => !product)) notFound();
+  if (!products || products.some((product) => !product)) {
+    // Sanity detailed profiles (all 1,534) compare same-type from
+    // their researched specifications; missing = Not specified.
+    const profiles = await Promise.all(slugs.map((s) => getSanityDirectoryProfile("product", s)));
+    if (profiles.some((profile) => !profile)) notFound();
+    const result = compareSanityProfiles(profiles);
+    const title = profiles.map((profile) => profile.title).join(" vs ");
+    return (
+      <div className="mx-auto max-w-6xl px-4 py-10">
+        <Breadcrumbs items={[...breadcrumbItems, { label: title }]} />
+        <h1 className="mt-4 text-3xl font-bold">Compare: {title}</h1>
+        <div className="mt-6 flex flex-wrap gap-4">
+          {profiles.map((profile) => {
+            const src = sanityImageUrl(profile.featuredImage, { width: 800 });
+            return (
+              <article key={profile.slug} className="min-w-56 flex-1 rounded-lg border border-line bg-white p-5 shadow-sm">
+                {src ? <div className="mb-4 overflow-hidden rounded-lg border border-brand/20 bg-productImage">{/* eslint-disable-next-line @next/next/no-img-element */}<img src={src} alt={profile.featuredImage?.alt || profile.title} className="aspect-[4/3] w-full object-cover" /></div> : null}
+                <h2 className="text-lg font-semibold text-ink"><Link href={`/products/${profile.slug}`} className="hover:underline">{profile.title}</Link></h2>
+                <p className="mt-1 text-sm capitalize text-muted">{(profile.brandSlug ?? "").replace(/-/g, " ")} · {(profile.productTypeSlug ?? "").replace(/-/g, " ")}</p>
+                {result.comparable && result.pick.slug === profile.slug ? <p className="mt-3"><Badge tone="navy">Our pick</Badge></p> : null}
+              </article>
+            );
+          })}
+        </div>
+        {!result.comparable ? (
+          <div className="mt-8"><EmptyState title="These products cannot be compared" description={result.reason} /></div>
+        ) : (
+          <>
+            <p className="mt-8 rounded-lg border border-line bg-surface px-4 py-3 text-sm text-muted">
+              <strong className="text-ink">Our pick: {result.pick.title}.</strong>{" "}
+              We would choose it on verdict stance and recorded ecosystem, protocol and specification completeness.
+              Missing specifications read Not specified and count for nobody — resolve them on each product page before buying.
+            </p>
+            <div className="mt-6 overflow-x-auto rounded-xl border border-line">
+              <table className="w-full text-left text-sm">
+                <thead><tr className="bg-surface"><th className="px-4 py-3 font-semibold text-ink">Specification</th>{profiles.map((profile) => <th key={profile.slug} className="px-4 py-3 font-semibold text-ink">{profile.title}</th>)}</tr></thead>
+                <tbody>{result.rows.map((row) => (
+                  <tr key={row.label} className="border-t border-line"><th className="px-4 py-3 font-medium text-ink">{row.label}</th>
+                  {row.values.map((value, i) => <td key={i} className="px-4 py-3 text-muted">{value ?? "Not specified"}</td>)}</tr>
+                ))}</tbody>
+              </table>
+            </div>
+          </>
+        )}
+      </div>
+    );
+  }
 
   const loadedProducts = /** @type {Array<import("@/lib/products/queries").Product>} */ (
     products

@@ -341,3 +341,24 @@ export const COMPATIBILITY_WORKFLOWS = {
 export function getWorkflowForCategory(categorySlug) {
   return categorySlug === "smart-home" ? COMPATIBILITY_WORKFLOWS[categorySlug] : null;
 }
+
+/**
+ * Keep only answers the workflow asks for, only values it allows.
+ * Anything else is dropped and reports Unknown, never a guess.
+ */
+export function sanitiseDeviceSpecs(deviceSpecs, workflow) {
+  if (!workflow) return {};
+  const clean = {};
+  for (const field of workflow.fields) {
+    const value = deviceSpecs?.[field.key];
+    if (value === undefined || value === null || value === "") continue;
+    if (field.type === "select" && typeof value === "string" && field.options?.includes(value)) clean[field.key] = value;
+    else if (field.type === "multiselect" && Array.isArray(value)) {
+      const valid = value.filter((item) => typeof item === "string" && field.options?.includes(item));
+      if (valid.length) clean[field.key] = valid;
+    } else if (field.type === "number" && typeof value === "number" && Number.isFinite(value)
+      && (field.min === undefined || value >= field.min) && (field.max === undefined || value <= field.max)) clean[field.key] = value;
+    else if (field.type === "boolean" && typeof value === "boolean") clean[field.key] = value;
+  }
+  return clean;
+}
