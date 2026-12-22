@@ -50,12 +50,12 @@ export default function SanityProductProfilePage({ profile }) {
         <figure>
           {imageSrc ? (
             <>
-              <div className="overflow-hidden rounded-xl border border-line bg-surface shadow-sm">
+              <div className="overflow-hidden rounded-xl border border-brand/20 bg-productImage shadow-sm">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                   src={imageSrc}
                   alt={profile.featuredImage?.alt || `${profile.title} product image`}
-                  className="aspect-[4/3] w-full object-contain"
+                  className="aspect-[4/3] w-full object-contain mix-blend-multiply"
                 />
               </div>
               {provenance?.sourceName || provenance?.attributionText ? (
@@ -66,7 +66,7 @@ export default function SanityProductProfilePage({ profile }) {
               ) : null}
             </>
           ) : (
-            <div className="flex aspect-[4/3] w-full items-center justify-center rounded-xl border border-dashed border-line bg-surface px-4 text-center text-muted">
+            <div className="flex aspect-[4/3] w-full items-center justify-center rounded-xl border border-dashed border-brand/30 bg-productImage px-4 text-center text-muted">
               Product image not yet available
             </div>
           )}

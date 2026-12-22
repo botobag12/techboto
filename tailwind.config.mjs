@@ -17,6 +17,10 @@ const tailwindConfig = {
         muted: "#5B6470",
         line: "#E3E6EA",
         surface: "#F4F5F7",
+        // Light-blue field behind product imagery: white products
+        // stay visible against it, unlike on a white card. Muted
+        // placeholder text on it is 4.79:1 (WCAG AA for normal text).
+        productImage: "#D6E8FA",
         status: {
           compatible: "#15803D",
           compatibleSoft: "#E7F4EB",

@@ -19,6 +19,10 @@ export const PRICE_POSITION_LABELS = {
  * tagline; see productCardLine). No paragraph text, brand row,
  * badges or provenance caption under the image; the full summary,
  * verdict, provenance and price position live on the product page.
+ * The image sits on a light-blue field (productImage token), not
+ * white, so white products stay visible; mix-blend-multiply lets
+ * that field show through the white background baked into most
+ * manufacturer packshots instead of leaving a white rectangle.
  * Two honest exceptions stay visible: an AI/illustrative image is
  * labelled on the image itself, and a licence-required attribution
  * renders as one tiny truncated line. Never an exact price
@@ -58,12 +62,12 @@ export default function ProductCard({ product, profile = null, brandName: brandN
         className="group block h-full rounded-xl border border-line bg-white p-3 shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:border-brand/50 hover:shadow-md"
       >
         {image ? (
-          <div className="relative overflow-hidden rounded-lg border border-line bg-surface">
+          <div className="relative overflow-hidden rounded-lg border border-brand/20 bg-productImage">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src={image.src}
               alt={image.alt}
-              className="aspect-square w-full object-contain transition-transform duration-300 group-hover:scale-[1.02]"
+              className="aspect-square w-full object-contain mix-blend-multiply transition-transform duration-300 group-hover:scale-[1.02]"
               loading="lazy"
             />
             {image.isIllustrative ? (
@@ -73,7 +77,7 @@ export default function ProductCard({ product, profile = null, brandName: brandN
             ) : null}
           </div>
         ) : (
-          <div className="flex aspect-square w-full items-center justify-center rounded-lg border border-dashed border-line bg-surface px-4 text-center text-sm text-muted">
+          <div className="flex aspect-square w-full items-center justify-center rounded-lg border border-dashed border-brand/30 bg-productImage px-4 text-center text-sm text-muted">
             Product image not yet available
           </div>
         )}

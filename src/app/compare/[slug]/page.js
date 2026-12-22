@@ -105,16 +105,16 @@ function CompareHeader({ products }) {
             className="min-w-56 flex-1 rounded-lg border border-line bg-white p-5 shadow-sm"
           >
             {image ? (
-              <div className="mb-4 overflow-hidden rounded-lg border border-line bg-surface">
+              <div className="mb-4 overflow-hidden rounded-lg border border-brand/20 bg-productImage">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                   src={image.src}
                   alt={image.alt}
-                  className="aspect-[4/3] w-full object-cover"
+                  className="aspect-[4/3] w-full object-contain mix-blend-multiply"
                 />
               </div>
             ) : (
-              <div className="mb-4 flex aspect-[4/3] w-full items-center justify-center rounded-lg border border-dashed border-line bg-surface px-4 text-center text-sm text-muted">
+              <div className="mb-4 flex aspect-[4/3] w-full items-center justify-center rounded-lg border border-dashed border-brand/30 bg-productImage px-4 text-center text-sm text-muted">
                 Product image not yet available
               </div>
             )}

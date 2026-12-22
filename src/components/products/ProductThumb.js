@@ -5,12 +5,14 @@
  * tray and index. One component so the sizing, cropping and
  * no-image placeholder are the same everywhere.
  *
- * The photo fills the square (object-cover) — the same "cover the
- * whole box" treatment as the listing images. A product with no
- * image shows the neutral "No image" placeholder, never a fake
- * photo. The thumbnail is decorative where the product name sits
- * next to it, so callers pass alt "" there; elsewhere pass the
- * product's alt text.
+ * The photo is contained in the square on the same light-blue
+ * productImage field as the listing cards, blended with
+ * mix-blend-multiply so a white product and a packshot's baked-in
+ * white background do not disappear into a white box. A product
+ * with no image shows the "No image" placeholder on that field,
+ * never a fake photo. The thumbnail is decorative where the
+ * product name sits next to it, so callers pass alt "" there;
+ * elsewhere pass the product's alt text.
  * @param {object} props
  * @param {{ src: string, alt: string } | null} [props.image] The
  *   product's image ({ src, alt }) or null when there is none.
@@ -33,13 +35,17 @@ export default function ProductThumb({
 
   if (image && image.src) {
     return (
-      // eslint-disable-next-line @next/next/no-img-element
-      <img
-        src={image.src}
-        alt={image.alt ?? ""}
-        loading="lazy"
-        className={`shrink-0 rounded-md border border-line bg-surface object-cover ${sizeClass} ${className}`}
-      />
+      <span
+        className={`inline-flex shrink-0 overflow-hidden rounded-md border border-brand/20 bg-productImage ${sizeClass} ${className}`}
+      >
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src={image.src}
+          alt={image.alt ?? ""}
+          loading="lazy"
+          className="h-full w-full object-contain mix-blend-multiply"
+        />
+      </span>
     );
   }
 
@@ -47,7 +53,7 @@ export default function ProductThumb({
     <span
       role="img"
       aria-label={`No image available for ${name}`}
-      className={`flex shrink-0 items-center justify-center rounded-md border border-dashed border-line bg-surface px-0.5 text-center leading-none text-muted ${sizeClass} ${textClass} ${className}`}
+      className={`flex shrink-0 items-center justify-center rounded-md border border-dashed border-brand/30 bg-productImage px-0.5 text-center leading-none text-muted ${sizeClass} ${textClass} ${className}`}
     >
       No image
     </span>

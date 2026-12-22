@@ -46,7 +46,7 @@ export default function BasicListingCards({ listings, heading, description }) {
             >
               <span
                 aria-hidden="true"
-                className="flex aspect-square w-full items-center justify-center rounded-lg bg-brand-soft text-5xl font-bold text-brand"
+                className="flex aspect-square w-full items-center justify-center rounded-lg bg-productImage text-5xl font-bold text-brand"
               >
                 {listing.name.charAt(0).toUpperCase()}
               </span>

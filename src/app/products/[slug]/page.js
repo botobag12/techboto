@@ -278,12 +278,12 @@ export default async function ProductPage({ params }) {
         <figure>
           {imageSrc && primaryMedia ? (
             <>
-              <div className="relative overflow-hidden rounded-xl border border-line bg-surface shadow-sm">
+              <div className="relative overflow-hidden rounded-xl border border-brand/20 bg-productImage shadow-sm">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                   src={imageSrc}
                   alt={imageAlt}
-                  className="aspect-[4/3] w-full object-cover"
+                  className="aspect-[4/3] w-full object-contain mix-blend-multiply"
                 />
                 {imageDisplay?.isIllustrative ? (
                   <span className="absolute bottom-3 left-3 rounded-full bg-ink/85 px-3 py-1 text-xs font-semibold text-white">
@@ -294,7 +294,7 @@ export default async function ProductPage({ params }) {
               <ImageProvenance image={imageDisplay} className="mt-2" />
             </>
           ) : (
-            <div className="flex aspect-[4/3] w-full items-center justify-center rounded-xl border border-dashed border-line bg-surface px-4 text-center text-muted">
+            <div className="flex aspect-[4/3] w-full items-center justify-center rounded-xl border border-dashed border-brand/30 bg-productImage px-4 text-center text-muted">
               Product image not yet available
             </div>
           )}

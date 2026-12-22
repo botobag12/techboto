@@ -80,6 +80,32 @@ test("card is image-dominant: name plus one line, no paragraph text", () => {
   assert.match(basic, /truncate text-sm text-muted/);
 });
 
+test("product images sit on a light-blue field so white products stay visible", () => {
+  // One shared token; muted placeholder text on #D6E8FA is 4.79:1.
+  assert.match(read("tailwind.config.mjs"), /productImage: "#D6E8FA"/);
+  assert.match(read("src/app/globals.css"), /--product-image: #d6e8fa/);
+
+  // Listing cards (products, brands, homepage, search, categories,
+  // related products all render ProductCard), both detail pages,
+  // the compare header and every ProductThumb (compare tray/index/
+  // sticky bar/table headers, compatibility picker) use the field
+  // and blend the packshot's baked-in white background into it.
+  for (const path of [
+    "src/components/products/ProductCard.js",
+    "src/components/products/ProductThumb.js",
+    "src/components/directory/SanityProductProfilePage.js",
+    "src/app/products/[slug]/page.js",
+    "src/app/compare/[slug]/page.js",
+  ]) {
+    const source = read(path);
+    assert.match(source, /bg-productImage/, path);
+    assert.match(source, /mix-blend-multiply/, path);
+  }
+
+  // Basic-listing placeholder tiles use the same field.
+  assert.match(read("src/components/directory/BasicListingCards.js"), /bg-productImage/);
+});
+
 test("productCardLine prefers verdict headline, then SEO title, then tagline", () => {
   assert.equal(
     productCardLine(
