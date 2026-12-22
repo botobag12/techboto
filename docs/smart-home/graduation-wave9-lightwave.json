@@ -1,0 +1,1570 @@
+[
+  {
+    "slug": "lightwave-smart-dimmer-2-gang",
+    "title": "Lightwave Smart Dimmer (2 Gang)",
+    "brandSlug": "lightwave",
+    "productTypeSlug": "smart-dimmer",
+    "modelNumber": "LP22MK2",
+    "summary": "We recommend the Lightwave Smart Dimmer (2 Gang) as our retrofit pick for two UK lighting circuits where you want app, voice and automation control without rewiring for a neutral. We would choose a relay or LED controller instead for non-dimmable loads or loads outside the per-channel limits.",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "apple-home"
+    ],
+    "protocols": [
+      "868 MHz RF"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Lightwave states the dimmer works with or without a neutral, needs the Link Plus hub for smart, voice and app control, and is limited to 100W LED or 200W incandescent per channel with a 10W minimum per channel; non-dimmable loads need a neutral or a relay, and LED drivers must be 24V output. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Lightwave Link Plus hub for app, voice, timers and automations",
+      "Lightwave app (iOS or Android)",
+      "UK wiring checked by a qualified electrician where mains work is involved"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our two-circuit retrofit dimmer pick",
+      "recommendation": "We recommend the Lightwave Smart Dimmer (2 Gang) as our retrofit pick for two UK lighting circuits where you want app, voice and automation control without rewiring for a neutral. We would choose a relay or LED controller instead for non-dimmable loads or loads outside the per-channel limits.",
+      "bestFor": [
+        "Two lighting circuits from one plate",
+        "Neutral optional",
+        "Energy monitoring and custom dimming profiles"
+      ],
+      "notFor": [
+        "Non-dimmable loads without a neutral or relay",
+        "Circuits above 100W LED per channel",
+        "Homes without a Link Plus hub expecting app control"
+      ]
+    },
+    "strengths": [
+      "App and voice control via Alexa, Google Home and Apple HomeKit",
+      "Timers, scenes and automations through Link Plus",
+      "Works as a conventional switch without the hub",
+      "88 x 88 x 30mm with spacer included per the manual"
+    ],
+    "considerations": [
+      "Link Plus hub required for smart features",
+      "Minimum 10W load per channel",
+      "Back-box depth 25mm with spacer, 35mm without"
+    ],
+    "faqs": [
+      {
+        "question": "Do I need a neutral?",
+        "answer": "No. Lightwave states its dimmers work with or without a neutral; it is optional."
+      },
+      {
+        "question": "Do I need a hub?",
+        "answer": "Yes for app, voice, timers and automations. Without Link Plus it works as a conventional switch."
+      },
+      {
+        "question": "What loads can it dim?",
+        "answer": "Up to 100W LED or 200W incandescent per channel, minimum 10W per channel."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Channels",
+        "value": "2 gangs"
+      },
+      {
+        "label": "Maximum load",
+        "value": "100W LED / 200W incandescent per channel"
+      },
+      {
+        "label": "Minimum load",
+        "value": "10W per channel"
+      },
+      {
+        "label": "Neutral",
+        "value": "Optional"
+      },
+      {
+        "label": "Dimensions",
+        "value": "88 x 88 x 30mm"
+      },
+      {
+        "label": "Back box",
+        "value": "UK 1-gang; 25mm deep with spacer, 35mm without"
+      },
+      {
+        "label": "Hub",
+        "value": "Link Plus required for smart control"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Lightwave Smart Dimmer (2 Gang) official product page",
+        "url": "https://lightwaverf.com/collections/all/products/l22-smart-dimmer-2-gang",
+        "official": true
+      },
+      {
+        "title": "Lightwave 2-Gang Smart Series Dimmer installation manual",
+        "url": "https://support.lightwaverf.com/hubfs/New%20Installation%20Manuals%20(2026)/2-Gang%20Smart%20Series%20Dimmer%20(LP22LP22WH).pdf?hsLang=en",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://lightwaverf.com/cdn/shop/files/LP221.HERO.png?v=1683806805&width=1100",
+      "alt": "Lightwave Smart Dimmer (2 Gang)",
+      "sourceUrl": "https://lightwaverf.com/collections/all/products/l22-smart-dimmer-2-gang"
+    }
+  },
+  {
+    "slug": "lightwave-smart-dimmer-3-gang",
+    "title": "Lightwave Smart Dimmer (3 Gang)",
+    "brandSlug": "lightwave",
+    "productTypeSlug": "smart-dimmer",
+    "modelNumber": "LP23MK2",
+    "summary": "We recommend the Lightwave Smart Dimmer (3 Gang) as our pick for three UK lighting circuits on one plate in a Link Plus home, especially where no neutral is available. We would choose separate relays or LED controllers instead for non-dimmable or high-load circuits.",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "apple-home"
+    ],
+    "protocols": [],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Lightwave states the dimmer works with or without a neutral and needs Link Plus for smart, voice and app control. Per-channel load limits must be confirmed from the LP23 manual before purchase, and non-dimmable loads need a neutral or relay in the Lightwave dimmer range. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Lightwave Link Plus hub for app, voice, timers and automations",
+      "Lightwave app (iOS or Android)",
+      "UK wiring checked by a qualified electrician where mains work is involved"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our three-circuit retrofit dimmer pick",
+      "recommendation": "We recommend the Lightwave Smart Dimmer (3 Gang) as our pick for three UK lighting circuits on one plate in a Link Plus home, especially where no neutral is available. We would choose separate relays or LED controllers instead for non-dimmable or high-load circuits.",
+      "bestFor": [
+        "Three lighting circuits from one plate",
+        "Neutral optional",
+        "Energy monitoring, scenes and automations"
+      ],
+      "notFor": [
+        "Loads outside the manual per-channel limits",
+        "Non-dimmable loads without a neutral or relay",
+        "App-control expectations without Link Plus"
+      ]
+    },
+    "strengths": [
+      "Alexa, Google Home and Apple HomeKit voice control",
+      "Custom dimming profile and instant dimming",
+      "Timers and automations continue via the powered hub if internet drops"
+    ],
+    "considerations": [
+      "Link Plus hub required for smart features",
+      "Confirm LP23 per-channel load limits in the manual",
+      "Mains installation work"
+    ],
+    "faqs": [
+      {
+        "question": "Do I need a neutral?",
+        "answer": "No. Lightwave states its dimmers work with or without a neutral."
+      },
+      {
+        "question": "Do I need a hub?",
+        "answer": "Yes for app, voice, timers and automations; otherwise it is a conventional switch."
+      },
+      {
+        "question": "Can it control three circuits?",
+        "answer": "Yes, it is the 3-gang model LP23MK2 for three lighting circuits."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Channels",
+        "value": "3 gangs"
+      },
+      {
+        "label": "Model",
+        "value": "LP23MK2"
+      },
+      {
+        "label": "Neutral",
+        "value": "Optional"
+      },
+      {
+        "label": "Control",
+        "value": "Lightwave app, Alexa, Google Home, Apple HomeKit"
+      },
+      {
+        "label": "Energy",
+        "value": "Energy monitoring and reports"
+      },
+      {
+        "label": "Hub",
+        "value": "Link Plus required for smart control"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Lightwave Smart Dimmer (3 Gang) official product page",
+        "url": "https://lightwaverf.com/products/smart-dimmer-3-gang",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://lightwaverf.com/cdn/shop/files/LP233.HEROPATTRESS.png?v=1683806951&width=1500",
+      "alt": "Lightwave Smart Dimmer (3 Gang)",
+      "sourceUrl": "https://lightwaverf.com/products/smart-dimmer-3-gang"
+    }
+  },
+  {
+    "slug": "lightwave-smart-socket-2-gang",
+    "title": "Lightwave Smart Socket with Energy Monitoring (2 Gang)",
+    "brandSlug": "lightwave",
+    "productTypeSlug": "smart-plug",
+    "modelNumber": "LP42MK2",
+    "summary": "We recommend the Lightwave Smart Socket (2 Gang) as our fixed-socket pick for UK homes that want per-socket energy monitoring, alerts and automations built into the wall. We would choose the Smart Plug-in instead where you cannot change the socket or back box.",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "apple-home"
+    ],
+    "protocols": [],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Lightwave states a 35mm back box is needed for flush fitting, with a supplied spacer adding 7-10mm clearance, and Link Plus is required for smart, voice and app control. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Lightwave Link Plus hub for app, voice, timers and automations",
+      "Lightwave app (iOS or Android)",
+      "UK wiring checked by a qualified electrician where mains work is involved"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our built-in energy-monitoring socket pick",
+      "recommendation": "We recommend the Lightwave Smart Socket (2 Gang) as our fixed-socket pick for UK homes that want per-socket energy monitoring, alerts and automations built into the wall. We would choose the Smart Plug-in instead where you cannot change the socket or back box.",
+      "bestFor": [
+        "Two independently controlled UK sockets",
+        "Energy monitoring and active notifications",
+        "Automations, timers and scenes"
+      ],
+      "notFor": [
+        "Shallow back boxes that cannot take the spacer",
+        "Rentals where sockets cannot be replaced",
+        "App control without Link Plus"
+      ]
+    },
+    "strengths": [
+      "Alerts if appliances switch on/off, unplug or draw excessive power",
+      "Alexa, Google Home and Apple HomeKit voice control",
+      "No extra wiring beyond swapping the socket"
+    ],
+    "considerations": [
+      "35mm back box for flush fitting",
+      "Link Plus hub required for smart features",
+      "Fixed installation, not portable"
+    ],
+    "faqs": [
+      {
+        "question": "What back box do I need?",
+        "answer": "35mm for flush fitting; a spacer adds 7-10mm clearance."
+      },
+      {
+        "question": "Do I need a hub?",
+        "answer": "Yes for app, voice, timers and automations."
+      },
+      {
+        "question": "Does it monitor energy?",
+        "answer": "Yes, with usage trends and active notifications in the Lightwave app."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Sockets",
+        "value": "2 gang UK"
+      },
+      {
+        "label": "Model",
+        "value": "LP42MK2"
+      },
+      {
+        "label": "Energy",
+        "value": "Monitoring, reports and notifications"
+      },
+      {
+        "label": "Back box",
+        "value": "35mm for flush fitting; spacer adds 7-10mm"
+      },
+      {
+        "label": "Control",
+        "value": "Lightwave app, Alexa, Google Home, Apple HomeKit"
+      },
+      {
+        "label": "Hub",
+        "value": "Link Plus required for smart control"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Lightwave Smart Socket official product page",
+        "url": "https://lightwaverf.com/products/smart-socket",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://shop.lightwaverf.com/cdn/shop/files/LP421.HERO.png?v=1759738712&width=1100",
+      "alt": "Lightwave Smart Socket with Energy Monitoring (2 Gang)",
+      "sourceUrl": "https://lightwaverf.com/products/smart-socket"
+    }
+  },
+  {
+    "slug": "lightwave-outdoor-smart-socket-2-gang",
+    "title": "Lightwave Outdoor Smart Socket with Energy Monitoring (2 Gang)",
+    "brandSlug": "lightwave",
+    "productTypeSlug": "smart-plug",
+    "modelNumber": "LP42IP",
+    "summary": "We recommend the Lightwave Outdoor Smart Socket as our pick for garden lighting and outdoor appliances that need scheduled, monitored power in a weatherproof housing. We would choose an indoor socket or plug-in instead for anything that does not need IP66 protection.",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "apple-home"
+    ],
+    "protocols": [
+      "868 MHz RF"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Lightwave rates the casing IP66 when the front cover is closed, at 13A and 230V ~50Hz with 868MHz RF, and states Link Plus is required for app and voice control; it is designed for the included weatherproof housing. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Lightwave Link Plus hub for app, voice, timers and automations",
+      "Lightwave app (iOS or Android)",
+      "UK wiring checked by a qualified electrician where mains work is involved"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our IP66 outdoor socket pick",
+      "recommendation": "We recommend the Lightwave Outdoor Smart Socket as our pick for garden lighting and outdoor appliances that need scheduled, monitored power in a weatherproof housing. We would choose an indoor socket or plug-in instead for anything that does not need IP66 protection.",
+      "bestFor": [
+        "Garden lighting with dusk and dawn timers",
+        "Outdoor appliances with energy monitoring",
+        "Threshold alerts in the app"
+      ],
+      "notFor": [
+        "Indoor use where a standard socket is simpler",
+        "Loads above 13A",
+        "App control without Link Plus"
+      ]
+    },
+    "strengths": [
+      "IP66 polycarbonate weatherproof casing",
+      "Real-time energy monitoring",
+      "Alexa, Google Assistant and Apple HomeKit voice control"
+    ],
+    "considerations": [
+      "IP66 rating applies with the front cover closed",
+      "Link Plus hub required",
+      "154 x 171 x 80mm housing to accommodate"
+    ],
+    "faqs": [
+      {
+        "question": "Is it weatherproof?",
+        "answer": "Yes, IP66 rated when the front cover is closed."
+      },
+      {
+        "question": "What is the rating?",
+        "answer": "13A, 230V ~50Hz, standby under 1W per the manual."
+      },
+      {
+        "question": "Do I need a hub?",
+        "answer": "Yes, Link Plus is required for app and voice control."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Sockets",
+        "value": "2 gang outdoor"
+      },
+      {
+        "label": "IP rating",
+        "value": "IP66 with front cover closed"
+      },
+      {
+        "label": "Current",
+        "value": "13A"
+      },
+      {
+        "label": "Supply",
+        "value": "230V ~50Hz"
+      },
+      {
+        "label": "RF frequency",
+        "value": "868MHz"
+      },
+      {
+        "label": "Dimensions",
+        "value": "154 x 171 x 80mm"
+      },
+      {
+        "label": "Standby",
+        "value": "Less than 1W"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Lightwave Outdoor Smart Socket official product page",
+        "url": "https://lightwaverf.com/collections/the-edgbaston-go-green-collection/products/outdoor-smart-socket",
+        "official": true
+      },
+      {
+        "title": "Lightwave Outdoor Smart Socket installation manual",
+        "url": "https://support.lightwaverf.com/hubfs/Outdoor%20Smart%20Socket%20with%20Energy%20%20Monitoring%20(2%20gang)%20(LP42IP)_-1.pdf?hsLang=en",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://lightwaverf.com/cdn/shop/files/3LP42HEROCLOSEDLID.jpg?v=1695208507&width=1500",
+      "alt": "Lightwave Outdoor Smart Socket with Energy Monitoring (2 Gang)",
+      "sourceUrl": "https://lightwaverf.com/collections/the-edgbaston-go-green-collection/products/outdoor-smart-socket"
+    }
+  },
+  {
+    "slug": "lightwave-smart-plug-in",
+    "title": "Lightwave Smart Plug-in with Energy Monitoring",
+    "brandSlug": "lightwave",
+    "productTypeSlug": "smart-plug",
+    "modelNumber": "LP40",
+    "summary": "We recommend the Lightwave Smart Plug-in as our no-wiring pick for turning one UK socket smart with energy monitoring, especially behind furniture where bulk matters. We would choose the fixed Smart Socket instead for a permanent two-gang installation.",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "apple-home"
+    ],
+    "protocols": [],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Lightwave states the LP40 is a 13A plug-in for a standard UK socket and Link Plus is required for app and voice control. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Lightwave Link Plus hub for app, voice, timers and automations",
+      "Lightwave app (iOS or Android)",
+      "UK wiring checked by a qualified electrician where mains work is involved"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our compact no-wiring smart plug pick",
+      "recommendation": "We recommend the Lightwave Smart Plug-in as our no-wiring pick for turning one UK socket smart with energy monitoring, especially behind furniture where bulk matters. We would choose the fixed Smart Socket instead for a permanent two-gang installation.",
+      "bestFor": [
+        "Lamps, appliances and heaters up to 13A",
+        "Energy monitoring with push notifications",
+        "Tight spaces behind cabinets and beds"
+      ],
+      "notFor": [
+        "Loads above 13A",
+        "Two sockets controlled independently",
+        "App control without Link Plus"
+      ]
+    },
+    "strengths": [
+      "Compact design that Lightwave states will not block a double socket",
+      "Physical switch button with LED indicator",
+      "Timers, scenes and automations"
+    ],
+    "considerations": [
+      "Single socket only",
+      "Link Plus hub required for app and voice",
+      "UK plug format"
+    ],
+    "faqs": [
+      {
+        "question": "Do I need a hub?",
+        "answer": "Yes, Link Plus is required for app and voice control."
+      },
+      {
+        "question": "What can it switch?",
+        "answer": "Lamps, appliances and heaters within its 13A rating."
+      },
+      {
+        "question": "Does it monitor energy?",
+        "answer": "Yes, with notifications if something unplugs or draws too much power."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Rating",
+        "value": "13A"
+      },
+      {
+        "label": "Model",
+        "value": "LP40"
+      },
+      {
+        "label": "Energy",
+        "value": "Built-in monitoring"
+      },
+      {
+        "label": "Control",
+        "value": "Lightwave app, Alexa, Google Assistant, Siri via Apple HomeKit"
+      },
+      {
+        "label": "Button",
+        "value": "Physical switch doubling as LED indicator"
+      },
+      {
+        "label": "Hub",
+        "value": "Link Plus required for app and voice"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Lightwave Smart Plug-in official product page",
+        "url": "https://lightwaverf.com/products/smart-plug-in",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://lightwaverf.com/cdn/shop/products/LP40HERO.png?v=1669202877&width=2400",
+      "alt": "Lightwave Smart Plug-in with Energy Monitoring",
+      "sourceUrl": "https://lightwaverf.com/products/smart-plug-in"
+    }
+  },
+  {
+    "slug": "lightwave-wire-free-scene-selector-2-button",
+    "title": "Lightwave Wire-Free Scene Selector (2 Button)",
+    "brandSlug": "lightwave",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "Wire-Free Scene Selector 2 Button",
+    "summary": "We recommend the Lightwave Wire-Free Scene Selector (2 Button) as our pick for adding a scene switch anywhere in a Link Plus home without chasing walls for wiring. We would choose the 6-button version instead if you need more scenes at one position.",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "apple-home",
+      "smartthings",
+      "home-assistant"
+    ],
+    "protocols": [],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Lightwave states Link Plus is required for app and voice control, each button supports single, double and triple presses, and routines can be triggered in Alexa, Google Home and Apple HomeKit; battery life is stated at 2-3 years. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Lightwave Link Plus hub",
+      "Lightwave app (iOS or Android)",
+      "Batteries fitted; wall position or adhesive mounting"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our 2-button wire-free scene pick",
+      "recommendation": "We recommend the Lightwave Wire-Free Scene Selector (2 Button) as our pick for adding a scene switch anywhere in a Link Plus home without chasing walls for wiring. We would choose the 6-button version instead if you need more scenes at one position.",
+      "bestFor": [
+        "Scenes and routines from one press",
+        "Mirror existing devices or control several at once",
+        "Third-party routines via Alexa, Google Home and HomeKit"
+      ],
+      "notFor": [
+        "Homes without Link Plus",
+        "Direct mains load switching",
+        "Anyone wanting a wired switch"
+      ]
+    },
+    "strengths": [
+      "Multi-press: single, double and triple per button",
+      "Mounts anywhere, battery powered",
+      "2-3 year battery life stated by Lightwave"
+    ],
+    "considerations": [
+      "Link Plus hub required",
+      "Batteries to replace every 2-3 years",
+      "Scenes must be configured in the app/platforms"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need wiring?",
+        "answer": "No. It is battery powered and mounts anywhere."
+      },
+      {
+        "question": "How many scenes per button?",
+        "answer": "Three: single, double and triple press."
+      },
+      {
+        "question": "Do I need a hub?",
+        "answer": "Yes, Link Plus is required for app and voice control."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Buttons",
+        "value": "2"
+      },
+      {
+        "label": "Press types",
+        "value": "Single, double and triple per button"
+      },
+      {
+        "label": "Power",
+        "value": "Battery; 2-3 year life stated by Lightwave"
+      },
+      {
+        "label": "Control",
+        "value": "Lightwave scenes; Alexa, Google Home and Apple HomeKit routines"
+      },
+      {
+        "label": "Mounting",
+        "value": "Wire-free, mount anywhere"
+      },
+      {
+        "label": "Hub",
+        "value": "Link Plus required"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Lightwave Accessories official page",
+        "url": "https://lightwaverf.com/pages/accessories",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://lightwaverf.com/cdn/shop/files/LP511.HERO-BATTERYICON.png?v=1699744061",
+      "alt": "Lightwave Wire-Free Scene Selector (2 Button)",
+      "sourceUrl": "https://lightwaverf.com/pages/accessories"
+    }
+  },
+  {
+    "slug": "lightwave-wire-free-scene-selector-4-button",
+    "title": "Lightwave Wire-Free Scene Selector (4 Button)",
+    "brandSlug": "lightwave",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "Wire-Free Scene Selector 4 Button",
+    "summary": "We recommend the Lightwave Wire-Free Scene Selector (4 Button) as our pick for adding a scene switch anywhere in a Link Plus home without chasing walls for wiring. We would choose the 6-button version instead if you need more scenes at one position.",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "apple-home",
+      "smartthings",
+      "home-assistant"
+    ],
+    "protocols": [],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Lightwave states Link Plus is required for app and voice control, each button supports single, double and triple presses, and routines can be triggered in Alexa, Google Home and Apple HomeKit; battery life is stated at 2-3 years. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Lightwave Link Plus hub",
+      "Lightwave app (iOS or Android)",
+      "Batteries fitted; wall position or adhesive mounting"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our 4-button wire-free scene pick",
+      "recommendation": "We recommend the Lightwave Wire-Free Scene Selector (4 Button) as our pick for adding a scene switch anywhere in a Link Plus home without chasing walls for wiring. We would choose the 6-button version instead if you need more scenes at one position.",
+      "bestFor": [
+        "Scenes and routines from one press",
+        "Mirror existing devices or control several at once",
+        "Third-party routines via Alexa, Google Home and HomeKit"
+      ],
+      "notFor": [
+        "Homes without Link Plus",
+        "Direct mains load switching",
+        "Anyone wanting a wired switch"
+      ]
+    },
+    "strengths": [
+      "Multi-press: single, double and triple per button",
+      "Mounts anywhere, battery powered",
+      "2-3 year battery life stated by Lightwave"
+    ],
+    "considerations": [
+      "Link Plus hub required",
+      "Batteries to replace every 2-3 years",
+      "Scenes must be configured in the app/platforms"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need wiring?",
+        "answer": "No. It is battery powered and mounts anywhere."
+      },
+      {
+        "question": "How many scenes per button?",
+        "answer": "Three: single, double and triple press."
+      },
+      {
+        "question": "Do I need a hub?",
+        "answer": "Yes, Link Plus is required for app and voice control."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Buttons",
+        "value": "4"
+      },
+      {
+        "label": "Press types",
+        "value": "Single, double and triple per button"
+      },
+      {
+        "label": "Power",
+        "value": "Battery; 2-3 year life stated by Lightwave"
+      },
+      {
+        "label": "Control",
+        "value": "Lightwave scenes; Alexa, Google Home and Apple HomeKit routines"
+      },
+      {
+        "label": "Mounting",
+        "value": "Wire-free, mount anywhere"
+      },
+      {
+        "label": "Hub",
+        "value": "Link Plus required"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Lightwave Accessories official page",
+        "url": "https://lightwaverf.com/pages/accessories",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://lightwaverf.com/cdn/shop/files/LP521.HERO-BATTERYICON.png?v=1699744119",
+      "alt": "Lightwave Wire-Free Scene Selector (4 Button)",
+      "sourceUrl": "https://lightwaverf.com/pages/accessories"
+    }
+  },
+  {
+    "slug": "lightwave-wire-free-scene-selector-6-button",
+    "title": "Lightwave Wire-Free Scene Selector (6 Button)",
+    "brandSlug": "lightwave",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "LP53",
+    "summary": "We recommend the Lightwave Wire-Free Scene Selector (6 Button) as our pick for adding a scene switch anywhere in a Link Plus home without chasing walls for wiring. We would choose the 2-button version instead if you need fewer scenes at one position.",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "apple-home",
+      "smartthings",
+      "home-assistant"
+    ],
+    "protocols": [],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Lightwave states Link Plus is required for app and voice control, each button supports single, double and triple presses, and routines can be triggered in Alexa, Google Home and Apple HomeKit; battery life is stated at 2-3 years. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Lightwave Link Plus hub",
+      "Lightwave app (iOS or Android)",
+      "Batteries fitted; wall position or adhesive mounting"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our 6-button wire-free scene pick",
+      "recommendation": "We recommend the Lightwave Wire-Free Scene Selector (6 Button) as our pick for adding a scene switch anywhere in a Link Plus home without chasing walls for wiring. We would choose the 2-button version instead if you need fewer scenes at one position.",
+      "bestFor": [
+        "Scenes and routines from one press",
+        "Mirror existing devices or control several at once",
+        "Third-party routines via Alexa, Google Home and HomeKit"
+      ],
+      "notFor": [
+        "Homes without Link Plus",
+        "Direct mains load switching",
+        "Anyone wanting a wired switch"
+      ]
+    },
+    "strengths": [
+      "Multi-press: single, double and triple per button",
+      "Mounts anywhere, battery powered",
+      "2-3 year battery life stated by Lightwave"
+    ],
+    "considerations": [
+      "Link Plus hub required",
+      "Batteries to replace every 2-3 years",
+      "Scenes must be configured in the app/platforms"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need wiring?",
+        "answer": "No. It is battery powered and mounts anywhere."
+      },
+      {
+        "question": "How many scenes per button?",
+        "answer": "Three: single, double and triple press."
+      },
+      {
+        "question": "Do I need a hub?",
+        "answer": "Yes, Link Plus is required for app and voice control."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Buttons",
+        "value": "6"
+      },
+      {
+        "label": "Press types",
+        "value": "Single, double and triple per button"
+      },
+      {
+        "label": "Power",
+        "value": "Battery; 2-3 year life stated by Lightwave"
+      },
+      {
+        "label": "Control",
+        "value": "Lightwave scenes; Alexa, Google Home and Apple HomeKit routines"
+      },
+      {
+        "label": "Mounting",
+        "value": "Wire-free, mount anywhere"
+      },
+      {
+        "label": "Hub",
+        "value": "Link Plus required"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Lightwave Accessories official page",
+        "url": "https://lightwaverf.com/pages/accessories",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://lightwaverf.com/cdn/shop/products/LP53WH4.FRONT.png?v=1699744181&width=1500",
+      "alt": "Lightwave Wire-Free Scene Selector (6 Button)",
+      "sourceUrl": "https://lightwaverf.com/products/wire-free-smart-switch-3-gang-stainless-steel"
+    }
+  },
+  {
+    "slug": "lightwave-smart-motion-sensor",
+    "title": "Lightwave Smart Motion Sensor",
+    "brandSlug": "lightwave",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "Smart Motion Sensor",
+    "summary": "We recommend the Lightwave Smart Motion Sensor as our pick for occupancy-based lighting in utility rooms, hallways and toilets within a Link Plus system. We would choose a wired sensor or simple timer instead where battery changes or PIR coverage limits are a problem.",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "apple-home"
+    ],
+    "protocols": [],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Lightwave states the LP70 works with L2 and LP2 Link Plus hubs, not the old Link1 Connect series (LW930, LW500), uses passive infrared with a built-in ambient light sensor, and reports motion events with an adjustable no-motion reset time. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Lightwave Link Plus hub (L2 or LP2)",
+      "Lightwave app (iOS or Android)",
+      "Indoor mounting position with clear PIR view"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our occupancy and light-level sensor pick",
+      "recommendation": "We recommend the Lightwave Smart Motion Sensor as our pick for occupancy-based lighting in utility rooms, hallways and toilets within a Link Plus system. We would choose a wired sensor or simple timer instead where battery changes or PIR coverage limits are a problem.",
+      "bestFor": [
+        "Lights on only when occupied and dark",
+        "Adjustable sensitivity and reset time",
+        "Pet-friendly positioning and thresholds"
+      ],
+      "notFor": [
+        "Old Link1 Connect series hubs",
+        "Outdoor or through-wall detection expectations",
+        "Security-grade alarm use"
+      ]
+    },
+    "strengths": [
+      "PIR plus ambient light sensing",
+      "Magnetic mount for battery replacement",
+      "Wide sense zone: up to 160 degrees at 2m, 90 degrees at 6m"
+    ],
+    "considerations": [
+      "Link Plus (L2/LP2) required",
+      "Battery powered",
+      "Coverage depends on mounting angle and position"
+    ],
+    "faqs": [
+      {
+        "question": "Which hubs work?",
+        "answer": "L2 and LP2 Link Plus; not Link1 LW930 or LW500."
+      },
+      {
+        "question": "Does it sense light level?",
+        "answer": "Yes, a built-in ambient light sensor supports dark-only triggering."
+      },
+      {
+        "question": "Is it pet friendly?",
+        "answer": "Lightwave states positioning and sensitivity can be optimised to reduce pet triggers."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "LP70"
+      },
+      {
+        "label": "Sensing",
+        "value": "Passive infrared motion plus ambient light"
+      },
+      {
+        "label": "Coverage",
+        "value": "Up to 160 degrees at 2m; 90 degrees at 6m"
+      },
+      {
+        "label": "Dimensions",
+        "value": "65 x 39 x 47mm including magnetic mount"
+      },
+      {
+        "label": "Mounting",
+        "value": "Magnetic mount, adjustable angle"
+      },
+      {
+        "label": "Hub",
+        "value": "Link Plus L2/LP2 required"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Lightwave Smart Motion Sensor official product page",
+        "url": "https://lightwaverf.com/products/smart-motion-sensor-1",
+        "official": true
+      },
+      {
+        "title": "Lightwave LP70 setup support",
+        "url": "https://support.lightwaverf.com/knowledge/how-to-setup-the-lp70-motion-sensor-to-the-app",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://lightwaverf.com/cdn/shop/files/LP70_0000.png?v=1719239948&width=2400",
+      "alt": "Lightwave Smart Motion Sensor",
+      "sourceUrl": "https://lightwaverf.com/pages/accessories"
+    }
+  },
+  {
+    "slug": "lightwave-smart-heating-switch",
+    "title": "Lightwave Smart Heating Switch",
+    "brandSlug": "lightwave",
+    "productTypeSlug": "smart-switch",
+    "modelNumber": "LP92",
+    "summary": "We recommend the Lightwave Smart Heating Switch as our pick for bringing a boiler, hot-water cylinder, towel rail or electric radiator into Link Plus schedules and automations. We would choose a dedicated thermostat system instead where room-by-room temperature control is the main job.",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "apple-home"
+    ],
+    "protocols": [],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Lightwave states the LP92 switches loads up to 3680W (16A) with Normally Open, Normally Closed and Common terminals, installs after the fused spur in a single back box footprint, needs Link Plus for app and voice, and appears as On/Off only in Apple HomeKit. Heating Mode uses its built-in thermostat for electric heaters; Manual Mode is for boilers and external thermostats. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Lightwave Link Plus hub for app, voice, timers and automations",
+      "Lightwave app (iOS or Android)",
+      "UK wiring checked by a qualified electrician where mains work is involved"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our 16A heating and hot-water switch pick",
+      "recommendation": "We recommend the Lightwave Smart Heating Switch as our pick for bringing a boiler, hot-water cylinder, towel rail or electric radiator into Link Plus schedules and automations. We would choose a dedicated thermostat system instead where room-by-room temperature control is the main job.",
+      "bestFor": [
+        "Boilers, cylinders, towel rails and panel heaters",
+        "Built-in temperature and humidity sensing",
+        "Timers, schedules and wireless triggers"
+      ],
+      "notFor": [
+        "Combi-boiler homes that Lightwave says likely do not need it for hot water",
+        "Loads above 16A / 3680W",
+        "Full thermostat features inside Apple HomeKit"
+      ]
+    },
+    "strengths": [
+      "NO/NC/Common terminals for most boiler types",
+      "Same fixing dimensions as a single back box",
+      "Energy monitoring in the Lightwave system"
+    ],
+    "considerations": [
+      "Correct Heating vs Manual mode selection is essential",
+      "Link Plus hub required for app and voice",
+      "Apple HomeKit shows On/Off only"
+    ],
+    "faqs": [
+      {
+        "question": "What can it switch?",
+        "answer": "Loads up to 3680W (16A): boilers, panel heaters, cylinders, towel rails and electric radiators."
+      },
+      {
+        "question": "Which mode for a boiler?",
+        "answer": "Manual Mode, so external thermostats or TRVs control temperature; Heating Mode is for electric heaters."
+      },
+      {
+        "question": "Do I need a hub?",
+        "answer": "Yes, Link Plus is required for app and voice control."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "LP92"
+      },
+      {
+        "label": "Maximum load",
+        "value": "3680W (16A)"
+      },
+      {
+        "label": "Terminals",
+        "value": "Normally Open, Normally Closed and Common"
+      },
+      {
+        "label": "Sensors",
+        "value": "Built-in temperature and humidity"
+      },
+      {
+        "label": "Mounting",
+        "value": "Single back box fixing dimensions; after fused spur"
+      },
+      {
+        "label": "Hub",
+        "value": "Link Plus required for app and voice"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Lightwave Smart Heating Switch official product page",
+        "url": "https://lightwaverf.com/products/l92-smart-switch",
+        "official": true
+      },
+      {
+        "title": "Lightwave LP92 mode support",
+        "url": "https://support.lightwaverf.com/knowledge/manual-mode-vs-heating-mode-lp92-smart-heating-switch",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://shop.lightwaverf.com/cdn/shop/files/L92_0044.png?v=1712658973&width=2000",
+      "alt": "Lightwave Smart Heating Switch",
+      "sourceUrl": "https://lightwaverf.com/products/l92-smart-switch"
+    }
+  },
+  {
+    "slug": "lightwave-smart-mini-relay",
+    "title": "Lightwave Smart Mini Relay",
+    "brandSlug": "lightwave",
+    "productTypeSlug": "smart-switch",
+    "modelNumber": "LP82",
+    "summary": "We recommend the Lightwave Smart Mini Relay as our pick for app and voice control of curtains, gates, doors and lighting circuits up to 500W in a Link Plus home. We would choose the 3 Channel Relay instead for three independent mains circuits, or a dimmer for dimmable lighting.",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "apple-home",
+      "smartthings",
+      "home-assistant"
+    ],
+    "protocols": [],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Lightwave states the LP82 controls volt-free or mains circuits up to 500W, needs Link Plus for app and voice, can sit outdoors only in the Lightwave Waterproof Housing, and Apple HomeKit supports On/Off only, not Open/Stop/Close. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Lightwave Link Plus hub for app, voice, timers and automations",
+      "Lightwave app (iOS or Android)",
+      "UK wiring checked by a qualified electrician where mains work is involved"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our compact open/stop/close relay pick",
+      "recommendation": "We recommend the Lightwave Smart Mini Relay as our pick for app and voice control of curtains, gates, doors and lighting circuits up to 500W in a Link Plus home. We would choose the 3 Channel Relay instead for three independent mains circuits, or a dimmer for dimmable lighting.",
+      "bestFor": [
+        "Curtain openers, gates and doors",
+        "Volt-free or mains circuits",
+        "LED strip lighting as part of scenes"
+      ],
+      "notFor": [
+        "Loads above 500W",
+        "Open/Stop/Close control inside Apple HomeKit",
+        "Outdoor use without the waterproof housing"
+      ]
+    },
+    "strengths": [
+      "Voice control via Apple HomeKit, Google Home and Alexa",
+      "Compact module for hidden installation",
+      "Scene control with Lightwave sockets and dimmers"
+    ],
+    "considerations": [
+      "Link Plus hub required",
+      "500W maximum load",
+      "HomeKit limitation to On/Off"
+    ],
+    "faqs": [
+      {
+        "question": "What is the maximum load?",
+        "answer": "500W, for volt-free or mains circuits."
+      },
+      {
+        "question": "Does HomeKit support Open/Stop/Close?",
+        "answer": "No. In HomeKit the LP82 is On/Off only."
+      },
+      {
+        "question": "Can it go outdoors?",
+        "answer": "Only using the Lightwave Waterproof Housing."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "LP82 (Smart Series)"
+      },
+      {
+        "label": "Maximum load",
+        "value": "500W"
+      },
+      {
+        "label": "Circuit types",
+        "value": "Volt-free or mains"
+      },
+      {
+        "label": "Control",
+        "value": "Lightwave app; Apple HomeKit, Google Home, Alexa voice"
+      },
+      {
+        "label": "Outdoor use",
+        "value": "With Lightwave Waterproof Housing"
+      },
+      {
+        "label": "Hub",
+        "value": "Link Plus required for app and voice"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Lightwave Smart Mini Relay official product page",
+        "url": "https://lightwaverf.com/products/smart-mini-relay",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://lightwaverf.com/cdn/shop/files/L82_Turn0000.png?v=1719239694&width=2400",
+      "alt": "Lightwave Smart Mini Relay",
+      "sourceUrl": "https://lightwaverf.com/pages/smart-drivers"
+    }
+  },
+  {
+    "slug": "lightwave-switch-sense-relay",
+    "title": "Lightwave Switch Sense Relay",
+    "brandSlug": "lightwave",
+    "productTypeSlug": "smart-switch",
+    "modelNumber": "LP81",
+    "summary": "We recommend the Lightwave Switch Sense Relay as our pick where an existing traditional switch, sensor or trigger must stay in place but its state should drive Link Plus automations. We would choose the Smart Mini Relay instead where you simply need remote open/stop/close or on/off control.",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "apple-home",
+      "smartthings",
+      "home-assistant"
+    ],
+    "protocols": [],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Lightwave states the LP81 senses the state of a traditional switch and relays it to Link Plus for remote control and automation, and its relays page lists existing wired switches, PIRs, smoke detectors and heat sensors as switch-sense inputs. Load limits must be confirmed from the LP81 manual before purchase. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Lightwave Link Plus hub for app, voice, timers and automations",
+      "Lightwave app (iOS or Android)",
+      "UK wiring checked by a qualified electrician where mains work is involved"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our keep-the-existing-switch relay pick",
+      "recommendation": "We recommend the Lightwave Switch Sense Relay as our pick where an existing traditional switch, sensor or trigger must stay in place but its state should drive Link Plus automations. We would choose the Smart Mini Relay instead where you simply need remote open/stop/close or on/off control.",
+      "bestFor": [
+        "Existing wired switches brought into automations",
+        "PIR, smoke and heat sensor triggers",
+        "Non-smart devices made remotely controllable"
+      ],
+      "notFor": [
+        "Jobs needing only simple remote switching",
+        "Loads outside the LP81 manual limits",
+        "Homes without Link Plus"
+      ]
+    },
+    "strengths": [
+      "Bridges legacy devices into the Lightwave system",
+      "Compact module",
+      "Automation triggers from switch state"
+    ],
+    "considerations": [
+      "Link Plus hub required",
+      "Confirm load limits in the manual",
+      "Installer wiring knowledge needed"
+    ],
+    "faqs": [
+      {
+        "question": "What does it sense?",
+        "answer": "The state of a traditional switch, relayed to Link Plus."
+      },
+      {
+        "question": "What inputs are listed?",
+        "answer": "Existing wired switches, sensors and triggers such as PIRs, smoke detectors and heat sensors."
+      },
+      {
+        "question": "Do I need a hub?",
+        "answer": "Yes, Link Plus provides remote control and automation."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "LP81"
+      },
+      {
+        "label": "Function",
+        "value": "Switch-sense relay module"
+      },
+      {
+        "label": "Inputs",
+        "value": "Traditional switch state; wired switches and sensors"
+      },
+      {
+        "label": "Control",
+        "value": "Remote control and automation via Link Plus"
+      },
+      {
+        "label": "Form",
+        "value": "Compact module"
+      },
+      {
+        "label": "Hub",
+        "value": "Link Plus required"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Lightwave Smart Drivers official page",
+        "url": "https://lightwaverf.com/pages/smart-drivers",
+        "official": true
+      },
+      {
+        "title": "Lightwave Smart Relays official page",
+        "url": "https://lightwaverf.com/products/smart-relays",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://lightwaverf.com/cdn/shop/files/MicrosoftTeams-image_21.png?v=1719239909&width=2400",
+      "alt": "Lightwave Switch Sense Relay",
+      "sourceUrl": "https://lightwaverf.com/pages/smart-drivers"
+    }
+  },
+  {
+    "slug": "lightwave-smart-relay-3-channel",
+    "title": "Lightwave Smart Relay (3 Channel)",
+    "brandSlug": "lightwave",
+    "productTypeSlug": "smart-switch",
+    "modelNumber": "Smart Relay 3 Channel",
+    "summary": "We recommend the Lightwave Smart Relay (3 Channel) as our pick for independently app-controlling three mains circuits, such as non-dimmable lighting zones, from one module. We would choose a Smart Dimmer instead where the circuits need dimming.",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "apple-home",
+      "smartthings",
+      "home-assistant"
+    ],
+    "protocols": [],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Lightwave states the 3-channel relay controls three separate mains circuits up to 3500W total load, each independently via the Lightwave app and Link Plus hub. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Lightwave Link Plus hub for app, voice, timers and automations",
+      "Lightwave app (iOS or Android)",
+      "UK wiring checked by a qualified electrician where mains work is involved"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our three-circuit mains relay pick",
+      "recommendation": "We recommend the Lightwave Smart Relay (3 Channel) as our pick for independently app-controlling three mains circuits, such as non-dimmable lighting zones, from one module. We would choose a Smart Dimmer instead where the circuits need dimming.",
+      "bestFor": [
+        "Three independent mains circuits",
+        "Non-dimmable lighting zones",
+        "Energy insights and automations in the app"
+      ],
+      "notFor": [
+        "Circuits needing dimming",
+        "Combined loads above 3500W",
+        "App control without Link Plus"
+      ]
+    },
+    "strengths": [
+      "One module instead of three single relays",
+      "Independent control per circuit",
+      "Pairs with motion sensor and wire-free switches"
+    ],
+    "considerations": [
+      "3500W is the total across channels",
+      "Link Plus hub required",
+      "Mains installation work"
+    ],
+    "faqs": [
+      {
+        "question": "How many circuits?",
+        "answer": "Three separate mains circuits, controlled independently."
+      },
+      {
+        "question": "What is the load limit?",
+        "answer": "3500W total load across the relay."
+      },
+      {
+        "question": "Does it dim?",
+        "answer": "No. Lightwave positions relays for non-dimmable lighting; choose a dimmer for dimming."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Channels",
+        "value": "3"
+      },
+      {
+        "label": "Maximum load",
+        "value": "3500W total"
+      },
+      {
+        "label": "Circuit type",
+        "value": "Mains"
+      },
+      {
+        "label": "Control",
+        "value": "Lightwave app via Link Plus"
+      },
+      {
+        "label": "Energy",
+        "value": "Energy insights in the app"
+      },
+      {
+        "label": "Hub",
+        "value": "Link Plus required"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Lightwave Smart Drivers official page",
+        "url": "https://lightwaverf.com/pages/smart-drivers",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://lightwaverf.com/cdn/shop/files/L83_Turn0001.png?v=1719239694&width=2400",
+      "alt": "Lightwave Smart Relay (3 Channel)",
+      "sourceUrl": "https://lightwaverf.com/pages/smart-drivers"
+    }
+  },
+  {
+    "slug": "lightwave-smart-led-controller-100w",
+    "title": "Lightwave Smart LED Controller 100W",
+    "brandSlug": "lightwave",
+    "productTypeSlug": "smart-lighting",
+    "modelNumber": "LP84W100",
+    "summary": "We recommend the Lightwave Smart LED Controller 100W as our pick for 24V white, RGBW and tunable-white LED strips up to 100W where you want driver and smart control in one unit. We would choose the 200W version instead if your strip load exceeds 100W.",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "apple-home"
+    ],
+    "protocols": [],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Lightwave states the controller takes 230V mains input, delivers constant-voltage 24V output for most 24V CV strips up to 100W total, supports white, RGB, RGBW and CCT types, must not be wired in circuit with a smart dimmer, and needs Link Plus plus broadband for voice control. RGBWW needs two drivers and a linking automation. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Lightwave Link Plus hub for app, voice, timers and automations",
+      "Lightwave app (iOS or Android)",
+      "UK wiring checked by a qualified electrician where mains work is involved"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our 100W 24V LED strip controller pick",
+      "recommendation": "We recommend the Lightwave Smart LED Controller 100W as our pick for 24V white, RGBW and tunable-white LED strips up to 100W where you want driver and smart control in one unit. We would choose the 200W version instead if your strip load exceeds 100W.",
+      "bestFor": [
+        "White, RGB, RGBW and CCT tunable strips",
+        "Flicker-free 750Hz DC dimming",
+        "No separate external power supply"
+      ],
+      "notFor": [
+        "12V strips or loads above the wattage limit",
+        "Wiring in circuit with a smart dimmer",
+        "Single-driver RGBWW expectations"
+      ]
+    },
+    "strengths": [
+      "Combined smart module and LED driver",
+      "Dynamic output assignment at pairing",
+      "Energy monitoring and dimming-profile adjustment"
+    ],
+    "considerations": [
+      "24V constant-voltage strips only",
+      "Link Plus and broadband needed for voice",
+      "RGBWW requires two drivers"
+    ],
+    "faqs": [
+      {
+        "question": "What strips work?",
+        "answer": "Most 24V constant-voltage white, RGB, RGBW and CCT strips within the wattage limit."
+      },
+      {
+        "question": "Can I wire it with a smart dimmer?",
+        "answer": "No. Lightwave states do not wire this product in circuit with a smart dimmer."
+      },
+      {
+        "question": "How is it controlled?",
+        "answer": "Lightwave app and scene selectors, plus Alexa, Google Assistant and Siri via HomeKit with Link Plus."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "LP84W100"
+      },
+      {
+        "label": "Input",
+        "value": "230V AC mains"
+      },
+      {
+        "label": "Output",
+        "value": "24V constant voltage"
+      },
+      {
+        "label": "Maximum output",
+        "value": "100W total"
+      },
+      {
+        "label": "Strip types",
+        "value": "White, RGB, RGBW, CCT tunable white"
+      },
+      {
+        "label": "Dimming",
+        "value": "750Hz flicker-free DC dimming"
+      },
+      {
+        "label": "Efficiency",
+        "value": "93% at full load stated by Lightwave; PF > 0.98"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Lightwave Smart LED Controller official product page",
+        "url": "https://lightwaverf.com/products/smart-led-controller-100w",
+        "official": true
+      },
+      {
+        "title": "Lightwave LP84 driver support",
+        "url": "https://support.lightwaverf.com/knowledge/how-to-link/setup-lp84-smart-dimmable-driver",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://lightwaverf.com/cdn/shop/files/1_aa3a97ea-3306-4cff-9ba6-1df86a7368fe.png?v=1728981569",
+      "alt": "Lightwave Smart LED Controller 100W",
+      "sourceUrl": "https://lightwaverf.com/pages/smart-drivers"
+    }
+  },
+  {
+    "slug": "lightwave-smart-led-controller-200w",
+    "title": "Lightwave Smart LED Controller 200W",
+    "brandSlug": "lightwave",
+    "productTypeSlug": "smart-lighting",
+    "modelNumber": "LP84W200",
+    "summary": "We recommend the Lightwave Smart LED Controller 200W as our pick for 24V white, RGBW and tunable-white LED strips up to 200W where you want driver and smart control in one unit. We would choose the 100W version instead if your strip load fits within 100W.",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "apple-home"
+    ],
+    "protocols": [],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Lightwave states the controller takes 230V mains input, delivers constant-voltage 24V output for most 24V CV strips up to 200W total, supports white, RGB, RGBW and CCT types, must not be wired in circuit with a smart dimmer, and needs Link Plus plus broadband for voice control. RGBWW needs two drivers and a linking automation. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Lightwave Link Plus hub for app, voice, timers and automations",
+      "Lightwave app (iOS or Android)",
+      "UK wiring checked by a qualified electrician where mains work is involved"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our 200W 24V LED strip controller pick",
+      "recommendation": "We recommend the Lightwave Smart LED Controller 200W as our pick for 24V white, RGBW and tunable-white LED strips up to 200W where you want driver and smart control in one unit. We would choose the 100W version instead if your strip load fits within 100W.",
+      "bestFor": [
+        "White, RGB, RGBW and CCT tunable strips",
+        "Flicker-free 750Hz DC dimming",
+        "No separate external power supply"
+      ],
+      "notFor": [
+        "12V strips or loads above the wattage limit",
+        "Wiring in circuit with a smart dimmer",
+        "Single-driver RGBWW expectations"
+      ]
+    },
+    "strengths": [
+      "Combined smart module and LED driver",
+      "Dynamic output assignment at pairing",
+      "Energy monitoring and dimming-profile adjustment"
+    ],
+    "considerations": [
+      "24V constant-voltage strips only",
+      "Link Plus and broadband needed for voice",
+      "RGBWW requires two drivers"
+    ],
+    "faqs": [
+      {
+        "question": "What strips work?",
+        "answer": "Most 24V constant-voltage white, RGB, RGBW and CCT strips within the wattage limit."
+      },
+      {
+        "question": "Can I wire it with a smart dimmer?",
+        "answer": "No. Lightwave states do not wire this product in circuit with a smart dimmer."
+      },
+      {
+        "question": "How is it controlled?",
+        "answer": "Lightwave app and scene selectors, plus Alexa, Google Assistant and Siri via HomeKit with Link Plus."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "LP84W200"
+      },
+      {
+        "label": "Input",
+        "value": "230V AC mains"
+      },
+      {
+        "label": "Output",
+        "value": "24V constant voltage"
+      },
+      {
+        "label": "Maximum output",
+        "value": "200W total"
+      },
+      {
+        "label": "Strip types",
+        "value": "White, RGB, RGBW, CCT tunable white"
+      },
+      {
+        "label": "Dimming",
+        "value": "750Hz flicker-free DC dimming"
+      },
+      {
+        "label": "Efficiency",
+        "value": "93% at full load stated by Lightwave; PF > 0.98"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Lightwave Smart LED Controller official product page",
+        "url": "https://lightwaverf.com/products/smart-led-controller-200w",
+        "official": true
+      },
+      {
+        "title": "Lightwave LP84 driver support",
+        "url": "https://support.lightwaverf.com/knowledge/how-to-link/setup-lp84-smart-dimmable-driver",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://lightwaverf.com/cdn/shop/files/1_4f0d9bb1-91d1-4451-b13b-ae932069026e.png?v=1728981641",
+      "alt": "Lightwave Smart LED Controller 200W",
+      "sourceUrl": "https://lightwaverf.com/pages/smart-drivers"
+    }
+  }
+]

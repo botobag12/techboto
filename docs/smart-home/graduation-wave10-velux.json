@@ -1,0 +1,1460 @@
+[
+  {
+    "slug": "velux-app-control",
+    "title": "VELUX App Control",
+    "brandSlug": "velux",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "App Control",
+    "summary": "We recommend VELUX App Control as our phone-control pick for motorised VELUX roof windows, blinds and shutters where scheduled opening and closing matter. We would choose VELUX ACTIVE instead if you want temperature, humidity and CO2 to drive ventilation automatically, because App Control has no indoor climate sensor as standard.",
+    "ecosystems": [
+      "apple-home",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "io-homecontrol"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "VELUX states App Control operates solar and electric VELUX products from the smartphone app and requires a VELUX Gateway; manual windows and non-motorised blinds must be converted or replaced first. Exact product, io-homecontrol marking and regional radio version must be checked. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Motorised VELUX INTEGRA or io-homecontrol products",
+      "VELUX Gateway and home Wi-Fi",
+      "VELUX ACTIVE with NETATMO app and account",
+      "Smartphone for setup and control"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our phone and schedule pick for motorised VELUX",
+      "recommendation": "We recommend VELUX App Control as our phone-control pick for motorised VELUX roof windows, blinds and shutters where scheduled opening and closing matter. We would choose VELUX ACTIVE instead if you want temperature, humidity and CO2 to drive ventilation automatically, because App Control has no indoor climate sensor as standard.",
+      "bestFor": [
+        "Phone control from anywhere",
+        "Named rooms and scheduled routines",
+        "Upgrade path by adding climate sensors"
+      ],
+      "notFor": [
+        "Manual windows with no motor",
+        "Automatic climate control without added sensors",
+        "Homes wanting a non-VELUX hub to drive the windows directly"
+      ]
+    },
+    "strengths": [
+      "Operates windows, blinds and shutters in one app",
+      "Scheduling supports daily ventilation routines",
+      "Sensors can be added later to upgrade toward ACTIVE",
+      "Apple Home and Google support is documented by VELUX"
+    ],
+    "considerations": [
+      "Gateway and Wi-Fi are required",
+      "No climate sensor included as standard",
+      "Only motorised compatible VELUX products are controlled"
+    ],
+    "faqs": [
+      {
+        "question": "Does App Control include a climate sensor?",
+        "answer": "No. VELUX says that is the main difference from ACTIVE, and sensors can be added later."
+      },
+      {
+        "question": "What does it control?",
+        "answer": "Solar and electric VELUX windows, blinds and shutters that are compatible with the gateway."
+      },
+      {
+        "question": "Can I schedule opening?",
+        "answer": "Yes, the app supports naming products and rooms and setting schedules."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Control",
+        "value": "Smartphone app with manual position control and schedules"
+      },
+      {
+        "label": "Gateway",
+        "value": "VELUX Gateway required"
+      },
+      {
+        "label": "Products",
+        "value": "Compatible solar and electric VELUX windows, blinds and shutters"
+      },
+      {
+        "label": "Sensor",
+        "value": "No indoor climate sensor as standard; add-on sensors upgrade toward ACTIVE"
+      },
+      {
+        "label": "Radio",
+        "value": "io-homecontrol to products; Wi-Fi 802.11 b/g/n documented for ACTIVE system"
+      },
+      {
+        "label": "App",
+        "value": "VELUX ACTIVE with NETATMO app"
+      }
+    ],
+    "sources": [
+      {
+        "title": "VELUX solar and electric roof windows official page",
+        "url": "https://www.velux.co.uk/products/solar-and-electric-solutions/solar-and-electric-roof-windows",
+        "official": true
+      },
+      {
+        "title": "VELUX App Control or ACTIVE official support",
+        "url": "https://www.velux.co.uk/support/wiki/difference-between-velux-app-control-active",
+        "official": true
+      },
+      {
+        "title": "VELUX ACTIVE official terms and specification",
+        "url": "https://www.velux.co.uk/legal/active-term-of-use",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://contenthub.velux.com/api/public/content/cfd4e-cc5d9-3649a_16x9?v=bb99a04d&width=1280&height=720&transform=true",
+      "alt": "VELUX App Control gateway",
+      "sourceUrl": "https://www.velux.co.uk/products/solar-and-electric-solutions/solar-and-electric-roof-windows"
+    }
+  },
+  {
+    "slug": "velux-active-indoor-climate-sensor",
+    "title": "VELUX ACTIVE Indoor Climate Sensor",
+    "brandSlug": "velux",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "KLA 300",
+    "summary": "We recommend the VELUX ACTIVE Indoor Climate Sensor as our add-on pick for each extra room you want VELUX ACTIVE to ventilate automatically. We would choose App Control alone instead if scheduled phone control is enough and you do not need temperature, humidity and CO2 readings driving the windows.",
+    "ecosystems": [],
+    "protocols": [],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "This sensor is an element of VELUX ACTIVE indoor climate control and needs the ACTIVE gateway and compatible motorised VELUX products in the room it monitors. Regional radio version and one-sensor-per-automated-room planning must be checked. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "VELUX ACTIVE gateway system",
+      "Compatible motorised VELUX windows, blinds or shutters in the room",
+      "VELUX ACTIVE app setup",
+      "Wall placement in the monitored room"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our per-room climate sensor for ACTIVE automation",
+      "recommendation": "We recommend the VELUX ACTIVE Indoor Climate Sensor as our add-on pick for each extra room you want VELUX ACTIVE to ventilate automatically. We would choose App Control alone instead if scheduled phone control is enough and you do not need temperature, humidity and CO2 readings driving the windows.",
+      "bestFor": [
+        "Temperature, humidity and CO2 monitoring",
+        "Automatic ventilation and sun protection decisions",
+        "Extra automated rooms beyond the starter sensor"
+      ],
+      "notFor": [
+        "Standalone use without VELUX ACTIVE",
+        "Manual windows",
+        "Rooms with no motorised VELUX product to operate"
+      ]
+    },
+    "strengths": [
+      "Three indoor-climate readings in one sensor",
+      "Feeds ACTIVE automations rather than only displaying values",
+      "Encrypted communication within the ACTIVE system per VELUX",
+      "Battery lifetime of at least two years is stated in VELUX terms"
+    ],
+    "considerations": [
+      "Gateway and motorised products are mandatory",
+      "Regional radio versions differ",
+      "It does not control non-VELUX heating or ventilation"
+    ],
+    "faqs": [
+      {
+        "question": "What does it measure?",
+        "answer": "Indoor temperature, humidity and CO2 level."
+      },
+      {
+        "question": "How many do I need?",
+        "answer": "Plan one for each room you want ACTIVE to automate."
+      },
+      {
+        "question": "Does it work alone?",
+        "answer": "No, it is part of the VELUX ACTIVE system with its gateway."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Measures",
+        "value": "Temperature, humidity and CO2"
+      },
+      {
+        "label": "System",
+        "value": "VELUX ACTIVE indoor climate control"
+      },
+      {
+        "label": "Radio band",
+        "value": "868.2-868.6 MHz in Europe and China; 921.2-921.6 MHz in the rest of the world, per VELUX terms"
+      },
+      {
+        "label": "Range",
+        "value": "Approx. 30 m indoors depending on building construction; 300 m free field for the system"
+      },
+      {
+        "label": "Battery",
+        "value": "Expected lifetime minimum 2 years per VELUX terms"
+      },
+      {
+        "label": "Communication",
+        "value": "Encrypted between ACTIVE devices"
+      }
+    ],
+    "sources": [
+      {
+        "title": "VELUX ACTIVE official terms and specification",
+        "url": "https://www.velux.co.uk/legal/active-term-of-use",
+        "official": true
+      },
+      {
+        "title": "VELUX App Control or ACTIVE official support",
+        "url": "https://www.velux.co.uk/support/wiki/difference-between-velux-app-control-active",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://contenthub.velux.com:443/api/public/content/6b6acc2004ae4b719f97aee7d32f0fdf?v=1a9a6180&width=1200&height=1200&transform=true",
+      "alt": "VELUX ACTIVE system including indoor climate sensor (official system image)",
+      "sourceUrl": "https://www.velux.co.uk/legal/active-term-of-use"
+    }
+  },
+  {
+    "slug": "velux-active-departure-switch",
+    "title": "VELUX ACTIVE Departure Switch",
+    "brandSlug": "velux",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "KLN 300",
+    "summary": "We recommend the VELUX ACTIVE Departure Switch as our leaving-home pick for ACTIVE households that want windows closed and automatic opening disabled with one press. We would choose app-only control instead only if everyone reliably remembers to secure ventilation in the app before leaving.",
+    "ecosystems": [],
+    "protocols": [],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "The switch is an element of VELUX ACTIVE and acts on paired compatible motorised VELUX products through the gateway. VELUX notes it is needed to disable automatic opening when ACTIVE was installed via Apple HomeKit, because that cannot be done in the HomeKit app. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "VELUX ACTIVE gateway system",
+      "Paired compatible motorised VELUX products",
+      "VELUX ACTIVE app setup",
+      "Wall placement by the exit used when leaving"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our one-press secure departure pick for ACTIVE",
+      "recommendation": "We recommend the VELUX ACTIVE Departure Switch as our leaving-home pick for ACTIVE households that want windows closed and automatic opening disabled with one press. We would choose app-only control instead only if everyone reliably remembers to secure ventilation in the app before leaving.",
+      "bestFor": [
+        "Closing windows when leaving",
+        "Disabling automatic opening while away",
+        "Apple HomeKit ACTIVE installations"
+      ],
+      "notFor": [
+        "Homes without VELUX ACTIVE",
+        "Manual windows",
+        "Anyone expecting a general smart-home scene switch"
+      ]
+    },
+    "strengths": [
+      "Purpose-built leaving-home action",
+      "Secured ventilation behaviour in the ACTIVE system",
+      "Encrypted communication within the ACTIVE system per VELUX",
+      "Battery lifetime of at least two years is stated in VELUX terms"
+    ],
+    "considerations": [
+      "ACTIVE gateway and paired products are mandatory",
+      "Regional radio versions differ",
+      "It controls VELUX products, not locks or alarms"
+    ],
+    "faqs": [
+      {
+        "question": "What happens when I press it?",
+        "answer": "Paired windows close and automatic opening is disabled for secured ventilation while you are away."
+      },
+      {
+        "question": "Why do HomeKit users need it?",
+        "answer": "VELUX says automatic opening cannot be disabled in the Apple HomeKit app, so the departure switch is required for that."
+      },
+      {
+        "question": "Does it work without ACTIVE?",
+        "answer": "No, it is part of the VELUX ACTIVE system."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Function",
+        "value": "Departure switch for VELUX ACTIVE"
+      },
+      {
+        "label": "System",
+        "value": "VELUX ACTIVE indoor climate control"
+      },
+      {
+        "label": "Radio band",
+        "value": "868.2-868.6 MHz in Europe and China; 921.2-921.6 MHz in the rest of the world, per VELUX terms"
+      },
+      {
+        "label": "Range",
+        "value": "Approx. 30 m indoors depending on building construction; 300 m free field for the system"
+      },
+      {
+        "label": "Battery",
+        "value": "Expected lifetime minimum 2 years per VELUX terms"
+      },
+      {
+        "label": "Communication",
+        "value": "Encrypted between ACTIVE devices"
+      }
+    ],
+    "sources": [
+      {
+        "title": "VELUX ACTIVE official terms and specification",
+        "url": "https://www.velux.co.uk/legal/active-term-of-use",
+        "official": true
+      },
+      {
+        "title": "VELUX App Control or ACTIVE official support",
+        "url": "https://www.velux.co.uk/support/wiki/difference-between-velux-app-control-active",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://contenthub.velux.com:443/api/public/content/6b6acc2004ae4b719f97aee7d32f0fdf?v=1a9a6180&width=1200&height=1200&transform=true",
+      "alt": "VELUX ACTIVE Departure Switch KLN 300",
+      "sourceUrl": "https://www.velux.co.uk/legal/active-term-of-use"
+    }
+  },
+  {
+    "slug": "velux-touch",
+    "title": "VELUX Touch",
+    "brandSlug": "velux",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "KLR 300",
+    "summary": "We recommend VELUX Touch as our in-room control pick for grouped motorised VELUX windows, blinds and shutters when you do not want to reach for a phone. We would choose App Control instead if control from away from home or schedules across rooms matter more.",
+    "ecosystems": [],
+    "protocols": [
+      "io-homecontrol"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "VELUX Touch is a local control pad for compatible motorised VELUX products and VELUX states it is not intended to control products across rooms. Exact product pairing, copying from an existing control or ACTIVE app, and regional version must be checked. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible motorised VELUX products in the room",
+      "Pairing or copying products from an existing VELUX control, interface or ACTIVE app",
+      "Wall or table placement in the same room"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our in-room touchscreen pick, no phone needed",
+      "recommendation": "We recommend VELUX Touch as our in-room control pick for grouped motorised VELUX windows, blinds and shutters when you do not want to reach for a phone. We would choose App Control instead if control from away from home or schedules across rooms matter more.",
+      "bestFor": [
+        "Grouped control in one room",
+        "E-Ink display with proximity wake",
+        "Households that prefer a fixed control"
+      ],
+      "notFor": [
+        "Control from away from home",
+        "Cross-room control",
+        "Manual windows and blinds"
+      ]
+    },
+    "strengths": [
+      "Proximity sensor wakes it and sleep after 15 seconds saves battery",
+      "Gallery selection of products before operating",
+      "One ventilation timer for a preferred set of windows",
+      "Products can be copied from existing VELUX controls"
+    ],
+    "considerations": [
+      "Not intended for cross-room control",
+      "Only one ventilation timer",
+      "No remote access away from home"
+    ],
+    "faqs": [
+      {
+        "question": "Can it control another room?",
+        "answer": "VELUX says Touch is not intended to control products across rooms."
+      },
+      {
+        "question": "How does the display save power?",
+        "answer": "A proximity sensor wakes it, and it sleeps after 15 seconds with no movement detected."
+      },
+      {
+        "question": "How many ventilation timers can I set?",
+        "answer": "One timer controlling your preferred set of windows."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "KLR 300"
+      },
+      {
+        "label": "Display",
+        "value": "E-Ink touchscreen"
+      },
+      {
+        "label": "Wake",
+        "value": "Built-in proximity sensor; sleep after 15 seconds without movement"
+      },
+      {
+        "label": "Scope",
+        "value": "Products in the same room; not intended across rooms"
+      },
+      {
+        "label": "Timer",
+        "value": "One ventilation timer"
+      },
+      {
+        "label": "Pairing",
+        "value": "Copy products from KLF 150 interface, ACTIVE app or an existing VELUX Touch"
+      }
+    ],
+    "sources": [
+      {
+        "title": "VELUX Touch and wall switch official support",
+        "url": "https://www.Velux.co.uk/support/velux-touch-and-wall-switch",
+        "official": true
+      },
+      {
+        "title": "VELUX solar and electric roof windows official page",
+        "url": "https://www.velux.co.uk/products/solar-and-electric-solutions/solar-and-electric-roof-windows",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://contenthub.velux.com:443/api/public/content/7b1f7-3f2e7-df484_1x1?v=cd059f03&width=2088&transform=true",
+      "alt": "VELUX Touch KLR 300",
+      "sourceUrl": "https://www.Velux.co.uk/support/velux-touch-and-wall-switch"
+    }
+  },
+  {
+    "slug": "velux-wall-switch",
+    "title": "VELUX Wall Switch",
+    "brandSlug": "velux",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "KLI 31x",
+    "summary": "We recommend the VELUX Wall Switch as our simple open, stop and close pick for a paired motorised VELUX window, blind or shutter. We would choose VELUX Touch instead for grouped in-room control, or App Control instead for phone control and schedules.",
+    "ecosystems": [],
+    "protocols": [
+      "io-homecontrol"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Every solar or electric VELUX roof window comes with a basic wall switch that is automatically paired, per VELUX; the exact KLI variant must match the product type it controls. It is a local switch, not an app gateway. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Paired compatible motorised VELUX product",
+      "Correct KLI variant for the product type",
+      "Wall mounting or table placement"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our simple paired switch pick",
+      "recommendation": "We recommend the VELUX Wall Switch as our simple open, stop and close pick for a paired motorised VELUX window, blind or shutter. We would choose VELUX Touch instead for grouped in-room control, or App Control instead for phone control and schedules.",
+      "bestFor": [
+        "Open, stop and close without a phone",
+        "Wall-mounted or left on a table",
+        "Included basic switch with solar and electric roof windows"
+      ],
+      "notFor": [
+        "Schedules or remote access",
+        "Grouped multi-product scenes",
+        "Manual products"
+      ]
+    },
+    "strengths": [
+      "Automatically paired basic switch with solar and electric roof windows",
+      "No phone or account needed for basic operation",
+      "Window can also be opened manually",
+      "Simple control guests can understand"
+    ],
+    "considerations": [
+      "Local control only",
+      "Variant must match the controlled product",
+      "No climate automation by itself"
+    ],
+    "faqs": [
+      {
+        "question": "What does it do?",
+        "answer": "It opens, stops and closes the paired motorised VELUX product."
+      },
+      {
+        "question": "Must it be wall-mounted?",
+        "answer": "No, VELUX says it can be mounted on the wall or left on the table."
+      },
+      {
+        "question": "Does it give app control?",
+        "answer": "No, phone control needs VELUX App Control or ACTIVE with a gateway."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model family",
+        "value": "KLI 31x"
+      },
+      {
+        "label": "Controls",
+        "value": "Open, stop and close a paired motorised VELUX product"
+      },
+      {
+        "label": "Pairing",
+        "value": "Basic switch automatically paired with solar and electric roof windows"
+      },
+      {
+        "label": "Placement",
+        "value": "Wall-mounted or tabletop"
+      },
+      {
+        "label": "Products",
+        "value": "Compatible motorised windows, blinds and shutters by variant"
+      },
+      {
+        "label": "App control",
+        "value": "Not built in; requires App Control or ACTIVE gateway"
+      }
+    ],
+    "sources": [
+      {
+        "title": "VELUX solar and electric roof windows official page",
+        "url": "https://www.velux.co.uk/products/solar-and-electric-solutions/solar-and-electric-roof-windows",
+        "official": true
+      },
+      {
+        "title": "VELUX Touch and wall switch official support",
+        "url": "https://www.Velux.co.uk/support/velux-touch-and-wall-switch",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://contenthub.velux.com:443/api/public/content/bd2248aeb23b48f0af0711a4f29cf9ad?v=16fc36d4&width=1200&height=1200&transform=true",
+      "alt": "VELUX Wall Switch KLI 312",
+      "sourceUrl": "https://www.Velux.co.uk/support/velux-touch-and-wall-switch"
+    }
+  },
+  {
+    "slug": "velux-solar-motor-retrofit-kit",
+    "title": "VELUX Solar Motor Retrofit Kit",
+    "brandSlug": "velux",
+    "productTypeSlug": "home-automation-device",
+    "modelNumber": "Solar motor kit",
+    "summary": "We recommend the VELUX Solar Motor Retrofit Kit as our upgrade pick for a compatible manual VELUX roof window that is out of easy reach. We would choose a full solar or electric roof window instead if the existing window is worn, the wrong size, or not on the retrofit compatibility list.",
+    "ecosystems": [],
+    "protocols": [
+      "io-homecontrol"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "VELUX says many manual roof windows can be upgraded with its kits, but the exact window model, size code and age must be checked before ordering. App control still needs App Control or ACTIVE with a gateway. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible manual VELUX roof window confirmed by size code",
+      "Solar panel exposure on the window",
+      "Wall switch pairing after fitting",
+      "App Control or ACTIVE gateway for phone control"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our no-wiring motor upgrade pick for manual windows",
+      "recommendation": "We recommend the VELUX Solar Motor Retrofit Kit as our upgrade pick for a compatible manual VELUX roof window that is out of easy reach. We would choose a full solar or electric roof window instead if the existing window is worn, the wrong size, or not on the retrofit compatibility list.",
+      "bestFor": [
+        "Out-of-reach manual roof windows",
+        "No mains wiring route",
+        "Keeping a sound existing window"
+      ],
+      "notFor": [
+        "Incompatible or worn-out windows",
+        "Homes needing a new window anyway",
+        "Expecting app control with no gateway"
+      ]
+    },
+    "strengths": [
+      "Solar-powered operation with no wiring needed",
+      "VELUX installation video and under-an-hour DIY guidance",
+      "Integrated battery charged by the solar cell on solar windows",
+      "Remote operation once fitted"
+    ],
+    "considerations": [
+      "Compatibility is model and age specific",
+      "Solar charging depends on panel exposure",
+      "Gateway still needed for app and climate automation"
+    ],
+    "faqs": [
+      {
+        "question": "Do I need wiring?",
+        "answer": "No, the solar kit is the wire-free upgrade route VELUX describes for manual windows."
+      },
+      {
+        "question": "Will it fit my window?",
+        "answer": "Only if your exact manual window model and size code are compatible; check before ordering."
+      },
+      {
+        "question": "Can I use the app afterwards?",
+        "answer": "Yes with VELUX App Control or ACTIVE and its gateway, once the motorised window is paired."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Purpose",
+        "value": "Convert a compatible manual VELUX roof window to solar motor operation"
+      },
+      {
+        "label": "Power",
+        "value": "Solar panel charging an integrated battery"
+      },
+      {
+        "label": "Wiring",
+        "value": "No mains wiring for the solar route"
+      },
+      {
+        "label": "Control",
+        "value": "Wall switch; app via App Control or ACTIVE gateway"
+      },
+      {
+        "label": "Install",
+        "value": "VELUX step-by-step video; under an hour per VELUX"
+      },
+      {
+        "label": "Fit check",
+        "value": "Window model, size code and age must be confirmed"
+      }
+    ],
+    "sources": [
+      {
+        "title": "VELUX solar and electric roof windows official page",
+        "url": "https://www.velux.co.uk/products/solar-and-electric-solutions/solar-and-electric-roof-windows",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://contenthub.velux.com/api/public/content/9701a-ff099-8f4a6_1x1?v=3315478e&t=w364",
+      "alt": "VELUX roof window suitable for solar motor upgrade",
+      "sourceUrl": "https://www.velux.co.uk/products/solar-and-electric-solutions/solar-and-electric-roof-windows"
+    }
+  },
+  {
+    "slug": "velux-motorised-blackout-roller-blind",
+    "title": "VELUX Motorised Blackout Roller Blind",
+    "brandSlug": "velux",
+    "productTypeSlug": "home-automation-device",
+    "modelNumber": "Blackout roller blind",
+    "summary": "We recommend the VELUX Motorised Blackout Roller Blind as our bedroom pick for a VELUX roof window where near-total darkness matters. We would choose a translucent roller blind instead for living rooms and offices where softened daylight is the goal.",
+    "ecosystems": [],
+    "protocols": [
+      "io-homecontrol"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "The blind must match the roof window size code from the identification plate, and solar or electric operation must suit the window type. Wall switch control is standard for motorised versions; app and climate automation need App Control or ACTIVE. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "VELUX roof window size code from the identification plate",
+      "Solar or electric version matched to the window",
+      "Wall switch pairing",
+      "App Control or ACTIVE gateway for phone control"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our motorised blackout pick for bedrooms",
+      "recommendation": "We recommend the VELUX Motorised Blackout Roller Blind as our bedroom pick for a VELUX roof window where near-total darkness matters. We would choose a translucent roller blind instead for living rooms and offices where softened daylight is the goal.",
+      "bestFor": [
+        "Bedrooms and shift-worker sleep",
+        "High or hard-to-reach roof windows",
+        "Precise fit with side channels to limit light bleed"
+      ],
+      "notFor": [
+        "Rooms wanting diffused daylight",
+        "Non-VELUX windows",
+        "Manual-only budgets and reach"
+      ]
+    },
+    "strengths": [
+      "Blocks nearly all incoming light when correctly fitted",
+      "Solar version is wire-free with automatic charging",
+      "Electric and solar versions carry a 5-year guarantee per VELUX",
+      "Cordless design for child safety"
+    ],
+    "considerations": [
+      "Size code must be exact",
+      "Blackout fabric removes daylight rather than softening it",
+      "App control needs a gateway"
+    ],
+    "faqs": [
+      {
+        "question": "Does it block all light?",
+        "answer": "VELUX says blackout blinds block nearly all external light when properly installed with the correct fit."
+      },
+      {
+        "question": "Solar or electric?",
+        "answer": "Solar suits wire-free retrofits; electric suits electric roof windows and mains-powered setups."
+      },
+      {
+        "question": "How do I find my size?",
+        "answer": "Open the window and read the size code on the identification plate on the top sash."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Light control",
+        "value": "Blackout, nearly all light blocked when correctly fitted"
+      },
+      {
+        "label": "Operation",
+        "value": "Solar-powered or electric motorised versions"
+      },
+      {
+        "label": "Control",
+        "value": "Wall switch; app via App Control or ACTIVE"
+      },
+      {
+        "label": "Fit",
+        "value": "Matched to VELUX window size code; side channels and top cover"
+      },
+      {
+        "label": "Safety",
+        "value": "Cordless design"
+      },
+      {
+        "label": "Guarantee",
+        "value": "5 years for electric and solar blinds per VELUX"
+      }
+    ],
+    "sources": [
+      {
+        "title": "VELUX blackout blinds official page",
+        "url": "https://www.velux.co.uk/products/blinds-and-shutters/blackout-blinds",
+        "official": true
+      },
+      {
+        "title": "VELUX interior blinds official page",
+        "url": "https://www.velux.co.uk/products/blinds-and-shutters/interior-blinds",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://contenthub.velux.com/api/public/content/d23c7-62513-4644e_1x1?v=9ed12575&width=1040&height=1040&transform=true",
+      "alt": "VELUX motorised blackout roller blind",
+      "sourceUrl": "https://www.velux.co.uk/products/blinds-and-shutters/blackout-blinds"
+    }
+  },
+  {
+    "slug": "velux-motorised-translucent-roller-blind",
+    "title": "VELUX Motorised Translucent Roller Blind",
+    "brandSlug": "velux",
+    "productTypeSlug": "home-automation-device",
+    "modelNumber": "Translucent roller blind",
+    "summary": "We recommend the VELUX Motorised Translucent Roller Blind as our living-room and home-office pick where gentle dimming and privacy matter more than darkness. We would choose the blackout roller blind instead for bedrooms that need near-total darkness.",
+    "ecosystems": [],
+    "protocols": [
+      "io-homecontrol"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "The blind must match the roof window size code, and the solar or electric version must suit the window. App and climate automation need App Control or ACTIVE with a gateway; the wall switch covers local control. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "VELUX roof window size code confirmed",
+      "Solar or electric version matched to the window",
+      "Wall switch pairing",
+      "App Control or ACTIVE gateway for phone control"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our softened-daylight pick for living spaces",
+      "recommendation": "We recommend the VELUX Motorised Translucent Roller Blind as our living-room and home-office pick where gentle dimming and privacy matter more than darkness. We would choose the blackout roller blind instead for bedrooms that need near-total darkness.",
+      "bestFor": [
+        "Living rooms, offices and playrooms",
+        "Privacy with daylight retained",
+        "High or hard-to-reach windows"
+      ],
+      "notFor": [
+        "Bedrooms needing blackout",
+        "Non-VELUX windows",
+        "Heat protection as the main goal, where exterior shading works better"
+      ]
+    },
+    "strengths": [
+      "Filters daylight while adding privacy",
+      "Motorised operation for out-of-reach windows",
+      "Pre-fitted brackets and cordless design",
+      "5-year guarantee on electric and solar blinds per VELUX"
+    ],
+    "considerations": [
+      "Does not darken a room for sleep",
+      "Size code must be exact",
+      "App control needs a gateway"
+    ],
+    "faqs": [
+      {
+        "question": "How dark does it make the room?",
+        "answer": "It dims and diffuses light for privacy rather than blacking the room out."
+      },
+      {
+        "question": "Which rooms suit it?",
+        "answer": "VELUX positions translucent roller blinds for living rooms, offices and playrooms."
+      },
+      {
+        "question": "Can ACTIVE automate it?",
+        "answer": "Yes, motorised VELUX blinds can be paired with ACTIVE for automatic adjustment."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Light control",
+        "value": "Translucent dimming and privacy"
+      },
+      {
+        "label": "Operation",
+        "value": "Solar-powered or electric motorised versions"
+      },
+      {
+        "label": "Control",
+        "value": "Wall switch; app via App Control or ACTIVE"
+      },
+      {
+        "label": "Fit",
+        "value": "Matched to VELUX window size code, pre-fitted brackets"
+      },
+      {
+        "label": "Safety",
+        "value": "Cordless design"
+      },
+      {
+        "label": "Guarantee",
+        "value": "5 years for electric and solar blinds per VELUX"
+      }
+    ],
+    "sources": [
+      {
+        "title": "VELUX interior blinds official page",
+        "url": "https://www.velux.co.uk/products/blinds-and-shutters/interior-blinds",
+        "official": true
+      },
+      {
+        "title": "VELUX blinds guide official page",
+        "url": "https://www.velux.co.uk/magazine/find-the-perfect-blind-for-your-roof-windows",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://contenthub.velux.com/api/public/content/ed2d8-e207f-f04af_3x4?v=9576b1e7",
+      "alt": "VELUX translucent roller blind on a roof window",
+      "sourceUrl": "https://www.velux.co.uk/products/blinds-and-shutters/interior-blinds"
+    }
+  },
+  {
+    "slug": "velux-motorised-pleated-blind",
+    "title": "VELUX Motorised Pleated Blind",
+    "brandSlug": "velux",
+    "productTypeSlug": "home-automation-device",
+    "modelNumber": "Pleated blind",
+    "summary": "We recommend the VELUX Motorised Pleated Blind as our flexible light-control pick where a decorative blind and remote operation matter. We would choose a blackout roller blind instead if near-total darkness is the priority, or a translucent roller blind for a plainer diffused look.",
+    "ecosystems": [],
+    "protocols": [
+      "io-homecontrol"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Translucent and blackout energy pleated variants exist, so the fabric type and window size code must both be confirmed. Solar blinds suit manual or solar windows and electric blinds click onto electric windows, per VELUX. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "VELUX roof window size code confirmed",
+      "Translucent or blackout energy fabric chosen",
+      "Solar or electric version matched to the window",
+      "Wall switch, App Control or ACTIVE for remote control"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our decorative flexible light-control pick",
+      "recommendation": "We recommend the VELUX Motorised Pleated Blind as our flexible light-control pick where a decorative blind and remote operation matter. We would choose a blackout roller blind instead if near-total darkness is the priority, or a translucent roller blind for a plainer diffused look.",
+      "bestFor": [
+        "Flexible positioning and soft light",
+        "Privacy with a decorative finish",
+        "Solar operation with no external power source"
+      ],
+      "notFor": [
+        "Guaranteed near-total darkness from a translucent fabric",
+        "Non-VELUX windows",
+        "Exterior heat protection as the main goal"
+      ]
+    },
+    "strengths": [
+      "Solar panel charges the integrated battery during the day",
+      "Manual slider operation as well as remote control",
+      "Click-in pre-fitted brackets",
+      "Cordless, OEKO-TEX certified interior blind range"
+    ],
+    "considerations": [
+      "Fabric choice decides blackout versus dimming",
+      "Size code must be exact",
+      "App control needs a gateway"
+    ],
+    "faqs": [
+      {
+        "question": "Can I still move it by hand?",
+        "answer": "Yes, VELUX describes manual operation via the on-product slider as well as remote control."
+      },
+      {
+        "question": "How is the solar version powered?",
+        "answer": "A small panel at the back of the blind charges its integrated battery."
+      },
+      {
+        "question": "Is there a blackout pleated option?",
+        "answer": "Yes, the blackout energy pleated blind adds insulation with a honeycomb design."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Variants",
+        "value": "Translucent pleated and blackout energy pleated"
+      },
+      {
+        "label": "Operation",
+        "value": "Solar-powered or electric, plus manual slider"
+      },
+      {
+        "label": "Control",
+        "value": "Wireless wall switch or VELUX App Control; ACTIVE automation"
+      },
+      {
+        "label": "Fit",
+        "value": "Click-in pre-fitted brackets matched to window size"
+      },
+      {
+        "label": "Safety",
+        "value": "Cordless design"
+      },
+      {
+        "label": "Certification",
+        "value": "OEKO-TEX STANDARD 100 and STeP for VELUX interior blinds"
+      }
+    ],
+    "sources": [
+      {
+        "title": "VELUX pleated blinds official page",
+        "url": "https://www.velux.co.uk/products/blinds-and-shutters/pleated-blinds",
+        "official": true
+      },
+      {
+        "title": "VELUX interior blinds official page",
+        "url": "https://www.velux.co.uk/products/blinds-and-shutters/interior-blinds",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://contenthub.velux.com:443/api/public/content/26ab1-829af-11414_1x1?v=cdb63e99&width=990&height=990&transform=true",
+      "alt": "VELUX motorised pleated blind",
+      "sourceUrl": "https://www.velux.co.uk/products/blinds-and-shutters/pleated-blinds"
+    }
+  },
+  {
+    "slug": "velux-exterior-roller-shutter",
+    "title": "VELUX Exterior Roller Shutter",
+    "brandSlug": "velux",
+    "productTypeSlug": "home-automation-device",
+    "modelNumber": "Anti-heat shutter",
+    "summary": "We recommend the VELUX Exterior Roller Shutter as our heat-protection pick for a sun-exposed VELUX roof window, because it stops sun before it reaches the glass. We would choose an interior blackout blind instead if darkness alone matters and summer overheating is not a problem.",
+    "ecosystems": [],
+    "protocols": [
+      "io-homecontrol"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "The shutter must fit the exact VELUX roof window, and solar or electric operation must be chosen for the installation. App Control or ACTIVE can automate it, with ACTIVE closing shutters automatically when it gets hot. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible VELUX roof window and size confirmed",
+      "Solar or electric version chosen",
+      "Wall switch pairing",
+      "App Control or ACTIVE gateway for automation"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our exterior heat and blackout pick",
+      "recommendation": "We recommend the VELUX Exterior Roller Shutter as our heat-protection pick for a sun-exposed VELUX roof window, because it stops sun before it reaches the glass. We would choose an interior blackout blind instead if darkness alone matters and summer overheating is not a problem.",
+      "bestFor": [
+        "South-facing loft bedrooms",
+        "Heat reduction before the glass",
+        "Insulation and noise reduction in winter"
+      ],
+      "notFor": [
+        "Interior-only shading preferences",
+        "Non-VELUX windows",
+        "Rooms where daylight softening, not blackout, is wanted"
+      ]
+    },
+    "strengths": [
+      "VELUX states heat reduced by up to 96% for anti-heat roller shutters",
+      "Solar version uses no mains electricity",
+      "Fits existing VELUX roof windows",
+      "ACTIVE can close it automatically in heat"
+    ],
+    "considerations": [
+      "Exterior fitting is a bigger job than an interior blind",
+      "Size and window model must be exact",
+      "App automation needs a gateway"
+    ],
+    "faqs": [
+      {
+        "question": "Why exterior rather than interior?",
+        "answer": "It blocks sun before the glass heats up, which VELUX says reduces indoor temperature far better than an interior blind."
+      },
+      {
+        "question": "Solar or electric?",
+        "answer": "Both exist; solar avoids mains wiring and electric has very low consumption per VELUX."
+      },
+      {
+        "question": "Can it automate?",
+        "answer": "Yes, via App Control schedules or ACTIVE temperature-based control."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Type",
+        "value": "Exterior anti-heat roller shutter"
+      },
+      {
+        "label": "Heat claim",
+        "value": "Heat reduced by up to 96% per VELUX"
+      },
+      {
+        "label": "Operation",
+        "value": "Electric or solar motorised versions"
+      },
+      {
+        "label": "Control",
+        "value": "Wall switch, App Control or ACTIVE automation"
+      },
+      {
+        "label": "Benefits",
+        "value": "Heat protection, insulation, blackout and noise reduction"
+      },
+      {
+        "label": "Fit",
+        "value": "Made for existing VELUX roof windows by size"
+      }
+    ],
+    "sources": [
+      {
+        "title": "VELUX exterior anti-heat blinds and shutters official page",
+        "url": "https://www.velux.co.uk/magazine/anti-heat-products",
+        "official": true
+      },
+      {
+        "title": "VELUX roller shutters official guide",
+        "url": "https://www.velux.co.uk/magazine/preventing-heat-in-attic",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://contenthub.velux.com/api/public/content/1e392-ff4de-87429_1x1?v=a15d9d34",
+      "alt": "VELUX exterior roller shutter on a roof window",
+      "sourceUrl": "https://www.velux.co.uk/magazine/anti-heat-products"
+    }
+  },
+  {
+    "slug": "velux-exterior-awning-blind",
+    "title": "VELUX Exterior Awning Blind",
+    "brandSlug": "velux",
+    "productTypeSlug": "home-automation-device",
+    "modelNumber": "Anti-heat awning blind",
+    "summary": "We recommend the VELUX Exterior Awning Blind as our heat-protection pick where you still want a view out and softened daylight. We would choose the exterior roller shutter instead if blackout, insulation and noise reduction matter as much as cooling.",
+    "ecosystems": [],
+    "protocols": [
+      "io-homecontrol"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "The awning blind must match the exact VELUX roof window and size, with solar or electric operation chosen for the installation. Automation needs App Control or ACTIVE with a gateway. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible VELUX roof window and size confirmed",
+      "Solar or electric version chosen",
+      "Wall switch pairing",
+      "App Control or ACTIVE gateway for automation"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our heat protection with a view pick",
+      "recommendation": "We recommend the VELUX Exterior Awning Blind as our heat-protection pick where you still want a view out and softened daylight. We would choose the exterior roller shutter instead if blackout, insulation and noise reduction matter as much as cooling.",
+      "bestFor": [
+        "Kitchens, living rooms and home offices",
+        "Reducing overheating while retaining the view",
+        "Easy installation from inside per VELUX"
+      ],
+      "notFor": [
+        "Bedrooms needing blackout",
+        "Non-VELUX windows",
+        "Maximum insulation and security goals"
+      ]
+    },
+    "strengths": [
+      "Stops sun before it reaches the glass",
+      "VELUX simulation found up to 4 degrees lower indoor temperature in London summer conditions",
+      "Retains view to the outside",
+      "Can be automated with ACTIVE"
+    ],
+    "considerations": [
+      "Not a blackout product",
+      "Size and window model must be exact",
+      "Temperature benefit depends on orientation and conditions"
+    ],
+    "faqs": [
+      {
+        "question": "Does it black out the room?",
+        "answer": "No, anti-heat awning blinds soften daylight and protect from heat while keeping a view out."
+      },
+      {
+        "question": "How much cooler?",
+        "answer": "VELUX cites a simulation showing up to 4 degrees lower in July and August London conditions; your result will vary."
+      },
+      {
+        "question": "Can ACTIVE control it?",
+        "answer": "Yes, electric and solar VELUX blinds and shutters can join ACTIVE automation."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Type",
+        "value": "Exterior anti-heat awning blind"
+      },
+      {
+        "label": "Heat claim",
+        "value": "Up to 4 degrees lower indoor temperature in VELUX London summer simulation"
+      },
+      {
+        "label": "Operation",
+        "value": "Solar or electric motorised versions"
+      },
+      {
+        "label": "Control",
+        "value": "Wall switch, App Control or ACTIVE automation"
+      },
+      {
+        "label": "View",
+        "value": "Retains view to the outside"
+      },
+      {
+        "label": "Fit",
+        "value": "Matched to VELUX roof window size"
+      }
+    ],
+    "sources": [
+      {
+        "title": "VELUX exterior anti-heat blinds and shutters official page",
+        "url": "https://www.velux.co.uk/magazine/anti-heat-products",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://contenthub.velux.com:443/api/public/content/61662-000b3-c9406_Master?v=b55b7d84&width=2088&height=2088&transform=true",
+      "alt": "VELUX exterior anti-heat awning blind",
+      "sourceUrl": "https://www.velux.co.uk/magazine/anti-heat-products"
+    }
+  },
+  {
+    "slug": "velux-electric-glass-rooflight",
+    "title": "VELUX Electric Glass Rooflight",
+    "brandSlug": "velux",
+    "productTypeSlug": "home-automation-device",
+    "modelNumber": "CVU/CFU",
+    "summary": "We recommend the VELUX Electric Glass Rooflight as our flat-roof pick where daylight plus push-button ventilation and rain protection matter. We would choose a fixed rooflight instead if ventilation is never needed, or a dome with glazing instead for a more economical flat-roof solution.",
+    "ecosystems": [],
+    "protocols": [
+      "io-homecontrol"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Curved glass suits 0-15 degree pitches and flat glass 2-15 degrees per VELUX, and size, glazing layers and roof build-up must be confirmed with the installer. Electric versions include a wall switch, hidden motor and rain sensor; app control needs App Control or ACTIVE. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Flat roof pitch and build-up confirmed",
+      "Size and 2- or 3-layer glazing chosen",
+      "Mains power for the electric motor",
+      "Wall switch pairing; gateway for app control"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our electric daylight and ventilation pick for flat roofs",
+      "recommendation": "We recommend the VELUX Electric Glass Rooflight as our flat-roof pick where daylight plus push-button ventilation and rain protection matter. We would choose a fixed rooflight instead if ventilation is never needed, or a dome with glazing instead for a more economical flat-roof solution.",
+      "bestFor": [
+        "Extensions needing daylight and fresh air",
+        "Rain sensor closing automatically",
+        "Glass-to-edge design with high daylight area"
+      ],
+      "notFor": [
+        "Fixed-light-only projects",
+        "Roofs outside the stated pitch ranges",
+        "Projects with no power route for the motor"
+      ]
+    },
+    "strengths": [
+      "Hidden motor and rain sensor included on electric versions",
+      "Wall switch as standard",
+      "Curved glass sheds rainwater and dirt at 0 degree pitch",
+      "10-year flat roof window guarantee per VELUX"
+    ],
+    "considerations": [
+      "Roof build-up and pitch are hard gates",
+      "Professional installation planning is essential",
+      "App and climate automation need a gateway"
+    ],
+    "faqs": [
+      {
+        "question": "What pitch does it suit?",
+        "answer": "Curved glass 0-15 degrees and flat glass 2-15 degrees, per VELUX."
+      },
+      {
+        "question": "What happens when it rains?",
+        "answer": "The integrated rain sensor closes the electric rooflight automatically."
+      },
+      {
+        "question": "Can I control it by phone?",
+        "answer": "Yes with VELUX App Control or ACTIVE added."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Models",
+        "value": "CVU/CFU curved and flat glass rooflights"
+      },
+      {
+        "label": "Pitch",
+        "value": "Curved 0-15 degrees; flat 2-15 degrees"
+      },
+      {
+        "label": "Operation",
+        "value": "Electric vented variant with hidden motor"
+      },
+      {
+        "label": "Rain protection",
+        "value": "Integrated rain sensor closes automatically"
+      },
+      {
+        "label": "Control",
+        "value": "Wall switch included; App Control or ACTIVE optional"
+      },
+      {
+        "label": "Glazing",
+        "value": "2- or 3-layer glass options"
+      }
+    ],
+    "sources": [
+      {
+        "title": "VELUX flat roof windows official page",
+        "url": "https://www.velux.co.uk/products/flat-roof-windows",
+        "official": true
+      },
+      {
+        "title": "VELUX flat glass rooflight official page",
+        "url": "https://www.velux.co.uk/products/flat-roof-windows/flat-glass-rooflight",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://contenthub.velux.com/api/public/content/b754d-4ac47-43455_3x4?v=502f8f88&t=w364",
+      "alt": "VELUX electric glass rooflight",
+      "sourceUrl": "https://www.velux.co.uk/products/flat-roof-windows"
+    }
+  },
+  {
+    "slug": "velux-electric-dome-with-glazing",
+    "title": "VELUX Electric Dome with Glazing",
+    "brandSlug": "velux",
+    "productTypeSlug": "home-automation-device",
+    "modelNumber": "CVP/CFP",
+    "summary": "We recommend the VELUX Electric Dome with Glazing as our economical flat-roof pick where daylight, ventilation and rain protection matter more than a glass-to-edge look. We would choose the electric glass rooflight instead for maximum daylight and a flush contemporary finish.",
+    "ecosystems": [],
+    "protocols": [
+      "io-homecontrol"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Size, roof build-up and pitch must be confirmed, and the electric version needs mains power. VELUX states electric domes with glazing include a wall switch, hidden motor and rain sensor; app control needs App Control or ACTIVE. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Flat roof pitch and build-up confirmed",
+      "Size chosen for the opening",
+      "Mains power for the electric motor",
+      "Wall switch pairing; gateway for app control"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our economical electric flat-roof pick",
+      "recommendation": "We recommend the VELUX Electric Dome with Glazing as our economical flat-roof pick where daylight, ventilation and rain protection matter more than a glass-to-edge look. We would choose the electric glass rooflight instead for maximum daylight and a flush contemporary finish.",
+      "bestFor": [
+        "Flat-roof rooms needing light and air",
+        "Classic dome drainage of rainwater and dirt",
+        "Double glazing with inner laminated glass"
+      ],
+      "notFor": [
+        "Design-led glass-to-edge projects",
+        "Fixed-light-only needs",
+        "Roofs unsuited to the dome system"
+      ]
+    },
+    "strengths": [
+      "Two-layer insulating glass unit with inner laminated glass",
+      "Hidden motor and rain sensor on electric versions",
+      "Wall switch as standard",
+      "10-year flat roof window guarantee per VELUX"
+    ],
+    "considerations": [
+      "Less daylight area than glass rooflights",
+      "Roof build-up is a hard gate",
+      "App automation needs a gateway"
+    ],
+    "faqs": [
+      {
+        "question": "How is it glazed?",
+        "answer": "VELUX describes a two-layer insulating glass unit with inner laminated glass under the dome."
+      },
+      {
+        "question": "Does it close in rain?",
+        "answer": "Yes, electric versions include a rain sensor that closes the window automatically."
+      },
+      {
+        "question": "Manual option?",
+        "answer": "A manual dome with glazing can be opened with a telescopic rod, but this profile is the electric version."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Models",
+        "value": "CVP/CFP dome with glazing"
+      },
+      {
+        "label": "Glazing",
+        "value": "Two-layer insulating glass unit, inner laminated glass"
+      },
+      {
+        "label": "Operation",
+        "value": "Electrically vented variant with hidden motor"
+      },
+      {
+        "label": "Rain protection",
+        "value": "Integrated rain sensor"
+      },
+      {
+        "label": "Control",
+        "value": "Wall switch included; App Control or ACTIVE optional"
+      },
+      {
+        "label": "Guarantee",
+        "value": "10 years on flat roof windows per VELUX"
+      }
+    ],
+    "sources": [
+      {
+        "title": "VELUX flat roof windows official page",
+        "url": "https://www.velux.co.uk/products/flat-roof-windows",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://afd-mv2.velux.com/-/media/products/16-9/flat-roof-window/glazed-dome/id10028448-107946-01-xxl.jpg?h=960&iar=0&w=1280&extension=webp&hash=280D492BD22EDC2DC9A0F85DE84BFE92&ch=378&cw=672&webp=1",
+      "alt": "VELUX dome with glazing on a flat roof",
+      "sourceUrl": "https://www.velux.co.uk/products/flat-roof-windows"
+    }
+  },
+  {
+    "slug": "velux-motorised-blackout-blind-glass-rooflight",
+    "title": "VELUX Motorised Blackout Blind for Glass Rooflights",
+    "brandSlug": "velux",
+    "productTypeSlug": "home-automation-device",
+    "modelNumber": "Blackout blind CFU/CVU",
+    "summary": "We recommend the VELUX Motorised Blackout Blind for Glass Rooflights as our bedroom pick under a CFU or CVU glass rooflight. We would choose an anti-heat blind instead if cooling and dimming matter more than total darkness.",
+    "ecosystems": [],
+    "protocols": [
+      "io-homecontrol"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "VELUX states this blind is designed specifically for New Generation glass rooflights CFU/CVU, so rooflight model and size must match exactly. It is not the blind for a dome with glazing, which uses a blackout energy pleated blind. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "CFU or CVU glass rooflight confirmed",
+      "Exact rooflight size matched",
+      "Motorised control pairing",
+      "App Control or ACTIVE gateway for phone control"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our total-darkness pick under a glass rooflight",
+      "recommendation": "We recommend the VELUX Motorised Blackout Blind for Glass Rooflights as our bedroom pick under a CFU or CVU glass rooflight. We would choose an anti-heat blind instead if cooling and dimming matter more than total darkness.",
+      "bestFor": [
+        "Bedrooms under glass rooflights",
+        "Streamlined fit inside the rooflight",
+        "Remote operation for out-of-reach blinds"
+      ],
+      "notFor": [
+        "Dome with glazing installations",
+        "Heat protection as the main goal",
+        "Non-VELUX rooflights"
+      ]
+    },
+    "strengths": [
+      "Blocks outside light for total darkness per VELUX",
+      "Designed specifically for CFU/CVU glass rooflights",
+      "Motorised operation suits high flat-roof positions",
+      "Pairs with ACTIVE automation"
+    ],
+    "considerations": [
+      "Model fit is narrow and exact",
+      "Darkness, not cooling, is its job",
+      "App control needs a gateway"
+    ],
+    "faqs": [
+      {
+        "question": "Which rooflights does it fit?",
+        "answer": "VELUX glass rooflights CFU and CVU in the matching size."
+      },
+      {
+        "question": "Does it fit a dome?",
+        "answer": "No, domes with glazing use the blackout energy pleated blind instead."
+      },
+      {
+        "question": "How dark is it?",
+        "answer": "VELUX describes it as blocking outside light for total darkness."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Fit",
+        "value": "VELUX glass rooflights CFU/CVU, size matched"
+      },
+      {
+        "label": "Light control",
+        "value": "Blackout for total darkness"
+      },
+      {
+        "label": "Operation",
+        "value": "Motorised"
+      },
+      {
+        "label": "Control",
+        "value": "Remote control; App Control or ACTIVE automation"
+      },
+      {
+        "label": "Use",
+        "value": "Bedrooms under flat or curved glass rooflights"
+      },
+      {
+        "label": "Alternative",
+        "value": "Anti-heat blind for dimming and heat protection"
+      }
+    ],
+    "sources": [
+      {
+        "title": "VELUX blackout blinds official page",
+        "url": "https://www.velux.co.uk/products/blinds-and-shutters/blackout-blinds",
+        "official": true
+      },
+      {
+        "title": "VELUX flat glass rooflight official page",
+        "url": "https://www.velux.co.uk/products/flat-roof-windows/flat-glass-rooflight",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://contenthub.velux.com/api/public/content/2d1805689b454bc89edaf147803349e6?v=d4246213&width=1200&height=1200&transform=true",
+      "alt": "VELUX blackout blind for curved and flat glass rooflights",
+      "sourceUrl": "https://www.velux.co.uk/products/blinds-and-shutters/blackout-blinds"
+    }
+  }
+]

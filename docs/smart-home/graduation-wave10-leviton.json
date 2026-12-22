@@ -1,0 +1,1850 @@
+[
+  {
+    "slug": "leviton-decora-smart-motion-sensing-dimmer",
+    "title": "Leviton Decora Smart Motion Sensing Dimmer",
+    "brandSlug": "leviton",
+    "productTypeSlug": "smart-dimmer",
+    "modelNumber": "D2MSD",
+    "summary": "We recommend the D2MSD as our pick for hands-free dimming in hallways, bathrooms, closets and garages where a neutral wire is present and the load is within its ratings. We would choose a standard Decora Smart dimmer instead if you do not want motion automation, or the DN6HD with MLWSB bridge instead if there is no neutral wire.",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "apple-home",
+      "smartthings",
+      "matter"
+    ],
+    "protocols": [
+      "Wi-Fi 2.4 GHz",
+      "Bluetooth",
+      "Matter"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Leviton requires a neutral wire and 2.4 GHz Wi-Fi, rates it 300W LED/CFL, 450W incandescent/halogen and 450VA MLV at 120V, and states Matter is enabled by a firmware update via the My Leviton app. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Neutral wire",
+      "2.4 GHz Wi-Fi and My Leviton app",
+      "Dimmable load within stated ratings",
+      "Optional DAWDC/DAWSC or DD00R/DD0SR companion for multi-location"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our hands-free motion dimmer pick",
+      "recommendation": "We recommend the D2MSD as our pick for hands-free dimming in hallways, bathrooms, closets and garages where a neutral wire is present and the load is within its ratings. We would choose a standard Decora Smart dimmer instead if you do not want motion automation, or the DN6HD with MLWSB bridge instead if there is no neutral wire.",
+      "bestFor": [
+        "180 degree PIR, up to 900 sq ft major motion coverage",
+        "Occupancy and vacancy modes",
+        "Ambient light sensing and guidelight"
+      ],
+      "notFor": [
+        "No neutral wire",
+        "Loads above stated ratings",
+        "Rooms where automatic-on is unwanted"
+      ]
+    },
+    "strengths": [
+      "No hub required with My Leviton",
+      "Schedules stored in device during internet outage",
+      "Custom fade, preset, min dim and max bright",
+      "Motion Snooze pauses detection"
+    ],
+    "considerations": [
+      "Neutral required",
+      "Matter needs firmware update",
+      "Exact bulb compatibility should be checked"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a hub?",
+        "answer": "No. It connects to 2.4 GHz Wi-Fi and the My Leviton app; Matter is enabled by firmware update."
+      },
+      {
+        "question": "Occupancy or vacancy?",
+        "answer": "Both: occupancy turns lights on and off automatically; vacancy needs a press to turn on and turns off automatically."
+      },
+      {
+        "question": "What loads can it dim?",
+        "answer": "Up to 300W LED/CFL, 450W incandescent/halogen and 450VA MLV at 120V."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "D2MSD"
+      },
+      {
+        "label": "Load rating",
+        "value": "300W LED/CFL, 450W incandescent/halogen, 450VA MLV"
+      },
+      {
+        "label": "Voltage",
+        "value": "120 VAC, 60Hz"
+      },
+      {
+        "label": "Sensor",
+        "value": "Passive infrared, 180 degrees, up to 900 sq ft"
+      },
+      {
+        "label": "Network",
+        "value": "Wi-Fi 802.11 b/g/n 2.4 GHz, Bluetooth v5.0"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "0C to 40C"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Leviton D2MSD official product page",
+        "url": "https://leviton.com/products/d2msd-1bw",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://s7d9.scene7.com/is/image/leviton/D2MSD_main?$500x500$&fmt=webp",
+      "alt": "Leviton Decora Smart Motion Sensing Dimmer",
+      "sourceUrl": "https://leviton.com/products/d2msd-1bw"
+    }
+  },
+  {
+    "slug": "leviton-decora-smart-scene-controller",
+    "title": "Leviton Decora Smart Scene Controller Switch",
+    "brandSlug": "leviton",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "D2SCS",
+    "summary": "We recommend the D2SCS as our pick for an entryway or bedroom wall control that switches its wired load and runs three custom scenes from one Decora device, provided a neutral wire is present. We would choose a plain Decora Smart switch instead if you only need on/off control of one load.",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "apple-home",
+      "smartthings",
+      "matter"
+    ],
+    "protocols": [
+      "Wi-Fi 2.4 GHz",
+      "Matter"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Leviton requires a neutral wire and 2.4 GHz Wi-Fi, rates the wired switch 15A general use, 5A LED/CFL/electronic ballast, 1500W incandescent/halogen, 15A magnetic ballast and 3/4 HP motor, and states Matter is enabled by firmware update; Apple Home scene setup requires an Apple Home hub. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Neutral wire",
+      "2.4 GHz Wi-Fi and My Leviton app",
+      "Load within stated ratings",
+      "Optional DD0SR or DAWSC companion for multi-location"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our three-scene wall controller pick",
+      "recommendation": "We recommend the D2SCS as our pick for an entryway or bedroom wall control that switches its wired load and runs three custom scenes from one Decora device, provided a neutral wire is present. We would choose a plain Decora Smart switch instead if you only need on/off control of one load.",
+      "bestFor": [
+        "Three custom scene buttons plus wired switch",
+        "My Leviton or Apple Home scene setup",
+        "Feedback lights on buttons"
+      ],
+      "notFor": [
+        "No neutral wire",
+        "Homes wanting dimming from this device",
+        "Engraved buttons outside the US, per Leviton"
+      ]
+    },
+    "strengths": [
+      "No hub required for My Leviton control",
+      "Scenes, activities and Home/Away mode",
+      "Voice control of wired load"
+    ],
+    "considerations": [
+      "Bottom button only toggles wired load",
+      "Matter needs firmware update",
+      "Scene value depends on other smart devices"
+    ],
+    "faqs": [
+      {
+        "question": "How many scene buttons?",
+        "answer": "Three custom buttons, plus the bottom button that switches the wired load."
+      },
+      {
+        "question": "Does it dim?",
+        "answer": "No. The wired control is on/off switching within its load ratings."
+      },
+      {
+        "question": "Does it need a hub?",
+        "answer": "No hub for My Leviton; Apple Home scenes require an Apple Home hub."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "D2SCS"
+      },
+      {
+        "label": "Load rating",
+        "value": "15A general, 5A LED/CFL/electronic ballast, 1500W incandescent/halogen, 15A magnetic ballast, 0.75 HP motor"
+      },
+      {
+        "label": "Voltage",
+        "value": "120 VAC"
+      },
+      {
+        "label": "Buttons",
+        "value": "3 scene buttons plus wired on/off button"
+      },
+      {
+        "label": "Network",
+        "value": "2.4 GHz Wi-Fi"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "0C to 40C"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Leviton D2SCS official product page",
+        "url": "https://leviton.com/products/d2scs-1bw",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://s7d9.scene7.com/is/image/leviton/D2SCS_main1?$500x500$&fmt=webp",
+      "alt": "Leviton Decora Smart Scene Controller Switch",
+      "sourceUrl": "https://leviton.com/products/d2scs-1bw"
+    }
+  },
+  {
+    "slug": "leviton-decora-smart-fan-speed-controller",
+    "title": "Leviton Decora Smart Fan Speed Controller",
+    "brandSlug": "leviton",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "D24SF",
+    "summary": "We recommend the D24SF as our pick for app and voice speed control of a pull-chain ceiling paddle fan without electronic control, provided a neutral wire is present and the fan is within 1.5A. We would choose a Decora Smart switch or dimmer instead for lighting loads, because this controller is not for lighting or combined fan-light kits.",
+    "ecosystems": [],
+    "protocols": [
+      "Wi-Fi 2.4 GHz"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Leviton requires a neutral wire and 2.4 GHz Wi-Fi, rates it for overhead ceiling paddle fans without electronic control up to 1.5A motor, and states it is not for exhaust fans, lighting loads or combined ceiling fan light kits. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Neutral wire",
+      "2.4 GHz Wi-Fi and My Leviton app",
+      "Ceiling paddle fan without electronic control, up to 1.5A",
+      "Optional wired or Anywhere companions for multi-location"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our ceiling-fan speed control pick",
+      "recommendation": "We recommend the D24SF as our pick for app and voice speed control of a pull-chain ceiling paddle fan without electronic control, provided a neutral wire is present and the fan is within 1.5A. We would choose a Decora Smart switch or dimmer instead for lighting loads, because this controller is not for lighting or combined fan-light kits.",
+      "bestFor": [
+        "Four speeds: low, medium, high and max",
+        "App control and scheduling via My Leviton",
+        "Multi-location companion options"
+      ],
+      "notFor": [
+        "Fans with electronic control or remote receivers",
+        "Lighting loads or fan-light kits on this control",
+        "No neutral wire"
+      ]
+    },
+    "strengths": [
+      "Quiet 4-speed control per Leviton",
+      "No hub required with My Leviton",
+      "Can respond to D2MSD motion via My Leviton Room Response"
+    ],
+    "considerations": [
+      "Fan type limits are strict",
+      "Neutral required",
+      "Light kit needs separate control"
+    ],
+    "faqs": [
+      {
+        "question": "How many speeds?",
+        "answer": "Four: low, medium, high and max, plus off."
+      },
+      {
+        "question": "Can it control the fan light?",
+        "answer": "No. Leviton states it is not for lighting loads or combined ceiling fan light kits."
+      },
+      {
+        "question": "What fan type suits it?",
+        "answer": "Overhead ceiling paddle fans without electronic control, up to 1.5A."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "D24SF"
+      },
+      {
+        "label": "Load rating",
+        "value": "1.5A fan motor"
+      },
+      {
+        "label": "Voltage",
+        "value": "120 VAC"
+      },
+      {
+        "label": "Speeds",
+        "value": "Low, medium, high, max and off"
+      },
+      {
+        "label": "Network",
+        "value": "2.4 GHz Wi-Fi, no hub required with My Leviton"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "0C to 40C"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Leviton D24SF official product page",
+        "url": "https://dev.leviton.com/products/d24sf-1bw",
+        "official": true
+      },
+      {
+        "title": "Leviton smart lighting by use case",
+        "url": "https://leviton.com/support/literature/blogs/best-smart-lighting-solutions-by-use-case",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://s7d9.scene7.com/is/image/leviton/D24SF_main?$500x500$&fmt=webp",
+      "alt": "Leviton Decora Smart Fan Speed Controller",
+      "sourceUrl": "https://dev.leviton.com/products/d24sf-1bw"
+    }
+  },
+  {
+    "slug": "leviton-decora-smart-mini-plug-in-dimmer",
+    "title": "Leviton Decora Smart Mini Plug-In Dimmer",
+    "brandSlug": "leviton",
+    "productTypeSlug": "smart-plug",
+    "modelNumber": "D23LP",
+    "summary": "We recommend the D23LP as our pick for dimming plug-in table and floor lamps without any wiring, provided the lamp uses dimmable bulbs within 100W LED/CFL or 300W incandescent/halogen. We would choose the D215P Mini Plug-In Switch instead for non-dimmable loads and small appliances.",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "apple-home",
+      "smartthings",
+      "matter"
+    ],
+    "protocols": [
+      "Wi-Fi 2.4 GHz",
+      "Bluetooth",
+      "Matter"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Leviton states it plugs into a 120V standard, AFCI or GFCI non-controlled outlet, works with dimmable LED, CFL, incandescent and halogen, and Matter is enabled by firmware update via My Leviton. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "120V non-controlled outlet",
+      "2.4 GHz Wi-Fi and My Leviton app",
+      "Dimmable lamp load within ratings",
+      "Optional DAWDC/DAWSC companion"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our no-wiring lamp dimmer pick",
+      "recommendation": "We recommend the D23LP as our pick for dimming plug-in table and floor lamps without any wiring, provided the lamp uses dimmable bulbs within 100W LED/CFL or 300W incandescent/halogen. We would choose the D215P Mini Plug-In Switch instead for non-dimmable loads and small appliances.",
+      "bestFor": [
+        "Two mini plug-ins fit one duplex outlet",
+        "Preset levels, fade rates and bulb-type settings",
+        "Schedules stored in device"
+      ],
+      "notFor": [
+        "Non-dimmable loads",
+        "Outdoor use",
+        "Loads above stated ratings"
+      ]
+    },
+    "strengths": [
+      "No wiring or hub required",
+      "Integrated button and status LED",
+      "Off Means Off for low-wattage LEDs"
+    ],
+    "considerations": [
+      "Indoor plug-in form factor",
+      "Matter needs firmware update",
+      "Lamp must be dimmable"
+    ],
+    "faqs": [
+      {
+        "question": "Can two fit in one outlet?",
+        "answer": "Yes. Leviton states two mini plug-ins can be plugged into a single outlet."
+      },
+      {
+        "question": "What can it dim?",
+        "answer": "Dimmable LED/CFL up to 100W and incandescent/halogen up to 300W."
+      },
+      {
+        "question": "Does it need a hub?",
+        "answer": "No. It uses 2.4 GHz Wi-Fi and My Leviton."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "D23LP"
+      },
+      {
+        "label": "Load rating",
+        "value": "100W LED/CFL, 300W incandescent/halogen"
+      },
+      {
+        "label": "Outlet",
+        "value": "120V standard, AFCI or GFCI non-controlled"
+      },
+      {
+        "label": "Network",
+        "value": "Wi-Fi 802.11 a/b/g/n 2.4 GHz, Bluetooth v5.0"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "0C to 40C"
+      },
+      {
+        "label": "Certifications",
+        "value": "Matter Certified, Wi-Fi Certified per Leviton"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Leviton D23LP official product page",
+        "url": "https://leviton.com/products/d23lp-1rw",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://s7d9.scene7.com/is/image/leviton/D23LP_main?$500x500$&fmt=webp",
+      "alt": "Leviton Decora Smart Mini Plug-In Dimmer",
+      "sourceUrl": "https://leviton.com/products/d23lp-1rw"
+    }
+  },
+  {
+    "slug": "leviton-decora-smart-mini-plug-in-switch",
+    "title": "Leviton Decora Smart Mini Plug-In Switch",
+    "brandSlug": "leviton",
+    "productTypeSlug": "smart-plug",
+    "modelNumber": "D215P",
+    "summary": "We recommend the D215P as our pick for no-wiring on/off control of lamps and small appliances within its ratings, especially where a DAWSC wall companion would help. We would choose the D23LP instead if the lamp needs dimming, or the D215O instead for outdoor loads.",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "apple-home",
+      "smartthings",
+      "matter"
+    ],
+    "protocols": [
+      "Wi-Fi 2.4 GHz",
+      "Matter"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Leviton states it plugs into a 120V standard, AFCI or GFCI non-controlled outlet and is rated 15A general use, 5A LED/CFL/electronic ballast, 1500W incandescent/halogen, 15A magnetic ballast and 3/4 HP motor; exact load type limits must be respected. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "120V non-controlled outlet",
+      "2.4 GHz Wi-Fi and My Leviton app",
+      "Load within stated ratings",
+      "Optional DAWSC companion"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our no-wiring indoor plug switch pick",
+      "recommendation": "We recommend the D215P as our pick for no-wiring on/off control of lamps and small appliances within its ratings, especially where a DAWSC wall companion would help. We would choose the D23LP instead if the lamp needs dimming, or the D215O instead for outdoor loads.",
+      "bestFor": [
+        "App, schedule and voice control",
+        "Pairs with DAWSC for wall control",
+        "Matter Certified per Leviton"
+      ],
+      "notFor": [
+        "Dimming lamps",
+        "Outdoor use",
+        "Loads above stated type ratings"
+      ]
+    },
+    "strengths": [
+      "No wiring or hub required",
+      "Useful for renters and retrofits",
+      "Multi-location via Anywhere companion"
+    ],
+    "considerations": [
+      "On/off only",
+      "Indoor use",
+      "15A headline does not apply to every load type"
+    ],
+    "faqs": [
+      {
+        "question": "Can it dim?",
+        "answer": "No. Choose the D23LP Mini Plug-In Dimmer for dimmable lamps."
+      },
+      {
+        "question": "Does it need a hub?",
+        "answer": "No. It connects to Wi-Fi and My Leviton."
+      },
+      {
+        "question": "Can I add a wall switch?",
+        "answer": "Yes, pair a DAWSC Anywhere Switch Companion."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "D215P"
+      },
+      {
+        "label": "Load rating",
+        "value": "15A general use, 5A LED/CFL/electronic ballast, 1500W incandescent/halogen, 15A magnetic ballast, 3/4 HP motor"
+      },
+      {
+        "label": "Outlet",
+        "value": "120V standard, AFCI or GFCI non-controlled"
+      },
+      {
+        "label": "Network",
+        "value": "Wi-Fi, Matter Certified per Leviton"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "0C to 40C"
+      },
+      {
+        "label": "Termination",
+        "value": "Plug-in"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Leviton D215P official product page",
+        "url": "https://leviton.com/products/d215p-1rw",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://s7d9.scene7.com/is/image/leviton/D215P_main?$500x500$&fmt=webp",
+      "alt": "Leviton Decora Smart Mini Plug-In Switch",
+      "sourceUrl": "https://leviton.com/products/d215p-1rw"
+    }
+  },
+  {
+    "slug": "leviton-decora-smart-outdoor-plug-in-switch",
+    "title": "Leviton Decora Smart Outdoor Plug-In Switch",
+    "brandSlug": "leviton",
+    "productTypeSlug": "smart-plug",
+    "modelNumber": "D215O",
+    "summary": "We recommend the D215O as our pick for patio, landscape and seasonal outdoor lighting that needs IP65 weather resistance, schedules and an optional light sensor. We would choose the D215P instead for indoor lamps and appliances, and a wired outlet solution instead where a plug-in outdoor device is unsuitable.",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "apple-home",
+      "smartthings",
+      "matter"
+    ],
+    "protocols": [
+      "Wi-Fi 2.4 GHz",
+      "Matter"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Leviton rates it IP65, -29C to 50C operating temperature, 15A general use with lower limits by load type including 5A LED/CFL/electronic ballast, 1500W incandescent/halogen, 12A magnetic ballast and 3/4 HP motor, plugging into a 120V outlet. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "120V outdoor outlet",
+      "Wi-Fi coverage at the outdoor location",
+      "My Leviton app",
+      "Load within stated type ratings"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our outdoor lighting plug pick",
+      "recommendation": "We recommend the D215O as our pick for patio, landscape and seasonal outdoor lighting that needs IP65 weather resistance, schedules and an optional light sensor. We would choose the D215P instead for indoor lamps and appliances, and a wired outlet solution instead where a plug-in outdoor device is unsuitable.",
+      "bestFor": [
+        "IP65 weather resistance",
+        "Built-in light sensor option",
+        "Schedules stored onboard"
+      ],
+      "notFor": [
+        "Indoor-only expectations",
+        "Loads above type ratings",
+        "Weak outdoor Wi-Fi"
+      ]
+    },
+    "strengths": [
+      "No wiring required",
+      "Pairs with up to three DAWSC companions",
+      "Signal strength indication in app"
+    ],
+    "considerations": [
+      "On/off only",
+      "Wi-Fi range outdoors must be checked",
+      "One controlled plug-in outlet"
+    ],
+    "faqs": [
+      {
+        "question": "Is it weather resistant?",
+        "answer": "Yes. Leviton rates it IP65 with -20F to 122F operating temperature."
+      },
+      {
+        "question": "Can it turn on at dusk?",
+        "answer": "Its built-in light sensor can be enabled for evening on and daylight off."
+      },
+      {
+        "question": "Can I add wall control?",
+        "answer": "Yes, pair up to three DAWSC Anywhere Switch Companions."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "D215O"
+      },
+      {
+        "label": "Load rating",
+        "value": "15A general use, 5A LED/CFL/electronic ballast, 1500W incandescent/halogen, 12A magnetic ballast, 3/4 HP motor"
+      },
+      {
+        "label": "Ingress rating",
+        "value": "IP65"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "-29C to 50C"
+      },
+      {
+        "label": "Network",
+        "value": "Wi-Fi, Matter Certified per Leviton"
+      },
+      {
+        "label": "Termination",
+        "value": "Plug-in, no wiring required"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Leviton D215O official product page",
+        "url": "https://leviton.com/products/d215o-1re",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://s7d9.scene7.com/is/image/leviton/D215O_main?$500x500$&fmt=webp",
+      "alt": "Leviton Decora Smart Outdoor Plug-In Switch",
+      "sourceUrl": "https://leviton.com/products/d215o-1re"
+    }
+  },
+  {
+    "slug": "leviton-decora-smart-tamper-resistant-outlet",
+    "title": "Leviton Decora Smart Tamper-Resistant Outlet",
+    "brandSlug": "leviton",
+    "productTypeSlug": "smart-plug",
+    "modelNumber": "D215R",
+    "summary": "We recommend the D215R as our pick for a built-in smart outlet where the top receptacle is app-controlled and the bottom stays always on, provided neutral wiring and load ratings suit the circuit. We would choose the D215P plug-in switch instead if you cannot replace the outlet or want a removable device.",
+    "ecosystems": [
+      "apple-home"
+    ],
+    "protocols": [
+      "Wi-Fi 2.4 GHz",
+      "Bluetooth"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Leviton states two 15A, 120VAC NEMA 5-15R grounding outlets with top controlled and bottom always on, ratings of 15A general use, 5A LED/CFL/electronic ballast, 1500W incandescent/halogen, 15A magnetic ballast and 3/4 HP motor, on 2.4 GHz Wi-Fi. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "In-wall outlet replacement with neutral wiring",
+      "2.4 GHz Wi-Fi and My Leviton app",
+      "Load within stated ratings",
+      "Optional DAWSC companion"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our built-in controlled outlet pick",
+      "recommendation": "We recommend the D215R as our pick for a built-in smart outlet where the top receptacle is app-controlled and the bottom stays always on, provided neutral wiring and load ratings suit the circuit. We would choose the D215P plug-in switch instead if you cannot replace the outlet or want a removable device.",
+      "bestFor": [
+        "Top controlled, bottom always on",
+        "Tamper-resistant shutters",
+        "App, schedule, voice and Apple Home control per Leviton guide"
+      ],
+      "notFor": [
+        "Renters who cannot change outlets",
+        "Loads above type ratings",
+        "Expecting both outlets to be controlled"
+      ]
+    },
+    "strengths": [
+      "Clean in-wall finish",
+      "Vanishing feedback LED",
+      "Colour change kits available"
+    ],
+    "considerations": [
+      "Only top outlet is controlled",
+      "Wiring work required",
+      "Exact ecosystem support should be checked by firmware"
+    ],
+    "faqs": [
+      {
+        "question": "Are both outlets controlled?",
+        "answer": "No. The top outlet is controlled and the bottom is always on."
+      },
+      {
+        "question": "Is it tamper resistant?",
+        "answer": "Yes, built-in shutters help prevent insertion of unintended objects."
+      },
+      {
+        "question": "Can I add a wall companion?",
+        "answer": "Yes, Leviton documents pairing a DAWSC Anywhere Switch Companion."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "D215R"
+      },
+      {
+        "label": "Outlets",
+        "value": "Two 15A, 120VAC NEMA 5-15R, top controlled and bottom always on"
+      },
+      {
+        "label": "Load rating",
+        "value": "15A general use, 5A LED/CFL/electronic ballast, 1500W incandescent/halogen, 15A magnetic ballast, 3/4 HP motor"
+      },
+      {
+        "label": "Network",
+        "value": "Wi-Fi 802.11 b/g/n 2.4 GHz, Bluetooth v5.0"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "0C to 40C"
+      },
+      {
+        "label": "App",
+        "value": "My Leviton, iOS 12.0 or later and Android 8.0 or later per guide"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Leviton D215R official instruction sheet",
+        "url": "https://publish.leviton.com/content/dam/leviton/residential/product_documents/instruction_sheet/decora-smart-outlet-tamper-resistant-instruction-sheet-en.pdf",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://s7d9.scene7.com/is/image/leviton/D215R_main?$500x500$&fmt=webp",
+      "alt": "Leviton Decora Smart Tamper-Resistant Outlet",
+      "sourceUrl": "https://leviton.com/automation"
+    }
+  },
+  {
+    "slug": "leviton-decora-smart-elv-dimmer",
+    "title": "Leviton Decora Smart Wi-Fi ELV Dimmer",
+    "brandSlug": "leviton",
+    "productTypeSlug": "smart-dimmer",
+    "modelNumber": "D2ELV",
+    "summary": "We recommend the D2ELV as our pick for under-cabinet, toe-kick, track, recessed and accent lighting that specifically needs electronic low-voltage reverse-phase dimming, provided a neutral wire is present. We would choose a standard Decora Smart dimmer instead for ordinary forward-phase LED loads, and never this model for magnetic low-voltage or motor loads.",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "apple-home",
+      "smartthings",
+      "matter"
+    ],
+    "protocols": [
+      "Wi-Fi 2.4 GHz",
+      "Matter"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Leviton requires a neutral wire and 2.4 GHz Wi-Fi, rates it 600VA ELV, 300W LED/CFL and 600W incandescent/halogen at 120V, offers forward or reverse phase selection, and states it is not for magnetic low-voltage lighting or motor loads. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Neutral wire",
+      "2.4 GHz Wi-Fi and My Leviton app",
+      "ELV or dimmable load within ratings",
+      "Correct phase mode selected"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our ELV lighting dimmer pick",
+      "recommendation": "We recommend the D2ELV as our pick for under-cabinet, toe-kick, track, recessed and accent lighting that specifically needs electronic low-voltage reverse-phase dimming, provided a neutral wire is present. We would choose a standard Decora Smart dimmer instead for ordinary forward-phase LED loads, and never this model for magnetic low-voltage or motor loads.",
+      "bestFor": [
+        "Phase selectable forward or reverse",
+        "Designed for ELV fixtures out of the box",
+        "Fade, preset and min/max settings"
+      ],
+      "notFor": [
+        "Magnetic low-voltage loads",
+        "Motor loads",
+        "No neutral wire"
+      ]
+    },
+    "strengths": [
+      "No hub required with My Leviton",
+      "Double-press for max brightness or off",
+      "Companion options for multi-location"
+    ],
+    "considerations": [
+      "Fixture type must be confirmed",
+      "Neutral required",
+      "Exact LED compatibility should be checked"
+    ],
+    "faqs": [
+      {
+        "question": "What is ELV dimming for?",
+        "answer": "Electronic low-voltage fixtures such as under-cabinet, track and accent lighting that need reverse-phase control."
+      },
+      {
+        "question": "Can it dim normal LEDs?",
+        "answer": "Yes, dimmable LED/CFL up to 300W, with forward or reverse phase selection."
+      },
+      {
+        "question": "What must it not control?",
+        "answer": "Magnetic low-voltage lighting or motor loads."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "D2ELV"
+      },
+      {
+        "label": "Load rating",
+        "value": "600VA ELV, 300W LED/CFL, 600W incandescent/halogen"
+      },
+      {
+        "label": "Voltage",
+        "value": "120V, 60Hz"
+      },
+      {
+        "label": "Phase",
+        "value": "Forward or reverse phase selectable"
+      },
+      {
+        "label": "Network",
+        "value": "2.4 GHz Wi-Fi, Matter Certified per Leviton"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "0C to 40C"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Leviton D2ELV official product page",
+        "url": "https://leviton.com/products/d2elv-1bw",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://s7d9.scene7.com/is/image/leviton/D2ELV_main?$500x500$&fmt=webp",
+      "alt": "Leviton Decora Smart Wi-Fi ELV Dimmer",
+      "sourceUrl": "https://leviton.com/products/d2elv-1bw"
+    }
+  },
+  {
+    "slug": "leviton-decora-smart-0-10v-dimmer",
+    "title": "Leviton Decora Smart Wi-Fi 0-10V Dimmer",
+    "brandSlug": "leviton",
+    "productTypeSlug": "smart-dimmer",
+    "modelNumber": "D2710",
+    "summary": "We recommend the D2710 as our pick for garages, kitchens, restaurants and offices with 0-10V dimmable LED drivers or electronic fluorescent ballasts that need Matter and app control without a separate power pack. We would choose the D2ELV instead for electronic low-voltage phase-cut fixtures, because 0-10V control wiring is a different system.",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "apple-home",
+      "smartthings",
+      "matter"
+    ],
+    "protocols": [
+      "Wi-Fi 2.4 GHz",
+      "Matter"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Leviton describes a 120V/277V Matter-compatible 0-10V dimmer for 0-10V LED drivers and electronic fluorescent ballasts, with linear or logarithmic dimming modes, adjustable range, and companion options including DD00R and DAWDC; neutral and 0-10V control wiring must be verified for the exact installation. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Neutral wire and 0-10V control wiring verified",
+      "2.4 GHz Wi-Fi and My Leviton app",
+      "0-10V drivers or ballasts within limits",
+      "Optional DD00R or DAWDC companion"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our 0-10V Matter dimmer pick",
+      "recommendation": "We recommend the D2710 as our pick for garages, kitchens, restaurants and offices with 0-10V dimmable LED drivers or electronic fluorescent ballasts that need Matter and app control without a separate power pack. We would choose the D2ELV instead for electronic low-voltage phase-cut fixtures, because 0-10V control wiring is a different system.",
+      "bestFor": [
+        "120V/277V dual voltage",
+        "Linear or logarithmic dimming",
+        "No power pack required for on/off switching per Leviton"
+      ],
+      "notFor": [
+        "Phase-cut ELV fixtures",
+        "Homes without 0-10V control wiring",
+        "Ordinary bulb-only circuits"
+      ]
+    },
+    "strengths": [
+      "Matter platform integration",
+      "Adjustable soft fade and dimming range",
+      "Double-tap rocker for max or zero"
+    ],
+    "considerations": [
+      "Specialist wiring",
+      "Driver count and sink current limits apply",
+      "277V work needs qualified installation"
+    ],
+    "faqs": [
+      {
+        "question": "What loads does it control?",
+        "answer": "0-10V dimmable LED drivers and electronic fluorescent ballasts, including Mark 7 ballasts per Leviton."
+      },
+      {
+        "question": "Is it Matter compatible?",
+        "answer": "Yes. Leviton calls it a Matter-compatible 0-10V smart dimmer for Apple Home, Alexa, Google Home and SmartThings."
+      },
+      {
+        "question": "Can I add another control location?",
+        "answer": "Yes, with DD00R wired or DAWDC wire-free companions."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "D2710"
+      },
+      {
+        "label": "Voltage",
+        "value": "120V/277V"
+      },
+      {
+        "label": "Control",
+        "value": "0-10V dimming, linear or logarithmic modes"
+      },
+      {
+        "label": "Loads",
+        "value": "0-10V LED drivers and electronic fluorescent ballasts"
+      },
+      {
+        "label": "Network",
+        "value": "Wi-Fi and Matter per Leviton"
+      },
+      {
+        "label": "Companions",
+        "value": "DD00R wired and DAWDC wire-free"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Leviton D2710 official press release",
+        "url": "https://leviton.com/company/press-releases/leviton-releases-new-decora-smart-wi-fi-0-10v-dimmer-for-home",
+        "official": true
+      },
+      {
+        "title": "Leviton smart lighting by use case",
+        "url": "https://leviton.com/support/literature/blogs/best-smart-lighting-solutions-by-use-case",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://s7d9.scene7.com/is/image/leviton/D2710_main?$500x500$&fmt=webp",
+      "alt": "Leviton Decora Smart Wi-Fi 0-10V Dimmer",
+      "sourceUrl": "https://leviton.com/company/press-releases/leviton-releases-new-decora-smart-wi-fi-0-10v-dimmer-for-home"
+    }
+  },
+  {
+    "slug": "leviton-decora-smart-no-neutral-dimmer",
+    "title": "Leviton Decora Smart No-Neutral Dimmer",
+    "brandSlug": "leviton",
+    "productTypeSlug": "smart-dimmer",
+    "modelNumber": "DN6HD",
+    "summary": "We recommend the DN6HD as our pick for dimming in older homes without a neutral wire, provided an earth ground is present and you add the MLWSB Wi-Fi Bridge. We would choose a neutral-wire Decora Smart dimmer instead if your wallbox already has a neutral, because it avoids the bridge.",
+    "ecosystems": [
+      "apple-home"
+    ],
+    "protocols": [
+      "Wi-Fi (via MLWSB bridge)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Leviton states no-neutral devices need an earth ground and the MLWSB bridge, one bridge supports up to 25 no-neutral devices, and DN devices can be added to Apple HomeKit after bridge pairing; exact load ratings for the chosen DN6HD variant must be checked before purchase. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Line, load and earth ground wiring",
+      "MLWSB Wi-Fi Bridge on 2.4 GHz Wi-Fi",
+      "My Leviton account",
+      "Dimmable load within exact variant ratings"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our no-neutral dimmer pick for older homes",
+      "recommendation": "We recommend the DN6HD as our pick for dimming in older homes without a neutral wire, provided an earth ground is present and you add the MLWSB Wi-Fi Bridge. We would choose a neutral-wire Decora Smart dimmer instead if your wallbox already has a neutral, because it avoids the bridge.",
+      "bestFor": [
+        "Works without neutral wire",
+        "Smooth dimming per Leviton",
+        "Anywhere companion options via bridge"
+      ],
+      "notFor": [
+        "No earth ground",
+        "No MLWSB bridge",
+        "Wallboxes that already have neutral and do not need this compromise"
+      ]
+    },
+    "strengths": [
+      "Retrofit-friendly for older homes",
+      "Up to 25 devices per bridge",
+      "Apple HomeKit path via bridge"
+    ],
+    "considerations": [
+      "Bridge required",
+      "Ground still required",
+      "Check exact load rating by variant"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a neutral?",
+        "answer": "No, but it does need line, load and earth ground, plus the MLWSB bridge."
+      },
+      {
+        "question": "How many devices per bridge?",
+        "answer": "Up to 25 Decora Smart No-Neutral devices."
+      },
+      {
+        "question": "Can I add a wire-free companion?",
+        "answer": "Yes, Anywhere companions can pair when the no-neutral device is enrolled via MLWSB."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "DN6HD"
+      },
+      {
+        "label": "Wiring",
+        "value": "No neutral required; line, load and earth ground required"
+      },
+      {
+        "label": "Bridge",
+        "value": "MLWSB Wi-Fi Bridge required"
+      },
+      {
+        "label": "Bridge capacity",
+        "value": "Up to 25 no-neutral devices"
+      },
+      {
+        "label": "Coverage",
+        "value": "Bridge up to 2,500 sq ft, within 50 ft guidance"
+      },
+      {
+        "label": "App",
+        "value": "My Leviton"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Leviton no-neutral launch press release",
+        "url": "https://leviton.com/company/press-releases/press-releases-2022/leviton-adds-five-new-products-to-decora-smart--offering--expand",
+        "official": true
+      },
+      {
+        "title": "Leviton smart lighting by use case",
+        "url": "https://leviton.com/support/literature/blogs/best-smart-lighting-solutions-by-use-case",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://s7d9.scene7.com/is/image/leviton/DN6HD_main?$500x500$&fmt=webp",
+      "alt": "Leviton Decora Smart No-Neutral Dimmer",
+      "sourceUrl": "https://leviton.com/support/literature/blogs/best-smart-lighting-solutions-by-use-case"
+    }
+  },
+  {
+    "slug": "leviton-decora-smart-no-neutral-switch",
+    "title": "Leviton Decora Smart No-Neutral Switch",
+    "brandSlug": "leviton",
+    "productTypeSlug": "smart-switch",
+    "modelNumber": "DN15S",
+    "summary": "We recommend the DN15S as our pick for smart on/off switching in older homes without a neutral wire, provided earth ground is present and you add the MLWSB bridge. We would choose a neutral-wire Decora Smart switch instead if neutral is available, and the DN6HD instead if you need dimming.",
+    "ecosystems": [
+      "apple-home"
+    ],
+    "protocols": [
+      "Wi-Fi (via MLWSB bridge)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Leviton rates DN15S 15A general use, 5A LED/CFL/electronic ballast and 1500W incandescent/halogen at 120VAC, requires line, load and earth ground with no neutral, and requires an MLWSB bridge connected to 2.4 GHz Wi-Fi for My Leviton connectivity. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Line, load and earth ground wiring",
+      "MLWSB Wi-Fi Bridge on 2.4 GHz Wi-Fi",
+      "My Leviton account",
+      "Load within stated ratings"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our no-neutral switch pick for older homes",
+      "recommendation": "We recommend the DN15S as our pick for smart on/off switching in older homes without a neutral wire, provided earth ground is present and you add the MLWSB bridge. We would choose a neutral-wire Decora Smart switch instead if neutral is available, and the DN6HD instead if you need dimming.",
+      "bestFor": [
+        "15A general-use switching",
+        "No neutral required",
+        "DAWSC multi-location option"
+      ],
+      "notFor": [
+        "No earth ground",
+        "No MLWSB bridge",
+        "Dimming loads"
+      ]
+    },
+    "strengths": [
+      "Retrofit-friendly",
+      "Bridge supports up to 25 devices",
+      "Apple HomeKit path via bridge"
+    ],
+    "considerations": [
+      "Bridge required",
+      "On/off only",
+      "Ground still required"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a neutral?",
+        "answer": "No. Line, load and earth ground are required, plus the MLWSB bridge."
+      },
+      {
+        "question": "What is its rating?",
+        "answer": "15A general use, 5A LED/CFL/electronic ballast and 1500W incandescent/halogen at 120VAC."
+      },
+      {
+        "question": "Can it dim?",
+        "answer": "No. Choose DN6HD for no-neutral dimming."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "DN15S"
+      },
+      {
+        "label": "Load rating",
+        "value": "15A general use, 5A LED/CFL/electronic ballast, 1500W incandescent/halogen"
+      },
+      {
+        "label": "Voltage",
+        "value": "120VAC, 60Hz"
+      },
+      {
+        "label": "Wiring",
+        "value": "Line, load and earth ground; no neutral"
+      },
+      {
+        "label": "Bridge",
+        "value": "MLWSB required, up to 25 devices"
+      },
+      {
+        "label": "Coverage",
+        "value": "Bridge up to 2,500 sq ft, placed within 50 ft guidance"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Leviton DN15S official getting started guide",
+        "url": "https://es.leviton.com/content/dam/leviton/residential/product_documents/instruction_sheet/DI-000-DN15S-02C-W.pdf",
+        "official": true
+      },
+      {
+        "title": "Leviton smart lighting by use case",
+        "url": "https://leviton.com/support/literature/blogs/best-smart-lighting-solutions-by-use-case",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://s7d9.scene7.com/is/image/leviton/DN15S_main?$500x500$&fmt=webp",
+      "alt": "Leviton Decora Smart No-Neutral Switch",
+      "sourceUrl": "https://leviton.com/support/literature/blogs/best-smart-lighting-solutions-by-use-case"
+    }
+  },
+  {
+    "slug": "leviton-decora-smart-wi-fi-bridge",
+    "title": "Leviton Decora Smart Wi-Fi Bridge",
+    "brandSlug": "leviton",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "MLWSB",
+    "summary": "We recommend the MLWSB as our pick only as the required companion bridge for Leviton DN6HD and DN15S no-neutral devices, because without it those devices do not get My Leviton connectivity. We would not choose it as a general smart-home hub for other brands or protocols.",
+    "ecosystems": [
+      "apple-home"
+    ],
+    "protocols": [
+      "Wi-Fi 2.4 GHz"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Leviton states one MLWSB supports up to 25 no-neutral devices, provides up to 2,500 sq ft coverage, should be within 50 ft of no-neutral devices, supports up to 6 Anywhere Companions paired to associated no-neutral devices, and can be added to HomeKit to bring connected DN devices into Apple Home. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Available outlet near no-neutral devices",
+      "2.4 GHz Wi-Fi",
+      "My Leviton account",
+      "DN6HD or DN15S devices to connect"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our required bridge for Leviton no-neutral devices",
+      "recommendation": "We recommend the MLWSB as our pick only as the required companion bridge for Leviton DN6HD and DN15S no-neutral devices, because without it those devices do not get My Leviton connectivity. We would not choose it as a general smart-home hub for other brands or protocols.",
+      "bestFor": [
+        "Supports up to 25 DN devices",
+        "Plug-in installation",
+        "HomeKit bridge path for DN devices"
+      ],
+      "notFor": [
+        "General hub use beyond Leviton DN devices",
+        "Homes with neutral-wire devices only",
+        "Placement far from DN devices"
+      ]
+    },
+    "strengths": [
+      "Compact plug-in form",
+      "Multiple bridges can increase coverage",
+      "Enables Anywhere companion pairing for DN devices"
+    ],
+    "considerations": [
+      "Single-purpose bridge",
+      "2.4 GHz Wi-Fi required",
+      "Anywhere companion limit via bridge is 6"
+    ],
+    "faqs": [
+      {
+        "question": "How many devices can it support?",
+        "answer": "Up to 25 Decora Smart No-Neutral devices."
+      },
+      {
+        "question": "Where should it go?",
+        "answer": "Centrally, within 50 ft of the no-neutral devices, for up to 2,500 sq ft coverage."
+      },
+      {
+        "question": "Is it a general hub?",
+        "answer": "No. It is for Leviton no-neutral devices and associated companions."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "MLWSB"
+      },
+      {
+        "label": "Function",
+        "value": "Plug-in Wi-Fi bridge for DN6HD and DN15S"
+      },
+      {
+        "label": "Capacity",
+        "value": "Up to 25 no-neutral devices"
+      },
+      {
+        "label": "Coverage",
+        "value": "Up to 2,500 sq ft; within 50 ft guidance"
+      },
+      {
+        "label": "Anywhere companions",
+        "value": "Up to 6 paired to associated DN devices"
+      },
+      {
+        "label": "Network",
+        "value": "2.4 GHz Wi-Fi"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Leviton MLWSB support article",
+        "url": "https://leviton.com/support/resources/product-support/decora-smart-support/decora-smart-wi-fi/how-many-devices-can-i-connect-to-a-mlwsb-and-what-is-the-wireleess-coverage-area",
+        "official": true
+      },
+      {
+        "title": "Leviton no-neutral launch press release",
+        "url": "https://leviton.com/company/press-releases/press-releases-2022/leviton-adds-five-new-products-to-decora-smart--offering--expand",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://s7d9.scene7.com/is/image/leviton/MLWSB_main?$500x500$&fmt=webp",
+      "alt": "Leviton Decora Smart Wi-Fi Bridge",
+      "sourceUrl": "https://leviton.com/support/literature/blogs/best-smart-lighting-solutions-by-use-case"
+    }
+  },
+  {
+    "slug": "leviton-decora-smart-anywhere-dimmer-companion",
+    "title": "Leviton Decora Smart Anywhere Dimmer Companion",
+    "brandSlug": "leviton",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "DAWDC",
+    "summary": "We recommend the DAWDC as our pick for adding a wire-free dimming location for a compatible Decora Smart Wi-Fi dimmer, fan controller or mini plug-in dimmer where running traveler wire is impractical. We would choose the DD00R wired companion instead where traveler wiring already exists and you prefer a wired control.",
+    "ecosystems": [],
+    "protocols": [
+      "Wireless RF"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Leviton lists pairing with D36HD, D26HD, D2MSD, D2ELV, D2710, D23LP, D24SF and DN6HD via MLWSB, 50 ft wireless RF range, up to three Anywhere Companions per primary device, and no direct load control. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible primary Decora Smart device",
+      "Within 50 ft of primary device",
+      "Wall surface or wallbox mounting",
+      "CR2025 batteries included"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our wire-free extra dimming location pick",
+      "recommendation": "We recommend the DAWDC as our pick for adding a wire-free dimming location for a compatible Decora Smart Wi-Fi dimmer, fan controller or mini plug-in dimmer where running traveler wire is impractical. We would choose the DD00R wired companion instead where traveler wiring already exists and you prefer a wired control.",
+      "bestFor": [
+        "No wiring required",
+        "On/off and dim/bright control",
+        "Mounts on wall surface or wallbox"
+      ],
+      "notFor": [
+        "Standalone load control",
+        "Primary devices outside Leviton's list",
+        "Locations beyond RF range"
+      ]
+    },
+    "strengths": [
+      "Estimated 5-year battery life per Leviton",
+      "Decora wallplate fit",
+      "Useful at stairs and hallway ends"
+    ],
+    "considerations": [
+      "Battery powered",
+      "Does not control a load directly",
+      "DN6HD pairing needs MLWSB"
+    ],
+    "faqs": [
+      {
+        "question": "Does it control the load directly?",
+        "answer": "No. It requires a compatible primary Decora Smart device."
+      },
+      {
+        "question": "What is the range?",
+        "answer": "50 ft wireless RF range to the primary device per Leviton."
+      },
+      {
+        "question": "How many can pair?",
+        "answer": "Up to three Anywhere Companions per Decora Smart Wi-Fi device."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "DAWDC"
+      },
+      {
+        "label": "Load",
+        "value": "Does not directly control a load"
+      },
+      {
+        "label": "Range",
+        "value": "50 ft wireless RF"
+      },
+      {
+        "label": "Battery",
+        "value": "Replaceable CR2025, estimated 5-year life"
+      },
+      {
+        "label": "Pairing",
+        "value": "Up to 3 companions per primary device"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "0C to 40C"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Leviton DAWDC official product page",
+        "url": "https://leviton.com/products/dawdc-1bw",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://s7d9.scene7.com/is/image/leviton/DAWDC_500sq?$500x500$&fmt=webp",
+      "alt": "Leviton Decora Smart Anywhere Dimmer Companion",
+      "sourceUrl": "https://leviton.com/products/dawdc-1bw"
+    }
+  },
+  {
+    "slug": "leviton-decora-smart-anywhere-switch-companion",
+    "title": "Leviton Decora Smart Anywhere Switch Companion",
+    "brandSlug": "leviton",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "DAWSC",
+    "summary": "We recommend the DAWSC as our pick for adding a wire-free on/off wall control for a compatible Decora Smart Wi-Fi switch, plug, outlet or no-neutral device where new wiring is impractical. We would choose the DAWDC instead if the extra location must also dim or adjust fan speed.",
+    "ecosystems": [],
+    "protocols": [
+      "Wireless RF"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Leviton states it pairs wirelessly with Decora Smart Wi-Fi and no-neutral devices, needs no Wi-Fi or app for setup with a Wi-Fi primary, should be within 50 ft, supports up to three companions per primary, and no-neutral pairing requires MLWSB enrolment. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible primary Decora Smart device",
+      "Within 50 ft of primary device",
+      "Wall surface or wallbox mounting",
+      "CR2025 batteries included"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our wire-free extra switch location pick",
+      "recommendation": "We recommend the DAWSC as our pick for adding a wire-free on/off wall control for a compatible Decora Smart Wi-Fi switch, plug, outlet or no-neutral device where new wiring is impractical. We would choose the DAWDC instead if the extra location must also dim or adjust fan speed.",
+      "bestFor": [
+        "No wiring required",
+        "On/off control for switches, plugs and outlets",
+        "Adhesive or screw mounting"
+      ],
+      "notFor": [
+        "Standalone load control",
+        "Dimming from the companion",
+        "Locations beyond RF range"
+      ]
+    },
+    "strengths": [
+      "Estimated 5-year battery life per Leviton",
+      "Decora wallplate fit",
+      "No app needed for basic pairing with Wi-Fi primary"
+    ],
+    "considerations": [
+      "Battery powered",
+      "Does not control load directly",
+      "No-neutral use needs MLWSB"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need Wi-Fi or an app?",
+        "answer": "Not for setup with a Decora Smart Wi-Fi primary; no-neutral devices must be enrolled via MLWSB."
+      },
+      {
+        "question": "What is the range?",
+        "answer": "Place it within 50 ft of the primary device."
+      },
+      {
+        "question": "How many can pair?",
+        "answer": "Up to three Anywhere Companions per primary device."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "DAWSC"
+      },
+      {
+        "label": "Load",
+        "value": "Does not directly control a load"
+      },
+      {
+        "label": "Range",
+        "value": "50 ft wireless RF"
+      },
+      {
+        "label": "Battery",
+        "value": "Replaceable CR2025, estimated 5-year life"
+      },
+      {
+        "label": "Pairing",
+        "value": "Up to 3 companions per primary device"
+      },
+      {
+        "label": "Mounting",
+        "value": "Adhesive tape or wallbox screws"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Leviton DAWSC official getting started guide",
+        "url": "https://leviton.com/content/dam/leviton/residential/product_documents/installation_manual/dawsc-getting-started-guide-en.pdf",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://s7d9.scene7.com/is/image/leviton/DAWSC_500sq?$500x500$&fmt=webp",
+      "alt": "Leviton Decora Smart Anywhere Switch Companion",
+      "sourceUrl": "https://leviton.com/campaigns/dawsc"
+    }
+  },
+  {
+    "slug": "leviton-decora-smart-wired-dimmer-companion",
+    "title": "Leviton Decora Smart Wired Dimmer Companion",
+    "brandSlug": "leviton",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "DD00R",
+    "summary": "We recommend the DD00R as our pick for a wired multi-location dimming point with a compatible Leviton Decora Smart or Decora Digital dimmer or fan speed control where traveler wiring and neutral are present. We would choose the DAWDC wire-free companion instead where traveler wiring is absent.",
+    "ecosystems": [],
+    "protocols": [
+      "Wired multi-location"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Leviton describes DD00R as a wired dimmer companion with locator LED for multi-location use with compatible primary dimmers or fan controls, 120/277VAC 60Hz in catalog listings, requiring neutral and traveler wiring; exact primary compatibility must be checked. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible Leviton primary dimmer or fan control",
+      "Neutral and traveler wiring",
+      "Wallbox at extra location",
+      "Load controlled by primary device"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our wired extra dimming location pick",
+      "recommendation": "We recommend the DD00R as our pick for a wired multi-location dimming point with a compatible Leviton Decora Smart or Decora Digital dimmer or fan speed control where traveler wiring and neutral are present. We would choose the DAWDC wire-free companion instead where traveler wiring is absent.",
+      "bestFor": [
+        "Locator LED",
+        "Matching Decora look",
+        "No battery to replace"
+      ],
+      "notFor": [
+        "No traveler or neutral wiring",
+        "Standalone dimming",
+        "Incompatible primary device"
+      ]
+    },
+    "strengths": [
+      "Wired reliability",
+      "Up to 4 additional locations in catalog listings",
+      "Colour change kit options"
+    ],
+    "considerations": [
+      "Installation wiring required",
+      "Primary device required",
+      "Exact compatibility chart must be checked"
+    ],
+    "faqs": [
+      {
+        "question": "Can it work alone?",
+        "answer": "No. It must be used with a compatible primary dimmer or fan speed control."
+      },
+      {
+        "question": "Does it need neutral?",
+        "answer": "Yes, wired companions require neutral and traveler connections."
+      },
+      {
+        "question": "When is DAWDC better?",
+        "answer": "When there is no traveler wiring for a wired companion."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "DD00R"
+      },
+      {
+        "label": "Type",
+        "value": "Wired dimmer companion with locator LED"
+      },
+      {
+        "label": "Voltage",
+        "value": "120/277VAC, 60Hz per Leviton catalog"
+      },
+      {
+        "label": "Wiring",
+        "value": "Neutral and traveler required"
+      },
+      {
+        "label": "Locations",
+        "value": "3-way or up to 4 additional locations per catalog"
+      },
+      {
+        "label": "Load",
+        "value": "Controlled by primary device"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Leviton Decora Smart support",
+        "url": "https://leviton.com/support/resources/product-support/hub-connected-decora-smart/decora-smart-z-wave",
+        "official": true
+      },
+      {
+        "title": "Leviton smart lighting by use case",
+        "url": "https://leviton.com/support/literature/blogs/best-smart-lighting-solutions-by-use-case",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://s7d9.scene7.com/is/image/leviton/DD00R-DLZ?$500x500$&fmt=webp",
+      "alt": "Leviton Decora Smart Wired Dimmer Companion",
+      "sourceUrl": "https://leviton.com/support/literature/blogs/best-smart-lighting-solutions-by-use-case"
+    }
+  },
+  {
+    "slug": "leviton-decora-smart-wired-switch-companion",
+    "title": "Leviton Decora Smart Wired Switch Companion",
+    "brandSlug": "leviton",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "DD0SR",
+    "summary": "We recommend the DD0SR as our pick for a wired multi-location on/off point with a compatible Leviton Decora Smart or Decora Digital switch, dimmer or fan control where neutral and traveler wiring exist. We would choose the DAWSC wire-free companion instead where wiring a new location is impractical, and the DD00R instead if the extra location must dim.",
+    "ecosystems": [],
+    "protocols": [
+      "Wired multi-location"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Leviton describes DD0SR-DLZ as a switch companion with locator LED for multi-location switching, 120/277VAC 60Hz, neutral required, for use only with a compatible primary Leviton control; it does not dim from the companion. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible Leviton primary control",
+      "Neutral and traveler wiring",
+      "Wallbox at extra location",
+      "Load controlled by primary device"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our wired extra switch location pick",
+      "recommendation": "We recommend the DD0SR as our pick for a wired multi-location on/off point with a compatible Leviton Decora Smart or Decora Digital switch, dimmer or fan control where neutral and traveler wiring exist. We would choose the DAWSC wire-free companion instead where wiring a new location is impractical, and the DD00R instead if the extra location must dim.",
+      "bestFor": [
+        "Locator LED illuminates when load is off",
+        "Dual voltage 120/277VAC",
+        "No battery to replace"
+      ],
+      "notFor": [
+        "Standalone switching",
+        "Dimming from companion",
+        "No neutral or traveler wiring"
+      ]
+    },
+    "strengths": [
+      "Matching Decora styling",
+      "3-way or up to 4 location applications per Leviton",
+      "Colour face options"
+    ],
+    "considerations": [
+      "Wiring required",
+      "Primary device required",
+      "Exact variant and compatibility must be checked"
+    ],
+    "faqs": [
+      {
+        "question": "Can it work alone?",
+        "answer": "No. It must be used with a compatible primary Leviton control."
+      },
+      {
+        "question": "Does it dim?",
+        "answer": "No. Choose DD00R for wired dimming at the companion location."
+      },
+      {
+        "question": "Does it need neutral?",
+        "answer": "Yes, for the DD0SR-DLZ locator LED version."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "DD0SR"
+      },
+      {
+        "label": "Type",
+        "value": "Wired switch companion with locator LED"
+      },
+      {
+        "label": "Voltage",
+        "value": "120/277VAC, 60Hz"
+      },
+      {
+        "label": "Wiring",
+        "value": "Neutral required"
+      },
+      {
+        "label": "Locations",
+        "value": "3-way or up to 4 location applications"
+      },
+      {
+        "label": "Load",
+        "value": "Controlled by primary device"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Leviton Decora Smart support",
+        "url": "https://leviton.com/support/resources/product-support/hub-connected-decora-smart/decora-smart-z-wave",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://s7d9.scene7.com/is/image/leviton/DD0SR-DLZ?$500x500$&fmt=webp",
+      "alt": "Leviton Decora Smart Wired Switch Companion",
+      "sourceUrl": "https://leviton.com/support/literature/blogs/best-smart-lighting-solutions-by-use-case"
+    }
+  },
+  {
+    "slug": "leviton-smart-gfci-outlet",
+    "title": "Leviton Smart GFCI Outlet",
+    "brandSlug": "leviton",
+    "productTypeSlug": "smart-plug",
+    "modelNumber": "D2GF1",
+    "summary": "We recommend the D2GF1 as our pick for a garage refrigerator, freezer or sump pump circuit where a phone notification that the GFCI has tripped is genuinely useful. We would choose a standard GFCI outlet instead where remote trip alerts add no value, because this is a monitoring outlet, not a smart switch for turning loads on and off.",
+    "ecosystems": [],
+    "protocols": [
+      "Wi-Fi 2.4 GHz",
+      "Bluetooth"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Leviton rates D2GF1 15A, 125VAC, 60Hz, tamper resistant, 20A feed-through, Wi-Fi 802.11 b/g/n 2.4 GHz and Bluetooth v5.0, with My Leviton trip notifications and optional audible alert; if an upstream GFCI breaker also trips and cuts power, alerts may not send. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "GFCI outlet replacement by qualified installer",
+      "2.4 GHz Wi-Fi and My Leviton app",
+      "15A circuit suitability checked",
+      "Load that benefits from trip alerts"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our trip-alert GFCI pick for fridges and sump pumps",
+      "recommendation": "We recommend the D2GF1 as our pick for a garage refrigerator, freezer or sump pump circuit where a phone notification that the GFCI has tripped is genuinely useful. We would choose a standard GFCI outlet instead where remote trip alerts add no value, because this is a monitoring outlet, not a smart switch for turning loads on and off.",
+      "bestFor": [
+        "Push and email trip notifications",
+        "Protection status in My Leviton",
+        "Optional audible alert"
+      ],
+      "notFor": [
+        "Remote on/off switching expectations",
+        "Circuits where upstream breaker trips cut power",
+        "20A receptacle needs; choose D2GF2 variant instead"
+      ]
+    },
+    "strengths": [
+      "Self-test GFCI protection",
+      "Tamper resistant",
+      "Reset notification per Leviton support"
+    ],
+    "considerations": [
+      "Not a smart switch",
+      "Wi-Fi dependent alerts",
+      "Wallplate sold separately per Leviton documents"
+    ],
+    "faqs": [
+      {
+        "question": "What does smart add?",
+        "answer": "My Leviton notifications when it trips, protection status and optional audible alert."
+      },
+      {
+        "question": "Can I switch loads remotely?",
+        "answer": "No. It is a GFCI outlet with monitoring, not a remote on/off smart plug."
+      },
+      {
+        "question": "What is the rating?",
+        "answer": "D2GF1 is 15A, 125VAC, 60Hz, tamper resistant, 20A feed-through."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "D2GF1"
+      },
+      {
+        "label": "Rating",
+        "value": "15A, 125VAC, 60Hz, 20A feed-through"
+      },
+      {
+        "label": "Protection",
+        "value": "GFCI, tamper resistant, self-test"
+      },
+      {
+        "label": "Network",
+        "value": "Wi-Fi 802.11 b/g/n 2.4 GHz, Bluetooth v5.0"
+      },
+      {
+        "label": "Alerts",
+        "value": "My Leviton push/email and optional audible alert"
+      },
+      {
+        "label": "App",
+        "value": "My Leviton for iOS and Android"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Leviton Smart GFCI official guide",
+        "url": "https://leviton.com/content/dam/leviton/residential/product_documents/user_guide-manual/smart-gfci-getting-started-guide-en.pdf",
+        "official": true
+      },
+      {
+        "title": "Leviton D2GF1 campaign page",
+        "url": "https://leviton.com/campaigns/d2gf1",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://s7d9.scene7.com/is/image/leviton/D2GF1_main?$500x500$&fmt=webp",
+      "alt": "Leviton Smart GFCI Outlet",
+      "sourceUrl": "https://leviton.com/campaigns/d2gf1"
+    }
+  },
+  {
+    "slug": "leviton-ev-series-smart-charger",
+    "title": "Leviton EV Series Smart Home Charger",
+    "brandSlug": "leviton",
+    "productTypeSlug": "home-automation-device",
+    "modelNumber": "EV Series",
+    "summary": "We recommend the EV Series Smart Home range as our pick for North American Level 2 home charging where My Leviton scheduling, status and session logging matter, provided you choose the exact amperage, breaker, hardwired or plug-in variant for your panel and vehicle. We would choose the 40A plug-in EV40P instead of hardwired variants only where a suitable NEMA 14-50 receptacle and circuit already exist.",
+    "ecosystems": [],
+    "protocols": [
+      "Wi-Fi"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Leviton lists Smart Home models EV32W 32A, EV40P 40A plug-in, EV48W 48A and EV80W 80A at 208/240 VAC with SAE J1772 connector, My Leviton app control via Wi-Fi, NEMA Type 3R enclosure in series documents, and Tesla charging via adapter; exact breaker, cable length and installation method vary by model. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "208/240 VAC circuit sized for chosen model",
+      "Qualified EV charger installation",
+      "Wi-Fi for My Leviton features",
+      "SAE J1772 vehicle or suitable adapter"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our My Leviton Level 2 charging range pick",
+      "recommendation": "We recommend the EV Series Smart Home range as our pick for North American Level 2 home charging where My Leviton scheduling, status and session logging matter, provided you choose the exact amperage, breaker, hardwired or plug-in variant for your panel and vehicle. We would choose the 40A plug-in EV40P instead of hardwired variants only where a suitable NEMA 14-50 receptacle and circuit already exist.",
+      "bestFor": [
+        "Four amperage choices",
+        "Scheduling, status and fault notifications in My Leviton",
+        "Indoor/outdoor NEMA Type 3R series enclosure"
+      ],
+      "notFor": [
+        "Homes without panel capacity for chosen amperage",
+        "Vehicles needing native NACS without adapter",
+        "Buyers expecting one fixed specification across the range"
+      ]
+    },
+    "strengths": [
+      "SAE J1772 connector",
+      "Optional RFID access on smart models per Leviton documents",
+      "Energy and session visibility in app"
+    ],
+    "considerations": [
+      "Exact model determines breaker and install type",
+      "High-amperage variants need large circuits",
+      "Adapter needed for NACS vehicles"
+    ],
+    "faqs": [
+      {
+        "question": "Which amperages are available?",
+        "answer": "Leviton lists 32A EV32W, 40A EV40P plug-in, 48A EV48W and 80A EV80W Smart Home models."
+      },
+      {
+        "question": "What connector does it use?",
+        "answer": "SAE J1772, with Leviton NACS adapter available for NACS vehicles."
+      },
+      {
+        "question": "What does the app add?",
+        "answer": "Charging status, scheduling, fault notifications and session logging via My Leviton."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Models",
+        "value": "EV32W, EV40P, EV48W, EV80W"
+      },
+      {
+        "label": "Amperage",
+        "value": "32A, 40A, 48A or 80A by model"
+      },
+      {
+        "label": "Voltage",
+        "value": "208/240 VAC"
+      },
+      {
+        "label": "Connector",
+        "value": "SAE J1772; NACS via adapter"
+      },
+      {
+        "label": "Network",
+        "value": "Wi-Fi with My Leviton app"
+      },
+      {
+        "label": "Enclosure",
+        "value": "NEMA Type 3R for indoor/outdoor use per series documents"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Leviton EV charging official page",
+        "url": "https://leviton.com/products/commercial/electric-vehicle-charging/evcharging2024",
+        "official": true
+      },
+      {
+        "title": "Leviton EV Series launch press release",
+        "url": "https://leviton.com/company/press-releases/leviton-launches-electric-vehicle-charging-stations-with-my-levi",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://s7d9.scene7.com/is/image/leviton/EV480?$500x500$&fmt=webp",
+      "alt": "Leviton EV Series smart charger (official series image)",
+      "sourceUrl": "https://leviton.com/products/commercial/electric-vehicle-charging/evcharging2024"
+    }
+  }
+]

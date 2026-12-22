@@ -1,0 +1,1760 @@
+[
+  {
+    "slug": "homematic-ip-home-control-unit",
+    "title": "Homematic IP Home Control Unit",
+    "brandSlug": "homematic-ip",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "HmIP-HCU1",
+    "summary": "We recommend the Home Control Unit if you are building a large Homematic IP system and want the choice of cloud or local offline operation. We would choose the Access Point - Basic instead for a small starter system, and a different hub if your devices are not Homematic IP.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Homematic IP wireless",
+      "Wi-Fi",
+      "Ethernet"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Works with Homematic IP devices and, per the manufacturer, integrates CCU3 and Wired Access Point devices and Philips Hue; Alexa and Google Assistant apply in online mode. Confirm device count, wireless count and plugin needs for your exact installation. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Power supply and network cable or Wi-Fi connection",
+      "Homematic IP app for commissioning; brief internet connection for initial commissioning of offline mode",
+      "Wall bracket supplied if wall mounting"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend the Home Control Unit if you are building a large Homematic IP system and want the choice of cloud or local offline operation.",
+      "recommendation": "We recommend the Home Control Unit if you are building a large Homematic IP system and want the choice of cloud or local offline operation. We would choose the Access Point - Basic instead for a small starter system, and a different hub if your devices are not Homematic IP.",
+      "bestFor": [
+        "Large Homematic IP homes",
+        "Users who want local offline operation"
+      ],
+      "notFor": [
+        "Small starter systems",
+        "Homes centred on non-Homematic protocols"
+      ]
+    },
+    "strengths": [
+      "Up to 350 devices including up to 120 wireless products",
+      "Online cloud mode and offline local mode",
+      "Local backup, HCUweb interface and plugin/developer options"
+    ],
+    "considerations": [
+      "Voice assistants require online mode",
+      "EEBUS control features were described by the manufacturer as a future update, so check current firmware",
+      "Largest benefits need a substantial Homematic IP installation"
+    ],
+    "faqs": [
+      {
+        "question": "Does it work without the internet?",
+        "answer": "Yes, in offline local mode after a brief internet connection during initial commissioning, per the manufacturer."
+      },
+      {
+        "question": "How many devices can it handle?",
+        "answer": "The manufacturer states up to 350 devices, including a maximum of 120 wireless products."
+      },
+      {
+        "question": "Does it support voice assistants?",
+        "answer": "Alexa and Google Assistant are supported in online mode."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Device capacity",
+        "value": "Up to 350 devices, including up to 120 wireless products"
+      },
+      {
+        "label": "Operating modes",
+        "value": "Online cloud mode and offline local mode"
+      },
+      {
+        "label": "Network connection",
+        "value": "Network cable or Wi-Fi"
+      },
+      {
+        "label": "Integrations",
+        "value": "CCU3, Wired Access Point and Philips Hue plugin per manufacturer"
+      },
+      {
+        "label": "Energy interface",
+        "value": "EEBUS interface for compatible heat pump, air conditioning and wallbox monitoring"
+      },
+      {
+        "label": "Colours",
+        "value": "White and anthracite variants"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Homematic IP Home Control Unit",
+        "url": "https://homematic-ip.com/en/product/home-control-unit",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://homematic-ip.com/sites/default/files/styles/webp_hd_992/public/images/160322a0_hmip-hcu1_v_1.png.webp",
+      "alt": "Homematic IP Home Control Unit",
+      "sourceUrl": "https://homematic-ip.com/en/product/home-control-unit"
+    }
+  },
+  {
+    "slug": "homematic-ip-access-point-basic",
+    "title": "Homematic IP Access Point - Basic",
+    "brandSlug": "homematic-ip",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "HmIP-WLAN-HAP-B",
+    "summary": "We recommend the Access Point - Basic as a compact starter hub for up to 20 Homematic IP wireless devices where Wi-Fi placement matters. We would choose the Home Control Unit instead if you expect a larger system or want offline local operation.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Homematic IP wireless",
+      "Wi-Fi"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Requires an active internet connection and the Homematic IP cloud, a 2.4 GHz Wi-Fi network and Homematic IP wireless devices. Confirm the 20-device limit fits your plans. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "USB plug-in power supply",
+      "2.4 GHz Wi-Fi network (802.11 b/g/n; no 5 GHz)",
+      "Homematic IP app; scan QR code or enter SGTIN and key"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend the Access Point - Basic as a compact starter hub for up to 20 Homematic IP wireless devices where Wi-Fi placement matters.",
+      "recommendation": "We recommend the Access Point - Basic as a compact starter hub for up to 20 Homematic IP wireless devices where Wi-Fi placement matters. We would choose the Home Control Unit instead if you expect a larger system or want offline local operation.",
+      "bestFor": [
+        "Starter heating or security systems",
+        "Homes where the hub cannot sit beside the router"
+      ],
+      "notFor": [
+        "Systems over 20 wireless devices",
+        "Users who need offline operation"
+      ]
+    },
+    "strengths": [
+      "Wi-Fi placement without a router cable",
+      "AES 128-bit encryption and servers in Germany per manufacturer",
+      "No registration or user account necessary"
+    ],
+    "considerations": [
+      "Cloud and internet connection are required",
+      "2.4 GHz Wi-Fi only",
+      "20-device ceiling is easy to outgrow"
+    ],
+    "faqs": [
+      {
+        "question": "How many devices does it support?",
+        "answer": "Up to 20 Homematic IP wireless devices."
+      },
+      {
+        "question": "Does it need a network cable?",
+        "answer": "No. It connects to the router by Wi-Fi and talks to devices over Homematic IP wireless."
+      },
+      {
+        "question": "Does it work during an internet outage?",
+        "answer": "No. The manufacturer states it cannot function properly without an active internet connection."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Device capacity",
+        "value": "Up to 20 Homematic IP wireless devices"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "2.4 GHz, IEEE 802.11 b/g/n"
+      },
+      {
+        "label": "Power",
+        "value": "5 V DC via USB plug-in power supply; adapter input 100-240 V / 50 Hz"
+      },
+      {
+        "label": "Standby consumption",
+        "value": "400 mW"
+      },
+      {
+        "label": "Dimensions",
+        "value": "100 x 40 x 19 mm"
+      },
+      {
+        "label": "Weight",
+        "value": "40 g"
+      },
+      {
+        "label": "Radio band",
+        "value": "868.0-868.6 / 869.4-869.65 MHz"
+      },
+      {
+        "label": "Typical open-area RF range",
+        "value": "250 m"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Homematic IP Access Point - Basic",
+        "url": "https://homematic-ip.com/en/product/access-point-basic",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://homematic-ip.com/sites/default/files/styles/webp_hd_992/public/images/160954a0_hmip-wlan-hap-b_v.png.webp",
+      "alt": "Homematic IP Access Point - Basic",
+      "sourceUrl": "https://homematic-ip.com/en/product/access-point-basic"
+    }
+  },
+  {
+    "slug": "homematic-ip-radiator-thermostat-basic",
+    "title": "Homematic IP Radiator Thermostat - Basic",
+    "brandSlug": "homematic-ip",
+    "productTypeSlug": "smart-thermostat",
+    "modelNumber": "HmIP-eTRV-B",
+    "summary": "We recommend the Radiator Thermostat - Basic if your radiator valve matches and you want scheduled heating with or without a hub. We would choose the Flex model instead if display readability at awkward angles matters.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Homematic IP wireless"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Supplied with an M30 union nut for M30 x 1.5 mm valves; confirm your valve thread and adapter needs. Standalone push-to-pair use is possible, while app and voice control need a Homematic IP hub and system. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible radiator valve, normally M30 x 1.5 mm",
+      "2 x AA batteries",
+      "Optional Access Point or Home Control Unit and app for remote and voice control"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend the Radiator Thermostat - Basic if your radiator valve matches and you want scheduled heating with or without a hub.",
+      "recommendation": "We recommend the Radiator Thermostat - Basic if your radiator valve matches and you want scheduled heating with or without a hub. We would choose the Flex model instead if display readability at awkward angles matters.",
+      "bestFor": [
+        "Scheduled radiator heating",
+        "Standalone or hub-based Homematic IP heating"
+      ],
+      "notFor": [
+        "Radiators with unmatched valves and no adapter",
+        "Users wanting a rotatable high-contrast display"
+      ]
+    },
+    "strengths": [
+      "Preset profile works immediately; 3 profiles with 13 changes per day",
+      "Standalone, app, on-device and voice control options",
+      "Open-window detection, more precise with a window contact"
+    ],
+    "considerations": [
+      "Valve compatibility must be checked first",
+      "Voice control depends on the wider system",
+      "Battery replacement is still required"
+    ],
+    "faqs": [
+      {
+        "question": "Can it work without a hub?",
+        "answer": "Yes. It can run standalone and be paired directly with compatible window contacts and a wall thermostat."
+      },
+      {
+        "question": "What valve connection does it use?",
+        "answer": "An M30 x 1.5 mm connection with the union nut supplied."
+      },
+      {
+        "question": "How long do the batteries last?",
+        "answer": "The manufacturer states a typical battery life of 2 years from 2 x AA batteries."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Heating profiles",
+        "value": "3 adjustable profiles, 13 changes per day"
+      },
+      {
+        "label": "Valve connection",
+        "value": "M30 x 1.5 mm"
+      },
+      {
+        "label": "Power",
+        "value": "2 x AA batteries; typical life 2 years"
+      },
+      {
+        "label": "Protection rating",
+        "value": "IP20"
+      },
+      {
+        "label": "Dimensions",
+        "value": "57 x 68 x 102 mm"
+      },
+      {
+        "label": "Weight",
+        "value": "185 g including batteries"
+      },
+      {
+        "label": "Radio band",
+        "value": "868.0-868.6 / 869.4-869.65 MHz"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Homematic IP Radiator Thermostat - Basic",
+        "url": "https://homematic-ip.com/en/product/radiator-thermostat-basic",
+        "official": true
+      },
+      {
+        "title": "Homematic IP Heating Starter Set - Basic",
+        "url": "https://homematic-ip.com/en/product/heating-starter-set-basic",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://homematic-ip.com/sites/default/files/styles/webp_hd_992/public/images/153412a0_hmip-etrv-b-2_v.png.webp",
+      "alt": "Homematic IP Radiator Thermostat - Basic",
+      "sourceUrl": "https://homematic-ip.com/en/product/heating-starter-set-basic"
+    }
+  },
+  {
+    "slug": "homematic-ip-radiator-thermostat-flex",
+    "title": "Homematic IP Radiator Thermostat - Flex",
+    "brandSlug": "homematic-ip",
+    "productTypeSlug": "smart-thermostat",
+    "modelNumber": "Radiator Thermostat - flex",
+    "summary": "We recommend the Radiator Thermostat - Flex if your radiator sits at an awkward angle and you want a rotatable e-paper display with scheduled control. We would choose the Basic model instead if display orientation does not matter.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Homematic IP wireless"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Compatible with most standard radiator valves including M30 x 1.5 mm, with Danfoss RA, RAV and RAVL adapters included per the manufacturer. Confirm your exact valve before buying; app and voice features need a Homematic IP system. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible radiator valve or included adapter",
+      "Batteries as specified for the exact variant",
+      "Optional Access Point or Home Control Unit and app"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend the Radiator Thermostat - Flex if your radiator sits at an awkward angle and you want a rotatable e-paper display with scheduled control.",
+      "recommendation": "We recommend the Radiator Thermostat - Flex if your radiator sits at an awkward angle and you want a rotatable e-paper display with scheduled control. We would choose the Basic model instead if display orientation does not matter.",
+      "bestFor": [
+        "Radiators where the display must be rotated",
+        "Users who want boost, eco, whisper and holiday modes"
+      ],
+      "notFor": [
+        "Valves with no matching adapter",
+        "Users who only need the simplest thermostat"
+      ]
+    },
+    "strengths": [
+      "E-paper display adjustable to 0, 90, 180 and 270 degrees",
+      "3 heating schedules with 13 daily changes",
+      "Boost, open-window, eco, whisper and holiday modes"
+    ],
+    "considerations": [
+      "Exact variant and valve fit must be confirmed",
+      "More modes than some users need",
+      "Voice control depends on the wider system"
+    ],
+    "faqs": [
+      {
+        "question": "Why choose Flex over Basic?",
+        "answer": "Its e-paper display rotates to four orientations and offers dark and light modes, which helps on awkwardly placed radiators."
+      },
+      {
+        "question": "Which valves does it fit?",
+        "answer": "Most standard valves including M30 x 1.5 mm; Danfoss RA, RAV and RAVL adapters are included."
+      },
+      {
+        "question": "Can it run standalone?",
+        "answer": "Yes, standalone push-to-pair operation is supported as well as Access Point operation."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Display",
+        "value": "High-contrast e-paper, adjustable to 0/90/180/270 degrees, dark and light modes"
+      },
+      {
+        "label": "Heating schedules",
+        "value": "3 schedules, 13 changes per day"
+      },
+      {
+        "label": "Modes",
+        "value": "Boost, eco, whisper, holiday and open-window detection"
+      },
+      {
+        "label": "Valve protection",
+        "value": "Interval 0/off to 28 days; duration 0-10 minutes"
+      },
+      {
+        "label": "Temperature offset",
+        "value": "+/- 3.5 degrees C"
+      },
+      {
+        "label": "Valve connection",
+        "value": "M30 x 1.5 mm and included Danfoss adapters"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Homematic IP Radiator Thermostat - Flex",
+        "url": "https://homematic-ip.com/en/product/radiator-thermostat-flex",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://homematic-ip.com/sites/default/files/styles/webp_hd_992/public/images/160230a0_hmip-etrv-f_v1.png.webp",
+      "alt": "Homematic IP Radiator Thermostat - Flex",
+      "sourceUrl": "https://homematic-ip.com/en/product/radiator-thermostat-flex"
+    }
+  },
+  {
+    "slug": "homematic-ip-wall-thermostat-humidity-sensor",
+    "title": "Homematic IP Wall Thermostat with Humidity Sensor",
+    "brandSlug": "homematic-ip",
+    "productTypeSlug": "smart-thermostat",
+    "modelNumber": "HmIP-WTH-2",
+    "summary": "We recommend this wall thermostat if you want room temperature and humidity measured where people actually sit, rather than at the radiator. We would choose radiator-only control instead for a single simple room.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Homematic IP wireless"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Designed to command Homematic IP radiator thermostats in a Homematic IP system; confirm the exact HmIP-WTH-2 variant, frame and power option, because related variants differ. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Homematic IP radiator thermostats or compatible heating control",
+      "Adhesive or screw mounting in the interchangeable frame, or optional desk stand",
+      "Batteries or the manufacturer 230 V power-supply option for brand switches"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend this wall thermostat if you want room temperature and humidity measured where people actually sit, rather than at the radiator.",
+      "recommendation": "We recommend this wall thermostat if you want room temperature and humidity measured where people actually sit, rather than at the radiator. We would choose radiator-only control instead for a single simple room.",
+      "bestFor": [
+        "Rooms where radiator temperature misreads comfort",
+        "Users who also want humidity visibility"
+      ],
+      "notFor": [
+        "Homes without Homematic IP heating devices",
+        "Users who want a wired thermostat as standard"
+      ]
+    },
+    "strengths": [
+      "Measures temperature and humidity at the wall",
+      "Dial adjustment in 0.5 degree steps plus app control",
+      "Battery wireless placement with no wiring"
+    ],
+    "considerations": [
+      "Exact variant features and power options vary",
+      "Needs compatible heating devices to control",
+      "Frame and mounting choice must be checked"
+    ],
+    "faqs": [
+      {
+        "question": "What does it measure?",
+        "answer": "Room temperature and humidity, while sending commands to Homematic IP radiator thermostats."
+      },
+      {
+        "question": "Does it need wiring?",
+        "answer": "No. It is battery powered and wireless, with an optional manufacturer power supply for some switch frames."
+      },
+      {
+        "question": "How is temperature adjusted?",
+        "answer": "By the dial in 0.5 degree steps, in the app, or by voice in a configured system."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Sensors",
+        "value": "Temperature and humidity"
+      },
+      {
+        "label": "Adjustment",
+        "value": "Dial in 0.5 degree steps and app control"
+      },
+      {
+        "label": "Heating profiles",
+        "value": "3 profiles, 13 changes per day"
+      },
+      {
+        "label": "Mounting",
+        "value": "Adhesive or screw mounting; Size 55 frame integration"
+      },
+      {
+        "label": "Power",
+        "value": "Battery wireless operation; optional 230 V manufacturer power supply"
+      },
+      {
+        "label": "Open-window detection",
+        "value": "Supported in a configured heating system"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Homematic IP Wall Thermostat with Humidity Sensor",
+        "url": "https://homematic-ip.com/en/product/wall-thermostat-humidity-sensor",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://homematic-ip.com/sites/default/files/styles/large/public/images/156669a0_hmip-wth-1_v.png.webp",
+      "alt": "Homematic IP Wall Thermostat with Humidity Sensor",
+      "sourceUrl": "https://homematic-ip.com/en/product/wall-thermostat-humidity-sensor"
+    }
+  },
+  {
+    "slug": "homematic-ip-floor-heating-controller",
+    "title": "Homematic IP Floor Heating Controller",
+    "brandSlug": "homematic-ip",
+    "productTypeSlug": "smart-thermostat",
+    "modelNumber": "Floor Heating Controller",
+    "summary": "We recommend a Homematic IP floor heating controller only once the exact channel variant is confirmed for your water-based underfloor heating. We would choose the 8-channel version for up to eight circuits and the 12-channel version for larger manifolds, rather than buying the generic listing blind.",
+    "ecosystems": [],
+    "protocols": [
+      "Homematic IP wireless"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "The basic listing does not state a channel count. Official motorised versions include 8-channel and 12-channel models; confirm zones, valve drives, wall thermostats and cooling requirements for the exact variant before purchase. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Water-based underfloor or surface heating with motorised valve drives",
+      "Compatible Homematic IP wall thermostats",
+      "Access Point or Home Control Unit for app operation, or standalone pairing where the variant supports it",
+      "Suitable manifold space and power supply for the exact variant"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend a Homematic IP floor heating controller only once the exact channel variant is confirmed for your water-based underfloor heating.",
+      "recommendation": "We recommend a Homematic IP floor heating controller only once the exact channel variant is confirmed for your water-based underfloor heating. We would choose the 8-channel version for up to eight circuits and the 12-channel version for larger manifolds, rather than buying the generic listing blind.",
+      "bestFor": [
+        "Water-based underfloor heating zones",
+        "Homes already using Homematic IP heating control"
+      ],
+      "notFor": [
+        "Electric underfloor heating",
+        "Buyers who cannot confirm the channel variant"
+      ]
+    },
+    "strengths": [
+      "Stepless control with automatic hydraulic balancing",
+      "Heating and cooling profiles on official motorised versions",
+      "Zone control matched to 8 or 12 circuits depending on variant"
+    ],
+    "considerations": [
+      "Generic listing hides the channel count",
+      "Cooling needs a suitable system and may need additional components",
+      "Installation is manifold work, not a plug-in job"
+    ],
+    "faqs": [
+      {
+        "question": "Which version should I buy?",
+        "answer": "Count your heating circuits first: official motorised versions cover up to 8 or up to 12 zones, and the exact variant must match."
+      },
+      {
+        "question": "Is it for electric underfloor heating?",
+        "answer": "No. The official versions described here are for water-based underfloor and surface heating with motorised valve drives."
+      },
+      {
+        "question": "Can it cool as well as heat?",
+        "answer": "Official versions list heating and cooling profiles, but cooling requires a suitable system and may need extra components."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Heating type",
+        "value": "Water-based underfloor and surface heating"
+      },
+      {
+        "label": "Variants",
+        "value": "Official 8-channel and 12-channel motorised versions; exact variant must be confirmed"
+      },
+      {
+        "label": "Control",
+        "value": "Stepless/continuous control with automatic hydraulic balancing"
+      },
+      {
+        "label": "Profiles",
+        "value": "Up to 6 profiles (3 heating, 3 cooling) and 13 changes per day on official versions"
+      },
+      {
+        "label": "Zone capacity",
+        "value": "Up to 8 or up to 12 zones depending on variant"
+      },
+      {
+        "label": "Operation",
+        "value": "Standalone with wall thermostat or via Access Point and app, variant dependent"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Homematic IP Floor Heating Controller - 12 Channels Motorised",
+        "url": "https://homematic-ip.com/en/product/floor-heating-controller-12-channels-motorised",
+        "official": true
+      },
+      {
+        "title": "Homematic IP Floor Heating Controller - 8 Channels Motorised",
+        "url": "https://homematic-ip.com/en/product/floor-heating-controller-8-channels-motorised",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://homematic-ip.com/sites/default/files/styles/webp_hd_480/public/images/161656a0_hmip-falmot-c8_lu.png.webp",
+      "alt": "Homematic IP Floor Heating Controller",
+      "sourceUrl": "https://homematic-ip.com/en/product/floor-heating-controller-8-channels-motorised"
+    }
+  },
+  {
+    "slug": "homematic-ip-window-door-contact-optical-plus",
+    "title": "Homematic IP Window and Door Contact - Optical Plus",
+    "brandSlug": "homematic-ip",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "HmIP-SWDO-PL",
+    "summary": "We recommend the Optical Plus contact if you want long battery life and reliable open/closed status for heating and alarm routines. We would choose the Magnetic contact instead if you prefer a magnet-based sensor or standalone pairing options.",
+    "ecosystems": [],
+    "protocols": [
+      "Homematic IP wireless"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Needs a Homematic IP hub and app for status, heating and alarm functions described; confirm mounting surface and the exact HmIP-SWDO-PL variant. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Homematic IP Access Point or Home Control Unit and app",
+      "Suitable window or door frame for optical detection",
+      "Batteries as specified for the exact variant"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend the Optical Plus contact if you want long battery life and reliable open/closed status for heating and alarm routines.",
+      "recommendation": "We recommend the Optical Plus contact if you want long battery life and reliable open/closed status for heating and alarm routines. We would choose the Magnetic contact instead if you prefer a magnet-based sensor or standalone pairing options.",
+      "bestFor": [
+        "Ventilation-aware radiator heating",
+        "Alarm routines with a Homematic IP siren"
+      ],
+      "notFor": [
+        "Homes without a Homematic IP hub",
+        "Users wanting a standalone contact"
+      ]
+    },
+    "strengths": [
+      "Manufacturer typical battery life of 7 years in normal window use",
+      "App status even when away from home",
+      "Lowers radiator temperature during ventilation and restores it on closing"
+    ],
+    "considerations": [
+      "Hub required for the described system functions",
+      "Optical alignment and frame fit must be checked",
+      "Long battery figures are manufacturer typical values"
+    ],
+    "faqs": [
+      {
+        "question": "How does it detect opening?",
+        "answer": "Optically, reporting opening and closing to the Homematic IP app."
+      },
+      {
+        "question": "How long do the batteries last?",
+        "answer": "The manufacturer states typically 7 years with normal window use, and up to 15 years for rarely opened security use."
+      },
+      {
+        "question": "What happens when a window opens?",
+        "answer": "In a configured system it can lower radiator temperature during ventilation and trigger an alarm siren in protection mode."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Detection",
+        "value": "Optical open/closed detection"
+      },
+      {
+        "label": "Battery life",
+        "value": "Typically 7 years normal use; up to 15 years rarely opened, per manufacturer"
+      },
+      {
+        "label": "Power",
+        "value": "Two batteries"
+      },
+      {
+        "label": "Heating function",
+        "value": "Ventilation temperature reduction with Homematic IP radiator thermostats"
+      },
+      {
+        "label": "Alarm function",
+        "value": "Can trigger a Homematic IP alarm siren such as HmIP-ASIR-2"
+      },
+      {
+        "label": "Status",
+        "value": "Open/closed status in the app"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Homematic IP Window and Door Contact - Optical Plus",
+        "url": "https://homematic-ip.com/en/product/window-and-door-contact-optical-plus",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://b2b.bioledex.de/images/product_images/popup_images/homematic_158603a0_4047976586035.jpg",
+      "alt": "Homematic IP Window and Door Contact - Optical Plus",
+      "sourceUrl": "https://homematic-ip.com/en/product/window-and-door-contact-optical-plus"
+    }
+  },
+  {
+    "slug": "homematic-ip-window-door-contact-magnetic",
+    "title": "Homematic IP Window and Door Contact - Magnetic",
+    "brandSlug": "homematic-ip",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "HmIP-SWDM",
+    "summary": "We recommend the Magnetic contact if you want simple open/closed sensing for heating setback and alarm routines, including standalone pairing with compatible thermostats. We would choose Optical Plus instead for its longer stated battery life.",
+    "ecosystems": [],
+    "protocols": [
+      "Homematic IP wireless"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Confirm magnet alignment on your frame. Standalone pairing is described with specific Homematic IP thermostats; app status and alarm functions need a hub. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Window or door frame suitable for sensor and magnet alignment",
+      "Optional Access Point or Home Control Unit and app",
+      "Compatible thermostat for standalone pairing"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend the Magnetic contact if you want simple open/closed sensing for heating setback and alarm routines, including standalone pairing with compatible thermostats.",
+      "recommendation": "We recommend the Magnetic contact if you want simple open/closed sensing for heating setback and alarm routines, including standalone pairing with compatible thermostats. We would choose Optical Plus instead for its longer stated battery life.",
+      "bestFor": [
+        "Heating ventilation setback",
+        "Door and window alarm routines"
+      ],
+      "notFor": [
+        "Frames where magnet alignment is impossible",
+        "Users prioritising maximum battery life"
+      ]
+    },
+    "strengths": [
+      "Magnetic open/closed detection with app status",
+      "Standalone or hub-based operation options",
+      "Triggers heating setback and alarm siren in configured systems"
+    ],
+    "considerations": [
+      "Two-part alignment must be maintained",
+      "App features need a hub",
+      "Exact standalone pairings are model specific"
+    ],
+    "faqs": [
+      {
+        "question": "How does it work?",
+        "answer": "A magnetic contact detects opening and closing and reports status in the app in a hub-based system."
+      },
+      {
+        "question": "Can it work without a hub?",
+        "answer": "Yes, the manufacturer describes standalone combination with specific Homematic IP radiator and wall thermostats."
+      },
+      {
+        "question": "What else can it trigger?",
+        "answer": "Radiator temperature reduction during ventilation and an alarm siren in protection mode."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Detection",
+        "value": "Magnetic open/closed contact"
+      },
+      {
+        "label": "Operation",
+        "value": "Standalone with compatible thermostats or via Access Point and app"
+      },
+      {
+        "label": "Heating function",
+        "value": "Ventilation temperature reduction with radiator thermostats"
+      },
+      {
+        "label": "Alarm function",
+        "value": "Can trigger a Homematic IP alarm siren"
+      },
+      {
+        "label": "Status",
+        "value": "Open/closed status in the app"
+      },
+      {
+        "label": "Mounting",
+        "value": "Sensor and magnet on window or door frame"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Homematic IP Window and Door Contact - Magnetic",
+        "url": "https://homematic-ip.com/en/product/windowdoor-contact-magnet",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://b2b.bioledex.de/images/product_images/popup_images/homematic_158603a0_4047976586035.jpg",
+      "alt": "Homematic IP window and door contact (official product image)",
+      "sourceUrl": "https://homematic-ip.com/en/product/windowdoor-contact-magnet"
+    }
+  },
+  {
+    "slug": "homematic-ip-motion-detector-indoor",
+    "title": "Homematic IP Motion Detector with Brightness Sensor - Indoor",
+    "brandSlug": "homematic-ip",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "HmIP-SMI",
+    "summary": "We recommend the indoor motion detector if you want light switching and optional alarm triggering that also reacts to brightness. We would choose the outdoor model instead for exposed locations.",
+    "ecosystems": [],
+    "protocols": [
+      "Homematic IP wireless"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Needs a Homematic IP system for app configuration and routines; confirm detection area, mounting position and the exact indoor variant. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Homematic IP Access Point or Home Control Unit and app",
+      "Wall, ceiling or corner mounting position",
+      "Batteries as specified for the exact variant"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend the indoor motion detector if you want light switching and optional alarm triggering that also reacts to brightness.",
+      "recommendation": "We recommend the indoor motion detector if you want light switching and optional alarm triggering that also reacts to brightness. We would choose the outdoor model instead for exposed locations.",
+      "bestFor": [
+        "Hallway and room light automation",
+        "Indoor alarm routines"
+      ],
+      "notFor": [
+        "Outdoor or wet locations",
+        "Homes without a Homematic IP hub"
+      ]
+    },
+    "strengths": [
+      "Detection up to 12 m with angle up to 105 degrees",
+      "Brightness sensor for dusk, dawn and cloudy conditions",
+      "Alarm can trigger by direct device communication without internet"
+    ],
+    "considerations": [
+      "Indoor use only",
+      "Placement determines real coverage",
+      "App configuration needs the Homematic IP system"
+    ],
+    "faqs": [
+      {
+        "question": "What range does it cover?",
+        "answer": "The manufacturer states detection up to 12 m at an angle up to 105 degrees."
+      },
+      {
+        "question": "Why the brightness sensor?",
+        "answer": "So lights can switch only when it is dark, at dusk or dawn, or on cloudy days."
+      },
+      {
+        "question": "Does the alarm need internet?",
+        "answer": "No. Direct device communication can trigger the alarm even if the internet connection is inactive."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Detection range",
+        "value": "Up to 12 m"
+      },
+      {
+        "label": "Detection angle",
+        "value": "Up to 105 degrees"
+      },
+      {
+        "label": "Sensors",
+        "value": "Motion and brightness"
+      },
+      {
+        "label": "Mounting",
+        "value": "Wall, ceiling or corner"
+      },
+      {
+        "label": "Power",
+        "value": "Battery powered, wireless"
+      },
+      {
+        "label": "Alarm",
+        "value": "Optional alarm and push notification in protection mode"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Homematic IP Motion Detector with Brightness Sensor - Indoor",
+        "url": "https://homematic-ip.com/en/product/motion-detector-brightness-sensor-indoor",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://smarthome-start.de/wp-content/uploads/2026/06/homematic-ip-hmip-smi.jpg",
+      "alt": "Homematic IP Motion Detector with Brightness Sensor - Indoor",
+      "sourceUrl": "https://homematic-ip.com/en/product/motion-detector-brightness-sensor-indoor"
+    }
+  },
+  {
+    "slug": "homematic-ip-motion-detector-outdoor",
+    "title": "Homematic IP Motion Detector with Brightness Sensor - Outdoor",
+    "brandSlug": "homematic-ip",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "HmIP-SMO-A",
+    "summary": "We recommend the outdoor motion detector if you want weatherproof movement and brightness sensing for garden or entrance lighting. We would choose the indoor model instead inside the home, where its wider stated angle is more useful.",
+    "ecosystems": [],
+    "protocols": [
+      "Homematic IP wireless"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Confirm the battery HmIP-SMO-A variant rather than a mains-powered outdoor variant, and check mounting, detection area and IP44 placement limits. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Homematic IP Access Point or Home Control Unit and app",
+      "Outdoor mounting position within IP44 limits",
+      "Batteries as specified for the exact variant"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend the outdoor motion detector if you want weatherproof movement and brightness sensing for garden or entrance lighting.",
+      "recommendation": "We recommend the outdoor motion detector if you want weatherproof movement and brightness sensing for garden or entrance lighting. We would choose the indoor model instead inside the home, where its wider stated angle is more useful.",
+      "bestFor": [
+        "Garden and entrance lighting",
+        "Outdoor alarm routines"
+      ],
+      "notFor": [
+        "Indoor rooms",
+        "Locations needing more than IP44 protection"
+      ]
+    },
+    "strengths": [
+      "Weatherproof IP44 housing for outdoor use",
+      "Detection up to 12 m with 360 degree rotatable sensor",
+      "Brightness-based light switching and optional alarm"
+    ],
+    "considerations": [
+      "IP44 is splash protection, not immersion proof",
+      "Battery variant must not be confused with mains variants",
+      "Placement determines real coverage"
+    ],
+    "faqs": [
+      {
+        "question": "Is it weatherproof?",
+        "answer": "It has an IP44 housing and a stated temperature range of -20 to +40 degrees C."
+      },
+      {
+        "question": "What range does it cover?",
+        "answer": "Movement detection up to 12 m, with the sensor rotatable through 360 degrees to aim coverage."
+      },
+      {
+        "question": "Does it need mains power?",
+        "answer": "The HmIP-SMO-A described here is battery powered and wireless; do not confuse it with mains outdoor variants."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Detection range",
+        "value": "Up to 12 m"
+      },
+      {
+        "label": "Sensor adjustment",
+        "value": "Rotatable 360 degrees"
+      },
+      {
+        "label": "Protection rating",
+        "value": "IP44"
+      },
+      {
+        "label": "Temperature range",
+        "value": "-20 to +40 degrees C"
+      },
+      {
+        "label": "Sensors",
+        "value": "Motion and brightness"
+      },
+      {
+        "label": "Power",
+        "value": "Battery powered, wireless"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Homematic IP Motion Detector with Brightness Sensor - Outdoor",
+        "url": "https://homematic-ip.com/en/product/motion-detector-brightness-sensor-outdoor",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://cdn.idealo.com/folder/Product/5114/2/5114252/s1_produktbild_max_1/homematic-ip-bewegungsmelder-mit-daemmerungssensor-aussen-hmip-smo.jpg",
+      "alt": "Homematic IP Motion Detector with Brightness Sensor - Outdoor",
+      "sourceUrl": "https://homematic-ip.com/en/product/motion-detector-brightness-sensor-outdoor"
+    }
+  },
+  {
+    "slug": "homematic-ip-smoke-detector",
+    "title": "Homematic IP Smoke Detector",
+    "brandSlug": "homematic-ip",
+    "productTypeSlug": "security-system",
+    "modelNumber": "HmIP-SWSD",
+    "summary": "We recommend the Homematic IP smoke detector if you want networked smoke alarms with app alerts inside a Homematic IP home. We would choose a standalone certified alarm instead if you have no Homematic IP hub and only need local warning.",
+    "ecosystems": [],
+    "protocols": [
+      "Homematic IP wireless"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "App alerts and networking need a Homematic IP system; confirm the exact HmIP-SWSD variant, ceiling placement and local smoke alarm regulations for your home. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Homematic IP Access Point or Home Control Unit and app for alerts",
+      "Ceiling mounting position per local guidance",
+      "No battery changes: permanently installed battery per manufacturer"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend the Homematic IP smoke detector if you want networked smoke alarms with app alerts inside a Homematic IP home.",
+      "recommendation": "We recommend the Homematic IP smoke detector if you want networked smoke alarms with app alerts inside a Homematic IP home. We would choose a standalone certified alarm instead if you have no Homematic IP hub and only need local warning.",
+      "bestFor": [
+        "Networked smoke warning across rooms",
+        "App alerts when away from home"
+      ],
+      "notFor": [
+        "Homes needing a specific regulated alarm type",
+        "Users without a Homematic IP system who only need local alarms"
+      ]
+    },
+    "strengths": [
+      "Optical scattered-light smoke detection",
+      "Alarm forwarded to up to 40 networked Homematic IP smoke alarms",
+      "Emergency LED lighting and 10-year permanently installed battery per manufacturer"
+    ],
+    "considerations": [
+      "Regulatory suitability must be checked locally",
+      "App alerts depend on the system and connection",
+      "Sealed battery means whole-unit replacement at end of life"
+    ],
+    "faqs": [
+      {
+        "question": "How does it detect smoke?",
+        "answer": "By the optical scattered-light principle, with an integrated loud siren and app alert."
+      },
+      {
+        "question": "Can alarms link together?",
+        "answer": "Yes. The manufacturer states alarms are forwarded to all installed Homematic IP smoke alarms, up to 40 networked devices."
+      },
+      {
+        "question": "Do I change batteries?",
+        "answer": "No. A permanently installed battery with a stated 10-year service life is fitted."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Detection",
+        "value": "Optical scattered-light principle"
+      },
+      {
+        "label": "Networking",
+        "value": "Up to 40 Homematic IP smoke alarms"
+      },
+      {
+        "label": "Battery",
+        "value": "Permanently installed, 10-year service life per manufacturer"
+      },
+      {
+        "label": "Alert",
+        "value": "Integrated siren plus app smartphone alert"
+      },
+      {
+        "label": "Emergency lighting",
+        "value": "Integrated LED lighting"
+      },
+      {
+        "label": "Quality mark",
+        "value": "Q-Label per manufacturer"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Homematic IP Smoke Alarm",
+        "url": "https://homematic-ip.com/en/product/smoke-alarm-q-label",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://homematic-ip.com/sites/default/files/styles/webp_hd_992/public/images/156587a0_hmip-swsd-2_ts.png.webp",
+      "alt": "Homematic IP Smoke Detector",
+      "sourceUrl": "https://homematic-ip.com/en/product/smoke-alarm-q-label"
+    }
+  },
+  {
+    "slug": "homematic-ip-water-sensor",
+    "title": "Homematic IP Water Sensor",
+    "brandSlug": "homematic-ip",
+    "productTypeSlug": "leak-detector",
+    "modelNumber": "HmIP-SWD",
+    "summary": "We recommend the water sensor if you want early leak warning near washing machines, dishwashers and pipes, with both a local siren and app alerts. We would choose a sensor with an automatic shut-off valve instead if you need water stopped, not just reported.",
+    "ecosystems": [],
+    "protocols": [
+      "Homematic IP wireless"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Needs a Homematic IP hub and app for push alerts and siren pairing; confirm placement on the floor surface and trigger settings for moisture versus standing water. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Homematic IP Access Point or Home Control Unit and app",
+      "Flat placement near pipes or appliances",
+      "Optional Homematic IP alarm siren for house-wide alarm"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend the water sensor if you want early leak warning near washing machines, dishwashers and pipes, with both a local siren and app alerts.",
+      "recommendation": "We recommend the water sensor if you want early leak warning near washing machines, dishwashers and pipes, with both a local siren and app alerts. We would choose a sensor with an automatic shut-off valve instead if you need water stopped, not just reported.",
+      "bestFor": [
+        "Laundry and kitchen leak warning",
+        "Homes wanting app alerts plus a local siren"
+      ],
+      "notFor": [
+        "Users needing automatic water shut-off",
+        "Locations where the sensor cannot sit on the floor"
+      ]
+    },
+    "strengths": [
+      "Detects dampness and water from 1.5 mm with separate probes",
+      "Integrated siren, app push and tamper/incline detection",
+      "Configurable moisture, water or combined triggering"
+    ],
+    "considerations": [
+      "It reports leaks; it does not stop water",
+      "Push alerts depend on hub and connection",
+      "Probe contact with the floor matters"
+    ],
+    "faqs": [
+      {
+        "question": "What does it detect?",
+        "answer": "Increasing dampness with measuring probes and standing water from 1.5 mm with a further probe."
+      },
+      {
+        "question": "How are you alerted?",
+        "answer": "By the integrated siren and app push notifications, and optionally a paired alarm siren."
+      },
+      {
+        "question": "Can it detect tampering?",
+        "answer": "Yes. An incline sensor reports movement of the device."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Moisture detection",
+        "value": "Three measuring probes for dampness"
+      },
+      {
+        "label": "Water detection",
+        "value": "Water level from 1.5 mm"
+      },
+      {
+        "label": "Alert",
+        "value": "Integrated siren and app push notifications"
+      },
+      {
+        "label": "Tamper detection",
+        "value": "Incline sensor"
+      },
+      {
+        "label": "Trigger options",
+        "value": "Moisture only, water only, or both"
+      },
+      {
+        "label": "Placement",
+        "value": "Near pipes, dishwasher or washing machine; spring-mounted probes for sloping floors"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Homematic IP Water Sensor",
+        "url": "https://homematic-ip.com/en/product/water-sensor",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.beleuchtung-mit-led.de/images/product_images/info_images/homematic_151694a0_4047976516940_5.jpg",
+      "alt": "Homematic IP Water Sensor",
+      "sourceUrl": "https://homematic-ip.com/en/product/water-sensor"
+    }
+  },
+  {
+    "slug": "homematic-ip-alarm-siren",
+    "title": "Homematic IP Alarm Siren",
+    "brandSlug": "homematic-ip",
+    "productTypeSlug": "security-system",
+    "modelNumber": "HmIP-ASIR-2",
+    "summary": "We recommend the alarm siren if you already use Homematic IP contacts, motion detectors or smoke alarms and want a loud house-wide warning. We would choose a full alarm system instead if you need monitored response or entry delays beyond this ecosystem.",
+    "ecosystems": [],
+    "protocols": [
+      "Homematic IP wireless"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Needs compatible Homematic IP trigger devices and app configuration; confirm indoor or outdoor placement, power arrangement and exact HmIP-ASIR-2 variant before relying on weatherproof claims. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Homematic IP Access Point or Home Control Unit and app",
+      "Compatible trigger devices such as contacts or motion detectors",
+      "Visible mounting position out of easy reach"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend the alarm siren if you already use Homematic IP contacts, motion detectors or smoke alarms and want a loud house-wide warning.",
+      "recommendation": "We recommend the alarm siren if you already use Homematic IP contacts, motion detectors or smoke alarms and want a loud house-wide warning. We would choose a full alarm system instead if you need monitored response or entry delays beyond this ecosystem.",
+      "bestFor": [
+        "House-wide audible and visual alarm",
+        "Homes with Homematic IP security sensors"
+      ],
+      "notFor": [
+        "Users needing professional monitoring",
+        "Homes without Homematic IP sensors"
+      ]
+    },
+    "strengths": [
+      "Loud acoustic alarm with two bright LED signal lights",
+      "Configurable signal type and duration in the app",
+      "Tamper contact and alarm triggering without internet by direct communication"
+    ],
+    "considerations": [
+      "Only as good as the sensors paired with it",
+      "Outdoor suitability depends on the exact variant",
+      "No monitored response service is included"
+    ],
+    "faqs": [
+      {
+        "question": "What triggers the siren?",
+        "answer": "Paired Homematic IP window and door contacts, motion detectors and smoke detectors in a configured system."
+      },
+      {
+        "question": "Does it work if the internet fails?",
+        "answer": "Yes. The manufacturer states the alarm triggers by direct device communication even if internet or cloud is inactive."
+      },
+      {
+        "question": "Can the alarm signal be adjusted?",
+        "answer": "Yes. Acoustic and visual signal type and duration are configurable in the app."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Alarm",
+        "value": "Loud acoustic alarm plus two LED signal lights"
+      },
+      {
+        "label": "Triggers",
+        "value": "Window/door contacts, motion detectors and smoke detector"
+      },
+      {
+        "label": "Configuration",
+        "value": "Signal type and duration in the app"
+      },
+      {
+        "label": "Tamper protection",
+        "value": "Tamper contact reports disassembly"
+      },
+      {
+        "label": "Offline behaviour",
+        "value": "Alarm triggers without internet by direct device communication"
+      },
+      {
+        "label": "Mounting",
+        "value": "Visible and out of reach per manufacturer guidance"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Homematic IP Alarm Siren",
+        "url": "https://homematic-ip.com/en/product/alarm-siren",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://cdn.idealo.com/folder/Product/5114/2/5114284/s1_produktbild_max/homematic-ip-alarmsirene-hmip-asir.jpg",
+      "alt": "Homematic IP Alarm Siren",
+      "sourceUrl": "https://homematic-ip.com/en/product/alarm-siren"
+    }
+  },
+  {
+    "slug": "homematic-ip-pluggable-switch",
+    "title": "Homematic IP Pluggable Switch",
+    "brandSlug": "homematic-ip",
+    "productTypeSlug": "smart-plug",
+    "modelNumber": "HmIP-PS",
+    "summary": "We recommend the pluggable switch if you want simple app, schedule and voice switching for a plugged appliance. We would choose the Switch and Meter instead if you also want energy measurement.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Homematic IP wireless"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Confirm the exact variant, socket type and maximum load before connecting any appliance; current anthracite variants differ from the original HmIP-PS. A Homematic IP hub is needed for app and voice control. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible mains socket for the exact variant",
+      "Homematic IP Access Point or Home Control Unit and app",
+      "Appliance within the variant load limit"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend the pluggable switch if you want simple app, schedule and voice switching for a plugged appliance.",
+      "recommendation": "We recommend the pluggable switch if you want simple app, schedule and voice switching for a plugged appliance. We would choose the Switch and Meter instead if you also want energy measurement.",
+      "bestFor": [
+        "Simple appliance switching and schedules",
+        "Extending Homematic IP wireless range"
+      ],
+      "notFor": [
+        "Users who want energy metering",
+        "Loads near or above the variant limit"
+      ]
+    },
+    "strengths": [
+      "App, device button and voice switching",
+      "Schedules and scenes",
+      "Optional wireless range extender/router function"
+    ],
+    "considerations": [
+      "No energy metering",
+      "Load limits vary by variant and must be checked",
+      "Socket type is region specific"
+    ],
+    "faqs": [
+      {
+        "question": "Does it measure energy use?",
+        "answer": "No. Choose the Homematic IP Pluggable Switch and Meter for consumption measurement."
+      },
+      {
+        "question": "What load can it switch?",
+        "answer": "Check the exact variant: the manufacturer FAQ for the anthracite version states 2,990 W resistive, and limits differ by version."
+      },
+      {
+        "question": "Can it extend wireless range?",
+        "answer": "Yes. It can act as an optional wireless range extender/router in the system."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Control",
+        "value": "App, device push-button and voice in a configured system"
+      },
+      {
+        "label": "Schedules",
+        "value": "Schedules and scenes"
+      },
+      {
+        "label": "Maximum switching power",
+        "value": "2,990 W resistive per manufacturer FAQ for the anthracite variant; exact variant limit must be checked"
+      },
+      {
+        "label": "Supply",
+        "value": "230 V / 50 Hz on the anthracite variant"
+      },
+      {
+        "label": "Standby consumption",
+        "value": "Under 0.3 W on the anthracite variant"
+      },
+      {
+        "label": "Protection rating",
+        "value": "IP20"
+      },
+      {
+        "label": "Radio band",
+        "value": "868.0-868.6 / 869.4-869.65 MHz"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Homematic IP Pluggable Switch - Anthracite",
+        "url": "https://homematic-ip.com/en/product/pluggable-switch-anthracite",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://homematic-ip.com/sites/default/files/styles/webp_hd_992/public/images/161613a0_hmip-ps-2-a_v.png.webp",
+      "alt": "Homematic IP Pluggable Switch",
+      "sourceUrl": "https://homematic-ip.com/en/product/pluggable-switch-anthracite"
+    }
+  },
+  {
+    "slug": "homematic-ip-pluggable-switch-and-meter",
+    "title": "Homematic IP Pluggable Switch and Meter",
+    "brandSlug": "homematic-ip",
+    "productTypeSlug": "smart-plug",
+    "modelNumber": "HmIP-PSM",
+    "summary": "We recommend the Switch and Meter if you want appliance switching plus energy, voltage, current and power measurement in the Homematic IP app. We would choose the plain pluggable switch instead if metering does not matter.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Homematic IP wireless"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Confirm exact variant, socket type and load type: manufacturer limits include 13 A maximum, up to 3 kW resistive, lower limits for LED lamps with internal ballast and electric radiators. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible mains socket for the exact variant",
+      "Homematic IP Access Point or Home Control Unit and app",
+      "Appliance within the stated load limits"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend the Switch and Meter if you want appliance switching plus energy, voltage, current and power measurement in the Homematic IP app.",
+      "recommendation": "We recommend the Switch and Meter if you want appliance switching plus energy, voltage, current and power measurement in the Homematic IP app. We would choose the plain pluggable switch instead if metering does not matter.",
+      "bestFor": [
+        "Energy-aware appliance control",
+        "End-of-cycle notifications for appliances such as washing machines"
+      ],
+      "notFor": [
+        "Loads above the stated limits",
+        "Users who only need basic switching"
+      ]
+    },
+    "strengths": [
+      "Measures energy consumption, voltage, current and power",
+      "App consumption and cost display using your electricity rate",
+      "Overload and temperature protection with automatic switch-off"
+    ],
+    "considerations": [
+      "Load-type limits are stricter than the headline figure",
+      "Socket type is region specific",
+      "Cost figures depend on the rate you enter"
+    ],
+    "faqs": [
+      {
+        "question": "What does it measure?",
+        "answer": "Energy consumption, voltage, current and power, displayed and recorded in the app."
+      },
+      {
+        "question": "What is the maximum load?",
+        "answer": "The manufacturer states 13 A maximum and up to 3 kW resistive, with lower limits for some LED lamps and electric radiators."
+      },
+      {
+        "question": "Can it notify me when an appliance finishes?",
+        "answer": "Yes. A push notification can be sent at the end of an operating cycle based on measured values."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Measurement",
+        "value": "Energy consumption, voltage, current and power"
+      },
+      {
+        "label": "Maximum current",
+        "value": "13 A"
+      },
+      {
+        "label": "Switching capacity",
+        "value": "Up to 3 kW resistive; LED lamps with internal ballast up to 200 W"
+      },
+      {
+        "label": "Protection",
+        "value": "Overload and temperature shutdown"
+      },
+      {
+        "label": "Control",
+        "value": "App, device button, voice and paired buttons/remotes"
+      },
+      {
+        "label": "Range extension",
+        "value": "Optional wireless range extender/router"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Homematic IP Pluggable Switch and Meter",
+        "url": "https://homematic-ip.com/en/produkt/schalt-mess-steckdose",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://homematic-ip.com/sites/default/files/styles/webp_hd_992/public/images/157337a0_hmip-psm-2_v.png.webp",
+      "alt": "Homematic IP Pluggable Switch and Meter",
+      "sourceUrl": "https://homematic-ip.com/en/produkt/schalt-mess-steckdose"
+    }
+  },
+  {
+    "slug": "homematic-ip-pluggable-dimmer",
+    "title": "Homematic IP Pluggable Dimmer",
+    "brandSlug": "homematic-ip",
+    "productTypeSlug": "smart-dimmer",
+    "modelNumber": "HmIP-PDT",
+    "summary": "We recommend the pluggable dimmer if you want trailing-edge dimming for a plug-in lamp without rewiring. We would choose a wired dimmer instead for ceiling lights or loads above its small capacity.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Homematic IP wireless"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Trailing-edge dimming for suitable dimmable LED, halogen and incandescent loads between 3 VA minimum and 80 VA maximum; confirm lamp dimmability, socket type and exact variant. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible mains socket and dimmable lamp within 3-80 VA",
+      "Homematic IP Access Point or central unit and app",
+      "Optional wall switch or remote"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend the pluggable dimmer if you want trailing-edge dimming for a plug-in lamp without rewiring.",
+      "recommendation": "We recommend the pluggable dimmer if you want trailing-edge dimming for a plug-in lamp without rewiring. We would choose a wired dimmer instead for ceiling lights or loads above its small capacity.",
+      "bestFor": [
+        "Plug-in lamp dimming without rewiring",
+        "Voice and schedule control of a table or floor lamp"
+      ],
+      "notFor": [
+        "Ceiling light circuits",
+        "Non-dimmable lamps or loads over 80 VA"
+      ]
+    },
+    "strengths": [
+      "Trailing-edge dimming in a plug-in format",
+      "App, wall switch, remote, voice or device control",
+      "Optional range extender/router function"
+    ],
+    "considerations": [
+      "80 VA ceiling is low",
+      "Lamp must be dimmable and within the minimum load",
+      "Socket type is region specific"
+    ],
+    "faqs": [
+      {
+        "question": "Which lamps can it dim?",
+        "answer": "Suitable dimmable LED and energy-saving lamps, halogen and incandescent lamps, within the 3 VA minimum and 80 VA maximum."
+      },
+      {
+        "question": "Does it need a hub?",
+        "answer": "Yes. An Access Point or central unit is required for system setup and use."
+      },
+      {
+        "question": "Is it suitable for ceiling lights?",
+        "answer": "No. It is a plug-in dimmer; choose a wired dimmer for fixed lighting circuits."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Dimming type",
+        "value": "Trailing edge"
+      },
+      {
+        "label": "Minimum load",
+        "value": "3 VA"
+      },
+      {
+        "label": "Maximum switching capacity",
+        "value": "80 VA"
+      },
+      {
+        "label": "Supply",
+        "value": "230 V / 50 Hz; 0.35 A maximum"
+      },
+      {
+        "label": "Standby consumption",
+        "value": "Under 0.4 W"
+      },
+      {
+        "label": "Protection rating",
+        "value": "IP20"
+      },
+      {
+        "label": "Dimensions",
+        "value": "70 x 70 x 39 mm excluding mains plug on the anthracite variant"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Homematic IP Pluggable Dimmer - Anthracite",
+        "url": "https://homematic-ip.com/en/product/pluggable-dimmer-trailing-edge-anthracite",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://homematic-ip.com/sites/default/files/styles/webp_hd_480/public/images/161621a0_hmip-pdt-a_h.png.webp",
+      "alt": "Homematic IP Pluggable Dimmer",
+      "sourceUrl": "https://homematic-ip.com/en/product/pluggable-dimmer-trailing-edge-anthracite"
+    }
+  },
+  {
+    "slug": "homematic-ip-shutter-actuator-flush-mount",
+    "title": "Homematic IP Shutter Actuator - Flush Mount",
+    "brandSlug": "homematic-ip",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "HmIP-FROLL",
+    "summary": "We recommend the flush-mount shutter actuator if you have standard tube motors, a neutral conductor and space in the switch box. We would choose a surface or rail solution instead where wiring or box depth is unsuitable, and use a qualified electrician for mains work.",
+    "ecosystems": [
+      "alexa"
+    ],
+    "protocols": [
+      "Homematic IP wireless"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "For standard tube motors up to the stated 500 VA motor load; a neutral conductor is required. Operation needs a Homematic IP Access Point, central unit or partner solution, and local push-buttons can be wired. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified electrician for mains installation",
+      "Flush-mounted or surface junction box with neutral conductor",
+      "Standard tube motor within load limits",
+      "Homematic IP Access Point or central unit and app"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend the flush-mount shutter actuator if you have standard tube motors, a neutral conductor and space in the switch box.",
+      "recommendation": "We recommend the flush-mount shutter actuator if you have standard tube motors, a neutral conductor and space in the switch box. We would choose a surface or rail solution instead where wiring or box depth is unsuitable, and use a qualified electrician for mains work.",
+      "bestFor": [
+        "Automated shutters and awnings",
+        "Sunrise/sunset and week-profile control"
+      ],
+      "notFor": [
+        "Homes without a neutral conductor at the switch",
+        "Motors above the stated load limit"
+      ]
+    },
+    "strengths": [
+      "Automatic calibration drive",
+      "Week profiles plus sunrise and sunset control",
+      "Two local push-buttons via screwless clamps"
+    ],
+    "considerations": [
+      "Mains wiring work",
+      "Neutral conductor and box space are mandatory",
+      "Protection functions need app and additional components"
+    ],
+    "faqs": [
+      {
+        "question": "What motors does it suit?",
+        "answer": "Standard tube motors, within the manufacturer maximum switching capacity of 500 VA motor load."
+      },
+      {
+        "question": "Is a neutral conductor needed?",
+        "answer": "Yes. The manufacturer datasheet states a neutral conductor is required for installation."
+      },
+      {
+        "question": "Can I still use wall buttons?",
+        "answer": "Yes. Two standard push-buttons can be connected via screwless clamps for local operation."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Supply",
+        "value": "230 V / 50 Hz"
+      },
+      {
+        "label": "Maximum switching capacity",
+        "value": "500 VA motor load"
+      },
+      {
+        "label": "Standby consumption",
+        "value": "0.2 W"
+      },
+      {
+        "label": "Protection rating",
+        "value": "IP20"
+      },
+      {
+        "label": "Dimensions",
+        "value": "54 x 33 x 41 mm"
+      },
+      {
+        "label": "Weight",
+        "value": "40 g"
+      },
+      {
+        "label": "Radio band",
+        "value": "868.0-868.6 / 869.4-869.65 MHz; typical open-area range 180 m"
+      }
+    ],
+    "sources": [
+      {
+        "title": "eQ-3 Homematic IP Shutter Actuator Datasheet",
+        "url": "https://www.eq-3.com/Downloads/eq3/downloads_produktkatalog/homematic_ip/pdb/en/HmIP-FROLL_151347A0_datasheet_V1.3.pdf",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://media.elv.com/pdmain/151347_w09_ip.jpg",
+      "alt": "Homematic IP Shutter Actuator - Flush Mount",
+      "sourceUrl": "https://www.eq-3.com/Downloads/eq3/downloads_produktkatalog/homematic_ip/pdb/en/HmIP-FROLL_151347A0_datasheet_V1.3.pdf"
+    }
+  },
+  {
+    "slug": "homematic-ip-door-lock-drive-pro",
+    "title": "Homematic IP Door Lock Drive - Pro",
+    "brandSlug": "homematic-ip",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "Door Lock Drive - pro",
+    "summary": "We recommend the Door Lock Drive - Pro if your cylinder meets the manufacturer requirements and you want app, keypad, remote and automatic locking without replacing the cylinder. We would choose a full smart cylinder instead if your door hardware does not meet those measurements.",
+    "ecosystems": [],
+    "protocols": [
+      "Homematic IP wireless"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Cannot operate alone: an Access Point or Central Control Unit is required. The cylinder needs an emergency/danger function, suitable inside protrusion and key projection; confirm every measurement before buying. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Homematic IP Access Point or Central Control Unit and app",
+      "Cylinder with emergency/danger function meeting manufacturer measurements",
+      "4 x AA batteries",
+      "Adhesive or clamp mounting on the inside of the door"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend the Door Lock Drive - Pro if your cylinder meets the manufacturer requirements and you want app, keypad, remote and automatic locking without replacing the cylinder.",
+      "recommendation": "We recommend the Door Lock Drive - Pro if your cylinder meets the manufacturer requirements and you want app, keypad, remote and automatic locking without replacing the cylinder. We would choose a full smart cylinder instead if your door hardware does not meet those measurements.",
+      "bestFor": [
+        "Retrofit smart locking for renters",
+        "Timed access profiles for household members"
+      ],
+      "notFor": [
+        "Doors whose cylinder measurements do not fit",
+        "Users wanting a standalone lock with no hub"
+      ]
+    },
+    "strengths": [
+      "Lock, unlock and latch opening by app, keypad, remote or voice",
+      "Position, vibration and door-status sensing with tamper reporting",
+      "Retrofit mounting, generally without cylinder replacement"
+    ],
+    "considerations": [
+      "Cylinder measurements are strict",
+      "Hub required",
+      "Outside key use depends on the emergency/danger cylinder"
+    ],
+    "faqs": [
+      {
+        "question": "Does it replace my cylinder?",
+        "answer": "Generally no. It retrofits onto the existing cylinder if the manufacturer measurements and emergency/danger function are met."
+      },
+      {
+        "question": "Can it work without a hub?",
+        "answer": "No. An Access Point or Central Control Unit is required."
+      },
+      {
+        "question": "How long do batteries last?",
+        "answer": "The manufacturer states typical battery life of up to 1.5 years from 4 x AA batteries."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Power",
+        "value": "4 x AA batteries; typical life up to 1.5 years"
+      },
+      {
+        "label": "Protection rating",
+        "value": "IP20"
+      },
+      {
+        "label": "Sensors",
+        "value": "Position, vibration and door status"
+      },
+      {
+        "label": "Access control",
+        "value": "Individual profiles and permissions by weekday and time"
+      },
+      {
+        "label": "Mounting",
+        "value": "Adhesive or clamp mounting"
+      },
+      {
+        "label": "Cylinder requirement",
+        "value": "Emergency/danger function; inside protrusion ideally 0-9 mm beyond inside fitting"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Homematic IP Door Lock Drive - Pro",
+        "url": "https://homematic-ip.com/en/product/door-lock-drive-pro",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://homematic-ip.com/sites/default/files/styles/webp_hd_992/public/images/161671a0_hmip-dlp_v.png.webp",
+      "alt": "Homematic IP Door Lock Drive - Pro",
+      "sourceUrl": "https://homematic-ip.com/en/product/door-lock-drive-pro"
+    }
+  }
+]

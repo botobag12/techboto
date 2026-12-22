@@ -1,0 +1,1196 @@
+[
+  {
+    "slug": "era-protect-hub",
+    "title": "ERA Protect Hub",
+    "brandSlug": "era",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "SALPRWHHUB",
+    "summary": "We recommend the ERA Protect Hub as the centre of an ERA Protect alarm where up to 96 wireless accessories and ERA cameras should share one app. We would choose a different alarm platform instead if you need open-protocol sensors, because ERA accessories use a proprietary link to this hub.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Ethernet",
+      "Wi-Fi 2.4 GHz",
+      "868 MHz"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "ERA states the hub supports up to 96 wireless accessories, connects by Ethernet to the router, and uses a proprietary 868 MHz signal for alarm sensors while cameras use 2.4 GHz Wi-Fi. The built-in SIM backup and longer logs depend on an ERA Cover Plan; without a plan an internet outage stops app communication. ERA lists Amazon Echo arm and disarm control and Google Nest Audio integration, not every voice device. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Ethernet connection to the router",
+      "Mains power with built-in battery backup",
+      "ERA Protect app and account",
+      "ERA Cover Plan if SIM backup or longer logs are required"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our ERA Protect system centre pick",
+      "recommendation": "We recommend the ERA Protect Hub as the centre of an ERA Protect alarm where up to 96 wireless accessories and ERA cameras should share one app. We would choose a different alarm platform instead if you need open-protocol sensors, because ERA accessories use a proprietary link to this hub.",
+      "bestFor": [
+        "Up to 96 ERA wireless accessories",
+        "Cameras and alarm in one app",
+        "Battery and optional SIM backup"
+      ],
+      "notFor": [
+        "Open-protocol sensor expectations",
+        "Homes with no Ethernet at the hub position",
+        "Free SIM backup expectations"
+      ]
+    },
+    "strengths": [
+      "96-accessory capacity",
+      "Internal siren and battery backup",
+      "Alexa and Google integration listed by ERA",
+      "Push notifications for alarm events"
+    ],
+    "considerations": [
+      "SIM backup is subscription-dependent",
+      "Proprietary accessory radio locks you into ERA",
+      "Software support dates in ERA policy should be checked"
+    ],
+    "faqs": [
+      {
+        "question": "How many accessories does the hub support?",
+        "answer": "ERA states up to 96 wireless accessories, plus cameras through the same account and app."
+      },
+      {
+        "question": "Does it work during an internet outage?",
+        "answer": "App communication needs the router connection unless a Cover Plan activates the built-in SIM backup; battery backup covers power cuts."
+      },
+      {
+        "question": "Does it work with Alexa or Google?",
+        "answer": "ERA lists Amazon Echo arm and disarm control and Google Nest Audio integration."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Accessory capacity",
+        "value": "Up to 96 wireless accessories"
+      },
+      {
+        "label": "Accessory radio",
+        "value": "868 MHz proprietary link"
+      },
+      {
+        "label": "Network",
+        "value": "Ethernet RJ45 and Wi-Fi 2.4 GHz per ERA data"
+      },
+      {
+        "label": "Power",
+        "value": "12V DC with 3.7V 3000mAh battery backup"
+      },
+      {
+        "label": "Internal siren",
+        "value": "80dB per ERA data"
+      },
+      {
+        "label": "Dimensions",
+        "value": "150 x 150 x 30mm"
+      }
+    ],
+    "sources": [
+      {
+        "title": "ERA Protect Products official page",
+        "url": "https://www.erahomesecurity.com/security-products/smart-security/era-protect-smart-security/era-protect-products/",
+        "official": true
+      },
+      {
+        "title": "ERA Protect official FAQs",
+        "url": "https://eraprotect.com/pages/faqs",
+        "official": true
+      },
+      {
+        "title": "ERA Protect official brochure",
+        "url": "https://eraprotect.com/cdn/shop/files/ERA_Protect_-_Brochure.pdf?v=12099698683126818941",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.erahomesecurity.com/img/img-uploads/Hub.png.pagespeed.ce.bG8KHQEsTP.png",
+      "alt": "ERA Protect Hub",
+      "sourceUrl": "https://www.erahomesecurity.com/security-products/smart-security/era-protect-smart-security/era-protect-products/"
+    }
+  },
+  {
+    "slug": "era-protect-pir-motion-sensor",
+    "title": "ERA Protect Pet Friendly Motion Sensor",
+    "brandSlug": "era",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "Protect PIR Motion Sensor",
+    "summary": "We recommend the ERA Protect Pet Friendly Motion Sensor for ERA Protect homes with pets up to 25kg that still need room movement detection up to 12m. We would choose door and window contacts instead for entry points, and a camera instead where visual verification matters more than alarm triggering.",
+    "ecosystems": [],
+    "protocols": [
+      "868 MHz"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "It works as part of the ERA Protect alarm system and needs the ERA Protect Hub; alarm accessories use a proprietary 868 MHz link to the hub rather than home Wi-Fi. ERA lists pet immunity up to 25kg, a 90 degree detection zone and tamper protection. Placement height and clear field of view decide reliability, and ERA notes a minimum five-minute cool-down when testing the PIR. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "ERA Protect Hub and app",
+      "Mounting height around 2.3m with a clear field of view",
+      "Adhesive tape or screws for fixing",
+      "Pet weight and climbing habits checked against the 25kg immunity"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our ERA pet-aware room sensor pick",
+      "recommendation": "We recommend the ERA Protect Pet Friendly Motion Sensor for ERA Protect homes with pets up to 25kg that still need room movement detection up to 12m. We would choose door and window contacts instead for entry points, and a camera instead where visual verification matters more than alarm triggering.",
+      "bestFor": [
+        "Homes with pets up to 25kg",
+        "Room movement detection up to 12m",
+        "Tamper-protected wireless sensing"
+      ],
+      "notFor": [
+        "Entry-point detection",
+        "Pets above the stated immunity",
+        "Homes with no ERA Protect Hub"
+      ]
+    },
+    "strengths": [
+      "Pet immunity up to 25kg per ERA",
+      "12m, 90 degree detection zone",
+      "Two-way wireless link to the hub",
+      "Tamper protection"
+    ],
+    "considerations": [
+      "Placement and pet behaviour decide false alarms",
+      "Five-minute test cool-down per ERA",
+      "ERA hub required"
+    ],
+    "faqs": [
+      {
+        "question": "How large a pet can it ignore?",
+        "answer": "ERA lists pet immunity up to 25kg; climbing pets can still enter the detection zone."
+      },
+      {
+        "question": "What range does it cover?",
+        "answer": "ERA lists detection up to 12m with a 90 degree zone."
+      },
+      {
+        "question": "Does it need Wi-Fi?",
+        "answer": "No. It links to the ERA Protect Hub by the proprietary 868 MHz accessory radio."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Detection range",
+        "value": "Up to 12m"
+      },
+      {
+        "label": "Detection zone",
+        "value": "90 degrees"
+      },
+      {
+        "label": "Pet immunity",
+        "value": "Up to 25kg per ERA"
+      },
+      {
+        "label": "Radio",
+        "value": "868 MHz to ERA Protect Hub"
+      },
+      {
+        "label": "Battery",
+        "value": "1 x CR123A 3V lithium"
+      },
+      {
+        "label": "Dimensions",
+        "value": "78 x 51.5 x 35mm"
+      }
+    ],
+    "sources": [
+      {
+        "title": "ERA Protect Products official page",
+        "url": "https://www.erahomesecurity.com/security-products/smart-security/era-protect-smart-security/era-protect-products/",
+        "official": true
+      },
+      {
+        "title": "ERA Protect accessories official data sheet",
+        "url": "https://www.eraeverywhere.com/globalassets/era/era-downloads/era-protect-accessories-datasheet.pdf",
+        "official": true
+      },
+      {
+        "title": "ERA Protect official FAQs",
+        "url": "https://eraprotect.com/pages/faqs",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.erahomesecurity.com/img/img-uploads/PIR.png.pagespeed.ce.mkzUG2BJf_.png",
+      "alt": "ERA Protect Pet Friendly Motion Sensor",
+      "sourceUrl": "https://www.erahomesecurity.com/security-products/smart-security/era-protect-smart-security/era-protect-products/"
+    }
+  },
+  {
+    "slug": "era-protect-door-window-sensor",
+    "title": "ERA Protect Door and Window Sensor",
+    "brandSlug": "era",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "Protect Door/Window Sensor",
+    "summary": "We recommend the ERA Protect Door and Window Sensor for main entrances and accessible windows in an ERA Protect system, because magnetic opening detection with tamper protection and open warnings covers the most likely entry points. We would choose WindowSense instead for suitable PVCu windows where an integrated frame sensor is preferred.",
+    "ecosystems": [],
+    "protocols": [
+      "868 MHz"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "It works as part of the ERA Protect alarm system and needs the ERA Protect Hub; alarm accessories use a proprietary 868 MHz link to the hub rather than home Wi-Fi. ERA lists two-way communication, an LED trigger indicator, tamper protection and fitting on angled frames without the two parts aligning horizontally. Adhesive mounts or screws are used, and the app warns if a door or window is not closed properly when arming. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "ERA Protect Hub and app",
+      "Frame space for sensor and magnet",
+      "Adhesive mounts or screws",
+      "Gap and alignment checked before final fixing"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our ERA entry-point contact pick",
+      "recommendation": "We recommend the ERA Protect Door and Window Sensor for main entrances and accessible windows in an ERA Protect system, because magnetic opening detection with tamper protection and open warnings covers the most likely entry points. We would choose WindowSense instead for suitable PVCu windows where an integrated frame sensor is preferred.",
+      "bestFor": [
+        "Main doors and accessible windows",
+        "Open warnings when arming",
+        "Angled frames"
+      ],
+      "notFor": [
+        "Integrated PVCu window sensing",
+        "Homes with no ERA Protect Hub",
+        "Frames with no sensor or magnet space"
+      ]
+    },
+    "strengths": [
+      "Two-way wireless with LED confirmation",
+      "Tamper protection",
+      "Fits angled frames per ERA",
+      "Not-closed warnings in the app"
+    ],
+    "considerations": [
+      "Alignment and gap decide reliability",
+      "Battery replacement is a maintenance task",
+      "ERA hub required"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need Wi-Fi?",
+        "answer": "No. It links to the ERA Protect Hub by the proprietary 868 MHz accessory radio."
+      },
+      {
+        "question": "Can it fit angled frames?",
+        "answer": "ERA states the parts need not align horizontally and it fits angled frames."
+      },
+      {
+        "question": "What if a door is left open?",
+        "answer": "ERA lists a warning if a door or window is not closed properly when arming."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Sensing",
+        "value": "Magnetic door and window opening detection"
+      },
+      {
+        "label": "Radio",
+        "value": "868 MHz to ERA Protect Hub"
+      },
+      {
+        "label": "Battery",
+        "value": "CR123A 3V lithium"
+      },
+      {
+        "label": "Sensor dimensions",
+        "value": "69.5 x 21.2 x 19.5mm"
+      },
+      {
+        "label": "Magnet dimensions",
+        "value": "34.5 x 10 x 13.2mm"
+      },
+      {
+        "label": "Protection",
+        "value": "Tamper protection and LED trigger indicator"
+      }
+    ],
+    "sources": [
+      {
+        "title": "ERA Protect Products official page",
+        "url": "https://www.erahomesecurity.com/security-products/smart-security/era-protect-smart-security/era-protect-products/",
+        "official": true
+      },
+      {
+        "title": "ERA Protect accessories official data sheet",
+        "url": "https://www.eraeverywhere.com/globalassets/era/era-downloads/era-protect-accessories-datasheet.pdf",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.erahomesecurity.com/img/img-uploads/xMag_1.jpg.pagespeed.ic.gEbwNS7mzH.jpg",
+      "alt": "ERA Protect Door and Window Sensor",
+      "sourceUrl": "https://www.erahomesecurity.com/security-products/smart-security/era-protect-smart-security/era-protect-products/"
+    }
+  },
+  {
+    "slug": "era-protect-remote-control",
+    "title": "ERA Protect Remote Control",
+    "brandSlug": "era",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "SALAPWHREM",
+    "summary": "We recommend the ERA Protect Remote Control for household members or temporary visitors who should arm, home-arm and disarm without app access. We would choose the wireless touch keypad instead for a fixed entry-point control, and the app instead where user-level permissions and logs matter.",
+    "ecosystems": [],
+    "protocols": [
+      "868 MHz"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "It works as part of the ERA Protect alarm system and needs the ERA Protect Hub; alarm accessories use a proprietary 868 MHz link to the hub rather than home Wi-Fi. ERA lists keyring arm, home-arm and disarm control with LED confirmation; the customisable Action button is for ERA Protect Plus members only, so that feature must not be assumed on a standard plan. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "ERA Protect Hub and app for pairing",
+      "Keyring or pocket carry agreed with household members",
+      "ERA Protect Plus membership if the Action button is required",
+      "Lost-remote removal process understood"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our ERA no-app arm and disarm pick",
+      "recommendation": "We recommend the ERA Protect Remote Control for household members or temporary visitors who should arm, home-arm and disarm without app access. We would choose the wireless touch keypad instead for a fixed entry-point control, and the app instead where user-level permissions and logs matter.",
+      "bestFor": [
+        "Family members without app access",
+        "Temporary visitor access",
+        "Fast arm and disarm at the door"
+      ],
+      "notFor": [
+        "Fixed entry-point control",
+        "User-level permission needs",
+        "Action-button use without Plus membership"
+      ]
+    },
+    "strengths": [
+      "Arm, home-arm and disarm on a keyring",
+      "LED confirmation of use",
+      "Two-way wireless link to the hub"
+    ],
+    "considerations": [
+      "A lost remote is an access risk until removed",
+      "Action button needs Plus membership",
+      "ERA hub required"
+    ],
+    "faqs": [
+      {
+        "question": "What can the remote do?",
+        "answer": "Arm, home-arm and disarm the ERA Protect alarm, with LED confirmation."
+      },
+      {
+        "question": "Does the Action button work for everyone?",
+        "answer": "No. ERA states the customisable Action button is for ERA Protect Plus members only."
+      },
+      {
+        "question": "Does it need Wi-Fi?",
+        "answer": "No. It links to the ERA Protect Hub by the proprietary 868 MHz accessory radio."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Functions",
+        "value": "Arm, home-arm and disarm"
+      },
+      {
+        "label": "Radio",
+        "value": "868 MHz to ERA Protect Hub"
+      },
+      {
+        "label": "Battery",
+        "value": "3V lithium"
+      },
+      {
+        "label": "Dimensions",
+        "value": "58 x 31 x 9.5mm"
+      },
+      {
+        "label": "Feedback",
+        "value": "LED confirmation"
+      },
+      {
+        "label": "Action button",
+        "value": "ERA Protect Plus members only per ERA"
+      }
+    ],
+    "sources": [
+      {
+        "title": "ERA Protect Products official page",
+        "url": "https://www.erahomesecurity.com/security-products/smart-security/era-protect-smart-security/era-protect-products/",
+        "official": true
+      },
+      {
+        "title": "ERA Protect accessories official data sheet",
+        "url": "https://www.eraeverywhere.com/globalassets/era/era-downloads/era-protect-accessories-datasheet.pdf",
+        "official": true
+      },
+      {
+        "title": "ERA Protect official brochure",
+        "url": "https://eraprotect.com/cdn/shop/files/ERA_Protect_-_Brochure.pdf?v=12099698683126818941",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.erahomesecurity.com/img/img-uploads/Remote.png.pagespeed.ce.2I-_trS9xu.png",
+      "alt": "ERA Protect Remote Control",
+      "sourceUrl": "https://www.erahomesecurity.com/security-products/smart-security/era-protect-smart-security/era-protect-products/"
+    }
+  },
+  {
+    "slug": "era-protect-touch-keypad",
+    "title": "ERA Protect Wireless Touch Keypad",
+    "brandSlug": "era",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "SALAAPWHKPR",
+    "summary": "We recommend the ERA Protect Wireless Touch Keypad for a fixed entry point where code or RFID tag control is easier than phones and remotes, especially for family members without app access. We would choose the remote control instead for pocket carry, and we would confirm whether RFID tags are included before buying.",
+    "ecosystems": [],
+    "protocols": [
+      "868 MHz",
+      "RFID"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "It works as part of the ERA Protect alarm system and needs the ERA Protect Hub; alarm accessories use a proprietary 868 MHz link to the hub rather than home Wi-Fi. ERA lists arm, home and disarm by code, RFID tag compatibility for quicker control, QR-code pairing in the app and a Plus Button Action for Plus members only. RFID tags are listed as an accessory, so inclusion in the box must be checked. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "ERA Protect Hub and app for QR-code pairing",
+      "Wall position near the main entry",
+      "RFID tags bought separately if required",
+      "Plus membership if the Plus Button Action is required"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our ERA fixed entry-point control pick",
+      "recommendation": "We recommend the ERA Protect Wireless Touch Keypad for a fixed entry point where code or RFID tag control is easier than phones and remotes, especially for family members without app access. We would choose the remote control instead for pocket carry, and we would confirm whether RFID tags are included before buying.",
+      "bestFor": [
+        "Code control without phones",
+        "RFID tag arm and disarm",
+        "Family members without app access"
+      ],
+      "notFor": [
+        "Pocket-carry control",
+        "Plus-button use without membership",
+        "Homes with no ERA Protect Hub"
+      ]
+    },
+    "strengths": [
+      "Touch keypad with code and RFID options",
+      "Two-way wireless link to the hub",
+      "Battery life 12 months per ERA data",
+      "QR-code pairing in the app"
+    ],
+    "considerations": [
+      "RFID tags may be a separate accessory",
+      "Six AAA batteries to replace",
+      "Plus Button Action needs membership"
+    ],
+    "faqs": [
+      {
+        "question": "Can it use RFID tags?",
+        "answer": "Yes, ERA lists RFID tag compatibility for quicker arm and disarm; check whether tags are included or sold separately."
+      },
+      {
+        "question": "How does it pair?",
+        "answer": "ERA lists easy pairing by QR code in the app scanner."
+      },
+      {
+        "question": "Does it need Wi-Fi?",
+        "answer": "No. It links to the ERA Protect Hub by the proprietary 868 MHz accessory radio."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Functions",
+        "value": "Arm, home and disarm by code or RFID tag"
+      },
+      {
+        "label": "Radio",
+        "value": "868 MHz to ERA Protect Hub"
+      },
+      {
+        "label": "RFID",
+        "value": "125kHz EM4100 tags per ERA data"
+      },
+      {
+        "label": "Battery",
+        "value": "6 x AAA alkaline, 12 months per ERA data"
+      },
+      {
+        "label": "Dimensions",
+        "value": "90 x 140.9 x 15.6mm"
+      },
+      {
+        "label": "Pairing",
+        "value": "QR code in the ERA app"
+      }
+    ],
+    "sources": [
+      {
+        "title": "ERA Protect Support Policy official page",
+        "url": "https://eraprotect.com/pages/support-policy",
+        "official": true
+      },
+      {
+        "title": "ERA Protect accessories official data sheet",
+        "url": "https://www.eraeverywhere.com/globalassets/era/era-downloads/era-protect-accessories-datasheet.pdf",
+        "official": true
+      },
+      {
+        "title": "ERA Protect official brochure",
+        "url": "https://eraprotect.com/cdn/shop/files/ERA_Protect_-_Brochure.pdf?v=12099698683126818941",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.erahomesecurity.com/img/img-uploads/xkiots.jpg.pagespeed.ic.hTULPx-gPa.jpg",
+      "alt": "ERA Protect range including touch keypad (official range image)",
+      "sourceUrl": "https://www.erahomesecurity.com/security-products/smart-security/era-protect-smart-security/era-protect-products/"
+    }
+  },
+  {
+    "slug": "era-protect-solar-siren",
+    "title": "ERA Protect Solar Siren",
+    "brandSlug": "era",
+    "productTypeSlug": "security-system",
+    "modelNumber": "SALAPWHESSU",
+    "summary": "We recommend the ERA Protect Solar Siren as the visible outdoor deterrent for an ERA Protect alarm, because the 104dB siren, strobe and 24/7 comfort light advertise that the home is protected. We would choose additional sensors or cameras instead if detection and evidence matter more than deterrence, and we would confirm the exact power arrangement before buying.",
+    "ecosystems": [],
+    "protocols": [],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "ERA describes a wireless weatherproof siren with a long-life battery, flashing strobe, adjustable siren duration and tamper protection that sounds and notifies on removal. ERA documents also call it battery-operated, so solar charging specifications must be confirmed for the exact unit rather than assumed from the product name. It works with the ERA Protect Hub; ERA does not state a siren-specific radio frequency in the sources used, so we list no protocol. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "ERA Protect Hub and app",
+      "Outdoor wall position visible from the street",
+      "Fixing kit and batteries from the box",
+      "Exact power and charging arrangement confirmed with ERA"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our ERA visible outdoor deterrent pick",
+      "recommendation": "We recommend the ERA Protect Solar Siren as the visible outdoor deterrent for an ERA Protect alarm, because the 104dB siren, strobe and 24/7 comfort light advertise that the home is protected. We would choose additional sensors or cameras instead if detection and evidence matter more than deterrence, and we would confirm the exact power arrangement before buying.",
+      "bestFor": [
+        "Street-visible alarm deterrence",
+        "104dB siren with strobe",
+        "Tamper-protected wireless fitting"
+      ],
+      "notFor": [
+        "Detection or evidence priorities",
+        "Homes with no ERA Protect Hub",
+        "Assumed solar specifications"
+      ]
+    },
+    "strengths": [
+      "104dB alarm per ERA",
+      "Strobe plus 24/7 comfort light",
+      "Weatherproof wireless design",
+      "Adjustable siren duration per ERA"
+    ],
+    "considerations": [
+      "Solar versus battery wording differs across ERA documents",
+      "Outdoor fitting at height needs safe access",
+      "ERA hub required"
+    ],
+    "faqs": [
+      {
+        "question": "How loud is it?",
+        "answer": "ERA lists a 104dB siren with a flashing strobe."
+      },
+      {
+        "question": "Is it solar powered?",
+        "answer": "ERA calls it a solar siren with a long-life battery and also describes it as battery-operated; confirm the exact unit power arrangement before buying."
+      },
+      {
+        "question": "What if someone removes it?",
+        "answer": "ERA lists tamper protection that sounds the alarm and notifies you on removal."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Sound level",
+        "value": "104dB per ERA"
+      },
+      {
+        "label": "Visual alert",
+        "value": "Flashing strobe and 24/7 comfort light"
+      },
+      {
+        "label": "Power",
+        "value": "Long-life battery; exact solar arrangement to be confirmed"
+      },
+      {
+        "label": "Enclosure",
+        "value": "Wireless and weatherproof per ERA"
+      },
+      {
+        "label": "Tamper",
+        "value": "Alarm and notification on removal"
+      },
+      {
+        "label": "Duration",
+        "value": "Adjustable siren duration per ERA brochure"
+      }
+    ],
+    "sources": [
+      {
+        "title": "ERA Protect Products official page",
+        "url": "https://www.erahomesecurity.com/security-products/smart-security/era-protect-smart-security/era-protect-products/",
+        "official": true
+      },
+      {
+        "title": "ERA Protect official brochure",
+        "url": "https://eraprotect.com/cdn/shop/files/ERA_Protect_-_Brochure.pdf?v=12099698683126818941",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.erahomesecurity.com/img/img-uploads/Siren.png.pagespeed.ce.iIzGjeMLWO.png",
+      "alt": "ERA Protect Solar Siren",
+      "sourceUrl": "https://www.erahomesecurity.com/security-products/smart-security/era-protect-smart-security/era-protect-products/"
+    }
+  },
+  {
+    "slug": "era-protect-floodlight-camera",
+    "title": "ERA Protect Outdoor Floodlight Camera",
+    "brandSlug": "era",
+    "productTypeSlug": "security-camera",
+    "modelNumber": "SCAEFBL1080",
+    "summary": "We recommend the ERA Protect Outdoor Floodlight Camera where a driveway or garden needs light, live view and motion alerts in one wired unit, ideally alongside an ERA Protect alarm. We would choose a battery camera instead where mains wiring is impractical, and we would check recording-plan terms before relying on cloud history.",
+    "ecosystems": [],
+    "protocols": [
+      "Wi-Fi 2.4 GHz",
+      "Ethernet"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "ERA lists 1080p recording, a PIR-triggered 950-lumen LED floodlight, live view day and night, two-way talk and IP55 weatherproofing, usable standalone or integrated with the ERA Protect alarm. ERA guidance says cameras need 2.4 GHz Wi-Fi while the brochure also mentions Ethernet for this model, so the exact connection must be confirmed at installation. Cloud recording storage, longer activity logs and SIM backup are plan-dependent, so current ERA Cover Plan terms must be checked before relying on them. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Mains wiring by a competent installer",
+      "2.4 GHz Wi-Fi coverage, or Ethernet if confirmed for the exact unit",
+      "ERA app and account",
+      "Cover Plan if cloud recording history is required"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our ERA light-plus-camera outdoor pick",
+      "recommendation": "We recommend the ERA Protect Outdoor Floodlight Camera where a driveway or garden needs light, live view and motion alerts in one wired unit, ideally alongside an ERA Protect alarm. We would choose a battery camera instead where mains wiring is impractical, and we would check recording-plan terms before relying on cloud history.",
+      "bestFor": [
+        "Driveways and gardens needing light and alerts",
+        "Live view with two-way talk",
+        "ERA Protect alarm integration"
+      ],
+      "notFor": [
+        "Positions with no mains wiring",
+        "Free long-term cloud recording expectations",
+        "Homes with weak outdoor Wi-Fi"
+      ]
+    },
+    "strengths": [
+      "950-lumen PIR-triggered floodlight",
+      "1080p live view day and night",
+      "IP55 weatherproofing per ERA brochure",
+      "Standalone or alarm-integrated use"
+    ],
+    "considerations": [
+      "Mains installation may need professional help",
+      "Recording storage is plan-dependent",
+      "Wi-Fi versus Ethernet wording differs across ERA documents"
+    ],
+    "faqs": [
+      {
+        "question": "How bright is the floodlight?",
+        "answer": "ERA lists a PIR-triggered 950-lumen LED floodlight."
+      },
+      {
+        "question": "Can it work without the alarm hub?",
+        "answer": "Yes, ERA lists standalone use or integration with the ERA Protect alarm."
+      },
+      {
+        "question": "Are recordings stored free?",
+        "answer": "Cloud storage and longer logs are plan-dependent; check current ERA Cover Plan terms."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Video",
+        "value": "1080p HD recording and live view"
+      },
+      {
+        "label": "Floodlight",
+        "value": "950-lumen LED, PIR triggered"
+      },
+      {
+        "label": "Audio",
+        "value": "Two-way talk"
+      },
+      {
+        "label": "Weatherproofing",
+        "value": "IP55 per ERA brochure"
+      },
+      {
+        "label": "Network",
+        "value": "Wi-Fi 2.4 GHz; Ethernet mentioned in ERA brochure, confirm exact unit"
+      },
+      {
+        "label": "Use",
+        "value": "Standalone or with ERA Protect alarm"
+      }
+    ],
+    "sources": [
+      {
+        "title": "ERA Protect Products official page",
+        "url": "https://www.erahomesecurity.com/security-products/smart-security/era-protect-smart-security/era-protect-products/",
+        "official": true
+      },
+      {
+        "title": "ERA Protect official brochure",
+        "url": "https://eraprotect.com/cdn/shop/files/ERA_Protect_-_Brochure.pdf?v=12099698683126818941",
+        "official": true
+      },
+      {
+        "title": "ERA Protect official FAQs",
+        "url": "https://eraprotect.com/pages/faqs",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.erahomesecurity.com/img/img-uploads/xFloodlight_1.jpg.pagespeed.ic.iM7Vm735s0.jpg",
+      "alt": "ERA Protect Outdoor Floodlight Camera",
+      "sourceUrl": "https://www.erahomesecurity.com/security-products/smart-security/era-protect-smart-security/era-protect-products/"
+    }
+  },
+  {
+    "slug": "era-protect-indoor-camera",
+    "title": "ERA Protect Indoor Camera",
+    "brandSlug": "era",
+    "productTypeSlug": "security-camera",
+    "modelNumber": "SCAINDC1080",
+    "summary": "We recommend the ERA Protect Indoor Camera for ERA households that want indoor live view and motion alerts in the same app as their alarm, rather than a separate camera platform. We would choose a floodlight or outdoor camera instead for exterior coverage, and we would check recording-plan terms before relying on cloud history.",
+    "ecosystems": [],
+    "protocols": [
+      "Wi-Fi 2.4 GHz"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "ERA positions the indoor camera for live view and cloud recordings within the ERA Protect app, standalone or alongside the alarm, cameras and doorbell. ERA guidance says cameras need 2.4 GHz Wi-Fi with at least 1Mb/s upload per camera. Detailed indoor-camera specifications in official ERA documents are limited, so resolution, night-vision range and field of view must be confirmed for the exact unit. Cloud recording storage, longer activity logs and SIM backup are plan-dependent, so current ERA Cover Plan terms must be checked before relying on them. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "2.4 GHz Wi-Fi coverage at the camera position",
+      "At least 1Mb/s upload per camera per ERA guidance",
+      "ERA app and account",
+      "Cover Plan if cloud recording history is required"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our ERA in-app indoor camera pick",
+      "recommendation": "We recommend the ERA Protect Indoor Camera for ERA households that want indoor live view and motion alerts in the same app as their alarm, rather than a separate camera platform. We would choose a floodlight or outdoor camera instead for exterior coverage, and we would check recording-plan terms before relying on cloud history.",
+      "bestFor": [
+        "Indoor live view beside the alarm app",
+        "Motion alerts at home",
+        "Standalone or system use"
+      ],
+      "notFor": [
+        "Outdoor coverage",
+        "Free long-term cloud recording expectations",
+        "Homes with weak Wi-Fi upload"
+      ]
+    },
+    "strengths": [
+      "Same app as ERA Protect alarm and doorbell",
+      "Motion alerts and live view",
+      "Standalone option without the hub"
+    ],
+    "considerations": [
+      "Detailed official specifications are limited",
+      "Recording storage is plan-dependent",
+      "Indoor privacy placement needs care"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need the alarm hub?",
+        "answer": "ERA lists standalone use or integration with the ERA Protect alarm system."
+      },
+      {
+        "question": "What Wi-Fi does it need?",
+        "answer": "ERA guidance says cameras need 2.4 GHz Wi-Fi and at least 1Mb/s upload per camera."
+      },
+      {
+        "question": "Are recordings stored free?",
+        "answer": "Cloud storage and longer logs are plan-dependent; check current ERA Cover Plan terms."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Use",
+        "value": "Indoor live view and motion alerts"
+      },
+      {
+        "label": "Network",
+        "value": "Wi-Fi 2.4 GHz"
+      },
+      {
+        "label": "Upload guidance",
+        "value": "At least 1Mb/s per camera per ERA"
+      },
+      {
+        "label": "App",
+        "value": "ERA Protect app"
+      },
+      {
+        "label": "System",
+        "value": "Standalone or with ERA Protect alarm, cameras and doorbell"
+      },
+      {
+        "label": "Recording",
+        "value": "Cloud recording, plan terms to be checked"
+      }
+    ],
+    "sources": [
+      {
+        "title": "ERA Protect Support Policy official page",
+        "url": "https://eraprotect.com/pages/support-policy",
+        "official": true
+      },
+      {
+        "title": "ERA Protect official FAQs",
+        "url": "https://eraprotect.com/pages/faqs",
+        "official": true
+      },
+      {
+        "title": "ERA Protect official brochure",
+        "url": "https://eraprotect.com/cdn/shop/files/ERA_Protect_-_Brochure.pdf?v=12099698683126818941",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "http://eraprotect.com/cdn/shop/products/SCAINDC1080_5.jpg",
+      "alt": "ERA Protect Indoor Camera",
+      "sourceUrl": "https://eraprotect.com/pages/support-policy"
+    }
+  },
+  {
+    "slug": "era-protect-video-doorbell",
+    "title": "ERA Protect Video Doorbell",
+    "brandSlug": "era",
+    "productTypeSlug": "video-doorbell",
+    "modelNumber": "SCAEXDBWH1080",
+    "summary": "We recommend the ERA Protect Video Doorbell for ERA households that can wire a doorbell and want caller video, motion alerts and two-way talk in the ERA app. We would choose a battery doorbell instead where wiring is impractical, and we would check recording-plan terms before relying on caller history.",
+    "ecosystems": [],
+    "protocols": [
+      "Wi-Fi 2.4 GHz"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "ERA lists a wired 1080p video doorbell with motion detection, two-way talk, caller logging and a power supply in the kit, usable standalone or with the ERA Protect alarm and cameras. ERA guidance says cameras need 2.4 GHz Wi-Fi and suggests professional support if you are unfamiliar with wiring. Field of view, weather rating and exact voltage are not stated in the official sources used. Cloud recording storage, longer activity logs and SIM backup are plan-dependent, so current ERA Cover Plan terms must be checked before relying on them. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Wired doorbell power using the included power supply",
+      "2.4 GHz Wi-Fi coverage at the front door",
+      "ERA app and account",
+      "Cover Plan if recording history is required"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our ERA wired caller-video pick",
+      "recommendation": "We recommend the ERA Protect Video Doorbell for ERA households that can wire a doorbell and want caller video, motion alerts and two-way talk in the ERA app. We would choose a battery doorbell instead where wiring is impractical, and we would check recording-plan terms before relying on caller history.",
+      "bestFor": [
+        "Answering callers from the phone",
+        "Motion alerts at the front door",
+        "ERA alarm and camera integration"
+      ],
+      "notFor": [
+        "Homes that cannot wire a doorbell",
+        "Free long-term recording expectations",
+        "Weak Wi-Fi at the front door"
+      ]
+    },
+    "strengths": [
+      "1080p video with two-way talk",
+      "Caller logging and motion detection",
+      "Power supply included in the kit per ERA",
+      "Standalone or system use"
+    ],
+    "considerations": [
+      "Wiring may need professional help",
+      "Recording storage is plan-dependent",
+      "Field of view and weather rating not stated in sources used"
+    ],
+    "faqs": [
+      {
+        "question": "Is the doorbell battery powered?",
+        "answer": "No. ERA lists a wired doorbell with a power supply included in the kit."
+      },
+      {
+        "question": "Can it work without the alarm hub?",
+        "answer": "Yes, ERA lists standalone use or integration with the ERA Protect alarm and cameras."
+      },
+      {
+        "question": "Are recordings stored free?",
+        "answer": "Cloud storage and longer logs are plan-dependent; check current ERA Cover Plan terms."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Video",
+        "value": "1080p HD with live view day and night"
+      },
+      {
+        "label": "Audio",
+        "value": "Two-way talk"
+      },
+      {
+        "label": "Detection",
+        "value": "Motion detection and caller logging"
+      },
+      {
+        "label": "Power",
+        "value": "Wired, power supply included per ERA"
+      },
+      {
+        "label": "Network",
+        "value": "Wi-Fi 2.4 GHz per ERA camera guidance"
+      },
+      {
+        "label": "Use",
+        "value": "Standalone or with ERA Protect alarm and cameras"
+      }
+    ],
+    "sources": [
+      {
+        "title": "ERA Protect Support Policy official page",
+        "url": "https://eraprotect.com/pages/support-policy",
+        "official": true
+      },
+      {
+        "title": "ERA Protect official brochure",
+        "url": "https://eraprotect.com/cdn/shop/files/ERA_Protect_-_Brochure.pdf?v=12099698683126818941",
+        "official": true
+      },
+      {
+        "title": "ERA Protect official FAQs",
+        "url": "https://eraprotect.com/pages/faqs",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.erahomesecurity.com/img/img-uploads/xkiots.jpg.pagespeed.ic.hTULPx-gPa.jpg",
+      "alt": "ERA Protect range including video doorbell (official range image)",
+      "sourceUrl": "https://www.erahomesecurity.com/security-products/smart-security/era-protect-smart-security/era-protect-products/"
+    }
+  },
+  {
+    "slug": "era-windowsense",
+    "title": "ERA WindowSense",
+    "brandSlug": "era",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "SWSEPCAXX",
+    "summary": "We recommend ERA WindowSense for suitable PVCu windows in an ERA Protect system where a discreet frame-integrated sensor is preferred over a surface-mounted contact. We would choose the ERA door and window sensor instead for doors, retrofit windows or any frame that cannot be prepared for WindowSense fitting.",
+    "ecosystems": [],
+    "protocols": [],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "ERA states WindowSense fits the internal window frame and eurogroove of PVCu profiles, with the sensor on the frame and magnet on the moving sash, transmitting to the ERA Protect Alarm hub for app notification, with tamper and interference alerts. Fitting involves preparing a 12mm section of frame, so it suits installer or fabrication fitting rather than simple stick-on retrofit. ERA does not state a WindowSense-specific radio frequency in the sources used, so we list no protocol. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "ERA Protect Alarm hub and app",
+      "PVCu window profile checked for eurogroove fitting",
+      "Installer preparation of the frame section",
+      "Two CR2032 batteries supplied per ERA"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our integrated PVCu window sensor pick",
+      "recommendation": "We recommend ERA WindowSense for suitable PVCu windows in an ERA Protect system where a discreet frame-integrated sensor is preferred over a surface-mounted contact. We would choose the ERA door and window sensor instead for doors, retrofit windows or any frame that cannot be prepared for WindowSense fitting.",
+      "bestFor": [
+        "Discreet frame-integrated sensing",
+        "New or installer-fitted PVCu windows",
+        "Tamper and interference alerts"
+      ],
+      "notFor": [
+        "Doors and non-PVCu frames",
+        "Stick-on retrofit expectations",
+        "Homes with no ERA Protect hub"
+      ]
+    },
+    "strengths": [
+      "Hidden frame-integrated design",
+      "White, black and tan colours per ERA",
+      "App notification through the ERA hub",
+      "Tamper switch per ERA"
+    ],
+    "considerations": [
+      "Frame preparation is installer work",
+      "Profile fit must be checked first",
+      "ERA hub required"
+    ],
+    "faqs": [
+      {
+        "question": "Which windows suit WindowSense?",
+        "answer": "ERA designs it for the internal frame and eurogroove of PVCu profiles; check the exact profile before fitting."
+      },
+      {
+        "question": "Does it need a hub?",
+        "answer": "Yes, it transmits to the ERA Protect Alarm hub for app notification."
+      },
+      {
+        "question": "Is it stick-on?",
+        "answer": "No. ERA fitting involves preparing a 12mm frame section and screwing the sensor in place."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Fitting",
+        "value": "Internal PVCu window frame and eurogroove"
+      },
+      {
+        "label": "Sensing",
+        "value": "Sensor and magnetic contact, opening breaks the link"
+      },
+      {
+        "label": "Battery",
+        "value": "Two CR2032 batteries supplied per ERA"
+      },
+      {
+        "label": "Colours",
+        "value": "White, black and tan per ERA"
+      },
+      {
+        "label": "Alerts",
+        "value": "App notification, tamper and interference alerts"
+      },
+      {
+        "label": "Hub",
+        "value": "ERA Protect Alarm hub required"
+      }
+    ],
+    "sources": [
+      {
+        "title": "ERA WindowSense official installation page",
+        "url": "https://www.eraeverywhere.com/news/making-sense-of-wireless-window-sensors/",
+        "official": true
+      },
+      {
+        "title": "ERA Protect Support Policy official page",
+        "url": "https://eraprotect.com/pages/support-policy",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.eraeverywhere.com/globalassets/era/variant-1500-max/swsepcawh.jpg",
+      "alt": "ERA WindowSense",
+      "sourceUrl": "https://www.eraeverywhere.com/news/take-the-smart-approach-to-security-with-ERAs-new-WindowSense-system/"
+    }
+  },
+  {
+    "slug": "era-smart-universal-door-handle",
+    "title": "ERA Protect Smart Universal Door Handle",
+    "brandSlug": "era",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "DHAEP1",
+    "summary": "We recommend the ERA Protect Smart Universal Door Handle for lift-to-lock multi-point doors where fingerprint, key card and app e-key entry should replace a standard handle without changing the lock. We would choose a conventional handle and cylinder instead for fire doors, single escape routes or any door that fails ERA compatibility checks.",
+    "ecosystems": [],
+    "protocols": [
+      "Bluetooth",
+      "Wi-Fi",
+      "868 MHz",
+      "RFID"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "ERA lists compatibility with most multi-point locks with a 92mm centre, door thickness 44 to 75mm, and PVCu, composite, aluminium and timber doors, excluding fire doors. Fingerprint and encrypted card data are stored in the handle, a Wi-Fi hub is included for remote unlock, and ERA provides a compatibility checker that must be used before buying. No Alexa or Google Home claim is made in the official sources used. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "ERA compatibility checker passed for the exact door and lock",
+      "Lift-to-lock multi-point lock with 92mm centre",
+      "4 x AA batteries, not included and not rechargeable per ERA",
+      "ERA Smart Home app and included Wi-Fi hub for remote features"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our keyless multi-point handle pick, fit permitting",
+      "recommendation": "We recommend the ERA Protect Smart Universal Door Handle for lift-to-lock multi-point doors where fingerprint, key card and app e-key entry should replace a standard handle without changing the lock. We would choose a conventional handle and cylinder instead for fire doors, single escape routes or any door that fails ERA compatibility checks.",
+      "bestFor": [
+        "Fingerprint and card entry without keys",
+        "Temporary app e-keys for visitors",
+        "Retrofit handle replacement"
+      ],
+      "notFor": [
+        "Fire doors and single escape routes",
+        "Locks outside ERA compatibility guidance",
+        "Voice-assistant expectations"
+      ]
+    },
+    "strengths": [
+      "Up to 50 fingerprints and 50 key cards per ERA",
+      "Two encrypted key cards supplied",
+      "Geolocation auto-unlock and activity logs per ERA",
+      "Non-handed for left or right doors"
+    ],
+    "considerations": [
+      "Door and lock compatibility is the hard gate",
+      "Batteries are not included",
+      "Remote features depend on the hub, app and phone connection"
+    ],
+    "faqs": [
+      {
+        "question": "Which doors suit the handle?",
+        "answer": "ERA lists lift-to-lock multi-point doors in PVCu, composite, aluminium and timber, 44 to 75mm thick, excluding fire doors; use the ERA compatibility checker first."
+      },
+      {
+        "question": "How can people unlock it?",
+        "answer": "Fingerprint, encrypted key card or ERA Smart Home app e-keys, with a thumbturn inside to exit."
+      },
+      {
+        "question": "Does it need Wi-Fi?",
+        "answer": "Local fingerprint and card entry work at the handle; the included Wi-Fi hub enables remote unlock and app features."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Entry methods",
+        "value": "Fingerprint, encrypted key card, app e-keys"
+      },
+      {
+        "label": "Capacity",
+        "value": "Up to 50 fingerprints and 50 key cards per ERA"
+      },
+      {
+        "label": "Lock compatibility",
+        "value": "Most multi-point locks, 92mm centre, checker required"
+      },
+      {
+        "label": "Door thickness",
+        "value": "44-75mm"
+      },
+      {
+        "label": "Power",
+        "value": "4 x AA batteries, not included"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Bluetooth 5.0, Wi-Fi hub, 868 MHz hub link, 13.56MHz RFID cards"
+      }
+    ],
+    "sources": [
+      {
+        "title": "ERA Smart Universal Handle official data sheet",
+        "url": "https://www.eraeverywhere.com/globalassets/era/era-protect/smart-handle/era-protect-smart-universal-handle-data-sheet",
+        "official": true
+      },
+      {
+        "title": "ERA Smart Universal Handle official launch page",
+        "url": "https://www.eraeverywhere.com/news/smart-technology-for-pvcu-doors-era-launches-new-era-protect-smart-universal-handle/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.eraeverywhere.com/globalassets/era/era-protect/smart-handle/black-external-on-door.jpg",
+      "alt": "ERA Protect Smart Universal Door Handle",
+      "sourceUrl": "https://www.eraeverywhere.com/news/smart-technology-for-pvcu-doors-era-launches-new-era-protect-smart-universal-handle/"
+    }
+  }
+]

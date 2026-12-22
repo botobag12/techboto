@@ -1,0 +1,616 @@
+[
+  {
+    "slug": "level-lock-pro",
+    "title": "Level Lock Pro",
+    "brandSlug": "level",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "Lock Pro",
+    "summary": "We recommend the Level Lock Pro as our pick for a discreet Matter-over-Thread deadbolt with Apple home keys and built-in door status detection, provided your door matches Level's American standard deadbolt dimensions and you have a Matter-over-Thread hub or Level Connect for remote features. We would choose the Level Lock instead if you do not need door status detection or included NFC fobs.",
+    "ecosystems": [
+      "apple-home",
+      "google-home",
+      "alexa",
+      "smartthings",
+      "matter"
+    ],
+    "protocols": [
+      "Bluetooth",
+      "Matter",
+      "Thread",
+      "NFC"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Level states Matter-over-Thread needs a compatible hub for platform remote control and automations, Apple home keys need iPhone XS or later with iOS 17.1 or later or Apple Watch Series 4 or later with watchOS 10.1 or later, and the door must suit 2.375 or 2.75 inch backset, 1.75 to 2 inch thickness and 2.125 inch bore. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible American standard deadbolt door",
+      "Level Home app",
+      "Matter-over-Thread hub or Level Connect Wi-Fi Bridge for remote access",
+      "CR2 lithium battery included"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our discreet Matter lock pick with door status",
+      "recommendation": "We recommend the Level Lock Pro as our pick for a discreet Matter-over-Thread deadbolt with Apple home keys and built-in door status detection, provided your door matches Level's American standard deadbolt dimensions and you have a Matter-over-Thread hub or Level Connect for remote features. We would choose the Level Lock instead if you do not need door status detection or included NFC fobs.",
+      "bestFor": [
+        "Apple home keys and NFC fobs",
+        "Built-in open/closed door detection",
+        "Matter-over-Thread plus Bluetooth"
+      ],
+      "notFor": [
+        "Doors outside Level's stated dimensions",
+        "Remote access with no hub or Connect bridge",
+        "Homes wanting a visible keypad built in"
+      ]
+    },
+    "strengths": [
+      "Technology hidden inside the door",
+      "BHMA AAA and ANSI Grade 1/A listed by Level",
+      "Physical key and Bluetooth access remain available",
+      "Guest sharing, passes and activity history in Level app"
+    ],
+    "considerations": [
+      "Keypad and Connect bridge are separate accessories",
+      "Battery life stated as 9 to 12 months depending on use",
+      "Exact hub and phone requirements apply to home keys"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a hub?",
+        "answer": "For Matter platform remote control and automations, yes: a Matter-over-Thread hub, or Level Connect for Level app remote features."
+      },
+      {
+        "question": "Can I tap to unlock?",
+        "answer": "Yes, with Apple home keys on a compatible iPhone or Apple Watch, or the included NFC key fobs."
+      },
+      {
+        "question": "Does it know if the door is open?",
+        "answer": "Yes. Integrated sensors detect open, closed or ajar status in the Level Home app."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Connectivity",
+        "value": "Bluetooth 4.0, Bluetooth 5.0 and Matter-over-Thread"
+      },
+      {
+        "label": "Access",
+        "value": "Level app, Apple home keys, NFC fobs, physical key, optional Keypad"
+      },
+      {
+        "label": "Battery",
+        "value": "1 CR2 lithium battery, 9-12 months depending on use per Level"
+      },
+      {
+        "label": "Door fit",
+        "value": "2.375 or 2.75 in backset, 1.75-2 in thick, 2.125 in bore"
+      },
+      {
+        "label": "Dimensions",
+        "value": "2.8 x 2.8 x 4.5 in, 3.31 lb"
+      },
+      {
+        "label": "In the box",
+        "value": "Lock Pro, short strike plate, 6 screws, CR2 battery, 2 key fobs, 2 keys"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Level Lock Pro official page",
+        "url": "https://level.co/level-lock-pro/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://res.cloudinary.com/level-lock/image/upload/c_limit,w_3840/f_webp/q_90/v1/explore-all/explore-all-level-lock-pro?_a=BAVMn6DY0",
+      "alt": "Level Lock Pro",
+      "sourceUrl": "https://level.co/level-lock-pro/"
+    }
+  },
+  {
+    "slug": "level-lock",
+    "title": "Level Lock",
+    "brandSlug": "level",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "Lock",
+    "summary": "We recommend the Level Lock as our pick for an invisible Matter-over-Thread deadbolt when you want app, voice and automation control without door status detection. We would choose the Level Lock Pro instead if built-in open/closed detection, touch-to-lock and included NFC fobs matter to you.",
+    "ecosystems": [
+      "apple-home",
+      "google-home",
+      "alexa",
+      "smartthings",
+      "matter"
+    ],
+    "protocols": [
+      "Bluetooth",
+      "Matter",
+      "Thread"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Level states remote unlock and activity history require Level Connect or a Matter-over-Thread hub, system requirements include iPhone XS or later with iOS 17.1 or later, Apple Watch Series 4 or later with watchOS 10.1 or later, or Android 8.0 or later, and the door must suit its stated backset, thickness and bore dimensions. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible American standard deadbolt door",
+      "Level app",
+      "Matter-over-Thread hub or Level Connect for remote access",
+      "CR2 lithium battery included"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our invisible Matter deadbolt pick",
+      "recommendation": "We recommend the Level Lock as our pick for an invisible Matter-over-Thread deadbolt when you want app, voice and automation control without door status detection. We would choose the Level Lock Pro instead if built-in open/closed detection, touch-to-lock and included NFC fobs matter to you.",
+      "bestFor": [
+        "Discreet in-door design",
+        "Matter-over-Thread and Bluetooth",
+        "Physical key backup"
+      ],
+      "notFor": [
+        "Buyers needing built-in door status detection",
+        "Remote access with no hub or bridge",
+        "Doors outside stated dimensions"
+      ]
+    },
+    "strengths": [
+      "BHMA AAA and ANSI Grade 1/A listed by Level",
+      "Guest sharing, passes and keypad codes via Level app",
+      "Auto lock/unlock and activity view",
+      "Optional Keypad and Connect accessories"
+    ],
+    "considerations": [
+      "No door status detection stated for this model",
+      "Keypad is sold separately",
+      "Some features require internet access"
+    ],
+    "faqs": [
+      {
+        "question": "Does it work without a keypad?",
+        "answer": "Yes. Level states it works without a keypad; Level Keypad is an optional add-on for 4-6 digit codes."
+      },
+      {
+        "question": "What enables remote unlock?",
+        "answer": "Level Connect or a Matter-over-Thread smart home hub."
+      },
+      {
+        "question": "Is there a physical key?",
+        "answer": "Yes, 2 keys are included."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Connectivity",
+        "value": "Bluetooth 4.0, Bluetooth 5.0 and Matter compatible"
+      },
+      {
+        "label": "Access",
+        "value": "Level app, phone/voice/automations, physical key, optional Keypad"
+      },
+      {
+        "label": "Battery",
+        "value": "CR2 lithium battery included"
+      },
+      {
+        "label": "Door fit",
+        "value": "2.375 or 2.75 in backset, 1.75-2 in thick, 2.125 in bore"
+      },
+      {
+        "label": "Dimensions",
+        "value": "2.8 x 2.8 x 4.5 in, 3.02 lb"
+      },
+      {
+        "label": "In the box",
+        "value": "Level Lock, 2 strike plates, 6 screws, CR2 battery, 2 keys"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Level Lock official page",
+        "url": "https://level.co/level-lock/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://res.cloudinary.com/level-lock/image/upload/c_limit,w_3840/f_webp/q_90/v1/explore-all/explore-all-level-lock?_a=BAVMn6DY0",
+      "alt": "Level Lock",
+      "sourceUrl": "https://level.co/level-lock/"
+    }
+  },
+  {
+    "slug": "level-keypad",
+    "title": "Level Keypad",
+    "brandSlug": "level",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "Keypad",
+    "summary": "We recommend the Level Keypad as our pick for giving guests, cleaners and contractors code access to a Level lock without handing out phones or keys, provided it can mount within Bluetooth range of the lock. We would choose Level Key Fobs or Key Cards instead for people who prefer tap access over remembering a code.",
+    "ecosystems": [],
+    "protocols": [
+      "Bluetooth"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Level states the Keypad is compatible with every Level lock, uses Bluetooth LE 5.0, and should be installed near the lock; Level's product page lists 20-foot Bluetooth range in features and 30-foot range in technical specifications, so plan for the shorter distance. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible Level lock",
+      "Level app to create and share codes",
+      "Mounting within 20 feet of the door to be safe",
+      "2 AAA batteries included"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our guest-code add-on for Level locks",
+      "recommendation": "We recommend the Level Keypad as our pick for giving guests, cleaners and contractors code access to a Level lock without handing out phones or keys, provided it can mount within Bluetooth range of the lock. We would choose Level Key Fobs or Key Cards instead for people who prefer tap access over remembering a code.",
+      "bestFor": [
+        "Up to 50 key codes",
+        "IP65 weatherproof design",
+        "Backlit capacitive touch surface"
+      ],
+      "notFor": [
+        "Homes with no Level lock",
+        "Mounting far from the lock",
+        "Users who prefer tap credentials"
+      ]
+    },
+    "strengths": [
+      "One-touch checkmark locking",
+      "Codes can have limited times",
+      "Screw or adhesive mounting options included",
+      "Temperature rated -20C to 60C per Level"
+    ],
+    "considerations": [
+      "Separate accessory, not a standalone lock",
+      "Battery powered",
+      "Level pages differ on AA versus AAA and range; product page specifies 2 AAA"
+    ],
+    "faqs": [
+      {
+        "question": "How many codes can I create?",
+        "answer": "Up to 50 key codes, with limited times if needed."
+      },
+      {
+        "question": "Is it weatherproof?",
+        "answer": "Level rates it IP65 and temperature rated -20C to 60C."
+      },
+      {
+        "question": "How is it powered?",
+        "answer": "Two AAA batteries are included, with up to two years of power per Level."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Compatibility",
+        "value": "Every Level lock per Level"
+      },
+      {
+        "label": "Wireless",
+        "value": "Bluetooth LE 5.0"
+      },
+      {
+        "label": "Key codes",
+        "value": "Up to 50"
+      },
+      {
+        "label": "Ingress rating",
+        "value": "IP65"
+      },
+      {
+        "label": "Battery",
+        "value": "2 AAA included, up to two years per Level"
+      },
+      {
+        "label": "In the box",
+        "value": "Keypad, 2 wall screws, 2 wall anchors, adhesive strip, 2 AAA batteries"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Level Keypad official product page",
+        "url": "https://level.co/products/level-keypad/",
+        "official": true
+      },
+      {
+        "title": "Level Lock official page",
+        "url": "https://level.co/level-lock/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://res.cloudinary.com/level-lock/image/upload/c_limit,w_3840/f_webp/q_75/v1/lock-pro/lock-pro-accessories-remote-M?_a=BAVMn6DY0",
+      "alt": "Level Keypad",
+      "sourceUrl": "https://level.co/level-lock-pro/"
+    }
+  },
+  {
+    "slug": "level-connect-wi-fi-bridge",
+    "title": "Level Connect Wi-Fi Bridge",
+    "brandSlug": "level",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "Connect",
+    "summary": "We recommend the Level Connect Wi-Fi Bridge as our pick for adding constant remote connectivity, keypad-code management and live activity history to a Level lock when you do not have a Matter-over-Thread hub. We would choose a Matter-over-Thread hub instead if you want Apple Home, SmartThings and broader Matter automations from the same hub.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Level states each lock needs its own Connect bridge for complete coverage, each Connect must be within 20 feet of its lock, and Connect adds Google Home and Alexa integration; door status push notifications from anywhere are a Lock Pro pairing feature. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible Level lock within 20 feet",
+      "Home Wi-Fi network",
+      "Level app",
+      "One bridge per lock for complete coverage"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our remote-access bridge for non-Matter homes",
+      "recommendation": "We recommend the Level Connect Wi-Fi Bridge as our pick for adding constant remote connectivity, keypad-code management and live activity history to a Level lock when you do not have a Matter-over-Thread hub. We would choose a Matter-over-Thread hub instead if you want Apple Home, SmartThings and broader Matter automations from the same hub.",
+      "bestFor": [
+        "Real-time remote lock operation",
+        "Add keypad codes from anywhere",
+        "Google Home and Alexa integration"
+      ],
+      "notFor": [
+        "Homes already using a Matter-over-Thread hub for remote access",
+        "Multiple locks expecting one bridge to cover all",
+        "Placement more than 20 feet from the lock"
+      ]
+    },
+    "strengths": [
+      "Live activity history from anywhere",
+      "Enables Lock Pro door status push notifications",
+      "Voice and automation control via Google Home and Alexa"
+    ],
+    "considerations": [
+      "One bridge per lock",
+      "Wi-Fi dependent for remote features",
+      "Not a Matter hub"
+    ],
+    "faqs": [
+      {
+        "question": "How many locks does one Connect cover?",
+        "answer": "Level states each lock needs its own Connect bridge for complete home coverage."
+      },
+      {
+        "question": "How close must it be?",
+        "answer": "Within 20 feet of the lock."
+      },
+      {
+        "question": "Which platforms does it add?",
+        "answer": "Level lists Google Home and Alexa integration."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Function",
+        "value": "Wi-Fi bridge for constant remote connectivity to a Level lock"
+      },
+      {
+        "label": "Placement",
+        "value": "Within 20 feet of the lock"
+      },
+      {
+        "label": "Coverage",
+        "value": "One bridge per lock for complete coverage"
+      },
+      {
+        "label": "Remote features",
+        "value": "Operate lock, add keypad codes, view live activity history"
+      },
+      {
+        "label": "Integrations",
+        "value": "Google Home and Alexa per Level"
+      },
+      {
+        "label": "Lock Pro extra",
+        "value": "Door status push notifications from anywhere"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Level Connect official product page",
+        "url": "https://level.co/products/connect-wifi-bridge/",
+        "official": true
+      },
+      {
+        "title": "Level Lock Pro official page",
+        "url": "https://level.co/level-lock-pro/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://res.cloudinary.com/level-lock/image/upload/c_limit,w_3840/f_webp/q_75/v1/lock-pro/lock-pro-accessories-bridge-M?_a=BAVMn6DY0",
+      "alt": "Level Connect Wi-Fi Bridge",
+      "sourceUrl": "https://level.co/level-lock-pro/"
+    }
+  },
+  {
+    "slug": "level-key-fobs",
+    "title": "Level Key Fobs",
+    "brandSlug": "level",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "Key Fobs",
+    "summary": "We recommend Level Key Fobs as our pick for phone-free tap access to a compatible Level lock for family members or trusted visitors who do not want an app or code. We would choose the Level Keypad instead if you need time-limited guest codes you can change without retrieving a physical credential.",
+    "ecosystems": [],
+    "protocols": [
+      "NFC"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Level lists NFC key fobs included with Lock Pro and tap to unlock or lock; exact lock model support must be checked because not every Level lock generation offers the same NFC credential support. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible Level lock with NFC credential support",
+      "Level app for access management",
+      "Physical credential kept by the authorised person"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our tap-access fob pick for Level locks",
+      "recommendation": "We recommend Level Key Fobs as our pick for phone-free tap access to a compatible Level lock for family members or trusted visitors who do not want an app or code. We would choose the Level Keypad instead if you need time-limited guest codes you can change without retrieving a physical credential.",
+      "bestFor": [
+        "No phone needed at the door",
+        "Tap to unlock or lock on supported locks",
+        "Simple for trusted regular visitors"
+      ],
+      "notFor": [
+        "Time-limited guest access",
+        "Locks without NFC credential support",
+        "Anyone likely to lose a physical credential"
+      ]
+    },
+    "strengths": [
+      "Phone-free entry",
+      "Works alongside app, key and keypad access on supported locks",
+      "No code to remember"
+    ],
+    "considerations": [
+      "Physical credential can be lost",
+      "Exact lock compatibility must be verified",
+      "Revoking access requires managing the credential in Level's system"
+    ],
+    "faqs": [
+      {
+        "question": "Do I need my phone?",
+        "answer": "No. The point of the credential is tap access without reaching for your phone, on a compatible lock."
+      },
+      {
+        "question": "Does every Level lock support it?",
+        "answer": "Check the exact lock model first; Level lists fobs and cards with Lock Pro, and support varies by generation."
+      },
+      {
+        "question": "What if I need temporary guest access?",
+        "answer": "We would choose Level Keypad codes or app passes instead, because they can be time-limited."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Credential type",
+        "value": "NFC key fob"
+      },
+      {
+        "label": "Action",
+        "value": "Tap to unlock or lock on supported Level locks"
+      },
+      {
+        "label": "Phone required",
+        "value": "No, for tap entry"
+      },
+      {
+        "label": "Lock Pro",
+        "value": "2 key fobs included"
+      },
+      {
+        "label": "Management",
+        "value": "Level app access management"
+      },
+      {
+        "label": "Compatibility",
+        "value": "Exact Level lock model must be checked"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Level Lock Pro official page",
+        "url": "https://level.co/level-lock-pro/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://res.cloudinary.com/level-lock/image/upload/c_limit,w_3840/f_webp/q_90/v1/lock-pro/lock-pro-smarter-v2-M?_a=BAVMn6DY0",
+      "alt": "Level Key Fobs",
+      "sourceUrl": "https://level.co/level-lock-pro/"
+    }
+  },
+  {
+    "slug": "level-key-cards",
+    "title": "Level Key Cards",
+    "brandSlug": "level",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "Key Cards",
+    "summary": "We recommend Level Key Cards as our pick for phone-free tap access to a compatible Level lock for family members or trusted visitors who do not want an app or code. We would choose the Level Keypad instead if you need time-limited guest codes you can change without retrieving a physical credential.",
+    "ecosystems": [],
+    "protocols": [
+      "NFC"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Level lists key cards as an optional touch accessory and adding key cards via Connect or app features; exact lock model support must be checked because not every Level lock generation offers the same NFC credential support. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible Level lock with NFC credential support",
+      "Level app for access management",
+      "Physical credential kept by the authorised person"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our tap-access card pick for Level locks",
+      "recommendation": "We recommend Level Key Cards as our pick for phone-free tap access to a compatible Level lock for family members or trusted visitors who do not want an app or code. We would choose the Level Keypad instead if you need time-limited guest codes you can change without retrieving a physical credential.",
+      "bestFor": [
+        "No phone needed at the door",
+        "Tap to unlock or lock on supported locks",
+        "Simple for trusted regular visitors"
+      ],
+      "notFor": [
+        "Time-limited guest access",
+        "Locks without NFC credential support",
+        "Anyone likely to lose a physical credential"
+      ]
+    },
+    "strengths": [
+      "Phone-free entry",
+      "Works alongside app, key and keypad access on supported locks",
+      "No code to remember"
+    ],
+    "considerations": [
+      "Physical credential can be lost",
+      "Exact lock compatibility must be verified",
+      "Revoking access requires managing the credential in Level's system"
+    ],
+    "faqs": [
+      {
+        "question": "Do I need my phone?",
+        "answer": "No. The point of the credential is tap access without reaching for your phone, on a compatible lock."
+      },
+      {
+        "question": "Does every Level lock support it?",
+        "answer": "Check the exact lock model first; Level lists fobs and cards with Lock Pro, and support varies by generation."
+      },
+      {
+        "question": "What if I need temporary guest access?",
+        "answer": "We would choose Level Keypad codes or app passes instead, because they can be time-limited."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Credential type",
+        "value": "NFC key card"
+      },
+      {
+        "label": "Action",
+        "value": "Tap to unlock or lock on supported Level locks"
+      },
+      {
+        "label": "Phone required",
+        "value": "No, for tap entry"
+      },
+      {
+        "label": "Lock Pro",
+        "value": "Listed as optional accessory"
+      },
+      {
+        "label": "Management",
+        "value": "Level app access management"
+      },
+      {
+        "label": "Compatibility",
+        "value": "Exact Level lock model must be checked"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Level Lock Pro official page",
+        "url": "https://level.co/level-lock-pro/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://res.cloudinary.com/level-lock/image/upload/c_limit,w_3840/f_webp/q_90/v1/lock-pro/lock-pro-smarter-v2-M?_a=BAVMn6DY0",
+      "alt": "Level Key Cards",
+      "sourceUrl": "https://level.co/level-lock-pro/"
+    }
+  }
+]

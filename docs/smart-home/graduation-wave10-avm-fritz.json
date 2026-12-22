@@ -1,0 +1,1797 @@
+[
+  {
+    "slug": "avm-fritzsmart-energy-200",
+    "title": "FRITZ!Smart Energy 200",
+    "brandSlug": "avm-fritz",
+    "productTypeSlug": "smart-plug",
+    "modelNumber": "Energy 200",
+    "summary": "We recommend the Energy 200 only if you already own one or find the exact variant, because the manufacturer now points buyers to its successor. We would choose the Energy 201 instead for a new indoor smart plug.",
+    "ecosystems": [],
+    "protocols": [
+      "DECT ULE"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Needs a FRITZ!Box with DECT base (except FRITZ!Box 7412) and FRITZ!OS 6.83 or newer. Confirm socket type, region and the 2,300 W load limit; Matter or voice control is only via a FRITZ!Smart Gateway bridge, not native. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "FRITZ!Box with DECT base and FRITZ!OS 6.83 or newer",
+      "Compatible indoor mains socket",
+      "FRITZ!App Smart Home or FRITZ!Box user interface"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend the Energy 200 only if you already own one or find the exact variant, because the manufacturer now points buyers to its successor.",
+      "recommendation": "We recommend the Energy 200 only if you already own one or find the exact variant, because the manufacturer now points buyers to its successor. We would choose the Energy 201 instead for a new indoor smart plug.",
+      "bestFor": [
+        "Existing FRITZ! smart homes",
+        "Indoor energy measurement and scheduled switching"
+      ],
+      "notFor": [
+        "New purchases where the successor is available",
+        "Outdoor use or loads over 2,300 W"
+      ]
+    },
+    "strengths": [
+      "Switching up to 2,300 W with energy measurement",
+      "Integrated temperature sensor with 24-hour history",
+      "140 switching points per week plus astro, random and standby rules"
+    ],
+    "considerations": [
+      "Manufacturer directs new buyers to the Energy 201 successor",
+      "Indoor, dry-room use only",
+      "Socket type is region specific"
+    ],
+    "faqs": [
+      {
+        "question": "Is this still the model to buy new?",
+        "answer": "The manufacturer product page says it is no longer sold and points to the Energy 201 successor, so we would choose that instead."
+      },
+      {
+        "question": "What does it measure?",
+        "answer": "Current power, voltage and current, with consumption recorded by 15 minutes, day, month and year."
+      },
+      {
+        "question": "Does it need a bridge?",
+        "answer": "No. It connects by DECT ULE directly to a compatible FRITZ!Box."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Maximum load",
+        "value": "2,300 W"
+      },
+      {
+        "label": "Wireless standard",
+        "value": "DECT ULE; range 300 m outdoors, up to 40 m indoors"
+      },
+      {
+        "label": "Dimensions",
+        "value": "59 x 93 x 41 mm"
+      },
+      {
+        "label": "Weight",
+        "value": "135 g"
+      },
+      {
+        "label": "Standby consumption",
+        "value": "Approx. 0.5 W"
+      },
+      {
+        "label": "Measurement accuracy",
+        "value": "+/- 100 mW up to 5 W; +/- 2% from 5 W"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "0 to 40 degrees C, not in wet or damp rooms"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FRITZ!Smart Energy 200",
+        "url": "https://fritz.com/products/fritz-dect-200",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://fritz.com/cdn/shop/files/fritzsmart_energy_200_lifestyle_kueche_3840x2560_6db995e1-1e8b-4fdc-86c0-d4ce871d04d6.webp?v=1755685712&width=3840",
+      "alt": "FRITZ!Smart Energy 200",
+      "sourceUrl": "https://fritz.com/products/fritz-dect-200"
+    }
+  },
+  {
+    "slug": "avm-fritzsmart-energy-201",
+    "title": "FRITZ!Smart Energy 201",
+    "brandSlug": "avm-fritz",
+    "productTypeSlug": "smart-plug",
+    "modelNumber": "Energy 201",
+    "summary": "We recommend the Energy 201 as the indoor FRITZ! smart plug to choose now, with compact design, energy measurement and a high stated load limit. We would choose the Energy 210 instead for outdoor use.",
+    "ecosystems": [],
+    "protocols": [
+      "DECT ULE"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Needs a FRITZ!Box with DECT base and the latest FRITZ!OS per the manufacturer. Confirm socket type, region and load; Matter or voice control is only via a FRITZ!Smart Gateway bridge. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "FRITZ!Box with DECT base and latest FRITZ!OS",
+      "Compatible indoor mains socket",
+      "FRITZ!App Smart Home or FRITZ!Box user interface"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend the Energy 201 as the indoor FRITZ! smart plug to choose now, with compact design, energy measurement and a high stated load limit.",
+      "recommendation": "We recommend the Energy 201 as the indoor FRITZ! smart plug to choose now, with compact design, energy measurement and a high stated load limit. We would choose the Energy 210 instead for outdoor use.",
+      "bestFor": [
+        "Indoor appliance switching and energy tracking",
+        "Compact sockets where adjacent outlets must stay free"
+      ],
+      "notFor": [
+        "Outdoor use",
+        "Homes without a FRITZ!Box DECT base"
+      ]
+    },
+    "strengths": [
+      "Controls devices up to 3,680 W (16 A) per manufacturer",
+      "Consumption below 0.2 W",
+      "Integrated temperature sensor usable for radiator controls"
+    ],
+    "considerations": [
+      "Indoor dry-room use only",
+      "Socket type is region specific",
+      "Latest FRITZ!OS is specified"
+    ],
+    "faqs": [
+      {
+        "question": "How much load can it switch?",
+        "answer": "The manufacturer states connected devices up to 3,680 W (16 A); always confirm your socket and circuit limits too."
+      },
+      {
+        "question": "Does it measure energy?",
+        "answer": "Yes. It measures and records consumption, with evaluation by interval, day, month and year."
+      },
+      {
+        "question": "Does it support Matter directly?",
+        "answer": "No. Matter integration is via the FRITZ!Smart Gateway bridge."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Maximum load",
+        "value": "3,680 W (16 A)"
+      },
+      {
+        "label": "Own consumption",
+        "value": "Below 0.2 W, including standby"
+      },
+      {
+        "label": "Dimensions",
+        "value": "54 x 72 x 36 mm"
+      },
+      {
+        "label": "Weight",
+        "value": "109 g"
+      },
+      {
+        "label": "Measurement accuracy",
+        "value": "+/- 100 mW up to 5 W; +/- 2% from 5 W"
+      },
+      {
+        "label": "Wireless standard",
+        "value": "DECT ULE; range 300 m outdoors, up to 40 m indoors"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "0 to 40 degrees C, not in wet or damp rooms"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FRITZ!Smart Energy 201",
+        "url": "https://fritz.com/en/products/fritz-smart-energy-201-20003160",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://fritz.com/cdn/shop/files/fritzsmart_energy_201_main_2000x2000px.webp?v=1795542718&width=2000",
+      "alt": "FRITZ!Smart Energy 201",
+      "sourceUrl": "https://fritz.com/en/products/fritz-smart-energy-201-20003160"
+    }
+  },
+  {
+    "slug": "avm-fritzsmart-energy-210",
+    "title": "FRITZ!Smart Energy 210",
+    "brandSlug": "avm-fritz",
+    "productTypeSlug": "smart-plug",
+    "modelNumber": "Energy 210",
+    "summary": "We recommend the Energy 210 if you want a splash-protected FRITZ! smart plug for garden lighting, watering or outdoor appliances. We would choose the Energy 201 instead indoors, where it is more compact and efficient.",
+    "ecosystems": [],
+    "protocols": [
+      "DECT ULE"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Needs a FRITZ!Box with DECT base (except FRITZ!Box 7412) and FRITZ!OS 6.83 or later. IP44 splash protection only applies when plug and socket components share that protection class; confirm socket type and 3,450 W limit. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "FRITZ!Box with DECT base and FRITZ!OS 6.83 or later",
+      "Compatible outdoor socket with matching protection class",
+      "FRITZ!App Smart Home or FRITZ!Box user interface"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend the Energy 210 if you want a splash-protected FRITZ! smart plug for garden lighting, watering or outdoor appliances.",
+      "recommendation": "We recommend the Energy 210 if you want a splash-protected FRITZ! smart plug for garden lighting, watering or outdoor appliances. We would choose the Energy 201 instead indoors, where it is more compact and efficient.",
+      "bestFor": [
+        "Garden lighting and watering schedules",
+        "Outdoor energy measurement"
+      ],
+      "notFor": [
+        "Indoor compact installations",
+        "Locations needing more than IP44 protection"
+      ]
+    },
+    "strengths": [
+      "IP44 splash protection for outdoor use",
+      "Switching up to 3,450 W (15 A) with energy measurement",
+      "Double-pole switching and integrated temperature sensor"
+    ],
+    "considerations": [
+      "IP44 depends on the whole plug and socket combination",
+      "Larger and less efficient than the indoor Energy 201",
+      "Socket type is region specific"
+    ],
+    "faqs": [
+      {
+        "question": "Is it waterproof?",
+        "answer": "It is IP44 splash-protected for outdoor use, and that rating only applies when plug and socket components have the same protection class."
+      },
+      {
+        "question": "What load can it switch?",
+        "answer": "Up to 3,450 W (15 A) per the manufacturer, subject to your socket and circuit limits."
+      },
+      {
+        "question": "What temperature range does it support?",
+        "answer": "Ambient temperatures from -20 to 40 degrees C."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Maximum load",
+        "value": "3,450 W (15 A)"
+      },
+      {
+        "label": "Protection rating",
+        "value": "IP44 splash protection with matching components"
+      },
+      {
+        "label": "Dimensions",
+        "value": "65 x 127 x 36 mm"
+      },
+      {
+        "label": "Weight",
+        "value": "207 g"
+      },
+      {
+        "label": "Standby consumption",
+        "value": "Approx. 0.4 W"
+      },
+      {
+        "label": "Wireless standard",
+        "value": "DECT ULE; range 300 m outdoors, up to 40 m indoors"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "-20 to 40 degrees C"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FRITZ!DECT 210 / FRITZ!Smart Energy 210",
+        "url": "https://fritz.com/en/products/fritz-dect-210-20002723",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://fritz.com/cdn/shop/files/fritzdect_210_main_2000x2000px.webp?v=1795542057&width=2000",
+      "alt": "FRITZ!Smart Energy 210",
+      "sourceUrl": "https://fritz.com/en/products/fritz-dect-210-20002723"
+    }
+  },
+  {
+    "slug": "avm-fritzsmart-energy-250",
+    "title": "FRITZ!Smart Energy 250",
+    "brandSlug": "avm-fritz",
+    "productTypeSlug": "energy-monitor",
+    "modelNumber": "Energy 250",
+    "summary": "We recommend the Energy 250 only if your digital electricity meter has an activated magnetic infrared INFO interface that the manufacturer supports. We would choose a plug-in energy meter instead if meter compatibility is uncertain.",
+    "ecosystems": [],
+    "protocols": [
+      "DECT ULE"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Meter compatibility is mandatory: the meter is provided by your meter operator, its INFO interface must have a magnetic surface and be activated, and readings are informational only, not for billing. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Digital electricity meter with activated magnetic infrared INFO interface",
+      "FRITZ!Box with DECT base",
+      "FRITZ!OS, MyFRITZ!Net or FRITZ!App Smart Home for display"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend the Energy 250 only if your digital electricity meter has an activated magnetic infrared INFO interface that the manufacturer supports.",
+      "recommendation": "We recommend the Energy 250 only if your digital electricity meter has an activated magnetic infrared INFO interface that the manufacturer supports. We would choose a plug-in energy meter instead if meter compatibility is uncertain.",
+      "bestFor": [
+        "Whole-home consumption visibility",
+        "Monitoring photovoltaic feed-in where supported"
+      ],
+      "notFor": [
+        "Meters without a suitable INFO interface",
+        "Billing-grade measurement"
+      ]
+    },
+    "strengths": [
+      "Magnetic attachment to the meter INFO interface",
+      "Live energy data in FRITZ!OS and the app",
+      "Can trigger routines from meter data"
+    ],
+    "considerations": [
+      "Exact meter compatibility decides everything",
+      "Informational readings only, no calibration",
+      "Some meters expose different values on multiple interfaces"
+    ],
+    "faqs": [
+      {
+        "question": "How does it read the meter?",
+        "answer": "It attaches magnetically to the infrared INFO interface and sends data by DECT to the FRITZ!Box."
+      },
+      {
+        "question": "Can readings be used for billing?",
+        "answer": "No. The manufacturer states measurement is informational only and not calibrated."
+      },
+      {
+        "question": "What must my meter have?",
+        "answer": "A magnetic, activated INFO interface; confirm your exact meter model first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Sensor type",
+        "value": "Current sensor for digital electricity meters"
+      },
+      {
+        "label": "Meter interface",
+        "value": "Infrared INFO interface with magnetic surface"
+      },
+      {
+        "label": "Transmission",
+        "value": "DECT to FRITZ!Box"
+      },
+      {
+        "label": "Display",
+        "value": "FRITZ!OS, MyFRITZ!Net and FRITZ!App Smart Home"
+      },
+      {
+        "label": "Measurement status",
+        "value": "Informational only, not for billing, no calibration"
+      },
+      {
+        "label": "Automation",
+        "value": "Can trigger routines"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FRITZ!Smart Energy 250 FAQ",
+        "url": "https://fritz.com/en/pages/energy-sensor-faq",
+        "official": true
+      },
+      {
+        "title": "Using FRITZ!Smart Energy 250",
+        "url": "https://fritz.com/en/apps/knowledge-base/FRITZ-Box-6860-5G/3834_Using-FRITZ-Smart-Energy-250",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://fritz.com/cdn/shop/files/fritzsmart_energy_250_main_2000x2000px.webp",
+      "alt": "FRITZ!Smart Energy 250",
+      "sourceUrl": "https://fritz.com/en/pages/energy-sensor-faq"
+    }
+  },
+  {
+    "slug": "avm-fritzsmart-control-350",
+    "title": "FRITZ!Smart Control 350",
+    "brandSlug": "avm-fritz",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "Control 350",
+    "summary": "We recommend the Control 350 if you want a discreet magnetic door and window contact for FRITZ! heating setback and routines. We would choose a contact from your existing alarm ecosystem instead if FRITZ! is not your hub.",
+    "ecosystems": [],
+    "protocols": [
+      "DECT ULE"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Needs a FRITZ!Box with DECT base and FRITZ!OS 7.50 or later. Confirm frame fit, including Eurofold windows, and magnet alignment. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "FRITZ!Box with DECT base and FRITZ!OS 7.50 or later",
+      "Door or window frame suitable for adhesive mounting",
+      "2 x AAA batteries included per manufacturer package contents"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend the Control 350 if you want a discreet magnetic door and window contact for FRITZ! heating setback and routines.",
+      "recommendation": "We recommend the Control 350 if you want a discreet magnetic door and window contact for FRITZ! heating setback and routines. We would choose a contact from your existing alarm ecosystem instead if FRITZ! is not your hub.",
+      "bestFor": [
+        "Window-open detection for FRITZ! radiator controls",
+        "Routine triggers from doors, windows, drawers or cabinets"
+      ],
+      "notFor": [
+        "Wet or damp rooms",
+        "Homes without a FRITZ!Box DECT base"
+      ]
+    },
+    "strengths": [
+      "Flat design can sit invisibly in Eurofold window frames",
+      "Triggers templates, scenes and routines",
+      "App shows open or closed status at home and away"
+    ],
+    "considerations": [
+      "FRITZ!OS 7.50 or later is required",
+      "Adhesive mounting and alignment matter",
+      "Indoor dry-room temperature range"
+    ],
+    "faqs": [
+      {
+        "question": "What does it detect?",
+        "answer": "Opening and closing of doors and windows, including open or tilted windows, using a magnetic contact."
+      },
+      {
+        "question": "How does it help heating?",
+        "answer": "It provides window-open detection so FRITZ! radiator controls turn heating down during ventilation."
+      },
+      {
+        "question": "How is it powered?",
+        "answer": "By 2 x AAA batteries."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Sensor type",
+        "value": "Magnetic door/window contact"
+      },
+      {
+        "label": "Sensor dimensions",
+        "value": "Approx. 91 x 24 x 12 mm"
+      },
+      {
+        "label": "Magnet dimensions",
+        "value": "Approx. 28.5 x 15 x 6.5 mm"
+      },
+      {
+        "label": "Power",
+        "value": "2 x AAA batteries"
+      },
+      {
+        "label": "Wireless standard",
+        "value": "DECT ULE; range up to 40 m indoors"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "0 to 50 degrees C, not in wet or damp rooms"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FRITZ!Smart Control 350",
+        "url": "https://fritz.com/en/products/fritz-smart-control-350-20003119",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://fritz.com/cdn/shop/files/fritzsmart_control_350_main_2000x2000px.webp?v=1795542700&width=2000",
+      "alt": "FRITZ!Smart Control 350",
+      "sourceUrl": "https://fritz.com/en/products/fritz-smart-control-350-20003119"
+    }
+  },
+  {
+    "slug": "avm-fritzsmart-control-440",
+    "title": "FRITZ!Smart Control 440",
+    "brandSlug": "avm-fritz",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "Control 440",
+    "summary": "We recommend the Control 440 if you want a four-button FRITZ! wall switch with e-paper display and room temperature and humidity sensing. We would choose the DECT 400 instead for a single simple button.",
+    "ecosystems": [],
+    "protocols": [
+      "DECT ULE"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Needs a FRITZ!Box with DECT base and FRITZ!OS 7.50 or later. It controls FRITZ!DECT/FRITZ!Smart products, compatible Zigbee devices and HAN FUN roller shutter controls through the FRITZ! system. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "FRITZ!Box with DECT base and FRITZ!OS 7.50 or later",
+      "Wall bracket, magnetic surface or mobile placement",
+      "2 x AAA batteries included per manufacturer package contents"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend the Control 440 if you want a four-button FRITZ! wall switch with e-paper display and room temperature and humidity sensing.",
+      "recommendation": "We recommend the Control 440 if you want a four-button FRITZ! wall switch with e-paper display and room temperature and humidity sensing. We would choose the DECT 400 instead for a single simple button.",
+      "bestFor": [
+        "Central control of up to 12 devices or groups",
+        "External temperature sensing for FRITZ! radiator controls"
+      ],
+      "notFor": [
+        "Users needing only one button",
+        "Wet or damp rooms"
+      ]
+    },
+    "strengths": [
+      "Four configurable buttons across three views",
+      "E-paper display with temperature and humidity",
+      "Templates, scenes, guest Wi-Fi QR code and answering machine control"
+    ],
+    "considerations": [
+      "FRITZ!OS 7.50 or later is required",
+      "Configuration is done in the FRITZ!Box interface",
+      "Battery powered"
+    ],
+    "faqs": [
+      {
+        "question": "How many devices can it control?",
+        "answer": "Up to 12 individual devices or groups across three views on the four buttons."
+      },
+      {
+        "question": "What does the display show?",
+        "answer": "Room temperature and humidity, device status and assigned button functions on an e-paper display."
+      },
+      {
+        "question": "Can it help heating control?",
+        "answer": "Yes. Its temperature sensor can act as the external sensor for FRITZ! radiator controls."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Buttons",
+        "value": "Four configurable buttons, three views"
+      },
+      {
+        "label": "Display",
+        "value": "High-resolution e-paper"
+      },
+      {
+        "label": "Sensors",
+        "value": "Temperature and humidity"
+      },
+      {
+        "label": "Dimensions",
+        "value": "69 x 69 x 18 mm"
+      },
+      {
+        "label": "Weight",
+        "value": "75 g"
+      },
+      {
+        "label": "Power",
+        "value": "2 x AAA batteries"
+      },
+      {
+        "label": "Wireless standard",
+        "value": "DECT ULE; range up to 40 m indoors"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FRITZ!Smart Control 440",
+        "url": "https://fritz.com/en/products/fritz-smart-control-440-20003121",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://fritz.com/cdn/shop/files/fritzsmart_control_440_main_2000x2000px.webp?v=1795542706&width=2000",
+      "alt": "FRITZ!Smart Control 440",
+      "sourceUrl": "https://fritz.com/en/products/fritz-smart-control-440-20003121"
+    }
+  },
+  {
+    "slug": "avm-fritzdect-400",
+    "title": "FRITZ!DECT 400",
+    "brandSlug": "avm-fritz",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "DECT 400",
+    "summary": "We recommend the DECT 400 if you want one simple physical button for FRITZ! smart plugs and groups. We would choose the Control 440 instead if you want four buttons, a display and temperature sensing.",
+    "ecosystems": [],
+    "protocols": [
+      "DECT ULE"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Needs a FRITZ!Box with DECT base; confirm FRITZ!OS version and exact button configuration in the FRITZ!Box interface, because detailed official specifications for this older model are limited. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "FRITZ!Box with DECT base",
+      "FRITZ! smart plugs, groups or templates to control",
+      "Placement within DECT range of the FRITZ!Box"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend the DECT 400 if you want one simple physical button for FRITZ! smart plugs and groups.",
+      "recommendation": "We recommend the DECT 400 if you want one simple physical button for FRITZ! smart plugs and groups. We would choose the Control 440 instead if you want four buttons, a display and temperature sensing.",
+      "bestFor": [
+        "Single-button plug and group switching",
+        "Simple physical control without opening an app"
+      ],
+      "notFor": [
+        "Users wanting a display or temperature sensor",
+        "Homes without a FRITZ!Box DECT base"
+      ]
+    },
+    "strengths": [
+      "Simple single-button control",
+      "Works with FRITZ! groups and templates",
+      "DECT connection direct to the FRITZ!Box"
+    ],
+    "considerations": [
+      "Older model with limited published detail",
+      "No display or temperature sensor",
+      "Exact configuration depends on FRITZ!OS"
+    ],
+    "faqs": [
+      {
+        "question": "What does the button control?",
+        "answer": "FRITZ! smart plugs and, through groups and templates, several devices or schedules at once."
+      },
+      {
+        "question": "How does it differ from Control 440?",
+        "answer": "The 440 adds four buttons, an e-paper display and temperature and humidity sensing."
+      },
+      {
+        "question": "Does it need a bridge?",
+        "answer": "No. It connects by DECT to a compatible FRITZ!Box."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Control",
+        "value": "Single intelligent DECT switch button"
+      },
+      {
+        "label": "Wireless standard",
+        "value": "DECT ULE via FRITZ!Box DECT base"
+      },
+      {
+        "label": "Targets",
+        "value": "FRITZ! smart plugs, groups and templates"
+      },
+      {
+        "label": "Configuration",
+        "value": "FRITZ!Box user interface"
+      },
+      {
+        "label": "Hub requirement",
+        "value": "FRITZ!Box with DECT base"
+      },
+      {
+        "label": "Display",
+        "value": "None"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FRITZ! Smart Home",
+        "url": "https://fritz.com/en/pages/smart-home",
+        "official": true
+      },
+      {
+        "title": "FRITZ!App Smart Home",
+        "url": "https://fritz.com/en/pages/fritz-app-smart-home",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://gzhls.at/pix/f0/7c/f07cbeba9963edda-n.webp",
+      "alt": "FRITZ!DECT 400",
+      "sourceUrl": "https://fritz.com/en/pages/smart-home"
+    }
+  },
+  {
+    "slug": "avm-fritzsmart-light-500",
+    "title": "FRITZ!Smart Light 500",
+    "brandSlug": "avm-fritz",
+    "productTypeSlug": "smart-bulb",
+    "modelNumber": "Light 500",
+    "summary": "We recommend the Light 500 only after confirming the exact fitting and variant, if you want colour and white LED lighting inside the FRITZ! DECT system. We would choose a Zigbee or Matter bulb instead if FRITZ! is not your lighting hub.",
+    "ecosystems": [],
+    "protocols": [
+      "DECT ULE"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "DECT ULE bulb controlled through a FRITZ!Box, app or compatible switch. The manufacturer material gathered does not confirm fitting, output or colour temperature, so check the exact variant before buying. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "FRITZ!Box with DECT base",
+      "Lamp fitting matching the exact bulb variant",
+      "FRITZ!App Smart Home or compatible FRITZ! switch"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend the Light 500 only after confirming the exact fitting and variant, if you want colour and white LED lighting inside the FRITZ! DECT system.",
+      "recommendation": "We recommend the Light 500 only after confirming the exact fitting and variant, if you want colour and white LED lighting inside the FRITZ! DECT system. We would choose a Zigbee or Matter bulb instead if FRITZ! is not your lighting hub.",
+      "bestFor": [
+        "Colour and white lighting in a FRITZ! home",
+        "App dimming and colour control"
+      ],
+      "notFor": [
+        "Homes centred on another lighting ecosystem",
+        "Buyers who cannot confirm the fitting"
+      ]
+    },
+    "strengths": [
+      "Colour and white LED lighting",
+      "DECT ULE integration at the touch of a button",
+      "Dimming by app or Control 440"
+    ],
+    "considerations": [
+      "Fitting and output must be confirmed for the exact variant",
+      "FRITZ!-centric control",
+      "No native Matter or voice claim is made here"
+    ],
+    "faqs": [
+      {
+        "question": "What light does it provide?",
+        "answer": "LED colour and white lighting, with colour setting and dimming in the FRITZ!App Smart Home."
+      },
+      {
+        "question": "How does it connect?",
+        "answer": "By DECT ULE to a FRITZ!Box, integrating at the touch of a button per the manufacturer."
+      },
+      {
+        "question": "What must I check first?",
+        "answer": "The exact fitting and variant, because published manufacturer detail gathered here does not confirm them."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Light type",
+        "value": "LED, colour and white"
+      },
+      {
+        "label": "Wireless standard",
+        "value": "DECT ULE"
+      },
+      {
+        "label": "Hub",
+        "value": "FRITZ!Box with DECT base"
+      },
+      {
+        "label": "Control",
+        "value": "FRITZ!App Smart Home colour and dimming; compatible FRITZ! switch dimming"
+      },
+      {
+        "label": "Integration",
+        "value": "Button-press registration per manufacturer"
+      },
+      {
+        "label": "Fitting",
+        "value": "Must be confirmed for the exact variant"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FRITZ! Smart Home Press Release",
+        "url": "https://about.fritz.com/en/press/press-releases/2024/09/everything-for-the-smart-home-network-fritzdect-becomes-fritzsmart-ifa-premiere-a-sensor-for-digital-electricity-meters",
+        "official": true
+      },
+      {
+        "title": "FRITZ!App Smart Home",
+        "url": "https://fritz.com/en/pages/fritz-app-smart-home",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://fritz.com/cdn/shop/files/fritz_smart_home_2025_3840x2560_en.webp",
+      "alt": "FRITZ! Smart Home range including Smart Light 500 (official range image)",
+      "sourceUrl": "https://fritz.com/en/pages/smart-home"
+    }
+  },
+  {
+    "slug": "avm-fritzsmart-gateway",
+    "title": "FRITZ!Smart Gateway",
+    "brandSlug": "avm-fritz",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "Smart Gateway",
+    "summary": "We recommend the Smart Gateway if you want to add Zigbee devices and Matter bridging to a FRITZ!Box home. We would choose no gateway instead if all your devices already connect directly to the FRITZ!Box.",
+    "ecosystems": [
+      "matter",
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Zigbee",
+      "DECT ULE",
+      "Matter",
+      "Wi-Fi",
+      "Ethernet"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Needs a FRITZ!Box with DECT base and FRITZ!OS 7.50 or later. Its Wi-Fi connects only to the FRITZ!Box, DECT is for DECT ULE/HAN FUN devices not phones, and Matter voice control depends on the controller used. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "FRITZ!Box with DECT base and FRITZ!OS 7.50 or later",
+      "Wi-Fi 2.4 GHz or gigabit LAN connection to the FRITZ!Box",
+      "Compatible Zigbee or DECT ULE devices"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend the Smart Gateway if you want to add Zigbee devices and Matter bridging to a FRITZ!Box home.",
+      "recommendation": "We recommend the Smart Gateway if you want to add Zigbee devices and Matter bridging to a FRITZ!Box home. We would choose no gateway instead if all your devices already connect directly to the FRITZ!Box.",
+      "bestFor": [
+        "Adding third-party Zigbee lights, plugs, sensors and switches",
+        "Matter bridging to controllers such as Alexa or Google Home"
+      ],
+      "notFor": [
+        "Homes with only direct FRITZ!Box devices",
+        "Users expecting a Wi-Fi extender or DECT phone base"
+      ]
+    },
+    "strengths": [
+      "Zigbee 3.0, DECT ULE and Matter bridge in one unit",
+      "Increases usable DECT ULE device count",
+      "Third-party Zigbee devices join FRITZ! templates, scenes and routines"
+    ],
+    "considerations": [
+      "FRITZ!Box and FRITZ!OS requirements apply",
+      "Wi-Fi is not an extender for other devices",
+      "Cannot register DECT phones"
+    ],
+    "faqs": [
+      {
+        "question": "What does the gateway add?",
+        "answer": "Zigbee 3.0 and extra DECT ULE capacity, plus a Matter bridge for compatible controllers."
+      },
+      {
+        "question": "How does it connect to the FRITZ!Box?",
+        "answer": "By 2.4 GHz Wi-Fi or gigabit LAN."
+      },
+      {
+        "question": "Can it register DECT phones?",
+        "answer": "No. Its DECT is for DECT ULE and HAN FUN smart-home devices."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Radios",
+        "value": "Zigbee 3.0 and DECT ULE; Matter bridge"
+      },
+      {
+        "label": "FRITZ!Box connection",
+        "value": "Wi-Fi 2.4 GHz or gigabit LAN"
+      },
+      {
+        "label": "Dimensions",
+        "value": "75 x 154 x 27 mm"
+      },
+      {
+        "label": "Weight",
+        "value": "150 g"
+      },
+      {
+        "label": "Average power consumption",
+        "value": "3 W"
+      },
+      {
+        "label": "USB charging",
+        "value": "500 mA"
+      },
+      {
+        "label": "DECT ULE range",
+        "value": "300 m outdoors, up to 40 m indoors"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FRITZ!Smart Gateway",
+        "url": "https://fritz.com/products/fritz-smart-gateway",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://fritz.com/cdn/shop/files/fritzsmart_gateway_main_2000x2000px.webp?v=1795541040&width=2000",
+      "alt": "FRITZ!Smart Gateway",
+      "sourceUrl": "https://fritz.com/products/fritz-smart-gateway"
+    }
+  },
+  {
+    "slug": "avm-fritzdect-repeater-100",
+    "title": "FRITZ!DECT Repeater 100",
+    "brandSlug": "avm-fritz",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "DECT Repeater 100",
+    "summary": "We recommend the DECT Repeater 100 if DECT phones or FRITZ! smart-home devices struggle at the edge of FRITZ!Box range. We would choose repositioning the FRITZ!Box or a Smart Gateway instead if you need Zigbee or Matter rather than DECT range.",
+    "ecosystems": [],
+    "protocols": [
+      "DECT ULE"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Needs a FRITZ!Box with DECT and FRITZ!OS 5.50 or later, or a GAP DECT base with repeater function for basic functions. Smart-home DECT ULE extension applies from FRITZ!OS 6.50; HAN FUN is not supported. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "FRITZ!Box with DECT and FRITZ!OS 5.50 or later",
+      "Mains socket within DECT range of the base",
+      "DECT phones or FRITZ! smart-home devices to extend"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend the DECT Repeater 100 if DECT phones or FRITZ! smart-home devices struggle at the edge of FRITZ!Box range.",
+      "recommendation": "We recommend the DECT Repeater 100 if DECT phones or FRITZ! smart-home devices struggle at the edge of FRITZ!Box range. We would choose repositioning the FRITZ!Box or a Smart Gateway instead if you need Zigbee or Matter rather than DECT range.",
+      "bestFor": [
+        "Extending DECT phone and smart-home range",
+        "Larger homes with dead spots"
+      ],
+      "notFor": [
+        "Users needing Zigbee or Matter",
+        "HAN FUN devices"
+      ]
+    },
+    "strengths": [
+      "Extends DECT range for phones and many FRITZ! smart-home devices",
+      "Multiple repeaters can register to one FRITZ!Box",
+      "Integrated temperature sensor and pass-through socket"
+    ],
+    "considerations": [
+      "HAN FUN not supported",
+      "Socket load limit applies",
+      "Placement between base and dead spot matters"
+    ],
+    "faqs": [
+      {
+        "question": "What does it extend?",
+        "answer": "DECT range for cordless phones and many FRITZ! Smart Home devices."
+      },
+      {
+        "question": "Can I use more than one?",
+        "answer": "Yes. Multiple repeaters can register to one FRITZ!Box."
+      },
+      {
+        "question": "Does it support HAN FUN?",
+        "answer": "No. The manufacturer states HAN FUN is not supported."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Function",
+        "value": "DECT range extension for phones and smart-home devices"
+      },
+      {
+        "label": "Calls",
+        "value": "Up to 3 simultaneous calls with automatic handover"
+      },
+      {
+        "label": "Integrated socket",
+        "value": "2,300 W / 10 A maximum load"
+      },
+      {
+        "label": "Sensor",
+        "value": "Integrated temperature sensor"
+      },
+      {
+        "label": "Requirement",
+        "value": "FRITZ!Box with DECT and FRITZ!OS 5.50 or later"
+      },
+      {
+        "label": "Smart-home extension",
+        "value": "DECT ULE from FRITZ!OS 6.50; HAN FUN not supported"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FRITZ!DECT Repeater 100",
+        "url": "https://fritz.com/products/fritz-dect-repeater-100",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://fritz.com/cdn/shop/files/fritzdect_repeater_100_main_2000x2000px.webp?v=1795542099&width=2000",
+      "alt": "FRITZ!DECT Repeater 100",
+      "sourceUrl": "https://fritz.com/products/fritz-dect-repeater-100"
+    }
+  },
+  {
+    "slug": "avm-fritzbox-5690-pro",
+    "title": "FRITZ!Box 5690 Pro",
+    "brandSlug": "avm-fritz",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "5690 Pro",
+    "summary": "We recommend the 5690 Pro if your provider supports it and you want one flagship router for DSL or fibre plus DECT and Zigbee smart home. We would choose a simpler FRITZ!Box instead if you do not need tri-band Wi-Fi 7 or both connection types.",
+    "ecosystems": [],
+    "protocols": [
+      "Wi-Fi",
+      "Ethernet",
+      "DECT ULE",
+      "Zigbee"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Regional and provider compatibility is mandatory, including whether direct fibre connection is permitted in your country. Confirm SFP module, DSL profile and smart-home radio needs for the exact variant. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Provider-supported DSL line or fibre connection with correct FRITZ!SFP module",
+      "Mains power and network cabling",
+      "FRITZ!OS setup through the user interface"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend the 5690 Pro if your provider supports it and you want one flagship router for DSL or fibre plus DECT and Zigbee smart home.",
+      "recommendation": "We recommend the 5690 Pro if your provider supports it and you want one flagship router for DSL or fibre plus DECT and Zigbee smart home. We would choose a simpler FRITZ!Box instead if you do not need tri-band Wi-Fi 7 or both connection types.",
+      "bestFor": [
+        "Flagship DSL or fibre homes",
+        "FRITZ! smart homes needing DECT and Zigbee"
+      ],
+      "notFor": [
+        "Providers that do not approve this model",
+        "Users who only need basic Wi-Fi"
+      ]
+    },
+    "strengths": [
+      "Wi-Fi 7 tri-band up to 18.4 Gbit/s per manufacturer",
+      "DSL and fibre in one unit with SFP slot",
+      "DECT base and Zigbee smart-home support"
+    ],
+    "considerations": [
+      "Provider and regional approval decide usability",
+      "Average power consumption is higher than basic models",
+      "Flagship features may be unnecessary"
+    ],
+    "faqs": [
+      {
+        "question": "Which connections does it support?",
+        "answer": "DSL including VDSL up to 300 Mbit/s and fibre via an SFP slot for FRITZ!SFP AON or GPON modules."
+      },
+      {
+        "question": "What Wi-Fi does it provide?",
+        "answer": "Wi-Fi 7 across 6, 5 and 2.4 GHz bands, up to 18.4 Gbit/s combined per the manufacturer."
+      },
+      {
+        "question": "Does it run a smart home?",
+        "answer": "Yes. It has a DECT base for phones and smart home, plus Zigbee support."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Broadband",
+        "value": "DSL/VDSL up to 300 Mbit/s, ADSL2+, fibre via SFP slot"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "Wi-Fi 7 tri-band, up to 18.4 Gbit/s combined"
+      },
+      {
+        "label": "LAN",
+        "value": "1 x 2.5-gigabit WAN/LAN and 4 x gigabit LAN"
+      },
+      {
+        "label": "USB",
+        "value": "USB 3.1"
+      },
+      {
+        "label": "Smart home",
+        "value": "DECT base and Zigbee support"
+      },
+      {
+        "label": "Dimensions",
+        "value": "268 x 170 x 75 mm"
+      },
+      {
+        "label": "Average power consumption",
+        "value": "12.5-13.5 W"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FRITZ!Box 5690 Pro",
+        "url": "https://fritz.com/en/products/fritz-box-5690-pro-20003043",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://fritz.com/cdn/shop/files/fritzbox_5690_pro_fiber_dsl_main_2000x2000px_en.webp?v=1795541705&width=2000",
+      "alt": "FRITZ!Box 5690 Pro",
+      "sourceUrl": "https://fritz.com/en/products/fritz-box-5690-pro-20003043"
+    }
+  },
+  {
+    "slug": "avm-fritzbox-7690",
+    "title": "FRITZ!Box 7690",
+    "brandSlug": "avm-fritz",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "7690",
+    "summary": "We recommend the 7690 if you have a supported DSL line and want Wi-Fi 7 with DECT and Zigbee smart-home bases. We would choose the 5690 Pro instead if you need direct fibre SFP or 6 GHz Wi-Fi.",
+    "ecosystems": [],
+    "protocols": [
+      "Wi-Fi",
+      "Ethernet",
+      "DECT ULE",
+      "Zigbee"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Confirm DSL profile, provider approval and regional variant. Fibre use described by the manufacturer is via an ONT, not a direct fibre SFP connection. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Provider-supported DSL line or fibre ONT",
+      "Mains power and network cabling",
+      "FRITZ!OS setup through the user interface"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend the 7690 if you have a supported DSL line and want Wi-Fi 7 with DECT and Zigbee smart-home bases.",
+      "recommendation": "We recommend the 7690 if you have a supported DSL line and want Wi-Fi 7 with DECT and Zigbee smart-home bases. We would choose the 5690 Pro instead if you need direct fibre SFP or 6 GHz Wi-Fi.",
+      "bestFor": [
+        "DSL homes wanting Wi-Fi 7",
+        "FRITZ! smart homes needing DECT and Zigbee"
+      ],
+      "notFor": [
+        "Direct fibre SFP connections",
+        "Providers that do not approve this model"
+      ]
+    },
+    "strengths": [
+      "Wi-Fi 7 up to 7.1 Gbit/s per manufacturer",
+      "Two 2.5-gigabit ports",
+      "DECT base and Zigbee support"
+    ],
+    "considerations": [
+      "No 6 GHz band",
+      "Provider approval still required",
+      "USB is 2.0"
+    ],
+    "faqs": [
+      {
+        "question": "What broadband does it support?",
+        "answer": "DSL up to 300 Mbit/s including supervectoring and ADSL2+, with fibre ONT use also described by the manufacturer."
+      },
+      {
+        "question": "What Wi-Fi does it provide?",
+        "answer": "Wi-Fi 7 on 5 and 2.4 GHz bands, up to 7.1 Gbit/s combined."
+      },
+      {
+        "question": "How many fast LAN ports are there?",
+        "answer": "One 2.5-gigabit WAN/LAN port, one 2.5-gigabit LAN port and two gigabit LAN ports."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Broadband",
+        "value": "DSL up to 300 Mbit/s with supervectoring; ADSL2+"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "Wi-Fi 7 dual-band, up to 7.1 Gbit/s combined"
+      },
+      {
+        "label": "LAN",
+        "value": "1 x 2.5-gigabit WAN/LAN, 1 x 2.5-gigabit LAN, 2 x gigabit LAN"
+      },
+      {
+        "label": "USB",
+        "value": "USB 2.0"
+      },
+      {
+        "label": "Smart home",
+        "value": "DECT base and Zigbee support"
+      },
+      {
+        "label": "Dimensions",
+        "value": "254 x 63 x 191 mm"
+      },
+      {
+        "label": "Average power consumption",
+        "value": "12-13 W"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FRITZ!Box 7690",
+        "url": "https://fritz.com/en-be/products/fritz-box-7690-20003079",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://fritz.com/cdn/shop/files/fritzbox_7690_dsl_main_2000x2000px.webp?v=1795540749&width=2000",
+      "alt": "FRITZ!Box 7690",
+      "sourceUrl": "https://fritz.com/en-be/products/fritz-box-7690-20003079"
+    }
+  },
+  {
+    "slug": "avm-fritzbox-7530-ax",
+    "title": "FRITZ!Box 7530 AX",
+    "brandSlug": "avm-fritz",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "7530 AX",
+    "summary": "We recommend the 7530 AX if you want a proven UK-market DSL FRITZ!Box with Wi-Fi 6 and DECT smart home. We would choose a Wi-Fi 7 model instead if you are buying for a faster line and newer devices.",
+    "ecosystems": [],
+    "protocols": [
+      "Wi-Fi",
+      "Ethernet",
+      "DECT ULE"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "UK official listing supports GB availability. Confirm DSL profile and provider approval; no Zigbee support is claimed here, so Zigbee devices need a suitable gateway or model. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "UK DSL line or modem/ONT for behind-modem operation",
+      "Mains power and network cabling",
+      "FRITZ!OS setup through the user interface"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend the 7530 AX if you want a proven UK-market DSL FRITZ!Box with Wi-Fi 6 and DECT smart home.",
+      "recommendation": "We recommend the 7530 AX if you want a proven UK-market DSL FRITZ!Box with Wi-Fi 6 and DECT smart home. We would choose a Wi-Fi 7 model instead if you are buying for a faster line and newer devices.",
+      "bestFor": [
+        "UK DSL homes",
+        "FRITZ! DECT smart-home users"
+      ],
+      "notFor": [
+        "Users needing Zigbee in the router",
+        "Direct fibre or cable connections"
+      ]
+    },
+    "strengths": [
+      "Wi-Fi 6 up to 1,800 plus 600 Mbit/s with Mesh",
+      "DECT base for up to 6 cordless phones and smart home",
+      "Can run behind a fibre or cable modem"
+    ],
+    "considerations": [
+      "Wi-Fi 6 rather than Wi-Fi 7",
+      "No Zigbee claim",
+      "DSL speed ceiling applies"
+    ],
+    "faqs": [
+      {
+        "question": "What broadband does it support?",
+        "answer": "DSL up to 300 Mbit/s including VDSL 35b supervectoring, and operation behind a fibre or cable modem."
+      },
+      {
+        "question": "Does it support smart home?",
+        "answer": "Yes, through its DECT base, including DECT ULE and HAN FUN third-party devices per the manufacturer."
+      },
+      {
+        "question": "How many phones can register?",
+        "answer": "Up to 6 cordless DECT phones."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Broadband",
+        "value": "DSL up to 300 Mbit/s; ADSL, ADSL2+, VDSL and 35b supervectoring"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "Wi-Fi 6 up to 1,800 + 600 Mbit/s, Mesh Wi-Fi"
+      },
+      {
+        "label": "LAN",
+        "value": "4 x gigabit LAN"
+      },
+      {
+        "label": "USB",
+        "value": "1 x USB port"
+      },
+      {
+        "label": "Smart home",
+        "value": "DECT base, DECT ULE and HAN FUN devices"
+      },
+      {
+        "label": "Phones",
+        "value": "Up to 6 cordless DECT phones"
+      },
+      {
+        "label": "Security",
+        "value": "VPN WireGuard/IPSec, IPv6, firewall and guest Wi-Fi"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FRITZ!Box 7530 AX UK",
+        "url": "https://uk.fritz.com/products/fritzbox/fritzbox-7530-ax/",
+        "official": true
+      },
+      {
+        "title": "FRITZ!Box 7530 AX Details UK",
+        "url": "https://uk.fritz.com/products/fritzbox/fritzbox-7530-ax/details/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://fritz.com/cdn/shop/files/fritzbox_7530_ax_dsl_main_2000x2000px.webp",
+      "alt": "FRITZ!Box 7530 AX",
+      "sourceUrl": "https://uk.fritz.com/products/fritzbox/fritzbox-7530-ax/"
+    }
+  },
+  {
+    "slug": "avm-fritzbox-6690-pro",
+    "title": "FRITZ!Box 6690 Pro",
+    "brandSlug": "avm-fritz",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "6690 Pro",
+    "summary": "We recommend the 6690 Pro only where your cable provider approves it and you want tri-band Wi-Fi 7 with a FRITZ! DECT smart home. We would choose a provider-supplied or approved cable router instead wherever approval is uncertain.",
+    "ecosystems": [],
+    "protocols": [
+      "Wi-Fi",
+      "Ethernet",
+      "DECT ULE"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Cable provider approval and regional variant are mandatory for DOCSIS 3.1 service. Zigbee support is not claimed here because it was not confirmed in the manufacturer material gathered. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Cable connection with provider approval for this exact model",
+      "Mains power and network cabling",
+      "FRITZ!OS setup through the user interface"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend the 6690 Pro only where your cable provider approves it and you want tri-band Wi-Fi 7 with a FRITZ! DECT smart home.",
+      "recommendation": "We recommend the 6690 Pro only where your cable provider approves it and you want tri-band Wi-Fi 7 with a FRITZ! DECT smart home. We would choose a provider-supplied or approved cable router instead wherever approval is uncertain.",
+      "bestFor": [
+        "Approved cable homes wanting flagship Wi-Fi",
+        "FRITZ! DECT smart-home users"
+      ],
+      "notFor": [
+        "Unapproved cable networks",
+        "DSL or fibre lines"
+      ]
+    },
+    "strengths": [
+      "DOCSIS 3.1 cable modem router",
+      "Wi-Fi 7 tri-band up to 12.2 Gbit/s per manufacturer",
+      "2.5-gigabit LAN and two USB 3.0 ports"
+    ],
+    "considerations": [
+      "Provider approval is the deciding factor",
+      "Average power consumption around 14 W",
+      "Zigbee not confirmed here"
+    ],
+    "faqs": [
+      {
+        "question": "Which broadband does it use?",
+        "answer": "Cable via DOCSIS 3.1, backward compatible with EuroDOCSIS 3.0, subject to provider approval."
+      },
+      {
+        "question": "What Wi-Fi does it provide?",
+        "answer": "Wi-Fi 7 tri-band across 6, 5 and 2.4 GHz, up to 12.2 Gbit/s combined."
+      },
+      {
+        "question": "Does it run FRITZ! smart home?",
+        "answer": "Yes, through its DECT base for phones and smart-home devices."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Broadband",
+        "value": "DOCSIS 3.1 cable, EuroDOCSIS 3.0 backward compatible"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "Wi-Fi 7 tri-band, up to 12.2 Gbit/s combined"
+      },
+      {
+        "label": "LAN",
+        "value": "1 x 2.5-gigabit LAN and 3 x gigabit LAN"
+      },
+      {
+        "label": "USB",
+        "value": "2 x USB 3.0"
+      },
+      {
+        "label": "Smart home",
+        "value": "DECT base for phones and smart home"
+      },
+      {
+        "label": "Dimensions",
+        "value": "84 x 206 x 277 mm"
+      },
+      {
+        "label": "Average power consumption",
+        "value": "14 W"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FRITZ!Box 6690 Pro",
+        "url": "https://fritz.com/en-lu/products/fritz-box-6690-pro-20003175",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://fritz.com/cdn/shop/files/fritzbox_6690_pro_cable_main_2000x2000px_en.webp",
+      "alt": "FRITZ!Box 6690 Pro",
+      "sourceUrl": "https://fritz.com/en-lu/products/fritz-box-6690-pro-20003175"
+    }
+  },
+  {
+    "slug": "avm-fritzbox-6670-cable",
+    "title": "FRITZ!Box 6670 Cable",
+    "brandSlug": "avm-fritz",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "6670 Cable",
+    "summary": "We recommend the 6670 Cable where your cable provider approves it and you want Wi-Fi 7 plus DECT and Zigbee smart-home bases. We would choose the 6690 Pro instead if tri-band 6 GHz Wi-Fi matters more.",
+    "ecosystems": [],
+    "protocols": [
+      "Wi-Fi",
+      "Ethernet",
+      "DECT ULE",
+      "Zigbee"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Cable provider approval and regional variant are mandatory. Confirm DOCSIS profile, telephony needs and smart-home radio requirements before buying. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Cable connection with provider approval for this exact model",
+      "Mains power and network cabling",
+      "FRITZ!OS setup through the user interface"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend the 6670 Cable where your cable provider approves it and you want Wi-Fi 7 plus DECT and Zigbee smart-home bases.",
+      "recommendation": "We recommend the 6670 Cable where your cable provider approves it and you want Wi-Fi 7 plus DECT and Zigbee smart-home bases. We would choose the 6690 Pro instead if tri-band 6 GHz Wi-Fi matters more.",
+      "bestFor": [
+        "Approved cable homes",
+        "FRITZ! smart homes needing DECT and Zigbee"
+      ],
+      "notFor": [
+        "Unapproved cable networks",
+        "Users needing 6 GHz Wi-Fi"
+      ]
+    },
+    "strengths": [
+      "DOCSIS 3.1 with Wi-Fi 7 Mesh",
+      "DECT and Zigbee smart-home support",
+      "Integrated TV tuner for streaming in the home network"
+    ],
+    "considerations": [
+      "Provider approval decides usability",
+      "Dual-band Wi-Fi only",
+      "USB 2.0"
+    ],
+    "faqs": [
+      {
+        "question": "Which broadband does it use?",
+        "answer": "Cable via DOCSIS 3.1, subject to provider approval."
+      },
+      {
+        "question": "What Wi-Fi does it provide?",
+        "answer": "Wi-Fi 7 Mesh on 2.4 and 5 GHz, up to 720 and 2,880 Mbit/s respectively."
+      },
+      {
+        "question": "Does it support Zigbee?",
+        "answer": "Yes. The manufacturer lists this model for Zigbee smart-home support alongside its DECT base."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Broadband",
+        "value": "DOCSIS 3.1; 2x2 OFDM(A) and 32x8 SC-QAM channel bonding"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "Wi-Fi 7 Mesh dual-band, up to 720 + 2,880 Mbit/s"
+      },
+      {
+        "label": "LAN",
+        "value": "1 x 2.5-gigabit LAN/WAN and 4 x gigabit LAN"
+      },
+      {
+        "label": "USB",
+        "value": "USB 2.0"
+      },
+      {
+        "label": "Smart home",
+        "value": "DECT base and Zigbee support"
+      },
+      {
+        "label": "Telephony",
+        "value": "DECT, IP-SIP and 1 analogue FXS connection"
+      },
+      {
+        "label": "TV",
+        "value": "Integrated TV tuner streaming in the home network"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FRITZ!Box 6670 Cable Press Release",
+        "url": "https://about.fritz.com/en/press/press-releases/2023/10/new-fritzbox-models-for-powerful-connections-and-maximum-demands-in-broadband-internet-and-at-home",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://fritz.com/cdn/shop/files/fritzbox_6670_cable_cable_main_2000x2000px_en.webp",
+      "alt": "FRITZ!Box 6670 Cable",
+      "sourceUrl": "https://about.fritz.com/en/press/press-releases/2023/10/new-fritzbox-models-for-powerful-connections-and-maximum-demands-in-broadband-internet-and-at-home"
+    }
+  },
+  {
+    "slug": "avm-fritzbox-6860-5g",
+    "title": "FRITZ!Box 6860 5G",
+    "brandSlug": "avm-fritz",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "6860 5G",
+    "summary": "We recommend the 6860 5G if mobile coverage at the mounting point is strong and you want an IP54 router that can sit indoors or in a protected outdoor spot. We would choose the 6850 5G instead if you need four LAN ports and USB 3.0 indoors.",
+    "ecosystems": [],
+    "protocols": [
+      "Wi-Fi",
+      "Ethernet",
+      "DECT ULE"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Confirm 5G and 4G bands, nano-SIM plan, provider terms and signal at the exact mounting position. PoE+ power and the single gigabit LAN connection shape installation. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Nano-SIM with a suitable mobile data plan",
+      "PoE+ power via LAN adapter",
+      "Mounting bracket for indoor or protected outdoor placement"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend the 6860 5G if mobile coverage at the mounting point is strong and you want an IP54 router that can sit indoors or in a protected outdoor spot.",
+      "recommendation": "We recommend the 6860 5G if mobile coverage at the mounting point is strong and you want an IP54 router that can sit indoors or in a protected outdoor spot. We would choose the 6850 5G instead if you need four LAN ports and USB 3.0 indoors.",
+      "bestFor": [
+        "Homes with strong 5G signal and weak fixed line",
+        "Protected outdoor mounting for better reception"
+      ],
+      "notFor": [
+        "Weak mobile coverage",
+        "Users needing several wired LAN ports"
+      ]
+    },
+    "strengths": [
+      "IP54 housing for indoor or protected outdoor use",
+      "Wi-Fi 6 up to 3 Gbit/s combined",
+      "DECT base for phones and smart home"
+    ],
+    "considerations": [
+      "Mobile bands, plan and signal decide performance",
+      "One gigabit LAN port on the PoE+ adapter",
+      "Data allowance limits apply"
+    ],
+    "faqs": [
+      {
+        "question": "Where can it be mounted?",
+        "answer": "Indoors or in a protected outdoor location, with an IP54 housing and PoE+ power over LAN."
+      },
+      {
+        "question": "What mobile speeds are stated?",
+        "answer": "Up to 1.3 Gbit/s download on 5G and 4G, with upload limits depending on network type."
+      },
+      {
+        "question": "Which SIM does it take?",
+        "answer": "A nano-SIM."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Mobile",
+        "value": "5G, 4G and 3G; nano-SIM"
+      },
+      {
+        "label": "5G performance",
+        "value": "SA up to 1.3 Gbit/s down / 900 Mbit/s up; NSA up to 1.3 Gbit/s down / 450 Mbit/s up"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "Wi-Fi 6 up to 2,400 + 600 Mbit/s"
+      },
+      {
+        "label": "LAN and power",
+        "value": "1 x gigabit LAN on PoE+ adapter; PoE+ powered"
+      },
+      {
+        "label": "Protection rating",
+        "value": "IP54"
+      },
+      {
+        "label": "Smart home",
+        "value": "DECT base for up to 6 cordless phones and smart home"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "-10 to 40 degrees C"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FRITZ!Box 6860 5G",
+        "url": "https://fritz.com/en/products/fritz-box-6860-5g-20003182",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://fritz.com/cdn/shop/files/fritzbox_6860_5g_5g_main_2000x2000px.webp",
+      "alt": "FRITZ!Box 6860 5G",
+      "sourceUrl": "https://fritz.com/en/products/fritz-box-6860-5g-20003182"
+    }
+  },
+  {
+    "slug": "avm-fritzbox-6850-5g",
+    "title": "FRITZ!Box 6850 5G",
+    "brandSlug": "avm-fritz",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "6850 5G",
+    "summary": "We recommend the 6850 5G if indoor 5G reception is good and you want four gigabit LAN ports with a FRITZ! DECT smart home. We would choose the 6860 5G instead for Wi-Fi 6 and protected outdoor mounting.",
+    "ecosystems": [],
+    "protocols": [
+      "Wi-Fi",
+      "Ethernet",
+      "DECT ULE"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Confirm 5G and 4G bands, mini-SIM plan, provider terms and indoor signal. Availability varies by market, so confirm the exact variant before buying. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Mini-SIM with a suitable mobile data plan",
+      "Indoor placement with good mobile reception",
+      "Mains power and network cabling"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend the 6850 5G if indoor 5G reception is good and you want four gigabit LAN ports with a FRITZ! DECT smart home.",
+      "recommendation": "We recommend the 6850 5G if indoor 5G reception is good and you want four gigabit LAN ports with a FRITZ! DECT smart home. We would choose the 6860 5G instead for Wi-Fi 6 and protected outdoor mounting.",
+      "bestFor": [
+        "Indoor mobile broadband homes",
+        "Users needing four wired LAN ports"
+      ],
+      "notFor": [
+        "Weak indoor mobile signal",
+        "Users wanting Wi-Fi 6 or outdoor mounting"
+      ]
+    },
+    "strengths": [
+      "5G and 4G up to 1.3 Gbit/s download per manufacturer",
+      "4 x gigabit LAN and USB 3.0",
+      "DECT base for phones and smart home"
+    ],
+    "considerations": [
+      "Wi-Fi 5 rather than Wi-Fi 6",
+      "Indoor placement limits reception options",
+      "Availability varies by market"
+    ],
+    "faqs": [
+      {
+        "question": "What mobile speeds are stated?",
+        "answer": "5G up to 1.3 Gbit/s download and 600 Mbit/s upload; 4G up to 1.3 Gbit/s download and 211 Mbit/s upload."
+      },
+      {
+        "question": "Which SIM does it take?",
+        "answer": "A mini-SIM."
+      },
+      {
+        "question": "How does it differ from the 6860 5G?",
+        "answer": "The 6850 offers more LAN ports and USB 3.0 indoors, while the 6860 adds Wi-Fi 6, IP54 housing and PoE+ placement."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Mobile",
+        "value": "5G, 4G and 3G; mini-SIM"
+      },
+      {
+        "label": "5G performance",
+        "value": "Up to 1.3 Gbit/s down / 600 Mbit/s up"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "Wi-Fi 5 up to 866 + 400 Mbit/s, Mesh"
+      },
+      {
+        "label": "LAN",
+        "value": "4 x gigabit LAN"
+      },
+      {
+        "label": "USB",
+        "value": "USB 3.0"
+      },
+      {
+        "label": "Smart home",
+        "value": "DECT base for phones and smart home"
+      },
+      {
+        "label": "Dimensions",
+        "value": "200 x 45 x 152 mm"
+      },
+      {
+        "label": "Average power consumption",
+        "value": "6 W"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FRITZ!Box 6850 5G",
+        "url": "https://fritz.com/en/products/fritz-box-6850-5g-20003180",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://fritz.com/cdn/shop/files/fritzbox_6850_5g_5g_main_2000x2000px.webp?v=1795541902&width=600",
+      "alt": "FRITZ!Box 6850 5G",
+      "sourceUrl": "https://fritz.com/en/products/fritz-box-6850-5g-20003180"
+    }
+  },
+  {
+    "slug": "avm-fritzbox-4050",
+    "title": "FRITZ!Box 4050",
+    "brandSlug": "avm-fritz",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "4050",
+    "summary": "We recommend the 4050 if you already have a fibre, cable or DSL modem or ONT and want a UK-market Wi-Fi 6 FRITZ! router with DECT smart home. We would choose a modem-router instead if you need the broadband modem built in.",
+    "ecosystems": [],
+    "protocols": [
+      "Wi-Fi",
+      "Ethernet",
+      "DECT ULE"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "UK official listing supports GB availability. It has no integrated modem, so confirm your existing modem or ONT, gigabit WAN connection and provider setup; no Zigbee support is claimed here. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Existing fibre, cable or DSL modem or ONT with Ethernet output",
+      "Mains power and network cabling",
+      "FRITZ!OS setup through the user interface"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend the 4050 if you already have a fibre, cable or DSL modem or ONT and want a UK-market Wi-Fi 6 FRITZ! router with DECT smart home.",
+      "recommendation": "We recommend the 4050 if you already have a fibre, cable or DSL modem or ONT and want a UK-market Wi-Fi 6 FRITZ! router with DECT smart home. We would choose a modem-router instead if you need the broadband modem built in.",
+      "bestFor": [
+        "UK homes with a separate modem or ONT",
+        "FRITZ! DECT smart-home users"
+      ],
+      "notFor": [
+        "Homes needing a built-in DSL or cable modem",
+        "Users needing Zigbee in the router"
+      ]
+    },
+    "strengths": [
+      "Wi-Fi 6 up to 2,400 plus 600 Mbit/s with Mesh",
+      "DECT base for up to 6 cordless phones and smart home",
+      "Gigabit WAN plus three gigabit LAN ports"
+    ],
+    "considerations": [
+      "No integrated modem",
+      "No Zigbee claim",
+      "USB 2.0"
+    ],
+    "faqs": [
+      {
+        "question": "Does it contain a modem?",
+        "answer": "No. It is a router for use behind a fibre, cable or DSL modem or ONT."
+      },
+      {
+        "question": "What Wi-Fi does it provide?",
+        "answer": "Wi-Fi 6 dual-band up to 2,400 plus 600 Mbit/s, with Mesh support."
+      },
+      {
+        "question": "Does it support smart home?",
+        "answer": "Yes, through its DECT base for phones and smart-home devices."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Broadband",
+        "value": "No integrated modem; gigabit WAN behind modem or ONT"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "Wi-Fi 6 up to 2,400 + 600 Mbit/s, Mesh"
+      },
+      {
+        "label": "LAN",
+        "value": "3 x gigabit LAN"
+      },
+      {
+        "label": "USB",
+        "value": "1 x USB 2.0 port"
+      },
+      {
+        "label": "Smart home",
+        "value": "DECT base for up to 6 cordless phones and smart home"
+      },
+      {
+        "label": "Services",
+        "value": "Media server, NAS functions, MyFRITZ! and automatic updates"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FRITZ!Box 4050 UK",
+        "url": "https://uk.fritz.com/products/fritzbox/fritzbox-4050/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://fritz.com/cdn/shop/files/fritzbox_4050_main_2000x2000px.webp",
+      "alt": "FRITZ!Box 4050",
+      "sourceUrl": "https://uk.fritz.com/products/fritzbox/fritzbox-4050/"
+    }
+  }
+]

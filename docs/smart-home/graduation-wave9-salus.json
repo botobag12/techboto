@@ -1,0 +1,1872 @@
+[
+  {
+    "slug": "salus-sq610-quantum",
+    "title": "SALUS SQ610 Quantum Thermostat",
+    "brandSlug": "salus",
+    "productTypeSlug": "smart-thermostat",
+    "modelNumber": "SQ610",
+    "summary": "We recommend the SALUS SQ610 Quantum for wired SALUS Smart Home heating zones where a mains-powered wall thermostat should control iT600 devices such as wiring centres, TRV heads and boiler receivers. We would choose the SQ610RF instead if there is no suitable wired thermostat position, or the Elypso EL600F instead for a newer multi-room Zigbee 3.0 system.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "It is a Zigbee temperature controller for SALUS iT600 devices; app control through SALUS Premium Lite needs a UGE600, UG600 or UG800 gateway sold separately, while offline communication with other devices uses a CO10RF coordinator. SALUS support lists this model for Amazon Alexa and Google Home integration when it is added through a UGE600 or UG800 gateway with an active internet connection in the SALUS Smart Home system. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "AC 230V supply at the thermostat position, fitted by a qualified installer",
+      "SALUS gateway (UGE600, UG600 or UG800) for app control, or CO10RF coordinator for offline device communication",
+      "SALUS Premium Lite app and account for online control",
+      "Mount about 1.5m above the floor, away from heat sources, sunlight and drafts"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our wired Quantum pick for SALUS zones",
+      "recommendation": "We recommend the SALUS SQ610 Quantum for wired SALUS Smart Home heating zones where a mains-powered wall thermostat should control iT600 devices such as wiring centres, TRV heads and boiler receivers. We would choose the SQ610RF instead if there is no suitable wired thermostat position, or the Elypso EL600F instead for a newer multi-room Zigbee 3.0 system.",
+      "bestFor": [
+        "Mains-powered wired thermostat positions",
+        "SALUS iT600 wiring centres, TRVs and boiler receivers",
+        "Local operation without relying on the app"
+      ],
+      "notFor": [
+        "Homes with no wired thermostat position",
+        "Standalone Wi-Fi thermostat expectations",
+        "Non-SALUS Zigbee hubs"
+      ]
+    },
+    "strengths": [
+      "Wired power avoids battery charging",
+      "Volt-free COM/NO output plus S1/S2 sensor or volt-free contact input",
+      "Works locally as well as through a gateway",
+      "Alexa and Google Home listed by SALUS support"
+    ],
+    "considerations": [
+      "Gateway or coordinator is a separate purchase for system control",
+      "Indoor use only and must be kept dry",
+      "Exact gateway generation must be checked before buying"
+    ],
+    "faqs": [
+      {
+        "question": "Does the SQ610 need a gateway?",
+        "answer": "For app control yes: SALUS requires a UGE600, UG600 or UG800 gateway. Offline communication with other SALUS devices uses a CO10RF coordinator, and local standalone use is possible."
+      },
+      {
+        "question": "What can it control?",
+        "answer": "SALUS iT600 devices such as the KL08RF wiring centre, mini TRV heads and the RX10RF boiler module."
+      },
+      {
+        "question": "Does it work with Alexa or Google Home?",
+        "answer": "SALUS support lists the SQ610 for both, when added through a UGE600 or UG800 gateway in the SALUS Smart Home system."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Connectivity",
+        "value": "Zigbee"
+      },
+      {
+        "label": "Power",
+        "value": "AC 230V, L/N terminals"
+      },
+      {
+        "label": "Output",
+        "value": "COM/NO volt-free"
+      },
+      {
+        "label": "Sensor input",
+        "value": "S1/S2 for air or floor temperature sensor, or external volt-free contact"
+      },
+      {
+        "label": "App",
+        "value": "SALUS Premium Lite through a compatible gateway"
+      },
+      {
+        "label": "Installation",
+        "value": "Indoor flush wall mounting, qualified installer"
+      }
+    ],
+    "sources": [
+      {
+        "title": "SALUS Smart Home systems official page",
+        "url": "https://saluscontrols.com/gb/smart-home/smart-systems/",
+        "official": true
+      },
+      {
+        "title": "SALUS Alexa and Google Home integration official support page",
+        "url": "https://support.salus-tech.com/portal/en/kb/articles/integration-of-salus-devices-with-amazon-alexa-and-google-home",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://saluscontrols.com/wp-content/uploads/2023/01/fr_SQ610_product_image-2048x1366.png",
+      "alt": "SALUS SQ610 Quantum Thermostat",
+      "sourceUrl": "https://saluscontrols.com/gb/smart-home/smart-systems/"
+    }
+  },
+  {
+    "slug": "salus-sq610rf-quantum",
+    "title": "SALUS SQ610RF Quantum Thermostat",
+    "brandSlug": "salus",
+    "productTypeSlug": "smart-thermostat",
+    "modelNumber": "SQ610RF",
+    "summary": "We recommend the SALUS SQ610RF Quantum for SALUS Smart Home zones where the thermostat must sit away from wiring, because its rechargeable battery and wall or desktop docking suit retrofit rooms. We would choose the wired SQ610 instead where mains power is already at the thermostat position, or the Elypso EL600F instead for a newer multi-room system.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "It controls SALUS iT600 devices including KL08RF wiring centres, TRV heads and RX10RF or RX30RF boiler receivers. App control needs a UGE600, UG600 or UG800 gateway; offline device communication uses a CO10RF coordinator. SALUS support lists this model for Amazon Alexa and Google Home integration when it is added through a UGE600 or UG800 gateway with an active internet connection in the SALUS Smart Home system. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "SALUS gateway for app control, or CO10RF coordinator for offline communication",
+      "SALUS Premium Lite app and account for online control",
+      "USB charging for the rechargeable battery",
+      "Wall or desktop mounting with the docking station"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our wireless Quantum pick for retrofit zones",
+      "recommendation": "We recommend the SALUS SQ610RF Quantum for SALUS Smart Home zones where the thermostat must sit away from wiring, because its rechargeable battery and wall or desktop docking suit retrofit rooms. We would choose the wired SQ610 instead where mains power is already at the thermostat position, or the Elypso EL600F instead for a newer multi-room system.",
+      "bestFor": [
+        "Rooms without thermostat wiring",
+        "SALUS iT600 multi-zone heating",
+        "Landlord lock requirements"
+      ],
+      "notFor": [
+        "Homes wanting a permanently wired thermostat",
+        "Standalone Wi-Fi thermostat expectations",
+        "Non-SALUS Zigbee hubs"
+      ]
+    },
+    "strengths": [
+      "Rechargeable 750mAh lithium-ion battery",
+      "Heating and cooling setpoint ranges",
+      "Landlord lock function",
+      "Alexa and Google Home listed by SALUS support"
+    ],
+    "considerations": [
+      "Battery needs periodic USB charging",
+      "Gateway or coordinator required for system control",
+      "Charging takes up to 24 hours, or 48 hours with always-on display use"
+    ],
+    "faqs": [
+      {
+        "question": "Does the SQ610RF need a gateway?",
+        "answer": "For app control yes, a UGE600, UG600 or UG800. Offline communication with other SALUS devices uses a CO10RF coordinator."
+      },
+      {
+        "question": "How is it powered?",
+        "answer": "A rechargeable 750mAh lithium-ion battery, charged by USB; SALUS states a charging period of 24 hours every 1 to 2 years in typical use."
+      },
+      {
+        "question": "What temperature range does it cover?",
+        "answer": "SALUS lists setpoints of 5 to 35 degrees C for heating and 5 to 40 degrees C for cooling."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Connectivity",
+        "value": "Zigbee 2.4 GHz"
+      },
+      {
+        "label": "Battery",
+        "value": "Rechargeable lithium-ion, 750mAh, USB charging"
+      },
+      {
+        "label": "Setpoint range",
+        "value": "5-35 C heating, 5-40 C cooling"
+      },
+      {
+        "label": "Dimensions",
+        "value": "86 x 86 x 11mm"
+      },
+      {
+        "label": "Mounting",
+        "value": "Wall or desktop with docking station"
+      },
+      {
+        "label": "Energy class",
+        "value": "Class IV ErP, UK Boiler Plus compatible per SALUS"
+      }
+    ],
+    "sources": [
+      {
+        "title": "SALUS SQ610RF official quick guide",
+        "url": "https://saluscontrols.com/global/wp-content/uploads/sites/3/resources/SQ610RF/gb/Quick%20Guide.pdf?_t=1778136477",
+        "official": true
+      },
+      {
+        "title": "SALUS SQ610RF official data sheet",
+        "url": "https://saluscontrols.com/global/resources/SQ610RF/gb/Data%20Sheet.pdf",
+        "official": true
+      },
+      {
+        "title": "SALUS Alexa and Google Home integration official support page",
+        "url": "https://support.salus-tech.com/portal/en/kb/articles/integration-of-salus-devices-with-amazon-alexa-and-google-home",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://saluscontrols.com/wp-content/uploads/2022/05/SQ610RF_001.png",
+      "alt": "SALUS SQ610RF Quantum Thermostat",
+      "sourceUrl": "https://saluscontrols.com/gb/product/sq610brf-wireless-slimline-internet-controlled-thermostat/"
+    }
+  },
+  {
+    "slug": "salus-el600f-elypso",
+    "title": "SALUS Elypso EL600F Smart Thermostat",
+    "brandSlug": "salus",
+    "productTypeSlug": "smart-thermostat",
+    "modelNumber": "EL600F",
+    "summary": "We recommend the SALUS Elypso EL600F as our SALUS multi-room thermostat pick where TRVs, underfloor zones and boiler receivers should grow into one gateway-based system. We would choose the IT800WIFI instead for a single heating circuit with no expansion plans, because it needs no gateway.",
+    "ecosystems": [],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "SALUS lists Zigbee 3.0 connectivity in the SALUS Smart Home ecosystem, working with up to 16 TRV3RF radiator valves, KL08RF underfloor wiring centres, RX10RF and RX30RF boiler receivers, and smart relays and plugs. A UG600, UGE600 or UG800 gateway is required for app control and no dedicated receiver is included. SALUS voice-integration documentation names an EL600T variant, so we do not claim Alexa or Google Home for the EL600F until SALUS confirms the exact model. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "SALUS UG600, UGE600 or UG800 gateway",
+      "SALUS Premium Lite app and account",
+      "Compatible SALUS TRVs, wiring centre or boiler receiver for the heating circuit",
+      "Installer check of boiler and zone wiring"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our SALUS multi-room expansion pick",
+      "recommendation": "We recommend the SALUS Elypso EL600F as our SALUS multi-room thermostat pick where TRVs, underfloor zones and boiler receivers should grow into one gateway-based system. We would choose the IT800WIFI instead for a single heating circuit with no expansion plans, because it needs no gateway.",
+      "bestFor": [
+        "Multi-room TRV and underfloor zone control",
+        "Homes planning to expand a SALUS system",
+        "Schedules and automations through the gateway and app"
+      ],
+      "notFor": [
+        "Single-circuit homes wanting no gateway",
+        "Buyers expecting a receiver in the box",
+        "Voice-assistant claims for this exact model"
+      ]
+    },
+    "strengths": [
+      "Zigbee 3.0 in the current SALUS Smart Home range",
+      "Up to 16 TRV3RF valves per SALUS",
+      "Offline operation supported",
+      "Circular dial design shared with the IT800WIFI"
+    ],
+    "considerations": [
+      "Gateway is required and sold separately",
+      "No dedicated receiver included",
+      "EL600F versus EL600T naming must be checked for voice integration"
+    ],
+    "faqs": [
+      {
+        "question": "Does the Elypso need a gateway?",
+        "answer": "Yes. SALUS requires a UG600, UGE600 or UG800 gateway for the SALUS Smart Home system and Premium Lite app control."
+      },
+      {
+        "question": "What can it control?",
+        "answer": "SALUS lists TRV3RF radiator valves, KL08RF underfloor wiring centres, RX10RF and RX30RF boiler receivers, and smart relays and plugs."
+      },
+      {
+        "question": "Elypso or IT800WIFI?",
+        "answer": "Choose Elypso for multi-room, TRV, underfloor or expansion plans; choose IT800WIFI for one simple circuit with no gateway."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Connectivity",
+        "value": "Zigbee 3.0"
+      },
+      {
+        "label": "Gateway",
+        "value": "UG600, UGE600 or UG800 required"
+      },
+      {
+        "label": "App",
+        "value": "SALUS Premium Lite"
+      },
+      {
+        "label": "Radiator valves",
+        "value": "Up to 16 TRV3RF per SALUS"
+      },
+      {
+        "label": "Compatible receivers",
+        "value": "KL08RF wiring centres, RX10RF and RX30RF boiler receivers"
+      },
+      {
+        "label": "Offline operation",
+        "value": "Yes, per SALUS"
+      }
+    ],
+    "sources": [
+      {
+        "title": "SALUS Elypso EL600F official page",
+        "url": "https://saluscontrols.com/gb/el600f-elypso-built-for-the-salus-smart-home/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://saluscontrols.com/wp-content/uploads/2026/02/Shot-002.2640-1-600x478-1.png",
+      "alt": "SALUS Elypso EL600F Smart Thermostat",
+      "sourceUrl": "https://saluscontrols.com/gb/el600f-elypso-built-for-the-salus-smart-home/"
+    }
+  },
+  {
+    "slug": "salus-it800wifi",
+    "title": "SALUS IT800WIFI Smart Thermostat",
+    "brandSlug": "salus",
+    "productTypeSlug": "smart-thermostat",
+    "modelNumber": "IT800WIFI",
+    "summary": "We recommend the SALUS IT800WIFI for a single heating system where simple dial control and app access matter more than expansion, because SALUS positions it as a standalone Wi-Fi thermostat with a dedicated receiver and no gateway. We would choose the Elypso EL600F instead if TRVs, underfloor zones or a wider SALUS Smart Home system are planned.",
+    "ecosystems": [],
+    "protocols": [
+      "Wi-Fi"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "SALUS states the IT800WIFI is not part of the SALUS Smart Home ecosystem, has limited multi-room capability, includes a dedicated receiver, needs no gateway and supports offline operation through the SALUS Premium Lite app. SALUS voice documentation names an IT800TX component and gateway-based integration, which does not match this standalone model, so we make no Alexa or Google Home claim for it. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Single heating circuit confirmed by an installer",
+      "Wi-Fi coverage for app control",
+      "SALUS Premium Lite app and account",
+      "Dedicated receiver wired to the heating system"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our standalone single-circuit SALUS pick",
+      "recommendation": "We recommend the SALUS IT800WIFI for a single heating system where simple dial control and app access matter more than expansion, because SALUS positions it as a standalone Wi-Fi thermostat with a dedicated receiver and no gateway. We would choose the Elypso EL600F instead if TRVs, underfloor zones or a wider SALUS Smart Home system are planned.",
+      "bestFor": [
+        "Simple thermostat replacement",
+        "One heating circuit",
+        "Homes that do not want a gateway"
+      ],
+      "notFor": [
+        "Multi-room TRV or underfloor expansion",
+        "SALUS Smart Home ecosystem automations",
+        "Voice-assistant expectations"
+      ]
+    },
+    "strengths": [
+      "No gateway required",
+      "Dedicated receiver included per SALUS",
+      "Intuitive dial control",
+      "Offline operation supported"
+    ],
+    "considerations": [
+      "Limited multi-room capability",
+      "Outside the SALUS Smart Home ecosystem",
+      "Detailed electrical specifications should be confirmed from the exact kit documentation"
+    ],
+    "faqs": [
+      {
+        "question": "Does the IT800WIFI need a gateway?",
+        "answer": "No. SALUS lists it as a standalone Wi-Fi thermostat with a dedicated receiver included."
+      },
+      {
+        "question": "Can it expand into a multi-room system?",
+        "answer": "SALUS describes multi-room capability as limited and the model as outside the SALUS Smart Home ecosystem; choose Elypso for expansion."
+      },
+      {
+        "question": "Which app does it use?",
+        "answer": "SALUS Premium Lite."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Connectivity",
+        "value": "Wi-Fi"
+      },
+      {
+        "label": "Gateway",
+        "value": "Not required"
+      },
+      {
+        "label": "Receiver",
+        "value": "Dedicated receiver included per SALUS"
+      },
+      {
+        "label": "App",
+        "value": "SALUS Premium Lite"
+      },
+      {
+        "label": "Multi-room",
+        "value": "Limited, per SALUS"
+      },
+      {
+        "label": "Offline operation",
+        "value": "Yes, per SALUS"
+      }
+    ],
+    "sources": [
+      {
+        "title": "SALUS Elypso EL600F official page",
+        "url": "https://saluscontrols.com/gb/el600f-elypso-built-for-the-salus-smart-home/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://saluscontrols.com/wp-content/uploads/2026/02/IT800WIFI-1-e1718798851819.png",
+      "alt": "SALUS IT800WIFI Smart Thermostat",
+      "sourceUrl": "https://saluscontrols.com/gb/el600f-elypso-built-for-the-salus-smart-home/"
+    }
+  },
+  {
+    "slug": "salus-it700",
+    "title": "SALUS IT700 Smart Thermostat",
+    "brandSlug": "salus",
+    "productTypeSlug": "smart-thermostat",
+    "modelNumber": "IT700",
+    "summary": "We recommend the SALUS IT700 where a slim 11mm thermostat should control heating or cooling through its paired WZ600 Wi-Fi Zigbee receiver, with app schedules and links to SALUS relays and plugs. We would choose the Elypso EL600F instead for a gateway-based multi-room TRV and underfloor system, or the IT800WIFI instead for the simplest single-circuit dial control.",
+    "ecosystems": [],
+    "protocols": [
+      "Zigbee",
+      "Wi-Fi 2.4 GHz",
+      "Bluetooth LE"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "SALUS describes the IT700 as part of the SALUS Smart Home and Premium Lite range, connecting with the WZ600 receiver that directly controls a boiler or heat pump, and integrating with SR600 relays and SP600 plugs. Bluetooth LE is for provisioning. SALUS voice documentation names an IT700TX component, so we do not claim Alexa or Google Home for the IT700 kit until SALUS confirms the exact model. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "WZ600 receiver wired to the boiler or heat pump by a qualified installer",
+      "Wi-Fi 2.4 GHz coverage at the receiver for app control",
+      "SALUS Premium Lite app and account",
+      "USB charging for the thermostat battery"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our slim heating-and-cooling SALUS pick",
+      "recommendation": "We recommend the SALUS IT700 where a slim 11mm thermostat should control heating or cooling through its paired WZ600 Wi-Fi Zigbee receiver, with app schedules and links to SALUS relays and plugs. We would choose the Elypso EL600F instead for a gateway-based multi-room TRV and underfloor system, or the IT800WIFI instead for the simplest single-circuit dial control.",
+      "bestFor": [
+        "Heating and cooling from one thermostat",
+        "Slim wall or desktop mounting",
+        "Daily, weekly or 5/2 app programming"
+      ],
+      "notFor": [
+        "Gateway-based multi-room TRV systems",
+        "Voice-assistant claims for this exact model",
+        "Homes without Wi-Fi at the receiver"
+      ]
+    },
+    "strengths": [
+      "Only 11mm deep per SALUS",
+      "Factory-paired thermostat and receiver",
+      "Local push-button control and full local menu",
+      "Landlord lock for thermostat and receiver"
+    ],
+    "considerations": [
+      "Receiver wiring needs a qualified installer",
+      "Battery needs periodic USB charging",
+      "Exact kit contents and voice support must be confirmed"
+    ],
+    "faqs": [
+      {
+        "question": "How does the IT700 connect?",
+        "answer": "The thermostat uses Zigbee to the WZ600 receiver, which connects by Wi-Fi for app control and directly controls the boiler or heat pump."
+      },
+      {
+        "question": "Does it support cooling?",
+        "answer": "Yes, SALUS lists heating or cooling control with selectable algorithms including TPI."
+      },
+      {
+        "question": "How is it powered?",
+        "answer": "The thermostat has a rechargeable 750mAh lithium-ion battery; the receiver uses 230V AC."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Connectivity",
+        "value": "Zigbee 2.4 GHz thermostat, Wi-Fi 2.4 GHz receiver, Bluetooth LE provisioning"
+      },
+      {
+        "label": "Battery",
+        "value": "Rechargeable lithium-ion, 750mAh"
+      },
+      {
+        "label": "Setpoint range",
+        "value": "5-35 C heating, 5-40 C cooling"
+      },
+      {
+        "label": "Dimensions",
+        "value": "86 x 86 x 11mm"
+      },
+      {
+        "label": "Receiver supply",
+        "value": "230V AC 50Hz"
+      },
+      {
+        "label": "Programming",
+        "value": "Daily, weekly or 5/2 via app"
+      }
+    ],
+    "sources": [
+      {
+        "title": "SALUS IT700 official data sheet",
+        "url": "https://saluscontrols.com/global/wp-content/uploads/sites/3/resources/IT700/gb/Data%20Sheet.pdf",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://saluscontrols.com/wp-content/uploads/2023/01/ST325TX_001.png",
+      "alt": "SALUS IT700 Smart Thermostat",
+      "sourceUrl": "https://saluscontrols.com/es/producto/termostato-inteligente-it700/"
+    }
+  },
+  {
+    "slug": "salus-ug800-universal-gateway",
+    "title": "SALUS UG800 Universal Gateway",
+    "brandSlug": "salus",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "UG800",
+    "summary": "We recommend the SALUS UG800 as the gateway to choose for a current SALUS Smart Home system, because it is the central hub for Elypso thermostats, TRVs, wiring centres, receivers, relays and sensors in the Premium Lite app. We would choose a standalone thermostat such as the IT800WIFI instead if only one heating circuit will ever be controlled.",
+    "ecosystems": [],
+    "protocols": [
+      "Zigbee",
+      "Ethernet",
+      "Wi-Fi",
+      "Bluetooth"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "SALUS lists Zigbee 3.0 compliance, wired 10/100 Ethernet, Wi-Fi 802.11 b/g/n and Bluetooth for commissioning only. Device capacity differs between SALUS documents: the current data sheet states up to 200 devices while older SALUS documents state 100, so the exact unit and firmware must be checked. A CO10RF coordinator must not be used at the same time. The gateway enables Alexa and Google Home for listed SALUS devices, but we do not claim voice ecosystems for the gateway itself. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Ethernet or Wi-Fi connection with active internet for app control",
+      "5V DC micro-USB power",
+      "SALUS Premium Lite app and account",
+      "Desktop or surface mounting indoors"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our current SALUS Smart Home gateway pick",
+      "recommendation": "We recommend the SALUS UG800 as the gateway to choose for a current SALUS Smart Home system, because it is the central hub for Elypso thermostats, TRVs, wiring centres, receivers, relays and sensors in the Premium Lite app. We would choose a standalone thermostat such as the IT800WIFI instead if only one heating circuit will ever be controlled.",
+      "bestFor": [
+        "Elypso, TRV, wiring centre and receiver systems",
+        "SALUS relays, plugs, sensors and buttons",
+        "Over-the-air firmware updates"
+      ],
+      "notFor": [
+        "Single-circuit homes with no expansion plans",
+        "Simultaneous CO10RF coordinator use",
+        "Non-SALUS Zigbee device expectations"
+      ]
+    },
+    "strengths": [
+      "Zigbee 3.0 central hub for SALUS Smart Home",
+      "Ethernet and Wi-Fi network options",
+      "OTA firmware updates",
+      "Enables voice integration for listed SALUS devices"
+    ],
+    "considerations": [
+      "SALUS documents differ on 100 versus 200 device capacity",
+      "Bluetooth is commissioning only",
+      "Internet connection needed for app and voice features"
+    ],
+    "faqs": [
+      {
+        "question": "How many devices does the UG800 support?",
+        "answer": "SALUS documents differ: the current data sheet states up to 200 devices and older documents state 100. Check the exact unit and firmware before planning a large system."
+      },
+      {
+        "question": "Does it need Ethernet?",
+        "answer": "No, SALUS lists both wired Ethernet and Wi-Fi, but an active internet connection is needed for app control."
+      },
+      {
+        "question": "Can it run alongside a CO10RF coordinator?",
+        "answer": "SALUS guidance says not to use a CO10RF coordinator simultaneously with the UG800."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Connectivity",
+        "value": "Zigbee 3.0, 10/100 Ethernet, Wi-Fi 802.11 b/g/n, Bluetooth commissioning"
+      },
+      {
+        "label": "Power",
+        "value": "5V DC micro-USB, max 3W"
+      },
+      {
+        "label": "Device capacity",
+        "value": "Up to 200 on current SALUS data sheet; older SALUS documents state 100"
+      },
+      {
+        "label": "Dimensions",
+        "value": "98 x 93 x 25mm"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "0-40 C"
+      },
+      {
+        "label": "Protection",
+        "value": "IP30, indoor residential use"
+      }
+    ],
+    "sources": [
+      {
+        "title": "SALUS UG800 official data sheet",
+        "url": "https://saluscontrols.com/global/resources/UG800/gb/Data%20Sheet.pdf",
+        "official": true
+      },
+      {
+        "title": "SALUS Elypso EL600F official page",
+        "url": "https://saluscontrols.com/gb/el600f-elypso-built-for-the-salus-smart-home/",
+        "official": true
+      },
+      {
+        "title": "SALUS Alexa and Google Home integration official support page",
+        "url": "https://support.salus-tech.com/portal/en/kb/articles/integration-of-salus-devices-with-amazon-alexa-and-google-home",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://saluscontrols.com/wp-content/uploads/2024/07/UGE800_002-768x734.png",
+      "alt": "SALUS UG800 Universal Gateway",
+      "sourceUrl": "https://saluscontrols.com/dk/produkt/ug800-universal-gateway/"
+    }
+  },
+  {
+    "slug": "salus-trv3rf-radiator-valve",
+    "title": "SALUS TRV3RF Smart Radiator Valve",
+    "brandSlug": "salus",
+    "productTypeSlug": "smart-thermostat",
+    "modelNumber": "TRV3RF",
+    "summary": "We recommend the SALUS TRV3RF for room-by-room radiator control inside a SALUS system, because its modulating head, dual temperature sensing and open-window response suit bedrooms and living spaces. We would choose a wired zone thermostat instead where radiators share one underfloor or wired zone, and we would not buy it without a compatible SALUS thermostat and gateway plan.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "SALUS lists compatibility with SQ610, SQ610RF, VS10RF, VS20RF and Elypso thermostats, with smart operation through UG600, UGE600 or UG800 gateways; up to 16 can work with an Elypso. Danfoss, M30 and M28 adapters are included. SALUS support lists this model for Amazon Alexa and Google Home integration when it is added through a UGE600 or UG800 gateway with an active internet connection in the SALUS Smart Home system. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible SALUS thermostat and UG600, UGE600 or UG800 gateway for smart control",
+      "Radiator valve body checked against the included Danfoss, M30 and M28 adapters",
+      "SALUS Premium Lite app for schedules",
+      "Indoor, dry installation"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our SALUS room-by-room radiator pick",
+      "recommendation": "We recommend the SALUS TRV3RF for room-by-room radiator control inside a SALUS system, because its modulating head, dual temperature sensing and open-window response suit bedrooms and living spaces. We would choose a wired zone thermostat instead where radiators share one underfloor or wired zone, and we would not buy it without a compatible SALUS thermostat and gateway plan.",
+      "bestFor": [
+        "Bedroom and living-room temperature control",
+        "Elypso systems with up to 16 valves",
+        "Open-window heating pauses"
+      ],
+      "notFor": [
+        "Radiators without a compatible valve body",
+        "Homes with no SALUS thermostat or gateway",
+        "Standalone smart-valve expectations"
+      ]
+    },
+    "strengths": [
+      "Modulating head with PI control per SALUS",
+      "Dual sensors with temperature compensation",
+      "Battery life up to 18 months in typical use per SALUS",
+      "Calibration offset and open-window detection"
+    ],
+    "considerations": [
+      "Smart operation depends on the SALUS gateway system",
+      "Valve-body fit must be checked before buying",
+      "Error codes cover lost gateway or thermostat links, so placement matters"
+    ],
+    "faqs": [
+      {
+        "question": "Does the TRV3RF need a gateway?",
+        "answer": "For smart app control yes: SALUS lists UG600, UGE600 and UG800 gateways with a compatible SALUS thermostat."
+      },
+      {
+        "question": "Which valve bodies fit?",
+        "answer": "SALUS includes Danfoss, M30 and M28 adapters; check your radiator valve body before buying."
+      },
+      {
+        "question": "What happens when a window opens?",
+        "answer": "SALUS states a rapid temperature drop closes the valve for 30 minutes unless the temperature rises."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Connectivity",
+        "value": "Zigbee"
+      },
+      {
+        "label": "Adapters included",
+        "value": "Danfoss, M30 and M28"
+      },
+      {
+        "label": "Battery life",
+        "value": "Up to 18 months in typical use per SALUS"
+      },
+      {
+        "label": "Sensing",
+        "value": "Dual temperature sensors with compensation"
+      },
+      {
+        "label": "Calibration",
+        "value": "Offset up to plus or minus 2.5 C per SALUS"
+      },
+      {
+        "label": "System limit",
+        "value": "Up to 16 with Elypso per SALUS"
+      }
+    ],
+    "sources": [
+      {
+        "title": "SALUS TRV3RF official quick guide",
+        "url": "https://saluscontrols.com/global/wp-content/uploads/sites/3/resources/TRV3RF/gb/Quick%20Guide.pdf",
+        "official": true
+      },
+      {
+        "title": "SALUS TRV3RF official troubleshooting page",
+        "url": "https://saluscontrols.com/gb/trv3rf-smart-radiator-valve-troubleshooting/",
+        "official": true
+      },
+      {
+        "title": "SALUS Elypso EL600F official page",
+        "url": "https://saluscontrols.com/gb/el600f-elypso-built-for-the-salus-smart-home/",
+        "official": true
+      },
+      {
+        "title": "SALUS Alexa and Google Home integration official support page",
+        "url": "https://support.salus-tech.com/portal/en/kb/articles/integration-of-salus-devices-with-amazon-alexa-and-google-home",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://saluscontrols.com/wp-content/uploads/2026/04/TRV3RF-1.png",
+      "alt": "SALUS TRV3RF Smart Radiator Valve",
+      "sourceUrl": "https://saluscontrols.com/gb/trv3rf-smart-radiator-valve-troubleshooting/"
+    }
+  },
+  {
+    "slug": "salus-kl08rf-wiring-centre",
+    "title": "SALUS KL08RF Wiring Centre",
+    "brandSlug": "salus",
+    "productTypeSlug": "home-automation-device",
+    "modelNumber": "KL08RF",
+    "summary": "We recommend the SALUS KL08RF for multi-zone underfloor heating in a SALUS system, because eight wireless zones with pump and boiler outputs keep actuator wiring in one place. We would choose a boiler receiver such as the RX30RF instead for a simple two-zone radiator system without underfloor actuators.",
+    "ecosystems": [],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "SALUS describes an 8-zone Zigbee wiring centre for NC or NO actuators, with pump and boiler control outputs, dew-point or humidistat input and KL04RF extension connection. Online control uses a SALUS gateway and Premium Lite; offline use uses the CO10RF coordinator. Up to 9 KL08RF centres can share one ZigBee network per SALUS. Confirm the 230V version, not the 24V variant, before buying. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "230V AC supply and qualified heating installer",
+      "NC or NO actuators checked for each zone",
+      "SALUS gateway for app control or CO10RF coordinator offline",
+      "Wireless SALUS thermostats for each zone"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our SALUS eight-zone underfloor pick",
+      "recommendation": "We recommend the SALUS KL08RF for multi-zone underfloor heating in a SALUS system, because eight wireless zones with pump and boiler outputs keep actuator wiring in one place. We would choose a boiler receiver such as the RX30RF instead for a simple two-zone radiator system without underfloor actuators.",
+      "bestFor": [
+        "Multi-zone underfloor heating",
+        "Pump and boiler interlock outputs",
+        "Systems needing several wiring centres"
+      ],
+      "notFor": [
+        "Simple boiler-only two-zone systems",
+        "24V actuator systems without checking the variant",
+        "Non-SALUS thermostat systems"
+      ]
+    },
+    "strengths": [
+      "Eight zones in one centre",
+      "Extends the SALUS Zigbee network range",
+      "Optional RX10RF or RX30RF link where boiler cabling is impractical",
+      "Dew-point and humidistat input"
+    ],
+    "considerations": [
+      "Installer wiring and actuator checks are essential",
+      "230V and 24V variants must not be confused",
+      "Gateway or coordinator required for system control"
+    ],
+    "faqs": [
+      {
+        "question": "How many zones does the KL08RF control?",
+        "answer": "Eight zones, and SALUS states up to 9 KL08RF wiring centres can share one ZigBee network."
+      },
+      {
+        "question": "Does it control the pump and boiler?",
+        "answer": "Yes, SALUS lists pump control and boiler control outputs."
+      },
+      {
+        "question": "Which actuators does it suit?",
+        "answer": "SALUS designs it for NC or NO actuators, selected by jumper; an installer should confirm each zone."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Zones",
+        "value": "8"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Zigbee"
+      },
+      {
+        "label": "Power",
+        "value": "230V AC 50Hz"
+      },
+      {
+        "label": "Outputs",
+        "value": "Pump control and boiler control"
+      },
+      {
+        "label": "Inputs",
+        "value": "CO terminal, dew-point or humidistat input"
+      },
+      {
+        "label": "Dimensions",
+        "value": "355 x 83 x 67mm"
+      }
+    ],
+    "sources": [
+      {
+        "title": "SALUS KL08RF official quick guide",
+        "url": "https://saluscontrols.com/wp-content/uploads/resources/KL08RF/gb/Quick%20Guide.pdf",
+        "official": true
+      },
+      {
+        "title": "SALUS Elypso EL600F official page",
+        "url": "https://saluscontrols.com/gb/el600f-elypso-built-for-the-salus-smart-home/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://saluscontrols.com/global/wp-content/uploads/sites/3/2022/08/traadloes-kontrolboks-8-zoner-24v-KL08RF.png",
+      "alt": "SALUS KL08RF Wiring Centre",
+      "sourceUrl": "https://saluscontrols.com/gb/el600f-elypso-built-for-the-salus-smart-home/"
+    }
+  },
+  {
+    "slug": "salus-rx10rf-boiler-receiver",
+    "title": "SALUS RX10RF Boiler Receiver",
+    "brandSlug": "salus",
+    "productTypeSlug": "smart-switch",
+    "modelNumber": "RX10RF",
+    "summary": "We recommend the SALUS RX10RF where a SALUS thermostat system needs a wireless link to the boiler, especially when cabling between a KL08RF wiring centre and the boiler is impractical. We would choose the RX30RF instead if two channels or OpenTherm modulation are required.",
+    "ecosystems": [],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "SALUS describes an external module that switches on when it receives a heating signal from thermostats in the same network, replacing a wired connection between a KL08RF and the boiler. RX1 mode reacts to any thermostat in the network and RX2 mode to one thermostat, with only two modules per coordinator. A CO10RF coordinator or SALUS gateway is required depending on offline or online operation. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "230V AC supply and qualified installer",
+      "SALUS thermostats in the same Zigbee network",
+      "CO10RF coordinator offline or SALUS gateway online",
+      "Boiler volt-free switching checked before wiring"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our SALUS wireless boiler-link pick",
+      "recommendation": "We recommend the SALUS RX10RF where a SALUS thermostat system needs a wireless link to the boiler, especially when cabling between a KL08RF wiring centre and the boiler is impractical. We would choose the RX30RF instead if two channels or OpenTherm modulation are required.",
+      "bestFor": [
+        "Impractical wiring-centre-to-boiler cabling",
+        "TRV systems needing a heat-source call",
+        "Single-channel boiler switching"
+      ],
+      "notFor": [
+        "Two-channel heating and hot-water control",
+        "OpenTherm modulation requirements",
+        "Non-SALUS thermostat systems"
+      ]
+    },
+    "strengths": [
+      "Volt-free COM/NO output",
+      "RX1 any-thermostat and RX2 single-thermostat modes",
+      "Manual override options in SALUS guidance",
+      "Works as the boiler link for KL08RF systems"
+    ],
+    "considerations": [
+      "Only two modules per coordinator, one per mode",
+      "Mains wiring needs a qualified installer",
+      "Gateway or coordinator generation must be checked"
+    ],
+    "faqs": [
+      {
+        "question": "What does the RX10RF do?",
+        "answer": "It receives a heating signal from SALUS thermostats in the same network and switches the boiler or heat source."
+      },
+      {
+        "question": "RX10RF or RX30RF?",
+        "answer": "Choose RX10RF for a single wireless boiler link; choose RX30RF for two channels or OpenTherm."
+      },
+      {
+        "question": "How many can one system use?",
+        "answer": "SALUS states only two modules per coordinator: one in RX1 mode and one in RX2 mode."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Connectivity",
+        "value": "Zigbee"
+      },
+      {
+        "label": "Output",
+        "value": "COM/NO volt-free normally-open"
+      },
+      {
+        "label": "Supply",
+        "value": "230V AC, L/N terminals"
+      },
+      {
+        "label": "Modes",
+        "value": "RX1 any thermostat, RX2 one thermostat"
+      },
+      {
+        "label": "System limit",
+        "value": "Two modules per coordinator per SALUS"
+      },
+      {
+        "label": "Installation",
+        "value": "Indoor, qualified installer"
+      }
+    ],
+    "sources": [
+      {
+        "title": "SALUS RX10RF official quick guide",
+        "url": "https://saluscontrols.com/wp-content/uploads/resources/RX10RF/gb/Quick-Guide.pdf",
+        "official": true
+      },
+      {
+        "title": "SALUS Elypso EL600F official page",
+        "url": "https://saluscontrols.com/gb/el600f-elypso-built-for-the-salus-smart-home/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://saluscontrols.com/wp-content/uploads/2023/01/fr_RX10RF_product_image-768x512.png",
+      "alt": "SALUS RX10RF Boiler Receiver",
+      "sourceUrl": "https://saluscontrols.com/fr/produit/rx10rf-recepteur-de-systeme-it600/"
+    }
+  },
+  {
+    "slug": "salus-rx30rf-boiler-receiver",
+    "title": "SALUS RX30RF Boiler Receiver",
+    "brandSlug": "salus",
+    "productTypeSlug": "smart-switch",
+    "modelNumber": "RX30RF",
+    "summary": "We recommend the SALUS RX30RF for SALUS systems that need two switching channels or OpenTherm boiler modulation, such as dual-zone heating or heating plus hot water. We would choose the RX10RF instead for a single wireless boiler link where modulation and a second channel add nothing.",
+    "ecosystems": [],
+    "protocols": [
+      "Zigbee",
+      "OpenTherm"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "SALUS lists a two-channel relay output plus an OpenTherm interface for modulating boiler flow temperature, paired through a UG800 gateway with Elypso and TRV3RF devices. SALUS documents name the EL600T Elypso variant while the GB Elypso page lists the RX30RF with the EL600F, so the exact thermostat pairing must be confirmed. Volt-free and 230V switching use a bridge arrangement that an installer must set correctly. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "UG800 gateway and SALUS Premium Lite app",
+      "230V AC supply and qualified installer",
+      "Boiler OpenTherm or volt-free and 230V switching checked",
+      "Exact Elypso variant pairing confirmed with SALUS guidance"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our SALUS two-channel and OpenTherm pick",
+      "recommendation": "We recommend the SALUS RX30RF for SALUS systems that need two switching channels or OpenTherm boiler modulation, such as dual-zone heating or heating plus hot water. We would choose the RX10RF instead for a single wireless boiler link where modulation and a second channel add nothing.",
+      "bestFor": [
+        "Dual-zone heating",
+        "Heating plus hot water plans",
+        "OpenTherm boilers needing flow-temperature modulation"
+      ],
+      "notFor": [
+        "Single-channel boiler links",
+        "Boilers with no OpenTherm or suitable switching input",
+        "Non-SALUS thermostat systems"
+      ]
+    },
+    "strengths": [
+      "Two relay channels plus OpenTherm",
+      "Manual override per channel per SALUS",
+      "Main and auxiliary zone control",
+      "Zigbee 3.0 system pairing"
+    ],
+    "considerations": [
+      "Installer setup of bridge and channel use is critical",
+      "EL600T versus EL600F documentation naming must be checked",
+      "Gateway required"
+    ],
+    "faqs": [
+      {
+        "question": "What does the RX30RF add over the RX10RF?",
+        "answer": "A second switching channel and an OpenTherm interface for modulating boiler flow temperature."
+      },
+      {
+        "question": "Which systems suit it?",
+        "answer": "SALUS lists dual-zone, central heating plus hot water, heat and cool, and OpenTherm heating applications."
+      },
+      {
+        "question": "Does it need a gateway?",
+        "answer": "Yes, SALUS pairing is through the UG800 gateway in the SALUS Smart Home system."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Connectivity",
+        "value": "Zigbee 2.4 GHz, Zigbee 3.0 system"
+      },
+      {
+        "label": "Channels",
+        "value": "Dual-channel relay, 5(3)A switching per SALUS"
+      },
+      {
+        "label": "Modulation",
+        "value": "OpenTherm via A/B terminals"
+      },
+      {
+        "label": "Output",
+        "value": "0-230V via dual-channel COM-NO-NC"
+      },
+      {
+        "label": "Supply",
+        "value": "230V AC 50Hz"
+      },
+      {
+        "label": "Dimensions",
+        "value": "145 x 100 x 35mm"
+      }
+    ],
+    "sources": [
+      {
+        "title": "SALUS RX30RF official quick guide",
+        "url": "https://saluscontrols.com/global/wp-content/uploads/sites/3/resources/RX30RF/gb/Quick%20Guide.pdf?_t=1778136087",
+        "official": true
+      },
+      {
+        "title": "SALUS Elypso EL600F official page",
+        "url": "https://saluscontrols.com/gb/el600f-elypso-built-for-the-salus-smart-home/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://saluscontrols.com/global/wp-content/uploads/sites/3/2024/07/Screenshot-2025-04-10-145941.png",
+      "alt": "SALUS RX30RF Boiler Receiver",
+      "sourceUrl": "https://saluscontrols.com/global/product/el600f-smart-thermostat/"
+    }
+  },
+  {
+    "slug": "salus-sr600-smart-relay",
+    "title": "SALUS SR600 Smart Relay",
+    "brandSlug": "salus",
+    "productTypeSlug": "smart-switch",
+    "modelNumber": "SR600",
+    "summary": "We recommend the SALUS SR600 for switching wired loads inside a SALUS Smart Home system, from pumps and valves to lighting and volt-free gate or alarm inputs, because it also repeats the Zigbee network. We would choose the RS600 instead for roller shutters, and a dedicated boiler receiver instead for thermostat boiler calls.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "SALUS describes a remotely controlled relay for a switch box or wall socket with a maximum 16A load, programmed through the SALUS app with a gateway, acting as a Zigbee repeater and as a smart input for OneTouch rules. Older SALUS wording names the UGE600 gateway, so current UG800 pairing should be confirmed. SALUS support lists this model for Amazon Alexa and Google Home integration when it is added through a UGE600 or UG800 gateway with an active internet connection in the SALUS Smart Home system. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "SALUS gateway and Premium Lite app",
+      "Qualified electrician for mains wiring",
+      "Load checked against the 16A maximum",
+      "Switch box or wall socket space for a 45 x 45 x 20mm module"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our SALUS wired-load relay pick",
+      "recommendation": "We recommend the SALUS SR600 for switching wired loads inside a SALUS Smart Home system, from pumps and valves to lighting and volt-free gate or alarm inputs, because it also repeats the Zigbee network. We would choose the RS600 instead for roller shutters, and a dedicated boiler receiver instead for thermostat boiler calls.",
+      "bestFor": [
+        "Pumps, valves, actuators and lighting",
+        "Volt-free alarm or gate control inputs",
+        "Extending SALUS Zigbee coverage"
+      ],
+      "notFor": [
+        "Roller shutter motor control",
+        "Loads above the stated maximum",
+        "Homes with no SALUS gateway"
+      ]
+    },
+    "strengths": [
+      "16A maximum load per SALUS",
+      "Zigbee repeater function",
+      "OneTouch rule input and app schedules",
+      "Alexa and Google Home listed by SALUS support"
+    ],
+    "considerations": [
+      "Mains installation needs a qualified electrician",
+      "Older documentation names earlier gateways",
+      "Exact load type must be checked, not just headline current"
+    ],
+    "faqs": [
+      {
+        "question": "What can the SR600 switch?",
+        "answer": "SALUS lists 230V devices such as boilers, pumps, valves, actuators and lighting, plus volt-free devices such as alarm panels and gate controllers."
+      },
+      {
+        "question": "Does it need a gateway?",
+        "answer": "Yes, it is programmed through the SALUS app with a SALUS gateway."
+      },
+      {
+        "question": "Does it help network range?",
+        "answer": "Yes, SALUS states it works as a Zigbee repeater."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Connectivity",
+        "value": "Zigbee 2.4 GHz"
+      },
+      {
+        "label": "Supply",
+        "value": "230V AC 50Hz"
+      },
+      {
+        "label": "Switching",
+        "value": "Maximum 16(5)A, NO/COM output"
+      },
+      {
+        "label": "Control terminals",
+        "value": "S1/S2"
+      },
+      {
+        "label": "Dimensions",
+        "value": "45 x 45 x 20mm"
+      },
+      {
+        "label": "Functions",
+        "value": "App schedules, OneTouch input, Zigbee repeater"
+      }
+    ],
+    "sources": [
+      {
+        "title": "SALUS SR600 official manual",
+        "url": "https://saluscontrols.com/wp-content/uploads/resources/SR600/gb/Manual.pdf",
+        "official": true
+      },
+      {
+        "title": "SALUS Alexa and Google Home integration official support page",
+        "url": "https://support.salus-tech.com/portal/en/kb/articles/integration-of-salus-devices-with-amazon-alexa-and-google-home",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://saluscontrols.com/global/wp-content/uploads/sites/3/2022/06/SR600_002.png",
+      "alt": "SALUS SR600 Smart Relay",
+      "sourceUrl": "https://saluscontrols.com/global/dk/product/sr600-traadloes-smart-relae/"
+    }
+  },
+  {
+    "slug": "salus-rs600-roller-shutter",
+    "title": "SALUS RS600 Roller Shutter Controller",
+    "brandSlug": "salus",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "RS600",
+    "summary": "We recommend the SALUS RS600 only inside a SALUS Smart Home system where roller shutters or blinds should follow app schedules and OneTouch automations through the universal gateway. We would choose the SR600 instead for general wired loads, and we would not buy the RS600 until SALUS confirms current gateway pairing and motor limits for the exact shutter.",
+    "ecosystems": [],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "SALUS presents roller shutters as part of its Smart Home system controlled through a single app with rules-based automations, and the RS600 is its roller-shutter controller for that system. Official English documentation for exact ratings and current gateway generations is thin, so motor current, wiring and UG800 pairing must be confirmed with SALUS before installation. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "SALUS universal gateway and Premium Lite app",
+      "Qualified electrician for shutter motor wiring",
+      "Motor load and limit-switch behaviour confirmed with SALUS",
+      "Existing shutter switch position checked"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our SALUS shutter automation pick, checks first",
+      "recommendation": "We recommend the SALUS RS600 only inside a SALUS Smart Home system where roller shutters or blinds should follow app schedules and OneTouch automations through the universal gateway. We would choose the SR600 instead for general wired loads, and we would not buy the RS600 until SALUS confirms current gateway pairing and motor limits for the exact shutter.",
+      "bestFor": [
+        "SALUS Smart Home shutter schedules",
+        "OneTouch rules with other SALUS devices",
+        "Retrofit shutter control"
+      ],
+      "notFor": [
+        "General-purpose load switching",
+        "Motors with unconfirmed ratings",
+        "Homes with no SALUS gateway"
+      ]
+    },
+    "strengths": [
+      "Purpose-built roller shutter control in the SALUS system",
+      "App and rules-based automation",
+      "Compact in-wall module format"
+    ],
+    "considerations": [
+      "Thin official English documentation",
+      "Motor limits must be confirmed before buying",
+      "Gateway pairing generation must be checked"
+    ],
+    "faqs": [
+      {
+        "question": "Does the RS600 need a gateway?",
+        "answer": "Yes, it works through the SALUS universal gateway and app as part of SALUS Smart Home."
+      },
+      {
+        "question": "Can it switch lights or pumps instead?",
+        "answer": "We recommend the SR600 for general wired loads and the RS600 for roller shutters."
+      },
+      {
+        "question": "What must be checked first?",
+        "answer": "Motor rating, wiring arrangement and current gateway pairing, confirmed from SALUS documentation for the exact installation."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Function",
+        "value": "Roller shutter controller for SALUS Smart Home"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Zigbee"
+      },
+      {
+        "label": "Control",
+        "value": "SALUS app schedules and OneTouch rules through a universal gateway"
+      },
+      {
+        "label": "Installation",
+        "value": "In-wall module, qualified electrician"
+      },
+      {
+        "label": "System",
+        "value": "SALUS Smart Home"
+      },
+      {
+        "label": "Documentation status",
+        "value": "Exact motor ratings to be confirmed with SALUS"
+      }
+    ],
+    "sources": [
+      {
+        "title": "SALUS Smart Home showcase official page",
+        "url": "https://saluscontrols.com/gb/blog/salus-controls-showcase-at-installershow-2023/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://desk.zoho.eu/galleryDocuments/edbsn868c4048e2e444788fe4fbc0fea1824f69ba7530faab24b0c7e8d52fda399a377f04a43f4d2199c37aad7ba95a9781adae9f6b4b847a35660710af502f7b83a2?inline=true",
+      "alt": "SALUS RS600 Roller Shutter Controller",
+      "sourceUrl": "https://saluspoland.zohodesk.eu/portal/pl/kb/articles/rs600-sterownik-rolet-i-o%C5%9Bwietlenia"
+    }
+  },
+  {
+    "slug": "salus-sw600-window-door-sensor",
+    "title": "SALUS SW600 Window and Door Sensor",
+    "brandSlug": "salus",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "SW600",
+    "summary": "We recommend the SALUS SW600 for SALUS Smart Home homes that want slim window and door sensing tied into heating automations and alerts, such as pausing heat while airing a room. We would choose a dedicated alarm-system contact instead if the priority is a monitored burglar alarm rather than heating and app notifications.",
+    "ecosystems": [],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "SALUS presents window and door sensors as part of its Smart Home system with single-app control and rules-based automations. Older SALUS documentation names the UGE600 gateway, so current UG800 pairing must be confirmed before buying for a newer system. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "SALUS gateway and Premium Lite app",
+      "Door or window frame space for sensor and magnet alignment",
+      "OneTouch rules configured for heating or lighting actions",
+      "Current gateway pairing confirmed with SALUS"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our SALUS heating-aware contact pick",
+      "recommendation": "We recommend the SALUS SW600 for SALUS Smart Home homes that want slim window and door sensing tied into heating automations and alerts, such as pausing heat while airing a room. We would choose a dedicated alarm-system contact instead if the priority is a monitored burglar alarm rather than heating and app notifications.",
+      "bestFor": [
+        "Heating pauses while windows are open",
+        "Entry alerts in the SALUS app",
+        "Slim frames where a bulky contact will not fit"
+      ],
+      "notFor": [
+        "Monitored alarm requirements",
+        "Homes with no SALUS gateway",
+        "Frames with no sensor or magnet space"
+      ]
+    },
+    "strengths": [
+      "Slim wireless design",
+      "Heating and lighting OneTouch automations",
+      "App notifications through the gateway"
+    ],
+    "considerations": [
+      "Older documentation names earlier gateways",
+      "Magnet alignment decides reliability",
+      "Not a substitute for a dedicated alarm system"
+    ],
+    "faqs": [
+      {
+        "question": "What does the SW600 detect?",
+        "answer": "Whether a window or door is open or closed, for SALUS app alerts and automations."
+      },
+      {
+        "question": "Does it need a gateway?",
+        "answer": "Yes, notifications and OneTouch rules run through the SALUS gateway and app."
+      },
+      {
+        "question": "Can it pause heating?",
+        "answer": "Yes, SALUS OneTouch rules can turn heating off while a room is being aired."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Function",
+        "value": "Window and door open or closed sensing"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Zigbee"
+      },
+      {
+        "label": "Control",
+        "value": "SALUS app alerts and OneTouch rules through a gateway"
+      },
+      {
+        "label": "Design",
+        "value": "Slim wireless sensor with magnet"
+      },
+      {
+        "label": "System",
+        "value": "SALUS Smart Home"
+      },
+      {
+        "label": "Documentation status",
+        "value": "Current gateway pairing to be confirmed with SALUS"
+      }
+    ],
+    "sources": [
+      {
+        "title": "SALUS Smart Home showcase official page",
+        "url": "https://saluscontrols.com/gb/blog/salus-controls-showcase-at-installershow-2023/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://saluscontrols.com/wp-content/uploads/2022/06/SW600_002.png",
+      "alt": "SALUS SW600 Window and Door Sensor",
+      "sourceUrl": "https://saluscontrols.com/dk/product/sw600-slim-dor-vinduessensor/"
+    }
+  },
+  {
+    "slug": "salus-ms600-motion-sensor",
+    "title": "SALUS MS600 Motion Sensor",
+    "brandSlug": "salus",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "MS600",
+    "summary": "We recommend the SALUS MS600 for SALUS Smart Home automations where movement should trigger lights, plugs or relays through OneTouch rules, with app alerts as a secondary benefit. We would choose a dedicated alarm PIR instead if intruder detection is the main job, and we would confirm current gateway pairing before buying.",
+    "ecosystems": [],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "SALUS presents motion sensors as part of its Smart Home system with single-app control and rules-based automations alongside plugs, relays and buttons. Older SALUS documentation names earlier gateways, so UG800 pairing and exact detection settings must be confirmed from current SALUS guidance. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "SALUS gateway and Premium Lite app",
+      "Wall position with a clear view of the room",
+      "OneTouch rules configured for plugs, relays or alerts",
+      "Current gateway pairing confirmed with SALUS"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our SALUS movement-automation pick",
+      "recommendation": "We recommend the SALUS MS600 for SALUS Smart Home automations where movement should trigger lights, plugs or relays through OneTouch rules, with app alerts as a secondary benefit. We would choose a dedicated alarm PIR instead if intruder detection is the main job, and we would confirm current gateway pairing before buying.",
+      "bestFor": [
+        "Lights or plugs triggered by movement",
+        "App movement alerts",
+        "OneTouch rules with SALUS relays"
+      ],
+      "notFor": [
+        "Primary intruder-alarm detection",
+        "Homes with no SALUS gateway",
+        "Rooms where pets or heat sources will false-trigger"
+      ]
+    },
+    "strengths": [
+      "Wireless SALUS Smart Home integration",
+      "Automation-first design with plugs and relays",
+      "App notifications through the gateway"
+    ],
+    "considerations": [
+      "Thin official English documentation",
+      "Placement decides false alarms",
+      "Gateway generation must be checked"
+    ],
+    "faqs": [
+      {
+        "question": "What does the MS600 trigger?",
+        "answer": "SALUS OneTouch rules, for example switching lights through plugs or relays when movement is detected, plus app alerts."
+      },
+      {
+        "question": "Does it need a gateway?",
+        "answer": "Yes, automations and notifications run through the SALUS gateway and app."
+      },
+      {
+        "question": "Is it a burglar alarm sensor?",
+        "answer": "We recommend a dedicated alarm PIR for intruder detection; the MS600 is an automation and alert sensor in SALUS Smart Home."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Function",
+        "value": "Wireless motion sensing"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Zigbee"
+      },
+      {
+        "label": "Control",
+        "value": "SALUS app alerts and OneTouch rules through a gateway"
+      },
+      {
+        "label": "Works with",
+        "value": "SALUS plugs, relays and buttons in OneTouch rules"
+      },
+      {
+        "label": "System",
+        "value": "SALUS Smart Home"
+      },
+      {
+        "label": "Documentation status",
+        "value": "Detection settings and gateway pairing to be confirmed with SALUS"
+      }
+    ],
+    "sources": [
+      {
+        "title": "SALUS Smart Home showcase official page",
+        "url": "https://saluscontrols.com/gb/blog/salus-controls-showcase-at-installershow-2023/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://saluscontrols.com/wp-content/uploads/2023/05/MS600.png",
+      "alt": "SALUS MS600 Motion Sensor",
+      "sourceUrl": "https://saluscontrols.com/gb/blog/salus-controls-showcase-at-installershow-2023/"
+    }
+  },
+  {
+    "slug": "salus-sd600-smoke-detector",
+    "title": "SALUS SD600 Smoke Detector",
+    "brandSlug": "salus",
+    "productTypeSlug": "security-system",
+    "modelNumber": "SD600",
+    "summary": "We recommend the SALUS SD600 only as an additional SALUS Smart Home smoke alert layer where app notifications through the gateway are wanted alongside proper smoke alarms. We would choose mains-powered interlinked smoke alarms instead for required home protection, and we would never treat the SD600 as their replacement.",
+    "ecosystems": [],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "SALUS presents smoke sensors as part of its Smart Home system with single-app control and rules-based automations. App notifications depend on the gateway, internet connection and phone alerts, so local alarm requirements and current gateway pairing must be checked before relying on it. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "SALUS gateway and Premium Lite app for notifications",
+      "Ceiling position following SALUS and local fire-safety guidance",
+      "Existing required smoke alarms kept in place",
+      "Current gateway pairing confirmed with SALUS"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our additional SALUS smoke-alert layer",
+      "recommendation": "We recommend the SALUS SD600 only as an additional SALUS Smart Home smoke alert layer where app notifications through the gateway are wanted alongside proper smoke alarms. We would choose mains-powered interlinked smoke alarms instead for required home protection, and we would never treat the SD600 as their replacement.",
+      "bestFor": [
+        "App smoke notifications away from home",
+        "OneTouch rules with other SALUS devices",
+        "Homes already fitted with required smoke alarms"
+      ],
+      "notFor": [
+        "Replacing required mains or interlinked alarms",
+        "Homes with no SALUS gateway or reliable internet",
+        "Life-safety reliance on phone notifications"
+      ]
+    },
+    "strengths": [
+      "Wireless SALUS Smart Home integration",
+      "App alerts through the gateway",
+      "Rules-based links to other SALUS devices"
+    ],
+    "considerations": [
+      "Notifications depend on gateway, internet and phone",
+      "Thin official English documentation",
+      "Local alarm regulations still apply in full"
+    ],
+    "faqs": [
+      {
+        "question": "Does the SD600 replace normal smoke alarms?",
+        "answer": "No. Keep required smoke alarms in place and treat the SD600 as an additional app-alert layer."
+      },
+      {
+        "question": "Does it need a gateway?",
+        "answer": "App notifications and automations run through the SALUS gateway; check current pairing guidance before buying."
+      },
+      {
+        "question": "What happens without internet?",
+        "answer": "Phone notifications cannot be relied on, which is why required local alarms remain essential."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Function",
+        "value": "Wireless smoke detection with SALUS app alerts"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Zigbee"
+      },
+      {
+        "label": "Control",
+        "value": "SALUS app notifications and OneTouch rules through a gateway"
+      },
+      {
+        "label": "System",
+        "value": "SALUS Smart Home"
+      },
+      {
+        "label": "Safety status",
+        "value": "Additional alert layer, not a replacement for required smoke alarms"
+      },
+      {
+        "label": "Documentation status",
+        "value": "Standards and gateway pairing to be confirmed with SALUS"
+      }
+    ],
+    "sources": [
+      {
+        "title": "SALUS Smart Home showcase official page",
+        "url": "https://saluscontrols.com/gb/blog/salus-controls-showcase-at-installershow-2023/",
+        "official": true
+      },
+      {
+        "title": "SALUS SD600 official product page",
+        "url": "https://saluscontrols.com/global/product/sd600-smoke-detector/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://saluscontrols.com/wp-content/uploads/2024/03/SD600_001-2-768x793.png",
+      "alt": "SALUS SD600 Smoke Detector",
+      "sourceUrl": "https://saluscontrols.com/global/product/sd600-smoke-detector/"
+    }
+  },
+  {
+    "slug": "salus-wls600-water-leak-sensor",
+    "title": "SALUS WLS600 Water Leak Sensor",
+    "brandSlug": "salus",
+    "productTypeSlug": "leak-detector",
+    "modelNumber": "WLS600",
+    "summary": "We recommend the SALUS WLS600 for SALUS Smart Home homes that want app leak alerts under sinks, boilers and appliances, with OneTouch rules where a compatible shut-off arrangement exists. We would choose a standalone audible leak alarm instead if there is no SALUS gateway, and we would confirm current pairing before buying.",
+    "ecosystems": [],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "SALUS presents water-leak sensors as part of its Smart Home system with single-app control and rules-based automations. Alerts depend on the gateway, internet connection and phone notifications, and any automatic water shut-off needs a compatible valve arrangement confirmed separately. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "SALUS gateway and Premium Lite app",
+      "Floor position where leaks collect, under appliances or pipework",
+      "Phone notifications enabled for leak alerts",
+      "Current gateway pairing confirmed with SALUS"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our SALUS app leak-alert pick",
+      "recommendation": "We recommend the SALUS WLS600 for SALUS Smart Home homes that want app leak alerts under sinks, boilers and appliances, with OneTouch rules where a compatible shut-off arrangement exists. We would choose a standalone audible leak alarm instead if there is no SALUS gateway, and we would confirm current pairing before buying.",
+      "bestFor": [
+        "Under-sink and appliance leak alerts",
+        "Boiler and utility-room monitoring",
+        "OneTouch rules in a SALUS system"
+      ],
+      "notFor": [
+        "Homes with no SALUS gateway",
+        "Automatic shut-off expectations without a compatible valve",
+        "Outdoor or submerged placement"
+      ]
+    },
+    "strengths": [
+      "Wireless SALUS Smart Home integration",
+      "App notifications through the gateway",
+      "Rules-based links to other SALUS devices"
+    ],
+    "considerations": [
+      "Alerts depend on gateway, internet and phone",
+      "Thin official English documentation",
+      "Sensor placement decides whether a leak is caught early"
+    ],
+    "faqs": [
+      {
+        "question": "What does the WLS600 detect?",
+        "answer": "Water leakage at the sensor position, with alerts through the SALUS gateway and app."
+      },
+      {
+        "question": "Does it shut off the water?",
+        "answer": "Only where a compatible valve arrangement is fitted and configured; the sensor itself raises the alert."
+      },
+      {
+        "question": "Does it need a gateway?",
+        "answer": "Yes, notifications and OneTouch rules run through the SALUS gateway and app."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Function",
+        "value": "Wireless water-leak sensing"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Zigbee"
+      },
+      {
+        "label": "Control",
+        "value": "SALUS app alerts and OneTouch rules through a gateway"
+      },
+      {
+        "label": "Placement",
+        "value": "Under sinks, boilers and appliances where leaks collect"
+      },
+      {
+        "label": "System",
+        "value": "SALUS Smart Home"
+      },
+      {
+        "label": "Documentation status",
+        "value": "Gateway pairing and valve options to be confirmed with SALUS"
+      }
+    ],
+    "sources": [
+      {
+        "title": "SALUS Smart Home showcase official page",
+        "url": "https://saluscontrols.com/gb/blog/salus-controls-showcase-at-installershow-2023/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://saluscontrols.com/wp-content/uploads/2024/03/WLS600_001.png",
+      "alt": "SALUS WLS600 Water Leak Sensor",
+      "sourceUrl": "https://saluscontrols.com/ro/smart-home/senzori-smart-home/"
+    }
+  },
+  {
+    "slug": "salus-sb600-smart-button",
+    "title": "SALUS SB600 Smart Button",
+    "brandSlug": "salus",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "SB600",
+    "summary": "We recommend the SALUS SB600 where a physical button should trigger SALUS OneTouch or My Status rules without opening the app, such as a bedside or hallway scene control. We would choose app or voice control instead if nobody will use a fixed button, and we would confirm current gateway pairing before buying.",
+    "ecosystems": [],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "SALUS support describes the Smart Button as a physical trigger for OneTouch and My Status rules created in SALUS Smart Home, which are normally triggered from the app. The rules, gateway and connected devices must already exist in the same SALUS system. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "SALUS gateway and Premium Lite app",
+      "OneTouch or My Status rules created before assigning the button",
+      "Wall or surface position within gateway range",
+      "Current gateway pairing confirmed with SALUS"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our physical SALUS scene-button pick",
+      "recommendation": "We recommend the SALUS SB600 where a physical button should trigger SALUS OneTouch or My Status rules without opening the app, such as a bedside or hallway scene control. We would choose app or voice control instead if nobody will use a fixed button, and we would confirm current gateway pairing before buying.",
+      "bestFor": [
+        "Bedside and hallway scene control",
+        "Households that dislike app control",
+        "OneTouch and My Status rules"
+      ],
+      "notFor": [
+        "Homes with no SALUS gateway or rules",
+        "Direct device control without a rule",
+        "Voice-first households"
+      ]
+    },
+    "strengths": [
+      "Physical trigger without opening the app",
+      "Works with existing SALUS rules",
+      "Wireless placement flexibility"
+    ],
+    "considerations": [
+      "Rules must be created first in the app",
+      "Thin official English documentation",
+      "Gateway generation must be checked"
+    ],
+    "faqs": [
+      {
+        "question": "What does the SB600 control?",
+        "answer": "It triggers OneTouch and My Status rules created in SALUS Smart Home."
+      },
+      {
+        "question": "Does it need a gateway?",
+        "answer": "Yes, it works within the SALUS gateway system and app."
+      },
+      {
+        "question": "Can it replace a light switch?",
+        "answer": "We recommend it as a scene and rule button; use a SALUS relay for wired lighting circuits."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Function",
+        "value": "Wireless smart button for SALUS rules"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Zigbee"
+      },
+      {
+        "label": "Triggers",
+        "value": "OneTouch and My Status rules"
+      },
+      {
+        "label": "Control",
+        "value": "SALUS app rule setup through a gateway"
+      },
+      {
+        "label": "System",
+        "value": "SALUS Smart Home"
+      },
+      {
+        "label": "Documentation status",
+        "value": "Gateway pairing to be confirmed with SALUS"
+      }
+    ],
+    "sources": [
+      {
+        "title": "SALUS Smart Home showcase official page",
+        "url": "https://saluscontrols.com/gb/blog/salus-controls-showcase-at-installershow-2023/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://saluscontrols.com/wp-content/uploads/2024/03/SB600_001.png",
+      "alt": "SALUS SB600 Smart Button",
+      "sourceUrl": "https://saluscontrols.com/gb/blog/salus-controls-showcase-at-installershow-2023/"
+    }
+  },
+  {
+    "slug": "salus-ts600-temperature-sensor",
+    "title": "SALUS TS600 Wireless Temperature Sensor",
+    "brandSlug": "salus",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "TS600",
+    "summary": "We recommend the SALUS TS600 where a room needs temperature sensing for SALUS Smart Home heating control without a local display, with settings handled in the app. We would choose a Quantum or Elypso thermostat instead where occupants need to see and change the temperature on the wall.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "SALUS support states the TS600 is fully compatible with SALUS Premium Lite over Zigbee, connecting to a UGE600 or UG800 gateway. SALUS support lists this model for Amazon Alexa and Google Home integration when it is added through a UGE600 or UG800 gateway with an active internet connection in the SALUS Smart Home system. Exact control modes should be confirmed, because SALUS material describes both sensing and controller functions. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "UGE600 or UG800 gateway",
+      "SALUS Premium Lite app and account",
+      "Room position away from radiators, sunlight and drafts",
+      "Heating devices or rules configured to use the reading"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our display-free SALUS room-sensing pick",
+      "recommendation": "We recommend the SALUS TS600 where a room needs temperature sensing for SALUS Smart Home heating control without a local display, with settings handled in the app. We would choose a Quantum or Elypso thermostat instead where occupants need to see and change the temperature on the wall.",
+      "bestFor": [
+        "Rooms where wall controls are not wanted",
+        "App-managed temperature settings",
+        "SALUS heating rules and zones"
+      ],
+      "notFor": [
+        "Occupants who need a wall display",
+        "Homes with no SALUS gateway",
+        "Standalone thermostat expectations"
+      ]
+    },
+    "strengths": [
+      "No local display to tamper with or clutter the wall",
+      "Premium Lite compatibility stated by SALUS support",
+      "Alexa and Google Home listed by SALUS support"
+    ],
+    "considerations": [
+      "All settings depend on the app",
+      "Exact control mode must be confirmed",
+      "Gateway required"
+    ],
+    "faqs": [
+      {
+        "question": "Does the TS600 have a display?",
+        "answer": "No, it is a wireless temperature sensor without a local display; settings are handled in the app."
+      },
+      {
+        "question": "Which gateways work?",
+        "answer": "SALUS support lists the UGE600 and UG800 with SALUS Premium Lite."
+      },
+      {
+        "question": "Does it work with Alexa or Google Home?",
+        "answer": "SALUS support lists the TS600 for both when added through a compatible gateway."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Function",
+        "value": "Wireless temperature sensing for SALUS heating control"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Zigbee 2.4 GHz"
+      },
+      {
+        "label": "Display",
+        "value": "None; app-managed settings"
+      },
+      {
+        "label": "Gateway",
+        "value": "UGE600 or UG800 per SALUS support"
+      },
+      {
+        "label": "App",
+        "value": "SALUS Premium Lite"
+      },
+      {
+        "label": "Voice",
+        "value": "Alexa and Google Home listed by SALUS support"
+      }
+    ],
+    "sources": [
+      {
+        "title": "SALUS Smart Home systems official page",
+        "url": "https://saluscontrols.com/gb/smart-home/smart-systems/",
+        "official": true
+      },
+      {
+        "title": "SALUS Alexa and Google Home integration official support page",
+        "url": "https://support.salus-tech.com/portal/en/kb/articles/integration-of-salus-devices-with-amazon-alexa-and-google-home",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://desk.zoho.eu/galleryDocuments/edbsn3301998bfb8af87bcc00efe39b84711c592268699671245cdb9d1a785314b886183e14ca5cf89502667ca2f6507fd0c5cb261efce8d4845021b29ca20e75dd89?inline=true",
+      "alt": "SALUS TS600 Wireless Temperature Sensor",
+      "sourceUrl": "https://salusro.zohodesk.eu/portal/ro/kb/smart-home/detalii-despre-produsele-sistemului/ts600-senzor-de-temperatur%C4%83-multifunc%C8%9Bional/manuale-%C8%99i-videouri"
+    }
+  }
+]
