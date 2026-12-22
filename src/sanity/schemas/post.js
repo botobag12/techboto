@@ -7,7 +7,13 @@ import { defineField, defineType } from "sanity";
  */
 export default defineType({
   name: "post",
-  title: "Post",
+  title: "Blog Post (Smart Home)",
+  groups: [
+    { name: "article", title: "Article", default: true },
+    { name: "judgement", title: "Our judgement" },
+    { name: "seo", title: "SEO" },
+    { name: "backend", title: "Backend only" },
+  ],
   type: "document",
   fields: [
     defineField({
@@ -60,7 +66,7 @@ export default defineType({
       type: "array",
       of: [
         { type: "block" },
-        { type: "image", options: { hotspot: true } },
+        { type: "image", options: { hotspot: true }, fields: [defineField({name:"alt",title:"Alt text",type:"string"}),defineField({name:"caption",type:"string"}),defineField({name:"credit",title:"Image credit / provenance",type:"string"}),defineField({name:"isIllustrative",title:"Illustrative image",type:"boolean",initialValue:false})] },
       ],
     }),
     defineField({
@@ -81,6 +87,12 @@ export default defineType({
       title: "Featured image",
       type: "image",
       options: { hotspot: true },
+      fields: [
+        defineField({ name: "alt", title: "Alt text", type: "string" }),
+        defineField({ name: "caption", title: "Caption", type: "string" }),
+        defineField({ name: "credit", title: "Image credit / provenance", type: "string", description: "Source and licence. Never present an illustrative image as a product photograph." }),
+        defineField({ name: "isIllustrative", title: "Illustrative image (not a product photograph)", type: "boolean", initialValue: false }),
+      ],
     }),
     defineField({
       name: "relatedProductSlugs",
@@ -187,6 +199,24 @@ export default defineType({
         "Set when the article is meaningfully updated after publication. Never change the publication date to make an article appear fresh.",
       type: "datetime",
     }),
+    defineField({ name: "siteSection", title: "Site section", type: "string", group: "backend", options: { list: [{ title: "Smart Home", value: "smart-home" }] }, initialValue: "smart-home", description: "Only smart-home posts can appear on the Smart Home blog. Legacy posts without this stay hidden." }),
+    defineField({ name: "workflowStatus", title: "Workflow status (backend only)", type: "string", group: "backend", options: { list: ["researching","drafting","verifying","owner-review","ready-to-publish","published-current","needs-refresh","archived"] }, initialValue: "researching", description: "Public only at published-current with a past publishedAt. Never rendered." }),
+    defineField({ name: "targetMarkets", title: "Target markets (backend only)", type: "array", group: "backend", of: [{ type: "string" }], options: { list: [{title:"UK",value:"uk"},{title:"USA",value:"us"},{title:"International",value:"international"}] }, description: "Editorial targeting only; never a public claim." }),
+    defineField({ name: "internalNotes", title: "Internal notes (backend only)", type: "text", rows: 3, group: "backend" }),
+    defineField({ name: "subjectType", title: "Article subject", type: "string", options: { list: [{title:"Product",value:"product"},{title:"Brand",value:"brand"},{title:"Category",value:"category"},{title:"Comparison",value:"comparison"},{title:"General",value:"general"}] } }),
+    defineField({ name: "relatedBrandSlugs", title: "Related brand slugs", type: "array", of: [{ type: "string" }] }),
+    defineField({ name: "verdictHeadline", title: "Verdict headline (our pick)", type: "string", group: "judgement" }),
+    defineField({ name: "recommendation", title: "Our recommendation", type: "text", rows: 4, group: "judgement", description: "Owned judgement with evidence. Never claim first-hand testing that did not happen." }),
+    defineField({ name: "howToChoose", title: "How to choose", type: "text", rows: 5, group: "judgement" }),
+    defineField({ name: "whyChoose", title: "Why to choose", type: "text", rows: 5, group: "judgement" }),
+    defineField({ name: "whyNotChoose", title: "Why not to choose", type: "text", rows: 5, group: "judgement" }),
+    defineField({ name: "features", title: "Features", type: "array", of: [{ type: "string" }] }),
+    defineField({ name: "strengths", title: "Strengths", type: "array", group: "judgement", of: [{ type: "string" }] }),
+    defineField({ name: "considerations", title: "Considerations", type: "array", group: "judgement", of: [{ type: "string" }] }),
+    defineField({ name: "compatibilityNotes", title: "Compatibility notes", type: "text", rows: 4, description: "Notes only; the deterministic checker decides compatibility. Missing information stays Unknown." }),
+    defineField({ name: "setupRequirements", title: "Setup requirements", type: "array", of: [{ type: "string" }] }),
+    defineField({ name: "faqs", title: "FAQs", type: "array", of: [{ type: "object", fields: [defineField({name:"question",type:"string"}),defineField({name:"answer",type:"text",rows:3})] }] }),
+    defineField({ name: "lastVerifiedAt", title: "Last verified against official sources", type: "datetime" }),
   ],
   preview: {
     select: { title: "title", subtitle: "category" },

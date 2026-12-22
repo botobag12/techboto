@@ -4,31 +4,19 @@ import Breadcrumbs from "@/components/layout/Breadcrumbs";
 export const metadata = {
   title: "About TechBoto Smart Home",
   description:
-    "TechBoto Smart Home is an independent smart home information centre: worldwide brand profiles, basic and detailed directory tiers, product specifications, comparisons and compatibility checks.",
+    "TechBoto Smart Home is an independent smart home information centre: 100 brand profiles, 1,534 detailed products with descriptions and specifications, guides, blogs, comparisons and compatibility checks.",
   alternates: { canonical: "/about" },
 };
 
 const CARDS = [
-  [
-    "Brand profiles",
-    "History, foundation year, headquarters, official website and the brand's products inside each profile.",
-    "/brands",
-  ],
-  [
-    "Products",
-    "Smart home products regardless of brand, with the brand shown on each card and regional variants recorded.",
-    "/products",
-  ],
-  [
-    "Categories",
-    "Controllers and hubs, lighting, security, locks, climate, sensors, energy and appliances.",
-    "/categories",
-  ],
-  [
-    "Compatibility",
-    "Will it work with the ecosystem and hub you already own? Check before you buy.",
-    "/compatibility",
-  ],
+  ["100 brand profiles", "History, foundation year, headquarters, official website, our verdict and every product inside each profile.", "/brands"],
+  ["1,534 detailed products", "A detailed description, specifications, features, strengths, considerations, setup requirements and FAQs for every product.", "/products"],
+  ["Categories", "Controllers and hubs, lighting, security, locks, climate, sensors, energy and appliances, with searchable filters.", "/categories"],
+  ["Compare", "Compare products of the same type side by side. We always name our pick and explain why.", "/compare"],
+  ["Compatibility", "Will it work with the ecosystem and hub you already own? Deterministic checks before you buy; missing information stays Unknown.", "/compatibility"],
+  ["Blog", "Detailed brand and product articles: how to choose, why to choose, why not to choose, and our recommendation.", "/blog"],
+  ["Guides", "Smart home guides that solve real problems: what, how, why and where, with evidence and our pick.", "/guides"],
+  ["Search", "Search brands, products and categories across the whole smart home directory.", "/search"],
 ];
 
 /**
@@ -51,11 +39,14 @@ export default function AboutPage() {
       </h1>
       <p className="mt-4 leading-relaxed text-muted">
         TechBoto Smart Home is an independent information centre for
-        smart home brands and products worldwide. We profile brands,
-        record verified specifications, compare products of the same
-        type and check compatibility deterministically. We are not a
-        store, we sell nothing, and exact prices are never shown —
-        at most a relative price position against similar products.
+        smart home brands and products worldwide. Today that means{" "}
+        <strong className="text-ink">100 detailed brand profiles</strong>{" "}
+        and <strong className="text-ink">1,534 detailed products</strong>,
+        each with a description, specifications and our recommendation,
+        plus categories, comparisons, a deterministic compatibility
+        checker, guides and a blog. We are not a store, we sell
+        nothing, and exact prices are never shown — at most a relative
+        price position against similar products.
       </p>
 
       <h2 className="mt-10 border-t border-line pt-8 text-2xl font-bold">
@@ -87,22 +78,22 @@ export default function AboutPage() {
       </div>
 
       <h2 className="mt-10 border-t border-line pt-8 text-2xl font-bold">
-        Basic listings and detailed profiles
+        Detailed profiles, guides and blogs
       </h2>
       <p className="mt-4 leading-relaxed text-muted">
-        Building a worldwide directory honestly takes tiers.
-        Discovery from free, permitted sources stages candidates
-        privately; a quality gate scores them and a human decides.
-        Approved candidates first appear as{" "}
-        <strong className="text-ink">basic listings</strong> —
-        source-labelled, marked as basic, kept out of search-engine
-        indexes (noindex) and the sitemap, with no compatibility
-        verdict. When a brand or product has had full research it
-        graduates to a{" "}
+        Every brand and product listed today has a{" "}
         <strong className="text-ink">detailed profile</strong>:
         editorial held in Sanity joined by slug to verified
-        specifications, regional variants and compatibility rules in
-        Supabase. Nothing is published automatically at any tier.
+        specifications, regional variants and compatibility rules.
+        New discoveries are staged privately, quality-gated and
+        human-approved; a future basic listing would stay
+        source-labelled, noindex and out of the sitemap until it
+        graduates. Our{" "}
+        <Link href="/blog" className="text-brand hover:underline">blog</Link>{" "}
+        and{" "}
+        <Link href="/guides" className="text-brand hover:underline">guides</Link>{" "}
+        publish only after research against official sources — nothing
+        is published automatically.
       </p>
       <p className="mt-4 leading-relaxed text-muted">
         Specifications trace to official manufacturer sources. Brand

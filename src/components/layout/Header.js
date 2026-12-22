@@ -7,11 +7,13 @@ import SearchBar from "./SearchBar";
 import LogoMark from "@/components/LogoMark";
 
 const NAV_LINKS = [
+  { label: "Home", href: "/" },
   { label: "Products", href: "/products" },
   { label: "Brands", href: "/brands" },
   { label: "Categories", href: "/categories" },
   { label: "Compare", href: "/compare" },
   { label: "Compatibility", href: "/compatibility" },
+  { label: "Blog", href: "/blog" },
   { label: "About", href: "/about" },
 ];
 
@@ -32,7 +34,7 @@ export default function Header() {
     <header className="sticky top-0 z-40 bg-brand text-white shadow-md">
       <div className="mx-auto max-w-6xl px-4">
         <div className="flex items-center justify-between gap-4 py-3">
-          <Link href="/" className="flex items-center gap-2.5" aria-label="TechBoto Smart Home home">
+          <Link href="/" className="flex items-center gap-2.5" aria-label="TechBoto Smart Home — home" title="TechBoto Smart Home home">
             <LogoMark className="h-9 w-9" />
             <span className="text-xl font-bold tracking-tight">TechBoto <span className="font-semibold text-white/80">Smart Home</span></span>
           </Link>

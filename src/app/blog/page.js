@@ -1,4 +1,17 @@
-import {notFound} from "next/navigation";
-export const metadata={title:"Not found",robots:{index:false,follow:false}};
-/** Editorial removed in Smart Home restructure until new approved content. */
-export default function Removed(){notFound();}
+import Link from "next/link";
+import Breadcrumbs from "@/components/layout/Breadcrumbs";
+import EditorialCard from "@/components/sanity/EditorialCard";
+import { getPublishedBlogPosts } from "@/lib/sanity/blog";
+export const metadata={title:"Smart Home Blog",description:"TechBoto Smart Home blog: detailed brand and product articles — how to choose, why to choose, why not to choose, features, compatibility and our recommendation.",alternates:{canonical:"/blog"}};
+export const revalidate=3600;
+/** Blog listing. Empty until first researched, approved Smart Home article publishes in Sanity. @returns {Promise<import("react").ReactElement>} */
+export default async function BlogPage(){
+ const posts=await getPublishedBlogPosts();
+ return(<div className="mx-auto max-w-6xl px-4 py-12 md:py-16">
+  <Breadcrumbs items={[{label:"Home",href:"/"},{label:"Blog"}]}/>
+  <p className="eyebrow mt-6">TechBoto Smart Home Blog</p>
+  <h1 className="mt-2 text-3xl font-bold md:text-4xl">Detailed smart home articles, with our recommendation.</h1>
+  <p className="mt-4 max-w-3xl leading-relaxed text-muted">Our blog covers smart home brands and products in depth: what they do, their features, how to choose between them, why we would choose one, why we would not, and what to check for compatibility before you buy.</p>
+  {posts.length===0?(<div className="mt-10 rounded-lg border border-line bg-white p-8"><h2 className="text-xl font-bold">First articles are in research</h2><p className="mt-2 max-w-2xl leading-relaxed text-muted">We publish only after research against official sources, so nothing is listed here yet. Meanwhile, explore our <Link href="/brands" className="text-brand hover:underline">100 brand profiles</Link>, <Link href="/products" className="text-brand hover:underline">1,534 detailed products</Link>, <Link href="/compare" className="text-brand hover:underline">comparisons</Link> and <Link href="/compatibility" className="text-brand hover:underline">compatibility checker</Link>.</p></div>)
+  :(<div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">{posts.map(post=><EditorialCard key={post.slug} item={post} href={`/blog/${post.slug}`}/>)}</div>)}
+ </div>);}

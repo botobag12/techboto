@@ -5,6 +5,9 @@ const COLUMNS = [
   {
     title: "Explore",
     links: [
+      { label: "Home", href: "/" },
+      { label: "Blog", href: "/blog" },
+      { label: "Guides", href: "/guides" },
       { label: "All categories", href: "/categories" },
       { label: "Compare products", href: "/compare" },
       { label: "Check compatibility", href: "/compatibility" },
@@ -64,7 +67,7 @@ export default function Footer() {
               TechBoto Smart Home
             </p>
             <p className="mt-3 text-sm leading-relaxed text-white/70">
-              The smart home information centre: brands, products, comparisons and compatibility. Not a store.
+              The smart home information centre: 100 brands, 1,534 products, descriptions, guides, blogs, comparisons and compatibility. Not a store.
             </p>
           </div>
           {COLUMNS.map((column) => (

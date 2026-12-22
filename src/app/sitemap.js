@@ -7,6 +7,7 @@ import {
 import { sitemapEntry } from "@/lib/seo/sitemap";
 import { getSanityClient } from "@/lib/sanity/client";
 import { buildDirectorySitemapQuery } from "@/lib/directory/sanity-queries";
+import { getPublishedBlogPosts } from "@/lib/sanity/blog";
 
 // Sitemap — only routes that exist and are public. Category, brand and
 // product URLs come from the live catalogue; if Supabase is not
@@ -32,6 +33,8 @@ export default async function sitemap() {
     "/products",
     "/brands",
     "/compare",
+    "/compatibility",
+    "/blog",
     "/about",
     "/methodology",
     "/contact",
@@ -77,6 +80,7 @@ export default async function sitemap() {
     (p) => p.slug && !productSlugs.has(p.slug),
   );
 
+  const blogPosts = await getPublishedBlogPosts().catch(() => []);
   return [
     ...staticPaths.map((path) =>
       sitemapEntry(`${SITE_URL}${path === "" ? "/" : path}`),
@@ -101,6 +105,9 @@ export default async function sitemap() {
         `${SITE_URL}/brands/${brand.slug}`,
         brand.lastVerifiedAt || brand._updatedAt,
       ),
+    ),
+    ...blogPosts.map((post) =>
+      sitemapEntry(`${SITE_URL}/blog/${post.slug}`, post.updatedAt || post.publishedAt),
     ),
     ...sanityProducts.map((product) =>
       sitemapEntry(
