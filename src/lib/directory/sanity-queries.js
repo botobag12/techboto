@@ -144,7 +144,8 @@ export function buildProductProfileSummariesQuery({ brandSlug = null, slugs = nu
       | order(title asc) [$offset...$end] {
       _id, title, "slug": slug.current, brandSlug, productTypeSlug,
       modelNumber, summary, ecosystems, protocols, countriesAvailable,
-      verificationStatus, featuredImage,
+      verificationStatus, featuredImage, seoTitle,
+      verdict { headline },
       featuredImageProvenance { sourceName, licence, attributionRequired,
         attributionText, isAiGenerated }
     }`,

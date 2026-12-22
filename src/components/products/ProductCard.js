@@ -1,10 +1,8 @@
-import Card from "@/components/ui/Card";
-import Badge from "@/components/ui/Badge";
+import Link from "next/link";
 import CompareToggle from "@/components/compare/CompareToggle";
 import { productCardImage } from "@/lib/products/media";
+import { productCardLine } from "@/lib/products/card-line";
 import { sanityProfileCardImage } from "@/lib/sanity/images";
-import BrandLogo from "@/components/products/BrandLogo";
-import ImageProvenance from "@/components/products/ImageProvenance";
 
 export const PRICE_POSITION_LABELS = {
   cheaper: "Cheaper than similar products",
@@ -14,16 +12,19 @@ export const PRICE_POSITION_LABELS = {
 };
 
 /**
- * ProductCard — one product in a listing grid. Shows the primary
- * product photo (or the neutral "Product image not yet available"
- * placeholder when there is none), the brand, name, model, tagline
- * and the relative price position only — never an exact price
- * (PROJECT_REQUIREMENTS.md §10). The whole card links to the product
- * detail page (`/products/[slug]`, built in a later Phase 3 slice);
- * with no published products yet, no card is rendered. The compare
- * toggle (Phase 5) sits outside the card link, over the top-right
- * corner, so adding a product to the comparison tray never
- * navigates away.
+ * ProductCard — one product in a listing grid, image-dominant by
+ * owner direction (2026-12-22): the product image carries the
+ * card, under it only the product name and ONE line — the
+ * SEO/recommendation line (verdict headline, else SEO title, else
+ * tagline; see productCardLine). No paragraph text, brand row,
+ * badges or provenance caption under the image; the full summary,
+ * verdict, provenance and price position live on the product page.
+ * Two honest exceptions stay visible: an AI/illustrative image is
+ * labelled on the image itself, and a licence-required attribution
+ * renders as one tiny truncated line. Never an exact price
+ * (PROJECT_REQUIREMENTS.md §10). The compare toggle sits outside
+ * the card link, over the top-right corner, so adding a product to
+ * the comparison tray never navigates away.
  * @param {object} props
  * @param {import("@/lib/products/queries").Product} props.product
  *   Catalogue row, or a synthetic row for a Sanity-only detailed
@@ -37,26 +38,32 @@ export const PRICE_POSITION_LABELS = {
  */
 export default function ProductCard({ product, profile = null, brandName: brandNameProp = null }) {
   const brandName = brandNameProp || (product.brands ? product.brands.name : null);
-  const priceLabel = product.price_position
-    ? PRICE_POSITION_LABELS[product.price_position]
-    : null;
   const image =
     sanityProfileCardImage(profile, product.name) ?? productCardImage(product);
+  const line = productCardLine(profile, product);
+  // Brand identity without a separate row: prefix the name only
+  // when the name does not already carry the brand.
+  const displayName =
+    brandName && !product.name.toLowerCase().includes(brandName.toLowerCase())
+      ? `${brandName} ${product.name}`
+      : product.name;
 
   return (
     // The compare toggle sits outside the card link (a button inside
     // a link is invalid HTML) and is positioned over the card's
     // top-right corner; it never navigates to the product page.
     <div className="relative h-full">
-      <Card href={`/products/${product.slug}`}>
-      {image ? (
-        <figure className="mb-4">
+      <Link
+        href={`/products/${product.slug}`}
+        className="group block h-full rounded-xl border border-line bg-white p-3 shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:border-brand/50 hover:shadow-md"
+      >
+        {image ? (
           <div className="relative overflow-hidden rounded-lg border border-line bg-surface">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src={image.src}
               alt={image.alt}
-              className="aspect-[4/3] w-full object-contain transition-transform duration-300 group-hover:scale-[1.02]"
+              className="aspect-square w-full object-contain transition-transform duration-300 group-hover:scale-[1.02]"
               loading="lazy"
             />
             {image.isIllustrative ? (
@@ -65,39 +72,28 @@ export default function ProductCard({ product, profile = null, brandName: brandN
               </span>
             ) : null}
           </div>
-          <ImageProvenance image={image} className="mt-1.5" />
-        </figure>
-      ) : (
-        <div className="mb-4 flex aspect-[4/3] w-full items-center justify-center rounded-lg border border-dashed border-line bg-surface px-4 text-center text-sm text-muted">
-          Product image not yet available
-        </div>
-      )}
-      <div className="flex flex-wrap items-center gap-2">
-        {brandName ? (
-          <span className="inline-flex items-center gap-2 text-sm font-medium text-brand">
-            <BrandLogo brand={product.brands} size="sm" />
-            {brandName}
-          </span>
+        ) : (
+          <div className="flex aspect-square w-full items-center justify-center rounded-lg border border-dashed border-line bg-surface px-4 text-center text-sm text-muted">
+            Product image not yet available
+          </div>
+        )}
+        <h3 className="mt-3 line-clamp-2 min-h-10 text-base font-semibold leading-snug text-ink">
+          {displayName}
+          {product.model && !displayName.includes(product.model) ? (
+            <span className="font-normal text-muted"> {product.model}</span>
+          ) : null}
+        </h3>
+        {line ? (
+          <p className="mt-1 truncate text-sm text-muted" title={line}>
+            {line}
+          </p>
         ) : null}
-        {product.verification_status === "verified" ? (
-          <Badge tone="navy">Verified</Badge>
+        {image?.attributionText ? (
+          <p className="mt-1 truncate text-[11px] text-muted" title={image.attributionText}>
+            {image.attributionText}
+          </p>
         ) : null}
-      </div>
-      <h3 className="mt-2 line-clamp-2 text-lg font-semibold text-ink">
-        {product.name}
-        {product.model ? (
-          <span className="font-normal text-muted"> {product.model}</span>
-        ) : null}
-      </h3>
-      {product.tagline ? (
-        <p className="mt-1 line-clamp-2 text-sm text-muted">{product.tagline}</p>
-      ) : null}
-      {priceLabel ? (
-        <p className="mt-3">
-          <Badge tone="neutral">{priceLabel}</Badge>
-        </p>
-      ) : null}
-      </Card>
+      </Link>
       <div className="absolute right-3 top-3">
         <CompareToggle product={{ ...product, card_image: image }} />
       </div>

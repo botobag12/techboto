@@ -2,6 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { buildProductProfileSummariesQuery } from "../src/lib/directory/sanity-queries.js";
+import { productCardLine } from "../src/lib/products/card-line.js";
 
 process.env.NEXT_PUBLIC_SANITY_PROJECT_ID = "testproj";
 const { sanityProfileCardImage } = await import("../src/lib/sanity/images.js");
@@ -60,4 +61,40 @@ test("homepage, search and category cards pass the Sanity profile", () => {
   ]) {
     assert.match(read(path), /profile=\{profileBySlug\.get\(product\.slug\)/, path);
   }
+});
+
+test("card is image-dominant: name plus one line, no paragraph text", () => {
+  const { query } = buildProductProfileSummariesQuery({});
+  assert.match(query, /seoTitle/);
+  assert.match(query, /verdict \{ headline \}/);
+
+  const card = read("src/components/products/ProductCard.js");
+  assert.match(card, /aspect-square w-full object-contain/);
+  assert.match(card, /truncate text-sm text-muted/);
+  assert.doesNotMatch(card, /line-clamp-2 text-sm/);
+  assert.doesNotMatch(card, /ImageProvenance/);
+  assert.doesNotMatch(card, /Verified<\/Badge>/);
+
+  const basic = read("src/components/directory/BasicListingCards.js");
+  assert.doesNotMatch(basic, /line-clamp-3/);
+  assert.match(basic, /truncate text-sm text-muted/);
+});
+
+test("productCardLine prefers verdict headline, then SEO title, then tagline", () => {
+  assert.equal(
+    productCardLine(
+      { verdict: { headline: "We recommend the Abode Mini Door/Window Sensor" }, seoTitle: "X | TechBoto" },
+      { tagline: "A paragraph. More text." },
+    ),
+    "We recommend the Abode Mini Door/Window Sensor",
+  );
+  assert.equal(
+    productCardLine({ seoTitle: "Abode Mini Door/Window Sensor review | TechBoto" }, null),
+    "Abode Mini Door/Window Sensor review",
+  );
+  assert.equal(
+    productCardLine(null, { tagline: "First sentence here. Second sentence follows." }),
+    "First sentence here.",
+  );
+  assert.equal(productCardLine(null, null), null);
 });

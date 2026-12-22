@@ -29,42 +29,38 @@ export default function BasicListingCards({ listings, heading, description }) {
       ) : null}
       <div className="mt-6 grid grid-cols-2 gap-4 lg:grid-cols-4">
         {listings.map((listing) => {
-          const source = listing.sources?.[0];
+          // Image-dominant card language (owner direction
+          // 2026-12-22): name plus ONE line only — brand/model for
+          // products, else the summary's first line. The basic
+          // label stays; source and full summary live on the
+          // basic detail page.
+          const line =
+            listing.entityType === "product" && listing.brandName
+              ? `${listing.brandName}${listing.model ? ` · ${listing.model}` : ""}`
+              : listing.summary || null;
           return (
             <Link
               key={`${listing.entityType}-${listing.slug}`}
               href={listing.href}
-              className="rounded-xl border border-dashed border-line bg-surface p-5 shadow-sm transition hover:border-brand hover:shadow-md"
+              className="rounded-xl border border-dashed border-line bg-surface p-3 shadow-sm transition hover:border-brand hover:shadow-md"
             >
               <span
                 aria-hidden="true"
-                className="flex h-12 w-12 items-center justify-center rounded-xl bg-brand-soft text-xl font-bold text-brand"
+                className="flex aspect-square w-full items-center justify-center rounded-lg bg-brand-soft text-5xl font-bold text-brand"
               >
                 {listing.name.charAt(0).toUpperCase()}
               </span>
-              <p className="eyebrow mt-4">
-                Basic listing — detailed profile coming soon
-              </p>
-              <h3 className="mt-1 text-lg font-bold">{listing.name}</h3>
-              {listing.brandName && listing.entityType === "product" ? (
-                <p className="mt-1 text-sm font-medium text-muted">
-                  {listing.brandName}
-                  {listing.model ? ` · ${listing.model}` : ""}
+              <h3 className="mt-3 line-clamp-2 min-h-10 text-base font-semibold leading-snug text-ink">
+                {listing.name}
+              </h3>
+              {line ? (
+                <p className="mt-1 truncate text-sm text-muted" title={line}>
+                  {line}
                 </p>
               ) : null}
-              {listing.summary ? (
-                <p className="mt-2 line-clamp-3 text-sm text-muted">
-                  {listing.summary}
-                </p>
-              ) : null}
-              <p className="mt-4 flex flex-wrap items-center gap-2 text-xs text-muted">
-                <Badge>Basic listing</Badge>
-                {source ? (
-                  <span>
-                    Source: {source.title || "official website"}
-                    {source.official ? " (official)" : ""}
-                  </span>
-                ) : null}
+              <p className="mt-2 truncate text-xs text-muted" title="Basic listing — detailed profile coming soon">
+                <Badge>Basic listing</Badge>{" "}
+                <span className="align-middle">Detailed profile coming soon</span>
               </p>
             </Link>
           );
