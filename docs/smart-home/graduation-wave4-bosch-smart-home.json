@@ -1,0 +1,2043 @@
+[
+  {
+    "slug": "bosch-radiator-thermostat-ii-m",
+    "title": "Bosch Radiator Thermostat II [+M]",
+    "brandSlug": "bosch-smart-home",
+    "productTypeSlug": "smart-thermostat",
+    "modelNumber": "BTH-RAD",
+    "summary": "We recommend the Bosch Radiator Thermostat II [+M] for a radiator with an M30 x 1.5 valve or a listed adapter, because it can run either in the Bosch system over Zigbee or in a third-party Matter system over Thread. We would not choose it until the valve fit is confirmed, and it can only live in one system at a time.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Zigbee",
+      "Thread",
+      "Matter"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Valve fit is mandatory: M30 x 1.5 connection or a Bosch-listed adapter such as Danfoss RA/RAVL, checked with Bosch's adapter guidance. In Matter mode it needs a Matter controller and Thread border router; in Bosch mode it needs a Bosch Smart Home Controller. It cannot be in both systems simultaneously, and unlisted valves or Matter feature exposure are Unknown.",
+    "setupRequirements": [
+      "MANDATORY FIT CHECK: M30 x 1.5 radiator valve or Bosch-listed adapter",
+      "Either Bosch Smart Home Controller (Zigbee) or Matter controller with Thread border router",
+      "Bosch Smart Home app for Bosch-mode setup",
+      "2 x AA alkaline batteries"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Bosch Radiator Thermostat II [+M] for a radiator with an M30 x 1.5 valve or a listed adapter, because it can run either in the Bosch system over Zigbee or in a third-party Matter system over Thread. We would not choose it until the valve fit is confirmed, and it can only live in one system at a time.",
+      "bestFor": [
+        "Radiators with confirmed M30 x 1.5 or adapter fit",
+        "Homes choosing between Bosch Zigbee and Matter over Thread",
+        "Room-by-room heating schedules"
+      ],
+      "notFor": [
+        "Unconfirmed radiator valves (Unknown)",
+        "Anyone expecting Bosch and Matter control at the same time",
+        "Matter homes with no Thread border router"
+      ]
+    },
+    "strengths": [
+      "Dual-system design: Bosch Zigbee or Matter over Thread",
+      "M30 x 1.5 valve connection with adapters for listed valves",
+      "Up to about two years battery life stated",
+      "Manual control on the device as well as app control"
+    ],
+    "considerations": [
+      "One system at a time; switching needs a reset and re-pairing",
+      "Valve adapter fit decides success",
+      "Matter feature exposure varies by controller"
+    ],
+    "faqs": [
+      {
+        "question": "Can it run in Bosch and Matter at once?",
+        "answer": "No. It runs in one system at a time: Bosch over Zigbee or a third-party Matter system over Thread."
+      },
+      {
+        "question": "What valve does it fit?",
+        "answer": "An M30 x 1.5 radiator valve directly, or a Bosch-listed valve with the correct adapter. Check the adapter guidance before ordering."
+      },
+      {
+        "question": "What does Matter mode need?",
+        "answer": "A Matter controller and a Thread border router; the thermostat communicates over Thread, not Wi-Fi."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "BTH-RAD"
+      },
+      {
+        "label": "Valve connection (mandatory)",
+        "value": "M30 x 1.5 mm or Bosch-listed adapter"
+      },
+      {
+        "label": "Radio",
+        "value": "Zigbee 3.0 (Bosch mode) or Thread (Matter mode)"
+      },
+      {
+        "label": "Battery",
+        "value": "2 x AA alkaline"
+      },
+      {
+        "label": "Battery life",
+        "value": "Typically up to 2 years stated"
+      },
+      {
+        "label": "Dimensions",
+        "value": "51 x 51 x 87 mm"
+      },
+      {
+        "label": "Protection class",
+        "value": "IP20"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Bosch Radiator Thermostat II [+M] official help",
+        "url": "https://www.bosch-smarthome.com/gb/en/support/help/product-help/radiator-thermostat-2-m-help/",
+        "official": true
+      },
+      {
+        "title": "Bosch Plug Compact [+M] official Matter help",
+        "url": "https://www.bosch-smarthome.com/gb/en/support/help/product-help/plug-compact-m-help/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.bosch-smarthome.com/media/content/05_support/hilfe_und_downloads/03_hilfe_zum_produkt/Heizkoerper-Thermostat_IIM_Freisteller_res_800x450.jpg",
+      "alt": "Bosch Radiator Thermostat II [+M]",
+      "sourceUrl": "https://www.bosch-smarthome.com/gb/en/support/help/product-help/radiator-thermostat-2-m-help/"
+    }
+  },
+  {
+    "slug": "bosch-light-shutter-control-ii",
+    "title": "Bosch Light/Shutter Control II",
+    "brandSlug": "bosch-smart-home",
+    "productTypeSlug": "smart-switch",
+    "modelNumber": null,
+    "summary": "We recommend the Bosch Light/Shutter Control II for a 230 V light or roller shutter circuit with a neutral wire and a deep wall box, because one flush-mounted actuator can be configured for either job in the Bosch system. We would not choose it for a shallow box, a circuit without neutral, or any installation an electrician has not confirmed.",
+    "ecosystems": [
+      "apple-home",
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "It requires a Bosch Smart Home Controller and app, 230 V AC with phase and neutral, and a flush-mounted box at least 50 mm deep (60 mm recommended). Maximum resistive light load is 2 x 500 W and maximum shutter load is 400 W stated by Bosch. Unlisted motors, loads and wiring arrangements are Unknown until an electrician confirms them.",
+    "setupRequirements": [
+      "Bosch Smart Home Controller and Bosch Smart Home app",
+      "230 V AC circuit with phase and neutral conductor",
+      "Flush-mounted box at least 50 mm deep, 60 mm recommended",
+      "Qualified electrician for installation"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Bosch Light/Shutter Control II for a 230 V light or roller shutter circuit with a neutral wire and a deep wall box, because one flush-mounted actuator can be configured for either job in the Bosch system. We would not choose it for a shallow box, a circuit without neutral, or any installation an electrician has not confirmed.",
+      "bestFor": [
+        "Existing wall switches you want to keep using",
+        "Roller shutters needing app and automation control",
+        "Two light channels from one actuator"
+      ],
+      "notFor": [
+        "Shallow wall boxes or no neutral wire",
+        "Loads above Bosch's stated limits",
+        "DIY mains wiring"
+      ]
+    },
+    "strengths": [
+      "Configurable as light control or shutter control",
+      "Slat position control in shutter mode",
+      "Zigbee 3.0 with range-extender duty",
+      "Apple Home, Alexa and Google Home through the Bosch controller"
+    ],
+    "considerations": [
+      "Electrician installation and box depth are mandatory checks",
+      "Load limits differ for lights and shutters",
+      "Economy two-way circuits need special placement"
+    ],
+    "faqs": [
+      {
+        "question": "How deep must the wall box be?",
+        "answer": "At least 50 mm, with 60 mm recommended by Bosch for optimal installation."
+      },
+      {
+        "question": "What loads can it switch?",
+        "answer": "Bosch states up to 2 x 500 W resistive for lights and up to 400 W in shutter mode."
+      },
+      {
+        "question": "Does it need a neutral wire?",
+        "answer": "Yes. Bosch requires 230 V AC with both phase and neutral conductors present."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Supply",
+        "value": "230 V AC, phase and neutral required"
+      },
+      {
+        "label": "Wall box",
+        "value": "At least 50 mm deep; 60 mm recommended"
+      },
+      {
+        "label": "Light load",
+        "value": "Maximum resistive load 2 x 500 W"
+      },
+      {
+        "label": "Shutter load",
+        "value": "Maximum 400 W"
+      },
+      {
+        "label": "Radio",
+        "value": "Zigbee 3.0"
+      },
+      {
+        "label": "Controller",
+        "value": "Bosch Smart Home Controller required"
+      },
+      {
+        "label": "Modes",
+        "value": "Light control or shutter control, configured in app"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Bosch Light/Shutter Control II official help",
+        "url": "https://www.bosch-smarthome.com/gb/en/support/help/product-help/lightshutter-control-2-help/",
+        "official": true
+      },
+      {
+        "title": "Bosch Apple HomeKit official help",
+        "url": "https://www.bosch-smarthome.com/gb/en/support/help/help-with-compatibility/apple-homekit/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.bosch-smarthome.com/media/content/01_produkte/beleuchtung_beschattung_1/01_rollladensteuerung/Licht_Rollladensteuerung_res_800x450.jpg",
+      "alt": "Bosch Light/Shutter Control II",
+      "sourceUrl": "https://www.bosch-smarthome.com/gb/en/support/help/product-help/lightshutter-control-2-help/"
+    }
+  },
+  {
+    "slug": "bosch-door-window-contact-ii-plus",
+    "title": "Bosch Door/Window Contact II Plus",
+    "brandSlug": "bosch-smart-home",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": null,
+    "summary": "We recommend the Bosch Door/Window Contact II Plus over the standard contact for windows and doors where early warning matters, because its vibration sensor can trigger the alarm during a break-in attempt, not only after opening. Choose the standard contact instead if you only need open/closed status for heating pause.",
+    "ecosystems": [
+      "apple-home",
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "It requires a Bosch Smart Home Controller; Apple Home, Alexa and Google Home integration runs through that controller. The sensor and magnet must be aligned within 15 mm, with the Plus sensor on the moving sash or door leaf for vibration detection. Unlisted frames where that alignment cannot be achieved are Unknown until measured.",
+    "setupRequirements": [
+      "Bosch Smart Home Controller and Bosch Smart Home app",
+      "Sensor on the moving sash or door leaf, magnet on the frame",
+      "Sensor-to-magnet gap no more than 15 mm",
+      "1 x CR123A battery"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Bosch Door/Window Contact II Plus over the standard contact for windows and doors where early warning matters, because its vibration sensor can trigger the alarm during a break-in attempt, not only after opening. Choose the standard contact instead if you only need open/closed status for heating pause.",
+      "bestFor": [
+        "Windows where vibration warning matters",
+        "Alarm systems wanting break-in attempt detection",
+        "Heating pause when a window opens"
+      ],
+      "notFor": [
+        "Frames where 15 mm alignment cannot be achieved",
+        "Anyone needing only basic open/closed status",
+        "Homes without a Bosch controller"
+      ]
+    },
+    "strengths": [
+      "Open/closed plus vibration detection",
+      "Smart ventilation heating pause through Bosch thermostats",
+      "Multifunction button with pause function",
+      "Apple Home, Alexa and Google Home through the controller"
+    ],
+    "considerations": [
+      "Alignment within 15 mm is critical",
+      "Vibration sensitivity needs tuning to the window",
+      "Controller required for all smart functions"
+    ],
+    "faqs": [
+      {
+        "question": "How is Plus different from the standard contact?",
+        "answer": "The Plus adds a vibration sensor, so the alarm can trigger during a break-in attempt as well as on opening."
+      },
+      {
+        "question": "Where must the sensor be mounted?",
+        "answer": "On the moving window sash or door leaf, with the magnet on the frame and no more than 15 mm between them."
+      },
+      {
+        "question": "Does it work without a Bosch controller?",
+        "answer": "No. Smart functions and partner integrations require the Bosch Smart Home Controller and app."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Radio",
+        "value": "Zigbee 3.0"
+      },
+      {
+        "label": "Detection",
+        "value": "Open/closed plus vibration (Plus)"
+      },
+      {
+        "label": "Mounting gap",
+        "value": "Sensor to magnet no more than 15 mm"
+      },
+      {
+        "label": "Battery",
+        "value": "1 x CR123A"
+      },
+      {
+        "label": "Battery life",
+        "value": "Typically under 5 years stated for Door/Window Contact II"
+      },
+      {
+        "label": "Button",
+        "value": "Short/long press triggers and double-click pause"
+      },
+      {
+        "label": "Controller",
+        "value": "Bosch Smart Home Controller required"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Bosch Door/Window Contact II Plus official help",
+        "url": "https://www.bosch-smarthome.com/gb/en/support/help/product-help/doorwindow-contact-2-help/",
+        "official": true
+      },
+      {
+        "title": "Bosch Apple HomeKit official help",
+        "url": "https://www.bosch-smarthome.com/gb/en/support/help/help-with-compatibility/apple-homekit/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.bosch-smarthome.com/media/content/05_support/hilfe_und_downloads/03_hilfe_zum_produkt/Tuer-Fensterkontakt_II_Plus_res_800x450.jpg",
+      "alt": "Bosch Door/Window Contact II Plus",
+      "sourceUrl": "https://www.bosch-smarthome.com/gb/en/support/help/product-help/doorwindow-contact-2-help/"
+    }
+  },
+  {
+    "slug": "bosch-room-thermostat-ii",
+    "title": "Bosch Room Thermostat II",
+    "brandSlug": "bosch-smart-home",
+    "productTypeSlug": "smart-thermostat",
+    "modelNumber": "BTH-RM",
+    "summary": "We recommend the Bosch Room Thermostat II for a room where the radiator thermostat's own sensor sits in a poor measuring position, because it measures temperature and humidity where you place it and becomes the reference for the room's Bosch radiator thermostats. We would not choose it to control a boiler or underfloor circuit directly; that is the 230 V model's job.",
+    "ecosystems": [
+      "apple-home",
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "It requires a Bosch Smart Home Controller and controls Bosch Radiator Thermostat II units; older Radiator Thermostat I models are not compatible, and only one Room Thermostat II can govern a room. Boiler, underfloor and third-party thermostat compatibility is Unknown. It is IP20 and for dry indoor rooms only.",
+    "setupRequirements": [
+      "Bosch Smart Home Controller and Bosch Smart Home app",
+      "Bosch Radiator Thermostat II units in the same room",
+      "Dry indoor wall position away from direct heat and sunlight",
+      "4 x AAA alkaline batteries"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Bosch Room Thermostat II for a room where the radiator thermostat's own sensor sits in a poor measuring position, because it measures temperature and humidity where you place it and becomes the reference for the room's Bosch radiator thermostats. We would not choose it to control a boiler or underfloor circuit directly; that is the 230 V model's job.",
+      "bestFor": [
+        "Rooms where the radiator sensor measures badly",
+        "Humidity display alongside temperature control",
+        "Multiple radiator thermostats governed from one reference point"
+      ],
+      "notFor": [
+        "Direct boiler or underfloor switching",
+        "Rooms with older Radiator Thermostat I units",
+        "Damp rooms; it has no water protection"
+      ]
+    },
+    "strengths": [
+      "Temperature and humidity measurement at the chosen position",
+      "Reference value for all Radiator Thermostat II units in the room",
+      "Optional external NTC 10 kOhm sensor input",
+      "Child lock and display lighting"
+    ],
+    "considerations": [
+      "One per room only",
+      "Battery life about one year stated by Bosch",
+      "IP20, dry rooms only"
+    ],
+    "faqs": [
+      {
+        "question": "Can it control my boiler?",
+        "answer": "No. This battery model governs Bosch radiator thermostats; direct heating-circuit switching needs the Room Thermostat II 230V."
+      },
+      {
+        "question": "How many can I put in one room?",
+        "answer": "One. Bosch states only one Room Thermostat II can control the room's radiator thermostats."
+      },
+      {
+        "question": "Which radiator thermostats does it work with?",
+        "answer": "Radiator Thermostat II units. Bosch states older Radiator Thermostat I models are not compatible."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "BTH-RM"
+      },
+      {
+        "label": "Measurement",
+        "value": "Temperature and humidity"
+      },
+      {
+        "label": "Radio",
+        "value": "Zigbee 3.0, 2.4-2.4835 GHz"
+      },
+      {
+        "label": "Battery",
+        "value": "4 x AAA alkaline, about 1 year stated"
+      },
+      {
+        "label": "Dimensions",
+        "value": "86 x 87 x 28 mm"
+      },
+      {
+        "label": "Weight",
+        "value": "85 g without batteries"
+      },
+      {
+        "label": "Protection class",
+        "value": "IP20 (manual; help pages also cite IP20 for battery model)"
+      },
+      {
+        "label": "External sensor",
+        "value": "Optional NTC 10 kOhm sensor input"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Bosch Room Thermostat II official help",
+        "url": "https://www.bosch-smarthome.com/gb/en/support/help/product-help/room-thermostat-2-help/",
+        "official": true
+      },
+      {
+        "title": "Bosch Room Thermostat II official manual",
+        "url": "https://www.bosch-smarthome.com/rom/room-thermostat-manual",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.bosch-smarthome.com/media/content/05_support/hilfe_und_downloads/03_hilfe_zum_produkt/Raumthermostat_II_res_800x450.webp",
+      "alt": "Bosch Room Thermostat II",
+      "sourceUrl": "https://www.bosch-smarthome.com/gb/en/support/help/product-help/room-thermostat-2-help/"
+    }
+  },
+  {
+    "slug": "bosch-room-thermostat-ii-230v",
+    "title": "Bosch Room Thermostat II 230V",
+    "brandSlug": "bosch-smart-home",
+    "productTypeSlug": "smart-thermostat",
+    "modelNumber": "BTH-RM230Z",
+    "summary": "We recommend the Bosch Room Thermostat II 230V for a wired heating or underfloor circuit that an electrician has confirmed is within its switching limits, because its relay controls the circuit directly through the Bosch system. We would not choose it for a battery-only position or any circuit above its 3 A ohmic limit.",
+    "ecosystems": [
+      "apple-home",
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "It requires a Bosch Smart Home Controller, 230 V supply with neutral, a flush-mounted box at least 35 mm deep and installation by a qualified electrician. Maximum ohmic switching capacity is 3 A; electric underfloor heating must stay within that limit and Bosch recommends a floor sensor. Unlisted heating systems and valve types are Unknown until your heating installer confirms them.",
+    "setupRequirements": [
+      "Bosch Smart Home Controller and Bosch Smart Home app",
+      "230 V supply with neutral conductor and flush box at least 35 mm deep",
+      "Heating circuit within the 3 A ohmic switching limit",
+      "Qualified electrician and heating-installer confirmation of valve type"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Bosch Room Thermostat II 230V for a wired heating or underfloor circuit that an electrician has confirmed is within its switching limits, because its relay controls the circuit directly through the Bosch system. We would not choose it for a battery-only position or any circuit above its 3 A ohmic limit.",
+      "bestFor": [
+        "Wired underfloor heating with actuators",
+        "Heating circuits needing a switching relay",
+        "Replacing a wired room thermostat in the Bosch system"
+      ],
+      "notFor": [
+        "Battery-only positions with no wiring",
+        "Circuits above 3 A ohmic load",
+        "Unconfirmed valve or heating-system types (Unknown)"
+      ]
+    },
+    "strengths": [
+      "Direct relay switching for heating and underfloor circuits",
+      "24 V actuator operation supported with correct wiring",
+      "Optional NTC 10 kOhm floor sensor input",
+      "IP21 drip protection"
+    ],
+    "considerations": [
+      "Electrician installation is mandatory",
+      "3 A limit rules out larger electric heating loads",
+      "Bridge wiring differs for 230 V and 24 V actuators"
+    ],
+    "faqs": [
+      {
+        "question": "What is the maximum switching load?",
+        "answer": "Bosch states a maximum ohmic switching capacity of 3 A, which electric underfloor heating must not exceed."
+      },
+      {
+        "question": "Can it run 24 V actuators?",
+        "answer": "Yes, with no bridge between COM and NO, while the thermostat itself still needs a 230 V supply with neutral."
+      },
+      {
+        "question": "Who must install it?",
+        "answer": "A qualified electrician, in a flush-mounted box at least 35 mm deep."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "BTH-RM230Z"
+      },
+      {
+        "label": "Supply",
+        "value": "230 V AC with neutral conductor"
+      },
+      {
+        "label": "Switching capacity",
+        "value": "Maximum 3 A ohmic"
+      },
+      {
+        "label": "Wall box",
+        "value": "Flush-mounted, at least 35 mm deep"
+      },
+      {
+        "label": "Protection class",
+        "value": "IP21"
+      },
+      {
+        "label": "External sensor",
+        "value": "Optional NTC 10 kOhm sensor input"
+      },
+      {
+        "label": "Controller",
+        "value": "Bosch Smart Home Controller required"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Bosch Room Thermostat II 230V official help",
+        "url": "https://www.bosch-smarthome.com/gb/en/support/help/product-help/room-thermostat-2-230v-help/",
+        "official": true
+      },
+      {
+        "title": "Bosch Apple HomeKit official help",
+        "url": "https://www.bosch-smarthome.com/gb/en/support/help/help-with-compatibility/apple-homekit/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.bosch-smarthome.com/media/content/05_support/hilfe_und_downloads/03_hilfe_zum_produkt/Raumthermostat_II_230V_res_800x450.webp",
+      "alt": "Bosch Room Thermostat II 230V",
+      "sourceUrl": "https://www.bosch-smarthome.com/gb/en/support/help/product-help/room-thermostat-2-230v-help/"
+    }
+  },
+  {
+    "slug": "bosch-motion-detector",
+    "title": "Bosch Motion Detector",
+    "brandSlug": "bosch-smart-home",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "RFPR-ZB-SH-EU",
+    "summary": "We recommend the Bosch Motion Detector for indoor alarm and motion-light duties in a Bosch system, because its 90-degree, 12 m PIR coverage and pet mode for animals up to 25 kg suit hallways and living rooms. We would not choose it outdoors or where pets climb into the detection area, which defeats pet immunity.",
+    "ecosystems": [
+      "apple-home",
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "It requires a Bosch Smart Home Controller and app with an internet connection for notifications. It is IP20 indoor equipment; outdoor use and unlisted hub compatibility are Unknown. Pet immunity depends on mounting height and keeping climbable furniture out of the detection area.",
+    "setupRequirements": [
+      "Bosch Smart Home Controller, app and internet connection",
+      "Indoor mounting height 2.20-2.70 m",
+      "Detection area clear of climbable pet furniture",
+      "CR123A battery"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Bosch Motion Detector for indoor alarm and motion-light duties in a Bosch system, because its 90-degree, 12 m PIR coverage and pet mode for animals up to 25 kg suit hallways and living rooms. We would not choose it outdoors or where pets climb into the detection area, which defeats pet immunity.",
+      "bestFor": [
+        "Indoor alarm zones in hallways and living rooms",
+        "Motion-triggered lighting through Bosch automations",
+        "Homes with pets up to 25 kg using pet mode"
+      ],
+      "notFor": [
+        "Outdoor mounting",
+        "Rooms where pets climb into the detection area",
+        "Homes without a Bosch controller"
+      ]
+    },
+    "strengths": [
+      "90-degree, 12 m PIR detection",
+      "Pet immunity for animals up to 25 kg",
+      "Up to about five years battery life stated",
+      "Apple Home, Alexa and Google Home through the controller"
+    ],
+    "considerations": [
+      "IP20 indoor use only",
+      "Mounting height and furniture placement decide false alarms",
+      "Controller and internet needed for alerts"
+    ],
+    "faqs": [
+      {
+        "question": "What area does it cover?",
+        "answer": "Bosch states 90 degrees and 12 m, mounted at 2.20-2.70 m."
+      },
+      {
+        "question": "How does pet mode work?",
+        "answer": "It reduces false alarms from pets up to 25 kg, provided they cannot climb into the detection area."
+      },
+      {
+        "question": "What battery does it use?",
+        "answer": "A CR123A battery with up to about five years of life stated under typical conditions."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "RFPR-ZB-SH-EU"
+      },
+      {
+        "label": "Detection",
+        "value": "PIR, 90 degrees, 12 m"
+      },
+      {
+        "label": "Pet immunity",
+        "value": "Animals up to 25 kg"
+      },
+      {
+        "label": "Battery",
+        "value": "CR123A, up to about 5 years stated"
+      },
+      {
+        "label": "Dimensions",
+        "value": "60 x 108 x 42 mm"
+      },
+      {
+        "label": "Weight",
+        "value": "114 g including battery compartment"
+      },
+      {
+        "label": "Protection class",
+        "value": "IP20"
+      },
+      {
+        "label": "Mounting height",
+        "value": "2.20-2.70 m recommended"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Bosch Motion Detector official help",
+        "url": "https://www.bosch-smarthome.com/gb/en/support/help/product-help/motion-detector-help/",
+        "official": true
+      },
+      {
+        "title": "Bosch Apple HomeKit official help",
+        "url": "https://www.bosch-smarthome.com/gb/en/support/help/help-with-compatibility/apple-homekit/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://webservices.bosch.com/RB.HOME.AdaptiveImage/remote/tt-smarthome.resource.bosch.com/image/Product_eye_catcher/Produktbild_Bewegungsmelder_front_V2_1024x707.jpg?w=528&h=367",
+      "alt": "Bosch Motion Detector",
+      "sourceUrl": "https://www.bosch-smarthome.com/gb/en/support/help/product-help/motion-detector-help/"
+    }
+  },
+  {
+    "slug": "bosch-smoke-alarm-ii",
+    "title": "Bosch Smoke Alarm II",
+    "brandSlug": "bosch-smart-home",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "BSD-2",
+    "summary": "We recommend the Bosch Smoke Alarm II for Bosch-system homes that want smoke alerts forwarded to every connected alarm and the app, because it is an EN 14604 optical alarm with an 85 dB sounder and contamination compensation. We would not choose it as a carbon-monoxide alarm, which it is not.",
+    "ecosystems": [
+      "apple-home",
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "It requires a Bosch Smart Home Controller for system forwarding and app alerts; the local sounder works as a smoke alarm. It detects smoke only, not carbon monoxide or gas. Replace the alarm after ten years of service regardless of battery state, and follow local smoke-alarm placement rules. Compatibility with unlisted alarm systems and third-party hubs is Unknown.",
+    "setupRequirements": [
+      "Bosch Smart Home Controller and app for forwarding and alerts",
+      "Ceiling position following local smoke-alarm placement guidance",
+      "Replaceable 3 V CR17450 lithium battery",
+      "Replacement of the whole alarm after ten years"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Bosch Smoke Alarm II for Bosch-system homes that want smoke alerts forwarded to every connected alarm and the app, because it is an EN 14604 optical alarm with an 85 dB sounder and contamination compensation. We would not choose it as a carbon-monoxide alarm, which it is not.",
+      "bestFor": [
+        "Bosch homes wanting interconnected smoke alerts",
+        "Bedrooms, hallways and living areas needing optical smoke detection",
+        "App notification when smoke is detected away from home"
+      ],
+      "notFor": [
+        "Carbon-monoxide or gas detection",
+        "Homes expecting app alerts without a controller and internet",
+        "Use beyond the ten-year replacement date"
+      ]
+    },
+    "strengths": [
+      "EN 14604 optical smoke detection",
+      "85 dB(A) sounder at 3 m",
+      "Alerts forwarded to other Bosch smoke alarms and Twinguards",
+      "Contamination compensation to reduce false alarms"
+    ],
+    "considerations": [
+      "Smoke only, not CO or gas",
+      "Battery lasts under five years, so plan replacement",
+      "Whole alarm must be replaced after ten years"
+    ],
+    "faqs": [
+      {
+        "question": "Does it detect carbon monoxide?",
+        "answer": "No. It is an optical smoke alarm; carbon-monoxide detection needs a separate CO alarm."
+      },
+      {
+        "question": "How loud is it?",
+        "answer": "Bosch states at least 85 dB(A) at 3 m."
+      },
+      {
+        "question": "When must it be replaced?",
+        "answer": "After ten years of service, following the replacement date on the alarm, even if it still appears to work."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "BSD-2"
+      },
+      {
+        "label": "Standard",
+        "value": "EN 14604 optical smoke alarm"
+      },
+      {
+        "label": "Sounder",
+        "value": "At least 85 dB(A) at 3 m"
+      },
+      {
+        "label": "Radio",
+        "value": "Zigbee 3.0, 2.4-2.4835 GHz"
+      },
+      {
+        "label": "Battery",
+        "value": "1 x 3 V CR17450 lithium, under 5 years stated"
+      },
+      {
+        "label": "Dimensions",
+        "value": "110 x 37 mm (diameter x height)"
+      },
+      {
+        "label": "Weight",
+        "value": "133 g without battery"
+      },
+      {
+        "label": "Service life",
+        "value": "Replace alarm after 10 years"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Bosch Smoke Alarm II official help",
+        "url": "https://www.bosch-smarthome.com/gb/en/support/help/product-help/smoke-alarm-2-help/",
+        "official": true
+      },
+      {
+        "title": "Bosch Apple HomeKit official help",
+        "url": "https://www.bosch-smarthome.com/gb/en/support/help/help-with-compatibility/apple-homekit/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.bosch-smarthome.com/media/content/05_support/hilfe_und_downloads/03_hilfe_zum_produkt/Rauchwarnmelder_II_res_800x450.jpg",
+      "alt": "Bosch Smoke Alarm II",
+      "sourceUrl": "https://www.bosch-smarthome.com/gb/en/support/help/product-help/smoke-alarm-2-help/"
+    }
+  },
+  {
+    "slug": "bosch-twinguard",
+    "title": "Bosch Twinguard",
+    "brandSlug": "bosch-smart-home",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "8750001213",
+    "summary": "We recommend the Bosch Twinguard where you want smoke detection plus temperature, humidity and air-quality sensing in one ceiling unit, because it forwards alarms through the Bosch system and reports room conditions between emergencies. Choose the Smoke Alarm II instead if you only need smoke detection, and never treat Twinguard as a carbon-monoxide alarm.",
+    "ecosystems": [
+      "apple-home",
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "It requires a Bosch Smart Home Controller for Bosch app features and alarm forwarding. Air-quality readings are VOC-derived indicators, not a certified CO or gas measurement. Operating temperature is 5-30 C, so unheated spaces are unsuitable, and smoke alarms must still be replaced on schedule. Compatibility with unlisted alarm systems and third-party hubs is Unknown.",
+    "setupRequirements": [
+      "Bosch Smart Home Controller and Bosch Smart Home app",
+      "Ceiling position within 5-30 C operating range",
+      "6 x AA alkaline batteries",
+      "Replacement on the smoke-alarm schedule"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Bosch Twinguard where you want smoke detection plus temperature, humidity and air-quality sensing in one ceiling unit, because it forwards alarms through the Bosch system and reports room conditions between emergencies. Choose the Smoke Alarm II instead if you only need smoke detection, and never treat Twinguard as a carbon-monoxide alarm.",
+      "bestFor": [
+        "Rooms where air quality and humidity matter alongside smoke detection",
+        "Bosch homes wanting forwarded smoke alerts",
+        "Bedrooms and living rooms within the temperature range"
+      ],
+      "notFor": [
+        "Carbon-monoxide or gas detection",
+        "Unheated spaces below 5 C",
+        "Anyone needing only basic smoke detection"
+      ]
+    },
+    "strengths": [
+      "Smoke alarm with temperature, humidity and VOC air-quality sensing",
+      "Alarm forwarding through the Bosch controller",
+      "360-degree light strip for visual signalling",
+      "Apple Home, Alexa and Google Home through the controller"
+    ],
+    "considerations": [
+      "Six AA batteries lasting about two years",
+      "Narrow 5-30 C operating range",
+      "Air-quality value is an indicator, not a certified gas measurement"
+    ],
+    "faqs": [
+      {
+        "question": "What does it measure besides smoke?",
+        "answer": "Temperature, humidity and VOC-based air quality, reported in the Bosch Smart Home app."
+      },
+      {
+        "question": "Does it detect carbon monoxide?",
+        "answer": "No. It is a smoke alarm with air-quality sensing, not a CO alarm."
+      },
+      {
+        "question": "What batteries does it use?",
+        "answer": "Six AA alkaline batteries with about two years of typical life stated."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "8750001213"
+      },
+      {
+        "label": "Detection",
+        "value": "Smoke, temperature, humidity, VOC air quality"
+      },
+      {
+        "label": "Battery",
+        "value": "6 x 1.5 V AA alkaline, about 2 years typical"
+      },
+      {
+        "label": "Dimensions",
+        "value": "138 x 138 x 41 mm"
+      },
+      {
+        "label": "Weight",
+        "value": "440 g"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "5 to 30 C"
+      },
+      {
+        "label": "Protection class",
+        "value": "IP20"
+      },
+      {
+        "label": "Radio",
+        "value": "2.4 GHz Bosch Smart Home radio, over 100 m free-field stated"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Bosch Twinguard official help",
+        "url": "https://www.bosch-smarthome.com/gb/en/support/help/product-help/twinguard-help/",
+        "official": true
+      },
+      {
+        "title": "Bosch Apple HomeKit official help",
+        "url": "https://www.bosch-smarthome.com/gb/en/support/help/help-with-compatibility/apple-homekit/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://webservices.bosch.com/RB.HOME.AdaptiveImage/remote/tt-smarthome.resource.bosch.com/image/product/twinguard/FR/HOME_Close_twinguard_11_Standard.jpg",
+      "alt": "Bosch Twinguard",
+      "sourceUrl": "https://www.bosch-smarthome.com/gb/en/support/help/product-help/twinguard-help/"
+    }
+  },
+  {
+    "slug": "bosch-water-alarm",
+    "title": "Bosch Water Alarm",
+    "brandSlug": "bosch-smart-home",
+    "productTypeSlug": "leak-detector",
+    "modelNumber": "BSEN-W",
+    "summary": "We recommend the Bosch Water Alarm under sinks, washing machines and water heaters in a Bosch system, because it sounds locally and sends an app alert when its contacts meet water. We would not choose it as flood prevention on its own, because it warns only and does not shut off the water supply.",
+    "ecosystems": [
+      "apple-home"
+    ],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "It requires a Bosch Smart Home Controller and app for remote alerts. Apple Home integration is listed by Bosch; Alexa and Google Home support for this device is Unknown and must not be assumed. It does not close a valve, so pair it with a shut-off solution if you need automatic prevention.",
+    "setupRequirements": [
+      "Bosch Smart Home Controller and Bosch Smart Home app",
+      "Flat position where leaking water will reach the contacts",
+      "2 x AAA batteries",
+      "Internet connection for remote app alerts"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Bosch Water Alarm under sinks, washing machines and water heaters in a Bosch system, because it sounds locally and sends an app alert when its contacts meet water. We would not choose it as flood prevention on its own, because it warns only and does not shut off the water supply.",
+      "bestFor": [
+        "Under sinks, washing machines and water heaters",
+        "Early warning before a leak spreads",
+        "Apple Home households using the Bosch controller"
+      ],
+      "notFor": [
+        "Automatic water shut-off",
+        "Alexa or Google Home control (Unknown)",
+        "Positions where water cannot reach the sensor"
+      ]
+    },
+    "strengths": [
+      "Local alarm under 75 dB(A) at 1 m plus app alert",
+      "IP44 protection for damp locations",
+      "Zigbee 3.0 with under three years battery life stated",
+      "Compact 75 x 75 x 25 mm body"
+    ],
+    "considerations": [
+      "Warns only; no valve shut-off",
+      "Remote alerts need controller and internet",
+      "Placement decides whether a leak is detected early"
+    ],
+    "faqs": [
+      {
+        "question": "Does it shut off the water?",
+        "answer": "No. It detects water and warns locally and in the app; shutting off supply needs a separate valve solution."
+      },
+      {
+        "question": "Where should it go?",
+        "answer": "Flat on the floor where leaking water will reach it, such as under a sink, washing machine or water heater."
+      },
+      {
+        "question": "What is its water protection rating?",
+        "answer": "Bosch lists IP44, suitable for damp locations but not submersion."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "BSEN-W"
+      },
+      {
+        "label": "Protection class",
+        "value": "IP44"
+      },
+      {
+        "label": "Radio",
+        "value": "Zigbee 3.0, 2.4-2.4835 GHz"
+      },
+      {
+        "label": "Battery",
+        "value": "2 x AAA, under 3 years stated"
+      },
+      {
+        "label": "Dimensions",
+        "value": "75 x 75 x 25 mm"
+      },
+      {
+        "label": "Weight",
+        "value": "71 g without batteries"
+      },
+      {
+        "label": "Sounder",
+        "value": "Under 75 dB(A) at 1 m"
+      },
+      {
+        "label": "Ambient temperature",
+        "value": "0 to 50 C"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Bosch Water Alarm official help",
+        "url": "https://www.bosch-smarthome.com/gb/en/support/help/product-help/water-alarm-help/",
+        "official": true
+      },
+      {
+        "title": "Bosch Water Alarm official manual",
+        "url": "https://www.bosch-smarthome.com/rom/water-alarm-manual",
+        "official": true
+      },
+      {
+        "title": "Bosch Apple HomeKit official help",
+        "url": "https://www.bosch-smarthome.com/gb/en/support/help/help-with-compatibility/apple-homekit/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://webservices.bosch.com/RB.HOME.AdaptiveImage/remote/tt-smarthome.resource.bosch.com//nrt/web/produkt/watersensor/watersensor3.jpg",
+      "alt": "Bosch Water Alarm",
+      "sourceUrl": "https://www.bosch-smarthome.com/gb/en/support/help/product-help/water-alarm-help/"
+    }
+  },
+  {
+    "slug": "bosch-outdoor-siren",
+    "title": "Bosch Outdoor Siren",
+    "brandSlug": "bosch-smart-home",
+    "productTypeSlug": "security-system",
+    "modelNumber": "BSIR-EZ",
+    "summary": "We recommend the Bosch Outdoor Siren for a Bosch alarm system that needs an audible and visible outdoor deterrent, because its 100 dB sounder and 180-degree flashing light can run from solar-charged battery, 5-28 V DC or 230 V mains. We would not choose it as a standalone siren without confirming how it will be triggered.",
+    "ecosystems": [],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "In Bosch mode it requires a Bosch Smart Home Controller and the alarm system service; wired alarm input and outputs also suit compatible burglar alarm systems, which an installer must confirm. Solar charging depends on daylight at the mounting position, and 230 V wiring is electrician work. Voice-assistant control is Unknown and must not be assumed.",
+    "setupRequirements": [
+      "Bosch Smart Home Controller with alarm system service, or confirmed wired alarm connection",
+      "Sunny mounting position for solar charging, or 5-28 V DC / 230 V supply",
+      "Electrician for any 230 V wiring",
+      "Wall position where the flash is visible and sounder audible"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Bosch Outdoor Siren for a Bosch alarm system that needs an audible and visible outdoor deterrent, because its 100 dB sounder and 180-degree flashing light can run from solar-charged battery, 5-28 V DC or 230 V mains. We would not choose it as a standalone siren without confirming how it will be triggered.",
+      "bestFor": [
+        "Bosch alarm systems needing outdoor deterrence",
+        "Homes wanting solar power with mains backup options",
+        "Visible flashing alarm for neighbours and passers-by"
+      ],
+      "notFor": [
+        "Standalone use with no confirmed trigger",
+        "Shaded mounting with no wired power",
+        "Voice-assistant control (Unknown)"
+      ]
+    },
+    "strengths": [
+      "100 dB sounder at 1 m with 180-degree flashing light",
+      "IP55 outdoor rating",
+      "Solar-charged battery, 5-28 V DC or 230 V power options",
+      "Sabotage and alarm connections for wired systems"
+    ],
+    "considerations": [
+      "Very loud; hearing-damage warning during testing",
+      "Solar yield depends on position and season",
+      "230 V option needs an electrician"
+    ],
+    "faqs": [
+      {
+        "question": "How loud is it?",
+        "answer": "Bosch states 100 dB at 1 m, with a 180-degree flashing light."
+      },
+      {
+        "question": "How is it powered?",
+        "answer": "By its solar-charged battery, or alternatively 5-28 V DC or 230 V mains, with the battery as emergency backup."
+      },
+      {
+        "question": "Does it need the Bosch controller?",
+        "answer": "In Bosch mode yes, through the alarm system service. Wired alarm connections exist but need installer confirmation."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "BSIR-EZ"
+      },
+      {
+        "label": "Sounder",
+        "value": "100 dB at 1 m"
+      },
+      {
+        "label": "Flash",
+        "value": "180-degree visible alarm light"
+      },
+      {
+        "label": "Protection class",
+        "value": "IP55"
+      },
+      {
+        "label": "Power",
+        "value": "Solar-charged NiMH battery, 5-28 V DC, or 230 V AC"
+      },
+      {
+        "label": "Dimensions",
+        "value": "249 x 79 x 160 mm"
+      },
+      {
+        "label": "Weight",
+        "value": "About 1.3 kg"
+      },
+      {
+        "label": "Radio",
+        "value": "Zigbee 3.0 in Bosch mode"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Bosch Outdoor Siren official help",
+        "url": "https://www.bosch-smarthome.com/gb/en/support/help/product-help/outdoor-siren-help/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.bosch-presse.de/pressportal/de/media/dam_images/pi11381/bosch_smart_home_aussensirene_9_img_w1380.jpg",
+      "alt": "Bosch Outdoor Siren",
+      "sourceUrl": "https://www.bosch-smarthome.com/gb/en/support/help/product-help/outdoor-siren-help/"
+    }
+  },
+  {
+    "slug": "bosch-universal-switch-ii",
+    "title": "Bosch Universal Switch II",
+    "brandSlug": "bosch-smart-home",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "BHI-US",
+    "summary": "We recommend the Bosch Universal Switch II for guests, children and anyone who should trigger Bosch scenes without a phone, because its four buttons can be labelled and assigned in the app. We would not choose it for Apple Home control, which Bosch states it cannot join, or for outdoor use.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "It requires a Bosch Smart Home Controller II and app. Bosch states it cannot be integrated into Apple HomeKit and no future integration is planned; Alexa and Google Assistant integration runs through the controller. It is IP20 indoor equipment and its 70 x 70 mm housing does not fit 55 x 55 mm switch series frames. Compatibility with unlisted third-party hubs is Unknown.",
+    "setupRequirements": [
+      "Bosch Smart Home Controller II and Bosch Smart Home app",
+      "Indoor wall position; adhesive wall mount included",
+      "Batteries fitted with correct polarity",
+      "Scenes or functions assigned to each button in the app"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Bosch Universal Switch II for guests, children and anyone who should trigger Bosch scenes without a phone, because its four buttons can be labelled and assigned in the app. We would not choose it for Apple Home control, which Bosch states it cannot join, or for outdoor use.",
+      "bestFor": [
+        "Guests and children triggering scenes without a phone",
+        "Bedside or hallway scene control",
+        "Labelled buttons for heating, lights or alarm functions"
+      ],
+      "notFor": [
+        "Apple Home control",
+        "Outdoor mounting",
+        "Fitting into 55 x 55 mm switch frames"
+      ]
+    },
+    "strengths": [
+      "Four assignable buttons with printed label stickers",
+      "Alexa and Google Assistant integration through the controller",
+      "No wiring; battery powered",
+      "IP20 indoor housing, 70 x 70 x 20 mm"
+    ],
+    "considerations": [
+      "No Apple HomeKit integration",
+      "Controller required for every function",
+      "Battery replacement when the low-battery warning appears"
+    ],
+    "faqs": [
+      {
+        "question": "Does it work with Apple Home?",
+        "answer": "No. Bosch states the Universal Switch II cannot be integrated into Apple HomeKit."
+      },
+      {
+        "question": "Does it need wiring?",
+        "answer": "No. It is a battery wall switch with an adhesive mount, paired to the Bosch controller."
+      },
+      {
+        "question": "Will it fit my switch frame?",
+        "answer": "Its 70 x 70 x 20 mm housing does not fit 55 x 55 mm switch series frames, according to Bosch."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "BHI-US"
+      },
+      {
+        "label": "Buttons",
+        "value": "Four assignable buttons with label stickers"
+      },
+      {
+        "label": "Dimensions",
+        "value": "70 x 70 x 20 mm"
+      },
+      {
+        "label": "Protection class",
+        "value": "IP20, indoor only"
+      },
+      {
+        "label": "Radio",
+        "value": "Zigbee 3.0 to Bosch controller"
+      },
+      {
+        "label": "Controller",
+        "value": "Bosch Smart Home Controller II required"
+      },
+      {
+        "label": "Partner integration",
+        "value": "Alexa and Google Assistant; no Apple HomeKit"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Bosch Universal Switch II official help",
+        "url": "https://www.bosch-smarthome.com/gb/en/support/help/product-help/universal-switch-2-help/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://webservices.bosch.com/RB.HOME.AdaptiveImage/remote/tt-smarthome.resource.bosch.com/nrt/web/produkt/universalswitch2/3_Universalschalter_II_ShoppingModul_1024x768.webp",
+      "alt": "Bosch Universal Switch II",
+      "sourceUrl": "https://www.bosch-smarthome.com/gb/en/support/help/product-help/universal-switch-2-help/"
+    }
+  },
+  {
+    "slug": "bosch-twist",
+    "title": "Bosch Twist",
+    "brandSlug": "bosch-smart-home",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": null,
+    "summary": "We recommend the Bosch Twist for a hallway or living room where a glanceable ePaper remote for scenes, heating and alarm status is more useful than opening the app. Choose the Universal Switch II instead for simple labelled buttons, and do not buy Twist expecting voice-assistant or Apple Home integration, which is Unknown.",
+    "ecosystems": [],
+    "protocols": [
+      "2.4 GHz Bosch Smart Home radio"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "It requires a Bosch Smart Home Controller and app, and controls Bosch system functions only. Apple Home, Alexa, Google Home and Matter integration are Unknown from the official help listing and must not be assumed. It is IP20 indoor equipment for 5-35 C rooms.",
+    "setupRequirements": [
+      "Bosch Smart Home Controller and Bosch Smart Home app",
+      "Indoor wall or table position within radio range",
+      "2 x AAA alkaline batteries",
+      "Scenes, heating and alarm functions configured in the app"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Bosch Twist for a hallway or living room where a glanceable ePaper remote for scenes, heating and alarm status is more useful than opening the app. Choose the Universal Switch II instead for simple labelled buttons, and do not buy Twist expecting voice-assistant or Apple Home integration, which is Unknown.",
+      "bestFor": [
+        "Glanceable heating and alarm control without a phone",
+        "Hallway scene control for the household",
+        "Bosch homes wanting a display remote"
+      ],
+      "notFor": [
+        "Voice-assistant or Apple Home control (Unknown)",
+        "Outdoor or damp-room use",
+        "Simple button-only needs better served by Universal Switch II"
+      ]
+    },
+    "strengths": [
+      "ePaper display for status at a glance",
+      "Rotary control for scenes and heating",
+      "Alarm control without a smartphone",
+      "Up to 90 m free-field radio range stated"
+    ],
+    "considerations": [
+      "Bosch system only; partner integration Unknown",
+      "IP20 and 5-35 C operating range",
+      "Display content depends on app configuration"
+    ],
+    "faqs": [
+      {
+        "question": "What does Twist control?",
+        "answer": "Bosch Smart Home scenes, heating and alarm functions configured in the app, without needing a phone each time."
+      },
+      {
+        "question": "Does it work with Alexa or Apple Home?",
+        "answer": "That integration is Unknown from Bosch's listing and must not be assumed; buy it as a Bosch-system remote."
+      },
+      {
+        "question": "What batteries does it use?",
+        "answer": "Two AAA alkaline batteries."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Display",
+        "value": "ePaper"
+      },
+      {
+        "label": "Battery",
+        "value": "2 x 1.5 V AAA alkaline"
+      },
+      {
+        "label": "Radio",
+        "value": "2.4 GHz, up to 90 m free-field stated"
+      },
+      {
+        "label": "Protection class",
+        "value": "IP20"
+      },
+      {
+        "label": "Ambient temperature",
+        "value": "5 to 35 C"
+      },
+      {
+        "label": "Controller",
+        "value": "Bosch Smart Home Controller required"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Bosch Twist official help",
+        "url": "https://www.bosch-smarthome.com/gb/en/support/help/product-help/twist-help/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://webservices.bosch.com/RB.HOME.AdaptiveImage/remote/tt-smarthome.resource.bosch.com/documents/products/images/twist/HOME_Close_Twist_dyn_V2_Bildschirm.jpg",
+      "alt": "Bosch Twist",
+      "sourceUrl": "https://www.bosch-smarthome.com/gb/en/support/help/product-help/twist-help/"
+    }
+  },
+  {
+    "slug": "bosch-dimmer",
+    "title": "Bosch Dimmer",
+    "brandSlug": "bosch-smart-home",
+    "productTypeSlug": "smart-dimmer",
+    "modelNumber": "BMCT-DZ",
+    "summary": "We recommend the Bosch Dimmer for a 230 V circuit of dimmable LED or halogen lights within Bosch's stated load window, because it adds app, automation and voice control behind the existing switch position. We would not choose it for non-dimmable lamps, loads below the minimum, or a shallow box without neutral.",
+    "ecosystems": [
+      "apple-home",
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "It requires a Bosch Smart Home Controller, 230 V/50 Hz with phase and neutral, a wall box at least 50 mm deep and electrician installation. Bosch states dimming ranges including 5-120 VA for LED loads and 10-200 W for halogen/incandescent types; exact lamp compatibility is Unknown until the lamp maker confirms dimmability and minimum load.",
+    "setupRequirements": [
+      "Bosch Smart Home Controller and Bosch Smart Home app",
+      "230 V/50 Hz circuit with phase and neutral",
+      "Wall box at least 50 mm deep; qualified electrician",
+      "Dimmable lamps within Bosch's stated load window"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Bosch Dimmer for a 230 V circuit of dimmable LED or halogen lights within Bosch's stated load window, because it adds app, automation and voice control behind the existing switch position. We would not choose it for non-dimmable lamps, loads below the minimum, or a shallow box without neutral.",
+      "bestFor": [
+        "Dimmable LED or halogen circuits in a Bosch system",
+        "Keeping a physical switch position with smart dimming",
+        "Voice control through the Bosch controller"
+      ],
+      "notFor": [
+        "Non-dimmable lamps or loads below the minimum",
+        "Shallow boxes or no neutral wire",
+        "DIY mains wiring"
+      ]
+    },
+    "strengths": [
+      "Flush-mounted dimming behind the switch",
+      "App, automation and voice control through the controller",
+      "Zigbee 3.0 radio",
+      "Defined LED and halogen load windows"
+    ],
+    "considerations": [
+      "Minimum load matters as much as maximum",
+      "Lamp dimmability must be confirmed",
+      "Electrician installation mandatory"
+    ],
+    "faqs": [
+      {
+        "question": "Which lamps can it dim?",
+        "answer": "Dimmable LED and halogen or incandescent loads within Bosch's stated windows, including 5-120 VA for LED types. Non-dimmable lamps are not suitable."
+      },
+      {
+        "question": "Does it need a neutral wire?",
+        "answer": "Yes. Bosch requires a 230 V supply with phase and neutral, in a box at least 50 mm deep."
+      },
+      {
+        "question": "Who must install it?",
+        "answer": "A qualified electrician, as it is fixed 230 V installation."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "BMCT-DZ"
+      },
+      {
+        "label": "Supply",
+        "value": "230 V/50 Hz AC, phase and neutral required"
+      },
+      {
+        "label": "Wall box",
+        "value": "At least 50 mm deep, 60 mm screw spacing"
+      },
+      {
+        "label": "LED load window",
+        "value": "5-120 VA stated"
+      },
+      {
+        "label": "Halogen/incandescent window",
+        "value": "10-200 W stated"
+      },
+      {
+        "label": "Radio",
+        "value": "Zigbee 3.0"
+      },
+      {
+        "label": "Controller",
+        "value": "Bosch Smart Home Controller required"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Bosch Dimmer official manual",
+        "url": "https://www.bosch-smarthome.com/rom/dimmer-manual",
+        "official": true
+      },
+      {
+        "title": "Bosch Apple HomeKit official help",
+        "url": "https://www.bosch-smarthome.com/gb/en/support/help/help-with-compatibility/apple-homekit/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://webservices.bosch.com/RB.HOME.AdaptiveImage/remote/tt-smarthome.resource.bosch.com/nrt/web/produkt/dimmer/01_ShoppingModul_Dimmer_1024x768.jpg",
+      "alt": "Bosch Dimmer",
+      "sourceUrl": "https://www.bosch-smarthome.com/rom/dimmer-manual"
+    }
+  },
+  {
+    "slug": "bosch-relay",
+    "title": "Bosch Relay",
+    "brandSlug": "bosch-smart-home",
+    "productTypeSlug": "smart-switch",
+    "modelNumber": null,
+    "summary": "We recommend the Bosch Relay for a confirmed 230 V load or a gate/garage trigger that needs on/off or pulse switching in the Bosch system, because one flush-mounted module covers both jobs. We would not choose it until an electrician confirms the load, wiring and pulse requirements, and Apple Home users should note it works there in on/off mode only.",
+    "ecosystems": [
+      "apple-home",
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "It requires a Bosch Smart Home Controller, 230 V/50 Hz with phase and neutral, a box at least 50 mm deep and electrician installation with circuit protection as Bosch specifies. Apple HomeKit integration applies in on/off mode only, not pulse mode. Unlisted loads, motors and gate controllers are Unknown until confirmed.",
+    "setupRequirements": [
+      "Bosch Smart Home Controller and Bosch Smart Home app",
+      "230 V/50 Hz circuit with phase and neutral",
+      "Wall or junction box at least 50 mm deep; qualified electrician",
+      "Load or trigger input confirmed within Bosch's technical data"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Bosch Relay for a confirmed 230 V load or a gate/garage trigger that needs on/off or pulse switching in the Bosch system, because one flush-mounted module covers both jobs. We would not choose it until an electrician confirms the load, wiring and pulse requirements, and Apple Home users should note it works there in on/off mode only.",
+      "bestFor": [
+        "Lights and appliances needing smart on/off switching",
+        "Gate or garage triggers needing a pulse output",
+        "Bosch automations tied to a wired load"
+      ],
+      "notFor": [
+        "Unconfirmed loads or motor controllers (Unknown)",
+        "Apple Home control in pulse mode",
+        "Shallow boxes or no neutral wire"
+      ]
+    },
+    "strengths": [
+      "On/off and pulse modes in one module",
+      "Flush-mounted behind switch or in junction box",
+      "Zigbee 3.0 with controller automations",
+      "Alexa and Google Home through the controller"
+    ],
+    "considerations": [
+      "Electrician must confirm load and wiring",
+      "Apple Home limited to on/off mode",
+      "Pulse timing must suit the connected device"
+    ],
+    "faqs": [
+      {
+        "question": "What can it switch?",
+        "answer": "Lights and other electrical consumers within Bosch's technical data, or a pulse trigger for a compatible gate or garage controller, confirmed by an electrician."
+      },
+      {
+        "question": "Does Apple Home work in pulse mode?",
+        "answer": "No. Bosch states HomeKit integration applies in on/off mode only."
+      },
+      {
+        "question": "What installation does it need?",
+        "answer": "Fixed 230 V installation by a qualified electrician, with phase and neutral in a box at least 50 mm deep."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Supply",
+        "value": "230 V/50 Hz AC, phase and neutral required"
+      },
+      {
+        "label": "Modes",
+        "value": "On/off switching or pulse output"
+      },
+      {
+        "label": "Wall box",
+        "value": "At least 50 mm deep, 60 mm screw spacing"
+      },
+      {
+        "label": "Circuit protection",
+        "value": "Breaker to EN 60898-1, B or C, max 16 A as Bosch specifies"
+      },
+      {
+        "label": "Radio",
+        "value": "Zigbee 3.0"
+      },
+      {
+        "label": "Apple Home",
+        "value": "On/off mode only, not pulse mode"
+      },
+      {
+        "label": "Controller",
+        "value": "Bosch Smart Home Controller required"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Bosch Relay official help",
+        "url": "https://www.bosch-smarthome.com/gb/en/support/help/product-help/relay-help/",
+        "official": true
+      },
+      {
+        "title": "Bosch Apple HomeKit official help",
+        "url": "https://www.bosch-smarthome.com/gb/en/support/help/help-with-compatibility/apple-homekit/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://webservices.bosch.com/RB.HOME.AdaptiveImage/remote/tt-smarthome.resource.bosch.com/nrt/web/produkt/relais/Bild/Produkt/01_ShoppingModul_Relais_1024x768.jpg?w=528&h=367",
+      "alt": "Bosch Relay",
+      "sourceUrl": "https://www.bosch-smarthome.com/gb/en/support/help/product-help/relay-help/"
+    }
+  },
+  {
+    "slug": "bosch-eyes-indoor-camera-ii",
+    "title": "Bosch Eyes Indoor Camera II",
+    "brandSlug": "bosch-smart-home",
+    "productTypeSlug": "security-camera",
+    "modelNumber": "BCA-IA",
+    "summary": "We recommend the Bosch Eyes Indoor Camera II for a room where privacy matters as much as monitoring, because its camera head retracts into the housing and switches the microphone off in privacy mode. We would not choose it for Apple Home, which Bosch states its cameras cannot join, or for battery placement.",
+    "ecosystems": [
+      "alexa"
+    ],
+    "protocols": [
+      "Wi-Fi"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Bosch states its camera products cannot currently be integrated into Apple HomeKit. Alexa functions are listed for Eyes cameras; Google Home and Matter support is Unknown. It needs mains power and 2.4 GHz Wi-Fi, and cloud clip history depends on Bosch camera services.",
+    "setupRequirements": [
+      "Mains socket and included power supply",
+      "2.4 GHz Wi-Fi and Bosch Smart Camera app",
+      "Indoor position covering the room within the 145-degree view",
+      "Bosch Smart Home system only if you want system automations"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Bosch Eyes Indoor Camera II for a room where privacy matters as much as monitoring, because its camera head retracts into the housing and switches the microphone off in privacy mode. We would not choose it for Apple Home, which Bosch states its cameras cannot join, or for battery placement.",
+      "bestFor": [
+        "Rooms needing a visible privacy mode",
+        "Person detection with an integrated siren",
+        "Alexa live-view households"
+      ],
+      "notFor": [
+        "Apple Home camera integration",
+        "Battery or outdoor placement",
+        "Google Home or Matter control (Unknown)"
+      ]
+    },
+    "strengths": [
+      "1080p Full HD with 145-degree field of view",
+      "Retractable head and microphone-off privacy mode",
+      "Person detection and integrated alarm siren",
+      "Two-way audio"
+    ],
+    "considerations": [
+      "No Apple HomeKit integration",
+      "Mains powered only",
+      "Cloud history depends on Bosch services"
+    ],
+    "faqs": [
+      {
+        "question": "How does privacy mode work?",
+        "answer": "The camera head retracts into the housing and the microphone switches off; recording and live streaming are disabled until you reactivate it."
+      },
+      {
+        "question": "Does it work with Apple Home?",
+        "answer": "No. Bosch states its camera products cannot currently be integrated into Apple HomeKit."
+      },
+      {
+        "question": "What video does it record?",
+        "answer": "1080p Full HD with a 145-degree field of view and infrared night vision."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "BCA-IA"
+      },
+      {
+        "label": "Video",
+        "value": "1080p Full HD (1920 x 1080)"
+      },
+      {
+        "label": "Field of view",
+        "value": "145 degrees"
+      },
+      {
+        "label": "Night vision",
+        "value": "Infrared, about 8 m stated"
+      },
+      {
+        "label": "Privacy",
+        "value": "Retractable head, microphone off in privacy mode"
+      },
+      {
+        "label": "Power",
+        "value": "Mains power supply included"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "2.4 GHz"
+      },
+      {
+        "label": "Dimensions",
+        "value": "72 x 72 x 158 mm"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Bosch Eyes Indoor Camera II official help",
+        "url": "https://www.bosch-smarthome.com/gb/en/support/help/product-help/eyes-indoor-camera-2-help/",
+        "official": true
+      },
+      {
+        "title": "Bosch Eyes Indoor Camera II official manual",
+        "url": "https://www.bosch-smarthome.com/rom/eyes-indoor-manual",
+        "official": true
+      },
+      {
+        "title": "Bosch Apple HomeKit official help",
+        "url": "https://www.bosch-smarthome.com/gb/en/support/help/help-with-compatibility/apple-homekit/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://webservices.bosch.com/RB.HOME.AdaptiveImage/remote/tt-smarthome.resource.bosch.com/nrt/web/produkt/innenkamera2/Bild/Produkt/Eyes_Innenkamera_Shopping_1024x768_2.webp",
+      "alt": "Bosch Eyes Indoor Camera II",
+      "sourceUrl": "https://www.bosch-smarthome.com/gb/en/support/help/product-help/eyes-indoor-camera-2-help/"
+    }
+  },
+  {
+    "slug": "bosch-eyes-outdoor-camera-ii",
+    "title": "Bosch Eyes Outdoor Camera II",
+    "brandSlug": "bosch-smart-home",
+    "productTypeSlug": "security-camera",
+    "modelNumber": "BCA-EA",
+    "summary": "We recommend the Bosch Eyes Outdoor Camera II for a wired outdoor position where its designer light, DualRadar detection and intercom replace a separate wall light and camera. We would not choose it for battery or PoE installation, neither of which it supports, or for Apple Home.",
+    "ecosystems": [
+      "alexa"
+    ],
+    "protocols": [
+      "Wi-Fi"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "It requires a 230 V AC supply with live, neutral and earth, installed by a qualified electrician, and 2.4 GHz Wi-Fi. Bosch states its cameras cannot be integrated into Apple HomeKit; Alexa can switch the camera and light and show the live stream. Google Home and Matter support is Unknown.",
+    "setupRequirements": [
+      "230 V AC supply with live, neutral and protective earth",
+      "Qualified electrician for installation",
+      "2.4 GHz Wi-Fi at the mounting position",
+      "Bosch Smart Camera app; Bosch controller only for system automations"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Bosch Eyes Outdoor Camera II for a wired outdoor position where its designer light, DualRadar detection and intercom replace a separate wall light and camera. We would not choose it for battery or PoE installation, neither of which it supports, or for Apple Home.",
+      "bestFor": [
+        "Replacing an outdoor wall light with camera and lighting",
+        "Driveways needing radar-triggered lighting",
+        "Alexa live-view and light control"
+      ],
+      "notFor": [
+        "Battery or Power over Ethernet installation",
+        "Apple Home integration",
+        "Positions without a wired 230 V supply"
+      ]
+    },
+    "strengths": [
+      "1080p Full HD with 145-degree diagonal view",
+      "DualRadar 180-degree detection with lighting",
+      "Front light up to 1,100 lumens stated by Bosch",
+      "IP55 rating and two-way intercom"
+    ],
+    "considerations": [
+      "Electrician-wired 230 V installation",
+      "No Apple HomeKit, PoE or battery option",
+      "Cloud history depends on Bosch services"
+    ],
+    "faqs": [
+      {
+        "question": "How is it powered?",
+        "answer": "By a 230 V AC supply with live, neutral and earth, installed by a qualified electrician. It does not support PoE or battery power."
+      },
+      {
+        "question": "Does it work with Alexa?",
+        "answer": "Yes. Bosch lists voice switching of camera and light plus live-stream display on compatible Alexa devices."
+      },
+      {
+        "question": "Does it work with Apple Home?",
+        "answer": "No. Bosch states its camera products cannot currently be integrated into Apple HomeKit."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "BCA-EA"
+      },
+      {
+        "label": "Video",
+        "value": "1080p Full HD (1920 x 1080)"
+      },
+      {
+        "label": "Field of view",
+        "value": "130 degrees horizontal, 70 vertical, 145 diagonal"
+      },
+      {
+        "label": "Radar detection",
+        "value": "180 degrees, about 8-10 m stated"
+      },
+      {
+        "label": "Light",
+        "value": "Front light up to 1,100 lumens"
+      },
+      {
+        "label": "Protection class",
+        "value": "IP55"
+      },
+      {
+        "label": "Power",
+        "value": "230 V AC; no PoE"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "IEEE 802.11 b/g/n 2.4 GHz"
+      },
+      {
+        "label": "Ambient temperature",
+        "value": "-20 to 50 C"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Bosch Eyes Outdoor Camera II official help",
+        "url": "https://www.bosch-smarthome.com/gb/en/support/help/product-help/eyes-outdoor-2-camera-help/",
+        "official": true
+      },
+      {
+        "title": "Bosch Apple HomeKit official help",
+        "url": "https://www.bosch-smarthome.com/gb/en/support/help/help-with-compatibility/apple-homekit/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.bosch-smarthome.com/media/content/05_support/hilfe_und_downloads/03_hilfe_zum_produkt/EyesOutdoorCamera_II_silber_res_800x450.jpg",
+      "alt": "Bosch Eyes Outdoor Camera II",
+      "sourceUrl": "https://www.bosch-smarthome.com/gb/en/support/help/product-help/eyes-outdoor-2-camera-help/"
+    }
+  },
+  {
+    "slug": "bosch-360-indoor-camera",
+    "title": "Bosch 360 Indoor Camera",
+    "brandSlug": "bosch-smart-home",
+    "productTypeSlug": "security-camera",
+    "modelNumber": null,
+    "summary": "We recommend the Bosch 360 Indoor Camera for one room where a motorised pan-and-tilt head must follow activity across the whole space, because it rotates through 360 degrees from a single position. Choose the Eyes Indoor Camera II instead if a retractable privacy head matters more, and do not buy this camera for Apple Home.",
+    "ecosystems": [],
+    "protocols": [
+      "Wi-Fi"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Bosch states its camera products cannot currently be integrated into Apple HomeKit. Alexa, Google Home and Matter support for this model is Unknown from the official help listing and must not be assumed. It needs mains power, 2.4 GHz Wi-Fi and an internet connection for app viewing and cloud clips.",
+    "setupRequirements": [
+      "Mains socket and included 5 V adapter",
+      "2.4 GHz Wi-Fi and internet connection",
+      "Bosch Smart Camera app",
+      "Indoor position with clearance for the rotating head"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Bosch 360 Indoor Camera for one room where a motorised pan-and-tilt head must follow activity across the whole space, because it rotates through 360 degrees from a single position. Choose the Eyes Indoor Camera II instead if a retractable privacy head matters more, and do not buy this camera for Apple Home.",
+      "bestFor": [
+        "One room needing pan-and-tilt coverage",
+        "Following movement across a living space",
+        "Cloud clip review in the Bosch camera app"
+      ],
+      "notFor": [
+        "Apple Home integration",
+        "Outdoor or battery placement",
+        "Voice-assistant control (Unknown)"
+      ]
+    },
+    "strengths": [
+      "Motorised 360-degree rotation with 1080p video",
+      "Wide-angle lens covering the room from one position",
+      "Motion detection with app notifications",
+      "Two-way audio"
+    ],
+    "considerations": [
+      "No Apple HomeKit integration",
+      "Mains powered only",
+      "Cloud clips depend on Bosch services and internet"
+    ],
+    "faqs": [
+      {
+        "question": "Does it really see 360 degrees?",
+        "answer": "Its motorised head rotates through 360 degrees, with a wide-angle lens covering each direction as it turns."
+      },
+      {
+        "question": "Does it work with Apple Home?",
+        "answer": "No. Bosch states its camera products cannot currently be integrated into Apple HomeKit."
+      },
+      {
+        "question": "How is it powered?",
+        "answer": "By the included 5 V mains adapter; it is not a battery camera."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Video",
+        "value": "1080p Full HD (1920 x 1080)"
+      },
+      {
+        "label": "Coverage",
+        "value": "Motorised 360-degree rotation"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "IEEE 802.11 b/g/n 2.4 GHz"
+      },
+      {
+        "label": "Power",
+        "value": "5 V DC adapter included, max 6 W stated"
+      },
+      {
+        "label": "Dimensions",
+        "value": "About 182 mm high, 72 mm diameter"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "0 to 40 C"
+      },
+      {
+        "label": "App",
+        "value": "Bosch Smart Camera app"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Bosch 360 Indoor Camera official help",
+        "url": "https://www.bosch-smarthome.com/gb/en/support/help/product-help/360-indoor-camera-help/",
+        "official": true
+      },
+      {
+        "title": "Bosch Apple HomeKit official help",
+        "url": "https://www.bosch-smarthome.com/gb/en/support/help/help-with-compatibility/apple-homekit/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://tt-smarthome.resource.bosch.com/Single_Products/Produktbild_360Innenkamera_dyn_rechts_V2_1024x707px.jpg",
+      "alt": "Bosch 360 Indoor Camera",
+      "sourceUrl": "https://www.bosch-smarthome.com/gb/en/support/help/product-help/360-indoor-camera-help/"
+    }
+  },
+  {
+    "slug": "bosch-smart-plug",
+    "title": "Bosch Smart Plug",
+    "brandSlug": "bosch-smart-home",
+    "productTypeSlug": "smart-plug",
+    "modelNumber": null,
+    "summary": "We recommend the Bosch Smart Plug for an existing Bosch system that still uses first-generation 868 MHz devices, because it switches, measures energy and extends range for those devices. Choose a Plug Compact model instead for a Zigbee 3.0 system, because this plug's range extension serves the older device generation.",
+    "ecosystems": [
+      "apple-home",
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Sub-1 GHz (868 MHz)"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "It requires a Bosch Smart Home Controller and app. Its range extension covers listed first-generation devices such as radiator thermostats, door/window contacts and smoke detectors of that generation; Zigbee 3.0 device extension is the Plug Compact's job and must not be assumed here. Never plug smart plugs in series, and keep loads within the rating on the device. Compatibility with unlisted devices and third-party hubs is Unknown.",
+    "setupRequirements": [
+      "Bosch Smart Home Controller and Bosch Smart Home app",
+      "Accessible indoor socket; never in series with another smart plug",
+      "Load within the rating printed on the device",
+      "First-generation Bosch devices if range extension is the goal"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Bosch Smart Plug for an existing Bosch system that still uses first-generation 868 MHz devices, because it switches, measures energy and extends range for those devices. Choose a Plug Compact model instead for a Zigbee 3.0 system, because this plug's range extension serves the older device generation.",
+      "bestFor": [
+        "Existing Bosch systems with 868 MHz devices",
+        "Energy measurement for a plugged-in appliance",
+        "Extending range to older Bosch sensors and thermostats"
+      ],
+      "notFor": [
+        "Zigbee 3.0 range extension (choose Plug Compact)",
+        "Plugging smart plugs in series",
+        "Outdoor or damp-location use"
+      ]
+    },
+    "strengths": [
+      "On/off switching with energy measurement",
+      "Range extension for listed first-generation Bosch devices",
+      "Presence simulation and heating services in the app",
+      "Apple Home, Alexa and Google Home through the controller"
+    ],
+    "considerations": [
+      "Older radio generation; check which devices it extends",
+      "Controller required",
+      "Socket size can block neighbouring outlets"
+    ],
+    "faqs": [
+      {
+        "question": "How is it different from Plug Compact?",
+        "answer": "This Smart Plug serves the older 868 MHz Bosch device generation, including range extension for those devices; Plug Compact models are the Zigbee 3.0 range extenders."
+      },
+      {
+        "question": "Can I plug it into another smart plug?",
+        "answer": "No. Bosch states smart plugs must not be plugged in series."
+      },
+      {
+        "question": "Does it measure energy?",
+        "answer": "Yes. It shows current consumption and total energy since installation or last reset in the app."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Function",
+        "value": "On/off switching and energy measurement"
+      },
+      {
+        "label": "Radio generation",
+        "value": "868 MHz Bosch Smart Home devices"
+      },
+      {
+        "label": "Range extension",
+        "value": "Listed first-generation thermostats, contacts, smoke detectors and switches"
+      },
+      {
+        "label": "Services",
+        "value": "Presence simulation, lamp and heating modes"
+      },
+      {
+        "label": "Controller",
+        "value": "Bosch Smart Home Controller required"
+      },
+      {
+        "label": "Safety",
+        "value": "Never plug smart plugs in series; observe device rating"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Bosch Smart Plug official help",
+        "url": "https://www.bosch-smarthome.com/gb/en/support/help/product-help/smart-plug-help/",
+        "official": true
+      },
+      {
+        "title": "Bosch Apple HomeKit official help",
+        "url": "https://www.bosch-smarthome.com/gb/en/support/help/help-with-compatibility/apple-homekit/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.bosch-smarthome.com/media/nb/content/05_support/hilfe_und_downloads/04_downloads/zwischenstecker_res_1280x720.jpg",
+      "alt": "Bosch Smart Plug",
+      "sourceUrl": "https://www.bosch-smarthome.com/gb/en/support/help/product-help/smart-plug-help/"
+    }
+  }
+]

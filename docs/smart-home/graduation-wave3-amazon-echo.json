@@ -1,0 +1,2017 @@
+[
+  {
+    "slug": "amazon-echo-dot-2026-release",
+    "title": "Amazon Echo Dot (2026 release)",
+    "brandSlug": "amazon-echo",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "Unknown",
+    "summary": "We recommend the Echo Dot (2026 release) as the default small Alexa speaker for most homes, because it is the first Dot with a built-in Zigbee, Matter and Thread smart home hub plus eero Wi-Fi extension. Choose the Echo Dot Max or Studio instead if room-filling music matters more than size.",
+    "ecosystems": [
+      "alexa",
+      "matter"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth",
+      "Zigbee",
+      "Matter",
+      "Thread"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "Alexa is the controlling ecosystem; Matter device support is limited to the device types Amazon lists for Alexa, and compatibility with unlisted devices or other ecosystems is Unknown, never assumed. eero extension needs a compatible eero network and linked accounts.",
+    "setupRequirements": [
+      "Wi-Fi network",
+      "Amazon account and Alexa app",
+      "Mains power adapter",
+      "Compatible eero network for eero Built-in"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Echo Dot (2026 release) as the default small Alexa speaker for most homes, because it is the first Dot with a built-in Zigbee, Matter and Thread smart home hub plus eero Wi-Fi extension. Choose the Echo Dot Max or Studio instead if room-filling music matters more than size.",
+      "bestFor": [
+        "Bedrooms, kitchens and desks needing Alexa plus a hub",
+        "Starting a Matter or Thread home without a separate hub",
+        "Extending a compatible eero network"
+      ],
+      "notFor": [
+        "Main-room music listening",
+        "Homes with no Alexa devices",
+        "Anyone needing a screen or camera"
+      ]
+    },
+    "strengths": [
+      "Built-in Zigbee, Matter and Thread hub in a compact speaker",
+      "AZ3 chip with AI accelerator and four microphones",
+      "Omnisense temperature and presence sensing for routines",
+      "eero Built-in adds up to 1,000 sq ft of coverage on a compatible eero network"
+    ],
+    "considerations": [
+      "Single compact driver, so stereo needs a second Dot",
+      "eero extension only works with a compatible eero network",
+      "Alexa+ features may require Prime or a subscription"
+    ],
+    "faqs": [
+      {
+        "question": "Does it replace a separate smart home hub?",
+        "answer": "For supported Zigbee, Matter and Thread devices, yes: Amazon lists a built-in hub with Thread border routing, so check each device type before removing an existing hub."
+      },
+      {
+        "question": "Does the eero extension work with any router?",
+        "answer": "No. It extends a compatible eero network only, with linked eero and Amazon accounts."
+      },
+      {
+        "question": "Can it trigger routines automatically?",
+        "answer": "Yes. Omnisense temperature and presence detection can activate compatible Alexa routines."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Processor",
+        "value": "Amazon AZ3 with AI Accelerator"
+      },
+      {
+        "label": "Smart home hub",
+        "value": "Zigbee, Matter and Thread border router"
+      },
+      {
+        "label": "Microphones",
+        "value": "Four-microphone array"
+      },
+      {
+        "label": "Sensors",
+        "value": "Omnisense temperature and presence detection"
+      },
+      {
+        "label": "Wi-Fi extension",
+        "value": "eero Built-in, up to 1,000 sq ft on a compatible eero network"
+      },
+      {
+        "label": "Audio",
+        "value": "Full-range driver; Amazon states 50% more bass than the previous generation"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Amazon Echo Dot (2026 release) official announcement",
+        "url": "https://www.aboutamazon.com/news/devices/echo-speaker-lineup",
+        "official": true
+      },
+      {
+        "title": "Amazon developer documentation: Matter support",
+        "url": "https://developer.amazon.com/docs/alexaplus/smarthome/matter-support",
+        "official": true
+      },
+      {
+        "title": "Amazon developer documentation: Thread support",
+        "url": "https://developer.amazon.com/docs/alexaplus/smarthome/thread-support",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://assets.aboutamazon.com/dims4/default/3375ffa/2147483647/strip/true/crop/2000x1126+0+0/resize/1320x743!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2Fa0%2F4c%2Ff00680bf4836ae86af9e709a8bd8%2Fechodot-hero-amazonnews-ck102526.png",
+      "alt": "Amazon Echo Dot 2026 Release official manufacturer image",
+      "sourceUrl": "https://www.aboutamazon.com/news/devices/echo-speaker-lineup"
+    }
+  },
+  {
+    "slug": "amazon-echo-dot-5th-gen",
+    "title": "Amazon Echo Dot (5th Gen)",
+    "brandSlug": "amazon-echo",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "Unknown",
+    "summary": "We recommend the Echo Dot (5th Gen) only where its motion and temperature sensing for routines is the point, because the 2026 Dot adds the hub this model lacks. Choose the newer Dot instead if you need Zigbee or Thread devices connected directly.",
+    "ecosystems": [
+      "alexa",
+      "matter"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth",
+      "Matter"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "Alexa is the controlling ecosystem; Matter device support is limited to the device types Amazon lists for Alexa, and compatibility with unlisted devices or other ecosystems is Unknown, never assumed. It is a Matter controller for supported devices but has no Zigbee hub or Thread border router.",
+    "setupRequirements": [
+      "Wi-Fi network",
+      "Amazon account and Alexa app",
+      "15W power adapter"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Echo Dot (5th Gen) only where its motion and temperature sensing for routines is the point, because the 2026 Dot adds the hub this model lacks. Choose the newer Dot instead if you need Zigbee or Thread devices connected directly.",
+      "bestFor": [
+        "Adding Alexa voice control to a small room",
+        "Temperature and motion based routines",
+        "Matter over Wi-Fi devices"
+      ],
+      "notFor": [
+        "Zigbee or Thread devices without another hub",
+        "Main-room music",
+        "Anyone wanting the newest Dot hardware"
+      ]
+    },
+    "strengths": [
+      "Compact spherical design with front-firing speaker",
+      "Motion and temperature sensing for routines",
+      "Matter support and eero Built-in on a compatible eero network"
+    ],
+    "considerations": [
+      "No Zigbee hub and no Thread border router",
+      "Superseded by the 2026 Dot for hub duties",
+      "Single small driver"
+    ],
+    "faqs": [
+      {
+        "question": "Does it have a smart home hub?",
+        "answer": "No Zigbee or Thread hub. It controls supported Matter and Wi-Fi devices through Alexa; Zigbee and Thread devices need a compatible hub or border router."
+      },
+      {
+        "question": "What sensors does it have?",
+        "answer": "Amazon lists motion and temperature sensing that can trigger routines."
+      },
+      {
+        "question": "Can it extend Wi-Fi?",
+        "answer": "Yes, with eero Built-in on a compatible eero network."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Size",
+        "value": "100 x 100 x 89 mm"
+      },
+      {
+        "label": "Weight",
+        "value": "304 g (US listing; regional listings vary)"
+      },
+      {
+        "label": "Audio",
+        "value": "1.73-inch front-firing full-range driver"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "Dual-band 802.11a/b/g/n/ac (2.4 and 5 GHz)"
+      },
+      {
+        "label": "Smart home compatibility",
+        "value": "Wi-Fi, Bluetooth Low Energy Mesh and Matter"
+      },
+      {
+        "label": "Power",
+        "value": "15W power adapter"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Amazon Echo buying guide",
+        "url": "https://www.aboutamazon.com/news/devices/amazon-echo-buying-guide",
+        "official": true
+      },
+      {
+        "title": "Amazon developer documentation: Matter support",
+        "url": "https://developer.amazon.com/docs/alexaplus/smarthome/matter-support",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://m.media-amazon.com/images/I/61MbLLagiVL._AC_SX679_.jpg",
+      "alt": "Amazon Echo Dot 5Th Gen official manufacturer image",
+      "sourceUrl": "https://www.aboutamazon.com/news/devices/amazon-echo-buying-guide"
+    }
+  },
+  {
+    "slug": "amazon-echo-pop",
+    "title": "Amazon Echo Pop",
+    "brandSlug": "amazon-echo",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "Unknown",
+    "summary": "We recommend the Echo Pop for small spaces where Alexa voice control matters more than hub features, because its directional front-firing speaker suits bedrooms and desks. Choose a Dot with a hub instead if you plan to add Zigbee or Thread devices.",
+    "ecosystems": [
+      "alexa",
+      "matter"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth",
+      "Matter"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "Alexa is the controlling ecosystem; Matter device support is limited to the device types Amazon lists for Alexa, and compatibility with unlisted devices or other ecosystems is Unknown, never assumed. No Zigbee hub or Thread border router is listed.",
+    "setupRequirements": [
+      "Wi-Fi network",
+      "Amazon account and Alexa app",
+      "15W power adapter"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Echo Pop for small spaces where Alexa voice control matters more than hub features, because its directional front-firing speaker suits bedrooms and desks. Choose a Dot with a hub instead if you plan to add Zigbee or Thread devices.",
+      "bestFor": [
+        "Bedrooms and small rooms",
+        "First Alexa speaker",
+        "Voice control of Wi-Fi and Matter devices"
+      ],
+      "notFor": [
+        "Hub duties for Zigbee or Thread",
+        "Large-room music",
+        "Screen or camera needs"
+      ]
+    },
+    "strengths": [
+      "Compact half-sphere design for small spaces",
+      "1.95-inch front-firing speaker",
+      "eero Built-in on a compatible eero network"
+    ],
+    "considerations": [
+      "No Zigbee or Thread hub",
+      "Directional sound suits one listening position",
+      "No display"
+    ],
+    "faqs": [
+      {
+        "question": "Does it work as a hub?",
+        "answer": "It controls supported Matter and Wi-Fi devices through Alexa, but Amazon does not list a Zigbee hub or Thread border router."
+      },
+      {
+        "question": "Can it extend Wi-Fi?",
+        "answer": "Yes, eero Built-in works with a compatible eero network."
+      },
+      {
+        "question": "Is it good for a living room?",
+        "answer": "We would choose a larger Echo for a main room; the Pop is designed for small spaces."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Size",
+        "value": "99 x 83 x 91 mm"
+      },
+      {
+        "label": "Weight",
+        "value": "196 g"
+      },
+      {
+        "label": "Audio",
+        "value": "1.95-inch (49.5 mm) front-firing speaker, Lossless High Definition"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "Dual-band 802.11a/b/g/n/ac (2.4 and 5 GHz)"
+      },
+      {
+        "label": "Generation",
+        "value": "Echo Pop 2023 release (1st Gen)"
+      },
+      {
+        "label": "Power",
+        "value": "15W power adapter"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Amazon Echo buying guide",
+        "url": "https://www.aboutamazon.com/news/devices/amazon-echo-buying-guide",
+        "official": true
+      },
+      {
+        "title": "Amazon developer documentation: Matter support",
+        "url": "https://developer.amazon.com/docs/alexaplus/smarthome/matter-support",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://m.media-amazon.com/images/G/39/kindle/journeys/EHy6L86LRlrOkxL1wBAttEQ8xAQJWqigRZuFGOtm8X03D/NmI5ZTA4OGYt._CB602046107_.jpg",
+      "alt": "Amazon Echo Pop official manufacturer image",
+      "sourceUrl": "https://www.aboutamazon.com/news/devices/amazon-echo-buying-guide"
+    }
+  },
+  {
+    "slug": "amazon-echo-spot-2024-release",
+    "title": "Amazon Echo Spot (2024 release)",
+    "brandSlug": "amazon-echo",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "Unknown",
+    "summary": "We recommend the Echo Spot (2024 release) as a camera-free bedside Alexa clock, because its customisable display shows time, weather and song titles at a glance. Choose the Echo Time instead if sleep sensing matters, or an Echo Show if you need video calls.",
+    "ecosystems": [
+      "alexa",
+      "matter"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth",
+      "Matter"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "Alexa is the controlling ecosystem; Matter device support is limited to the device types Amazon lists for Alexa, and compatibility with unlisted devices or other ecosystems is Unknown, never assumed. No camera and no Zigbee or Thread hub are listed.",
+    "setupRequirements": [
+      "Wi-Fi network",
+      "Amazon account and Alexa app",
+      "15W power adapter"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Echo Spot (2024 release) as a camera-free bedside Alexa clock, because its customisable display shows time, weather and song titles at a glance. Choose the Echo Time instead if sleep sensing matters, or an Echo Show if you need video calls.",
+      "bestFor": [
+        "Bedside alarm clock duties",
+        "Camera-free bedrooms",
+        "At-a-glance time and weather"
+      ],
+      "notFor": [
+        "Video calling",
+        "Zigbee or Thread hub duties",
+        "Watching video"
+      ]
+    },
+    "strengths": [
+      "2.83-inch touchscreen with customisable clock faces",
+      "No camera, for bedroom privacy",
+      "1.73-inch full-range speaker"
+    ],
+    "considerations": [
+      "Small half-circle display limits visuals",
+      "No camera for calls or Live View",
+      "No Zigbee or Thread hub"
+    ],
+    "faqs": [
+      {
+        "question": "Does it have a camera?",
+        "answer": "No. Amazon lists no camera on the 2024 Echo Spot."
+      },
+      {
+        "question": "Can it control smart home devices?",
+        "answer": "Yes, compatible devices through Alexa by voice or touch; hub-based Zigbee and Thread devices need a compatible hub."
+      },
+      {
+        "question": "Can it wake you gradually?",
+        "answer": "Yes, Alexa routines can ease you into the day with music and compatible gradual light."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Size",
+        "value": "113 x 103 x 111 mm"
+      },
+      {
+        "label": "Weight",
+        "value": "405 g"
+      },
+      {
+        "label": "Display",
+        "value": "2.83-inch touchscreen, 240 x 320 px"
+      },
+      {
+        "label": "Camera",
+        "value": "None"
+      },
+      {
+        "label": "Audio",
+        "value": "Full-range 1.73-inch built-in speaker"
+      },
+      {
+        "label": "Processor",
+        "value": "MT8519 with 1GB DRAM and 8GB eMMC"
+      },
+      {
+        "label": "Power",
+        "value": "15W power adapter"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Amazon Echo buying guide",
+        "url": "https://www.aboutamazon.com/news/devices/amazon-echo-buying-guide",
+        "official": true
+      },
+      {
+        "title": "Amazon developer documentation: Matter support",
+        "url": "https://developer.amazon.com/docs/alexaplus/smarthome/matter-support",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://assets.aboutamazon.com/60/fd/88c880524a2eb2db424ed8f8317f/echo-spot%E3%81%AE%E5%BE%8C%E3%82%8D%E3%81%A8%E4%B8%8A%E5%81%B4.jpg",
+      "alt": "Amazon Echo Spot 2024 Release official manufacturer image",
+      "sourceUrl": "https://www.aboutamazon.com/news/devices/amazon-echo-buying-guide"
+    }
+  },
+  {
+    "slug": "amazon-echo-time",
+    "title": "Amazon Echo Time",
+    "brandSlug": "amazon-echo",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "Unknown",
+    "summary": "We recommend the Echo Time for bedrooms where a camera-free clock and sleep-aware alarm are worth more than a general smart display, because its 3.2-inch circular touchscreen and Omnisense sleep sensing are purpose-built for the nightstand. Choose an Echo Show instead if you need video calls.",
+    "ecosystems": [
+      "alexa",
+      "matter"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth",
+      "Matter"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "Alexa is the controlling ecosystem; Matter device support is limited to the device types Amazon lists for Alexa, and compatibility with unlisted devices or other ecosystems is Unknown, never assumed. Sleep sensing is opt-in and can be turned off; hub protocol detail beyond Matter support is Unknown.",
+    "setupRequirements": [
+      "Wi-Fi network",
+      "Amazon account and Alexa app",
+      "Mains power",
+      "Alexa+ for some features"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Echo Time for bedrooms where a camera-free clock and sleep-aware alarm are worth more than a general smart display, because its 3.2-inch circular touchscreen and Omnisense sleep sensing are purpose-built for the nightstand. Choose an Echo Show instead if you need video calls.",
+      "bestFor": [
+        "Bedside clock with hundreds of clock faces",
+        "Sleep-aware smart alarms without a wearable",
+        "Camera-free bedrooms"
+      ],
+      "notFor": [
+        "Video calling",
+        "Watching shows",
+        "Anyone who does not want sleep sensing"
+      ]
+    },
+    "strengths": [
+      "3.2-inch circular touchscreen with adaptive brightness",
+      "Camera-free design with microphone off button",
+      "Smart alarm wakes you in lighter sleep within 10 to 60 minutes of the set time",
+      "National Sleep Foundation SleepMark designation"
+    ],
+    "considerations": [
+      "No camera",
+      "Smart alarm and some features need Alexa+",
+      "Larger than a standard Echo Dot"
+    ],
+    "faqs": [
+      {
+        "question": "Does it have a camera?",
+        "answer": "No. Amazon describes a camera-free design."
+      },
+      {
+        "question": "How does the smart alarm work?",
+        "answer": "Omnisense ultrasound sensing detects breathing and proximity to wake you in lighter sleep, 10 to 60 minutes before the set alarm; it is opt-in."
+      },
+      {
+        "question": "Does it need a wearable?",
+        "answer": "No. Sleep sensing works without a wearable device."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Display",
+        "value": "3.2-inch circular touchscreen"
+      },
+      {
+        "label": "Camera",
+        "value": "None"
+      },
+      {
+        "label": "Sensors",
+        "value": "Omnisense room temperature, presence and ultrasound sleep sensing"
+      },
+      {
+        "label": "Clock faces",
+        "value": "Hundreds of customisable faces"
+      },
+      {
+        "label": "Smart alarm window",
+        "value": "10 to 60 minutes before the set alarm"
+      },
+      {
+        "label": "Privacy",
+        "value": "Microphone off button; sleep sensing opt-in"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Amazon Echo Time official announcement",
+        "url": "https://www.aboutamazon.com/news/devices/echo-time-smart-alarm-clock",
+        "official": true
+      },
+      {
+        "title": "Amazon developer documentation: Matter support",
+        "url": "https://developer.amazon.com/docs/alexaplus/smarthome/matter-support",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://assets.aboutamazon.com/dims4/default/5d11af9/2147483647/strip/true/crop/1980x1115+0+0/resize/1319x743!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2Fec%2Fe2%2F6bd0adc84e16b209bc2f12a50290%2Fecho-time-echo-dot.jpg",
+      "alt": "Amazon Echo Time official manufacturer image",
+      "sourceUrl": "https://www.aboutamazon.com/news/devices/echo-time-smart-alarm-clock"
+    }
+  },
+  {
+    "slug": "amazon-echo-studio-2025-release",
+    "title": "Amazon Echo Studio (2025 release)",
+    "brandSlug": "amazon-echo",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "Unknown",
+    "summary": "We recommend the Echo Studio (2025 release) as our pick for an Alexa-led living room, because it combines the strongest Echo audio architecture with a Zigbee, Matter and Thread hub. Choose the camera version instead only if Live View and visual assistance matter to you.",
+    "ecosystems": [
+      "alexa",
+      "matter"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth",
+      "Zigbee",
+      "Matter",
+      "Thread"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "Alexa is the controlling ecosystem; Matter device support is limited to the device types Amazon lists for Alexa, and compatibility with unlisted devices or other ecosystems is Unknown, never assumed.",
+    "setupRequirements": [
+      "Wi-Fi network",
+      "Amazon account and Alexa app",
+      "50W power adapter"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Echo Studio (2025 release) as our pick for an Alexa-led living room, because it combines the strongest Echo audio architecture with a Zigbee, Matter and Thread hub. Choose the camera version instead only if Live View and visual assistance matter to you.",
+      "bestFor": [
+        "Main-room music and spatial audio",
+        "Alexa hub duties in the living room",
+        "Fire TV home theatre pairing with compatible devices"
+      ],
+      "notFor": [
+        "Small rooms",
+        "Anyone wanting a screen",
+        "Camera-based Live View"
+      ]
+    },
+    "strengths": [
+      "3.75-inch woofer plus three full-range drivers with Dolby Atmos",
+      "Automatic room adaptation and lossless high definition",
+      "Built-in Zigbee, Matter and Thread hub",
+      "Presence, temperature and light sensing"
+    ],
+    "considerations": [
+      "Largest and heaviest Echo speaker here",
+      "No camera or display",
+      "Alexa+ features may require Prime or a subscription"
+    ],
+    "faqs": [
+      {
+        "question": "Does it act as a smart home hub?",
+        "answer": "Yes. Amazon lists Zigbee, Matter and a Thread border router."
+      },
+      {
+        "question": "Can it pair for stereo or home theatre?",
+        "answer": "Amazon lists stereo pairing with a second Studio and home theatre use with compatible Fire TV devices."
+      },
+      {
+        "question": "Does it have a camera?",
+        "answer": "No. The separate Echo Studio with Home Camera adds one."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Size",
+        "value": "155 x 142.2 x 147.3 mm"
+      },
+      {
+        "label": "Weight",
+        "value": "1,632 g"
+      },
+      {
+        "label": "Audio",
+        "value": "1x 3.75-inch woofer, 3x 2.25-inch full-range drivers, 3.1.1 channels"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "Wi-Fi 6E 802.11a/b/g/n/ac/ax, Bluetooth LE 5.3"
+      },
+      {
+        "label": "Processor",
+        "value": "AZ3 Pro with AI Accelerator"
+      },
+      {
+        "label": "Smart home hub",
+        "value": "Zigbee, Matter and Thread border router"
+      },
+      {
+        "label": "Power",
+        "value": "50W power adapter"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Amazon Echo Studio official product page",
+        "url": "https://www.amazon.com/dp/B0FBHDQ94L",
+        "official": true
+      },
+      {
+        "title": "Amazon developer documentation: Thread support",
+        "url": "https://developer.amazon.com/docs/alexaplus/smarthome/thread-support",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://m.media-amazon.com/images/I/717372ENUGL._AC_SL1500_.jpg",
+      "alt": "Amazon Echo Studio 2025 Release official manufacturer image",
+      "sourceUrl": "https://www.amazon.com/dp/B0FBHDQ94L"
+    }
+  },
+  {
+    "slug": "amazon-echo-studio-with-home-camera-2026-release",
+    "title": "Amazon Echo Studio with Home Camera (2026 release)",
+    "brandSlug": "amazon-echo",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "Unknown",
+    "summary": "We recommend the Echo Studio with Home Camera only where visual assistance and room check-ins justify a camera on your main speaker, because the audio and hub match the standard Studio. Choose the standard Studio instead if you prefer no camera in the room.",
+    "ecosystems": [
+      "alexa",
+      "matter"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth",
+      "Zigbee",
+      "Matter",
+      "Thread"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "Alexa is the controlling ecosystem; Matter device support is limited to the device types Amazon lists for Alexa, and compatibility with unlisted devices or other ecosystems is Unknown, never assumed. Camera features depend on Alexa app and Alexa+ availability.",
+    "setupRequirements": [
+      "Wi-Fi network",
+      "Amazon account and Alexa app",
+      "Mains power adapter"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Echo Studio with Home Camera only where visual assistance and room check-ins justify a camera on your main speaker, because the audio and hub match the standard Studio. Choose the standard Studio instead if you prefer no camera in the room.",
+      "bestFor": [
+        "Living rooms wanting Live View check-ins",
+        "Visual assistance with objects held up to the camera",
+        "Main-room spatial audio with hub duties"
+      ],
+      "notFor": [
+        "Camera-free rooms",
+        "Bedrooms where privacy comes first",
+        "Anyone who will not use visual features"
+      ]
+    },
+    "strengths": [
+      "High-excursion woofer, three full-range drivers and Dolby Atmos",
+      "Advanced Room Adaptation and Adaptive Volume",
+      "Live View in the Alexa app and visual recognition help",
+      "Privacy button and LED indicator when streaming"
+    ],
+    "considerations": [
+      "Camera in the main living space",
+      "Video calling to Fire TV was announced as coming soon, not guaranteed at launch",
+      "Alexa+ features may require Prime or a subscription"
+    ],
+    "faqs": [
+      {
+        "question": "Can you check the room remotely?",
+        "answer": "Yes. Live View in the Alexa app lets you check in while away, with an LED indicator when streaming."
+      },
+      {
+        "question": "Can you turn the camera off?",
+        "answer": "Yes. A dedicated button turns off microphones and camera."
+      },
+      {
+        "question": "Does it work as a hub?",
+        "answer": "Yes. Amazon lists Matter support and a Thread border router for this model."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Audio",
+        "value": "High-excursion woofer and three full-range drivers, Dolby Atmos"
+      },
+      {
+        "label": "Camera",
+        "value": "Built-in home camera with Live View"
+      },
+      {
+        "label": "Room tuning",
+        "value": "Advanced Room Adaptation and Adaptive Volume"
+      },
+      {
+        "label": "Smart home",
+        "value": "Matter support and Thread border router listed by Amazon"
+      },
+      {
+        "label": "Privacy",
+        "value": "Microphone and camera off button, streaming LED"
+      },
+      {
+        "label": "Colour",
+        "value": "Graphite"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Amazon Echo Studio with Home Camera official announcement",
+        "url": "https://www.aboutamazon.com/news/devices/echo-speaker-lineup",
+        "official": true
+      },
+      {
+        "title": "Amazon developer documentation: Matter support",
+        "url": "https://developer.amazon.com/docs/alexaplus/smarthome/matter-support",
+        "official": true
+      },
+      {
+        "title": "Amazon developer documentation: Thread support",
+        "url": "https://developer.amazon.com/docs/alexaplus/smarthome/thread-support",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://assets.aboutamazon.com/dims4/default/d8c505a/2147483647/strip/true/crop/1600x900+0+0/resize/1320x743!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F09%2F63%2F3c2c2cb4475990bfa7de22569f15%2Fechostudiowithhomecamera-inline-amazonnews-ck102326.png",
+      "alt": "Amazon Echo Studio With Home Camera 2026 Release official manufacturer image",
+      "sourceUrl": "https://www.aboutamazon.com/news/devices/echo-speaker-lineup"
+    }
+  },
+  {
+    "slug": "amazon-echo-show-5-3rd-gen",
+    "title": "Amazon Echo Show 5 (3rd Gen)",
+    "brandSlug": "amazon-echo",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "H97N6S",
+    "summary": "We recommend the Echo Show 5 (3rd Gen) as a compact bedside or desk display where a small screen and shuttered camera are enough, because it keeps Alexa visuals in a small footprint. Choose a larger Echo Show instead for kitchen recipes or family video calls.",
+    "ecosystems": [
+      "alexa",
+      "matter"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth",
+      "Matter"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "Alexa is the controlling ecosystem; Matter device support is limited to the device types Amazon lists for Alexa, and compatibility with unlisted devices or other ecosystems is Unknown, never assumed. No Zigbee or Thread hub is listed.",
+    "setupRequirements": [
+      "Wi-Fi network",
+      "Amazon account and Alexa app",
+      "22W power adapter"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Echo Show 5 (3rd Gen) as a compact bedside or desk display where a small screen and shuttered camera are enough, because it keeps Alexa visuals in a small footprint. Choose a larger Echo Show instead for kitchen recipes or family video calls.",
+      "bestFor": [
+        "Bedside and desk use",
+        "Small video calls",
+        "At-a-glance timers, weather and photos"
+      ],
+      "notFor": [
+        "Kitchen recipe viewing",
+        "Zigbee or Thread hub duties",
+        "Large-screen entertainment"
+      ]
+    },
+    "strengths": [
+      "5.5-inch touchscreen in a compact body",
+      "2MP camera with built-in shutter",
+      "Microphone and camera off button"
+    ],
+    "considerations": [
+      "Small display and modest camera",
+      "No Zigbee or Thread hub",
+      "Single small speaker"
+    ],
+    "faqs": [
+      {
+        "question": "Does the camera have a shutter?",
+        "answer": "Yes. The 2MP camera has a built-in shutter, plus a microphone and camera off button."
+      },
+      {
+        "question": "Does it act as a hub?",
+        "answer": "It controls supported Matter and Wi-Fi devices through Alexa; Zigbee and Thread devices need a compatible hub."
+      },
+      {
+        "question": "Is it good for video calls?",
+        "answer": "It suits short bedside or desk calls; we would choose a larger Show for family calls."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Size",
+        "value": "147 x 91 x 82 mm"
+      },
+      {
+        "label": "Weight",
+        "value": "456 g"
+      },
+      {
+        "label": "Display",
+        "value": "5.5-inch touchscreen"
+      },
+      {
+        "label": "Camera",
+        "value": "2MP with built-in shutter"
+      },
+      {
+        "label": "Processor",
+        "value": "MediaTek MT8169B"
+      },
+      {
+        "label": "Model",
+        "value": "H97N6S"
+      },
+      {
+        "label": "Power",
+        "value": "22W power adapter"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Amazon Echo buying guide",
+        "url": "https://www.aboutamazon.com/news/devices/amazon-echo-buying-guide",
+        "official": true
+      },
+      {
+        "title": "Amazon developer documentation: Matter support",
+        "url": "https://developer.amazon.com/docs/alexaplus/smarthome/matter-support",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://m.media-amazon.com/images/I/61ZxDFFXz2L.jpg",
+      "alt": "Amazon Echo Show 5 3Rd Gen official manufacturer image",
+      "sourceUrl": "https://www.aboutamazon.com/news/devices/amazon-echo-buying-guide"
+    }
+  },
+  {
+    "slug": "amazon-echo-show-8-2025-release",
+    "title": "Amazon Echo Show 8 (2025 release)",
+    "brandSlug": "amazon-echo",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "Unknown",
+    "summary": "We recommend the Echo Show 8 (2025 release) as the balanced kitchen or living-room Alexa display, because its 8.7-inch screen, spatial audio and built-in hub cover most homes without wall mounting. Choose the Show 11 instead if you want a larger Full-HD view.",
+    "ecosystems": [
+      "alexa",
+      "matter"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth",
+      "Zigbee",
+      "Matter",
+      "Thread"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "Alexa is the controlling ecosystem; Matter device support is limited to the device types Amazon lists for Alexa, and compatibility with unlisted devices or other ecosystems is Unknown, never assumed.",
+    "setupRequirements": [
+      "Wi-Fi network",
+      "Amazon account and Alexa app",
+      "30W power adapter"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Echo Show 8 (2025 release) as the balanced kitchen or living-room Alexa display, because its 8.7-inch screen, spatial audio and built-in hub cover most homes without wall mounting. Choose the Show 11 instead if you want a larger Full-HD view.",
+      "bestFor": [
+        "Kitchen and open living spaces",
+        "Video calls with auto-framing",
+        "Hub duties with a screen"
+      ],
+      "notFor": [
+        "Wall-mounted family organisation",
+        "Small bedside tables",
+        "Anyone wanting Fire TV built in"
+      ]
+    },
+    "strengths": [
+      "8.7-inch HD touchscreen with adaptive colour",
+      "13MP auto-framing camera",
+      "Built-in Zigbee, Matter and Thread hub",
+      "Presence and temperature routine triggers"
+    ],
+    "considerations": [
+      "No Fire TV experience listed",
+      "Stand is a separate accessory",
+      "Alexa+ features may require Prime or a subscription"
+    ],
+    "faqs": [
+      {
+        "question": "Does it act as a hub?",
+        "answer": "Yes. Amazon lists a built-in smart home hub with Zigbee, Matter and Thread."
+      },
+      {
+        "question": "How good is the camera for calls?",
+        "answer": "It is a centred 13MP auto-framing camera with noise reduction, per Amazon."
+      },
+      {
+        "question": "Can it show camera feeds?",
+        "answer": "Yes. Amazon lists viewing compatible camera feeds and managing lights and thermostats by voice or touch."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Size",
+        "value": "208 x 127 x 150 mm"
+      },
+      {
+        "label": "Weight",
+        "value": "1,049 g"
+      },
+      {
+        "label": "Display",
+        "value": "8.7-inch HD touchscreen, 800 x 1340"
+      },
+      {
+        "label": "Camera",
+        "value": "13MP with auto-framing"
+      },
+      {
+        "label": "Audio",
+        "value": "2.8-inch woofer and two full-range drivers, spatial audio"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "Wi-Fi 6E tri-band"
+      },
+      {
+        "label": "Processor",
+        "value": "AZ3 Pro with AI Accelerator"
+      },
+      {
+        "label": "Power",
+        "value": "30W power adapter"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Amazon Echo Show 8 official product page",
+        "url": "https://www.amazon.com/dp/B0DC93K4NW",
+        "official": true
+      },
+      {
+        "title": "Amazon developer documentation: Thread support",
+        "url": "https://developer.amazon.com/docs/alexaplus/smarthome/thread-support",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://m.media-amazon.com/images/I/61qa3hZn8GL._AC_SL1500_.jpg",
+      "alt": "Amazon Echo Show 8 2025 Release official manufacturer image",
+      "sourceUrl": "https://www.amazon.com/dp/B0DC93K4NW"
+    }
+  },
+  {
+    "slug": "amazon-echo-show-11-2025-release",
+    "title": "Amazon Echo Show 11 (2025 release)",
+    "brandSlug": "amazon-echo",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "Unknown",
+    "summary": "We recommend the Echo Show 11 (2025 release) where a bigger Full-HD Alexa screen will be used daily, because it keeps the Show 8 hub and sensing in an 11-inch display. Choose the Show 8 instead for tighter counters.",
+    "ecosystems": [
+      "alexa",
+      "matter"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth",
+      "Zigbee",
+      "Matter",
+      "Thread"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "Alexa is the controlling ecosystem; Matter device support is limited to the device types Amazon lists for Alexa, and compatibility with unlisted devices or other ecosystems is Unknown, never assumed.",
+    "setupRequirements": [
+      "Wi-Fi network",
+      "Amazon account and Alexa app",
+      "Mains power adapter"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Echo Show 11 (2025 release) where a bigger Full-HD Alexa screen will be used daily, because it keeps the Show 8 hub and sensing in an 11-inch display. Choose the Show 8 instead for tighter counters.",
+      "bestFor": [
+        "Kitchen counters with room to spare",
+        "Family calendars and camera feeds",
+        "Video calls on a larger screen"
+      ],
+      "notFor": [
+        "Small counters",
+        "Wall mounting",
+        "Fire TV viewing"
+      ]
+    },
+    "strengths": [
+      "11-inch Full-HD touchscreen",
+      "Built-in smart home hub",
+      "13MP centred auto-framing camera",
+      "Temperature, presence and visual ID routine triggers"
+    ],
+    "considerations": [
+      "Larger footprint than Show 8",
+      "Stand is a separate accessory",
+      "Alexa+ features may require Prime or a subscription"
+    ],
+    "faqs": [
+      {
+        "question": "Does it act as a hub?",
+        "answer": "Yes. Amazon lists a built-in hub and Thread border routing for this model."
+      },
+      {
+        "question": "How does it differ from Show 8?",
+        "answer": "A larger 11-inch Full-HD display with more viewing area, keeping hub and Omnisense features."
+      },
+      {
+        "question": "Can it show camera feeds?",
+        "answer": "Yes, compatible camera feeds can be viewed and devices managed by voice or touch."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Display",
+        "value": "11-inch Full-HD touchscreen"
+      },
+      {
+        "label": "Camera",
+        "value": "13MP front-facing, centred auto-framing, 3.3x zoom"
+      },
+      {
+        "label": "Processor",
+        "value": "AZ3 Pro"
+      },
+      {
+        "label": "Smart home hub",
+        "value": "Built-in hub; Thread border router listed by Amazon"
+      },
+      {
+        "label": "Sensors",
+        "value": "Omnisense temperature, presence and visual ID"
+      },
+      {
+        "label": "Audio",
+        "value": "Spatial audio"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Amazon Echo Show 11 official product page",
+        "url": "https://www.amazon.com/dp/B0FKWLJBKL",
+        "official": true
+      },
+      {
+        "title": "Amazon developer documentation: Thread support",
+        "url": "https://developer.amazon.com/docs/alexaplus/smarthome/thread-support",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://m.media-amazon.com/images/I/61fsV9n6cxL._UF1000,1000_QL80_.jpg",
+      "alt": "Amazon Echo Show 11 2025 Release official manufacturer image",
+      "sourceUrl": "https://www.amazon.com/dp/B0FKWLJBKL"
+    }
+  },
+  {
+    "slug": "amazon-echo-show-15-2nd-gen",
+    "title": "Amazon Echo Show 15 (2nd Gen)",
+    "brandSlug": "amazon-echo",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "Unknown",
+    "summary": "We recommend the Echo Show 15 (2nd Gen) as a wall-mounted family organiser that also runs Fire TV, because its 15.6-inch Full-HD screen and hub suit a kitchen wall. Choose the Show 16 or 21 instead if you want the newer or larger display.",
+    "ecosystems": [
+      "alexa",
+      "matter"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth",
+      "Zigbee",
+      "Matter",
+      "Thread"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "Alexa is the controlling ecosystem; Matter device support is limited to the device types Amazon lists for Alexa, and compatibility with unlisted devices or other ecosystems is Unknown, never assumed. Fire TV use is subject to Amazon Fire TV terms.",
+    "setupRequirements": [
+      "Wi-Fi network",
+      "Amazon account and Alexa app",
+      "Wall mount or stand",
+      "30W power adapter"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Echo Show 15 (2nd Gen) as a wall-mounted family organiser that also runs Fire TV, because its 15.6-inch Full-HD screen and hub suit a kitchen wall. Choose the Show 16 or 21 instead if you want the newer or larger display.",
+      "bestFor": [
+        "Family organisation on a kitchen wall",
+        "Fire TV streaming in landscape",
+        "Smart home dashboard with hub duties"
+      ],
+      "notFor": [
+        "Bedside use",
+        "Portrait-first viewing of Fire TV",
+        "Homes that cannot wall mount"
+      ]
+    },
+    "strengths": [
+      "15.6-inch 1920 x 1080 display, landscape or portrait",
+      "Fire TV built in with voice remote included",
+      "Zigbee, Matter and Thread hub",
+      "13MP camera with shutter"
+    ],
+    "considerations": [
+      "Wall mounting or a separate stand is needed",
+      "Fire TV is best in landscape",
+      "Older AZ2 processor than the newest Shows"
+    ],
+    "faqs": [
+      {
+        "question": "Does it include Fire TV?",
+        "answer": "Yes. The 2nd Gen includes the Fire TV experience and an Alexa Voice Remote in the box."
+      },
+      {
+        "question": "Does it act as a hub?",
+        "answer": "Yes. Amazon lists Zigbee, Matter and a Thread border router."
+      },
+      {
+        "question": "Can it stand on a counter?",
+        "answer": "Yes with a stand sold separately, or wall mount it with the included mount."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Display",
+        "value": "15.6-inch, 1920 x 1080, landscape or portrait"
+      },
+      {
+        "label": "Weight",
+        "value": "4.96 lb"
+      },
+      {
+        "label": "Camera",
+        "value": "13MP with shutter"
+      },
+      {
+        "label": "Audio",
+        "value": "Two 2-inch woofers and two 0.6-inch tweeters"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "Wi-Fi 6E tri-band MIMO"
+      },
+      {
+        "label": "Smart home hub",
+        "value": "Zigbee, Matter and Thread border router"
+      },
+      {
+        "label": "Processor",
+        "value": "Octa-core SoC with Amazon AZ2"
+      },
+      {
+        "label": "Power",
+        "value": "30W power adapter"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Amazon Echo Show 15 official product page",
+        "url": "https://www.amazon.com/dp/B0C5DPSW5Y",
+        "official": true
+      },
+      {
+        "title": "Amazon developer documentation: Thread support",
+        "url": "https://developer.amazon.com/docs/alexaplus/smarthome/thread-support",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://m.media-amazon.com/images/I/715lhUXskOL._AC_UF1000,1000_QL80_.jpg",
+      "alt": "Amazon Echo Show 15 2Nd Gen official manufacturer image",
+      "sourceUrl": "https://www.amazon.com/dp/B0C5DPSW5Y"
+    }
+  },
+  {
+    "slug": "amazon-echo-show-16-2026-release",
+    "title": "Amazon Echo Show 16 (2026 release)",
+    "brandSlug": "amazon-echo",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "Unknown",
+    "summary": "We recommend the Echo Show 16 for US homes that want Amazon's most capable wall or counter display, because its 16-inch Full-HD screen, Fire TV and night-vision camera lead the Show range. Choose the Show 15 instead outside the US, where Show 16 availability is not evidenced.",
+    "ecosystems": [
+      "alexa",
+      "matter"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth",
+      "Zigbee",
+      "Matter",
+      "Thread"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Alexa is the controlling ecosystem; Matter device support is limited to the device types Amazon lists for Alexa, and compatibility with unlisted devices or other ecosystems is Unknown, never assumed. Amazon announced US availability; GB availability is Unknown.",
+    "setupRequirements": [
+      "Wi-Fi network",
+      "Amazon account and Alexa app",
+      "Wall mount or stand accessory",
+      "Alexa+ for some features"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Echo Show 16 for US homes that want Amazon's most capable wall or counter display, because its 16-inch Full-HD screen, Fire TV and night-vision camera lead the Show range. Choose the Show 15 instead outside the US, where Show 16 availability is not evidenced.",
+      "bestFor": [
+        "Family organiser and smart home dashboard",
+        "Fire TV viewing with included remote",
+        "Day and night Live View check-ins"
+      ],
+      "notFor": [
+        "Homes outside the US",
+        "Small counters",
+        "Anyone wanting a camera-free display"
+      ]
+    },
+    "strengths": [
+      "16-inch Full-HD display with Screen Styles",
+      "13MP wide-angle auto-framing camera with night vision",
+      "Eight micro woofers and two tweeters with room adaptation",
+      "Alexa Home Map smart home dashboard"
+    ],
+    "considerations": [
+      "US availability only on current evidence",
+      "Stands are separate accessories",
+      "Nanomatte display is a separate variant"
+    ],
+    "faqs": [
+      {
+        "question": "Is it available in the UK?",
+        "answer": "Amazon announced US availability; we have no official GB listing evidence, so GB availability is Unknown."
+      },
+      {
+        "question": "Does it include Fire TV?",
+        "answer": "Yes, with a remote control in the box."
+      },
+      {
+        "question": "Can it see at night?",
+        "answer": "Yes. It is the first Echo Show with night vision for Live View, per Amazon."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Display",
+        "value": "16-inch Full-HD, standard or Nanomatte option"
+      },
+      {
+        "label": "Camera",
+        "value": "13MP wide-angle, auto-framing, night vision"
+      },
+      {
+        "label": "Audio",
+        "value": "Eight micro woofers and two tweeters"
+      },
+      {
+        "label": "Smart home",
+        "value": "Matter support and Thread 1.4 border router listed by Amazon"
+      },
+      {
+        "label": "Sensors",
+        "value": "Omnisense temperature and presence"
+      },
+      {
+        "label": "In the box",
+        "value": "Echo Show 16 and Fire TV remote; stands sold separately"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Amazon Echo Show 16 official announcement",
+        "url": "https://www.aboutamazon.com/news/devices/echo-show-16-smart-display",
+        "official": true
+      },
+      {
+        "title": "Amazon developer documentation: Thread support",
+        "url": "https://developer.amazon.com/docs/alexaplus/smarthome/thread-support",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://assets.aboutamazon.com/dims4/default/992039f/2147483647/strip/true/crop/1600x900+0+0/resize/1320x743!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F65%2Ff3%2F79b9644f442ab9c9ba764d85a6cc%2Fechoshow16-stand-inline-amazonnews-ck102526.png",
+      "alt": "Amazon Echo Show 16 2026 Release official manufacturer image",
+      "sourceUrl": "https://www.aboutamazon.com/news/devices/echo-show-16-smart-display"
+    }
+  },
+  {
+    "slug": "amazon-echo-show-21",
+    "title": "Amazon Echo Show 21",
+    "brandSlug": "amazon-echo",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "Unknown",
+    "summary": "We recommend the Echo Show 21 only where a 21-inch wall display will genuinely be used as a kitchen TV and family hub, because its size needs wall space and mounting. Choose the Show 15 or 16 instead for most kitchens.",
+    "ecosystems": [
+      "alexa",
+      "matter"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth",
+      "Zigbee",
+      "Matter",
+      "Thread"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "Alexa is the controlling ecosystem; Matter device support is limited to the device types Amazon lists for Alexa, and compatibility with unlisted devices or other ecosystems is Unknown, never assumed. Fire TV use is subject to Amazon Fire TV terms.",
+    "setupRequirements": [
+      "Wi-Fi network",
+      "Amazon account and Alexa app",
+      "Wall mount or stand",
+      "30W power adapter"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Echo Show 21 only where a 21-inch wall display will genuinely be used as a kitchen TV and family hub, because its size needs wall space and mounting. Choose the Show 15 or 16 instead for most kitchens.",
+      "bestFor": [
+        "Large kitchen walls",
+        "Fire TV viewing plus family organisation",
+        "Smart home dashboard at a distance"
+      ],
+      "notFor": [
+        "Small kitchens",
+        "Bedside use",
+        "Rentals where mounting is not allowed"
+      ]
+    },
+    "strengths": [
+      "21-inch 1920 x 1080 display, landscape or portrait",
+      "Fire TV built in with voice remote",
+      "Zigbee, Matter and Thread hub",
+      "13MP camera with shutter"
+    ],
+    "considerations": [
+      "Heavy at 10.7 lb and needs secure mounting",
+      "Stand is a separate accessory",
+      "Fire TV is best in landscape"
+    ],
+    "faqs": [
+      {
+        "question": "Does it act as a hub?",
+        "answer": "Yes. Amazon lists Zigbee, Matter and a Thread border router."
+      },
+      {
+        "question": "Can it stand on a counter?",
+        "answer": "Yes with a compatible stand sold separately; wall mount hardware is included."
+      },
+      {
+        "question": "Is it a TV replacement?",
+        "answer": "It runs Fire TV for streaming, but we would keep a main TV for film nights."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Display",
+        "value": "21-inch, 1920 x 1080, landscape or portrait"
+      },
+      {
+        "label": "Weight",
+        "value": "10.7 lb"
+      },
+      {
+        "label": "Camera",
+        "value": "13MP with shutter, 124-degree diagonal field of view"
+      },
+      {
+        "label": "Audio",
+        "value": "Two 2-inch woofers and two 0.6-inch tweeters"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "Wi-Fi 6E tri-band MIMO"
+      },
+      {
+        "label": "Smart home hub",
+        "value": "Zigbee, Matter and Thread border router"
+      },
+      {
+        "label": "Processor",
+        "value": "Octa-core SoC with Amazon AZ2"
+      },
+      {
+        "label": "Power",
+        "value": "30W power adapter"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Amazon Echo Show 21 official product page",
+        "url": "https://www.amazon.com/dp/B0DK9XWB51",
+        "official": true
+      },
+      {
+        "title": "Amazon developer documentation: Echo Show specifications",
+        "url": "https://developer.amazon.com/docs/device-specs/device-specifications-echo-show",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://assets.aboutamazon.com/dims4/default/cdf5371/2147483647/strip/true/crop/1004x1004+762+45/resize/605x605!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F6f%2F47%2F924d21ed40a8a6f7df94bfd0f2ee%2Fecho-show-21-kitchen-16-9.png",
+      "alt": "Amazon Echo Show 21 official manufacturer image",
+      "sourceUrl": "https://www.amazon.com/dp/B0DK9XWB51"
+    }
+  },
+  {
+    "slug": "amazon-echo-hub",
+    "title": "Amazon Echo Hub",
+    "brandSlug": "amazon-echo",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "Unknown",
+    "summary": "We recommend the Echo Hub as a dedicated wall control panel for an Alexa home, because it puts device widgets and routines on an 8-inch touchscreen without a camera. Choose an Echo Show instead if you also want video calls or entertainment.",
+    "ecosystems": [
+      "alexa",
+      "matter"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth",
+      "Zigbee",
+      "Matter",
+      "Thread",
+      "Ethernet"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "Alexa is the controlling ecosystem; Matter device support is limited to the device types Amazon lists for Alexa, and compatibility with unlisted devices or other ecosystems is Unknown, never assumed. Amazon describes Zigbee, Thread and Matter support as controller only.",
+    "setupRequirements": [
+      "Wi-Fi or Ethernet connection",
+      "Amazon account and Alexa app",
+      "Wall mount and 12.5W power adapter"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Echo Hub as a dedicated wall control panel for an Alexa home, because it puts device widgets and routines on an 8-inch touchscreen without a camera. Choose an Echo Show instead if you also want video calls or entertainment.",
+      "bestFor": [
+        "Hallway or kitchen wall control",
+        "Camera-free smart home panels",
+        "Homes with many Alexa devices to glance at"
+      ],
+      "notFor": [
+        "Video calling",
+        "Music-first rooms",
+        "Entertainment viewing"
+      ]
+    },
+    "strengths": [
+      "8-inch 1280 x 800 touchscreen with customisable widgets",
+      "No camera",
+      "Wi-Fi or Ethernet connection",
+      "PIR proximity and ambient light sensors"
+    ],
+    "considerations": [
+      "Controller only for Zigbee, Thread and Matter devices",
+      "Wall mounting and power routing to plan",
+      "Small stereo speakers, not a music-first device"
+    ],
+    "faqs": [
+      {
+        "question": "Does it have a camera?",
+        "answer": "No. It is a touch-control display without a camera."
+      },
+      {
+        "question": "Can it connect by Ethernet?",
+        "answer": "Yes. Amazon lists Wi-Fi or Ethernet internet connection."
+      },
+      {
+        "question": "Does it replace a hub?",
+        "answer": "It controls supported Wi-Fi, Bluetooth LE Mesh, Zigbee, Thread and Matter devices as a controller; check device-level support."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Display",
+        "value": "8-inch touchscreen, 1280 x 800"
+      },
+      {
+        "label": "Weight",
+        "value": "365 g"
+      },
+      {
+        "label": "Audio",
+        "value": "Pair of top-ported full-range speakers, stereo"
+      },
+      {
+        "label": "Sensors",
+        "value": "Passive infrared proximity and ambient light"
+      },
+      {
+        "label": "Smart home compatibility",
+        "value": "Wi-Fi, Bluetooth LE Mesh, Zigbee, Thread and Matter as controller"
+      },
+      {
+        "label": "Processor",
+        "value": "MediaTek MT8169A"
+      },
+      {
+        "label": "Power",
+        "value": "12.5W adapter, 6 ft cord; USB-C PD compatible"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Amazon Echo Hub official product page",
+        "url": "https://www.amazon.com/dp/B0BCR7M9KX",
+        "official": true
+      },
+      {
+        "title": "Amazon developer documentation: Thread support",
+        "url": "https://developer.amazon.com/docs/alexaplus/smarthome/thread-support",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://m.media-amazon.com/images/I/71YTH92w9FL._AC_SL1500_.jpg",
+      "alt": "Amazon Echo Hub official manufacturer image",
+      "sourceUrl": "https://www.amazon.com/dp/B0BCR7M9KX"
+    }
+  },
+  {
+    "slug": "amazon-alexa-photo-frame",
+    "title": "Amazon Alexa Photo Frame",
+    "brandSlug": "amazon-echo",
+    "productTypeSlug": "home-automation-device",
+    "modelNumber": "Unknown",
+    "summary": "We recommend the Alexa Photo Frame for households already in Amazon Photos who want photos, not another tablet, because Alexa curates and finds pictures by voice on a 10-inch anti-glare touchscreen. Choose an Echo Show instead if your photos live elsewhere or you need video calls.",
+    "ecosystems": [
+      "alexa"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Alexa and Amazon Photos are required; compatibility with other photo services or ecosystems is Unknown and should not be assumed. Some curation features require Alexa+.",
+    "setupRequirements": [
+      "Wi-Fi network",
+      "Amazon account and Amazon Photos",
+      "Mains power",
+      "Alexa+ or Prime for smart curation features"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Alexa Photo Frame for households already in Amazon Photos who want photos, not another tablet, because Alexa curates and finds pictures by voice on a 10-inch anti-glare touchscreen. Choose an Echo Show instead if your photos live elsewhere or you need video calls.",
+      "bestFor": [
+        "Family photo display and gifting",
+        "Amazon Photos households",
+        "Voice search for people, pets and trips"
+      ],
+      "notFor": [
+        "Google Photos or iCloud-only libraries",
+        "Video calling",
+        "Wall mounting or portrait display"
+      ]
+    },
+    "strengths": [
+      "10-inch HD anti-glare touchscreen with soft-white matting",
+      "Automatic sync from Amazon Photos",
+      "Alexa curation, voice notes and serendipitous pairs",
+      "90 days of Alexa+ included"
+    ],
+    "considerations": [
+      "Amazon Photos lock-in",
+      "Smart curation needs Alexa+ after the included period",
+      "US availability on current evidence"
+    ],
+    "faqs": [
+      {
+        "question": "Where do photos come from?",
+        "answer": "Amazon Photos. Pictures sync automatically, and family can share photos directly to the frame."
+      },
+      {
+        "question": "Does it need a subscription?",
+        "answer": "Ninety days of Alexa+ is included; smart curation features require Alexa+, which is included with Prime."
+      },
+      {
+        "question": "Can it make video calls?",
+        "answer": "Amazon positions it as a photo frame with Alexa; choose an Echo Show for video calling."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Display",
+        "value": "10-inch HD anti-glare touchscreen"
+      },
+      {
+        "label": "Photo source",
+        "value": "Amazon Photos with automatic sync"
+      },
+      {
+        "label": "Frame finishes",
+        "value": "Black, real Birch or Walnut wood"
+      },
+      {
+        "label": "Smart features",
+        "value": "Alexa curation, voice search, pairs and voice notes"
+      },
+      {
+        "label": "Included service",
+        "value": "90 days of Alexa+"
+      },
+      {
+        "label": "Brightness",
+        "value": "Light sensing adapts to the room"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Amazon Alexa Photo Frame official announcement",
+        "url": "https://www.aboutamazon.com/news/devices/amazon-alexa-photo-frame",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://assets.aboutamazon.com/dims4/default/df3444f/2147483647/strip/true/crop/2000x1126+0+0/resize/767x432!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F0c%2Fdf%2Ff5fb27a847c0aac634d318f8c9f0%2Falexaphotoframe-hero-amazonnews-ck102526.png",
+      "alt": "Amazon Alexa Photo Frame official manufacturer image",
+      "sourceUrl": "https://www.aboutamazon.com/news/devices/amazon-alexa-photo-frame"
+    }
+  },
+  {
+    "slug": "amazon-smart-plug",
+    "title": "Amazon Smart Plug",
+    "brandSlug": "amazon-echo",
+    "productTypeSlug": "smart-plug",
+    "modelNumber": "Unknown",
+    "summary": "We recommend the Amazon Smart Plug only for Alexa-only homes that want the simplest voice and schedule control of one outlet, because it works exclusively with Alexa. Choose a Matter plug instead if you use or may add other ecosystems.",
+    "ecosystems": [
+      "alexa"
+    ],
+    "protocols": [
+      "Wi-Fi (2.4 GHz)"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Works exclusively with Alexa, per Amazon. Compatibility with Google Home, Apple Home, SmartThings or Matter is not listed and is Unknown; do not assume it.",
+    "setupRequirements": [
+      "2.4 GHz Wi-Fi network",
+      "Alexa app and Amazon account",
+      "Indoor 120V outlet"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Amazon Smart Plug only for Alexa-only homes that want the simplest voice and schedule control of one outlet, because it works exclusively with Alexa. Choose a Matter plug instead if you use or may add other ecosystems.",
+      "bestFor": [
+        "Lamps and fans in an Alexa home",
+        "Schedules and routines without a hub",
+        "Simple first smart plug"
+      ],
+      "notFor": [
+        "Multi-ecosystem homes",
+        "Outdoor use",
+        "Energy monitoring"
+      ]
+    },
+    "strengths": [
+      "No hub required",
+      "Voice, app, schedule and routine control",
+      "Compact single-socket design"
+    ],
+    "considerations": [
+      "Alexa only",
+      "2.4 GHz Wi-Fi only, indoor use only",
+      "US 120V specification; GB version not evidenced"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a hub?",
+        "answer": "No. It connects directly to 2.4 GHz Wi-Fi and is controlled through Alexa."
+      },
+      {
+        "question": "Does it work with Google Home or Apple Home?",
+        "answer": "Amazon says it works exclusively with Alexa, so we would not buy it for other ecosystems."
+      },
+      {
+        "question": "Can it be used outdoors?",
+        "answer": "No. Amazon lists indoor use only."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Size",
+        "value": "80 x 38 x 57 mm"
+      },
+      {
+        "label": "Weight",
+        "value": "87 g"
+      },
+      {
+        "label": "Electrical",
+        "value": "Input 120VAC 60Hz 15A, max output 15A"
+      },
+      {
+        "label": "Network",
+        "value": "2.4 GHz only, 802.11 b/g/n"
+      },
+      {
+        "label": "Use",
+        "value": "Indoor only"
+      },
+      {
+        "label": "In the box",
+        "value": "Single-socket 3-prong Wi-Fi plug and Quick Start Guide"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Amazon Smart Plug official product page",
+        "url": "https://www.amazon.com/Amazon-smart-plug-works-with-Alexa/dp/B089DR29T6",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://m.media-amazon.com/images/I/711nxnsm6nL._AC_SL1500_.jpg",
+      "alt": "Amazon Smart Plug official manufacturer image",
+      "sourceUrl": "https://www.amazon.com/Amazon-smart-plug-works-with-Alexa/dp/B089DR29T6"
+    }
+  },
+  {
+    "slug": "amazon-smart-thermostat",
+    "title": "Amazon Smart Thermostat",
+    "brandSlug": "amazon-echo",
+    "productTypeSlug": "smart-thermostat",
+    "modelNumber": "S6ED3R",
+    "summary": "We recommend the Amazon Smart Thermostat for US Alexa homes with a compatible HVAC system and C-wire, because Honeywell Home technology and Alexa routines cover everyday heating and cooling control. Choose a multi-ecosystem thermostat instead if you need Apple Home or Google Home.",
+    "ecosystems": [
+      "alexa"
+    ],
+    "protocols": [
+      "Wi-Fi"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Works with Alexa and Ring per Amazon. Compatibility with other ecosystems is Unknown; HVAC compatibility must be checked with Amazon's checker, and a C-wire or power adapter kit is required.",
+    "setupRequirements": [
+      "Compatible HVAC system",
+      "C-wire or power adapter kit",
+      "Wi-Fi network",
+      "Alexa app for guided installation"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Amazon Smart Thermostat for US Alexa homes with a compatible HVAC system and C-wire, because Honeywell Home technology and Alexa routines cover everyday heating and cooling control. Choose a multi-ecosystem thermostat instead if you need Apple Home or Google Home.",
+      "bestFor": [
+        "US Alexa homes replacing a basic thermostat",
+        "Energy saving schedules and routines",
+        "Ring households"
+      ],
+      "notFor": [
+        "Homes without a C-wire who will not fit an adapter",
+        "Line-voltage systems such as electric baseboard heat",
+        "Multi-ecosystem homes"
+      ]
+    },
+    "strengths": [
+      "Honeywell Home thermostat technology",
+      "ENERGY STAR certified",
+      "Guided installation in the Alexa app",
+      "Works with Alexa and Ring"
+    ],
+    "considerations": [
+      "C-wire or adapter kit required",
+      "US HVAC focus; GB compatibility not evidenced",
+      "Check HVAC compatibility before buying"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a C-wire?",
+        "answer": "Yes, a C-wire or the separate power adapter kit. Amazon says most homes have a C-wire, but check first."
+      },
+      {
+        "question": "Which systems is it not for?",
+        "answer": "Amazon excludes line-voltage systems such as electric baseboard heat; use the compatibility checker."
+      },
+      {
+        "question": "Does it work with Ring?",
+        "answer": "Yes. Amazon lists Works with Alexa and Ring."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "S6ED3R"
+      },
+      {
+        "label": "Size",
+        "value": "90.4 x 90.4 x 21.4 mm"
+      },
+      {
+        "label": "Weight",
+        "value": "109.5 g"
+      },
+      {
+        "label": "Generation",
+        "value": "1st Generation, 2021 release"
+      },
+      {
+        "label": "Standby power",
+        "value": "0.89 W"
+      },
+      {
+        "label": "Certification",
+        "value": "ENERGY STAR certified"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Amazon Smart Thermostat official product page",
+        "url": "https://www.amazon.com/dp/B08J4C8871",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://m.media-amazon.com/images/I/31zBD9vzyuL._AC_SX679_.jpg",
+      "alt": "Amazon Smart Thermostat official manufacturer image",
+      "sourceUrl": "https://www.amazon.com/dp/B08J4C8871"
+    }
+  },
+  {
+    "slug": "amazon-smart-air-quality-monitor",
+    "title": "Amazon Smart Air Quality Monitor",
+    "brandSlug": "amazon-echo",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "Unknown",
+    "summary": "We recommend the Amazon Smart Air Quality Monitor for Alexa homes that want PM2.5, VOC, carbon monoxide, humidity and temperature in one plug-in sensor, because readings surface in the Alexa app and on Echo Show. Choose a dedicated CO alarm instead for life-safety carbon monoxide protection.",
+    "ecosystems": [
+      "alexa"
+    ],
+    "protocols": [
+      "Wi-Fi"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Works with Alexa; compatibility with other ecosystems is Unknown. Amazon states it does not measure carbon dioxide or radon, and it should not replace a certified CO alarm.",
+    "setupRequirements": [
+      "Wi-Fi network",
+      "Alexa app and Amazon account",
+      "Mains outlet",
+      "7-minute initial calibration, up to 2 days to adjust"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Amazon Smart Air Quality Monitor for Alexa homes that want PM2.5, VOC, carbon monoxide, humidity and temperature in one plug-in sensor, because readings surface in the Alexa app and on Echo Show. Choose a dedicated CO alarm instead for life-safety carbon monoxide protection.",
+      "bestFor": [
+        "Alexa homes tracking indoor air trends",
+        "Routines based on air quality",
+        "Echo Show households wanting a dashboard"
+      ],
+      "notFor": [
+        "Carbon dioxide or radon monitoring",
+        "Life-safety CO alarming",
+        "Non-Alexa ecosystems"
+      ]
+    },
+    "strengths": [
+      "Measures PM2.5, VOCs, CO, humidity and temperature",
+      "Indoor air quality score in the Alexa app",
+      "Ask an Echo Show for indoor air quality"
+    ],
+    "considerations": [
+      "No CO2 or radon measurement",
+      "VOCs reported as a relative 1 to 100 scale",
+      "Calibration and adjustment period after setup"
+    ],
+    "faqs": [
+      {
+        "question": "What does it measure?",
+        "answer": "Particulate matter PM2.5, volatile organic compounds, carbon monoxide, humidity and temperature."
+      },
+      {
+        "question": "Does it measure CO2 or radon?",
+        "answer": "No. Amazon states it does not measure carbon dioxide or radon."
+      },
+      {
+        "question": "How soon are readings ready?",
+        "answer": "After a 7-minute initial calibration, with up to 2 days to adjust to the environment."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Measured components",
+        "value": "PM2.5, VOCs, carbon monoxide, humidity, temperature"
+      },
+      {
+        "label": "PM2.5 range",
+        "value": "Particles 0.3 to 2.5 micrometres, reported in micrograms per cubic metre"
+      },
+      {
+        "label": "VOC reporting",
+        "value": "Relative intensity scale 1 to 100"
+      },
+      {
+        "label": "Not measured",
+        "value": "Carbon dioxide and radon"
+      },
+      {
+        "label": "Calibration",
+        "value": "7 minutes initial, up to 2 days adjustment"
+      },
+      {
+        "label": "Dashboard",
+        "value": "Alexa app and Echo Show voice query"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Amazon Smart Air Quality Monitor official product page",
+        "url": "https://www.amazon.com/dp/B08W8KS8D3",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://m.media-amazon.com/images/I/61LpARNodUL._AC_SL1500_.jpg",
+      "alt": "Amazon Smart Air Quality Monitor official manufacturer image",
+      "sourceUrl": "https://www.amazon.com/dp/B08W8KS8D3"
+    }
+  }
+]

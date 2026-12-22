@@ -1,0 +1,1900 @@
+[
+  {
+    "slug": "eve-door-window",
+    "title": "Eve Door & Window",
+    "brandSlug": "eve",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": null,
+    "summary": "We recommend the Eve Door & Window as our first Matter contact sensor to check, because it reports open/closed status over Thread with no Eve cloud or subscription and works across the major Matter platforms. Choose a different sensor if you have no Matter controller with a Thread Border Router.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings",
+      "home-assistant"
+    ],
+    "protocols": [
+      "Thread",
+      "Matter"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "Requires a compatible hub with Matter Controller and Thread Border Router functionality; feature availability (notifications, automations, Eve app history) varies by platform, and advanced Eve app features need Apple Home. Compatibility with unlisted platforms and devices is Unknown and should not be assumed.",
+    "setupRequirements": [
+      "Compatible Matter controller with Thread Border Router",
+      "iPhone/iPad or Android device (8.1 or later)",
+      "Door, window, cabinet or gate with room for sensor and magnet"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for Matter door and window sensing, hub permitting",
+      "recommendation": "We recommend the Eve Door & Window as our first Matter contact sensor to check, because it reports open/closed status over Thread with no Eve cloud or subscription and works across the major Matter platforms. Choose a different sensor if you have no Matter controller with a Thread Border Router.",
+      "bestFor": [
+        "Matter homes wanting contact status without another bridge",
+        "Heating pause automations when a window opens",
+        "Rentals: tool-free mounting"
+      ],
+      "notFor": [
+        "Homes with no Thread Border Router",
+        "Anyone wanting a built-in siren",
+        "Outdoor gates exposed to weather (no IP rating stated)"
+      ]
+    },
+    "strengths": [
+      "Matter over Thread, no Eve cloud, no subscription",
+      "Works across Apple Home, Alexa, Google Home, SmartThings and Home Assistant",
+      "Compact, tool-free install",
+      "Replaceable battery"
+    ],
+    "considerations": [
+      "Hub with Thread Border Router is mandatory",
+      "Platform feature exposure varies",
+      "Half-AA (ER14250) is a less common battery size"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a hub?",
+        "answer": "Yes. Eve states a compatible hub with Matter Controller and Thread Border Router functionality is required."
+      },
+      {
+        "question": "Does it work without Apple Home?",
+        "answer": "Yes, via Matter on Alexa, Google Home, SmartThings and Home Assistant; Eve app history features need Apple Home."
+      },
+      {
+        "question": "Is there a subscription?",
+        "answer": "No. Eve states all features are offered without additional subscriptions."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Wireless connection",
+        "value": "Thread (Matter)"
+      },
+      {
+        "label": "Power",
+        "value": "1x 1/2 AA (ER14250 3.6V) replaceable battery"
+      },
+      {
+        "label": "Sensor dimensions",
+        "value": "52 x 24 x 23 mm"
+      },
+      {
+        "label": "Magnet dimensions",
+        "value": "18 x 18 x 8-23 mm"
+      },
+      {
+        "label": "Platforms",
+        "value": "Apple Home, Alexa, Google Home, SmartThings, Home Assistant (via Matter)"
+      },
+      {
+        "label": "Subscription",
+        "value": "None stated by Eve"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Eve Door & Window official product page",
+        "url": "https://www.evehome.com/en/eve-door-window",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.evehome.com/sites/default/files/2023-04/Eve-Door-Window-matter-3dbox.png",
+      "alt": "Eve Door & Window",
+      "sourceUrl": "https://www.evehome.com/en/eve-door-window"
+    }
+  },
+  {
+    "slug": "eve-thermo",
+    "title": "Eve Thermo",
+    "brandSlug": "eve",
+    "productTypeSlug": "smart-thermostat",
+    "modelNumber": null,
+    "summary": "We recommend the Eve Thermo for radiator-by-radiator heating control where the valve fitting matches, because schedules are stored on the device and it adds open-window detection and presence-based heating over Matter and Thread. We would not choose it for US-style central heating or radiators without a compatible valve.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings",
+      "home-assistant"
+    ],
+    "protocols": [
+      "Thread",
+      "Matter"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "M30 x 1.5 valve fitting with Danfoss RA/RAV/RAVL adapters supplied; other valve types are Unknown. Eve app schedules need Apple Home (iOS) or Google Home (Android); on-device schedules are not available on every platform. This is a European radiator-valve product: no GB/US availability is evidenced here, so check regional sale and valve fit before buying. Compatibility with unlisted platforms and devices is Unknown and should not be assumed.",
+    "setupRequirements": [
+      "Radiator with M30 x 1.5 valve or supplied Danfoss adapter",
+      "Compatible Matter controller with Thread Border Router",
+      "Eve app on iOS (Apple Home) or Android (Google Home) for schedules"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for smart radiator valves that fit M30 x 1.5",
+      "recommendation": "We recommend the Eve Thermo for radiator-by-radiator heating control where the valve fitting matches, because schedules are stored on the device and it adds open-window detection and presence-based heating over Matter and Thread. We would not choose it for US-style central heating or radiators without a compatible valve.",
+      "bestFor": [
+        "Room-by-room radiator heating schedules",
+        "Homes wanting heating to pause when windows open",
+        "Apple Home or Google Home users who want Eve app schedules"
+      ],
+      "notFor": [
+        "Forced-air or boiler-only heating with no radiator valves",
+        "Valves outside M30 x 1.5 / supplied Danfoss adapters",
+        "Alexa/SmartThings-only homes wanting on-device schedules"
+      ]
+    },
+    "strengths": [
+      "Schedules stored on device, work without hub/internet once set",
+      "Open-window detection and presence-based heating",
+      "Valve protection and anti-scale exercise",
+      "Matter over Thread across major platforms"
+    ],
+    "considerations": [
+      "Valve compatibility is the gating check",
+      "Schedule creation is platform-limited",
+      "Battery powered (2x AA)"
+    ],
+    "faqs": [
+      {
+        "question": "Do I need a plumber?",
+        "answer": "Eve describes unscrewing the existing thermostat head and screwing Eve Thermo on, with no water escape; if unsure, use a heating professional."
+      },
+      {
+        "question": "Do schedules need the internet?",
+        "answer": "No. Schedules are stored on Eve Thermo and run independently once created in the Eve app."
+      },
+      {
+        "question": "Which valves fit?",
+        "answer": "M30 x 1.5, plus Danfoss RA, RAV and RAVL with supplied adapters; other fittings are Unknown."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Valve compatibility",
+        "value": "M30 x 1.5; adapters for Danfoss RA, RAV, RAVL"
+      },
+      {
+        "label": "Power",
+        "value": "2x LR6 (AA) 1.5V"
+      },
+      {
+        "label": "Wireless connection",
+        "value": "Thread (Matter)"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "0-45\u00b0C"
+      },
+      {
+        "label": "Dimensions",
+        "value": "55 x 55 x 89 mm"
+      },
+      {
+        "label": "In the box",
+        "value": "Eve Thermo, 2x AA batteries, mounting screw, Danfoss adapter set"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Eve Thermo official product page",
+        "url": "https://www.evehome.com/en/eve-thermo",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.evehome.com/sites/default/files/2025-12/boxshot-eve-thermo-th-generation.png",
+      "alt": "Eve Thermo",
+      "sourceUrl": "https://www.evehome.com/en/eve-thermo"
+    }
+  },
+  {
+    "slug": "eve-thermo-control",
+    "title": "Eve Thermo Control",
+    "brandSlug": "eve",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": null,
+    "summary": "We recommend the Eve Thermo Control only as a companion to Eve Thermo, because it measures temperature where you sit and lets you set the target there instead of at the radiator. We would not buy it as a standalone thermostat or for non-Eve heating.",
+    "ecosystems": [
+      "matter",
+      "apple-home"
+    ],
+    "protocols": [
+      "Thread",
+      "Matter"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Requires Eve Thermo (4th generation upgraded to Matter, or 5th generation) and an Apple Home hub with Thread (Apple TV 4K 2nd/3rd gen 128GB, HomePod 2nd gen or HomePod mini); iOS/iPadOS 17.6 or newer. Use with other platforms or other manufacturers' thermostats is Unknown from Eve's listing and should not be assumed. No GB/US availability is evidenced here.",
+    "setupRequirements": [
+      "Eve Thermo (4th gen Matter-upgraded or 5th gen)",
+      "Apple Home hub with Thread",
+      "iPhone/iPad with iOS/iPadOS 17.6 or newer",
+      "USB-C charging"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick only alongside Eve Thermo in Apple Home",
+      "recommendation": "We recommend the Eve Thermo Control only as a companion to Eve Thermo, because it measures temperature where you sit and lets you set the target there instead of at the radiator. We would not buy it as a standalone thermostat or for non-Eve heating.",
+      "bestFor": [
+        "Eve Thermo owners whose radiator is far from where they sit",
+        "Bedside or desk-side temperature control",
+        "Apple Home heating setups"
+      ],
+      "notFor": [
+        "Standalone thermostat use",
+        "Non-Eve radiator valves or underfloor heating",
+        "Alexa/Google/SmartThings-only homes"
+      ]
+    },
+    "strengths": [
+      "Measures and controls from the spot that matters",
+      "E-ink display, rechargeable via USB-C",
+      "Direct Matter communication with Eve Thermo, no cloud"
+    ],
+    "considerations": [
+      "Useless without a compatible Eve Thermo",
+      "Apple Home hub with Thread required",
+      "Generation check needed on existing Eve Thermo"
+    ],
+    "faqs": [
+      {
+        "question": "Does it work on its own?",
+        "answer": "No. It requires a compatible Eve Thermo; it is a sensor and controller, not a valve."
+      },
+      {
+        "question": "Which Eve Thermo generations work?",
+        "answer": "4th generation upgraded to Matter, or 5th generation, per Eve."
+      },
+      {
+        "question": "How is it powered?",
+        "answer": "Integrated rechargeable battery, charged via USB-C."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Display",
+        "value": "E-Ink 320 x 320 pixels"
+      },
+      {
+        "label": "Accuracy",
+        "value": "Typical \u00b10.3\u00b0C, \u00b13% humidity"
+      },
+      {
+        "label": "Operating range",
+        "value": "0-50\u00b0C, 5-95% humidity"
+      },
+      {
+        "label": "Power",
+        "value": "Integrated rechargeable battery, USB-C charging (5V, 500mA minimum recommended)"
+      },
+      {
+        "label": "Wireless connection",
+        "value": "Thread (Matter)"
+      },
+      {
+        "label": "Dimensions",
+        "value": "54 x 54 x 19 mm"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Eve Thermo Control official product page",
+        "url": "https://www.evehome.com/en/eve-thermo-control",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.evehome.com/sites/default/files/2023-11/boxshot-eve-thermo-control.png",
+      "alt": "Eve Thermo Control",
+      "sourceUrl": "https://www.evehome.com/en/eve-thermo-control"
+    }
+  },
+  {
+    "slug": "eve-thermostat",
+    "title": "Eve Thermostat",
+    "brandSlug": "eve",
+    "productTypeSlug": "smart-thermostat",
+    "modelNumber": null,
+    "summary": "We recommend the Eve Thermostat for water-based underfloor heating where its wiring and load limits match, because it combines Matter over Thread, a clear display and silent Triac switching. We would not choose it without an electrician confirming the existing thermostat wiring first.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings",
+      "home-assistant"
+    ],
+    "protocols": [
+      "Thread",
+      "Matter"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "For water-based underfloor heating; boiler/heat-pump support and actuator compatibility beyond Eve's stated relay/Triac loads are Unknown. European 95 x 95 mm wall format: no GB/US availability is evidenced here, and regional electrical variants must be checked before buying. Compatibility with unlisted platforms and devices is Unknown and should not be assumed.",
+    "setupRequirements": [
+      "Water-based underfloor heating with compatible wiring",
+      "Compatible Matter controller with Thread Border Router",
+      "Qualified electrician for installation",
+      "iPhone/iPad or Android device (8.1 or later)"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for Matter underfloor-heating control, wiring permitting",
+      "recommendation": "We recommend the Eve Thermostat for water-based underfloor heating where its wiring and load limits match, because it combines Matter over Thread, a clear display and silent Triac switching. We would not choose it without an electrician confirming the existing thermostat wiring first.",
+      "bestFor": [
+        "Water-based underfloor heating, room by room",
+        "Bedrooms where silent switching matters",
+        "Matter homes wanting no cloud or subscription"
+      ],
+      "notFor": [
+        "Radiator-only homes (choose Eve Thermo instead)",
+        "Loads beyond the stated relay/Triac limits",
+        "Anyone unable to verify existing wiring"
+      ]
+    },
+    "strengths": [
+      "Silent Triac switching, plus relay output for actuators",
+      "Large display with touch control and Eco Mode",
+      "Matter over Thread, local operation, no subscription",
+      "0.1\u00b0C stated temperature accuracy"
+    ],
+    "considerations": [
+      "Hardwired: electrician installation",
+      "Load limits must be checked against actuators",
+      "IP20: dry indoor locations only"
+    ],
+    "faqs": [
+      {
+        "question": "Is it for radiators?",
+        "answer": "No. Eve positions it for water-based underfloor heating; Eve Thermo is the radiator valve."
+      },
+      {
+        "question": "Why Triac?",
+        "answer": "Eve states the Triac switches silently without relay clicking, while a relay output can control actuators."
+      },
+      {
+        "question": "Does it need a hub?",
+        "answer": "Yes, a compatible Matter controller with Thread Border Router."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Power supply",
+        "value": "100-240 VAC 50/60 Hz"
+      },
+      {
+        "label": "Relay load",
+        "value": "Max resistive 5A / motor 2A"
+      },
+      {
+        "label": "Triac load",
+        "value": "Max 65mA / 15W"
+      },
+      {
+        "label": "Temperature accuracy",
+        "value": "0.1\u00b0C; 0.5\u00b0C switching differential"
+      },
+      {
+        "label": "Protection rating",
+        "value": "IP20"
+      },
+      {
+        "label": "Wireless connection",
+        "value": "Thread (Matter), BLE for setup"
+      },
+      {
+        "label": "Dimensions",
+        "value": "95 x 95 x 20 mm"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Eve Thermostat official product page",
+        "url": "https://www.evehome.com/en/eve-thermostat",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.evehome.com/sites/default/files/2026-08/boxshot-eve-thermostat-eu.png",
+      "alt": "Eve Thermostat",
+      "sourceUrl": "https://www.evehome.com/en/eve-thermostat"
+    }
+  },
+  {
+    "slug": "eve-aqua",
+    "title": "Eve Aqua",
+    "brandSlug": "eve",
+    "productTypeSlug": "home-automation-device",
+    "modelNumber": null,
+    "summary": "We recommend the Eve Aqua for Apple Home gardens that need scheduled tap watering without a bridge, because up to seven daily watering periods are stored on the device. We would not choose it for Alexa/Google homes or where winter frost storage will be forgotten.",
+    "ecosystems": [
+      "apple-home"
+    ],
+    "protocols": [
+      "Bluetooth",
+      "Thread"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "HomeKit/Apple Home only on Eve's listing; Matter, Alexa, Google Home and SmartThings support is Unknown and no Matter update is stated. Thread use needs HomePod mini or Apple TV 4K (2nd/3rd gen 128GB). Tap thread is 26.5mm / G 3/4 inch; other tap fittings need adapters. No GB/US availability is evidenced here.",
+    "setupRequirements": [
+      "Outdoor tap with G 3/4 inch thread (or adapter)",
+      "iPhone/iPad with latest iOS/iPadOS",
+      "HomePod or Apple TV as home hub for automation/remote control",
+      "Hose or irrigation system within 1-5 bar pressure"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for Apple Home tap watering, frost care permitting",
+      "recommendation": "We recommend the Eve Aqua for Apple Home gardens that need scheduled tap watering without a bridge, because up to seven daily watering periods are stored on the device. We would not choose it for Alexa/Google homes or where winter frost storage will be forgotten.",
+      "bestFor": [
+        "Scheduled sprinkler or drip irrigation from one tap",
+        "Holiday watering with on-device schedules",
+        "Gardena/K\u00e4rcher-style hose systems"
+      ],
+      "notFor": [
+        "Non-Apple smart homes",
+        "Multi-zone irrigation from one unit without a distributor",
+        "Freezing climates where it cannot be removed and stored frost-free"
+      ]
+    },
+    "strengths": [
+      "Up to 7 watering periods per day, stored on device",
+      "Auto shut-off after manual watering",
+      "Water consumption calculation in Eve app",
+      "IPX4 with UV protection, no bridge"
+    ],
+    "considerations": [
+      "Apple Home only; no Matter stated",
+      "Battery powered (2x AA)",
+      "Must be protected from frost"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a bridge?",
+        "answer": "No bridge; Bluetooth and Thread connect via an Apple home hub for automation and remote access."
+      },
+      {
+        "question": "How many schedules?",
+        "answer": "Up to seven individual daily watering periods in the Eve app."
+      },
+      {
+        "question": "Can it stay out in winter?",
+        "answer": "Eve's operating range starts at 4\u00b0C; remove and store frost-free in freezing weather."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Tap thread",
+        "value": "26.5 mm / G 3/4 inch"
+      },
+      {
+        "label": "Operating range",
+        "value": "4-50\u00b0C; pressure 1-5 bar (14.5-72.5 psi)"
+      },
+      {
+        "label": "Protection rating",
+        "value": "IPX4, UV protection"
+      },
+      {
+        "label": "Power",
+        "value": "2x AA replaceable batteries"
+      },
+      {
+        "label": "Wireless connection",
+        "value": "Bluetooth, Thread"
+      },
+      {
+        "label": "Dimensions",
+        "value": "77 x 95 x 128 mm"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Eve Aqua official product page",
+        "url": "https://www.evehome.com/en/eve-aqua",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.evehome.com/sites/default/files/2022-07/220725_Eve_Aqua_shaddow_whitearea%201%20%281%29.png",
+      "alt": "Eve Aqua",
+      "sourceUrl": "https://www.evehome.com/en/eve-aqua"
+    }
+  },
+  {
+    "slug": "eve-weather",
+    "title": "Eve Weather",
+    "brandSlug": "eve",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": null,
+    "summary": "We recommend the Eve Weather for hyperlocal outdoor temperature, humidity and pressure trends in a Matter home, because it adds a 12-hour pressure trend in an IPX4 aluminium housing. Choose an indoor sensor instead if you only need room climate.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings",
+      "home-assistant"
+    ],
+    "protocols": [
+      "Thread",
+      "Matter"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Requires a Matter controller with Thread Border Router (Apple listing names Apple TV 4K/HomePod hubs; other platforms need their own hub). Weather trend and pressure exposure varies by platform, with some data only via the Eve app. No GB/US availability is evidenced here. Compatibility with unlisted platforms and devices is Unknown and should not be assumed.",
+    "setupRequirements": [
+      "Compatible Matter controller with Thread Border Router",
+      "Sheltered outdoor or indoor mounting spot",
+      "Eve app for history and pressure calibration"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for Matter outdoor climate and pressure trend",
+      "recommendation": "We recommend the Eve Weather for hyperlocal outdoor temperature, humidity and pressure trends in a Matter home, because it adds a 12-hour pressure trend in an IPX4 aluminium housing. Choose an indoor sensor instead if you only need room climate.",
+      "bestFor": [
+        "Patio/garden temperature and humidity automations",
+        "Frost warnings and blind/heating automations",
+        "Pressure-trend weather awareness at home"
+      ],
+      "notFor": [
+        "Indoor air-quality (VOC/CO2) monitoring",
+        "Homes with no Thread Border Router",
+        "Anyone expecting a forecast service rather than local trend"
+      ]
+    },
+    "strengths": [
+      "Temperature, humidity and barometric pressure in one sensor",
+      "12-hour weather trend on display",
+      "IPX4 anodised aluminium housing",
+      "Matter over Thread"
+    ],
+    "considerations": [
+      "Thread hub required",
+      "Some features are Eve-app/Apple only",
+      "Replaceable CR2450 battery"
+    ],
+    "faqs": [
+      {
+        "question": "What does it measure?",
+        "answer": "Temperature, humidity and barometric pressure, with a 12-hour weather trend from pressure changes."
+      },
+      {
+        "question": "Can it live outdoors?",
+        "answer": "Yes, IPX4 water resistance; mount it sheltered on a patio wall, table or gazebo."
+      },
+      {
+        "question": "Does it need a hub?",
+        "answer": "Yes, a Matter controller with Thread Border Router for your platform."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Operating range",
+        "value": "-18 to 55\u00b0C, 0-100% humidity, 260-1260 mbar"
+      },
+      {
+        "label": "Accuracy",
+        "value": "\u00b10.3\u00b0C, \u00b13% humidity, \u00b11 mbar"
+      },
+      {
+        "label": "Protection rating",
+        "value": "IPX4"
+      },
+      {
+        "label": "Power",
+        "value": "CR2450 replaceable battery"
+      },
+      {
+        "label": "Wireless connection",
+        "value": "Thread (Matter)"
+      },
+      {
+        "label": "Dimensions",
+        "value": "54 x 54 x 16 mm"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Eve Weather official product page",
+        "url": "https://www.evehome.com/en/eve-weather",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.evehome.com/sites/default/files/2024-06/eve-weather-matter-boxshot.png",
+      "alt": "Eve Weather",
+      "sourceUrl": "https://www.evehome.com/en/eve-weather"
+    }
+  },
+  {
+    "slug": "eve-room",
+    "title": "Eve Room",
+    "brandSlug": "eve",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": null,
+    "summary": "We would only recommend the Eve Room to existing Apple Home users who find remaining stock, because its VOC, temperature and humidity sensing with an e-ink display is capable but Eve no longer lists it as a current product page and no Matter update is stated. For a new purchase, we would choose a current Matter air-quality sensor instead.",
+    "ecosystems": [
+      "apple-home"
+    ],
+    "protocols": [
+      "Bluetooth",
+      "Thread"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Apple Home/HomeKit only; Matter, Alexa, Google Home and SmartThings support is Unknown and no Matter update is stated. Eve's product URL now redirects to the Eve homepage, so current availability is Unknown; no GB/US availability is evidenced here.",
+    "setupRequirements": [
+      "iPhone/iPad with latest iOS/iPadOS",
+      "HomePod or Apple TV (4th gen or later) for automation/remote access",
+      "USB charging (Micro-USB)"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Only for Apple Home users who find remaining stock",
+      "recommendation": "We would only recommend the Eve Room to existing Apple Home users who find remaining stock, because its VOC, temperature and humidity sensing with an e-ink display is capable but Eve no longer lists it as a current product page and no Matter update is stated. For a new purchase, we would choose a current Matter air-quality sensor instead.",
+      "bestFor": [
+        "Apple Home VOC/temperature/humidity history",
+        "Ventilation reminders from VOC readings",
+        "Wireless placement with e-ink display"
+      ],
+      "notFor": [
+        "New Matter-first purchases",
+        "Alexa/Google/SmartThings homes",
+        "Anyone needing CO2 or particulate (PM) sensing"
+      ]
+    },
+    "strengths": [
+      "VOC, temperature and humidity in one compact sensor",
+      "High-contrast e-ink display",
+      "Rechargeable, 6+ weeks stated battery life",
+      "Bluetooth and Thread, no bridge"
+    ],
+    "considerations": [
+      "No Matter stated; Apple Home only",
+      "Product page no longer live on evehome.com",
+      "Micro-USB charging",
+      "VOC is not CO2 or PM2.5"
+    ],
+    "faqs": [
+      {
+        "question": "Does it measure CO2?",
+        "answer": "No. Eve lists VOC concentration, temperature and humidity."
+      },
+      {
+        "question": "Does it support Matter?",
+        "answer": "No Matter support is stated; it is a HomeKit accessory with Bluetooth and Thread."
+      },
+      {
+        "question": "Is it still sold?",
+        "answer": "Eve's Eve Room URL redirects to the homepage, so treat availability as Unknown and check before buying."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Measures",
+        "value": "VOC concentration, temperature, humidity"
+      },
+      {
+        "label": "Operating range",
+        "value": "0-50\u00b0C, 5-95% humidity"
+      },
+      {
+        "label": "Accuracy",
+        "value": "Typical \u00b10.3\u00b0C, \u00b13% humidity"
+      },
+      {
+        "label": "Power",
+        "value": "Integrated rechargeable battery, 6+ weeks stated; Micro-USB charging"
+      },
+      {
+        "label": "Display",
+        "value": "E-ink 200 x 200 pixels"
+      },
+      {
+        "label": "Wireless connection",
+        "value": "Bluetooth Low Energy, Thread"
+      },
+      {
+        "label": "Dimensions",
+        "value": "54 x 54 x 15 mm"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Eve Room official product page (now redirects to Eve homepage)",
+        "url": "https://www.evehome.com/en/eve-room",
+        "official": true
+      },
+      {
+        "title": "Eve product overview (official PDF)",
+        "url": "https://www.evehome.com/sites/default/files/inline-files/Eve-Product-Overview-NA_0.pdf",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.evehome.com/sites/default/files/2021-11/EVE%20ROOM%2021166%20Solutionshot%20Eve%20Room_Website_US_EN.jpg",
+      "alt": "Eve Room",
+      "sourceUrl": "https://www.evehome.com/en/eve-room"
+    }
+  },
+  {
+    "slug": "eve-cam",
+    "title": "Eve Cam",
+    "brandSlug": "eve",
+    "productTypeSlug": "security-camera",
+    "modelNumber": null,
+    "summary": "We recommend the Eve Cam for Apple Home users who want indoor HomeKit Secure Video without a camera-vendor cloud, because analysis happens on the home hub and recordings sit in iCloud. We would not choose it outside Apple Home or without an iCloud+ plan.",
+    "ecosystems": [
+      "apple-home"
+    ],
+    "protocols": [
+      "Wi-Fi"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "Apple HomeKit Secure Video only; Matter, Alexa, Google Home and SmartThings support is Unknown. Interchangeable EU/UK/US/AU plug adapters are listed, so buy the regional version for your sockets; GB availability is evidenced, other countries should be checked.",
+    "setupRequirements": [
+      "iPhone/iPad with latest iOS/iPadOS",
+      "HomePod or Apple TV (4th gen or later) as home hub",
+      "2.4/5GHz Wi-Fi network",
+      "iCloud+ plan (50GB or higher) for HomeKit Secure Video"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for indoor HomeKit Secure Video",
+      "recommendation": "We recommend the Eve Cam for Apple Home users who want indoor HomeKit Secure Video without a camera-vendor cloud, because analysis happens on the home hub and recordings sit in iCloud. We would not choose it outside Apple Home or without an iCloud+ plan.",
+      "bestFor": [
+        "Apple Home indoor monitoring with iCloud recording",
+        "Privacy-first homes avoiding vendor clouds",
+        "Flexible shelf or magnetic wall placement"
+      ],
+      "notFor": [
+        "Non-Apple smart homes",
+        "Anyone wanting local SD-card recording",
+        "Outdoor use"
+      ]
+    },
+    "strengths": [
+      "1080p with 150\u00b0 field of view and night vision to 5m",
+      "People/pet/vehicle detection via home hub",
+      "Two-way talk and visible status LED",
+      "360\u00b0 x 180\u00b0 magnetic-base adjustment"
+    ],
+    "considerations": [
+      "iCloud+ required for recording (not included)",
+      "1080p/24fps only",
+      "USB mains power, not battery"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need iCloud+?",
+        "answer": "Yes for HomeKit Secure Video recording; Eve lists 50GB iCloud+ or higher, with 10-day history."
+      },
+      {
+        "question": "Does it work with Alexa or Google Home?",
+        "answer": "No such support is stated; it is built exclusively for Apple HomeKit Secure Video."
+      },
+      {
+        "question": "How is it powered?",
+        "answer": "USB power supply (5V, 1A max) with a 220cm cable and interchangeable plug adapters."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Video",
+        "value": "1080p/24fps H.264, 150\u00b0 field of view"
+      },
+      {
+        "label": "Night vision",
+        "value": "Up to 5m"
+      },
+      {
+        "label": "Wireless connection",
+        "value": "Wi-Fi 2.4/5GHz 802.11a/b/g/n"
+      },
+      {
+        "label": "Power",
+        "value": "5V, 1A max via USB"
+      },
+      {
+        "label": "Dimensions",
+        "value": "122 x 65 x 60 mm"
+      },
+      {
+        "label": "Plug variants",
+        "value": "EU Type E/F, UK Type G, US/Canada Type A/B, AU Type I adapters listed"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Eve Cam official product page",
+        "url": "https://www.evehome.com/en/eve-cam",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.evehome.com/sites/default/files/2023-09/230721_Eve_Cam_2300.png",
+      "alt": "Eve Cam",
+      "sourceUrl": "https://www.evehome.com/en/eve-cam"
+    }
+  },
+  {
+    "slug": "eve-outdoor-cam",
+    "title": "Eve Outdoor Cam",
+    "brandSlug": "eve",
+    "productTypeSlug": "security-camera",
+    "modelNumber": null,
+    "summary": "We recommend the Eve Outdoor Cam where an existing outdoor light fitting can be replaced and Apple Home is the platform, because it combines HomeKit Secure Video, a dimmable floodlight and IP55 hardwired reliability. We would not choose it for battery-only or non-Apple installations.",
+    "ecosystems": [
+      "apple-home"
+    ],
+    "protocols": [
+      "Wi-Fi"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Apple HomeKit Secure Video only; Matter, Alexa, Google Home and SmartThings support is Unknown. Requires AC power with neutral and ground; North American junction-box installs need the adapter plate Eve mentions. No GB/US availability is evidenced here, so check the regional electrical variant before buying.",
+    "setupRequirements": [
+      "Hardwired AC supply with neutral and ground",
+      "HomePod or Apple TV (4th gen or later) as home hub",
+      "2.4GHz Wi-Fi network",
+      "iCloud+ plan (50GB or higher) for recording",
+      "Qualified electrician if unsure"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick to replace an outdoor light in Apple Home",
+      "recommendation": "We recommend the Eve Outdoor Cam where an existing outdoor light fitting can be replaced and Apple Home is the platform, because it combines HomeKit Secure Video, a dimmable floodlight and IP55 hardwired reliability. We would not choose it for battery-only or non-Apple installations.",
+      "bestFor": [
+        "Doorstep/patio floodlight plus camera in one fitting",
+        "Apple Home package/person/pet/vehicle alerts",
+        "Hardwired reliability over battery cameras"
+      ],
+      "notFor": [
+        "Rentals or no-neutral/no-ground wiring",
+        "Non-Apple smart homes",
+        "Anyone wanting pan/tilt or local recording"
+      ]
+    },
+    "strengths": [
+      "1080p, 157\u00b0 field of view, infrared night vision",
+      "Dimmable floodlight with light boost",
+      "IP55 metal enclosure, three-axis adjustment",
+      "Dedicated motion sensor (100\u00b0, up to 8m stated)"
+    ],
+    "considerations": [
+      "Hardwired installation with neutral and ground",
+      "iCloud+ required for recording",
+      "1080p/24fps only"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need iCloud+?",
+        "answer": "Yes for HomeKit Secure Video recording, with 10-day history in the Home app."
+      },
+      {
+        "question": "Can it run on battery?",
+        "answer": "No. It is hardwired AC 100-240V and requires neutral and ground."
+      },
+      {
+        "question": "Does it replace an outdoor light?",
+        "answer": "Yes, Eve positions it as a replacement for an existing outdoor light, with a built-in floodlight."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Video",
+        "value": "1080p/24fps H.264, 157\u00b0 field of view"
+      },
+      {
+        "label": "Motion detection",
+        "value": "Infrared, 100\u00b0, up to 8m at 2.5m mounting height"
+      },
+      {
+        "label": "Protection rating",
+        "value": "IP55"
+      },
+      {
+        "label": "Power",
+        "value": "AC 100-240V, 50/60Hz, neutral and ground required"
+      },
+      {
+        "label": "Wireless connection",
+        "value": "Wi-Fi 2.4/5GHz 802.11b/g/n"
+      },
+      {
+        "label": "Dimensions",
+        "value": "170 x 65 x 76 mm"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Eve Outdoor Cam official product page",
+        "url": "https://www.evehome.com/en/eve-outdoor-cam",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.evehome.com/sites/default/files/2022-12/Eve_Outdoor_Cam_Boxshot_Black_White.png",
+      "alt": "Eve Outdoor Cam",
+      "sourceUrl": "https://www.evehome.com/en/eve-outdoor-cam"
+    }
+  },
+  {
+    "slug": "eve-water-guard",
+    "title": "Eve Water Guard",
+    "brandSlug": "eve",
+    "productTypeSlug": "leak-detector",
+    "modelNumber": null,
+    "summary": "We recommend the Eve Water Guard for Apple Home leak warning along a run of pipework or appliances, because its 2m sensing cable detects along its full length and extends to 150m with a 100dB siren. We would not rely on it to shut off water, because it only alerts.",
+    "ecosystems": [
+      "apple-home"
+    ],
+    "protocols": [
+      "Bluetooth",
+      "Thread"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "HomeKit/Apple Home only; Matter, Alexa, Google Home and SmartThings support is Unknown and no Matter update is stated. Interchangeable EU/UK/US/AU plug adapters are listed, so use the regional adapter; no GB/US availability is evidenced here.",
+    "setupRequirements": [
+      "Mains socket near the area to monitor",
+      "iPhone/iPad with latest iOS/iPadOS",
+      "HomePod or Apple TV for away-from-home notifications",
+      "Sensing cable routed where leaks would pool"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for Apple Home leak warning along a cable run",
+      "recommendation": "We recommend the Eve Water Guard for Apple Home leak warning along a run of pipework or appliances, because its 2m sensing cable detects along its full length and extends to 150m with a 100dB siren. We would not rely on it to shut off water, because it only alerts.",
+      "bestFor": [
+        "Under-sink, boiler-room and basement leak warning",
+        "Large areas a spot sensor would miss",
+        "Homes wanting a loud local siren plus phone alerts"
+      ],
+      "notFor": [
+        "Automatic water shut-off (it does not close a valve)",
+        "Non-Apple smart homes",
+        "Battery-only locations with no socket"
+      ]
+    },
+    "strengths": [
+      "Full-length 2m sensing cable, extendable to 150m",
+      "100dB siren plus flashing light and notifications",
+      "Mains powered, no battery to die",
+      "Thread router node for other accessories"
+    ],
+    "considerations": [
+      "Detection only, no shut-off",
+      "Apple Home only; no Matter stated",
+      "Extension cables are extra"
+    ],
+    "faqs": [
+      {
+        "question": "Does it shut off the water?",
+        "answer": "No. It alerts with siren, light and notifications; shutting off supply needs a separate valve."
+      },
+      {
+        "question": "How far can the cable run?",
+        "answer": "2m supplied, extendable up to 150m per Eve."
+      },
+      {
+        "question": "Do away alerts need a hub?",
+        "answer": "Yes, notifications away from home require a HomePod or Apple TV home hub."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Sensing cable",
+        "value": "2m supplied, extendable to 150m"
+      },
+      {
+        "label": "Alarm",
+        "value": "100dB siren and visual alert"
+      },
+      {
+        "label": "Power",
+        "value": "100-240V~, 50/60Hz, 50mA"
+      },
+      {
+        "label": "Wireless connection",
+        "value": "Bluetooth, Thread"
+      },
+      {
+        "label": "Dimensions",
+        "value": "65 x 65 x 45 mm excluding plug"
+      },
+      {
+        "label": "Plug variants",
+        "value": "EU, UK, US, AU interchangeable adapters listed"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Eve Water Guard official product page",
+        "url": "https://www.evehome.com/en/eve-water-guard",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.evehome.com/sites/default/files/2022-02/eve-water-guard-productpage-boxshot.png",
+      "alt": "Eve Water Guard",
+      "sourceUrl": "https://www.evehome.com/en/eve-water-guard"
+    }
+  },
+  {
+    "slug": "eve-flare",
+    "title": "Eve Flare",
+    "brandSlug": "eve",
+    "productTypeSlug": "smart-lighting",
+    "modelNumber": null,
+    "summary": "We recommend the Eve Flare as a portable Apple Home mood lamp for balcony, bathroom or bedside, because it is IP65 with wireless charging and 6+ hours of battery light. We would not choose it as a main room light at 90 lumens, or for a Matter-first home today.",
+    "ecosystems": [
+      "apple-home"
+    ],
+    "protocols": [
+      "Bluetooth",
+      "Thread"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "HomeKit/Apple Home only on Eve's listing; Eve states a free Matter firmware update will come at a later date, so current Matter, Alexa, Google Home and SmartThings support is Unknown until that update is confirmed. Charging base input is AC 100-240V; check the regional plug variant. No GB/US availability is evidenced here.",
+    "setupRequirements": [
+      "iPhone/iPad with latest iOS/iPadOS",
+      "HomePod/Apple TV home hub for automation and remote control",
+      "Wireless charging base on mains power"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for portable Apple Home mood light, not main lighting",
+      "recommendation": "We recommend the Eve Flare as a portable Apple Home mood lamp for balcony, bathroom or bedside, because it is IP65 with wireless charging and 6+ hours of battery light. We would not choose it as a main room light at 90 lumens, or for a Matter-first home today.",
+      "bestFor": [
+        "Balcony, garden and bathroom ambience (IP65)",
+        "Carry-and-hang portable colour light",
+        "Apple Home scenes and timers"
+      ],
+      "notFor": [
+        "Main room illumination (90lm)",
+        "Matter/Alexa/Google homes today",
+        "Anyone wanting a fixed ceiling or desk light"
+      ]
+    },
+    "strengths": [
+      "IP65 water resistance with carry-and-hang handle",
+      "6+ hours battery, wireless charging base",
+      "Full colour spectrum via app/Siri",
+      "Bluetooth and Thread"
+    ],
+    "considerations": [
+      "Only 90 lumens",
+      "Matter update is future, not confirmed live",
+      "Apple Home only today"
+    ],
+    "faqs": [
+      {
+        "question": "Is it bright enough for a room?",
+        "answer": "No. At 90 lumens Eve positions it as a mood lamp, not main lighting."
+      },
+      {
+        "question": "Does it support Matter?",
+        "answer": "Eve states a free Matter firmware update at a later date; treat current Matter support as Unknown."
+      },
+      {
+        "question": "How long does the battery last?",
+        "answer": "Eve states 6+ hours, recharged on the wireless charging base."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Light output",
+        "value": "90lm built-in LED"
+      },
+      {
+        "label": "Battery",
+        "value": "6+ hours stated, wireless charging"
+      },
+      {
+        "label": "Charging input",
+        "value": "AC 100-240V, 50/60Hz"
+      },
+      {
+        "label": "Protection rating",
+        "value": "IP65"
+      },
+      {
+        "label": "Operating range",
+        "value": "0-40\u00b0C, 0-80% humidity"
+      },
+      {
+        "label": "Wireless connection",
+        "value": "Bluetooth Low Energy, Thread"
+      },
+      {
+        "label": "Dimensions",
+        "value": "\u00d825cm"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Eve Flare official product page",
+        "url": "https://www.evehome.com/en/eve-flare",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.evehome.com/sites/default/files/2023-05/eve-flare-box.png",
+      "alt": "Eve Flare",
+      "sourceUrl": "https://www.evehome.com/en/eve-flare"
+    }
+  },
+  {
+    "slug": "eve-light-strip",
+    "title": "Eve Light Strip",
+    "brandSlug": "eve",
+    "productTypeSlug": "smart-lighting",
+    "modelNumber": null,
+    "summary": "We would only recommend the Eve Light Strip to Apple Home users who find remaining stock at a sensible price, because its 1800-lumen output and Adaptive Lighting remain strong but Eve no longer lists a live product page for it. For a new strip, we would choose a current Matter model instead.",
+    "ecosystems": [
+      "apple-home"
+    ],
+    "protocols": [
+      "Wi-Fi"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Apple Home/HomeKit over 2.4GHz Wi-Fi only; Matter, Alexa, Google Home and SmartThings support is Unknown. Eve's product URL now redirects to the Eve homepage, so current availability is Unknown; US availability was previously evidenced, other regions should be checked, including the regional plug variant.",
+    "setupRequirements": [
+      "iPhone/iPad with latest iOS/iPadOS",
+      "2.4GHz Wi-Fi network",
+      "HomePod or Apple TV (4th gen or later) for automation, remote access and Adaptive Lighting",
+      "Mains socket for the power supply"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Only for Apple Home users who find remaining stock",
+      "recommendation": "We would only recommend the Eve Light Strip to Apple Home users who find remaining stock at a sensible price, because its 1800-lumen output and Adaptive Lighting remain strong but Eve no longer lists a live product page for it. For a new strip, we would choose a current Matter model instead.",
+      "bestFor": [
+        "Bright Apple Home accent or whole-room ambience",
+        "Adaptive Lighting through the day",
+        "Cut-to-length cabinet/shelf lighting"
+      ],
+      "notFor": [
+        "Matter/Alexa/Google homes",
+        "Addressable multi-colour effects (single colour at a time)",
+        "Anyone needing current-model support certainty"
+      ]
+    },
+    "strengths": [
+      "1800lm over 2m (900lm/m at 4200K stated)",
+      "Triple-diode full-spectrum white and colour",
+      "Cut at 30cm intervals, extendable to 10m",
+      "No bridge, direct Wi-Fi"
+    ],
+    "considerations": [
+      "No Matter stated; Apple Home only",
+      "Product page no longer live on evehome.com",
+      "2.4GHz Wi-Fi only",
+      "Extensions are separate purchases"
+    ],
+    "faqs": [
+      {
+        "question": "Does it support Matter?",
+        "answer": "No Matter support is stated; it is a HomeKit Wi-Fi strip."
+      },
+      {
+        "question": "Can it be cut or extended?",
+        "answer": "Yes: cut at 30cm intervals or extend to 10m with 2m extension strips."
+      },
+      {
+        "question": "Is it still sold?",
+        "answer": "Eve's Eve Light Strip URL redirects to the homepage, so treat availability as Unknown."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Length",
+        "value": "2m, extendable to 10m; cut at 30cm intervals"
+      },
+      {
+        "label": "Light output",
+        "value": "1800lm (900lm per metre at 4200K)"
+      },
+      {
+        "label": "LED architecture",
+        "value": "Triple-diode, full-spectrum white and colour"
+      },
+      {
+        "label": "Power",
+        "value": "Input AC 100-240V 50/60Hz; output DC 24V, 24W"
+      },
+      {
+        "label": "Wireless connection",
+        "value": "Wi-Fi 2.4GHz 802.11b/g/n"
+      },
+      {
+        "label": "Strip profile",
+        "value": "15 x 4mm approx. (0.59 x 0.16 in)"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Eve Light Strip official product page (now redirects to Eve homepage)",
+        "url": "https://www.evehome.com/en/eve-light-strip",
+        "official": true
+      },
+      {
+        "title": "Eve official announcement (IFA 2018)",
+        "url": "https://www.evehome.com/en-us/node/1518",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0671/8606/5634/files/Eve_Light_Strip_Solution_Web_EN_2.png?v=1746546872",
+      "alt": "Eve Light Strip",
+      "sourceUrl": "https://www.evehome.com/en/eve-light-strip"
+    }
+  },
+  {
+    "slug": "eve-light-switch",
+    "title": "Eve Light Switch",
+    "brandSlug": "eve",
+    "productTypeSlug": "smart-switch",
+    "modelNumber": null,
+    "summary": "We recommend the Eve Light Switch where the regional version matches your wiring, because it makes existing lights smart without changing bulbs and stores schedules on the switch. The regional split is decisive: the US version is Matter over Thread, the European version is HomeKit over Thread, so we would not buy across regions.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings",
+      "home-assistant"
+    ],
+    "protocols": [
+      "Thread",
+      "Matter",
+      "Bluetooth"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "US version: Matter over Thread, 120VAC, single-pole/3-way, neutral required. European version: HomeKit over Thread, 230V, 55mm frame format, neutral required. GB availability is not evidenced (UK switch format differs), so do not assume the European version suits UK wiring/boxes. Compatibility with unlisted loads and wiring is Unknown.",
+    "setupRequirements": [
+      "Neutral wire in the switch box",
+      "Compatible hub for your regional version (Matter controller/Thread Border Router for US; Apple home hub for EU)",
+      "Qualified electrician if unsure",
+      "Dry indoor location, copper/copper-clad wire"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick only in the correct regional version",
+      "recommendation": "We recommend the Eve Light Switch where the regional version matches your wiring, because it makes existing lights smart without changing bulbs and stores schedules on the switch. The regional split is decisive: the US version is Matter over Thread, the European version is HomeKit over Thread, so we would not buy across regions.",
+      "bestFor": [
+        "Making existing ceiling lights smart in place",
+        "On-device schedules independent of hub/internet",
+        "Thread router node for other accessories"
+      ],
+      "notFor": [
+        "No-neutral switch boxes",
+        "Cross-region imports",
+        "Dimming (it switches, it does not dim)"
+      ]
+    },
+    "strengths": [
+      "Schedules stored on the switch",
+      "Single-pole and 3-way (US) / multi-switch input (EU)",
+      "Thread routing strengthens the mesh",
+      "No bulb replacement needed"
+    ],
+    "considerations": [
+      "Regional versions differ in protocol, voltage and format",
+      "Neutral wire required",
+      "Existing switch plates/frames may not fit"
+    ],
+    "faqs": [
+      {
+        "question": "Does it dim?",
+        "answer": "No. It switches lights on/off; choose Eve Dimmer Switch (US/Canada) for dimming."
+      },
+      {
+        "question": "US or European version?",
+        "answer": "Buy your region's version: US is Matter/120V, European is HomeKit/230V with a 55mm format."
+      },
+      {
+        "question": "Is a neutral wire needed?",
+        "answer": "Yes, Eve requires a neutral wire for both versions."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "US version power",
+        "value": "120VAC 50/60Hz, min 3W, max 1800W/15A resistive, 600W/5A incandescent"
+      },
+      {
+        "label": "EU version power",
+        "value": "230V~ 50/60Hz, max 5A/1150W"
+      },
+      {
+        "label": "Wireless connection",
+        "value": "Thread (US: Matter; EU: HomeKit), Bluetooth (EU)"
+      },
+      {
+        "label": "US dimensions",
+        "value": "120 x 75 x 45mm"
+      },
+      {
+        "label": "EU dimensions",
+        "value": "85 x 85 x 41mm, 55mm switch plate"
+      },
+      {
+        "label": "Wiring",
+        "value": "Neutral required; dry indoor, copper/copper-clad wire"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Eve Light Switch official product page",
+        "url": "https://www.evehome.com/en/eve-light-switch",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.evehome.com/sites/default/files/2024-09/eve-light-switch-us-matter-box.png",
+      "alt": "Eve Light Switch",
+      "sourceUrl": "https://www.evehome.com/en/eve-light-switch"
+    }
+  },
+  {
+    "slug": "eve-dimmer-switch",
+    "title": "Eve Dimmer Switch",
+    "brandSlug": "eve",
+    "productTypeSlug": "smart-dimmer",
+    "modelNumber": null,
+    "summary": "We recommend the Eve Dimmer Switch for US/Canada Matter homes with dimmable lights and a neutral wire, because it dims precisely over Thread without smart bulbs. We would not choose it for GB/EU wiring, non-dimmable loads or smart bulbs that need constant power.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings",
+      "home-assistant"
+    ],
+    "protocols": [
+      "Thread",
+      "Matter"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "US/Canada 120VAC 60Hz model only on Eve's listing; GB/EU electrical variants are not evidenced and compatibility is Unknown. Light source must be marked dimmable; feature exposure varies by platform.",
+    "setupRequirements": [
+      "Neutral wire and single-pole switch box",
+      "Dimmable LED/halogen/MLV load within stated limits",
+      "Compatible Matter controller with Thread Border Router",
+      "Qualified electrician if unsure"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for US/Canada Matter dimming, neutral permitting",
+      "recommendation": "We recommend the Eve Dimmer Switch for US/Canada Matter homes with dimmable lights and a neutral wire, because it dims precisely over Thread without smart bulbs. We would not choose it for GB/EU wiring, non-dimmable loads or smart bulbs that need constant power.",
+      "bestFor": [
+        "Dimmable ceiling lights without smart bulbs",
+        "Flicker-free dimming setup via Eve app",
+        "Matter homes wanting wall control plus automations"
+      ],
+      "notFor": [
+        "GB/EU 230V wiring",
+        "No-neutral boxes",
+        "Non-dimmable or smart-bulb loads"
+      ]
+    },
+    "strengths": [
+      "Hybrid touch/rocker precise dimming",
+      "Eve app alignment to the light's dimming characteristics",
+      "Thread router node",
+      "On-device schedules and statistics via Eve app"
+    ],
+    "considerations": [
+      "120V North American model only",
+      "Neutral required, single-pole replacement",
+      "Load limits: 150W LED maximum"
+    ],
+    "faqs": [
+      {
+        "question": "Can it control a smart bulb?",
+        "answer": "Eve lists this as a check: smart bulbs generally need constant power, so use it with dimmable dumb loads."
+      },
+      {
+        "question": "What loads can it dim?",
+        "answer": "Up to 150W LED, 600W incandescent/halogen, 300VA MLV, minimum 3W, per Eve."
+      },
+      {
+        "question": "Is there a UK/EU version?",
+        "answer": "None is evidenced on Eve's listing; treat GB/EU compatibility as Unknown."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Power",
+        "value": "120VAC 60Hz, min 3W"
+      },
+      {
+        "label": "Max load",
+        "value": "150W/1.25A LED; 600W/5A incandescent/halogen; 300VA MLV"
+      },
+      {
+        "label": "Wireless connection",
+        "value": "Thread (Matter)"
+      },
+      {
+        "label": "Dimensions",
+        "value": "120 x 75 x 45mm"
+      },
+      {
+        "label": "Wiring",
+        "value": "Neutral required, single-pole, dry indoor, copper/copper-clad"
+      },
+      {
+        "label": "Certification",
+        "value": "UL-certified (Eve stated)"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Eve Dimmer Switch official product page",
+        "url": "https://www.evehome.com/en/eve-dimmer-switch",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.evehome.com/sites/default/files/2025-02/boxshot-eve-dimmer-switch.png",
+      "alt": "Eve Dimmer Switch",
+      "sourceUrl": "https://www.evehome.com/en/eve-dimmer-switch"
+    }
+  },
+  {
+    "slug": "eve-energy-strip",
+    "title": "Eve Energy Strip",
+    "brandSlug": "eve",
+    "productTypeSlug": "smart-plug",
+    "modelNumber": null,
+    "summary": "We recommend the Eve Energy Strip for Apple Home desks and entertainment setups that need three individually controlled outlets with surge protection and energy monitoring. We would not choose it for Matter/Alexa/Google homes, and the regional socket version is decisive.",
+    "ecosystems": [
+      "apple-home"
+    ],
+    "protocols": [
+      "Wi-Fi"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "HomeKit/Apple Home over 2.4GHz Wi-Fi only; Matter, Alexa, Google Home and SmartThings support is Unknown. Europe (230V, Type E/F) and US/Canada (120V, Type B) versions differ; GB Type G availability is not evidenced, so do not assume a UK version.",
+    "setupRequirements": [
+      "iPhone/iPad with latest iOS/iPadOS",
+      "2.4GHz Wi-Fi network",
+      "HomePod or Apple TV (4th gen or later) for automation/remote access",
+      "Regional socket version matching your plugs"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for Apple Home triple-outlet control, region permitting",
+      "recommendation": "We recommend the Eve Energy Strip for Apple Home desks and entertainment setups that need three individually controlled outlets with surge protection and energy monitoring. We would not choose it for Matter/Alexa/Google homes, and the regional socket version is decisive.",
+      "bestFor": [
+        "Entertainment setups switched outlet by outlet",
+        "Energy monitoring with projected cost in Eve app",
+        "Surge/overcurrent protection for electronics"
+      ],
+      "notFor": [
+        "Matter/Alexa/Google homes",
+        "UK Type G sockets (not evidenced)",
+        "High loads beyond the regional rating"
+      ]
+    },
+    "strengths": [
+      "Three individually controlled outlets",
+      "Built-in schedules, child lock",
+      "Surge protection stated at 30,000A",
+      "Aluminium frame, 190cm cable, spaced 90\u00b0 outlets"
+    ],
+    "considerations": [
+      "Apple Home only; no Matter stated",
+      "Regional versions are not interchangeable",
+      "Standby consumption under 2W stated"
+    ],
+    "faqs": [
+      {
+        "question": "Does it support Matter?",
+        "answer": "No Matter support is stated; it is a HomeKit Wi-Fi accessory."
+      },
+      {
+        "question": "Can outlets be controlled separately?",
+        "answer": "Yes, each of the three outlets can be controlled individually or together."
+      },
+      {
+        "question": "Which version for the UK?",
+        "answer": "Eve lists Europe Type E/F and US/Canada Type B versions; a UK Type G version is not evidenced."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Europe version",
+        "value": "AC 230V 50Hz, max 16A/3680W, Type E/F sockets"
+      },
+      {
+        "label": "US/Canada version",
+        "value": "AC 120V 60Hz, max 15A/1800W, Type B sockets"
+      },
+      {
+        "label": "Surge protection",
+        "value": "30,000A stated"
+      },
+      {
+        "label": "Wireless connection",
+        "value": "Wi-Fi 2.4GHz 802.11b/g/n"
+      },
+      {
+        "label": "Dimensions",
+        "value": "EU 40 x 70 x 280mm; US 36 x 66 x 275mm; 190cm cable"
+      },
+      {
+        "label": "Standby",
+        "value": "Under 2W stated"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Eve Energy Strip official product page",
+        "url": "https://www.evehome.com/en/eve-energy-strip",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.evehome.com/sites/default/files/2019-09/eve-energy-strip-eu-box-min.png",
+      "alt": "Eve Energy Strip",
+      "sourceUrl": "https://www.evehome.com/en/eve-energy-strip"
+    }
+  },
+  {
+    "slug": "eve-energy-outlet",
+    "title": "Eve Energy Outlet",
+    "brandSlug": "eve",
+    "productTypeSlug": "smart-plug",
+    "modelNumber": null,
+    "summary": "We recommend the Eve Energy Outlet for US/Canada Matter homes that want two individually controlled in-wall outlets with power metering and no plug-in adapter. We would not choose it for GB/EU sockets or boxes without line, neutral and ground.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings",
+      "home-assistant"
+    ],
+    "protocols": [
+      "Thread",
+      "Matter"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "US/Canada 120V model only; GB/EU variants are not evidenced and compatibility is Unknown. Energy monitoring exposure varies by platform (Eve app via Apple Home; SmartThings Energy). Compatibility with unlisted loads is Unknown.",
+    "setupRequirements": [
+      "Interior wall box with line, neutral and ground",
+      "Compatible Matter controller with Thread Border Router",
+      "Qualified electrician if unsure",
+      "Dry indoor location, copper/copper-clad wire"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for US/Canada in-wall Matter outlets",
+      "recommendation": "We recommend the Eve Energy Outlet for US/Canada Matter homes that want two individually controlled in-wall outlets with power metering and no plug-in adapter. We would not choose it for GB/EU sockets or boxes without line, neutral and ground.",
+      "bestFor": [
+        "Clean in-wall control without smart plugs",
+        "Per-outlet schedules and power metering",
+        "Thread routing from a mains-powered device"
+      ],
+      "notFor": [
+        "GB/EU socket formats",
+        "Boxes without neutral or ground",
+        "Loads beyond stated resistive/LED/motor limits"
+      ]
+    },
+    "strengths": [
+      "Two individually controlled outlets",
+      "Power metering and on-device schedules",
+      "UL-certified, Thread router node",
+      "Child lock and adjustable status LEDs"
+    ],
+    "considerations": [
+      "North American format and voltage only",
+      "Hardwired installation",
+      "Metering display depends on platform"
+    ],
+    "faqs": [
+      {
+        "question": "Can the two outlets be controlled individually?",
+        "answer": "Yes, Eve lists individual control of both outlets."
+      },
+      {
+        "question": "What wiring is needed?",
+        "answer": "An interior wall box with line, neutral and ground wires."
+      },
+      {
+        "question": "Is there a UK/EU version?",
+        "answer": "None is evidenced; Eve lists a US/Canada 120V model only."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Power",
+        "value": "US/Canada AC 120V 60Hz, max 15A/1800W"
+      },
+      {
+        "label": "Load limits",
+        "value": "Resistive 15A/1800W; incandescent 10A/1200W; LED 5A/600W; motor 1/2HP"
+      },
+      {
+        "label": "Wireless connection",
+        "value": "Thread (Matter)"
+      },
+      {
+        "label": "Dimensions",
+        "value": "74.5 x 119.5 x 43mm"
+      },
+      {
+        "label": "Standby",
+        "value": "Under 1W stated"
+      },
+      {
+        "label": "Wiring",
+        "value": "Line, neutral and ground; dry indoor"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Eve Energy Outlet official product page",
+        "url": "https://www.evehome.com/en/eve-energy-outlet",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.evehome.com/sites/default/files/2024-01/Eve-Energy-Outlet-box.png",
+      "alt": "Eve Energy Outlet",
+      "sourceUrl": "https://www.evehome.com/en/eve-energy-outlet"
+    }
+  },
+  {
+    "slug": "eve-energy-outdoor",
+    "title": "Eve Energy Outdoor",
+    "brandSlug": "eve",
+    "productTypeSlug": "smart-plug",
+    "modelNumber": null,
+    "summary": "We recommend the Eve Energy Outdoor for European outdoor sockets that need Matter switching and power metering, because it is IP44 with a cover flap and on-device schedules. We would not choose it for UK Type G or US sockets, where compatibility is not evidenced.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings",
+      "home-assistant"
+    ],
+    "protocols": [
+      "Thread",
+      "Matter"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "220-240V European Type C/E/F plug compatibility only on Eve's listing; UK Type G and US compatibility is Unknown. Power metering is not supported on Alexa/Google Home per Eve. Installation only by an authorised electrician. No GB/US availability is evidenced here.",
+    "setupRequirements": [
+      "Authorised electrician for installation",
+      "220-240V outdoor wiring and Type C/E/F plug loads",
+      "Compatible Matter controller with Thread Border Router"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for European outdoor Matter sockets, electrician permitting",
+      "recommendation": "We recommend the Eve Energy Outdoor for European outdoor sockets that need Matter switching and power metering, because it is IP44 with a cover flap and on-device schedules. We would not choose it for UK Type G or US sockets, where compatibility is not evidenced.",
+      "bestFor": [
+        "Garden lights, pumps and outdoor equipment on schedules",
+        "Balcony solar generation monitoring via Eve app",
+        "IP44 covered outdoor outlet"
+      ],
+      "notFor": [
+        "UK/US socket formats",
+        "DIY installation (electrician required)",
+        "Alexa/Google users wanting power metering"
+      ]
+    },
+    "strengths": [
+      "Matter over Thread with on-device schedules",
+      "Power consumption and generation monitoring (platform-dependent)",
+      "IP44 with protective cover flap",
+      "T\u00dcV-certified (Eve stated)"
+    ],
+    "considerations": [
+      "European plug/voltage format only",
+      "Electrician-only installation",
+      "Metering not on Alexa/Google Home"
+    ],
+    "faqs": [
+      {
+        "question": "Can I install it myself?",
+        "answer": "No. Eve states it may only be connected and commissioned by an authorised electrician."
+      },
+      {
+        "question": "Does metering work everywhere?",
+        "answer": "No. Eve states metering is via Eve app (Apple Home) and SmartThings Energy, not Alexa/Google Home."
+      },
+      {
+        "question": "Will it fit UK plugs?",
+        "answer": "Eve lists Type C, E and F plugs; UK Type G compatibility is Unknown."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Power",
+        "value": "AC 220-240V 50Hz, max 16A/3680W resistive; incandescent max 1A/240W"
+      },
+      {
+        "label": "Protection rating",
+        "value": "IP44"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "-25 to 40\u00b0C"
+      },
+      {
+        "label": "Wireless connection",
+        "value": "Thread (Matter)"
+      },
+      {
+        "label": "Dimensions",
+        "value": "83 x 83 x 67mm"
+      },
+      {
+        "label": "Standby",
+        "value": "0.3W stated"
+      },
+      {
+        "label": "Plug compatibility",
+        "value": "Type C (CEE 7/16), Type F (CEE 7/4), Type E+F (CEE 7/7)"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Eve Energy Outdoor official product page",
+        "url": "https://www.evehome.com/en/eve-energy-outdoor",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.evehome.com/sites/default/files/2024-02/Eve-Energy-Outdoor-box.png",
+      "alt": "Eve Energy Outdoor",
+      "sourceUrl": "https://www.evehome.com/en/eve-energy-outdoor"
+    }
+  },
+  {
+    "slug": "eve-shutter-switch",
+    "title": "Eve Shutter Switch",
+    "brandSlug": "eve",
+    "productTypeSlug": "smart-switch",
+    "modelNumber": null,
+    "summary": "We recommend the Eve Shutter Switch for wired 230V roller shutters, blinds and awnings in a Matter home, because it stores schedules on the switch and adds Adaptive Shading in the Eve app. We would not choose it for battery blinds, US wiring or boxes without a neutral.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings",
+      "home-assistant"
+    ],
+    "protocols": [
+      "Thread",
+      "Matter"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "230V European wall format (85 x 85mm, 55mm frame system); GB/US availability and box compatibility are not evidenced and are Unknown. Adaptive Shading is an Eve app/Apple Home feature. Motor compatibility beyond stated load limits is Unknown.",
+    "setupRequirements": [
+      "Wired 230V shutter/blind/awning motor within load limits",
+      "Neutral wire in the switch box",
+      "Compatible Matter controller with Thread Border Router",
+      "Qualified electrician if unsure"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for wired 230V shutters in Matter homes",
+      "recommendation": "We recommend the Eve Shutter Switch for wired 230V roller shutters, blinds and awnings in a Matter home, because it stores schedules on the switch and adds Adaptive Shading in the Eve app. We would not choose it for battery blinds, US wiring or boxes without a neutral.",
+      "bestFor": [
+        "Roller shutters on schedules and scenes",
+        "Adaptive Shading for summer heat control (Apple Home)",
+        "Holiday presence simulation"
+      ],
+      "notFor": [
+        "Battery or wireless-only blinds",
+        "No-neutral boxes",
+        "US 120V wiring"
+      ]
+    },
+    "strengths": [
+      "On-device schedules independent of hub/internet",
+      "Adaptive Shading by sun position and window orientation",
+      "Thread router node",
+      "Statistics via Eve app"
+    ],
+    "considerations": [
+      "European format/voltage; GB/US fit not evidenced",
+      "Neutral required",
+      "Existing switch plates not compatible"
+    ],
+    "faqs": [
+      {
+        "question": "What motors does it control?",
+        "answer": "Wired 230V roller shutters, blinds and awnings within 750VA / 6A (max 5A per channel) stated limits."
+      },
+      {
+        "question": "What is Adaptive Shading?",
+        "answer": "Eve app programming that adjusts shutters by sun position, location and window orientation (Apple Home)."
+      },
+      {
+        "question": "Is a neutral wire needed?",
+        "answer": "Yes, Eve requires a neutral wire."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Power",
+        "value": "230V~ 50/60Hz"
+      },
+      {
+        "label": "Max load",
+        "value": "750VA; 6A total, max 5A per channel"
+      },
+      {
+        "label": "Wireless connection",
+        "value": "Thread (Matter)"
+      },
+      {
+        "label": "Dimensions",
+        "value": "85 x 85 x 41mm"
+      },
+      {
+        "label": "Wiring",
+        "value": "Neutral required; dry indoor, copper/copper-clad"
+      },
+      {
+        "label": "Frame",
+        "value": "55mm system; existing switch plates not compatible"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Eve Shutter Switch official product page",
+        "url": "https://www.evehome.com/en/eve-shutter-switch",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.evehome.com/sites/default/files/2025-06/boxshot-eve-shutter-switch-matter.png",
+      "alt": "Eve Shutter Switch",
+      "sourceUrl": "https://www.evehome.com/en/eve-shutter-switch"
+    }
+  }
+]

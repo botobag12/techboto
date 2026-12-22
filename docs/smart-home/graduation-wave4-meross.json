@@ -1,0 +1,2065 @@
+[
+  {
+    "slug": "meross-matter-smart-plug-mini-mss115",
+    "title": "Meross Matter Smart Wi-Fi Plug Mini MSS115",
+    "brandSlug": "meross",
+    "productTypeSlug": "smart-plug",
+    "modelNumber": "MSS115",
+    "summary": "We recommend the Meross MSS115 for lamps and small appliances, because Matter over Wi-Fi in a compact plug covers app, schedule and voice switching without a hub. Choose an energy-monitoring plug instead if you need consumption data.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Matter over Wi-Fi",
+      "Wi-Fi 2.4 GHz"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Meross lists Matter with Apple Home, Alexa, Google Home and SmartThings for the US/CA version. Unlisted ecosystems are Unknown. It has no energy monitoring, and loads must stay within 15 A at 120 V; check heater labels before use.",
+    "setupRequirements": [
+      "US/CA outlet, 120 V",
+      "2.4 GHz Wi-Fi network with IPv6",
+      "Matter controller for your ecosystem",
+      "Meross app or ecosystem app for setup"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Meross MSS115 for lamps and small appliances, because Matter over Wi-Fi in a compact plug covers app, schedule and voice switching without a hub. Choose an energy-monitoring plug instead if you need consumption data.",
+      "bestFor": [
+        "Lamps and small appliances on schedules",
+        "Compact plugs that do not block the second outlet",
+        "Matter homes without a hub"
+      ],
+      "notFor": [
+        "Energy monitoring",
+        "Loads above 15 A at 120 V",
+        "Enterprise Wi-Fi networks"
+      ]
+    },
+    "strengths": [
+      "Matter over Wi-Fi, no hub needed",
+      "Compact mini body",
+      "App, schedule and voice switching",
+      "Apple, Alexa, Google and SmartThings listed"
+    ],
+    "considerations": [
+      "No energy monitoring",
+      "US/CA 120 V version only in this listing",
+      "IPv6 required on the network"
+    ],
+    "faqs": [
+      {
+        "question": "Does it measure energy use?",
+        "answer": "No. Meross states this model has no power monitoring; choose a metering plug for consumption data."
+      },
+      {
+        "question": "What load can it switch?",
+        "answer": "Up to 15 A at 120 V for the US/CA version; check the appliance label, especially heaters."
+      },
+      {
+        "question": "Does it need a hub?",
+        "answer": "No. It connects by Matter over 2.4 GHz Wi-Fi to your ecosystem controller."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "MSS115"
+      },
+      {
+        "label": "Version",
+        "value": "US/CA"
+      },
+      {
+        "label": "Input",
+        "value": "120 V AC, 60 Hz"
+      },
+      {
+        "label": "Maximum load",
+        "value": "15 A"
+      },
+      {
+        "label": "Energy monitoring",
+        "value": "None"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Matter over Wi-Fi 2.4 GHz"
+      },
+      {
+        "label": "System requirements",
+        "value": "iOS 16.1+ or Android 8.1+ stated by Meross"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "0-40C"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Meross MSS115 official product page",
+        "url": "https://shop.meross.com/products/matter-smart-plug-mss115-us",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://shop.meross.com/cdn/shop/files/11_56423277-cb7f-4f66-ac6a-218e8d0ba577.png?v=1762132975&width=1000",
+      "alt": "Meross Matter Smart Wi-Fi Plug Mini MSS115",
+      "sourceUrl": "https://shop.meross.com/products/matter-smart-plug-mss115-us"
+    }
+  },
+  {
+    "slug": "meross-matter-smart-presence-sensor-ms600",
+    "title": "Meross Matter Smart Presence Sensor MS600",
+    "brandSlug": "meross",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "MS600",
+    "summary": "We recommend the Meross MS600 for presence-based lighting, because PIR plus 24 GHz mmWave detects both movement and a person sitting still. Choose a battery sensor instead if you cannot run continuous USB power to the mounting point.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Matter over Wi-Fi",
+      "Wi-Fi 2.4 GHz"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "Meross lists Matter with Apple Home, Alexa and Google Home. SmartThings and unlisted ecosystems are Unknown from the product page. Placement, the pet-proof shield and continuous power decide how well stationary detection works.",
+    "setupRequirements": [
+      "Continuous 5 V / 1 A USB-C power, adapter included",
+      "Adhesive mounting position with clear view of the room",
+      "2.4 GHz Wi-Fi network",
+      "Matter controller for your ecosystem"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Meross MS600 for presence-based lighting, because PIR plus 24 GHz mmWave detects both movement and a person sitting still. Choose a battery sensor instead if you cannot run continuous USB power to the mounting point.",
+      "bestFor": [
+        "Lights that stay on while someone sits still",
+        "Rooms where PIR alone times out",
+        "Pet homes using the supplied shield"
+      ],
+      "notFor": [
+        "Battery or wire-free installations",
+        "Enterprise Wi-Fi networks",
+        "Outdoor use"
+      ]
+    },
+    "strengths": [
+      "PIR, mmWave and light sensing together",
+      "Detection to 12 m, stationary presence to 6 m",
+      "Adjustable base, swivels 180 degrees and rotates 360 degrees",
+      "UK and US versions sold"
+    ],
+    "considerations": [
+      "Needs continuous wired power",
+      "SmartThings not listed by Meross",
+      "Placement affects stationary detection"
+    ],
+    "faqs": [
+      {
+        "question": "How far does it detect?",
+        "answer": "Meross states detection up to 12 m and stationary presence up to 6 m."
+      },
+      {
+        "question": "Does it need batteries?",
+        "answer": "No. It is wired, powered by 5 V / 1 A over USB-C with a 1.5 m cable and adapter included."
+      },
+      {
+        "question": "Which ecosystems are listed?",
+        "answer": "Matter with Apple Home, Alexa and Google Home; SmartThings is Unknown."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "MS600"
+      },
+      {
+        "label": "Sensors",
+        "value": "PIR, 24 GHz mmWave radar and light"
+      },
+      {
+        "label": "Detection range",
+        "value": "Up to 12 m; stationary presence to 6 m"
+      },
+      {
+        "label": "Power",
+        "value": "5 V / 1 A USB-C, 1.5 m cable"
+      },
+      {
+        "label": "Dimensions",
+        "value": "75.4 x 34.7 x 38.4 mm"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Wi-Fi 802.11 b/g/n 2.4 GHz, Matter"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "0-40C"
+      },
+      {
+        "label": "Mounting",
+        "value": "Adhesive, adjustable base, pet-proof shield included"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Meross MS600 official product page",
+        "url": "https://shop.meross.com/products/smart-presence-sensor-ms600",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://shop.meross.com/cdn/shop/files/MS600.png?v=1745559782&width=1150",
+      "alt": "Meross Matter Smart Presence Sensor MS600",
+      "sourceUrl": "https://shop.meross.com/products/smart-presence-sensor-ms600"
+    }
+  },
+  {
+    "slug": "meross-smart-garage-door-opener-msg100",
+    "title": "Meross Smart Garage Door Opener MSG100",
+    "brandSlug": "meross",
+    "productTypeSlug": "home-automation-device",
+    "modelNumber": "MSG100",
+    "summary": "We recommend the Meross MSG100 as the broad retrofit choice, because its wired position sensor, alerts and auto-close suit many existing openers. Choose the MSG150 instead for compatible Chamberlain-family Security+ openers, and run Meross's compatibility check before buying either.",
+    "ecosystems": [
+      "apple-home",
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi 2.4 GHz"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "Listings vary: the standard MSG100 and the HomeKit MSG100HK differ, so confirm the exact variant before buying for Apple Home. SmartThings and unlisted ecosystems are Unknown. Some Chamberlain, LiftMaster and Craftsman openers need an accessory or the MSG150.",
+    "setupRequirements": [
+      "Compatibility check for your opener and learn-button colour",
+      "5 V / 1 A adapter, regional variant",
+      "Wired position sensor fitted to the door",
+      "2.4 GHz Wi-Fi network",
+      "Meross app"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Meross MSG100 as the broad retrofit choice, because its wired position sensor, alerts and auto-close suit many existing openers. Choose the MSG150 instead for compatible Chamberlain-family Security+ openers, and run Meross's compatibility check before buying either.",
+      "bestFor": [
+        "Retrofitting one existing garage door",
+        "Open-door and overnight alerts",
+        "Auto-close routines"
+      ],
+      "notFor": [
+        "Openers failing the compatibility check",
+        "Anyone expecting plug-and-play on every Security+ opener",
+        "Controlling more than one door per unit"
+      ]
+    },
+    "strengths": [
+      "Wired high-sensitivity position sensor",
+      "Overtime and overnight alerts",
+      "Auto-close and local control claims by Meross",
+      "US, EU, UK and AU adapter variants"
+    ],
+    "considerations": [
+      "Variant decides Apple Home support",
+      "Accessory may be needed by learn-button colour",
+      "One door per unit"
+    ],
+    "faqs": [
+      {
+        "question": "Will it fit my opener?",
+        "answer": "Run Meross's compatibility check first; some Chamberlain, LiftMaster and Craftsman models need an accessory or the MSG150 instead."
+      },
+      {
+        "question": "Does it support Apple Home?",
+        "answer": "Only the HomeKit variant does, so check whether the listing is MSG100 or MSG100HK before buying."
+      },
+      {
+        "question": "How does it know the door position?",
+        "answer": "A wired position sensor on the door reports open and closed states for alerts and auto-close."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "MSG100 (MSG100HK for HomeKit variant)"
+      },
+      {
+        "label": "Doors controlled",
+        "value": "1"
+      },
+      {
+        "label": "Position sensing",
+        "value": "Wired sensor, 7 m sensor wire"
+      },
+      {
+        "label": "Power",
+        "value": "5 V / 1 A, 1.5 m cord"
+      },
+      {
+        "label": "Dimensions",
+        "value": "9.4 x 4.6 x 2.3 cm"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Wi-Fi 802.11 b/g/n 2.4 GHz"
+      },
+      {
+        "label": "Material",
+        "value": "ABS V0 flame retardant stated by Meross"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "0-40C"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Meross MSG100 official product page",
+        "url": "https://shop.meross.com/products/smart-wifi-garage-door-opener",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://static-file.meross.com/staticfile/image/2022/12/12/zhoulinyue/1622020521818-d34df0c6.webp",
+      "alt": "Meross Smart Garage Door Opener MSG100",
+      "sourceUrl": "https://shop.meross.com/products/smart-wifi-garage-door-opener"
+    }
+  },
+  {
+    "slug": "meross-smart-garage-door-opener-msg150",
+    "title": "Meross Smart Garage Door Opener MSG150",
+    "brandSlug": "meross",
+    "productTypeSlug": "home-automation-device",
+    "modelNumber": "MSG150",
+    "summary": "We recommend the Meross MSG150 specifically for compatible Chamberlain, LiftMaster and Craftsman Security+ 1.0 and 2.0 openers, because it communicates with the opener directly. Choose the MSG100 instead for other brands, and do not buy this for Security+ 3.0.",
+    "ecosystems": [
+      "apple-home",
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi 2.4 GHz"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Meross directs other brands to the MSG100HK. Confirm your learn-button colour and Security+ version first; Security+ 3.0 is not supported. SmartThings and unlisted ecosystems are Unknown, and Apple Home depends on the exact variant listing.",
+    "setupRequirements": [
+      "Chamberlain, LiftMaster or Craftsman Security+ 1.0/2.0 opener",
+      "Learn-button colour check before ordering",
+      "5 V / 1 A adapter",
+      "2.4 GHz Wi-Fi network",
+      "Meross app"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Meross MSG150 specifically for compatible Chamberlain, LiftMaster and Craftsman Security+ 1.0 and 2.0 openers, because it communicates with the opener directly. Choose the MSG100 instead for other brands, and do not buy this for Security+ 3.0.",
+      "bestFor": [
+        "Compatible Chamberlain-family openers",
+        "Installations avoiding a wired door sensor",
+        "App and voice garage control"
+      ],
+      "notFor": [
+        "Other opener brands",
+        "Security+ 3.0 openers",
+        "Anyone skipping the compatibility check"
+      ]
+    },
+    "strengths": [
+      "Built for Security+ 1.0 and 2.0 openers",
+      "Status through opener communication, no wired magnetic sensor normally needed",
+      "App, Alexa and Google control listed",
+      "Apple Home on the HomeKit variant"
+    ],
+    "considerations": [
+      "Narrow brand and protocol fit",
+      "Security+ 3.0 not supported",
+      "Variant decides Apple Home support"
+    ],
+    "faqs": [
+      {
+        "question": "Which openers does it fit?",
+        "answer": "Chamberlain, LiftMaster and Craftsman models with Security+ 1.0 or 2.0, identified by learn-button colour; Security+ 3.0 is not supported."
+      },
+      {
+        "question": "Does it need a wired door sensor?",
+        "answer": "Normally no; it reads door status through communication with the opener, unlike the MSG100."
+      },
+      {
+        "question": "What if my opener is another brand?",
+        "answer": "Meross directs those owners to the MSG100HK instead."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "MSG150"
+      },
+      {
+        "label": "Opener brands",
+        "value": "Chamberlain, LiftMaster, Craftsman"
+      },
+      {
+        "label": "Protocols supported",
+        "value": "Security+ 1.0 and 2.0; not 3.0"
+      },
+      {
+        "label": "Position sensing",
+        "value": "Through opener communication"
+      },
+      {
+        "label": "Power",
+        "value": "5 V / 1 A adapter"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Wi-Fi 2.4 GHz"
+      },
+      {
+        "label": "Control",
+        "value": "Meross app, Alexa, Google Assistant"
+      },
+      {
+        "label": "Doors controlled",
+        "value": "1"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Meross MSG150 official product page",
+        "url": "https://shop.meross.com/products/smart-wifi-garage-door-opener-msg150",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://shop.meross.com/cdn/shop/files/1150x1500-01-2.jpg?v=1762133340&width=1150",
+      "alt": "Meross Smart Garage Door Opener MSG150",
+      "sourceUrl": "https://shop.meross.com/products/smart-wifi-garage-door-opener-msg150"
+    }
+  },
+  {
+    "slug": "meross-smart-temperature-humidity-sensor-ms130h",
+    "title": "Meross Smart Temperature and Humidity Sensor MS130H",
+    "brandSlug": "meross",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "MS130H",
+    "summary": "We recommend the Meross MS130H for data-rich room monitoring, because its large display, light sensing, dew point and exportable history go well beyond a basic sensor. Choose a standalone sensor instead if you do not own or want the required Meross hub.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Matter via Meross hub"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "Meross states installation requires its Matter Smart Hub MS450MA; do not assume the MSH450P substitutes, so hub compatibility beyond MS450MA is Unknown. Apple HomeKit, Alexa, Google Assistant and SmartThings work through the hub.",
+    "setupRequirements": [
+      "Meross Matter Smart Hub MS450MA",
+      "4 AA batteries, included",
+      "Meross app",
+      "Matter controller for your ecosystem"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Meross MS130H for data-rich room monitoring, because its large display, light sensing, dew point and exportable history go well beyond a basic sensor. Choose a standalone sensor instead if you do not own or want the required Meross hub.",
+      "bestFor": [
+        "Rooms where a readable display matters",
+        "Threshold alerts and automations",
+        "Exportable temperature and humidity history"
+      ],
+      "notFor": [
+        "Standalone use without the hub",
+        "Owners of a different Meross hub model",
+        "Outdoor monitoring"
+      ]
+    },
+    "strengths": [
+      "3.7-inch display with temperature, humidity, light, time and date",
+      "Dew point and vapour-pressure difference in the app",
+      "Two customisable buttons",
+      "Up to 3 years on 4 AA batteries, manufacturer-stated"
+    ],
+    "considerations": [
+      "Correct hub model is mandatory",
+      "Accuracy figures not stated on the product page",
+      "Smart features depend on the hub"
+    ],
+    "faqs": [
+      {
+        "question": "Does it work without a hub?",
+        "answer": "No. Meross states the MS450MA Matter Smart Hub is required for installation."
+      },
+      {
+        "question": "What does it measure?",
+        "answer": "Temperature, humidity and light, with dew point and vapour-pressure difference calculated in the Meross app."
+      },
+      {
+        "question": "How long do batteries last?",
+        "answer": "Up to 3 years on the included 4 AA batteries, per Meross."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "MS130H"
+      },
+      {
+        "label": "Display",
+        "value": "3.7-inch"
+      },
+      {
+        "label": "Measures",
+        "value": "Temperature, humidity, light"
+      },
+      {
+        "label": "Calculated values",
+        "value": "Dew point, vapour-pressure difference"
+      },
+      {
+        "label": "Battery",
+        "value": "4 AA included, up to 3 years stated"
+      },
+      {
+        "label": "Data storage",
+        "value": "2 years with export in app stated by Meross"
+      },
+      {
+        "label": "Hub required",
+        "value": "Meross MS450MA"
+      },
+      {
+        "label": "Buttons",
+        "value": "2 customisable top buttons"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Meross MS130H official product page",
+        "url": "https://shop.meross.com/products/temperature-sensor-ms130",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://shop.meross.com/cdn/shop/files/MS130-EU.png?v=1762133170&width=1150",
+      "alt": "Meross Smart Temperature and Humidity Sensor MS130H",
+      "sourceUrl": "https://shop.meross.com/products/temperature-sensor-ms130"
+    }
+  },
+  {
+    "slug": "meross-smart-hygrometer-thermometer-ms120",
+    "title": "Meross Bluetooth 5-in-1 Smart Hygrometer and Thermometer MS120",
+    "brandSlug": "meross",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "MS120",
+    "summary": "We recommend the Meross MS120 for portable and outdoor environmental monitoring, because IP66 protection, a display and five measured values cover greenhouse, cellar and room jobs. Choose another sensor if you own the MSH450 hub, because this model requires the MSH450P.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "home-assistant"
+    ],
+    "protocols": [
+      "Bluetooth",
+      "Matter via MSH450P hub"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "Smart features require the Meross MSH450P hub; Meross states it is not compatible with the MSH450. SmartThings exposure is Unknown. Home Assistant can connect directly by Bluetooth with HACS and an adapter or ESPHome proxy, without the Meross hub.",
+    "setupRequirements": [
+      "MSH450P hub for Meross smart features, or Home Assistant Bluetooth setup",
+      "CR123A battery",
+      "Meross app for hub-based use",
+      "Matter controller for ecosystem exposure"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Meross MS120 for portable and outdoor environmental monitoring, because IP66 protection, a display and five measured values cover greenhouse, cellar and room jobs. Choose another sensor if you own the MSH450 hub, because this model requires the MSH450P.",
+      "bestFor": [
+        "Greenhouses, cellars and outdoor spots",
+        "Home Assistant Bluetooth setups",
+        "Accurate room climate logging"
+      ],
+      "notFor": [
+        "MSH450 hub owners",
+        "Anyone wanting Wi-Fi direct to the sensor",
+        "Indoor-only display-first monitoring"
+      ]
+    },
+    "strengths": [
+      "Temperature, humidity, dew point, absolute humidity and VPD",
+      "IP66 with UV protection, -20C to 60C",
+      "Accuracy stated at plus/minus 0.2C and 2% RH",
+      "Up to 3 years per CR123A battery"
+    ],
+    "considerations": [
+      "Hub model is decisive",
+      "Bluetooth range limits placement",
+      "Export needs the hub"
+    ],
+    "faqs": [
+      {
+        "question": "Which hub does it need?",
+        "answer": "The MSH450P Matter Smart Hub Pro. Meross states it is not compatible with the MSH450."
+      },
+      {
+        "question": "Can Home Assistant use it without the hub?",
+        "answer": "Yes, directly by Bluetooth using HACS with a Bluetooth adapter or ESPHome Bluetooth Proxy."
+      },
+      {
+        "question": "Can it live outdoors?",
+        "answer": "Yes. It is IP66 with UV protection and operates from -20C to 60C."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "MS120"
+      },
+      {
+        "label": "Measures",
+        "value": "Temperature, humidity, dew point, absolute humidity, VPD"
+      },
+      {
+        "label": "Display",
+        "value": "1.9-inch"
+      },
+      {
+        "label": "Accuracy",
+        "value": "Plus/minus 0.2C and 2% RH (manufacturer-stated)"
+      },
+      {
+        "label": "Weather protection",
+        "value": "IP66, UV protection"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "-20C to 60C"
+      },
+      {
+        "label": "Battery",
+        "value": "CR123A, up to 3 years stated"
+      },
+      {
+        "label": "Data",
+        "value": "120 days local, up to 2 years cloud stated by Meross"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Meross MS120 official product page",
+        "url": "https://shop.meross.com/products/matter-hygrometer-and-thermometer-ms120",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://shop.meross.com/cdn/shop/files/preview_images/7921e8e71f1f4622bc9b362f3d05f13a.thumbnail.0000000000.jpg?v=1789380169&width=1920",
+      "alt": "Meross Bluetooth 5-in-1 Smart Hygrometer and Thermometer MS120",
+      "sourceUrl": "https://shop.meross.com/products/matter-hygrometer-and-thermometer-ms120"
+    }
+  },
+  {
+    "slug": "meross-smart-door-window-sensor-ms220",
+    "title": "Meross Bluetooth 3-in-1 Smart Door and Window Sensor MS220",
+    "brandSlug": "meross",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "MS220",
+    "summary": "We recommend the Meross MS220 where a contact sensor should do more, because its button, doorbell mode, vibration sensing and 100 dB buzzer cover entry alerts in one unit. Choose a basic contact sensor instead if you do not own the required MSH450P hub.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "home-assistant"
+    ],
+    "protocols": [
+      "Bluetooth",
+      "Matter via MSH450P hub"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "Smart features require the Meross MSH450P hub; Meross states it is not compatible with the MSH450. SmartThings exposure is Unknown. Home Assistant can connect directly by Bluetooth with HACS and an adapter or ESPHome proxy.",
+    "setupRequirements": [
+      "MSH450P hub for Meross smart features, or Home Assistant Bluetooth setup",
+      "Door or window mounting position",
+      "CR123A battery",
+      "Meross app for hub-based use"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Meross MS220 where a contact sensor should do more, because its button, doorbell mode, vibration sensing and 100 dB buzzer cover entry alerts in one unit. Choose a basic contact sensor instead if you do not own the required MSH450P hub.",
+      "bestFor": [
+        "Entry doors needing alerts and a scene button",
+        "Doorbell-mode notifications",
+        "Forced-entry vibration awareness"
+      ],
+      "notFor": [
+        "MSH450 hub owners",
+        "Silent, minimal contact sensing only",
+        "Anyone wanting Wi-Fi direct to the sensor"
+      ]
+    },
+    "strengths": [
+      "Contact, vibration and button in one sensor",
+      "Buzzer up to 100 dB, mutable",
+      "IP66, -20C to 60C operation",
+      "Up to 3 years per CR123A battery"
+    ],
+    "considerations": [
+      "Hub model is decisive",
+      "Buzzer needs muting for quiet homes",
+      "Bluetooth range limits placement"
+    ],
+    "faqs": [
+      {
+        "question": "Which hub does it need?",
+        "answer": "The MSH450P Matter Smart Hub Pro; Meross states it is not compatible with the MSH450."
+      },
+      {
+        "question": "What does the button do?",
+        "answer": "It can trigger scenes or Home and Away actions, and the sensor also offers a doorbell mode."
+      },
+      {
+        "question": "Can Home Assistant use it directly?",
+        "answer": "Yes, by Bluetooth using HACS with an adapter or ESPHome Bluetooth Proxy, without the Meross hub."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "MS220"
+      },
+      {
+        "label": "Functions",
+        "value": "Door/window contact, vibration, customisable button"
+      },
+      {
+        "label": "Buzzer",
+        "value": "Up to 100 dB, adjustable and mutable"
+      },
+      {
+        "label": "Weather protection",
+        "value": "IP66"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "-20C to 60C"
+      },
+      {
+        "label": "Battery",
+        "value": "CR123A 1700 mAh, up to 3 years stated"
+      },
+      {
+        "label": "Indicator",
+        "value": "LED"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Bluetooth, Matter via MSH450P"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Meross MS220 official product page",
+        "url": "https://shop.meross.com/products/matter-door-sensor-ms220",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://shop.meross.com/cdn/shop/files/1150_9359d498-d1df-42e0-9986-aec4991a77de.jpg?v=1789369923&width=1150",
+      "alt": "Meross Bluetooth 3-in-1 Smart Door and Window Sensor MS220",
+      "sourceUrl": "https://shop.meross.com/products/matter-door-sensor-ms220"
+    }
+  },
+  {
+    "slug": "meross-smart-water-leak-sensor-ms420",
+    "title": "Meross Bluetooth 4-in-1 Smart Water Leak Sensor MS420",
+    "brandSlug": "meross",
+    "productTypeSlug": "leak-detector",
+    "modelNumber": "MS420",
+    "summary": "We recommend the Meross MS420 for under-sink, appliance and tank monitoring, because leak, drip, freeze and water-level detection with an extension probe cover the realistic failure cases. Choose a system with a shutoff valve instead if you need water stopped automatically.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "home-assistant"
+    ],
+    "protocols": [
+      "Bluetooth",
+      "Matter via MSH450P hub"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "Smart features require the Meross MSH450P hub; Meross states it is not compatible with the MSH450. SmartThings exposure is Unknown. Detection alerts only; no automatic water shutoff is claimed. Home Assistant can connect directly by Bluetooth.",
+    "setupRequirements": [
+      "MSH450P hub for Meross smart features, or Home Assistant Bluetooth setup",
+      "Placement at the leak point, extension probe if needed",
+      "CR123A battery",
+      "Meross app for hub-based alerts"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Meross MS420 for under-sink, appliance and tank monitoring, because leak, drip, freeze and water-level detection with an extension probe cover the realistic failure cases. Choose a system with a shutoff valve instead if you need water stopped automatically.",
+      "bestFor": [
+        "Under sinks and behind appliances",
+        "Tank and sump water-level alerts",
+        "Freeze warnings in cold spaces"
+      ],
+      "notFor": [
+        "Automatic water shutoff",
+        "MSH450 hub owners",
+        "Anyone wanting Wi-Fi direct to the sensor"
+      ]
+    },
+    "strengths": [
+      "Leak, rain/drip, freeze and level detection",
+      "Adjustable sensitivity, probe height and delay",
+      "Free 1.5 m extension probe",
+      "IP66, up to 4 years per battery stated"
+    ],
+    "considerations": [
+      "Alerts only, no valve control",
+      "Hub model is decisive",
+      "Bluetooth range limits placement"
+    ],
+    "faqs": [
+      {
+        "question": "Does it shut off the water?",
+        "answer": "No. It detects and alerts; no valve control is claimed, so pair it with a shutoff system if you need automatic stopping."
+      },
+      {
+        "question": "Which hub does it need?",
+        "answer": "The MSH450P Matter Smart Hub Pro; Meross states it is not compatible with the MSH450."
+      },
+      {
+        "question": "What can it detect?",
+        "answer": "Leaks, rain or drips, freeze conditions and water level, combining up to three conditions."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "MS420"
+      },
+      {
+        "label": "Detects",
+        "value": "Leak, rain/drip, freeze, water level"
+      },
+      {
+        "label": "Extension probe",
+        "value": "1.5 m included"
+      },
+      {
+        "label": "Buzzer",
+        "value": "Up to 100 dB, adjustable and mutable"
+      },
+      {
+        "label": "Weather protection",
+        "value": "IP66"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "-20C to 60C"
+      },
+      {
+        "label": "Battery",
+        "value": "CR123A, up to 4 years stated"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Bluetooth, Matter via MSH450P"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Meross MS420 official product page",
+        "url": "https://shop.meross.com/products/matter-water-leak-sensor-ms420",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://bucket-meross-static.meross.com/meross/production/product/2026/9/11/1688599.jpg",
+      "alt": "Meross Bluetooth 4-in-1 Smart Water Leak Sensor MS420",
+      "sourceUrl": "https://shop.meross.com/products/matter-water-leak-sensor-ms420"
+    }
+  },
+  {
+    "slug": "meross-smart-smoke-alarm-ma151",
+    "title": "Meross Smart Smoke Alarm MA151",
+    "brandSlug": "meross",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "MA151",
+    "summary": "We recommend the Meross MA151 only as a connected alarm system, because linked alarms, app alerts and tamper detection add real value beyond a standalone detector. Do not rely on it as your sole code-required alarm until local requirements and the exact certification are confirmed.",
+    "ecosystems": [],
+    "protocols": [
+      "433 MHz to hub",
+      "Wi-Fi 2.4 GHz hub to app"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "Named third-party platform support is Unknown from Meross's product page, and Meross states automation is not supported on Google. It requires the MSH450MA hub. EN14604 evidence is European; confirm local building and fire code acceptance before relying on it.",
+    "setupRequirements": [
+      "Meross MSH450MA hub, included in the starter kit",
+      "Ceiling installation position",
+      "2 AA alkaline batteries",
+      "Meross app",
+      "Local fire-code check before relying on it"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Meross MA151 only as a connected alarm system, because linked alarms, app alerts and tamper detection add real value beyond a standalone detector. Do not rely on it as your sole code-required alarm until local requirements and the exact certification are confirmed.",
+      "bestFor": [
+        "Connected smoke alerts to your phone",
+        "Linked alarms sounding together",
+        "Tamper and low-battery alerts"
+      ],
+      "notFor": [
+        "Sole code-required alarm without local confirmation",
+        "Google automation routines",
+        "Standalone use without the hub"
+      ]
+    },
+    "strengths": [
+      "Dual photoelectric sensors with insect mesh",
+      "Alarm at least 85 dB(A) at 3 m stated by Meross",
+      "Linked alarms and hub alert",
+      "10-year product life and records stated by Meross"
+    ],
+    "considerations": [
+      "Platform support is Unknown",
+      "Hub required",
+      "Local code acceptance must be confirmed"
+    ],
+    "faqs": [
+      {
+        "question": "Does it work without the hub?",
+        "answer": "No. Meross states the MSH450MA hub is required, and the starter kit includes a hub."
+      },
+      {
+        "question": "Which platforms does it support?",
+        "answer": "Meross does not name them clearly on the product page, so platform support is Unknown; automation is stated as not supported on Google."
+      },
+      {
+        "question": "Does it meet my local fire code?",
+        "answer": "Confirm locally. Meross cites EN14604, which is European evidence and not universal approval."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "MA151"
+      },
+      {
+        "label": "Detection",
+        "value": "Smoke, intrusion and tamper"
+      },
+      {
+        "label": "Sensor type",
+        "value": "Dual photoelectric/optical"
+      },
+      {
+        "label": "Alarm volume",
+        "value": "At least 85 dB(A) at 3 m (manufacturer-stated)"
+      },
+      {
+        "label": "Battery",
+        "value": "2 AA alkaline, 3-year life stated"
+      },
+      {
+        "label": "Product life",
+        "value": "10 years after manufacture stated by Meross"
+      },
+      {
+        "label": "Dimensions",
+        "value": "125 x 125 x 33 mm"
+      },
+      {
+        "label": "Wireless",
+        "value": "433 MHz alarm to hub, Wi-Fi 2.4 GHz hub to app"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Meross MA151 official product page",
+        "url": "https://shop.meross.com/products/matter-smart-smoke-alarm-ma151",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://shop.meross.com/cdn/shop/files/Untitled_design_11.png?v=1762133386&width=1150",
+      "alt": "Meross Smart Smoke Alarm MA151",
+      "sourceUrl": "https://shop.meross.com/products/matter-smart-smoke-alarm-ma151"
+    }
+  },
+  {
+    "slug": "meross-matter-smart-thermostat-mts300ma",
+    "title": "Meross Matter Smart Thermostat MTS300MA",
+    "brandSlug": "meross",
+    "productTypeSlug": "smart-thermostat",
+    "modelNumber": "MTS300MA",
+    "summary": "We recommend the Meross MTS300MA for compatible North American 24 V HVAC, because Matter control, a glass touch panel and energy tracking cover heating and cooling in one thermostat. Choose a line-voltage model instead for electric baseboard heating, and never fit this in the EU market.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Matter over Wi-Fi",
+      "Wi-Fi 2.4 GHz"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Meross states North America only and not suitable for the EU market. A C wire is required, with an adapter sold separately. Use Meross's compatibility checker for your furnace, boiler, heat pump or fan-coil system; unlisted systems are Unknown.",
+    "setupRequirements": [
+      "North American 24 V HVAC system",
+      "C wire, or the separate C-wire adapter",
+      "Compatibility check for your system type",
+      "2.4 GHz Wi-Fi network",
+      "Matter controller for your ecosystem"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Meross MTS300MA for compatible North American 24 V HVAC, because Matter control, a glass touch panel and energy tracking cover heating and cooling in one thermostat. Choose a line-voltage model instead for electric baseboard heating, and never fit this in the EU market.",
+      "bestFor": [
+        "Furnaces, boilers and air conditioners",
+        "Heat pumps with or without auxiliary heat",
+        "Matter homes wanting one thermostat"
+      ],
+      "notFor": [
+        "EU installations",
+        "Line-voltage electric heating",
+        "Systems without a C wire or adapter"
+      ]
+    },
+    "strengths": [
+      "Matter with Apple, Alexa, Google and SmartThings",
+      "Glass touch panel and 7x24 schedule",
+      "Energy-use tracking",
+      "Broad HVAC type support stated by Meross"
+    ],
+    "considerations": [
+      "C wire required",
+      "North America only",
+      "Compatibility must be checked per system"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a C wire?",
+        "answer": "Yes. Meross states a C wire is required, with a C-wire adapter sold separately."
+      },
+      {
+        "question": "Which systems does it support?",
+        "answer": "Single and multi-stage furnaces, boilers, air conditioners, heat pumps and fan-coil units; use the compatibility checker for your system."
+      },
+      {
+        "question": "Can I use it in Europe?",
+        "answer": "No. Meross states it is for North America only and not suitable for the EU market."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "MTS300MA"
+      },
+      {
+        "label": "System type",
+        "value": "24 V HVAC, North America only"
+      },
+      {
+        "label": "Input",
+        "value": "24 V AC 50/60 Hz"
+      },
+      {
+        "label": "Output",
+        "value": "1 A maximum"
+      },
+      {
+        "label": "Set point",
+        "value": "5-35C / 41-95F"
+      },
+      {
+        "label": "Accuracy",
+        "value": "Plus/minus 0.5C and 10% humidity stated"
+      },
+      {
+        "label": "Dimensions",
+        "value": "3.6 x 0.9 x 3.6 inches"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Wi-Fi 802.11 b/g/n 2.4 GHz, Matter"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Meross MTS300MA official product page",
+        "url": "https://shop.meross.com/products/matter-smart-thermostat-mts300ma",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://shop.meross.com/cdn/shop/files/MTS300MA-1.jpg?v=1749001285&width=1150",
+      "alt": "Meross Matter Smart Thermostat MTS300MA",
+      "sourceUrl": "https://shop.meross.com/products/matter-smart-thermostat-mts300ma"
+    }
+  },
+  {
+    "slug": "meross-matter-smart-thermostat-mts215ma",
+    "title": "Meross Matter Smart Thermostat MTS215MA",
+    "brandSlug": "meross",
+    "productTypeSlug": "smart-thermostat",
+    "modelNumber": "MTS215MA",
+    "summary": "We recommend the Meross MTS215MA for line-voltage electric heating, because Matter control, energy monitoring and open-window detection suit baseboard and convector systems. Choose the MTS300MA instead for 24 V HVAC, heat pumps or air conditioning.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Matter over Wi-Fi",
+      "Wi-Fi 2.4 GHz"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "This US listing is for 120-240 VAC electric heating only and is not compatible with 24 V HVAC, heat pumps or conventional AC. Confirm the load rating on the device label for your heater before installation; unlisted systems are Unknown.",
+    "setupRequirements": [
+      "120-240 VAC electric baseboard, convector or fan-forced heater",
+      "Load check against the rating label",
+      "2.4 GHz Wi-Fi network",
+      "Matter controller for your ecosystem",
+      "Qualified electrician where local rules require one"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Meross MTS215MA for line-voltage electric heating, because Matter control, energy monitoring and open-window detection suit baseboard and convector systems. Choose the MTS300MA instead for 24 V HVAC, heat pumps or air conditioning.",
+      "bestFor": [
+        "Electric baseboard and convector heating",
+        "Energy monitoring for electric heat",
+        "Matter homes with line-voltage heat"
+      ],
+      "notFor": [
+        "24 V HVAC systems",
+        "Heat pumps and conventional AC",
+        "Loads beyond the rating label"
+      ]
+    },
+    "strengths": [
+      "Matter with Apple, Alexa, Google and SmartThings",
+      "Glass touch panel and graphic schedule",
+      "Energy monitoring",
+      "Open-window detection"
+    ],
+    "considerations": [
+      "Line-voltage wiring needs care",
+      "Load rating must be confirmed per heater",
+      "Wrong choice for 24 V systems"
+    ],
+    "faqs": [
+      {
+        "question": "Which heaters does it control?",
+        "answer": "High line-voltage 120-240 VAC electric heating: baseboard, convector and fan-forced units."
+      },
+      {
+        "question": "Can it control a heat pump or AC?",
+        "answer": "No. Meross states it is not compatible with 24 V HVAC, heat pumps or conventional air conditioning."
+      },
+      {
+        "question": "What load can it switch?",
+        "answer": "Confirm against the rating label on the device for your heater and voltage before installation."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "MTS215MA"
+      },
+      {
+        "label": "System type",
+        "value": "Line-voltage electric heating"
+      },
+      {
+        "label": "Voltage",
+        "value": "120-240 VAC"
+      },
+      {
+        "label": "Heater types",
+        "value": "Baseboard, convector, fan-forced"
+      },
+      {
+        "label": "Schedule",
+        "value": "7x24 graphic schedule"
+      },
+      {
+        "label": "Features",
+        "value": "Energy monitoring, open-window detection"
+      },
+      {
+        "label": "Control",
+        "value": "Glass touch panel, Meross app, voice"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Wi-Fi 2.4 GHz, Matter"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Meross MTS215MA official product page",
+        "url": "https://shop.meross.com/products/meross-matter-thermostat-mts215maus",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://shop.meross.com/cdn/shop/files/Untitleddesign_06cf29a8-1138-488f-bcc9-44f9e448730b.png?v=1762133413&width=540",
+      "alt": "Meross Matter Smart Thermostat MTS215MA",
+      "sourceUrl": "https://shop.meross.com/products/meross-matter-thermostat-mts215maus"
+    }
+  },
+  {
+    "slug": "meross-matter-smart-in-wall-switch-mss815ma",
+    "title": "Meross Matter Smart In-Wall Switch MSS815MA",
+    "brandSlug": "meross",
+    "productTypeSlug": "smart-switch",
+    "modelNumber": "MSS815MA",
+    "summary": "We recommend the Meross MSS815MA where you want to keep your existing switch, because the module hides behind rocker, toggle or reset switches and adds Matter control. Choose a smart switch instead if you have no neutral wire or no box space.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "home-assistant"
+    ],
+    "protocols": [
+      "Matter over Wi-Fi",
+      "Wi-Fi 2.4 GHz"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Meross lists Matter, Apple Home, Alexa, Google Home and Home Assistant, with no hub required. SmartThings and energy monitoring are Unknown and not claimed on the product page. A neutral wire is required and load must stay within the stated limit.",
+    "setupRequirements": [
+      "Neutral wire in the switch box",
+      "Box space for a 5.0 x 4.6 x 1.9 cm module",
+      "Load within 10 A / 2500 W stated limit",
+      "2.4 GHz Wi-Fi network",
+      "Qualified electrician where local rules require one"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Meross MSS815MA where you want to keep your existing switch, because the module hides behind rocker, toggle or reset switches and adds Matter control. Choose a smart switch instead if you have no neutral wire or no box space.",
+      "bestFor": [
+        "Keeping existing switch plates and style",
+        "Matter and Home Assistant homes",
+        "Single-gang one-way circuits"
+      ],
+      "notFor": [
+        "Boxes without a neutral wire",
+        "Multi-way circuits",
+        "Loads beyond the stated limit"
+      ]
+    },
+    "strengths": [
+      "Hidden module, existing switch stays",
+      "Matter with Apple, Alexa, Google and Home Assistant",
+      "No Meross hub required",
+      "Works with rocker, toggle and reset switches"
+    ],
+    "considerations": [
+      "Neutral wire required",
+      "Box space can be tight",
+      "SmartThings and metering not claimed"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a neutral wire?",
+        "answer": "Yes. Meross states a neutral wire is required."
+      },
+      {
+        "question": "Does it need a Meross hub?",
+        "answer": "No. It connects by Matter over Wi-Fi directly to your ecosystem."
+      },
+      {
+        "question": "Which switch types fit?",
+        "answer": "Rocker, toggle, in-wall and reset switches on a one-way, one-gang circuit."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "MSS815MA"
+      },
+      {
+        "label": "Circuit",
+        "value": "1-way, 1-gang"
+      },
+      {
+        "label": "Dimensions",
+        "value": "5.0 x 4.6 x 1.9 cm"
+      },
+      {
+        "label": "Maximum load",
+        "value": "10 A, 2500 W stated by Meross"
+      },
+      {
+        "label": "Neutral wire",
+        "value": "Required"
+      },
+      {
+        "label": "Hub required",
+        "value": "No"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Wi-Fi 2.4 GHz, Matter"
+      },
+      {
+        "label": "Version",
+        "value": "US"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Meross MSS815MA official product page",
+        "url": "https://shop.meross.com/products/matter-smart-inwall-switch-mss815",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://shop.meross.com/cdn/shop/files/MSS815.png?v=1762133313&width=1150",
+      "alt": "Meross Matter Smart In-Wall Switch MSS815MA",
+      "sourceUrl": "https://shop.meross.com/products/matter-smart-inwall-switch-mss815"
+    }
+  },
+  {
+    "slug": "meross-smart-led-light-bulb-pro-msl120hk",
+    "title": "Meross Smart LED Light Bulb Pro MSL120HK",
+    "brandSlug": "meross",
+    "productTypeSlug": "smart-bulb",
+    "modelNumber": "MSL120HK",
+    "summary": "We recommend the Meross MSL120HK for hub-free colour in Apple Home, because HomeKit, Alexa, Google and SmartThings work directly over Wi-Fi. Choose a brighter bulb instead if one 60 W-equivalent lamp must light a whole room.",
+    "ecosystems": [
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Wi-Fi 2.4 GHz"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Meross lists Apple HomeKit, Alexa, Google Assistant and SmartThings with no hub required. Matter is Unknown and not claimed. Base and voltage vary by region: E26 for the US 90-125 V version, E27 for EU/AU 220 V, so buy the regional version.",
+    "setupRequirements": [
+      "E26 fitting for the US version",
+      "2.4 GHz Wi-Fi network",
+      "Meross app or Apple Home app",
+      "Apple home hub for remote HomeKit control"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Meross MSL120HK for hub-free colour in Apple Home, because HomeKit, Alexa, Google and SmartThings work directly over Wi-Fi. Choose a brighter bulb instead if one 60 W-equivalent lamp must light a whole room.",
+      "bestFor": [
+        "HomeKit colour without a hub",
+        "Bedside and accent lamps",
+        "Schedules with sunrise and sunset"
+      ],
+      "notFor": [
+        "Whole-room main lighting",
+        "Matter-only homes",
+        "Fittings other than the regional base"
+      ]
+    },
+    "strengths": [
+      "RGB plus 2700K-6500K tunable white",
+      "No hub required",
+      "HomeKit, Alexa, Google and SmartThings",
+      "Dimmable with schedules"
+    ],
+    "considerations": [
+      "60 W-equivalent brightness is modest",
+      "No Matter claimed",
+      "Regional base and voltage variants"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a hub?",
+        "answer": "No. It connects directly over 2.4 GHz Wi-Fi; an Apple home hub is only needed for remote HomeKit control."
+      },
+      {
+        "question": "Which base do I need?",
+        "answer": "E26 for the US 90-125 V version; the EU/AU version uses E27 at 220 V."
+      },
+      {
+        "question": "Does it support Matter?",
+        "answer": "Meross does not claim Matter for this bulb, so Matter support is Unknown."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "MSL120HK"
+      },
+      {
+        "label": "Base",
+        "value": "E26 US version; E27 EU/AU version"
+      },
+      {
+        "label": "Voltage",
+        "value": "90-125 V US; 220 V EU/AU"
+      },
+      {
+        "label": "Power",
+        "value": "9 W, 60 W incandescent equivalent"
+      },
+      {
+        "label": "Colour temperature",
+        "value": "2700K-6500K plus RGB"
+      },
+      {
+        "label": "Dimming",
+        "value": "Yes, app and voice"
+      },
+      {
+        "label": "Hub required",
+        "value": "No"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Wi-Fi 2.4 GHz"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Meross MSL120HK official product page",
+        "url": "https://shop.meross.com/products/upgraded-meross-smart-bulb-eu-version",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://shop.meross.com/cdn/shop/files/MSL120HKKIT-US.png?v=1744018224&width=1150",
+      "alt": "Meross Smart LED Light Bulb Pro MSL120HK",
+      "sourceUrl": "https://shop.meross.com/products/upgraded-meross-smart-bulb-eu-version"
+    }
+  },
+  {
+    "slug": "meross-rgb-smart-led-light-strip-msl320hk",
+    "title": "Meross RGB Smart LED Light Strip MSL320HK",
+    "brandSlug": "meross",
+    "productTypeSlug": "smart-lighting",
+    "modelNumber": "MSL320HK",
+    "summary": "We recommend the Meross MSL320HK for hub-free HomeKit colour behind furniture and cabinets, because Apple HomeKit, Alexa, Google and SmartThings work directly over Wi-Fi. Choose a segmented strip instead if you want multiple colours along one run.",
+    "ecosystems": [
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Wi-Fi 2.4 GHz"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Meross lists Apple HomeKit, Alexa, Google Assistant and SmartThings. Matter is Unknown and not claimed. The strip is indoor-only and not waterproof, and the official listing mixes 32.8 ft and 16.4 ft descriptions, so confirm the length in the box before ordering.",
+    "setupRequirements": [
+      "Indoor, dry mounting surface",
+      "Mains adapter and outlet",
+      "2.4 GHz Wi-Fi network",
+      "Apple TV or iPad home hub for remote HomeKit control",
+      "Meross app"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Meross MSL320HK for hub-free HomeKit colour behind furniture and cabinets, because Apple HomeKit, Alexa, Google and SmartThings work directly over Wi-Fi. Choose a segmented strip instead if you want multiple colours along one run.",
+      "bestFor": [
+        "Cabinet, desk and bed-frame backlighting",
+        "HomeKit homes without a hub",
+        "Schedules with sunrise and sunset modes"
+      ],
+      "notFor": [
+        "Outdoor or wet locations",
+        "Segmented multi-colour effects",
+        "Matter-only homes"
+      ]
+    },
+    "strengths": [
+      "HomeKit, Alexa, Google and SmartThings",
+      "Local control when the internet is down",
+      "Schedules stored locally",
+      "Timer, sunrise and sunset modes"
+    ],
+    "considerations": [
+      "Indoor only, not waterproof",
+      "Listing length descriptions conflict; confirm before ordering",
+      "Single colour along the strip"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a hub?",
+        "answer": "No. It connects over 2.4 GHz Wi-Fi; an Apple TV or iPad home hub is needed only for remote HomeKit control."
+      },
+      {
+        "question": "Can it go outdoors?",
+        "answer": "No. Meross states it is not waterproof and is designed for indoor use."
+      },
+      {
+        "question": "What length is it?",
+        "answer": "The official listing title says 32.8 ft while its description mentions 16.4 ft with 300 LED beads, so confirm the boxed length before ordering."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "MSL320HK (US version)"
+      },
+      {
+        "label": "Light type",
+        "value": "RGB LED strip"
+      },
+      {
+        "label": "LED beads",
+        "value": "300 stated for the 16.4 ft description"
+      },
+      {
+        "label": "Use",
+        "value": "Indoor only, not waterproof"
+      },
+      {
+        "label": "Control",
+        "value": "Meross app, Home app and voice"
+      },
+      {
+        "label": "Offline behaviour",
+        "value": "Local app control and stored schedules"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Wi-Fi 2.4 GHz only"
+      },
+      {
+        "label": "Hub required",
+        "value": "No"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Meross MSL320HK official product page",
+        "url": "https://shop.meross.com/products/smart-led-strip-lights-32-8ft",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://shop.meross.com/cdn/shop/products/MSL320HK-US-5M-Light.jpg?v=1762132942&width=540",
+      "alt": "Meross RGB Smart LED Light Strip MSL320HK",
+      "sourceUrl": "https://shop.meross.com/products/smart-led-strip-lights-32-8ft"
+    }
+  },
+  {
+    "slug": "meross-smart-table-lamp-msl430hk",
+    "title": "Meross Smart Table Lamp MSL430HK",
+    "brandSlug": "meross",
+    "productTypeSlug": "smart-lighting",
+    "modelNumber": "MSL430HK",
+    "summary": "We recommend the Meross MSL430HK as a bedside colour lamp, because touch control, 2700K-6500K white and HomeKit without a hub suit a nightstand exactly. Choose a brighter lamp instead for reading or whole-room light.",
+    "ecosystems": [
+      "apple-home",
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi 2.4 GHz"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "Meross lists Apple HomeKit, Siri, Alexa and Google Assistant. SmartThings and Matter are Unknown and not claimed on the product page. UK, US, EU and AU adapter variants are sold, so buy the regional version.",
+    "setupRequirements": [
+      "Regional adapter variant for your sockets",
+      "2.4 GHz Wi-Fi network",
+      "Meross app or Apple Home app",
+      "Apple home hub for remote HomeKit control"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Meross MSL430HK as a bedside colour lamp, because touch control, 2700K-6500K white and HomeKit without a hub suit a nightstand exactly. Choose a brighter lamp instead for reading or whole-room light.",
+      "bestFor": [
+        "Bedside and nightstand ambience",
+        "Touch control without a phone",
+        "HomeKit homes without a hub"
+      ],
+      "notFor": [
+        "Reading task light",
+        "Whole-room lighting",
+        "Matter or SmartThings homes"
+      ]
+    },
+    "strengths": [
+      "Touch top for power, colour and brightness",
+      "2700K-6500K white plus 16 million colours",
+      "1%-100% dimming",
+      "Schedules, timers and countdowns"
+    ],
+    "considerations": [
+      "Meross does not state lumens on the listing",
+      "Corded, not portable",
+      "No Matter or SmartThings claimed"
+    ],
+    "faqs": [
+      {
+        "question": "How bright is it?",
+        "answer": "Meross does not publish a lumen figure on the official listing, so treat it as ambience and night lighting rather than a task lamp."
+      },
+      {
+        "question": "Does it need a hub?",
+        "answer": "No. It connects over 2.4 GHz Wi-Fi to HomeKit, Alexa and Google Assistant."
+      },
+      {
+        "question": "Which plug versions exist?",
+        "answer": "US, EU, UK and AU variants are listed, so choose the regional adapter."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "MSL430HK"
+      },
+      {
+        "label": "Colour temperature",
+        "value": "2700K-6500K plus RGB"
+      },
+      {
+        "label": "Colours",
+        "value": "16 million"
+      },
+      {
+        "label": "Dimming",
+        "value": "1%-100%"
+      },
+      {
+        "label": "Dimensions",
+        "value": "100 x 100 x 195 mm"
+      },
+      {
+        "label": "Power",
+        "value": "12 V / 500 mA adapter"
+      },
+      {
+        "label": "Control",
+        "value": "Touch, Meross app, Home app and voice"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Wi-Fi 2.4 GHz only"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Meross MSL430HK official product page",
+        "url": "https://shop.meross.com/products/meross-smart-turnable-desktop-lamp",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://shop.meross.com/cdn/shop/products/MSL430.jpg?v=1762132548&width=1150",
+      "alt": "Meross Smart Table Lamp MSL430HK",
+      "sourceUrl": "https://shop.meross.com/products/meross-smart-turnable-desktop-lamp"
+    }
+  },
+  {
+    "slug": "meross-smart-energy-monitor-em06p",
+    "title": "Meross Smart Energy Monitor EM06P",
+    "brandSlug": "meross",
+    "productTypeSlug": "energy-monitor",
+    "modelNumber": "EM06P",
+    "summary": "We recommend the Meross EM06P for circuit-level energy insight, because six 120 A channels, solar and EV monitoring, CSV export and native Home Assistant cover a whole panel. Choose plug-level metering instead if you cannot work inside a consumer unit or breaker panel.",
+    "ecosystems": [
+      "home-assistant"
+    ],
+    "protocols": [
+      "Wi-Fi 2.4 GHz"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Meross lists native Home Assistant integration and Meross app automations. Alexa, Google Home, Apple Home, SmartThings and Matter are Unknown and not claimed. Panel installation, clamp space and local electrical rules decide suitability; use a qualified electrician where required.",
+    "setupRequirements": [
+      "Consumer unit or breaker panel with clamp space",
+      "Qualified electrician where local rules require one",
+      "2.4 GHz Wi-Fi network",
+      "Meross app or Home Assistant",
+      "Circuits within 120 A per channel"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Meross EM06P for circuit-level energy insight, because six 120 A channels, solar and EV monitoring, CSV export and native Home Assistant cover a whole panel. Choose plug-level metering instead if you cannot work inside a consumer unit or breaker panel.",
+      "bestFor": [
+        "Whole-home and per-circuit monitoring",
+        "Solar generation and zero-export automations",
+        "EV charger consumption tracking",
+        "Home Assistant energy dashboards"
+      ],
+      "notFor": [
+        "Renters who cannot modify a panel",
+        "Single-appliance metering only",
+        "Voice-assistant energy queries"
+      ]
+    },
+    "strengths": [
+      "6 channels at up to 120 A each",
+      "Minute, hourly and daily data, 5 years daily storage stated",
+      "CSV export with no subscription stated",
+      "Threshold alerts and tariff schedules"
+    ],
+    "considerations": [
+      "Panel installation and bulky clamps",
+      "No voice platform claimed",
+      "Accuracy figure not stated on the listing"
+    ],
+    "faqs": [
+      {
+        "question": "How many circuits can it monitor?",
+        "answer": "Six channels at up to 120 A each, covering main circuits, EV chargers, solar and household appliances."
+      },
+      {
+        "question": "Does it work with Home Assistant?",
+        "answer": "Yes. Meross lists native Home Assistant integration with local data storage."
+      },
+      {
+        "question": "Is there a subscription?",
+        "answer": "Meross states its cloud service is free with no subscription, with daily data stored for up to 5 years and CSV export."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "EM06P"
+      },
+      {
+        "label": "Channels",
+        "value": "6"
+      },
+      {
+        "label": "Current per channel",
+        "value": "Up to 120 A"
+      },
+      {
+        "label": "Data resolution",
+        "value": "Minute, hourly and daily"
+      },
+      {
+        "label": "Data storage",
+        "value": "Daily data up to 5 years stated by Meross"
+      },
+      {
+        "label": "Export",
+        "value": "CSV"
+      },
+      {
+        "label": "Measurements",
+        "value": "Consumption, power factor, CT calibration"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Wi-Fi"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Meross EM06P official product page",
+        "url": "https://shop.meross.com/products/smart-energy-monitor-em06p",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://shop.meross.com/cdn/shop/files/Untitleddesign_2_4fc83c98-8d3e-4c6d-aaf9-090b5409b0a6.png?v=1775553692&width=1000",
+      "alt": "Meross Smart Energy Monitor EM06P",
+      "sourceUrl": "https://shop.meross.com/products/smart-energy-monitor-em06p"
+    }
+  },
+  {
+    "slug": "meross-matter-smart-hub-pro-msh450p",
+    "title": "Meross Matter Smart Hub Pro MSH450P",
+    "brandSlug": "meross",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "MSH450P",
+    "summary": "We recommend the Meross MSH450P as the hub for Meross Bluetooth sensors, because it bridges them and 433 MHz devices into Matter with voice alerts and Ethernet. Choose it only after checking each sub-device, because platform support varies and the MS605 is not currently supported.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Matter",
+      "Wi-Fi 2.4 GHz",
+      "Ethernet",
+      "Bluetooth",
+      "433 MHz"
+    ],
+    "countriesAvailable": [
+      "GB",
+      "US"
+    ],
+    "compatibilityNotes": "Meross lists Apple Home, Alexa and Google Home via Matter; SmartThings is Unknown. Third-party support varies by sub-device, the MS605 presence sensor is not currently supported, and other Meross sensors name different hubs, so check each model.",
+    "setupRequirements": [
+      "Mains adapter, regional variant",
+      "Ethernet cable or 2.4 GHz Wi-Fi",
+      "Meross app",
+      "Compatible Meross Bluetooth or 433 MHz sub-devices",
+      "Matter controller for your ecosystem"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Meross MSH450P as the hub for Meross Bluetooth sensors, because it bridges them and 433 MHz devices into Matter with voice alerts and Ethernet. Choose it only after checking each sub-device, because platform support varies and the MS605 is not currently supported.",
+      "bestFor": [
+        "MS120, MS220 and MS420 sensor owners",
+        "Voice alerts naming the event",
+        "Homes wanting Ethernet for the hub"
+      ],
+      "notFor": [
+        "MS605 presence sensor owners",
+        "Sensors naming a different required hub",
+        "Anyone assuming every Meross device bridges"
+      ]
+    },
+    "strengths": [
+      "Bluetooth sensors plus existing 433 MHz devices",
+      "Voice alerts with customisable messages",
+      "Local alarms when the network is down",
+      "Ethernet or 2.4 GHz Wi-Fi, up to 32 sub-devices stated"
+    ],
+    "considerations": [
+      "Sub-device support varies by model",
+      "MS605 not currently supported",
+      "SmartThings not listed"
+    ],
+    "faqs": [
+      {
+        "question": "Which sensors does it support?",
+        "answer": "The latest Meross Bluetooth sensors and existing 433 MHz sub-devices, but support varies by model and the MS605 is not currently supported; check each product page."
+      },
+      {
+        "question": "How many devices can it hold?",
+        "answer": "Meross states support for 32 Meross products."
+      },
+      {
+        "question": "Does it need Ethernet?",
+        "answer": "No. Ethernet is optional for stability; 2.4 GHz Wi-Fi also works."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "MSH450P"
+      },
+      {
+        "label": "Sub-devices",
+        "value": "Up to 32 stated by Meross"
+      },
+      {
+        "label": "Sensor radios",
+        "value": "Bluetooth and 433 MHz"
+      },
+      {
+        "label": "Network",
+        "value": "Ethernet or Wi-Fi 2.4 GHz"
+      },
+      {
+        "label": "Alerts",
+        "value": "Voice alerts, customisable messages"
+      },
+      {
+        "label": "Offline behaviour",
+        "value": "Local alarms with compatible sub-devices"
+      },
+      {
+        "label": "Platforms",
+        "value": "Apple Home, Alexa, Google Home via Matter"
+      },
+      {
+        "label": "Variants",
+        "value": "US/CA, EU, UK and AU"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Meross MSH450P official product page",
+        "url": "https://shop.meross.com/products/matter-smart-hub-msh450p",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://shop.meross.com/cdn/shop/files/1150.jpg?v=1789365150&width=1150",
+      "alt": "Meross Matter Smart Hub Pro MSH450P",
+      "sourceUrl": "https://shop.meross.com/products/matter-smart-hub-msh450p"
+    }
+  },
+  {
+    "slug": "meross-smart-sprinkler-timer-mst100hhk",
+    "title": "Meross Smart Sprinkler Timer MST100HHK",
+    "brandSlug": "meross",
+    "productTypeSlug": "home-automation-device",
+    "modelNumber": "MST100HHK",
+    "summary": "We recommend the Meross MST100HHK kit for hose-fed watering, because schedules, weather skip, usage tracking and auto shut-off run from an outdoor faucet. Choose the standalone valve instead only if you already own a compatible Meross hub and accept its HomeKit limits.",
+    "ecosystems": [
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "433 MHz to hub",
+      "Wi-Fi 2.4 GHz hub to app"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Meross lists Alexa, Siri, Google and SmartThings for the kit. With an MSH400 hub, Apple HomeKit supports voice and remote control only; with an MSH450 hub it is not compatible with Apple HomeKit. Unlisted ecosystems are Unknown, and this is the US version.",
+    "setupRequirements": [
+      "Outdoor faucet with suitable thread",
+      "Hub from the kit, or an existing MSH400/MSH450",
+      "4 AA alkaline batteries, not included",
+      "2.4 GHz Wi-Fi for the hub",
+      "Meross app"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick, with the checks below",
+      "recommendation": "We recommend the Meross MST100HHK kit for hose-fed watering, because schedules, weather skip, usage tracking and auto shut-off run from an outdoor faucet. Choose the standalone valve instead only if you already own a compatible Meross hub and accept its HomeKit limits.",
+      "bestFor": [
+        "Sprinklers, drip systems and garden watering",
+        "Weather-aware watering schedules",
+        "Water usage tracking and alerts"
+      ],
+      "notFor": [
+        "In-ground irrigation valve systems",
+        "Apple HomeKit with an MSH450 hub",
+        "Freezing conditions without draining and storage"
+      ]
+    },
+    "strengths": [
+      "Brass inlet and outlet, IP65 body",
+      "Auto shut-off after 15 minutes, adjustable",
+      "Weather skip for rain, freeze and wind",
+      "Schedules run while offline"
+    ],
+    "considerations": [
+      "Hub choice changes HomeKit support",
+      "Batteries not included",
+      "US version fittings"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a hub?",
+        "answer": "The kit includes one. If you already own an MSH400 or MSH450, Meross offers the standalone MST100 valve instead."
+      },
+      {
+        "question": "How does HomeKit behave by hub?",
+        "answer": "With MSH400, HomeKit supports voice and remote control only; with MSH450, Meross states it is not compatible with Apple HomeKit."
+      },
+      {
+        "question": "What happens if I forget to turn it off?",
+        "answer": "Auto shut-off after 15 minutes by default, adjustable in the app, and it closes when batteries are depleted."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "MST100HHK (US kit version)"
+      },
+      {
+        "label": "Fitting",
+        "value": "Outdoor faucet, brass inlet and outlet"
+      },
+      {
+        "label": "Weather protection",
+        "value": "IP65"
+      },
+      {
+        "label": "Battery",
+        "value": "4 AA alkaline, not included, up to 1 year stated"
+      },
+      {
+        "label": "Auto shut-off",
+        "value": "15 minutes default, adjustable"
+      },
+      {
+        "label": "Weather skip",
+        "value": "Rain, freezing and wind via Meross app"
+      },
+      {
+        "label": "Tracking",
+        "value": "Water usage and abnormal-watering alerts"
+      },
+      {
+        "label": "Control",
+        "value": "Meross app, buttons and voice"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Meross MST100HHK official product page",
+        "url": "https://shop.meross.com/products/smart-sprinkler-timer-us",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0488/4289/9612/files/MST100HHK-US.png?v=1750147161",
+      "alt": "Meross Smart Sprinkler Timer MST100HHK",
+      "sourceUrl": "https://shop.meross.com/products/smart-sprinkler-timer-us"
+    }
+  }
+]
