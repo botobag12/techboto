@@ -1,0 +1,224 @@
+[
+  {
+    "slug": "bold-classic",
+    "title": "Bold Classic",
+    "brandSlug": "bold",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "Classic",
+    "summary": "We recommend the Bold Classic as our pick for euro-profile doors where keyhole-free SKG*** security and phone access matter more than live lock status, because Bold states remote control is available with Bold Connect and battery life up to two years. We would choose Bold Elite instead where in-app locked status, alerts, Matter or longer battery life are required, since Bold states Classic locked status is not visible in the app.",
+    "ecosystems": [
+      "google-home"
+    ],
+    "protocols": [
+      "Bluetooth"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Cylinder/door fit is decisive: it replaces a euro-profile cylinder, so inside/outside cylinder lengths and door thickness must be measured with Bold's sizing guide and the correct size ordered; non-euro-profile doors are not suitable. The knob is still turned by hand after activation, remote activation needs Bold Connect, and someone must turn the knob at the door. Locked status is not visible in the app, manual check required. Google Home and Homey are stated; Matter is Elite-only in Bold's comparison and must not be assumed for Classic. Interior electronics must stay indoors; exposed outdoor gates are unsuitable per Bold's Elite guidance and Classic suitability there is Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Euro-profile cylinder door measured inside/outside for correct size",
+      "Bold app account and smartphone for setup/access",
+      "CR123A battery (standard, non-rechargeable advised by Bold)",
+      "Optional Bold Connect for remote activation; manual knob turn always"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our keyhole-free pick if live status is not needed",
+      "recommendation": "We recommend Classic for correctly sized euro-profile doors without live-status needs. We would choose Elite for status/alerts/Matter.",
+      "bestFor": [
+        "SKG*** certified, no external keyhole stated",
+        "Phone access and shared access via app",
+        "Google Home and Homey stated"
+      ],
+      "notFor": [
+        "Non-euro-profile or unmeasured doors",
+        "Live locked-status/alert requirements",
+        "Motorised remote locking expectations"
+      ]
+    },
+    "strengths": [
+      "Up to 2 years battery stated",
+      "Remote control with Bold Connect stated",
+      "Silver finish stated"
+    ],
+    "considerations": [
+      "No in-app locked status",
+      "Manual knob turn required",
+      "Exact cylinder sizing critical"
+    ],
+    "faqs": [
+      {
+        "question": "Does the app show locked status?",
+        "answer": "No. Bold states Classic locked status is not visible in the app and manual check is required; Elite adds status with Bold Connect."
+      },
+      {
+        "question": "Will it fit my door?",
+        "answer": "Only euro-profile cylinder doors in the correct measured size; measure inside and outside cylinder lengths using Bold's sizing guide."
+      },
+      {
+        "question": "Does it lock by motor?",
+        "answer": "No. Activation enables the lock and the knob is turned by hand; remote activation via Connect still needs a person to turn the knob."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Classic"
+      },
+      {
+        "label": "Cylinder",
+        "value": "Euro-profile replacement, keyhole-free"
+      },
+      {
+        "label": "Certification",
+        "value": "SKG*** stated"
+      },
+      {
+        "label": "Battery",
+        "value": "CR123A, up to 2 years / 20,000 activations stated"
+      },
+      {
+        "label": "Remote",
+        "value": "With Bold Connect stated"
+      },
+      {
+        "label": "Locked status",
+        "value": "Not visible in app; manual check"
+      },
+      {
+        "label": "Integrations",
+        "value": "Google Home, Homey stated; Matter not stated for Classic"
+      },
+      {
+        "label": "Finish",
+        "value": "Silver stated"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Bold Classic vs Elite official comparison",
+        "url": "https://boldsmartlock.com/en-uk/products/bold-elite",
+        "official": true
+      },
+      {
+        "title": "Bold battery life official knowledge base",
+        "url": "https://knowledgebase.boldsmartlock.com/en/knowledge/bold-smart-cylinder-what-is-the-battery-life",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://boldsmartlock.com/assets/DzpW7MCP.webp",
+      "alt": "Bold Classic smart lock",
+      "sourceUrl": "https://boldsmartlock.com/en-uk/products/bold-elite"
+    }
+  },
+  {
+    "slug": "bold-clicker",
+    "title": "Bold Clicker",
+    "brandSlug": "bold",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "Clicker",
+    "summary": "We recommend the Bold Clicker as our pick for Bold lock users who should not need a smartphone, because Bold states one Clicker works with up to 50 Bold smart locks over Bluetooth, follows the linked account's access rights and runs over four years on a CR2025 battery. We would choose app access instead where Auto Entry or remote control is required, as Bold states Clicker has no Auto Entry.",
+    "ecosystems": [],
+    "protocols": [
+      "Bluetooth"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Accessory dependence: it only activates authorised Bold smart locks within Bluetooth range, after pairing/configuration in the Bold app with an account whose permanent/scheduled rights it follows. It does not turn the knob, unlock remotely or provide Auto Entry; the user presses the button then turns the knob by hand. Activation history synchronises later via phone, or directly with Bold Connect. Compatibility with non-Bold locks and exact lock firmware requirements beyond Bold's update guidance are Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Authorised Bold smart lock(s), up to 50 per Clicker stated",
+      "Bold app and account for pairing and access rights",
+      "Bluetooth range at the door; manual knob turn",
+      "CR2025 battery; optional Clicker Case"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for phone-free Bold access",
+      "recommendation": "We recommend it for staff, family or regular users needing simple button access to Bold locks. We would not choose it as a standalone lock or remote control.",
+      "bestFor": [
+        "Up to 50 Bold locks stated",
+        "Works offline over Bluetooth stated",
+        "CR2025 battery over 4 years stated"
+      ],
+      "notFor": [
+        "Non-Bold locks",
+        "Auto Entry or remote unlocking",
+        "Users unwilling to turn knob manually"
+      ]
+    },
+    "strengths": [
+      "One-press activation without phone",
+      "Follows account access rights/schedules",
+      "History sync via phone or Bold Connect"
+    ],
+    "considerations": [
+      "Bold-lock and app-account dependence",
+      "Bluetooth range required",
+      "No Auto Entry"
+    ],
+    "faqs": [
+      {
+        "question": "Do you need a phone each time?",
+        "answer": "No, after app pairing it activates authorised Bold locks over Bluetooth without a smartphone or internet."
+      },
+      {
+        "question": "How many locks?",
+        "answer": "Bold states one Clicker can be paired with up to 50 Bold smart locks."
+      },
+      {
+        "question": "Does it unlock by itself?",
+        "answer": "It activates the lock; the knob still must be turned by hand, and Auto Entry is app-only."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Clicker"
+      },
+      {
+        "label": "Role",
+        "value": "Bluetooth activation button for Bold smart locks"
+      },
+      {
+        "label": "Capacity",
+        "value": "Up to 50 Bold smart locks stated"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Bluetooth, offline at door"
+      },
+      {
+        "label": "Battery",
+        "value": "CR2025, over 4 years expected stated"
+      },
+      {
+        "label": "Access rights",
+        "value": "Follows linked account, permanent/scheduled"
+      },
+      {
+        "label": "Auto Entry",
+        "value": "Not supported stated"
+      },
+      {
+        "label": "History",
+        "value": "Syncs via phone, or Bold Connect directly"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Bold Clicker official guide",
+        "url": "https://boldsmartlock.com/blog/install-bold-clicker-for-your-business",
+        "official": true
+      },
+      {
+        "title": "Bold official homepage (Clicker)",
+        "url": "https://boldsmartlock.com/en-uk",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://boldsmartlock.com/assets/A-VV-4MG.webp",
+      "alt": "Hand holding a Bold Clicker next to a Bold Smart Lock",
+      "sourceUrl": "https://boldsmartlock.com/en-uk"
+    }
+  }
+]

@@ -1,0 +1,247 @@
+[
+  {
+    "slug": "mysa-for-electric-in-floor-heating",
+    "title": "Mysa for Electric In-Floor Heating",
+    "brandSlug": "mysa",
+    "productTypeSlug": "smart-thermostat",
+    "modelNumber": "for Electric In-Floor Heating",
+    "summary": "We recommend Mysa for Electric In-Floor Heating as our pick for high-voltage electric radiant floors, because Mysa states 120/208/240 V support up to 16 A (3800 W at 240 V), an included 10 kΩ floor sensor, built-in Class A GFCI protection and floor/ambient modes. We would not choose it for hydronic floors or low-voltage 24 V systems, which need a different thermostat type.",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "apple-home"
+    ],
+    "protocols": [
+      "Wi-Fi 2.4 GHz"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "This is a line-voltage (120/208/240 V) thermostat, not 24 V: total floor load must stay within 16 A, the floor sensor must be installed (Mysa states it will not operate without it), existing sensor resistance compatibility must be checked, and Mysa states it should not be installed on a GFCI-breaker circuit because of its built-in GFCI. Regional voltage/code and electrician requirements must be confirmed; baseboard use is a different Mysa model. Ecosystems are as listed in the basic listing (Alexa, Google Home, Apple Home) and need 2.4 GHz Wi-Fi for smart functions. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified electrician where required; isolate line-voltage circuit",
+      "Electric radiant floor within 16 A at the exact voltage; single-gang box",
+      "Floor sensor installed (included 10 kΩ, 16 ft/5 m stated) or compatible existing sensor",
+      "2.4 GHz Wi-Fi and Mysa app for smart functions"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for line-voltage electric floor heating",
+      "recommendation": "We recommend Mysa for Electric In-Floor Heating as our pick for high-voltage electric radiant floors, because Mysa states 120/208/240 V support up to 16 A (3800 W at 240 V), an included 10 kΩ floor sensor, built-in Class A GFCI protection and floor/ambient modes.",
+      "bestFor": [
+        "Electric radiant floors 120/208/240 V",
+        "Floor or ambient temperature modes",
+        "Built-in GFCI protection stated"
+      ],
+      "notFor": [
+        "Hydronic/water floor heating",
+        "24 V central HVAC",
+        "Loads over 16 A or GFCI-breaker circuits"
+      ]
+    },
+    "strengths": [
+      "16 A / 3800 W at 240 V stated",
+      "Floor sensor included stated",
+      "Alexa/Google Home/Apple Home listed"
+    ],
+    "considerations": [
+      "Line-voltage wiring safety",
+      "Floor sensor mandatory",
+      "GFCI-breaker nuisance-trip warning"
+    ],
+    "faqs": [
+      {
+        "question": "Hydronic floors?",
+        "answer": "No: this model is for high-voltage electric in-floor heating; hydronic needs a low-voltage/central model."
+      },
+      {
+        "question": "Sensor required?",
+        "answer": "Yes: Mysa states it will not operate without the floor sensor."
+      },
+      {
+        "question": "GFCI breaker?",
+        "answer": "Mysa states not to install it on a GFCI-breaker circuit because it has built-in GFCI protection."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Mysa for Electric In-Floor Heating"
+      },
+      {
+        "label": "Voltage",
+        "value": "120/208/240 V line voltage stated"
+      },
+      {
+        "label": "Max load",
+        "value": "16 A; 1900 W at 120 V, 3800 W at 240 V stated"
+      },
+      {
+        "label": "Floor sensor",
+        "value": "10 kΩ included, 16 ft/5 m cable stated"
+      },
+      {
+        "label": "Protection",
+        "value": "Built-in Class A GFCI (5 mA) stated; must replace Class A GFCI thermostat"
+      },
+      {
+        "label": "Mounting",
+        "value": "Standard single-gang box stated"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "2.4 GHz required for smart functions"
+      },
+      {
+        "label": "Ecosystems",
+        "value": "Alexa, Google Home, Apple Home (basic listing)"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Mysa in-floor official page",
+        "url": "https://getmysa.com/pages/thermostats/mysa-in-floor?media_type=video&meta_ad_id=6893564627300&meta_adset_id=6893564627100&meta_placement=Facebook_Mobile_Feed&meta_platform=%7B%7Bpublisher_platform%7D%7D",
+        "official": true
+      },
+      {
+        "title": "Mysa voltage guide",
+        "url": "https://help.getmysa.com/articles/2766014743-understanding-low-voltage-vs-high-voltage-thermostats",
+        "official": true
+      },
+      {
+        "title": "Mysa official collection",
+        "url": "https://getmysa.com/collections/all",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://getmysa.com/cdn/shop/files/Thermostat_close_up_4_72_with_phone.avif?v=1776972690&width=1920",
+      "alt": "Mysa thermostat range image (illustrative, not confirmed as the exact in-floor model)",
+      "sourceUrl": "https://getmysa.com/collections/all"
+    }
+  },
+  {
+    "slug": "mysa-for-mini-splits",
+    "title": "Mysa for Mini-Splits",
+    "brandSlug": "mysa",
+    "productTypeSlug": "smart-thermostat",
+    "modelNumber": "for Mini-Splits",
+    "summary": "We recommend Mysa for Mini-Splits as our pick where a ductless mini-split/window/portable AC uses an IR remote with a display, because Mysa states it learns the remote, needs no HVAC wiring, connects to 2.4 GHz Wi-Fi and works with Apple HomeKit, Google Home and Amazon Alexa. We would not choose it for RF/Bluetooth/wired-only remotes, freeze protection or Follow Me sensing, which Mysa states are not supported.",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "apple-home"
+    ],
+    "protocols": [
+      "Wi-Fi 2.4 GHz",
+      "Bluetooth Low Energy",
+      "Infrared"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "One Mysa controls one indoor head/zone via infrared line of sight (IR range up to 25-30 ft in Mysa support data); the original IR remote with display is needed for pairing, constant USB power is required (no batteries), and exact brand/model/remote compatibility is Unknown until checked. It is not a 24 V or line-voltage wall thermostat and does not wire into the mini-split; baseboard/in-floor heating need different Mysa models. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Standard outlet/USB power (5 V adapter included per Mysa support); constant power required",
+      "Clear IR line of sight to indoor unit; tabletop or wall placement",
+      "Original IR remote with display for pairing",
+      "2.4 GHz Wi-Fi, Mysa app and Bluetooth for setup as applicable"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for making an IR mini-split smart without wiring",
+      "recommendation": "We recommend Mysa for Mini-Splits as our pick where a ductless mini-split/window/portable AC uses an IR remote with a display, because Mysa states it learns the remote, needs no HVAC wiring, connects to 2.4 GHz Wi-Fi and works with Apple HomeKit, Google Home and Amazon Alexa.",
+      "bestFor": [
+        "Ductless mini-splits with IR display remotes",
+        "Window/portable AC with IR remotes",
+        "No HVAC wiring"
+      ],
+      "notFor": [
+        "RF/Bluetooth/wired-only remotes",
+        "Freeze protection or Follow Me needs",
+        "Blocked IR line of sight"
+      ]
+    },
+    "strengths": [
+      "Alexa/Google Home/Apple HomeKit stated",
+      "Heat/Cool/Dry/Fan, fan speeds and swing where supported stated",
+      "No subscription stated by Mysa"
+    ],
+    "considerations": [
+      "IR line-of-sight dependence",
+      "One unit per indoor head/zone",
+      "Unsupported features stated by Mysa"
+    ],
+    "faqs": [
+      {
+        "question": "Wiring?",
+        "answer": "None into the HVAC system: it plugs into an outlet and controls by IR like the remote."
+      },
+      {
+        "question": "Which remotes work?",
+        "answer": "Most IR remotes with a display; exact model compatibility is Unknown until checked."
+      },
+      {
+        "question": "Freeze protection?",
+        "answer": "Mysa states freeze protection, head-unit display status and Follow Me are not supported."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Mysa for Mini-Splits"
+      },
+      {
+        "label": "Control",
+        "value": "Infrared to indoor unit; line of sight required"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "2.4 GHz 802.11 b/g/n stated"
+      },
+      {
+        "label": "Bluetooth",
+        "value": "Bluetooth Low Energy stated"
+      },
+      {
+        "label": "Power",
+        "value": "5 V USB; adapter 5.2 V/1.2 A and 6 ft cable stated in support guide; no batteries"
+      },
+      {
+        "label": "IR range",
+        "value": "Up to 25-30 ft stated in support guide"
+      },
+      {
+        "label": "Dimensions",
+        "value": "129 x 88 x 20 mm stated"
+      },
+      {
+        "label": "Ecosystems",
+        "value": "Apple HomeKit, Google Home, Amazon Alexa stated"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Mysa for Mini-Splits official page",
+        "url": "https://getmysa.com/products/mysa-ac",
+        "official": true
+      },
+      {
+        "title": "Mysa mini-split hardware guide",
+        "url": "https://help.getmysa.com/articles/9473537273-mini-splits-hardware-guide",
+        "official": true
+      },
+      {
+        "title": "Mysa mini-split integrations",
+        "url": "https://help.getmysa.com/articles/9431356515-mini-splits-smart-home-integration",
+        "official": true
+      },
+      {
+        "title": "Mysa official collection",
+        "url": "https://getmysa.com/collections/all",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://getmysa.com/cdn/shop/files/AC-1_no-stand_on-transparent_with-shadow_35-deg-left_72-F.png?format=webp&v=1762530173&width=800",
+      "alt": "Mysa for Mini-Splits thermostat",
+      "sourceUrl": "https://getmysa.com/products/mysa-ac"
+    }
+  }
+]

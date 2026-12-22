@@ -1,0 +1,1838 @@
+[
+  {
+    "slug": "doorbird-d1102v",
+    "title": "DoorBird D1102V",
+    "brandSlug": "doorbird",
+    "productTypeSlug": "video-doorbell",
+    "modelNumber": "D1102V",
+    "summary": "We recommend the D1102V as our pick where a compact station with two call buttons fits a two-unit entrance, because the basic listing describes Wi-Fi and PoE in the compact D11x format. We would choose a D21x station instead where RFID or a larger nameplate format is required, as D11x has no integrated RFID module per DoorBird's FAQ.",
+    "ecosystems": [],
+    "protocols": [
+      "Ethernet / PoE",
+      "Wi-Fi",
+      "SIP (where configured)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "DoorBird is an IP intercom/access system: plan PoE (802.3af Mode-A where stated) or 15 V DC supply, LAN/Wi-Fi as the exact model supports, DHCP/network design, app/web-admin configuration, and relay wiring to a separately powered door opener/gate. For tamper resistance we recommend a remote indoor I/O controller (A1081) rather than relying only on relays in the outdoor station. SIP/KNX/smart-home integration, mounting housing (surface/flush), RFID frequency and exact relay/input counts are model-specific and Unknown unless stated; professional installation is recommended. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "PoE switch/injector or 15 V DC supply as exact model requires; do not power by both simultaneously",
+      "LAN (and Wi-Fi only where exact model supports it) with reliable network/internet for app functions",
+      "Correct surface/flush housing, mounting height and separately powered opener/gate relay wiring",
+      "DoorBird app/web-admin setup; SIP/KNX integration design if used"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for a compact two-button IP door station",
+      "recommendation": "We recommend the D1102V as our pick where a compact station with two call buttons fits a two-unit entrance, because the basic listing describes Wi-Fi and PoE in the compact D11x format.",
+      "bestFor": [
+        "Compact IP video door station, two call buttons",
+        "App answering and access management"
+      ],
+      "notFor": [
+        "Battery-doorbell expectations",
+        "No network/PoE planning",
+        "Unconfirmed SIP/KNX/smart-lock pairing"
+      ]
+    },
+    "strengths": [
+      "IP video/access platform with app control",
+      "Compact IP video door station, two call buttons",
+      "Open interfaces/SIP/KNX integration paths stated by DoorBird generally"
+    ],
+    "considerations": [
+      "PoE/network and relay installation planning",
+      "Housing/power supply may be separate by variant",
+      "Exact integrations must be evidenced per model"
+    ],
+    "faqs": [
+      {
+        "question": "PoE or Wi-Fi?",
+        "answer": "Exact model decides: many DoorBird stations are PoE/LAN, compact D11x keypad models are stated PoE and Wi-Fi capable; confirm before wiring."
+      },
+      {
+        "question": "Does it power the door opener?",
+        "answer": "No: relays are switching contacts; the opener needs its own power supply."
+      },
+      {
+        "question": "Tamper resistance?",
+        "answer": "We recommend a remote indoor A1081 I/O controller for opener relays where security matters."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "D1102V"
+      },
+      {
+        "label": "Function",
+        "value": "Compact IP video door station, two call buttons"
+      },
+      {
+        "label": "Network",
+        "value": "IP (LAN/PoE; Wi-Fi only where exact model states it)"
+      },
+      {
+        "label": "Power",
+        "value": "PoE 802.3af Mode-A or 15 V DC where stated for the series; confirm exact model"
+      },
+      {
+        "label": "App",
+        "value": "DoorBird app / web administration"
+      },
+      {
+        "label": "Integration",
+        "value": "SIP/open API/KNX paths stated generally by DoorBird; exact pairing Unknown until evidenced"
+      },
+      {
+        "label": "Ecosystem compatibility",
+        "value": "Unknown beyond DoorBird/SIP/KNX paths unless evidenced"
+      },
+      {
+        "label": "Call buttons",
+        "value": "Two"
+      },
+      {
+        "label": "RFID",
+        "value": "D11x series: no integrated RFID module (DoorBird FAQ)"
+      },
+      {
+        "label": "Motion",
+        "value": "4D motion sensor family feature; exact settings in app"
+      }
+    ],
+    "sources": [
+      {
+        "title": "DoorBird official website",
+        "url": "https://www.doorbird.com/en/",
+        "official": true
+      },
+      {
+        "title": "DoorBird residential solutions",
+        "url": "https://www.doorbird.com/solutions-residential",
+        "official": true
+      },
+      {
+        "title": "DoorBird multi-family solutions",
+        "url": "https://www.doorbird.com/en/solutions-multifamily",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.doorbird.com/images/ckeditor/uploads/d2101v-ip-video-intercom-steel.webp",
+      "alt": "DoorBird IP video door station range image (illustrative)",
+      "sourceUrl": "https://www.doorbird.com/solutions-residential"
+    }
+  },
+  {
+    "slug": "doorbird-d1101kv",
+    "title": "DoorBird D1101KV",
+    "brandSlug": "doorbird",
+    "productTypeSlug": "video-doorbell",
+    "modelNumber": "D1101KV",
+    "summary": "We recommend the D1101KV as our pick for a single-family entrance needing PIN entry in a compact station, because DoorBird states it has one call button, a 12-button keypad for PIN/events, PoE and Wi-Fi capability, motion sensing and Bluetooth. We would choose an RFID model instead where fob access is required, as D11x has no integrated RFID.",
+    "ecosystems": [],
+    "protocols": [
+      "Ethernet / PoE",
+      "Wi-Fi",
+      "Bluetooth",
+      "SIP (where configured)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "DoorBird is an IP intercom/access system: plan PoE (802.3af Mode-A where stated) or 15 V DC supply, LAN/Wi-Fi as the exact model supports, DHCP/network design, app/web-admin configuration, and relay wiring to a separately powered door opener/gate. For tamper resistance we recommend a remote indoor I/O controller (A1081) rather than relying only on relays in the outdoor station. SIP/KNX/smart-home integration, mounting housing (surface/flush), RFID frequency and exact relay/input counts are model-specific and Unknown unless stated; professional installation is recommended. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "PoE switch/injector or 15 V DC supply as exact model requires; do not power by both simultaneously",
+      "LAN (and Wi-Fi only where exact model supports it) with reliable network/internet for app functions",
+      "Correct surface/flush housing, mounting height and separately powered opener/gate relay wiring",
+      "DoorBird app/web-admin setup; SIP/KNX integration design if used"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for compact keypad entry at a single-family door",
+      "recommendation": "We recommend the D1101KV as our pick for a single-family entrance needing PIN entry in a compact station, because DoorBird states it has one call button, a 12-button keypad for PIN/events, PoE and Wi-Fi capability, motion sensing and Bluetooth.",
+      "bestFor": [
+        "Compact IP video door station, one call button and keypad",
+        "App answering and access management"
+      ],
+      "notFor": [
+        "Battery-doorbell expectations",
+        "No network/PoE planning",
+        "Unconfirmed SIP/KNX/smart-lock pairing"
+      ]
+    },
+    "strengths": [
+      "IP video/access platform with app control",
+      "Compact IP video door station, one call button and keypad",
+      "Open interfaces/SIP/KNX integration paths stated by DoorBird generally"
+    ],
+    "considerations": [
+      "PoE/network and relay installation planning",
+      "Housing/power supply may be separate by variant",
+      "Exact integrations must be evidenced per model"
+    ],
+    "faqs": [
+      {
+        "question": "PoE or Wi-Fi?",
+        "answer": "Exact model decides: many DoorBird stations are PoE/LAN, compact D11x keypad models are stated PoE and Wi-Fi capable; confirm before wiring."
+      },
+      {
+        "question": "Does it power the door opener?",
+        "answer": "No: relays are switching contacts; the opener needs its own power supply."
+      },
+      {
+        "question": "Tamper resistance?",
+        "answer": "We recommend a remote indoor A1081 I/O controller for opener relays where security matters."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "D1101KV"
+      },
+      {
+        "label": "Function",
+        "value": "Compact IP video door station, one call button and keypad"
+      },
+      {
+        "label": "Network",
+        "value": "IP (LAN/PoE; Wi-Fi only where exact model states it)"
+      },
+      {
+        "label": "Power",
+        "value": "PoE 802.3af Mode-A or 15 V DC where stated for the series; confirm exact model"
+      },
+      {
+        "label": "App",
+        "value": "DoorBird app / web administration"
+      },
+      {
+        "label": "Integration",
+        "value": "SIP/open API/KNX paths stated generally by DoorBird; exact pairing Unknown until evidenced"
+      },
+      {
+        "label": "Ecosystem compatibility",
+        "value": "Unknown beyond DoorBird/SIP/KNX paths unless evidenced"
+      },
+      {
+        "label": "Call buttons",
+        "value": "One"
+      },
+      {
+        "label": "Keypad",
+        "value": "12 buttons; PIN and programmable events stated"
+      },
+      {
+        "label": "RFID",
+        "value": "D11x: no integrated RFID module (DoorBird FAQ)"
+      }
+    ],
+    "sources": [
+      {
+        "title": "DoorBird D1101KV/D1102KV press release",
+        "url": "https://www.doorbird.com/en/press/47/20230622_press_release_doorbird_newkeypad_en",
+        "official": true
+      },
+      {
+        "title": "DoorBird official website",
+        "url": "https://www.doorbird.com/en/",
+        "official": true
+      },
+      {
+        "title": "DoorBird residential solutions",
+        "url": "https://www.doorbird.com/solutions-residential",
+        "official": true
+      },
+      {
+        "title": "DoorBird multi-family solutions",
+        "url": "https://www.doorbird.com/en/solutions-multifamily",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.doorbird.com/images/ckeditor/uploads/doorbird-d2102v-ip-video-intercom-keypad.webp",
+      "alt": "DoorBird keypad door station range image (illustrative)",
+      "sourceUrl": "https://www.doorbird.com/en/solutions-multifamily"
+    }
+  },
+  {
+    "slug": "doorbird-d1102kv",
+    "title": "DoorBird D1102KV",
+    "brandSlug": "doorbird",
+    "productTypeSlug": "video-doorbell",
+    "modelNumber": "D1102KV",
+    "summary": "We recommend the D1102KV as our pick for a duplex entrance needing two call buttons plus PIN entry, because DoorBird states two call buttons, a 12-button keypad, PoE and Wi-Fi capability, motion sensing and Bluetooth. We would choose D21x/D22x instead where RFID fob access is required.",
+    "ecosystems": [],
+    "protocols": [
+      "Ethernet / PoE",
+      "Wi-Fi",
+      "Bluetooth",
+      "SIP (where configured)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "DoorBird is an IP intercom/access system: plan PoE (802.3af Mode-A where stated) or 15 V DC supply, LAN/Wi-Fi as the exact model supports, DHCP/network design, app/web-admin configuration, and relay wiring to a separately powered door opener/gate. For tamper resistance we recommend a remote indoor I/O controller (A1081) rather than relying only on relays in the outdoor station. SIP/KNX/smart-home integration, mounting housing (surface/flush), RFID frequency and exact relay/input counts are model-specific and Unknown unless stated; professional installation is recommended. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "PoE switch/injector or 15 V DC supply as exact model requires; do not power by both simultaneously",
+      "LAN (and Wi-Fi only where exact model supports it) with reliable network/internet for app functions",
+      "Correct surface/flush housing, mounting height and separately powered opener/gate relay wiring",
+      "DoorBird app/web-admin setup; SIP/KNX integration design if used"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for compact two-unit keypad entry",
+      "recommendation": "We recommend the D1102KV as our pick for a duplex entrance needing two call buttons plus PIN entry, because DoorBird states two call buttons, a 12-button keypad, PoE and Wi-Fi capability, motion sensing and Bluetooth.",
+      "bestFor": [
+        "Compact IP video door station, two call buttons and keypad",
+        "App answering and access management"
+      ],
+      "notFor": [
+        "Battery-doorbell expectations",
+        "No network/PoE planning",
+        "Unconfirmed SIP/KNX/smart-lock pairing"
+      ]
+    },
+    "strengths": [
+      "IP video/access platform with app control",
+      "Compact IP video door station, two call buttons and keypad",
+      "Open interfaces/SIP/KNX integration paths stated by DoorBird generally"
+    ],
+    "considerations": [
+      "PoE/network and relay installation planning",
+      "Housing/power supply may be separate by variant",
+      "Exact integrations must be evidenced per model"
+    ],
+    "faqs": [
+      {
+        "question": "PoE or Wi-Fi?",
+        "answer": "Exact model decides: many DoorBird stations are PoE/LAN, compact D11x keypad models are stated PoE and Wi-Fi capable; confirm before wiring."
+      },
+      {
+        "question": "Does it power the door opener?",
+        "answer": "No: relays are switching contacts; the opener needs its own power supply."
+      },
+      {
+        "question": "Tamper resistance?",
+        "answer": "We recommend a remote indoor A1081 I/O controller for opener relays where security matters."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "D1102KV"
+      },
+      {
+        "label": "Function",
+        "value": "Compact IP video door station, two call buttons and keypad"
+      },
+      {
+        "label": "Network",
+        "value": "IP (LAN/PoE; Wi-Fi only where exact model states it)"
+      },
+      {
+        "label": "Power",
+        "value": "PoE 802.3af Mode-A or 15 V DC where stated for the series; confirm exact model"
+      },
+      {
+        "label": "App",
+        "value": "DoorBird app / web administration"
+      },
+      {
+        "label": "Integration",
+        "value": "SIP/open API/KNX paths stated generally by DoorBird; exact pairing Unknown until evidenced"
+      },
+      {
+        "label": "Ecosystem compatibility",
+        "value": "Unknown beyond DoorBird/SIP/KNX paths unless evidenced"
+      },
+      {
+        "label": "Call buttons",
+        "value": "Two"
+      },
+      {
+        "label": "Keypad",
+        "value": "12 buttons; PIN and programmable events stated"
+      },
+      {
+        "label": "RFID",
+        "value": "D11x: no integrated RFID module (DoorBird FAQ)"
+      }
+    ],
+    "sources": [
+      {
+        "title": "DoorBird D1101KV/D1102KV press release",
+        "url": "https://www.doorbird.com/en/press/47/20230622_press_release_doorbird_newkeypad_en",
+        "official": true
+      },
+      {
+        "title": "DoorBird official website",
+        "url": "https://www.doorbird.com/en/",
+        "official": true
+      },
+      {
+        "title": "DoorBird residential solutions",
+        "url": "https://www.doorbird.com/solutions-residential",
+        "official": true
+      },
+      {
+        "title": "DoorBird multi-family solutions",
+        "url": "https://www.doorbird.com/en/solutions-multifamily",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.doorbird.com/images/ckeditor/uploads/doorbird-d2102v-ip-video-intercom-keypad.webp",
+      "alt": "DoorBird keypad door station range image (illustrative)",
+      "sourceUrl": "https://www.doorbird.com/en/solutions-multifamily"
+    }
+  },
+  {
+    "slug": "doorbird-d2101v",
+    "title": "DoorBird D2101V",
+    "brandSlug": "doorbird",
+    "productTypeSlug": "video-doorbell",
+    "modelNumber": "D2101V",
+    "summary": "We recommend the D2101V as our pick where 1 call button(s) and a wired PoE IP station suit the entrance, because DoorBird's D21x series combines HD video, motion sensing, app answering and RFID at 125 kHz with up to 500 fobs per its FAQ. We would choose D11x instead for compact Wi-Fi/keypad needs, and D21DKV/D31TDV for directory-style multi-tenant use.",
+    "ecosystems": [],
+    "protocols": [
+      "Ethernet / PoE",
+      "SIP (where configured)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "DoorBird is an IP intercom/access system: plan PoE (802.3af Mode-A where stated) or 15 V DC supply, LAN/Wi-Fi as the exact model supports, DHCP/network design, app/web-admin configuration, and relay wiring to a separately powered door opener/gate. For tamper resistance we recommend a remote indoor I/O controller (A1081) rather than relying only on relays in the outdoor station. SIP/KNX/smart-home integration, mounting housing (surface/flush), RFID frequency and exact relay/input counts are model-specific and Unknown unless stated; professional installation is recommended. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "PoE switch/injector or 15 V DC supply as exact model requires; do not power by both simultaneously",
+      "LAN (and Wi-Fi only where exact model supports it) with reliable network/internet for app functions",
+      "Correct surface/flush housing, mounting height and separately powered opener/gate relay wiring",
+      "DoorBird app/web-admin setup; SIP/KNX integration design if used"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for a 1-button wired IP door station",
+      "recommendation": "We recommend the D2101V as our pick where 1 call button(s) and a wired PoE IP station suit the entrance, because DoorBird's D21x series combines HD video, motion sensing, app answering and RFID at 125 kHz with up to 500 fobs per its FAQ.",
+      "bestFor": [
+        "IP video door station, 1 call button(s)",
+        "App answering and access management"
+      ],
+      "notFor": [
+        "Battery-doorbell expectations",
+        "No network/PoE planning",
+        "Unconfirmed SIP/KNX/smart-lock pairing"
+      ]
+    },
+    "strengths": [
+      "IP video/access platform with app control",
+      "IP video door station, 1 call button(s)",
+      "Open interfaces/SIP/KNX integration paths stated by DoorBird generally"
+    ],
+    "considerations": [
+      "PoE/network and relay installation planning",
+      "Housing/power supply may be separate by variant",
+      "Exact integrations must be evidenced per model"
+    ],
+    "faqs": [
+      {
+        "question": "PoE or Wi-Fi?",
+        "answer": "Exact model decides: many DoorBird stations are PoE/LAN, compact D11x keypad models are stated PoE and Wi-Fi capable; confirm before wiring."
+      },
+      {
+        "question": "Does it power the door opener?",
+        "answer": "No: relays are switching contacts; the opener needs its own power supply."
+      },
+      {
+        "question": "Tamper resistance?",
+        "answer": "We recommend a remote indoor A1081 I/O controller for opener relays where security matters."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "D2101V"
+      },
+      {
+        "label": "Function",
+        "value": "IP video door station, 1 call button(s)"
+      },
+      {
+        "label": "Network",
+        "value": "IP (LAN/PoE; Wi-Fi only where exact model states it)"
+      },
+      {
+        "label": "Power",
+        "value": "PoE 802.3af Mode-A or 15 V DC where stated for the series; confirm exact model"
+      },
+      {
+        "label": "App",
+        "value": "DoorBird app / web administration"
+      },
+      {
+        "label": "Integration",
+        "value": "SIP/open API/KNX paths stated generally by DoorBird; exact pairing Unknown until evidenced"
+      },
+      {
+        "label": "Ecosystem compatibility",
+        "value": "Unknown beyond DoorBird/SIP/KNX paths unless evidenced"
+      },
+      {
+        "label": "Call buttons",
+        "value": "1"
+      },
+      {
+        "label": "RFID",
+        "value": "D21x: 125 kHz, up to 500 fobs (DoorBird FAQ)"
+      },
+      {
+        "label": "Relays",
+        "value": "Series relay details to confirm for exact variant; remote A1081 recommended for opener security"
+      }
+    ],
+    "sources": [
+      {
+        "title": "DoorBird official website",
+        "url": "https://www.doorbird.com/en/",
+        "official": true
+      },
+      {
+        "title": "DoorBird residential solutions",
+        "url": "https://www.doorbird.com/solutions-residential",
+        "official": true
+      },
+      {
+        "title": "DoorBird multi-family solutions",
+        "url": "https://www.doorbird.com/en/solutions-multifamily",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.doorbird.com/images/ckeditor/uploads/d2101v-ip-video-intercom-steel.webp",
+      "alt": "DoorBird IP video door station range image (illustrative)",
+      "sourceUrl": "https://www.doorbird.com/solutions-residential"
+    }
+  },
+  {
+    "slug": "doorbird-d2102v",
+    "title": "DoorBird D2102V",
+    "brandSlug": "doorbird",
+    "productTypeSlug": "video-doorbell",
+    "modelNumber": "D2102V",
+    "summary": "We recommend the D2102V as our pick where 2 call button(s) and a wired PoE IP station suit the entrance, because DoorBird's D21x series combines HD video, motion sensing, app answering and RFID at 125 kHz with up to 500 fobs per its FAQ. We would choose D11x instead for compact Wi-Fi/keypad needs, and D21DKV/D31TDV for directory-style multi-tenant use.",
+    "ecosystems": [],
+    "protocols": [
+      "Ethernet / PoE",
+      "SIP (where configured)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "DoorBird is an IP intercom/access system: plan PoE (802.3af Mode-A where stated) or 15 V DC supply, LAN/Wi-Fi as the exact model supports, DHCP/network design, app/web-admin configuration, and relay wiring to a separately powered door opener/gate. For tamper resistance we recommend a remote indoor I/O controller (A1081) rather than relying only on relays in the outdoor station. SIP/KNX/smart-home integration, mounting housing (surface/flush), RFID frequency and exact relay/input counts are model-specific and Unknown unless stated; professional installation is recommended. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "PoE switch/injector or 15 V DC supply as exact model requires; do not power by both simultaneously",
+      "LAN (and Wi-Fi only where exact model supports it) with reliable network/internet for app functions",
+      "Correct surface/flush housing, mounting height and separately powered opener/gate relay wiring",
+      "DoorBird app/web-admin setup; SIP/KNX integration design if used"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for a 2-button wired IP door station",
+      "recommendation": "We recommend the D2102V as our pick where 2 call button(s) and a wired PoE IP station suit the entrance, because DoorBird's D21x series combines HD video, motion sensing, app answering and RFID at 125 kHz with up to 500 fobs per its FAQ.",
+      "bestFor": [
+        "IP video door station, 2 call button(s)",
+        "App answering and access management"
+      ],
+      "notFor": [
+        "Battery-doorbell expectations",
+        "No network/PoE planning",
+        "Unconfirmed SIP/KNX/smart-lock pairing"
+      ]
+    },
+    "strengths": [
+      "IP video/access platform with app control",
+      "IP video door station, 2 call button(s)",
+      "Open interfaces/SIP/KNX integration paths stated by DoorBird generally"
+    ],
+    "considerations": [
+      "PoE/network and relay installation planning",
+      "Housing/power supply may be separate by variant",
+      "Exact integrations must be evidenced per model"
+    ],
+    "faqs": [
+      {
+        "question": "PoE or Wi-Fi?",
+        "answer": "Exact model decides: many DoorBird stations are PoE/LAN, compact D11x keypad models are stated PoE and Wi-Fi capable; confirm before wiring."
+      },
+      {
+        "question": "Does it power the door opener?",
+        "answer": "No: relays are switching contacts; the opener needs its own power supply."
+      },
+      {
+        "question": "Tamper resistance?",
+        "answer": "We recommend a remote indoor A1081 I/O controller for opener relays where security matters."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "D2102V"
+      },
+      {
+        "label": "Function",
+        "value": "IP video door station, 2 call button(s)"
+      },
+      {
+        "label": "Network",
+        "value": "IP (LAN/PoE; Wi-Fi only where exact model states it)"
+      },
+      {
+        "label": "Power",
+        "value": "PoE 802.3af Mode-A or 15 V DC where stated for the series; confirm exact model"
+      },
+      {
+        "label": "App",
+        "value": "DoorBird app / web administration"
+      },
+      {
+        "label": "Integration",
+        "value": "SIP/open API/KNX paths stated generally by DoorBird; exact pairing Unknown until evidenced"
+      },
+      {
+        "label": "Ecosystem compatibility",
+        "value": "Unknown beyond DoorBird/SIP/KNX paths unless evidenced"
+      },
+      {
+        "label": "Call buttons",
+        "value": "2"
+      },
+      {
+        "label": "RFID",
+        "value": "D21x: 125 kHz, up to 500 fobs (DoorBird FAQ)"
+      },
+      {
+        "label": "Relays",
+        "value": "Series relay details to confirm for exact variant; remote A1081 recommended for opener security"
+      }
+    ],
+    "sources": [
+      {
+        "title": "DoorBird official website",
+        "url": "https://www.doorbird.com/en/",
+        "official": true
+      },
+      {
+        "title": "DoorBird residential solutions",
+        "url": "https://www.doorbird.com/solutions-residential",
+        "official": true
+      },
+      {
+        "title": "DoorBird multi-family solutions",
+        "url": "https://www.doorbird.com/en/solutions-multifamily",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.doorbird.com/images/ckeditor/uploads/d2101v-ip-video-intercom-steel.webp",
+      "alt": "DoorBird IP video door station range image (illustrative)",
+      "sourceUrl": "https://www.doorbird.com/solutions-residential"
+    }
+  },
+  {
+    "slug": "doorbird-d2103v",
+    "title": "DoorBird D2103V",
+    "brandSlug": "doorbird",
+    "productTypeSlug": "video-doorbell",
+    "modelNumber": "D2103V",
+    "summary": "We recommend the D2103V as our pick where 3 call button(s) and a wired PoE IP station suit the entrance, because DoorBird's D21x series combines HD video, motion sensing, app answering and RFID at 125 kHz with up to 500 fobs per its FAQ. We would choose D11x instead for compact Wi-Fi/keypad needs, and D21DKV/D31TDV for directory-style multi-tenant use.",
+    "ecosystems": [],
+    "protocols": [
+      "Ethernet / PoE",
+      "SIP (where configured)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "DoorBird is an IP intercom/access system: plan PoE (802.3af Mode-A where stated) or 15 V DC supply, LAN/Wi-Fi as the exact model supports, DHCP/network design, app/web-admin configuration, and relay wiring to a separately powered door opener/gate. For tamper resistance we recommend a remote indoor I/O controller (A1081) rather than relying only on relays in the outdoor station. SIP/KNX/smart-home integration, mounting housing (surface/flush), RFID frequency and exact relay/input counts are model-specific and Unknown unless stated; professional installation is recommended. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "PoE switch/injector or 15 V DC supply as exact model requires; do not power by both simultaneously",
+      "LAN (and Wi-Fi only where exact model supports it) with reliable network/internet for app functions",
+      "Correct surface/flush housing, mounting height and separately powered opener/gate relay wiring",
+      "DoorBird app/web-admin setup; SIP/KNX integration design if used"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for a 3-button wired IP door station",
+      "recommendation": "We recommend the D2103V as our pick where 3 call button(s) and a wired PoE IP station suit the entrance, because DoorBird's D21x series combines HD video, motion sensing, app answering and RFID at 125 kHz with up to 500 fobs per its FAQ.",
+      "bestFor": [
+        "IP video door station, 3 call button(s)",
+        "App answering and access management"
+      ],
+      "notFor": [
+        "Battery-doorbell expectations",
+        "No network/PoE planning",
+        "Unconfirmed SIP/KNX/smart-lock pairing"
+      ]
+    },
+    "strengths": [
+      "IP video/access platform with app control",
+      "IP video door station, 3 call button(s)",
+      "Open interfaces/SIP/KNX integration paths stated by DoorBird generally"
+    ],
+    "considerations": [
+      "PoE/network and relay installation planning",
+      "Housing/power supply may be separate by variant",
+      "Exact integrations must be evidenced per model"
+    ],
+    "faqs": [
+      {
+        "question": "PoE or Wi-Fi?",
+        "answer": "Exact model decides: many DoorBird stations are PoE/LAN, compact D11x keypad models are stated PoE and Wi-Fi capable; confirm before wiring."
+      },
+      {
+        "question": "Does it power the door opener?",
+        "answer": "No: relays are switching contacts; the opener needs its own power supply."
+      },
+      {
+        "question": "Tamper resistance?",
+        "answer": "We recommend a remote indoor A1081 I/O controller for opener relays where security matters."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "D2103V"
+      },
+      {
+        "label": "Function",
+        "value": "IP video door station, 3 call button(s)"
+      },
+      {
+        "label": "Network",
+        "value": "IP (LAN/PoE; Wi-Fi only where exact model states it)"
+      },
+      {
+        "label": "Power",
+        "value": "PoE 802.3af Mode-A or 15 V DC where stated for the series; confirm exact model"
+      },
+      {
+        "label": "App",
+        "value": "DoorBird app / web administration"
+      },
+      {
+        "label": "Integration",
+        "value": "SIP/open API/KNX paths stated generally by DoorBird; exact pairing Unknown until evidenced"
+      },
+      {
+        "label": "Ecosystem compatibility",
+        "value": "Unknown beyond DoorBird/SIP/KNX paths unless evidenced"
+      },
+      {
+        "label": "Call buttons",
+        "value": "3"
+      },
+      {
+        "label": "RFID",
+        "value": "D21x: 125 kHz, up to 500 fobs (DoorBird FAQ)"
+      },
+      {
+        "label": "Relays",
+        "value": "Series relay details to confirm for exact variant; remote A1081 recommended for opener security"
+      }
+    ],
+    "sources": [
+      {
+        "title": "DoorBird official website",
+        "url": "https://www.doorbird.com/en/",
+        "official": true
+      },
+      {
+        "title": "DoorBird residential solutions",
+        "url": "https://www.doorbird.com/solutions-residential",
+        "official": true
+      },
+      {
+        "title": "DoorBird multi-family solutions",
+        "url": "https://www.doorbird.com/en/solutions-multifamily",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.doorbird.com/images/ckeditor/uploads/d2101v-ip-video-intercom-steel.webp",
+      "alt": "DoorBird IP video door station range image (illustrative)",
+      "sourceUrl": "https://www.doorbird.com/solutions-residential"
+    }
+  },
+  {
+    "slug": "doorbird-d2104v",
+    "title": "DoorBird D2104V",
+    "brandSlug": "doorbird",
+    "productTypeSlug": "video-doorbell",
+    "modelNumber": "D2104V",
+    "summary": "We recommend the D2104V as our pick where 4 call button(s) and a wired PoE IP station suit the entrance, because DoorBird's D21x series combines HD video, motion sensing, app answering and RFID at 125 kHz with up to 500 fobs per its FAQ. We would choose D11x instead for compact Wi-Fi/keypad needs, and D21DKV/D31TDV for directory-style multi-tenant use.",
+    "ecosystems": [],
+    "protocols": [
+      "Ethernet / PoE",
+      "SIP (where configured)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "DoorBird is an IP intercom/access system: plan PoE (802.3af Mode-A where stated) or 15 V DC supply, LAN/Wi-Fi as the exact model supports, DHCP/network design, app/web-admin configuration, and relay wiring to a separately powered door opener/gate. For tamper resistance we recommend a remote indoor I/O controller (A1081) rather than relying only on relays in the outdoor station. SIP/KNX/smart-home integration, mounting housing (surface/flush), RFID frequency and exact relay/input counts are model-specific and Unknown unless stated; professional installation is recommended. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "PoE switch/injector or 15 V DC supply as exact model requires; do not power by both simultaneously",
+      "LAN (and Wi-Fi only where exact model supports it) with reliable network/internet for app functions",
+      "Correct surface/flush housing, mounting height and separately powered opener/gate relay wiring",
+      "DoorBird app/web-admin setup; SIP/KNX integration design if used"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for a 4-button wired IP door station",
+      "recommendation": "We recommend the D2104V as our pick where 4 call button(s) and a wired PoE IP station suit the entrance, because DoorBird's D21x series combines HD video, motion sensing, app answering and RFID at 125 kHz with up to 500 fobs per its FAQ.",
+      "bestFor": [
+        "IP video door station, 4 call button(s)",
+        "App answering and access management"
+      ],
+      "notFor": [
+        "Battery-doorbell expectations",
+        "No network/PoE planning",
+        "Unconfirmed SIP/KNX/smart-lock pairing"
+      ]
+    },
+    "strengths": [
+      "IP video/access platform with app control",
+      "IP video door station, 4 call button(s)",
+      "Open interfaces/SIP/KNX integration paths stated by DoorBird generally"
+    ],
+    "considerations": [
+      "PoE/network and relay installation planning",
+      "Housing/power supply may be separate by variant",
+      "Exact integrations must be evidenced per model"
+    ],
+    "faqs": [
+      {
+        "question": "PoE or Wi-Fi?",
+        "answer": "Exact model decides: many DoorBird stations are PoE/LAN, compact D11x keypad models are stated PoE and Wi-Fi capable; confirm before wiring."
+      },
+      {
+        "question": "Does it power the door opener?",
+        "answer": "No: relays are switching contacts; the opener needs its own power supply."
+      },
+      {
+        "question": "Tamper resistance?",
+        "answer": "We recommend a remote indoor A1081 I/O controller for opener relays where security matters."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "D2104V"
+      },
+      {
+        "label": "Function",
+        "value": "IP video door station, 4 call button(s)"
+      },
+      {
+        "label": "Network",
+        "value": "IP (LAN/PoE; Wi-Fi only where exact model states it)"
+      },
+      {
+        "label": "Power",
+        "value": "PoE 802.3af Mode-A or 15 V DC where stated for the series; confirm exact model"
+      },
+      {
+        "label": "App",
+        "value": "DoorBird app / web administration"
+      },
+      {
+        "label": "Integration",
+        "value": "SIP/open API/KNX paths stated generally by DoorBird; exact pairing Unknown until evidenced"
+      },
+      {
+        "label": "Ecosystem compatibility",
+        "value": "Unknown beyond DoorBird/SIP/KNX paths unless evidenced"
+      },
+      {
+        "label": "Call buttons",
+        "value": "4"
+      },
+      {
+        "label": "RFID",
+        "value": "D21x: 125 kHz, up to 500 fobs (DoorBird FAQ)"
+      },
+      {
+        "label": "Relays",
+        "value": "Series relay details to confirm for exact variant; remote A1081 recommended for opener security"
+      }
+    ],
+    "sources": [
+      {
+        "title": "DoorBird official website",
+        "url": "https://www.doorbird.com/en/",
+        "official": true
+      },
+      {
+        "title": "DoorBird residential solutions",
+        "url": "https://www.doorbird.com/solutions-residential",
+        "official": true
+      },
+      {
+        "title": "DoorBird multi-family solutions",
+        "url": "https://www.doorbird.com/en/solutions-multifamily",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.doorbird.com/images/ckeditor/uploads/d2101v-ip-video-intercom-steel.webp",
+      "alt": "DoorBird IP video door station range image (illustrative)",
+      "sourceUrl": "https://www.doorbird.com/solutions-residential"
+    }
+  },
+  {
+    "slug": "doorbird-d21dkv",
+    "title": "DoorBird D21DKV",
+    "brandSlug": "doorbird",
+    "productTypeSlug": "video-doorbell",
+    "modelNumber": "D21DKV",
+    "summary": "We recommend the D21DKV as our pick for multi-tenant entrances needing a display directory and keypad rather than rows of buttons, because the basic listing describes display plus keypad directory and DoorBird positions display/keypad stations for medium-to-large complexes. Exact tenant capacity, PIN count and RFID details for this reference must be confirmed before specifying.",
+    "ecosystems": [],
+    "protocols": [
+      "Ethernet / PoE",
+      "SIP (where configured)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "DoorBird is an IP intercom/access system: plan PoE (802.3af Mode-A where stated) or 15 V DC supply, LAN/Wi-Fi as the exact model supports, DHCP/network design, app/web-admin configuration, and relay wiring to a separately powered door opener/gate. For tamper resistance we recommend a remote indoor I/O controller (A1081) rather than relying only on relays in the outdoor station. SIP/KNX/smart-home integration, mounting housing (surface/flush), RFID frequency and exact relay/input counts are model-specific and Unknown unless stated; professional installation is recommended. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "PoE switch/injector or 15 V DC supply as exact model requires; do not power by both simultaneously",
+      "LAN (and Wi-Fi only where exact model supports it) with reliable network/internet for app functions",
+      "Correct surface/flush housing, mounting height and separately powered opener/gate relay wiring",
+      "DoorBird app/web-admin setup; SIP/KNX integration design if used"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for multi-tenant directory plus keypad entry",
+      "recommendation": "We recommend the D21DKV as our pick for multi-tenant entrances needing a display directory and keypad rather than rows of buttons, because the basic listing describes display plus keypad directory and DoorBird positions display/keypad stations for medium-to-large complexes.",
+      "bestFor": [
+        "Multi-tenant IP video door station with display and keypad",
+        "App answering and access management"
+      ],
+      "notFor": [
+        "Battery-doorbell expectations",
+        "No network/PoE planning",
+        "Unconfirmed SIP/KNX/smart-lock pairing"
+      ]
+    },
+    "strengths": [
+      "IP video/access platform with app control",
+      "Multi-tenant IP video door station with display and keypad",
+      "Open interfaces/SIP/KNX integration paths stated by DoorBird generally"
+    ],
+    "considerations": [
+      "PoE/network and relay installation planning",
+      "Housing/power supply may be separate by variant",
+      "Exact integrations must be evidenced per model"
+    ],
+    "faqs": [
+      {
+        "question": "PoE or Wi-Fi?",
+        "answer": "Exact model decides: many DoorBird stations are PoE/LAN, compact D11x keypad models are stated PoE and Wi-Fi capable; confirm before wiring."
+      },
+      {
+        "question": "Does it power the door opener?",
+        "answer": "No: relays are switching contacts; the opener needs its own power supply."
+      },
+      {
+        "question": "Tamper resistance?",
+        "answer": "We recommend a remote indoor A1081 I/O controller for opener relays where security matters."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "D21DKV"
+      },
+      {
+        "label": "Function",
+        "value": "Multi-tenant IP video door station with display and keypad"
+      },
+      {
+        "label": "Network",
+        "value": "IP (LAN/PoE; Wi-Fi only where exact model states it)"
+      },
+      {
+        "label": "Power",
+        "value": "PoE 802.3af Mode-A or 15 V DC where stated for the series; confirm exact model"
+      },
+      {
+        "label": "App",
+        "value": "DoorBird app / web administration"
+      },
+      {
+        "label": "Integration",
+        "value": "SIP/open API/KNX paths stated generally by DoorBird; exact pairing Unknown until evidenced"
+      },
+      {
+        "label": "Ecosystem compatibility",
+        "value": "Unknown beyond DoorBird/SIP/KNX paths unless evidenced"
+      },
+      {
+        "label": "Directory",
+        "value": "Display name directory (basic listing)"
+      },
+      {
+        "label": "Keypad",
+        "value": "PIN entry; exact code capacity to confirm"
+      },
+      {
+        "label": "RFID",
+        "value": "Exact frequency/capacity to confirm for this reference"
+      }
+    ],
+    "sources": [
+      {
+        "title": "DoorBird official website",
+        "url": "https://www.doorbird.com/en/",
+        "official": true
+      },
+      {
+        "title": "DoorBird residential solutions",
+        "url": "https://www.doorbird.com/solutions-residential",
+        "official": true
+      },
+      {
+        "title": "DoorBird multi-family solutions",
+        "url": "https://www.doorbird.com/en/solutions-multifamily",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.doorbird.com/images/ckeditor/uploads/doorbird-d21dkv-ip-video-intercom-keypad-display.webp",
+      "alt": "DoorBird display and keypad door station range image (illustrative)",
+      "sourceUrl": "https://www.doorbird.com/en/solutions-multifamily"
+    }
+  },
+  {
+    "slug": "doorbird-d31tdv",
+    "title": "DoorBird D31TDV",
+    "brandSlug": "doorbird",
+    "productTypeSlug": "video-doorbell",
+    "modelNumber": "D31TDV",
+    "summary": "We recommend the D31TDV as our pick only where its large touch-display directory format matches the building, because DoorBird positions D31 touch-display stations for large residential complexes and states D31x RFID at 13.56 MHz with up to 3000 fobs. Exact display size/orientation and tenant capacity for the TDV variant must be confirmed, as DoorBird's highlighted model is the horizontal D31TDH.",
+    "ecosystems": [],
+    "protocols": [
+      "Ethernet / PoE",
+      "SIP (where configured)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "DoorBird is an IP intercom/access system: plan PoE (802.3af Mode-A where stated) or 15 V DC supply, LAN/Wi-Fi as the exact model supports, DHCP/network design, app/web-admin configuration, and relay wiring to a separately powered door opener/gate. For tamper resistance we recommend a remote indoor I/O controller (A1081) rather than relying only on relays in the outdoor station. SIP/KNX/smart-home integration, mounting housing (surface/flush), RFID frequency and exact relay/input counts are model-specific and Unknown unless stated; professional installation is recommended. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "PoE switch/injector or 15 V DC supply as exact model requires; do not power by both simultaneously",
+      "LAN (and Wi-Fi only where exact model supports it) with reliable network/internet for app functions",
+      "Correct surface/flush housing, mounting height and separately powered opener/gate relay wiring",
+      "DoorBird app/web-admin setup; SIP/KNX integration design if used"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for large multi-tenant touch-directory entry, variant permitting",
+      "recommendation": "We recommend the D31TDV as our pick only where its large touch-display directory format matches the building, because DoorBird positions D31 touch-display stations for large residential complexes and states D31x RFID at 13.56 MHz with up to 3000 fobs.",
+      "bestFor": [
+        "Multi-tenant IP video door station with large touch display (vertical format per listing)",
+        "App answering and access management"
+      ],
+      "notFor": [
+        "Battery-doorbell expectations",
+        "No network/PoE planning",
+        "Unconfirmed SIP/KNX/smart-lock pairing"
+      ]
+    },
+    "strengths": [
+      "IP video/access platform with app control",
+      "Multi-tenant IP video door station with large touch display (vertical format per listing)",
+      "Open interfaces/SIP/KNX integration paths stated by DoorBird generally"
+    ],
+    "considerations": [
+      "PoE/network and relay installation planning",
+      "Housing/power supply may be separate by variant",
+      "Exact integrations must be evidenced per model"
+    ],
+    "faqs": [
+      {
+        "question": "PoE or Wi-Fi?",
+        "answer": "Exact model decides: many DoorBird stations are PoE/LAN, compact D11x keypad models are stated PoE and Wi-Fi capable; confirm before wiring."
+      },
+      {
+        "question": "Does it power the door opener?",
+        "answer": "No: relays are switching contacts; the opener needs its own power supply."
+      },
+      {
+        "question": "Tamper resistance?",
+        "answer": "We recommend a remote indoor A1081 I/O controller for opener relays where security matters."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "D31TDV"
+      },
+      {
+        "label": "Function",
+        "value": "Multi-tenant IP video door station with large touch display (vertical format per listing)"
+      },
+      {
+        "label": "Network",
+        "value": "IP (LAN/PoE; Wi-Fi only where exact model states it)"
+      },
+      {
+        "label": "Power",
+        "value": "PoE 802.3af Mode-A or 15 V DC where stated for the series; confirm exact model"
+      },
+      {
+        "label": "App",
+        "value": "DoorBird app / web administration"
+      },
+      {
+        "label": "Integration",
+        "value": "SIP/open API/KNX paths stated generally by DoorBird; exact pairing Unknown until evidenced"
+      },
+      {
+        "label": "Ecosystem compatibility",
+        "value": "Unknown beyond DoorBird/SIP/KNX paths unless evidenced"
+      },
+      {
+        "label": "Display",
+        "value": "Large touch display; exact size/orientation to confirm"
+      },
+      {
+        "label": "RFID",
+        "value": "D31x: 13.56 MHz, up to 3000 fobs (DoorBird FAQ)"
+      }
+    ],
+    "sources": [
+      {
+        "title": "DoorBird official website",
+        "url": "https://www.doorbird.com/en/",
+        "official": true
+      },
+      {
+        "title": "DoorBird residential solutions",
+        "url": "https://www.doorbird.com/solutions-residential",
+        "official": true
+      },
+      {
+        "title": "DoorBird multi-family solutions",
+        "url": "https://www.doorbird.com/en/solutions-multifamily",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.doorbird.com/images/ckeditor/uploads/doorbird-d31tdh-ip-video-intercom-display.webp",
+      "alt": "DoorBird touch-display door station range image (illustrative; orientation may differ by variant)",
+      "sourceUrl": "https://www.doorbird.com/en/solutions-multifamily"
+    }
+  },
+  {
+    "slug": "doorbird-d2202kv",
+    "title": "DoorBird D2202KV",
+    "brandSlug": "doorbird",
+    "productTypeSlug": "video-doorbell",
+    "modelNumber": "D2202KV",
+    "summary": "We recommend the D2202KV as our pick for a two-unit entrance needing keypad PIN access, because DoorBird describes two physical call buttons with an integrated 12-key keypad and states D22x RFID supports 125 kHz or 13.56 MHz (one at a time) with up to 3000 fobs. Exact PIN-code capacity for this reference must be confirmed, as DoorBird pages cite different figures by context.",
+    "ecosystems": [],
+    "protocols": [
+      "Ethernet / PoE",
+      "SIP (where configured)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "DoorBird is an IP intercom/access system: plan PoE (802.3af Mode-A where stated) or 15 V DC supply, LAN/Wi-Fi as the exact model supports, DHCP/network design, app/web-admin configuration, and relay wiring to a separately powered door opener/gate. For tamper resistance we recommend a remote indoor I/O controller (A1081) rather than relying only on relays in the outdoor station. SIP/KNX/smart-home integration, mounting housing (surface/flush), RFID frequency and exact relay/input counts are model-specific and Unknown unless stated; professional installation is recommended. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "PoE switch/injector or 15 V DC supply as exact model requires; do not power by both simultaneously",
+      "LAN (and Wi-Fi only where exact model supports it) with reliable network/internet for app functions",
+      "Correct surface/flush housing, mounting height and separately powered opener/gate relay wiring",
+      "DoorBird app/web-admin setup; SIP/KNX integration design if used"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for two-unit keypad entry with RFID headroom",
+      "recommendation": "We recommend the D2202KV as our pick for a two-unit entrance needing keypad PIN access, because DoorBird describes two physical call buttons with an integrated 12-key keypad and states D22x RFID supports 125 kHz or 13.56 MHz (one at a time) with up to 3000 fobs.",
+      "bestFor": [
+        "IP video door station with two call buttons and keypad",
+        "App answering and access management"
+      ],
+      "notFor": [
+        "Battery-doorbell expectations",
+        "No network/PoE planning",
+        "Unconfirmed SIP/KNX/smart-lock pairing"
+      ]
+    },
+    "strengths": [
+      "IP video/access platform with app control",
+      "IP video door station with two call buttons and keypad",
+      "Open interfaces/SIP/KNX integration paths stated by DoorBird generally"
+    ],
+    "considerations": [
+      "PoE/network and relay installation planning",
+      "Housing/power supply may be separate by variant",
+      "Exact integrations must be evidenced per model"
+    ],
+    "faqs": [
+      {
+        "question": "PoE or Wi-Fi?",
+        "answer": "Exact model decides: many DoorBird stations are PoE/LAN, compact D11x keypad models are stated PoE and Wi-Fi capable; confirm before wiring."
+      },
+      {
+        "question": "Does it power the door opener?",
+        "answer": "No: relays are switching contacts; the opener needs its own power supply."
+      },
+      {
+        "question": "Tamper resistance?",
+        "answer": "We recommend a remote indoor A1081 I/O controller for opener relays where security matters."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "D2202KV"
+      },
+      {
+        "label": "Function",
+        "value": "IP video door station with two call buttons and keypad"
+      },
+      {
+        "label": "Network",
+        "value": "IP (LAN/PoE; Wi-Fi only where exact model states it)"
+      },
+      {
+        "label": "Power",
+        "value": "PoE 802.3af Mode-A or 15 V DC where stated for the series; confirm exact model"
+      },
+      {
+        "label": "App",
+        "value": "DoorBird app / web administration"
+      },
+      {
+        "label": "Integration",
+        "value": "SIP/open API/KNX paths stated generally by DoorBird; exact pairing Unknown until evidenced"
+      },
+      {
+        "label": "Ecosystem compatibility",
+        "value": "Unknown beyond DoorBird/SIP/KNX paths unless evidenced"
+      },
+      {
+        "label": "Call buttons",
+        "value": "Two"
+      },
+      {
+        "label": "Keypad",
+        "value": "12-key keypad stated"
+      },
+      {
+        "label": "RFID",
+        "value": "D22x: 125 kHz or 13.56 MHz, not parallel; up to 3000 fobs (DoorBird FAQ)"
+      }
+    ],
+    "sources": [
+      {
+        "title": "DoorBird official website",
+        "url": "https://www.doorbird.com/en/",
+        "official": true
+      },
+      {
+        "title": "DoorBird residential solutions",
+        "url": "https://www.doorbird.com/solutions-residential",
+        "official": true
+      },
+      {
+        "title": "DoorBird multi-family solutions",
+        "url": "https://www.doorbird.com/en/solutions-multifamily",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.doorbird.com/images/ckeditor/uploads/doorbird-d2102v-ip-video-intercom-keypad.webp",
+      "alt": "DoorBird keypad door station range image (illustrative)",
+      "sourceUrl": "https://www.doorbird.com/en/solutions-multifamily"
+    }
+  },
+  {
+    "slug": "doorbird-a1104",
+    "title": "DoorBird A1104",
+    "brandSlug": "doorbird",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "A1104",
+    "summary": "We recommend the A1104 as our pick where a fixed designer indoor station is wanted instead of phone-only answering, because DoorBird describes a stainless-steel-trim indoor station with high-end video technology and exclusive user interface. Exact display size, PoE/Wi-Fi, relays and door-station pairing for the A1104 variant must be confirmed before specifying.",
+    "ecosystems": [],
+    "protocols": [
+      "Ethernet / PoE",
+      "SIP (where configured)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "DoorBird is an IP intercom/access system: plan PoE (802.3af Mode-A where stated) or 15 V DC supply, LAN/Wi-Fi as the exact model supports, DHCP/network design, app/web-admin configuration, and relay wiring to a separately powered door opener/gate. For tamper resistance we recommend a remote indoor I/O controller (A1081) rather than relying only on relays in the outdoor station. SIP/KNX/smart-home integration, mounting housing (surface/flush), RFID frequency and exact relay/input counts are model-specific and Unknown unless stated; professional installation is recommended. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "PoE switch/injector or 15 V DC supply as exact model requires; do not power by both simultaneously",
+      "LAN (and Wi-Fi only where exact model supports it) with reliable network/internet for app functions",
+      "Correct surface/flush housing, mounting height and separately powered opener/gate relay wiring",
+      "DoorBird app/web-admin setup; SIP/KNX integration design if used"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick as the designer indoor answering station",
+      "recommendation": "We recommend the A1104 as our pick where a fixed designer indoor station is wanted instead of phone-only answering, because DoorBird describes a stainless-steel-trim indoor station with high-end video technology and exclusive user interface.",
+      "bestFor": [
+        "Fixed indoor answering point",
+        "Premium interior finish"
+      ],
+      "notFor": [
+        "Battery-doorbell expectations",
+        "No network/PoE planning",
+        "Unconfirmed SIP/KNX/smart-lock pairing"
+      ]
+    },
+    "strengths": [
+      "IP video/access platform with app control",
+      "IP indoor station for answering DoorBird door stations",
+      "Open interfaces/SIP/KNX integration paths stated by DoorBird generally"
+    ],
+    "considerations": [
+      "PoE/network and relay installation planning",
+      "Housing/power supply may be separate by variant",
+      "Exact integrations must be evidenced per model"
+    ],
+    "faqs": [
+      {
+        "question": "PoE or Wi-Fi?",
+        "answer": "Exact model decides: many DoorBird stations are PoE/LAN, compact D11x keypad models are stated PoE and Wi-Fi capable; confirm before wiring."
+      },
+      {
+        "question": "Does it power the door opener?",
+        "answer": "No: relays are switching contacts; the opener needs its own power supply."
+      },
+      {
+        "question": "Tamper resistance?",
+        "answer": "We recommend a remote indoor A1081 I/O controller for opener relays where security matters."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "A1104"
+      },
+      {
+        "label": "Function",
+        "value": "IP indoor station for answering DoorBird door stations"
+      },
+      {
+        "label": "Network",
+        "value": "IP (LAN/PoE; Wi-Fi only where exact model states it)"
+      },
+      {
+        "label": "Power",
+        "value": "PoE 802.3af Mode-A or 15 V DC where stated for the series; confirm exact model"
+      },
+      {
+        "label": "App",
+        "value": "DoorBird app / web administration"
+      },
+      {
+        "label": "Integration",
+        "value": "SIP/open API/KNX paths stated generally by DoorBird; exact pairing Unknown until evidenced"
+      },
+      {
+        "label": "Ecosystem compatibility",
+        "value": "Unknown beyond DoorBird/SIP/KNX paths unless evidenced"
+      },
+      {
+        "label": "Role",
+        "value": "Indoor answering/control station; requires compatible DoorBird door station"
+      },
+      {
+        "label": "Display/power",
+        "value": "Exact display, PoE/Wi-Fi and relay details to confirm for variant"
+      }
+    ],
+    "sources": [
+      {
+        "title": "DoorBird official website",
+        "url": "https://www.doorbird.com/en/",
+        "official": true
+      },
+      {
+        "title": "DoorBird residential solutions",
+        "url": "https://www.doorbird.com/solutions-residential",
+        "official": true
+      },
+      {
+        "title": "DoorBird multi-family solutions",
+        "url": "https://www.doorbird.com/en/solutions-multifamily",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.doorbird.com/images/ckeditor/uploads/a1104-ip-video-indoor-station.jpg",
+      "alt": "DoorBird A1104 IP indoor station",
+      "sourceUrl": "https://www.doorbird.com/solutions-residential"
+    }
+  },
+  {
+    "slug": "doorbird-a1121",
+    "title": "DoorBird A1121",
+    "brandSlug": "doorbird",
+    "productTypeSlug": "smart-security-accessory",
+    "modelNumber": "A1121",
+    "summary": "We recommend the A1121 as our pick for side doors, garages and service rooms where PIN/RFID access is needed without video, because DoorBird's FAQ states A112x RFID supports 125 kHz or 13.56 MHz (one at a time) with up to 1000 fobs, and the basic listing describes keypad plus RFID for doors/gates/garages. Exact relay count, Wiegand and housing variant must be confirmed.",
+    "ecosystems": [],
+    "protocols": [
+      "Ethernet / PoE",
+      "SIP (where configured)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "DoorBird is an IP intercom/access system: plan PoE (802.3af Mode-A where stated) or 15 V DC supply, LAN/Wi-Fi as the exact model supports, DHCP/network design, app/web-admin configuration, and relay wiring to a separately powered door opener/gate. For tamper resistance we recommend a remote indoor I/O controller (A1081) rather than relying only on relays in the outdoor station. SIP/KNX/smart-home integration, mounting housing (surface/flush), RFID frequency and exact relay/input counts are model-specific and Unknown unless stated; professional installation is recommended. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "PoE switch/injector or 15 V DC supply as exact model requires; do not power by both simultaneously",
+      "LAN (and Wi-Fi only where exact model supports it) with reliable network/internet for app functions",
+      "Correct surface/flush housing, mounting height and separately powered opener/gate relay wiring",
+      "DoorBird app/web-admin setup; SIP/KNX integration design if used"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for keypad/RFID access without a video station",
+      "recommendation": "We recommend the A1121 as our pick for side doors, garages and service rooms where PIN/RFID access is needed without video, because DoorBird's FAQ states A112x RFID supports 125 kHz or 13.56 MHz (one at a time) with up to 1000 fobs, and the basic listing describes keypad plus RFID for doors/gates/garages.",
+      "bestFor": [
+        "IP access control device with keypad and RFID",
+        "App answering and access management"
+      ],
+      "notFor": [
+        "Battery-doorbell expectations",
+        "No network/PoE planning",
+        "Unconfirmed SIP/KNX/smart-lock pairing"
+      ]
+    },
+    "strengths": [
+      "IP video/access platform with app control",
+      "IP access control device with keypad and RFID",
+      "Open interfaces/SIP/KNX integration paths stated by DoorBird generally"
+    ],
+    "considerations": [
+      "PoE/network and relay installation planning",
+      "Housing/power supply may be separate by variant",
+      "Exact integrations must be evidenced per model"
+    ],
+    "faqs": [
+      {
+        "question": "PoE or Wi-Fi?",
+        "answer": "Exact model decides: many DoorBird stations are PoE/LAN, compact D11x keypad models are stated PoE and Wi-Fi capable; confirm before wiring."
+      },
+      {
+        "question": "Does it power the door opener?",
+        "answer": "No: relays are switching contacts; the opener needs its own power supply."
+      },
+      {
+        "question": "Tamper resistance?",
+        "answer": "We recommend a remote indoor A1081 I/O controller for opener relays where security matters."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "A1121"
+      },
+      {
+        "label": "Function",
+        "value": "IP access control device with keypad and RFID"
+      },
+      {
+        "label": "Network",
+        "value": "IP (LAN/PoE; Wi-Fi only where exact model states it)"
+      },
+      {
+        "label": "Power",
+        "value": "PoE 802.3af Mode-A or 15 V DC where stated for the series; confirm exact model"
+      },
+      {
+        "label": "App",
+        "value": "DoorBird app / web administration"
+      },
+      {
+        "label": "Integration",
+        "value": "SIP/open API/KNX paths stated generally by DoorBird; exact pairing Unknown until evidenced"
+      },
+      {
+        "label": "Ecosystem compatibility",
+        "value": "Unknown beyond DoorBird/SIP/KNX paths unless evidenced"
+      },
+      {
+        "label": "RFID",
+        "value": "A112x: 125 kHz or 13.56 MHz, not parallel; up to 1000 fobs (DoorBird FAQ)"
+      },
+      {
+        "label": "Video",
+        "value": "No video door station function in this listing"
+      }
+    ],
+    "sources": [
+      {
+        "title": "DoorBird official website",
+        "url": "https://www.doorbird.com/en/",
+        "official": true
+      },
+      {
+        "title": "DoorBird residential solutions",
+        "url": "https://www.doorbird.com/solutions-residential",
+        "official": true
+      },
+      {
+        "title": "DoorBird multi-family solutions",
+        "url": "https://www.doorbird.com/en/solutions-multifamily",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.doorbird.com/images/ckeditor/uploads/a1122-ip-access-control-device-fingerprint.webp",
+      "alt": "DoorBird IP access control range image (illustrative)",
+      "sourceUrl": "https://www.doorbird.com/solutions-residential"
+    }
+  },
+  {
+    "slug": "doorbird-a1122",
+    "title": "DoorBird A1122",
+    "brandSlug": "doorbird",
+    "productTypeSlug": "smart-security-accessory",
+    "modelNumber": "A1122",
+    "summary": "We recommend the A1122 as our pick for secondary entrances needing IP access control without a video door station, because DoorBird positions A1122 for side entrances/garages/storage and its FAQ gives A112x RFID at 125 kHz or 13.56 MHz with up to 1000 fobs. Whether the exact variant includes fingerprint/keypad/RFID combination must be confirmed, as DoorBird imagery shows a fingerprint variant.",
+    "ecosystems": [],
+    "protocols": [
+      "Ethernet / PoE",
+      "SIP (where configured)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "DoorBird is an IP intercom/access system: plan PoE (802.3af Mode-A where stated) or 15 V DC supply, LAN/Wi-Fi as the exact model supports, DHCP/network design, app/web-admin configuration, and relay wiring to a separately powered door opener/gate. For tamper resistance we recommend a remote indoor I/O controller (A1081) rather than relying only on relays in the outdoor station. SIP/KNX/smart-home integration, mounting housing (surface/flush), RFID frequency and exact relay/input counts are model-specific and Unknown unless stated; professional installation is recommended. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "PoE switch/injector or 15 V DC supply as exact model requires; do not power by both simultaneously",
+      "LAN (and Wi-Fi only where exact model supports it) with reliable network/internet for app functions",
+      "Correct surface/flush housing, mounting height and separately powered opener/gate relay wiring",
+      "DoorBird app/web-admin setup; SIP/KNX integration design if used"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for standalone IP access control at secondary entrances",
+      "recommendation": "We recommend the A1122 as our pick for secondary entrances needing IP access control without a video door station, because DoorBird positions A1122 for side entrances/garages/storage and its FAQ gives A112x RFID at 125 kHz or 13.56 MHz with up to 1000 fobs.",
+      "bestFor": [
+        "IP access control system for secure entry points",
+        "App answering and access management"
+      ],
+      "notFor": [
+        "Battery-doorbell expectations",
+        "No network/PoE planning",
+        "Unconfirmed SIP/KNX/smart-lock pairing"
+      ]
+    },
+    "strengths": [
+      "IP video/access platform with app control",
+      "IP access control system for secure entry points",
+      "Open interfaces/SIP/KNX integration paths stated by DoorBird generally"
+    ],
+    "considerations": [
+      "PoE/network and relay installation planning",
+      "Housing/power supply may be separate by variant",
+      "Exact integrations must be evidenced per model"
+    ],
+    "faqs": [
+      {
+        "question": "PoE or Wi-Fi?",
+        "answer": "Exact model decides: many DoorBird stations are PoE/LAN, compact D11x keypad models are stated PoE and Wi-Fi capable; confirm before wiring."
+      },
+      {
+        "question": "Does it power the door opener?",
+        "answer": "No: relays are switching contacts; the opener needs its own power supply."
+      },
+      {
+        "question": "Tamper resistance?",
+        "answer": "We recommend a remote indoor A1081 I/O controller for opener relays where security matters."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "A1122"
+      },
+      {
+        "label": "Function",
+        "value": "IP access control system for secure entry points"
+      },
+      {
+        "label": "Network",
+        "value": "IP (LAN/PoE; Wi-Fi only where exact model states it)"
+      },
+      {
+        "label": "Power",
+        "value": "PoE 802.3af Mode-A or 15 V DC where stated for the series; confirm exact model"
+      },
+      {
+        "label": "App",
+        "value": "DoorBird app / web administration"
+      },
+      {
+        "label": "Integration",
+        "value": "SIP/open API/KNX paths stated generally by DoorBird; exact pairing Unknown until evidenced"
+      },
+      {
+        "label": "Ecosystem compatibility",
+        "value": "Unknown beyond DoorBird/SIP/KNX paths unless evidenced"
+      },
+      {
+        "label": "RFID",
+        "value": "A112x: 125 kHz or 13.56 MHz, not parallel; up to 1000 fobs (DoorBird FAQ)"
+      },
+      {
+        "label": "Credential types",
+        "value": "Exact keypad/RFID/fingerprint combination to confirm for variant"
+      }
+    ],
+    "sources": [
+      {
+        "title": "DoorBird official website",
+        "url": "https://www.doorbird.com/en/",
+        "official": true
+      },
+      {
+        "title": "DoorBird residential solutions",
+        "url": "https://www.doorbird.com/solutions-residential",
+        "official": true
+      },
+      {
+        "title": "DoorBird multi-family solutions",
+        "url": "https://www.doorbird.com/en/solutions-multifamily",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.doorbird.com/images/ckeditor/uploads/a1122-ip-access-control-device-fingerprint.webp",
+      "alt": "DoorBird IP access control range image (illustrative)",
+      "sourceUrl": "https://www.doorbird.com/solutions-residential"
+    }
+  },
+  {
+    "slug": "doorbird-a1131",
+    "title": "DoorBird A1131",
+    "brandSlug": "doorbird",
+    "productTypeSlug": "security-camera",
+    "modelNumber": "A1131",
+    "summary": "We recommend the A1131 as our pick only to extend coverage within a DoorBird system, because the basic listing describes an IP additional camera for entrance coverage and DoorBird's app manual lists A1131 among supported devices. Exact resolution, PoE/Wi-Fi, recording/NVR and standalone use are Unknown and must be confirmed; we would not choose it as a general standalone security camera without that evidence.",
+    "ecosystems": [],
+    "protocols": [
+      "Ethernet / PoE",
+      "SIP (where configured)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "DoorBird is an IP intercom/access system: plan PoE (802.3af Mode-A where stated) or 15 V DC supply, LAN/Wi-Fi as the exact model supports, DHCP/network design, app/web-admin configuration, and relay wiring to a separately powered door opener/gate. For tamper resistance we recommend a remote indoor I/O controller (A1081) rather than relying only on relays in the outdoor station. SIP/KNX/smart-home integration, mounting housing (surface/flush), RFID frequency and exact relay/input counts are model-specific and Unknown unless stated; professional installation is recommended. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "PoE switch/injector or 15 V DC supply as exact model requires; do not power by both simultaneously",
+      "LAN (and Wi-Fi only where exact model supports it) with reliable network/internet for app functions",
+      "Correct surface/flush housing, mounting height and separately powered opener/gate relay wiring",
+      "DoorBird app/web-admin setup; SIP/KNX integration design if used"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for extending DoorBird entrance camera coverage",
+      "recommendation": "We recommend the A1131 as our pick only to extend coverage within a DoorBird system, because the basic listing describes an IP additional camera for entrance coverage and DoorBird's app manual lists A1131 among supported devices.",
+      "bestFor": [
+        "Extra viewpoint at a DoorBird entrance",
+        "App-integrated coverage"
+      ],
+      "notFor": [
+        "Battery-doorbell expectations",
+        "No network/PoE planning",
+        "Unconfirmed SIP/KNX/smart-lock pairing"
+      ]
+    },
+    "strengths": [
+      "IP video/access platform with app control",
+      "IP additional camera for DoorBird entrance coverage",
+      "Open interfaces/SIP/KNX integration paths stated by DoorBird generally"
+    ],
+    "considerations": [
+      "PoE/network and relay installation planning",
+      "Housing/power supply may be separate by variant",
+      "Exact integrations must be evidenced per model"
+    ],
+    "faqs": [
+      {
+        "question": "PoE or Wi-Fi?",
+        "answer": "Exact model decides: many DoorBird stations are PoE/LAN, compact D11x keypad models are stated PoE and Wi-Fi capable; confirm before wiring."
+      },
+      {
+        "question": "Does it power the door opener?",
+        "answer": "No: relays are switching contacts; the opener needs its own power supply."
+      },
+      {
+        "question": "Tamper resistance?",
+        "answer": "We recommend a remote indoor A1081 I/O controller for opener relays where security matters."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "A1131"
+      },
+      {
+        "label": "Function",
+        "value": "IP additional camera for DoorBird entrance coverage"
+      },
+      {
+        "label": "Network",
+        "value": "IP (LAN/PoE; Wi-Fi only where exact model states it)"
+      },
+      {
+        "label": "Power",
+        "value": "PoE 802.3af Mode-A or 15 V DC where stated for the series; confirm exact model"
+      },
+      {
+        "label": "App",
+        "value": "DoorBird app / web administration"
+      },
+      {
+        "label": "Integration",
+        "value": "SIP/open API/KNX paths stated generally by DoorBird; exact pairing Unknown until evidenced"
+      },
+      {
+        "label": "Ecosystem compatibility",
+        "value": "Unknown beyond DoorBird/SIP/KNX paths unless evidenced"
+      },
+      {
+        "label": "Role",
+        "value": "Additional camera in DoorBird system"
+      },
+      {
+        "label": "Resolution/recording",
+        "value": "Not stated in verified official summary; confirm before purchase"
+      }
+    ],
+    "sources": [
+      {
+        "title": "DoorBird official website",
+        "url": "https://www.doorbird.com/en/",
+        "official": true
+      },
+      {
+        "title": "DoorBird residential solutions",
+        "url": "https://www.doorbird.com/solutions-residential",
+        "official": true
+      },
+      {
+        "title": "DoorBird multi-family solutions",
+        "url": "https://www.doorbird.com/en/solutions-multifamily",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.doorbird.com/images/ckeditor/uploads/d2101v-ip-video-intercom-steel.webp",
+      "alt": "DoorBird IP video door station range image (illustrative)",
+      "sourceUrl": "https://www.doorbird.com/solutions-residential"
+    }
+  },
+  {
+    "slug": "doorbird-a1081",
+    "title": "DoorBird A1081",
+    "brandSlug": "doorbird",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "A1081",
+    "summary": "We recommend the A1081 as our pick wherever a DoorBird opener relay should live indoors rather than in the outdoor station, because the basic listing describes an IP I/O door controller for tamper-resistant control of doors and gates. Exact relay/input count, PoE/Wi-Fi and indoor-only mounting for the variant must be confirmed before wiring.",
+    "ecosystems": [],
+    "protocols": [
+      "Ethernet / PoE",
+      "SIP (where configured)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "DoorBird is an IP intercom/access system: plan PoE (802.3af Mode-A where stated) or 15 V DC supply, LAN/Wi-Fi as the exact model supports, DHCP/network design, app/web-admin configuration, and relay wiring to a separately powered door opener/gate. For tamper resistance we recommend a remote indoor I/O controller (A1081) rather than relying only on relays in the outdoor station. SIP/KNX/smart-home integration, mounting housing (surface/flush), RFID frequency and exact relay/input counts are model-specific and Unknown unless stated; professional installation is recommended. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "PoE switch/injector or 15 V DC supply as exact model requires; do not power by both simultaneously",
+      "LAN (and Wi-Fi only where exact model supports it) with reliable network/internet for app functions",
+      "Correct surface/flush housing, mounting height and separately powered opener/gate relay wiring",
+      "DoorBird app/web-admin setup; SIP/KNX integration design if used"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for tamper-resistant remote door/gate relays",
+      "recommendation": "We recommend the A1081 as our pick wherever a DoorBird opener relay should live indoors rather than in the outdoor station, because the basic listing describes an IP I/O door controller for tamper-resistant control of doors and gates.",
+      "bestFor": [
+        "Tamper-resistant opener control",
+        "Doors/gates away from the station"
+      ],
+      "notFor": [
+        "Battery-doorbell expectations",
+        "No network/PoE planning",
+        "Unconfirmed SIP/KNX/smart-lock pairing"
+      ]
+    },
+    "strengths": [
+      "IP video/access platform with app control",
+      "IP I/O door controller for tamper-resistant door/gate control",
+      "Open interfaces/SIP/KNX integration paths stated by DoorBird generally"
+    ],
+    "considerations": [
+      "PoE/network and relay installation planning",
+      "Housing/power supply may be separate by variant",
+      "Exact integrations must be evidenced per model"
+    ],
+    "faqs": [
+      {
+        "question": "PoE or Wi-Fi?",
+        "answer": "Exact model decides: many DoorBird stations are PoE/LAN, compact D11x keypad models are stated PoE and Wi-Fi capable; confirm before wiring."
+      },
+      {
+        "question": "Does it power the door opener?",
+        "answer": "No: relays are switching contacts; the opener needs its own power supply."
+      },
+      {
+        "question": "Tamper resistance?",
+        "answer": "We recommend a remote indoor A1081 I/O controller for opener relays where security matters."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "A1081"
+      },
+      {
+        "label": "Function",
+        "value": "IP I/O door controller for tamper-resistant door/gate control"
+      },
+      {
+        "label": "Network",
+        "value": "IP (LAN/PoE; Wi-Fi only where exact model states it)"
+      },
+      {
+        "label": "Power",
+        "value": "PoE 802.3af Mode-A or 15 V DC where stated for the series; confirm exact model"
+      },
+      {
+        "label": "App",
+        "value": "DoorBird app / web administration"
+      },
+      {
+        "label": "Integration",
+        "value": "SIP/open API/KNX paths stated generally by DoorBird; exact pairing Unknown until evidenced"
+      },
+      {
+        "label": "Ecosystem compatibility",
+        "value": "Unknown beyond DoorBird/SIP/KNX paths unless evidenced"
+      },
+      {
+        "label": "Role",
+        "value": "Remote indoor relay controller paired with DoorBird stations/access devices"
+      },
+      {
+        "label": "Relays/inputs",
+        "value": "Exact counts to confirm for variant; opener power supply separate"
+      }
+    ],
+    "sources": [
+      {
+        "title": "DoorBird official website",
+        "url": "https://www.doorbird.com/en/",
+        "official": true
+      },
+      {
+        "title": "DoorBird residential solutions",
+        "url": "https://www.doorbird.com/solutions-residential",
+        "official": true
+      },
+      {
+        "title": "DoorBird multi-family solutions",
+        "url": "https://www.doorbird.com/en/solutions-multifamily",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.doorbird.com/images/ckeditor/uploads/a1122-ip-access-control-device-fingerprint.webp",
+      "alt": "DoorBird IP access control range image (illustrative)",
+      "sourceUrl": "https://www.doorbird.com/solutions-residential"
+    }
+  }
+]

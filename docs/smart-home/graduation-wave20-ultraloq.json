@@ -1,0 +1,1365 @@
+[
+  {
+    "slug": "ultraloq-bolt-pro",
+    "title": "ULTRALOQ Bolt Pro",
+    "brandSlug": "ultraloq",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "Bolt Pro",
+    "summary": "We recommend the ULTRALOQ Bolt Pro as our pick for a US deadbolt door wanting wallet tap access plus fingerprint and Matter, because ULTRALOQ states Aliro tap-to-unlock, fingerprint, PIN, app, RFID fob and physical key with Matter over Thread and built-in Wi-Fi. We would choose Bolt SE instead for essential fingerprint access without wallet credentials.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "google-home",
+      "smartthings",
+      "alexa"
+    ],
+    "protocols": [
+      "Matter",
+      "Thread",
+      "Wi-Fi",
+      "Bluetooth",
+      "NFC"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "US standard deadbolt prep is mandatory: 2-1/8in face hole, 1in latch hole, adjustable 2-3/8 or 2-3/4in backset and door thickness confirmed for exact variant (commonly 1-3/8 to 1-3/4in, Thick Door Kit for thicker doors where ULTRALOQ states it). Not for mortise, glass, sliding or multi-point doors unless ULTRALOQ states otherwise. Regional model, radio and firmware must match. ULTRALOQ states door thickness 1-3/8 to 1-3/4in, Thick Door Kit for 1-3/4 to 2-1/4in. Matter over Thread needs a compatible Matter platform and Thread border router; wallet support varies by device, wallet and region, with Samsung Wallet and Apple Home Key availability to confirm for your exact SKU/firmware. Battery package varies by variant, so confirm alkaline versus rechargeable package and life. Exterior weather resistance is stated for the family, but exact IP rating for Bolt Pro variant is Unknown here; interior assembly is indoor only. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "US deadbolt door prep and thickness confirmed",
+      "Matter platform plus Thread border router for Matter control",
+      "Compatible phone/watch and wallet for Aliro tap access",
+      "Xthings Home app and physical key backup"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for wallet tap plus Matter deadbolt",
+      "recommendation": "We recommend Bolt Pro where wallet tap and Matter both matter and door prep passes. We would choose a simpler Bolt model if wallet credentials will not be used.",
+      "bestFor": [
+        "Aliro wallet tap access stated",
+        "Fingerprint, PIN, app, fob and key",
+        "Matter over Thread plus Wi-Fi stated"
+      ],
+      "notFor": [
+        "Doors outside US deadbolt prep/thickness",
+        "Wallet/device/region combinations not yet supported",
+        "Matter without Thread border router"
+      ]
+    },
+    "strengths": [
+      "Premium deadbolt access mix",
+      "Apple Home, Google Home and SmartThings via Matter stated",
+      "RFID fob and physical key backup"
+    ],
+    "considerations": [
+      "Wallet rollout varies by region/device",
+      "Battery package varies by variant",
+      "Exact IP rating Unknown here"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a hub?",
+        "answer": "Matter over Thread needs a compatible platform and Thread border router; built-in Wi-Fi/app features are separate."
+      },
+      {
+        "question": "Which wallets work?",
+        "answer": "ULTRALOQ states Aliro wallet tap with availability varying by device, wallet and region; confirm Apple/Samsung/Google support for your SKU."
+      },
+      {
+        "question": "What door fit?",
+        "answer": "2-1/8in face hole, 1in latch hole, 2-3/8 or 2-3/4in backset, 1-3/8 to 1-3/4in thick or Thick Door Kit to 2-1/4in."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Access",
+        "value": "Aliro tap, fingerprint, PIN, app, RFID fob, physical key"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Matter over Thread, built-in Wi-Fi, Bluetooth, NFC"
+      },
+      {
+        "label": "Door fit",
+        "value": "US deadbolt; 1-3/8 to 1-3/4in, Thick Door Kit to 2-1/4in; 2-3/8 or 2-3/4in backset"
+      },
+      {
+        "label": "Dimensions",
+        "value": "Exterior 2.96 x 2.96 x 1.23in; interior 5.39 x 2.91 x 1.34in"
+      },
+      {
+        "label": "Battery",
+        "value": "Variant package Unknown; confirm alkaline/rechargeable SKU"
+      },
+      {
+        "label": "Weather rating",
+        "value": "Exact IP Unknown here; interior indoor only"
+      }
+    ],
+    "sources": [
+      {
+        "title": "ULTRALOQ Bolt Pro official page",
+        "url": "https://ultraloq.com/products/bolt-pro",
+        "official": true
+      },
+      {
+        "title": "ULTRALOQ next-generation collection, official",
+        "url": "https://ultraloq.com/blogs/news/ultraloq-next-generation-smart-lock-collection",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://ultraloq.com/cdn/shop/files/image_1333.webp?v=1752542393",
+      "alt": "ULTRALOQ Bolt NFC smart deadbolt product feature image from ULTRALOQ homepage",
+      "sourceUrl": "https://ultraloq.com/products/bolt-pro"
+    }
+  },
+  {
+    "slug": "ultraloq-latch-5-pro",
+    "title": "ULTRALOQ Latch 5 Pro",
+    "brandSlug": "ultraloq",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "Latch 5 Pro",
+    "summary": "We recommend the ULTRALOQ Latch 5 Pro as our pick for a lever-style side, office or garage-entry door wanting wallet tap and Matter, because ULTRALOQ states Aliro tap, fingerprint, PIN and physical key with Matter over Thread for 1-3/8 to 1-3/4in lever doors. We would choose Bolt Pro instead for a deadbolt front door.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "google-home",
+      "smartthings",
+      "alexa"
+    ],
+    "protocols": [
+      "Matter",
+      "Thread",
+      "Bluetooth",
+      "NFC"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Lever-door prep is mandatory: ULTRALOQ states door thickness 1-3/8 to 1-3/4in, backset 2-3/8 or 2-3/4in, bore 2-1/8in and left/right handing. It replaces a lever, not a deadbolt; mortise, glass and sliding doors are not assumed compatible. Matter needs compatible platform and Thread border router. ULTRALOQ states Samsung Wallet supported now with Apple/Google Wallet coming soon on the page checked, so wallet availability by region/device/firmware is a mandatory check. Battery 6x AA, up to 1 year alkaline or 1.5 years lithium under Matter estimates. Exterior weather-resistant, interior indoor only; exact IP rating Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Lever door 1-3/8 to 1-3/4in, 2-1/8in bore, correct backset/handing",
+      "Matter platform and Thread border router",
+      "Compatible wallet device confirmed for your region",
+      "6x AA batteries and physical key backup"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for Matter lever doors",
+      "recommendation": "We recommend Latch 5 Pro for compatible lever doors where Matter and tap access matter. We would choose Bolt Pro for deadbolt doors.",
+      "bestFor": [
+        "Aliro tap plus fingerprint and PIN",
+        "Matter over Thread",
+        "Up to 50 PIN codes/users stated"
+      ],
+      "notFor": [
+        "Deadbolt doors",
+        "Apple/Google Wallet reliance before support is confirmed",
+        "Matter without Thread border router"
+      ]
+    },
+    "strengths": [
+      "Lever format for secondary doors",
+      "6x AA with up to 1-1.5 year estimates",
+      "Physical key backup"
+    ],
+    "considerations": [
+      "Wallet support still rolling out",
+      "Exact IP rating Unknown",
+      "Interior assembly indoor only"
+    ],
+    "faqs": [
+      {
+        "question": "Deadbolt or lever?",
+        "answer": "Lever only. Choose Bolt Pro for a deadbolt door."
+      },
+      {
+        "question": "Which wallets work now?",
+        "answer": "ULTRALOQ page checked states Samsung Wallet now, Apple/Google Wallet coming soon; confirm current regional support."
+      },
+      {
+        "question": "Battery life?",
+        "answer": "6x AA, up to 1 year alkaline or 1.5 years lithium under Matter over Thread estimates."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Access",
+        "value": "Aliro tap, fingerprint, PIN up to 50, physical key"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Matter over Thread, Bluetooth, NFC"
+      },
+      {
+        "label": "Door fit",
+        "value": "Lever door 1-3/8 to 1-3/4in; 2-1/8in bore; 2-3/8 or 2-3/4in backset"
+      },
+      {
+        "label": "Power",
+        "value": "6x AA; up to 1 year alkaline, 1.5 years lithium estimate"
+      },
+      {
+        "label": "Handing",
+        "value": "Left or right"
+      },
+      {
+        "label": "Weather rating",
+        "value": "Exterior weather-resistant; exact IP Unknown; interior indoor only"
+      }
+    ],
+    "sources": [
+      {
+        "title": "ULTRALOQ Latch 5 Pro official page",
+        "url": "https://ultraloq.com/products/latch-5-pro",
+        "official": true
+      },
+      {
+        "title": "ULTRALOQ next-generation collection, official",
+        "url": "https://ultraloq.com/blogs/news/ultraloq-next-generation-smart-lock-collection",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://ultraloq.com/cdn/shop/files/latch-5-pro-aliro-desktop.jpg?v=1788953587&width=2600",
+      "alt": "ULTRALOQ Latch 5 Pro Aliro tap-to-unlock lever lock",
+      "sourceUrl": "https://ultraloq.com/products/latch-5-pro"
+    }
+  },
+  {
+    "slug": "ultraloq-bolt-nfc",
+    "title": "ULTRALOQ Bolt NFC",
+    "brandSlug": "ultraloq",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "Bolt NFC",
+    "summary": "We recommend the ULTRALOQ Bolt NFC as our pick for tap-to-unlock deadbolt entry without fingerprint, because ULTRALOQ states Apple Home Key, Android NFC, RFID fobs, keypad, app and physical key with built-in Wi-Fi and IP65 exterior. We would choose Bolt Fingerprint or Bolt Pro instead if biometric entry is required.",
+    "ecosystems": [
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth",
+      "NFC"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "US standard deadbolt prep is mandatory: 2-1/8in face hole, 1in latch hole, adjustable 2-3/8 or 2-3/4in backset and door thickness confirmed for exact variant (commonly 1-3/8 to 1-3/4in, Thick Door Kit for thicker doors where ULTRALOQ states it). Not for mortise, glass, sliding or multi-point doors unless ULTRALOQ states otherwise. Regional model, radio and firmware must match. ULTRALOQ states thickness 1-3/8 to 1-3/4in with Thick Door Kit for thicker doors to 2-1/4in. Apple Home Key needs compatible iPhone/Apple Watch and Apple Home setup; Android NFC needs a compatible phone; exact regional variant and firmware must be confirmed. Built-in 2.4GHz Wi-Fi needs no hub for app/remote features; platform integrations listed include Apple Home, Alexa, Google Assistant, SmartThings and IFTTT. Battery 8x AA included. Exterior IP65, interior indoor only. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "US deadbolt prep and thickness confirmed",
+      "Compatible iPhone/Watch for Home Key or Android NFC phone/fobs",
+      "2.4GHz Wi-Fi for remote/app features",
+      "8x AA batteries and physical key backup"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for tap-to-unlock deadbolt entry",
+      "recommendation": "We recommend Bolt NFC where tap access matters more than fingerprint. We would choose a fingerprint Bolt model for biometric entry.",
+      "bestFor": [
+        "Apple Home Key and Android NFC tap",
+        "RFID fobs, keypad, app and key",
+        "IP65 exterior stated"
+      ],
+      "notFor": [
+        "Fingerprint requirement",
+        "Incompatible phone/watch for tap credentials",
+        "Doors outside US deadbolt prep"
+      ]
+    },
+    "strengths": [
+      "50 user/NFC/code capacity stated",
+      "Built-in Wi-Fi, no hub required stated",
+      "8x AA battery design"
+    ],
+    "considerations": [
+      "No fingerprint reader",
+      "Tap depends on device compatibility",
+      "Interior assembly not weather-resistant"
+    ],
+    "faqs": [
+      {
+        "question": "Does it have fingerprint?",
+        "answer": "No. Tap, fob, keypad, app and physical key are the access methods."
+      },
+      {
+        "question": "Does it need a hub?",
+        "answer": "Built-in Wi-Fi is stated with no hub required for app/remote features; Apple Home features need Apple Home setup."
+      },
+      {
+        "question": "Weather rating?",
+        "answer": "IP65 exterior assembly; interior assembly indoor only."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Access",
+        "value": "Apple Home Key, Android NFC, RFID fob, keypad, app, physical key"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Bluetooth and 2.4GHz Wi-Fi, no hub required stated"
+      },
+      {
+        "label": "Door fit",
+        "value": "US deadbolt; 1-3/8 to 1-3/4in, Thick Door Kit to 2-1/4in; 2-3/8 or 2-3/4in backset"
+      },
+      {
+        "label": "Power",
+        "value": "8x AA alkaline included"
+      },
+      {
+        "label": "Capacity",
+        "value": "50 users, 50 NFC, 50 codes stated"
+      },
+      {
+        "label": "Weather rating",
+        "value": "IP65 exterior; interior indoor only"
+      }
+    ],
+    "sources": [
+      {
+        "title": "ULTRALOQ Bolt NFC official page",
+        "url": "https://ultraloq.com/products/ultraloq-bolt-nfc",
+        "official": true
+      },
+      {
+        "title": "ULTRALOQ official website",
+        "url": "https://ultraloq.com/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://ultraloq.com/cdn/shop/files/BoltNFC.png?v=1782195271",
+      "alt": "ULTRALOQ Bolt NFC smart deadbolt",
+      "sourceUrl": "https://ultraloq.com/products/ultraloq-bolt-nfc"
+    }
+  },
+  {
+    "slug": "ultraloq-bolt-se",
+    "title": "ULTRALOQ Bolt SE",
+    "brandSlug": "ultraloq",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "Bolt SE",
+    "summary": "We recommend the ULTRALOQ Bolt SE as our pick for essential fingerprint deadbolt access, because ULTRALOQ states fingerprint, keypad, app and physical key with a choice of Wi-Fi or Matter over Thread connectivity. We would choose Bolt Pro instead for wallet tap access, and we would confirm which connectivity variant is in the box before ordering.",
+    "ecosystems": [
+      "matter"
+    ],
+    "protocols": [
+      "Bluetooth",
+      "Wi-Fi or Matter/Thread by variant"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "US standard deadbolt prep is mandatory: 2-1/8in face hole, 1in latch hole, adjustable 2-3/8 or 2-3/4in backset and door thickness confirmed for exact variant (commonly 1-3/8 to 1-3/4in, Thick Door Kit for thicker doors where ULTRALOQ states it). Not for mortise, glass, sliding or multi-point doors unless ULTRALOQ states otherwise. Regional model, radio and firmware must match. Exact connectivity variant is decisive: Wi-Fi variant uses 2.4GHz Wi-Fi with no hub stated, Matter variant needs Matter platform and Thread border router; do not assume both radios or every ecosystem on one SKU. ULTRALOQ page mixes variant specifications, so battery life and IP rating for exact SKU must be confirmed; exterior IP65/IP54 statements conflict across page sections, so weather rating is Unknown here. Interior assembly indoor only. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "US deadbolt prep confirmed",
+      "Exact Wi-Fi or Matter variant confirmed before ordering",
+      "Thread border router if Matter variant; 2.4GHz Wi-Fi if Wi-Fi variant",
+      "App account and physical key backup"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for essential fingerprint access",
+      "recommendation": "We recommend Bolt SE where fingerprint and keypad are enough and the connectivity variant matches your platform. We would choose Bolt Pro for wallet tap.",
+      "bestFor": [
+        "Fingerprint, keypad, app and key",
+        "Wi-Fi or Matter variant choice",
+        "Essential feature set"
+      ],
+      "notFor": [
+        "Assuming both Wi-Fi and Matter on one SKU",
+        "Wallet tap requirement",
+        "Unconfirmed IP/battery variant specs"
+      ]
+    },
+    "strengths": [
+      "Deadbolt format for US doors",
+      "Matter variant local control potential",
+      "Physical key backup"
+    ],
+    "considerations": [
+      "Variant specification confusion risk",
+      "Exact battery/IP Unknown here",
+      "Ecosystem depends on variant"
+    ],
+    "faqs": [
+      {
+        "question": "Wi-Fi or Matter?",
+        "answer": "Choose the exact variant: ULTRALOQ offers Wi-Fi or Matter over Thread connectivity; do not assume both in one SKU."
+      },
+      {
+        "question": "Does Matter need a hub?",
+        "answer": "Yes, a Matter platform and Thread border router."
+      },
+      {
+        "question": "Weather rating?",
+        "answer": "Unknown here because official page sections conflict; confirm exact SKU rating before exposed fitting."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Access",
+        "value": "Fingerprint, keypad code, app, physical key"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Bluetooth plus Wi-Fi or Matter/Thread by variant"
+      },
+      {
+        "label": "Door fit",
+        "value": "US deadbolt; 1-3/8 to 1-3/4in, Thick Door Kit to 2-1/4in; 2-3/8 or 2-3/4in backset"
+      },
+      {
+        "label": "Dimensions",
+        "value": "Exterior 2.96 x 2.96 x 1.23in; interior 5.39 x 2.91 x 1.34in"
+      },
+      {
+        "label": "Battery",
+        "value": "4x AA alkaline, not included per ULTRALOQ; life varies by variant/usage"
+      },
+      {
+        "label": "Weather rating",
+        "value": "Unknown here due conflicting page statements; interior indoor only"
+      }
+    ],
+    "sources": [
+      {
+        "title": "ULTRALOQ Bolt SE official page",
+        "url": "https://ultraloq.com/products/bolt-se",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://ultraloq.com/cdn/shop/files/Bolt_Matter.png?v=1760516831",
+      "alt": "ULTRALOQ Bolt SE Matter or Wi-Fi fingerprint deadbolt",
+      "sourceUrl": "https://ultraloq.com/products/bolt-se"
+    }
+  },
+  {
+    "slug": "ultraloq-bolt-z-wave",
+    "title": "ULTRALOQ Bolt Z-Wave",
+    "brandSlug": "ultraloq",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "Bolt Z-Wave",
+    "summary": "We recommend the ULTRALOQ Bolt Z-Wave as our pick for a Z-Wave security or smart-home system, because ULTRALOQ states Z-Wave Plus V2, S2, SmartStart and Long Range with keypad code and physical key access. We would choose a Wi-Fi or Matter Bolt instead if you do not already run a compatible Z-Wave hub.",
+    "ecosystems": [
+      "z-wave"
+    ],
+    "protocols": [
+      "Z-Wave",
+      "Z-Wave Long Range"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "US standard deadbolt prep is mandatory: 2-1/8in face hole, 1in latch hole, adjustable 2-3/8 or 2-3/4in backset and door thickness confirmed for exact variant (commonly 1-3/8 to 1-3/4in, Thick Door Kit for thicker doors where ULTRALOQ states it). Not for mortise, glass, sliding or multi-point doors unless ULTRALOQ states otherwise. Regional model, radio and firmware must match. A compatible Z-Wave hub is required; regional Z-Wave frequency, hub support for Long Range/S2 features and platform code management must be confirmed, as ULTRALOQ notes some features are not supported on all platforms. This model is keypad-focused; fingerprint is a separate Bolt Z-Wave Fingerprint variant, so do not assume biometrics. Battery 4x AA included. Exterior IP65 stated, interior indoor only. Door thickness exact range must be confirmed for SKU beyond US standard prep. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible Z-Wave hub on correct regional frequency",
+      "US deadbolt prep and thickness confirmed",
+      "Hub platform supports required S2/Long Range/code features",
+      "4x AA batteries and physical key backup"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for Z-Wave systems",
+      "recommendation": "We recommend Bolt Z-Wave where a compatible hub already runs the home. We would choose Wi-Fi/Matter models for hub-free app or platform control.",
+      "bestFor": [
+        "Z-Wave Plus V2, S2 and SmartStart stated",
+        "Long Range support stated",
+        "Keypad code and physical key"
+      ],
+      "notFor": [
+        "No Z-Wave hub",
+        "Wrong regional frequency",
+        "Fingerprint expectation on this variant"
+      ]
+    },
+    "strengths": [
+      "Alarm.com and SmartThings integration stated",
+      "IP65 exterior stated",
+      "Anti-peep keypad stated"
+    ],
+    "considerations": [
+      "Hub feature support varies",
+      "No built-in Wi-Fi/Matter assumed",
+      "Interior indoor only"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a hub?",
+        "answer": "Yes. A compatible Z-Wave hub is required."
+      },
+      {
+        "question": "Does it have fingerprint?",
+        "answer": "Do not assume it on Bolt Z-Wave; ULTRALOQ lists a separate Bolt Z-Wave Fingerprint variant."
+      },
+      {
+        "question": "Weather rating?",
+        "answer": "IP65 exterior assembly stated; interior indoor only."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Access",
+        "value": "Keypad code, hub/app control, physical key"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Z-Wave Plus V2, S2, SmartStart, Long Range; hub required"
+      },
+      {
+        "label": "Door fit",
+        "value": "US deadbolt; 1-3/8 to 2-1/4in; 2-3/8 or 2-3/4in backset"
+      },
+      {
+        "label": "Power",
+        "value": "4x AA alkaline included"
+      },
+      {
+        "label": "Dimensions",
+        "value": "Exterior about 2.95 x 2.95 x 0.99in; interior 4.84 x 2.95 x 1.5in"
+      },
+      {
+        "label": "Weather rating",
+        "value": "IP65 exterior; interior indoor only"
+      }
+    ],
+    "sources": [
+      {
+        "title": "ULTRALOQ Bolt Z-Wave official page",
+        "url": "https://ultraloq.com/products/bolt-z-wave",
+        "official": true
+      },
+      {
+        "title": "ULTRALOQ Bolt Z-Wave launch, official",
+        "url": "https://ultraloq.com/blogs/news/ultraloq-launches-bolt-z-wave-with-long-range-support-and-expands-support-for-alarm-com-and-z-wave-ecosystems",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://ultraloq.com/cdn/shop/files/Bolt_zwave.png?v=1760663876",
+      "alt": "ULTRALOQ Bolt Z-Wave smart deadbolt",
+      "sourceUrl": "https://ultraloq.com/products/bolt-z-wave"
+    }
+  },
+  {
+    "slug": "ultraloq-bolt-matter-fingerprint",
+    "title": "ULTRALOQ Bolt Matter Fingerprint",
+    "brandSlug": "ultraloq",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "Bolt Matter Fingerprint Edition",
+    "summary": "We recommend the ULTRALOQ Bolt Matter Fingerprint as our pick where Matter over Thread plus fingerprint is the priority, because ULTRALOQ describes the Matter Fingerprint Edition as its Matter-over-Thread fingerprint deadbolt option. We would choose Bolt Pro instead for newer wallet tap access, and confirm current availability and exact variant before ordering.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "google-home",
+      "smartthings",
+      "alexa"
+    ],
+    "protocols": [
+      "Matter",
+      "Thread",
+      "Bluetooth"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "US standard deadbolt prep is mandatory: 2-1/8in face hole, 1in latch hole, adjustable 2-3/8 or 2-3/4in backset and door thickness confirmed for exact variant (commonly 1-3/8 to 1-3/4in, Thick Door Kit for thicker doors where ULTRALOQ states it). Not for mortise, glass, sliding or multi-point doors unless ULTRALOQ states otherwise. Regional model, radio and firmware must match. Matter over Thread needs compatible Matter platform and Thread border router; ecosystems named for Matter models include Apple Home, Alexa, Google Home and SmartThings, subject to platform/firmware. Exact current SKU availability, battery count/life, dimensions and IP rating are Unknown from official pages checked and must not be copied from Bolt Fingerprint Wi-Fi variant. Interior assembly should be treated as indoor only unless exact SKU states otherwise. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "US deadbolt prep confirmed",
+      "Matter platform and Thread border router",
+      "Exact Matter variant and current availability confirmed",
+      "App/platform account and physical key backup"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Matter fingerprint deadbolt, confirm variant",
+      "recommendation": "We recommend it where Matter plus fingerprint is the requirement and the exact variant is available. We would choose Bolt Pro for wallet tap or Bolt SE for essential access.",
+      "bestFor": [
+        "Matter over Thread fingerprint concept",
+        "Platform choice via Matter",
+        "Physical key backup expected; confirm SKU"
+      ],
+      "notFor": [
+        "No Thread border router",
+        "Assuming Wi-Fi variant specs",
+        "Wallet tap requirement"
+      ]
+    },
+    "strengths": [
+      "Local Matter control potential",
+      "Fingerprint entry",
+      "Deadbolt format"
+    ],
+    "considerations": [
+      "Exact battery/IP/dimensions Unknown",
+      "Availability to confirm",
+      "Variant confusion risk"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a hub?",
+        "answer": "Yes for Matter: a compatible Matter platform and Thread border router."
+      },
+      {
+        "question": "Is it the Wi-Fi Bolt Fingerprint?",
+        "answer": "No. This profile is the Matter Fingerprint Edition; confirm exact variant before ordering."
+      },
+      {
+        "question": "Battery and IP rating?",
+        "answer": "Unknown from official pages checked; confirm exact SKU spec sheet."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Access",
+        "value": "Fingerprint, keypad/app/platform and physical key as configured; confirm SKU"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Matter over Thread and Bluetooth"
+      },
+      {
+        "label": "Door fit",
+        "value": "US deadbolt prep; exact thickness confirm SKU"
+      },
+      {
+        "label": "Battery",
+        "value": "Unknown for exact variant"
+      },
+      {
+        "label": "Dimensions",
+        "value": "Unknown for exact variant"
+      },
+      {
+        "label": "Weather rating",
+        "value": "Unknown for exact variant; interior indoor only assumed"
+      }
+    ],
+    "sources": [
+      {
+        "title": "ULTRALOQ official website",
+        "url": "https://ultraloq.com/",
+        "official": true
+      },
+      {
+        "title": "ULTRALOQ Bolt Fingerprint official page",
+        "url": "https://ultraloq.com/products/ultraloq-bolt-fingerprint",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://ultraloq.com/cdn/shop/files/Bolt_F_-_Matter.png?v=1782193972",
+      "alt": "ULTRALOQ Bolt Fingerprint Matter over Thread variant",
+      "sourceUrl": "https://ultraloq.com/products/ultraloq-bolt-fingerprint"
+    }
+  },
+  {
+    "slug": "ultraloq-latch-5-fingerprint",
+    "title": "ULTRALOQ Latch 5 Fingerprint",
+    "brandSlug": "ultraloq",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "Latch 5 Fingerprint",
+    "summary": "We recommend the ULTRALOQ Latch 5 Fingerprint only where a lever door needs fingerprint entry and exact current variant specifications are confirmed, because ULTRALOQ's range positions Latch 5 as the lever counterpart to Bolt deadbolts. We would choose Latch 5 Pro instead for documented Matter and wallet-tap specifications.",
+    "ecosystems": [],
+    "protocols": [
+      "Bluetooth"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Lever-door thickness, bore, backset, handing and latch prep are mandatory; exact Latch 5 Fingerprint dimensions, battery, connectivity variant, ecosystem support and IP rating are Unknown from official pages checked and must not be copied from Latch 5 Pro or NFC. Confirm whether the SKU is Wi-Fi, Bluetooth-only or another variant, regional availability and firmware before ordering. It replaces a lever, not a deadbolt. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Lever door prep, thickness, bore, backset and handing measured",
+      "Exact connectivity/ecosystem variant confirmed",
+      "Current availability and regional SKU confirmed",
+      "App account and physical key backup if included"
+    ],
+    "verdict": {
+      "stance": "neutral",
+      "headline": "Lever fingerprint lock, confirm variant",
+      "recommendation": "We recommend it only after exact variant specs are confirmed. We would choose Latch 5 Pro for documented Matter/wallet features.",
+      "bestFor": [
+        "Fingerprint lever entry",
+        "Lever format for secondary doors",
+        "ULTRALOQ Latch family positioning"
+      ],
+      "notFor": [
+        "Deadbolt doors",
+        "Assumed Matter/Wi-Fi/ecosystems: Unknown",
+        "Assumed battery/IP specs"
+      ]
+    },
+    "strengths": [
+      "Biometric lever access",
+      "Physical key backup to confirm",
+      "App management to confirm"
+    ],
+    "considerations": [
+      "Exact specs Unknown",
+      "Availability to confirm",
+      "Variant confusion with Pro/NFC"
+    ],
+    "faqs": [
+      {
+        "question": "Is it Matter?",
+        "answer": "Unknown for exact Latch 5 Fingerprint SKU here; Latch 5 Pro is the documented Matter model."
+      },
+      {
+        "question": "Deadbolt or lever?",
+        "answer": "Lever. Choose a Bolt model for deadbolt doors."
+      },
+      {
+        "question": "Battery and IP rating?",
+        "answer": "Unknown from official pages checked; confirm exact SKU."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Access",
+        "value": "Fingerprint plus keypad/app/key as configured; confirm SKU"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Unknown exact variant; Bluetooth assumed only if SKU states it"
+      },
+      {
+        "label": "Door fit",
+        "value": "Lever door; exact thickness/bore/backset Unknown"
+      },
+      {
+        "label": "Battery",
+        "value": "Unknown"
+      },
+      {
+        "label": "Ecosystems",
+        "value": "Unknown"
+      },
+      {
+        "label": "Weather rating",
+        "value": "Unknown"
+      }
+    ],
+    "sources": [
+      {
+        "title": "ULTRALOQ official website",
+        "url": "https://ultraloq.com/",
+        "official": true
+      },
+      {
+        "title": "ULTRALOQ Back to School eligible range, official",
+        "url": "https://ultraloq.com/pages/back-to-school",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://ultraloq.com/cdn/shop/files/image_1333.webp?v=1752542393",
+      "alt": "ULTRALOQ smart lock product feature image from ULTRALOQ homepage",
+      "sourceUrl": "https://ultraloq.com/"
+    }
+  },
+  {
+    "slug": "ultraloq-latch-5-nfc",
+    "title": "ULTRALOQ Latch 5 NFC",
+    "brandSlug": "ultraloq",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "Latch 5 NFC",
+    "summary": "We recommend the ULTRALOQ Latch 5 NFC only where tap access on a lever door is required and exact availability is confirmed, because ULTRALOQ lists Latch 5 NFC for tap access on compatible lever doors but also marked it currently unavailable in a range page checked. We would choose Latch 5 Pro instead for documented current Matter/wallet specifications.",
+    "ecosystems": [],
+    "protocols": [
+      "NFC",
+      "Bluetooth"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Lever-door thickness, bore, backset, handing and latch prep are mandatory; exact dimensions, battery, phone/watch/card compatibility, ecosystem support and IP rating are Unknown from official pages checked. Confirm current availability, regional SKU, whether Apple Home Key or only Android/NFC credentials are supported, and whether Wi-Fi is included. It replaces a lever, not a deadbolt. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Lever door prep measured",
+      "Exact tap credential compatibility confirmed for phone/watch/card",
+      "Current availability and regional SKU confirmed",
+      "App account and physical key backup if included"
+    ],
+    "verdict": {
+      "stance": "neutral",
+      "headline": "Tap lever lock, availability first",
+      "recommendation": "We recommend it only if current stock and credential compatibility are confirmed. We would choose Latch 5 Pro for documented Matter/wallet access.",
+      "bestFor": [
+        "Tap access for lever doors",
+        "NFC credential concept",
+        "Secondary-door format"
+      ],
+      "notFor": [
+        "Deadbolt doors",
+        "Assumed Apple Home Key support: Unknown",
+        "Unavailable or regional SKU uncertainty"
+      ]
+    },
+    "strengths": [
+      "Phone/watch/card tap potential",
+      "Keypad/app/key to confirm",
+      "Lever replacement format"
+    ],
+    "considerations": [
+      "Exact specs Unknown",
+      "Availability marked unavailable in page checked",
+      "Credential compatibility critical"
+    ],
+    "faqs": [
+      {
+        "question": "Is it available?",
+        "answer": "ULTRALOQ range page checked marked Latch 5 NFC currently unavailable; confirm current stock."
+      },
+      {
+        "question": "Does it support Apple Home Key?",
+        "answer": "Unknown for exact SKU here; confirm credential support before ordering."
+      },
+      {
+        "question": "Deadbolt or lever?",
+        "answer": "Lever only; choose Bolt NFC for deadbolt tap access."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Access",
+        "value": "NFC tap plus keypad/app/key as configured; confirm SKU"
+      },
+      {
+        "label": "Connectivity",
+        "value": "NFC/Bluetooth; Wi-Fi Unknown"
+      },
+      {
+        "label": "Door fit",
+        "value": "Lever door; exact thickness/bore/backset Unknown"
+      },
+      {
+        "label": "Battery",
+        "value": "Unknown"
+      },
+      {
+        "label": "Ecosystems",
+        "value": "Unknown"
+      },
+      {
+        "label": "Weather rating",
+        "value": "Unknown"
+      }
+    ],
+    "sources": [
+      {
+        "title": "ULTRALOQ Back to School range, official",
+        "url": "https://ultraloq.com/pages/back-to-school",
+        "official": true
+      },
+      {
+        "title": "ULTRALOQ official website",
+        "url": "https://ultraloq.com/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://ultraloq.com/cdn/shop/files/image_1333.webp?v=1752542393",
+      "alt": "ULTRALOQ smart lock product feature image from ULTRALOQ homepage",
+      "sourceUrl": "https://ultraloq.com/"
+    }
+  },
+  {
+    "slug": "ultraloq-latch-3",
+    "title": "ULTRALOQ Latch 3",
+    "brandSlug": "ultraloq",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "Latch 3",
+    "summary": "We recommend the ULTRALOQ Latch 3 as our pick for a lever door in an Apple Home/Matter setup, because ULTRALOQ states Matter plus Apple HomeKey smart lever lock with phone, watch, PIN, tap, voice and physical key access. We would choose Latch 5 Pro instead for newer Aliro wallet specifications and published door-fit figures.",
+    "ecosystems": [
+      "matter",
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Matter",
+      "Thread",
+      "NFC",
+      "Bluetooth"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Lever-door thickness, bore, backset, handing and latch prep are mandatory; exact Latch 3 fit figures, battery and IP rating are Unknown from official page checked and must be confirmed for regional SKU. Matter over Thread needs compatible platform and Thread border router; Apple HomeKey needs compatible iPhone/Watch and Apple Home setup. Ecosystems named via Matter include Apple Home, Alexa, Google Home and SmartThings subject to platform/firmware. It replaces a lever, not a deadbolt. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Lever door prep measured and exact fit confirmed",
+      "Matter platform and Thread border router",
+      "Compatible iPhone/Watch for HomeKey",
+      "App/platform account and physical key backup"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for Matter/HomeKey lever doors",
+      "recommendation": "We recommend Latch 3 where Matter and Apple HomeKey on a lever door matter and fit is confirmed. We would choose Latch 5 Pro for published fit and Aliro wallet details.",
+      "bestFor": [
+        "Matter plus Apple HomeKey stated",
+        "Phone, watch, PIN, tap, voice and key stated",
+        "Lever format"
+      ],
+      "notFor": [
+        "Deadbolt doors",
+        "No Thread border router",
+        "Unconfirmed door fit/battery/IP"
+      ]
+    },
+    "strengths": [
+      "Local Matter control potential",
+      "Apple Home automation stated",
+      "Physical key backup"
+    ],
+    "considerations": [
+      "Exact fit/battery/IP Unknown",
+      "Regional SKU confirmation needed",
+      "Older than Latch 5 Pro"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a hub?",
+        "answer": "Matter over Thread needs a compatible platform and Thread border router."
+      },
+      {
+        "question": "Does it support HomeKey?",
+        "answer": "ULTRALOQ states Apple HomeKey; compatible iPhone/Watch and Apple Home setup required."
+      },
+      {
+        "question": "Door fit?",
+        "answer": "Lever door; exact thickness/bore/backset are Unknown here and must be confirmed for SKU."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Access",
+        "value": "Phone/watch tap, PIN, voice, physical key stated"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Matter over Thread, NFC, Bluetooth"
+      },
+      {
+        "label": "Door fit",
+        "value": "Lever door; exact figures Unknown"
+      },
+      {
+        "label": "Battery",
+        "value": "Unknown for exact SKU"
+      },
+      {
+        "label": "Ecosystems",
+        "value": "Apple Home, Alexa, Google Home, SmartThings via Matter stated"
+      },
+      {
+        "label": "Weather rating",
+        "value": "Unknown"
+      }
+    ],
+    "sources": [
+      {
+        "title": "ULTRALOQ Latch 3 official page",
+        "url": "https://ultraloq.com/products/latch-3",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://ultraloq.com/cdn/shop/files/Frame_1000002395.png?v=1753319770",
+      "alt": "ULTRALOQ Latch 3 Matter and Apple HomeKey lever lock",
+      "sourceUrl": "https://ultraloq.com/products/latch-3"
+    }
+  },
+  {
+    "slug": "ultraloq-latch-7",
+    "title": "ULTRALOQ Latch 7",
+    "brandSlug": "ultraloq",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "Latch 7",
+    "summary": "We do not recommend buying the ULTRALOQ Latch 7 on current evidence, because official pages checked only list it in an eligible range without confirming access methods, connectivity, door fit, battery or weather rating. We would choose Latch 5 Pro or Latch 3 instead where specifications are documented.",
+    "ecosystems": [],
+    "protocols": [],
+    "countriesAvailable": [],
+    "compatibilityNotes": "All compatibility is Unknown until ULTRALOQ confirms exact Latch 7 SKU: lever-door thickness, bore, backset, handing, cylinder/latch type, radio, hub/bridge needs, ecosystems, regional model and firmware must be verified. Do not copy Latch 3 or Latch 5 specifications. Battery and weather rating are Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Exact Latch 7 SKU specification sheet from ULTRALOQ",
+      "Lever door prep measured",
+      "Connectivity, hub and ecosystem confirmation",
+      "Regional availability confirmation"
+    ],
+    "verdict": {
+      "stance": "insufficient-evidence",
+      "headline": "Not enough official evidence to recommend",
+      "recommendation": "We would not recommend Latch 7 until ULTRALOQ publishes or confirms full specifications. We would choose a documented Latch model instead.",
+      "bestFor": [
+        "Listed in ULTRALOQ eligible range",
+        "Lever-lock family positioning only"
+      ],
+      "notFor": [
+        "Buying on name alone",
+        "Assumed Matter/Wi-Fi/fingerprint/NFC",
+        "Assumed door fit, battery or IP rating"
+      ]
+    },
+    "strengths": [
+      "Name appears in official range list"
+    ],
+    "considerations": [
+      "Access methods Unknown",
+      "Connectivity/ecosystems Unknown",
+      "Door fit, battery and IP rating Unknown"
+    ],
+    "faqs": [
+      {
+        "question": "What access methods does it have?",
+        "answer": "Unknown from official pages checked; confirm exact SKU with ULTRALOQ."
+      },
+      {
+        "question": "Is it Matter or Wi-Fi?",
+        "answer": "Unknown. Do not assume Latch 3/5 connectivity."
+      },
+      {
+        "question": "Should I buy it?",
+        "answer": "Not on current evidence; choose a documented Latch model or obtain full specs first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Access",
+        "value": "Unknown"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Unknown"
+      },
+      {
+        "label": "Door fit",
+        "value": "Lever positioning only; exact figures Unknown"
+      },
+      {
+        "label": "Battery",
+        "value": "Unknown"
+      },
+      {
+        "label": "Ecosystems",
+        "value": "Unknown"
+      },
+      {
+        "label": "Weather rating",
+        "value": "Unknown"
+      }
+    ],
+    "sources": [
+      {
+        "title": "ULTRALOQ Back to School eligible range, official",
+        "url": "https://ultraloq.com/pages/back-to-school",
+        "official": true
+      },
+      {
+        "title": "ULTRALOQ official website",
+        "url": "https://ultraloq.com/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://ultraloq.com/cdn/shop/files/image_1333.webp?v=1752542393",
+      "alt": "ULTRALOQ smart lock product feature image from ULTRALOQ homepage",
+      "sourceUrl": "https://ultraloq.com/"
+    }
+  },
+  {
+    "slug": "ultraloq-u-bolt-pro-bluetooth",
+    "title": "ULTRALOQ U-Bolt Pro Bluetooth",
+    "brandSlug": "ultraloq",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "U-Bolt Pro (Bluetooth)",
+    "summary": "We recommend the ULTRALOQ U-Bolt Pro Bluetooth only for local Bluetooth fingerprint access where remote control is not required and exact older-generation SKU details are confirmed. We would choose Bolt Fingerprint, Bolt SE or Bolt Pro instead for documented current Wi-Fi/Matter/wallet options.",
+    "ecosystems": [],
+    "protocols": [
+      "Bluetooth"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "US standard deadbolt prep is mandatory: 2-1/8in face hole, 1in latch hole, adjustable 2-3/8 or 2-3/4in backset and door thickness confirmed for exact variant (commonly 1-3/8 to 1-3/4in, Thick Door Kit for thicker doors where ULTRALOQ states it). Not for mortise, glass, sliding or multi-point doors unless ULTRALOQ states otherwise. Regional model, radio and firmware must match. Exact Bluetooth-variant battery, dimensions, ecosystem support, bridge/hub options and IP rating are Unknown from official pages checked and must not be copied from U-Bolt Pro Wi-Fi or Z-Wave variants. Remote access, voice control and platform integrations are Unknown unless a compatible bridge/hub for the exact SKU is confirmed. Regional availability and firmware/support status must be checked for this older generation. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "US deadbolt prep confirmed",
+      "Exact Bluetooth SKU and support status confirmed",
+      "Phone within Bluetooth range for app control",
+      "Physical key backup and battery plan confirmed"
+    ],
+    "verdict": {
+      "stance": "neutral",
+      "headline": "Local Bluetooth only, older generation",
+      "recommendation": "We recommend it only for confirmed local-access use. We would choose a current Bolt model for remote, Matter or wallet features.",
+      "bestFor": [
+        "Fingerprint deadbolt concept",
+        "Local Bluetooth control",
+        "Physical key backup to confirm"
+      ],
+      "notFor": [
+        "Remote/voice/platform expectations: Unknown",
+        "Assumed Wi-Fi/Z-Wave variant specs",
+        "Unconfirmed support/availability"
+      ]
+    },
+    "strengths": [
+      "Keypad/fingerprint family design",
+      "No hub needed for local Bluetooth if SKU confirms",
+      "Deadbolt format"
+    ],
+    "considerations": [
+      "Exact specs Unknown",
+      "Older generation",
+      "Bridge/ecosystem status Unknown"
+    ],
+    "faqs": [
+      {
+        "question": "Does it have Wi-Fi?",
+        "answer": "Do not assume it. This profile is the Bluetooth variant; Wi-Fi is a different U-Bolt Pro variant."
+      },
+      {
+        "question": "Can I control it remotely?",
+        "answer": "Unknown unless a compatible bridge/hub for exact SKU is confirmed."
+      },
+      {
+        "question": "Battery and IP rating?",
+        "answer": "Unknown from official pages checked; confirm exact SKU."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Access",
+        "value": "Fingerprint/keypad/app/key as configured; confirm SKU"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Bluetooth; remote/hub Unknown"
+      },
+      {
+        "label": "Door fit",
+        "value": "US deadbolt prep; exact thickness confirm SKU"
+      },
+      {
+        "label": "Battery",
+        "value": "Unknown"
+      },
+      {
+        "label": "Ecosystems",
+        "value": "Unknown"
+      },
+      {
+        "label": "Weather rating",
+        "value": "Unknown"
+      }
+    ],
+    "sources": [
+      {
+        "title": "ULTRALOQ official website",
+        "url": "https://ultraloq.com/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://ultraloq.com/cdn/shop/files/image_1333.webp?v=1752542393",
+      "alt": "ULTRALOQ smart deadbolt product feature image from ULTRALOQ homepage",
+      "sourceUrl": "https://ultraloq.com/"
+    }
+  },
+  {
+    "slug": "ultraloq-u-bolt-z-wave",
+    "title": "ULTRALOQ U-Bolt Z-Wave",
+    "brandSlug": "ultraloq",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "U-Bolt Z-Wave",
+    "summary": "We recommend the ULTRALOQ U-Bolt Z-Wave only for an existing compatible Z-Wave system where exact older-generation SKU support is confirmed. We would choose Bolt Z-Wave instead for current documented Z-Wave Plus V2, S2, SmartStart and Long Range specifications.",
+    "ecosystems": [
+      "z-wave"
+    ],
+    "protocols": [
+      "Z-Wave",
+      "Bluetooth"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "US standard deadbolt prep is mandatory: 2-1/8in face hole, 1in latch hole, adjustable 2-3/8 or 2-3/4in backset and door thickness confirmed for exact variant (commonly 1-3/8 to 1-3/4in, Thick Door Kit for thicker doors where ULTRALOQ states it). Not for mortise, glass, sliding or multi-point doors unless ULTRALOQ states otherwise. Regional model, radio and firmware must match. A compatible Z-Wave hub on the correct regional frequency is required; hub support for security class, code management and firmware updates must be confirmed. Exact battery, dimensions, IP rating, fingerprint capacity and current availability for U-Bolt Z-Wave SKU are Unknown from official pages checked and must not be copied from Bolt Z-Wave. Interior assembly should be treated as indoor only unless exact SKU states otherwise. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible Z-Wave hub and regional frequency confirmed",
+      "US deadbolt prep confirmed",
+      "Exact SKU support/availability confirmed",
+      "Physical key backup and battery plan confirmed"
+    ],
+    "verdict": {
+      "stance": "neutral",
+      "headline": "Older Z-Wave model, confirm support",
+      "recommendation": "We recommend it only where hub compatibility and support are confirmed. We would choose Bolt Z-Wave for a new Z-Wave installation.",
+      "bestFor": [
+        "Z-Wave hub integration concept",
+        "Fingerprint/keypad family positioning",
+        "Deadbolt format"
+      ],
+      "notFor": [
+        "No compatible Z-Wave hub",
+        "Wrong regional frequency",
+        "Assumed Bolt Z-Wave Long Range/S2 specs"
+      ]
+    },
+    "strengths": [
+      "Hub-based automation potential",
+      "Local keypad/fingerprint access to confirm",
+      "Physical key backup to confirm"
+    ],
+    "considerations": [
+      "Exact specs Unknown",
+      "Older generation availability/support risk",
+      "Hub feature variance"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a hub?",
+        "answer": "Yes, a compatible Z-Wave hub on the correct regional frequency."
+      },
+      {
+        "question": "Is it the same as Bolt Z-Wave?",
+        "answer": "No. Bolt Z-Wave is the current documented model; do not transfer its Long Range/S2 specs."
+      },
+      {
+        "question": "Battery and IP rating?",
+        "answer": "Unknown from official pages checked; confirm exact SKU."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Access",
+        "value": "Fingerprint/keypad/hub/key as configured; confirm SKU"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Z-Wave; hub required; Bluetooth by variant Unknown"
+      },
+      {
+        "label": "Door fit",
+        "value": "US deadbolt prep; exact thickness confirm SKU"
+      },
+      {
+        "label": "Battery",
+        "value": "Unknown"
+      },
+      {
+        "label": "Security class",
+        "value": "Unknown for exact SKU"
+      },
+      {
+        "label": "Weather rating",
+        "value": "Unknown"
+      }
+    ],
+    "sources": [
+      {
+        "title": "ULTRALOQ official website",
+        "url": "https://ultraloq.com/",
+        "official": true
+      },
+      {
+        "title": "ULTRALOQ Bolt Z-Wave launch, official",
+        "url": "https://ultraloq.com/blogs/news/ultraloq-launches-bolt-z-wave-with-long-range-support-and-expands-support-for-alarm-com-and-z-wave-ecosystems",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://ultraloq.com/cdn/shop/files/image_1333.webp?v=1752542393",
+      "alt": "ULTRALOQ smart deadbolt product feature image from ULTRALOQ homepage",
+      "sourceUrl": "https://ultraloq.com/"
+    }
+  },
+  {
+    "slug": "ultraloq-bolt-fingerprint",
+    "title": "ULTRALOQ Bolt Fingerprint",
+    "brandSlug": "ultraloq",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "Bolt Fingerprint",
+    "summary": "We recommend the ULTRALOQ Bolt Fingerprint as our pick for fingerprint deadbolt access with Apple Home and Wi-Fi on the stated variant, because ULTRALOQ states fingerprint, keypad, app, Apple Watch, auto unlock and physical key with Apple Home plus Wi-Fi or Matter variant options. We would choose Bolt Pro instead for wallet tap access, and confirm the exact technology variant before ordering.",
+    "ecosystems": [
+      "apple-home",
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth"
+    ],
+    "countriesAvailable": [
+      "US",
+      "CA"
+    ],
+    "compatibilityNotes": "US standard deadbolt prep is mandatory: 2-1/8in face hole, 1in latch hole, adjustable 2-3/8 or 2-3/4in backset and door thickness confirmed for exact variant (commonly 1-3/8 to 1-3/4in, Thick Door Kit for thicker doors where ULTRALOQ states it). Not for mortise, glass, sliding or multi-point doors unless ULTRALOQ states otherwise. Regional model, radio and firmware must match. Exact technology variant is decisive: basic listing is Apple Home plus Wi-Fi plus Bluetooth for US/CA, while ULTRALOQ also lists a Matter over Thread variant; do not assume both on one SKU. Apple Home remote/automation needs Apple Home hub setup where required by Apple; Wi-Fi is 2.4GHz for remote app features. Battery design is 8x AA alkaline stated. Exterior IP65 stated, interior indoor only. Ecosystems listed for Wi-Fi/Apple variant include Apple Home, Alexa, Google Home and SmartThings subject to variant/firmware. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "US/CA deadbolt prep and exact technology variant confirmed",
+      "Apple Home setup for HomeKit features; 2.4GHz Wi-Fi for remote app",
+      "8x AA batteries",
+      "Physical key backup"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for fingerprint plus Apple Home/Wi-Fi",
+      "recommendation": "We recommend the stated Apple Home/Wi-Fi variant where fingerprint and remote app access matter. We would choose Bolt Pro for wallet tap or the Matter variant for Matter platforms.",
+      "bestFor": [
+        "Fingerprint, keypad, app, watch and key",
+        "Apple Home plus Wi-Fi variant stated",
+        "IP65 exterior stated"
+      ],
+      "notFor": [
+        "Assuming Matter and Wi-Fi on same SKU",
+        "Wallet tap requirement",
+        "Doors outside US deadbolt prep"
+      ]
+    },
+    "strengths": [
+      "8x AA battery design",
+      "Auto unlock stated",
+      "Guest access and activity logs stated"
+    ],
+    "considerations": [
+      "Variant confusion risk",
+      "Apple Home hub requirements apply",
+      "Interior indoor only"
+    ],
+    "faqs": [
+      {
+        "question": "Wi-Fi or Matter?",
+        "answer": "Confirm exact variant: this profile follows the Apple Home plus Wi-Fi listing; ULTRALOQ also lists a Matter variant."
+      },
+      {
+        "question": "Does it need a hub?",
+        "answer": "Wi-Fi/app remote needs 2.4GHz Wi-Fi; Apple Home remote/automation needs Apple Home hub setup where Apple requires it."
+      },
+      {
+        "question": "Battery and rating?",
+        "answer": "8x AA alkaline design and IP65 exterior stated; interior indoor only."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Access",
+        "value": "Fingerprint, keypad, app, Apple Watch, auto unlock, physical key"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Apple Home plus Wi-Fi plus Bluetooth on stated variant"
+      },
+      {
+        "label": "Door fit",
+        "value": "US deadbolt; 1-3/8 to 1-3/4in, Thick Door Kit to 2-1/4in; 2-3/8 or 2-3/4in backset"
+      },
+      {
+        "label": "Power",
+        "value": "8x AA alkaline design stated"
+      },
+      {
+        "label": "Dimensions",
+        "value": "Exterior 2.96 x 2.96 x 1.23in; interior 5.39 x 2.91 x 1.34in"
+      },
+      {
+        "label": "Weather rating",
+        "value": "IP65 exterior; interior indoor only"
+      }
+    ],
+    "sources": [
+      {
+        "title": "ULTRALOQ Bolt Fingerprint official page",
+        "url": "https://ultraloq.com/products/ultraloq-bolt-fingerprint",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://ultraloq.com/cdn/shop/files/Bolt_F_-_Apple_Home.png?v=1782193972",
+      "alt": "ULTRALOQ Bolt Fingerprint Apple Home and Wi-Fi variant",
+      "sourceUrl": "https://ultraloq.com/products/ultraloq-bolt-fingerprint"
+    }
+  }
+]

@@ -1,0 +1,1673 @@
+[
+  {
+    "slug": "hager-domovea-basic-tja670",
+    "title": "Hager domovea Basic TJA670",
+    "brandSlug": "hager",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "TJA670",
+    "summary": "We recommend the domovea Basic TJA670 as our pick where a wired KNX installation needs app visualisation without stepping up to Expert, because Hager states it takes six DIN-rail space units, is configured with Hager Pilot via easy or ETS import, and supports secure remote access via myHager. We would choose Expert instead where the project needs its advanced functions, which must be confirmed for the exact project.",
+    "ecosystems": [],
+    "protocols": [
+      "KNX TP",
+      "Ethernet/IP (network for app/remote access)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Wired KNX bus wiring, KNX power supply and professional ETS/easy configuration by a qualified installer are required; regional voltage, bus topology and exact application program must be checked before purchase. Third-party voice/platform compatibility beyond the manufacturer system is Unknown unless the exact integration is evidenced. Hager states up to 255 wired KNX devices and 255 KNX wireless products can be linked in domovea; that is a system claim, not a guarantee for every topology. Voice/IFTTT/IoT extensions are mentioned by Hager, but exact third-party platform compatibility for a given home is Unknown until evidenced. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified KNX installer/electrician; DIN-rail space (six units stated)",
+      "Wired KNX bus, KNX power supply and network connection",
+      "Hager Pilot configuration (easy or ETS import) and domovea app/myHager account for remote access"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for app control of a wired KNX home",
+      "recommendation": "We recommend the domovea Basic TJA670 as our pick where a wired KNX installation needs app visualisation without stepping up to Expert, because Hager states it takes six DIN-rail space units, is configured with Hager Pilot via easy or ETS import, and supports secure remote access via myHager.",
+      "bestFor": [
+        "Wired KNX homes needing app control",
+        "DIN-rail server in the distribution board",
+        "easy or ETS-import projects"
+      ],
+      "notFor": [
+        "Homes with no KNX bus wiring",
+        "DIY plug-and-play expectations",
+        "Projects needing unconfirmed Expert-only functions"
+      ]
+    },
+    "strengths": [
+      "Six DIN-rail units stated by Hager",
+      "easy and ETS-import configuration stated",
+      "Secure remote access via myHager stated"
+    ],
+    "considerations": [
+      "Professional KNX installation and configuration",
+      "Hub/server dependence for app and remote functions",
+      "Exact IoT/voice integrations must be evidenced per project"
+    ],
+    "faqs": [
+      {
+        "question": "Is it a standalone smart hub?",
+        "answer": "No. It is a KNX server: the home needs KNX bus wiring, devices and a KNX power supply, configured professionally."
+      },
+      {
+        "question": "Basic or Expert?",
+        "answer": "We would choose Basic for standard domovea app control and Expert only where its additional functions are confirmed as needed for the project."
+      },
+      {
+        "question": "Does it work without internet?",
+        "answer": "Local KNX functions are bus-based, but app remote access via myHager needs network/internet; exact offline behaviour for each function is Unknown until confirmed."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "TJA670"
+      },
+      {
+        "label": "Function",
+        "value": "domovea Basic KNX server / visualisation"
+      },
+      {
+        "label": "Bus",
+        "value": "KNX (wired TP unless stated otherwise)"
+      },
+      {
+        "label": "Configuration",
+        "value": "ETS and/or manufacturer easy tooling as stated for the exact variant; verify before purchase"
+      },
+      {
+        "label": "Mounting",
+        "value": "As stated for the exact variant (DIN rail or flush/wall)"
+      },
+      {
+        "label": "Supply",
+        "value": "KNX bus and/or mains as stated for the exact variant; regional voltage must be checked"
+      },
+      {
+        "label": "Ecosystem compatibility",
+        "value": "Unknown beyond the manufacturer/KNX system unless evidenced"
+      },
+      {
+        "label": "Mounting",
+        "value": "DIN rail, six space units stated"
+      },
+      {
+        "label": "Configuration",
+        "value": "Hager Pilot; easy or ETS import stated"
+      },
+      {
+        "label": "Remote access",
+        "value": "myHager stated"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hager official website",
+        "url": "https://hager.com/uk",
+        "official": true
+      },
+      {
+        "title": "Hager domovea official page",
+        "url": "https://hager.com/en-tr/solutions/connected-homes/domovea",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://assets.sc.hager.com/en-tr/-/media/project/hagerdeep/turkey/hager/turkey/002-solutions/aplication-field-connected-homes/product-page-domovea/domovea_tj670_1.png?w=500&hash=9033D8EC6F019CF4CE0F21677BAEC19C",
+      "alt": "Hager domovea range server on DIN rail (range image, illustrative)",
+      "sourceUrl": "https://hager.com/en-tr/solutions/connected-homes/domovea"
+    }
+  },
+  {
+    "slug": "hager-domovea-expert-tja470",
+    "title": "Hager domovea Expert TJA470",
+    "brandSlug": "hager",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "TJA470",
+    "summary": "We recommend the domovea Expert TJA470 only where the installer confirms the project needs Expert-level domovea visualisation/logic, because Hager states it also takes six DIN-rail units and is configured in Hager Pilot via easy or ETS import. We would choose Basic instead for standard app control, rather than paying in complexity for unconfirmed features.",
+    "ecosystems": [],
+    "protocols": [
+      "KNX TP",
+      "Ethernet/IP (network for app/remote access)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Wired KNX bus wiring, KNX power supply and professional ETS/easy configuration by a qualified installer are required; regional voltage, bus topology and exact application program must be checked before purchase. Third-party voice/platform compatibility beyond the manufacturer system is Unknown unless the exact integration is evidenced. Exact Expert-only functions, IoT/voice integrations and licence/region limits are Unknown from the official summary alone and must be evidenced for the exact firmware/project before specifying. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified KNX installer/electrician; six DIN-rail units stated",
+      "Wired KNX bus, power supply and network",
+      "Hager Pilot (easy/ETS import), domovea app and myHager for remote access"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick only where Expert functions are actually needed",
+      "recommendation": "We recommend the domovea Expert TJA470 only where the installer confirms the project needs Expert-level domovea visualisation/logic, because Hager states it also takes six DIN-rail units and is configured in Hager Pilot via easy or ETS import.",
+      "bestFor": [
+        "Larger KNX projects needing advanced visualisation",
+        "ETS-import projects",
+        "Professional smart-building control"
+      ],
+      "notFor": [
+        "Simple homes where Basic suffices",
+        "No KNX wiring",
+        "Unconfirmed feature expectations"
+      ]
+    },
+    "strengths": [
+      "Six DIN-rail units stated",
+      "easy/ETS-import configuration stated",
+      "domovea app and myHager remote access stated"
+    ],
+    "considerations": [
+      "Professional installation/configuration",
+      "Expert benefit must be evidenced per project",
+      "Server/hub dependence"
+    ],
+    "faqs": [
+      {
+        "question": "Why not Basic?",
+        "answer": "We would choose Basic unless Expert functions are confirmed as required; the official page does not by itself prove a given project needs Expert."
+      },
+      {
+        "question": "ETS or easy?",
+        "answer": "Hager states configuration is possible with easy as well as ETS import via Hager Pilot."
+      },
+      {
+        "question": "Voice control?",
+        "answer": "Hager mentions voice command operation in domovea generally; exact platform/device compatibility is Unknown until evidenced."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "TJA470"
+      },
+      {
+        "label": "Function",
+        "value": "domovea Expert KNX server / visualisation"
+      },
+      {
+        "label": "Bus",
+        "value": "KNX (wired TP unless stated otherwise)"
+      },
+      {
+        "label": "Configuration",
+        "value": "ETS and/or manufacturer easy tooling as stated for the exact variant; verify before purchase"
+      },
+      {
+        "label": "Mounting",
+        "value": "As stated for the exact variant (DIN rail or flush/wall)"
+      },
+      {
+        "label": "Supply",
+        "value": "KNX bus and/or mains as stated for the exact variant; regional voltage must be checked"
+      },
+      {
+        "label": "Ecosystem compatibility",
+        "value": "Unknown beyond the manufacturer/KNX system unless evidenced"
+      },
+      {
+        "label": "Mounting",
+        "value": "DIN rail, six space units stated"
+      },
+      {
+        "label": "Configuration",
+        "value": "Hager Pilot; easy or ETS import stated"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hager official website",
+        "url": "https://hager.com/uk",
+        "official": true
+      },
+      {
+        "title": "Hager domovea official page",
+        "url": "https://hager.com/en-tr/solutions/connected-homes/domovea",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://assets.sc.hager.com/en-tr/-/media/project/hagerdeep/turkey/hager/turkey/002-solutions/aplication-field-connected-homes/product-page-domovea/domovea_tj670_1.png?w=500&hash=9033D8EC6F019CF4CE0F21677BAEC19C",
+      "alt": "Hager domovea range server on DIN rail (range image, illustrative)",
+      "sourceUrl": "https://hager.com/en-tr/solutions/connected-homes/domovea"
+    }
+  },
+  {
+    "slug": "hager-coviva-dimmer-micro-module-trm691au",
+    "title": "Hager coviva Dimmer Micro Module TRM691AU",
+    "brandSlug": "hager",
+    "productTypeSlug": "smart-dimmer",
+    "modelNumber": "TRM691AU",
+    "summary": "We recommend this coviva/quicklink micro-module as our pick for retrofit dimming where running KNX bus cable is impractical, because Hager's datasheet states KNX Radio at 433 MHz, flush mounting behind inserts, 230 V operation and two inputs. We would choose wired KNX instead in a new build where bus wiring is being installed anyway.",
+    "ecosystems": [],
+    "protocols": [
+      "KNX Radio 433 MHz",
+      "quicklink"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "This is KNX Radio/quicklink, not wired KNX TP and not Zigbee/Z-Wave/Wi-Fi: it needs compatible Hager coviva/quicklink transmitters or hub as applicable, 230 V regional mains, flush-box depth and a qualified electrician. Hager states 200 W output; dimmable LED minimum/maximum and trailing/leading-edge suitability are Unknown from the summary. Load type/limit, neutral requirements and exact hub/app compatibility are Unknown unless confirmed from the exact datasheet/installation. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified electrician; isolate 230 V mains",
+      "Flush box with depth for module behind insert",
+      "Compatible coviva/quicklink transmitter/hub and load within limit"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for retrofit radio control behind existing fittings",
+      "recommendation": "We recommend this coviva/quicklink micro-module as our pick for retrofit dimming where running KNX bus cable is impractical, because Hager's datasheet states KNX Radio at 433 MHz, flush mounting behind inserts, 230 V operation and two inputs.",
+      "bestFor": [
+        "Retrofit without KNX bus cable",
+        "dimming",
+        "Keeping existing switch positions"
+      ],
+      "notFor": [
+        "New-build wired KNX preference",
+        "Non-230 V regions",
+        "Loads beyond limit or incompatible load types"
+      ]
+    },
+    "strengths": [
+      "KNX Radio 433 MHz stated in Hager datasheet",
+      "Two inputs stated",
+      "Flush-mounted behind inserts"
+    ],
+    "considerations": [
+      "230 V mains wiring by electrician",
+      "Radio range/interference and hub dependence",
+      "Exact load compatibility must be checked"
+    ],
+    "faqs": [
+      {
+        "question": "Is it wired KNX?",
+        "answer": "No. Hager states KNX Radio and no wired KNX bus; do not specify it as a TP device."
+      },
+      {
+        "question": "Can I install it myself?",
+        "answer": "It is a 230 V flush-mounted module; we recommend a qualified electrician."
+      },
+      {
+        "question": "Will it work with Alexa/Google?",
+        "answer": "Unknown unless a compatible hub/integration is evidenced for the exact system."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "TRM691AU"
+      },
+      {
+        "label": "Function",
+        "value": "Flush-mounted radio dimmer, 200 W, two inputs (Hager datasheet)"
+      },
+      {
+        "label": "Radio",
+        "value": "KNX Radio, 433 MHz stated"
+      },
+      {
+        "label": "Supply",
+        "value": "230 V, 50 Hz stated"
+      },
+      {
+        "label": "Output",
+        "value": "200 W / max. switching current 1 A stated"
+      },
+      {
+        "label": "Ingress protection",
+        "value": "IP20 stated"
+      },
+      {
+        "label": "Dimensions",
+        "value": "Height 38 mm; built-in depth 40 mm stated"
+      },
+      {
+        "label": "Ecosystem compatibility",
+        "value": "Unknown beyond coviva/quicklink unless evidenced"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hager TRM691AU datasheet",
+        "url": "https://assets.hager.com/step-content/P/PDS_397582650000EN/Document/std.lang.all/TRM691AU_0000_en-GB.pdf",
+        "official": true
+      },
+      {
+        "title": "Hager official website",
+        "url": "https://hager.com/uk",
+        "official": true
+      },
+      {
+        "title": "Hager domovea official page",
+        "url": "https://hager.com/en-tr/solutions/connected-homes/domovea",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://assets.sc.hager.com/en-tr/-/media/project/hagerdeep/turkey/hager/turkey/002-solutions/aplication-field-connected-homes/product-page-domovea/square_domovea_hager.jpg?w=800&hash=9C2FF8ABC22C51BC7CFC0931408F38F0",
+      "alt": "Hager connected-home range image (illustrative, not the exact model)",
+      "sourceUrl": "https://hager.com/en-tr/solutions/connected-homes/domovea"
+    }
+  },
+  {
+    "slug": "hager-coviva-shutter-micro-module-trm692au",
+    "title": "Hager coviva Shutter Micro Module TRM692AU",
+    "brandSlug": "hager",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "TRM692AU",
+    "summary": "We recommend this coviva/quicklink micro-module as our pick for retrofit shutter/blind control where running KNX bus cable is impractical, because Hager's datasheet states KNX Radio at 433 MHz, flush mounting behind inserts, 230 V operation and two inputs. We would choose wired KNX instead in a new build where bus wiring is being installed anyway.",
+    "ecosystems": [],
+    "protocols": [
+      "KNX Radio 433 MHz",
+      "quicklink"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "This is KNX Radio/quicklink, not wired KNX TP and not Zigbee/Z-Wave/Wi-Fi: it needs compatible Hager coviva/quicklink transmitters or hub as applicable, 230 V regional mains, flush-box depth and a qualified electrician. One motor/drive per output and end-position/slat behaviour must be confirmed; do not parallel motors unless Hager permits it. Load type/limit, neutral requirements and exact hub/app compatibility are Unknown unless confirmed from the exact datasheet/installation. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified electrician; isolate 230 V mains",
+      "Flush box with depth for module behind insert",
+      "Compatible coviva/quicklink transmitter/hub and load within limit"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for retrofit radio control behind existing fittings",
+      "recommendation": "We recommend this coviva/quicklink micro-module as our pick for retrofit shutter/blind control where running KNX bus cable is impractical, because Hager's datasheet states KNX Radio at 433 MHz, flush mounting behind inserts, 230 V operation and two inputs.",
+      "bestFor": [
+        "Retrofit without KNX bus cable",
+        "shutter/blind control",
+        "Keeping existing switch positions"
+      ],
+      "notFor": [
+        "New-build wired KNX preference",
+        "Non-230 V regions",
+        "Loads beyond limit or incompatible load types"
+      ]
+    },
+    "strengths": [
+      "KNX Radio 433 MHz stated in Hager datasheet",
+      "Two inputs stated",
+      "Flush-mounted behind inserts"
+    ],
+    "considerations": [
+      "230 V mains wiring by electrician",
+      "Radio range/interference and hub dependence",
+      "Exact load compatibility must be checked"
+    ],
+    "faqs": [
+      {
+        "question": "Is it wired KNX?",
+        "answer": "No. Hager states KNX Radio and no wired KNX bus; do not specify it as a TP device."
+      },
+      {
+        "question": "Can I install it myself?",
+        "answer": "It is a 230 V flush-mounted module; we recommend a qualified electrician."
+      },
+      {
+        "question": "Will it work with Alexa/Google?",
+        "answer": "Unknown unless a compatible hub/integration is evidenced for the exact system."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "TRM692AU"
+      },
+      {
+        "label": "Function",
+        "value": "Flush-mounted radio output for shutters/blinds, two inputs"
+      },
+      {
+        "label": "Radio",
+        "value": "KNX Radio, 433 MHz stated"
+      },
+      {
+        "label": "Supply",
+        "value": "230 V AC, 50 Hz stated"
+      },
+      {
+        "label": "Limit",
+        "value": "3 A / 690 W stated"
+      },
+      {
+        "label": "Ingress protection",
+        "value": "IP20 stated"
+      },
+      {
+        "label": "Dimensions",
+        "value": "Height 27 mm; built-in depth 40 mm stated"
+      },
+      {
+        "label": "Ecosystem compatibility",
+        "value": "Unknown beyond coviva/quicklink unless evidenced"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hager TRM692AU datasheet",
+        "url": "https://assets.hager.com/step-content/P/PDS_158942750000EN/Document/std.lang.all/TRM692AU_0000_en-GB.pdf",
+        "official": true
+      },
+      {
+        "title": "Hager official website",
+        "url": "https://hager.com/uk",
+        "official": true
+      },
+      {
+        "title": "Hager domovea official page",
+        "url": "https://hager.com/en-tr/solutions/connected-homes/domovea",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://assets.sc.hager.com/en-tr/-/media/project/hagerdeep/turkey/hager/turkey/002-solutions/aplication-field-connected-homes/product-page-domovea/square_domovea_hager.jpg?w=800&hash=9C2FF8ABC22C51BC7CFC0931408F38F0",
+      "alt": "Hager connected-home range image (illustrative, not the exact model)",
+      "sourceUrl": "https://hager.com/en-tr/solutions/connected-homes/domovea"
+    }
+  },
+  {
+    "slug": "hager-coviva-on-off-micro-module-trm693au",
+    "title": "Hager coviva On/Off Micro Module TRM693AU",
+    "brandSlug": "hager",
+    "productTypeSlug": "smart-switch",
+    "modelNumber": "TRM693AU",
+    "summary": "We recommend this coviva/quicklink micro-module as our pick for retrofit on/off switching where running KNX bus cable is impractical, because Hager's datasheet states KNX Radio at 433 MHz, flush mounting behind inserts, 230 V operation and two inputs. We would choose wired KNX instead in a new build where bus wiring is being installed anyway.",
+    "ecosystems": [],
+    "protocols": [
+      "KNX Radio 433 MHz",
+      "quicklink"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "This is KNX Radio/quicklink, not wired KNX TP and not Zigbee/Z-Wave/Wi-Fi: it needs compatible Hager coviva/quicklink transmitters or hub as applicable, 230 V regional mains, flush-box depth and a qualified electrician. LED/inrush load limits are Unknown from the summary and must be checked; the 690 W headline is not a universal load approval. Load type/limit, neutral requirements and exact hub/app compatibility are Unknown unless confirmed from the exact datasheet/installation. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified electrician; isolate 230 V mains",
+      "Flush box with depth for module behind insert",
+      "Compatible coviva/quicklink transmitter/hub and load within limit"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for retrofit radio control behind existing fittings",
+      "recommendation": "We recommend this coviva/quicklink micro-module as our pick for retrofit on/off switching where running KNX bus cable is impractical, because Hager's datasheet states KNX Radio at 433 MHz, flush mounting behind inserts, 230 V operation and two inputs.",
+      "bestFor": [
+        "Retrofit without KNX bus cable",
+        "on/off switching",
+        "Keeping existing switch positions"
+      ],
+      "notFor": [
+        "New-build wired KNX preference",
+        "Non-230 V regions",
+        "Loads beyond limit or incompatible load types"
+      ]
+    },
+    "strengths": [
+      "KNX Radio 433 MHz stated in Hager datasheet",
+      "Two inputs stated",
+      "Flush-mounted behind inserts"
+    ],
+    "considerations": [
+      "230 V mains wiring by electrician",
+      "Radio range/interference and hub dependence",
+      "Exact load compatibility must be checked"
+    ],
+    "faqs": [
+      {
+        "question": "Is it wired KNX?",
+        "answer": "No. Hager states KNX Radio and no wired KNX bus; do not specify it as a TP device."
+      },
+      {
+        "question": "Can I install it myself?",
+        "answer": "It is a 230 V flush-mounted module; we recommend a qualified electrician."
+      },
+      {
+        "question": "Will it work with Alexa/Google?",
+        "answer": "Unknown unless a compatible hub/integration is evidenced for the exact system."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "TRM693AU"
+      },
+      {
+        "label": "Function",
+        "value": "Flush-mounted radio switching output, two inputs"
+      },
+      {
+        "label": "Radio",
+        "value": "KNX Radio, 433 MHz stated"
+      },
+      {
+        "label": "Supply",
+        "value": "230 V AC, 50 Hz stated"
+      },
+      {
+        "label": "Limit",
+        "value": "3 A / 690 W stated; 500 W incandescent/halogen stated"
+      },
+      {
+        "label": "Ingress protection",
+        "value": "IP20 stated"
+      },
+      {
+        "label": "Dimensions",
+        "value": "40 x 40 x 20 mm stated"
+      },
+      {
+        "label": "Ecosystem compatibility",
+        "value": "Unknown beyond coviva/quicklink unless evidenced"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hager TRM693AU datasheet",
+        "url": "https://assets.hager.com/step-content/P/PDS_157737300000EN/Document/std.lang.all/PDS_TRM693AU_0000_en-GB.pdf",
+        "official": true
+      },
+      {
+        "title": "Hager official website",
+        "url": "https://hager.com/uk",
+        "official": true
+      },
+      {
+        "title": "Hager domovea official page",
+        "url": "https://hager.com/en-tr/solutions/connected-homes/domovea",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://assets.sc.hager.com/en-tr/-/media/project/hagerdeep/turkey/hager/turkey/002-solutions/aplication-field-connected-homes/product-page-domovea/square_domovea_hager.jpg?w=800&hash=9C2FF8ABC22C51BC7CFC0931408F38F0",
+      "alt": "Hager connected-home range image (illustrative, not the exact model)",
+      "sourceUrl": "https://hager.com/en-tr/solutions/connected-homes/domovea"
+    }
+  },
+  {
+    "slug": "hager-knx-switching-blind-actuator-txa610d",
+    "title": "Hager KNX Switching/Blind Actuator TXA610D",
+    "brandSlug": "hager",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "TXA610D",
+    "summary": "We recommend the TXA610D as our pick where one DIN-rail KNX actuator must cover mixed switching and blind/shutter channels, because the basic listing describes it as configurable for switching outputs or blind/shutter drives. We would choose separate dedicated actuators where channel count, load limit or motor rules cannot be confirmed for the exact variant.",
+    "ecosystems": [],
+    "protocols": [
+      "KNX TP"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Wired KNX bus wiring, KNX power supply and professional ETS/easy configuration by a qualified installer are required; regional voltage, bus topology and exact application program must be checked before purchase. Third-party voice/platform compatibility beyond the manufacturer system is Unknown unless the exact integration is evidenced. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified KNX installer/electrician",
+      "KNX bus wiring and power supply",
+      "ETS/easy configuration as applicable",
+      "Load/motor wiring by electrician; one motor per blind output unless Hager states otherwise"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for mixed switching and shading in one DIN-rail actuator",
+      "recommendation": "We recommend the TXA610D as our pick where one DIN-rail KNX actuator must cover mixed switching and blind/shutter channels, because the basic listing describes it as configurable for switching outputs or blind/shutter drives.",
+      "bestFor": [
+        "Mixed lighting and shading circuits",
+        "Distribution-board KNX installs"
+      ],
+      "notFor": [
+        "Homes without KNX bus",
+        "Unconfirmed load/motor limits"
+      ]
+    },
+    "strengths": [
+      "Part of Hager KNX range",
+      "DIN-rail KNX switching/blind actuator",
+      "Professional building-automation integration"
+    ],
+    "considerations": [
+      "Wired KNX and ETS/professional configuration required",
+      "Regional voltage/load checks required",
+      "Exact channel/load data must be confirmed for the variant"
+    ],
+    "faqs": [
+      {
+        "question": "Switching or blinds?",
+        "answer": "It is configurable for switching outputs or blind/shutter drives; exact channel allocation must be set in configuration and confirmed against the datasheet."
+      },
+      {
+        "question": "DIY?",
+        "answer": "No: DIN-rail mains/KNX work needs a qualified installer."
+      },
+      {
+        "question": "Voice platforms?",
+        "answer": "Unknown beyond the KNX/domovea system unless evidenced."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "TXA610D"
+      },
+      {
+        "label": "Function",
+        "value": "DIN-rail KNX switching/blind actuator"
+      },
+      {
+        "label": "Bus",
+        "value": "KNX (wired TP unless stated otherwise)"
+      },
+      {
+        "label": "Configuration",
+        "value": "ETS and/or manufacturer easy tooling as stated for the exact variant; verify before purchase"
+      },
+      {
+        "label": "Mounting",
+        "value": "As stated for the exact variant (DIN rail or flush/wall)"
+      },
+      {
+        "label": "Supply",
+        "value": "KNX bus and/or mains as stated for the exact variant; regional voltage must be checked"
+      },
+      {
+        "label": "Ecosystem compatibility",
+        "value": "Unknown beyond the manufacturer/KNX system unless evidenced"
+      },
+      {
+        "label": "Channels",
+        "value": "Configurable switching/blind channels; exact count/limit to confirm from Hager datasheet for the variant"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hager official website",
+        "url": "https://hager.com/uk",
+        "official": true
+      },
+      {
+        "title": "Hager domovea official page",
+        "url": "https://hager.com/en-tr/solutions/connected-homes/domovea",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://assets.sc.hager.com/en-tr/-/media/project/hagerdeep/turkey/hager/turkey/002-solutions/aplication-field-connected-homes/product-page-domovea/square_domovea_hager.jpg?w=800&hash=9C2FF8ABC22C51BC7CFC0931408F38F0",
+      "alt": "Hager connected-home range image (illustrative, not the exact model)",
+      "sourceUrl": "https://hager.com/en-tr/solutions/connected-homes/domovea"
+    }
+  },
+  {
+    "slug": "hager-knx-dimming-actuator-txa664a",
+    "title": "Hager KNX Dimming Actuator TXA664A",
+    "brandSlug": "hager",
+    "productTypeSlug": "smart-dimmer",
+    "modelNumber": "TXA664A",
+    "summary": "We recommend the TXA664A as our pick for four-gang KNX dimming where the exact LED/load compatibility is confirmed, because the basic listing describes a four-gang KNX dimming actuator with ETS configuration. We would choose a DALI gateway instead for designed DALI luminaires rather than forcing phase dimming.",
+    "ecosystems": [],
+    "protocols": [
+      "KNX TP"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Wired KNX bus wiring, KNX power supply and professional ETS/easy configuration by a qualified installer are required; regional voltage, bus topology and exact application program must be checked before purchase. Third-party voice/platform compatibility beyond the manufacturer system is Unknown unless the exact integration is evidenced. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified KNX installer/electrician",
+      "KNX bus wiring and power supply",
+      "ETS/easy configuration as applicable",
+      "Confirm dimmable load type, minimum load and per-channel limit"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for four KNX dimming circuits, subject to load checks",
+      "recommendation": "We recommend the TXA664A as our pick for four-gang KNX dimming where the exact LED/load compatibility is confirmed, because the basic listing describes a four-gang KNX dimming actuator with ETS configuration.",
+      "bestFor": [
+        "Four dimmed lighting circuits on KNX",
+        "ETS-configured projects"
+      ],
+      "notFor": [
+        "DALI luminaires (use DALI gateway)",
+        "Unconfirmed LED loads"
+      ]
+    },
+    "strengths": [
+      "Part of Hager KNX range",
+      "Four-gang KNX dimming actuator",
+      "Professional building-automation integration"
+    ],
+    "considerations": [
+      "Wired KNX and ETS/professional configuration required",
+      "Regional voltage/load checks required",
+      "Exact channel/load data must be confirmed for the variant"
+    ],
+    "faqs": [
+      {
+        "question": "Will it dim my LEDs?",
+        "answer": "Unknown until exact lamp/driver, minimum load and dimming method are checked against Hager data."
+      },
+      {
+        "question": "ETS required?",
+        "answer": "The basic listing states ETS configuration; professional commissioning is required."
+      },
+      {
+        "question": "DALI?",
+        "answer": "No, this is a KNX dimming actuator, not a DALI gateway."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "TXA664A"
+      },
+      {
+        "label": "Function",
+        "value": "Four-gang KNX dimming actuator"
+      },
+      {
+        "label": "Bus",
+        "value": "KNX (wired TP unless stated otherwise)"
+      },
+      {
+        "label": "Configuration",
+        "value": "ETS and/or manufacturer easy tooling as stated for the exact variant; verify before purchase"
+      },
+      {
+        "label": "Mounting",
+        "value": "As stated for the exact variant (DIN rail or flush/wall)"
+      },
+      {
+        "label": "Supply",
+        "value": "KNX bus and/or mains as stated for the exact variant; regional voltage must be checked"
+      },
+      {
+        "label": "Ecosystem compatibility",
+        "value": "Unknown beyond the manufacturer/KNX system unless evidenced"
+      },
+      {
+        "label": "Channels",
+        "value": "Four dimming channels (basic listing)"
+      },
+      {
+        "label": "Load limit",
+        "value": "Not stated in verified official summary; confirm per-channel LED/load limits before purchase"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hager official website",
+        "url": "https://hager.com/uk",
+        "official": true
+      },
+      {
+        "title": "Hager domovea official page",
+        "url": "https://hager.com/en-tr/solutions/connected-homes/domovea",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://assets.sc.hager.com/en-tr/-/media/project/hagerdeep/turkey/hager/turkey/002-solutions/aplication-field-connected-homes/product-page-domovea/square_domovea_hager.jpg?w=800&hash=9C2FF8ABC22C51BC7CFC0931408F38F0",
+      "alt": "Hager connected-home range image (illustrative, not the exact model)",
+      "sourceUrl": "https://hager.com/en-tr/solutions/connected-homes/domovea"
+    }
+  },
+  {
+    "slug": "hager-knx-twilight-switch-txa025",
+    "title": "Hager KNX Twilight Switch TXA025",
+    "brandSlug": "hager",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "TXA025",
+    "summary": "We recommend the TXA025 as our pick where KNX scenes should follow outdoor brightness, because the basic listing describes a DIN-rail KNX twilight switch for brightness-dependent automation. We would choose a full weather station instead where wind/rain/temperature are also needed for façade protection.",
+    "ecosystems": [],
+    "protocols": [
+      "KNX TP"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Wired KNX bus wiring, KNX power supply and professional ETS/easy configuration by a qualified installer are required; regional voltage, bus topology and exact application program must be checked before purchase. Third-party voice/platform compatibility beyond the manufacturer system is Unknown unless the exact integration is evidenced. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified KNX installer/electrician",
+      "KNX bus wiring and power supply",
+      "ETS/easy configuration as applicable",
+      "Correctly sited brightness sensor, shielded from artificial light"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for brightness-dependent KNX automation",
+      "recommendation": "We recommend the TXA025 as our pick where KNX scenes should follow outdoor brightness, because the basic listing describes a DIN-rail KNX twilight switch for brightness-dependent automation.",
+      "bestFor": [
+        "Dusk/dawn lighting and shading logic",
+        "Simple brightness thresholds"
+      ],
+      "notFor": [
+        "Wind/rain façade protection",
+        "No KNX bus"
+      ]
+    },
+    "strengths": [
+      "Part of Hager KNX range",
+      "DIN-rail KNX twilight switch",
+      "Professional building-automation integration"
+    ],
+    "considerations": [
+      "Wired KNX and ETS/professional configuration required",
+      "Regional voltage/load checks required",
+      "Exact channel/load data must be confirmed for the variant"
+    ],
+    "faqs": [
+      {
+        "question": "Does it measure weather?",
+        "answer": "It is a twilight/brightness device, not a full weather station."
+      },
+      {
+        "question": "Where should the sensor go?",
+        "answer": "Where it sees representative daylight without artificial-light spill; exact sensor requirements must be confirmed."
+      },
+      {
+        "question": "Standalone?",
+        "answer": "No, it needs KNX bus and configuration."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "TXA025"
+      },
+      {
+        "label": "Function",
+        "value": "DIN-rail KNX twilight switch"
+      },
+      {
+        "label": "Bus",
+        "value": "KNX (wired TP unless stated otherwise)"
+      },
+      {
+        "label": "Configuration",
+        "value": "ETS and/or manufacturer easy tooling as stated for the exact variant; verify before purchase"
+      },
+      {
+        "label": "Mounting",
+        "value": "As stated for the exact variant (DIN rail or flush/wall)"
+      },
+      {
+        "label": "Supply",
+        "value": "KNX bus and/or mains as stated for the exact variant; regional voltage must be checked"
+      },
+      {
+        "label": "Ecosystem compatibility",
+        "value": "Unknown beyond the manufacturer/KNX system unless evidenced"
+      },
+      {
+        "label": "Sensor input",
+        "value": "Brightness/twilight; exact sensor, range and thresholds to confirm from Hager datasheet"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hager official website",
+        "url": "https://hager.com/uk",
+        "official": true
+      },
+      {
+        "title": "Hager domovea official page",
+        "url": "https://hager.com/en-tr/solutions/connected-homes/domovea",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://assets.sc.hager.com/en-tr/-/media/project/hagerdeep/turkey/hager/turkey/002-solutions/aplication-field-connected-homes/product-page-domovea/square_domovea_hager.jpg?w=800&hash=9C2FF8ABC22C51BC7CFC0931408F38F0",
+      "alt": "Hager connected-home range image (illustrative, not the exact model)",
+      "sourceUrl": "https://hager.com/en-tr/solutions/connected-homes/domovea"
+    }
+  },
+  {
+    "slug": "hager-knx-weather-station",
+    "title": "Hager KNX Weather Station",
+    "brandSlug": "hager",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "KNX Weather Station",
+    "summary": "We would choose a Hager KNX weather station for façade/climate automation only once the exact model is pinned down, because Hager states it measures brightness, outdoor temperature, wind speed/direction and rainfall and connects to the KNX bus for solar protection, ventilation or heating. Without a model number, mounting, supply and accuracy are Unknown, so our stance is insufficient-evidence for this listing as named.",
+    "ecosystems": [],
+    "protocols": [
+      "KNX TP"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Wired KNX bus wiring, KNX power supply and professional ETS/easy configuration by a qualified installer are required; regional voltage, bus topology and exact application program must be checked before purchase. Third-party voice/platform compatibility beyond the manufacturer system is Unknown unless the exact integration is evidenced. Exact model, auxiliary supply, mounting, heating of rain sensor, accuracy and IP limit are Unknown from the listing name alone. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified KNX installer; roof/façade mounting with representative exposure",
+      "KNX bus wiring and any auxiliary supply the exact model requires",
+      "ETS configuration of thresholds/alarms for blinds/awnings"
+    ],
+    "verdict": {
+      "stance": "insufficient-evidence",
+      "headline": "Promising façade sensor, exact model must be pinned down",
+      "recommendation": "We would choose a Hager KNX weather station for façade/climate automation only once the exact model is pinned down, because Hager states it measures brightness, outdoor temperature, wind speed/direction and rainfall and connects to the KNX bus for solar protection, ventilation or heating.",
+      "bestFor": [
+        "Façade, awning and climate automation",
+        "Wind/rain/brightness inputs to KNX"
+      ],
+      "notFor": [
+        "Buying without exact model number",
+        "Safety-critical use without verified thresholds"
+      ]
+    },
+    "strengths": [
+      "Brightness, temperature, wind and rainfall stated by Hager",
+      "Direct KNX bus communication stated"
+    ],
+    "considerations": [
+      "Exact model not named in listing",
+      "Accuracy/supply/mounting Unknown",
+      "Professional installation"
+    ],
+    "faqs": [
+      {
+        "question": "Which model is it?",
+        "answer": "The listing does not name a model number, so exact specifications are Unknown; confirm before purchase."
+      },
+      {
+        "question": "Can it protect awnings?",
+        "answer": "Hager states solar-protection adjustment; wind thresholds and fail-safe behaviour must be configured and verified."
+      },
+      {
+        "question": "Power?",
+        "answer": "Unknown for the unnamed model; many weather stations need auxiliary supply in addition to bus."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "KNX Weather Station (exact model not stated)"
+      },
+      {
+        "label": "Function",
+        "value": "Weather station: brightness, temperature, wind, rainfall"
+      },
+      {
+        "label": "Bus",
+        "value": "KNX (wired TP unless stated otherwise)"
+      },
+      {
+        "label": "Configuration",
+        "value": "ETS and/or manufacturer easy tooling as stated for the exact variant; verify before purchase"
+      },
+      {
+        "label": "Mounting",
+        "value": "As stated for the exact variant (DIN rail or flush/wall)"
+      },
+      {
+        "label": "Supply",
+        "value": "KNX bus and/or mains as stated for the exact variant; regional voltage must be checked"
+      },
+      {
+        "label": "Ecosystem compatibility",
+        "value": "Unknown beyond the manufacturer/KNX system unless evidenced"
+      },
+      {
+        "label": "Measurements",
+        "value": "Brightness, outdoor temperature, wind speed/direction, rainfall (Hager)"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hager KNX weather station official page",
+        "url": "https://hager.com/intl-en/catalogue/building-automation/input-products/knx-weather-station",
+        "official": true
+      },
+      {
+        "title": "Hager official website",
+        "url": "https://hager.com/uk",
+        "official": true
+      },
+      {
+        "title": "Hager domovea official page",
+        "url": "https://hager.com/en-tr/solutions/connected-homes/domovea",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://assets.sc.hager.com/en-tr/-/media/project/hagerdeep/turkey/hager/turkey/002-solutions/aplication-field-connected-homes/product-page-domovea/square_domovea_hager.jpg?w=800&hash=9C2FF8ABC22C51BC7CFC0931408F38F0",
+      "alt": "Hager connected-home range image (illustrative, not the exact model)",
+      "sourceUrl": "https://hager.com/en-tr/solutions/connected-homes/domovea"
+    }
+  },
+  {
+    "slug": "hager-knx-room-controller-wkt511",
+    "title": "Hager KNX Room Controller WKT511",
+    "brandSlug": "hager",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "WKT511",
+    "summary": "We recommend the WKT511 as our pick where one KNX wall device should combine temperature control with push-button functions, because the basic listing describes exactly that combination. We would choose a separate thermostat plus push-buttons where display, sensor or button-count requirements cannot be confirmed for the exact finish/variant.",
+    "ecosystems": [],
+    "protocols": [
+      "KNX TP"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Wired KNX bus wiring, KNX power supply and professional ETS/easy configuration by a qualified installer are required; regional voltage, bus topology and exact application program must be checked before purchase. Third-party voice/platform compatibility beyond the manufacturer system is Unknown unless the exact integration is evidenced. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified KNX installer/electrician",
+      "KNX bus wiring and power supply",
+      "ETS/easy configuration as applicable",
+      "Wall box, KNX bus cable and heating/cooling actuator pairing"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for combined room temperature and push-button control",
+      "recommendation": "We recommend the WKT511 as our pick where one KNX wall device should combine temperature control with push-button functions, because the basic listing describes exactly that combination.",
+      "bestFor": [
+        "Individual-room control with fewer wall devices",
+        "KNX heating/cooling projects"
+      ],
+      "notFor": [
+        "Standalone boiler thermostat replacement",
+        "Unconfirmed display/button needs"
+      ]
+    },
+    "strengths": [
+      "Part of Hager KNX range",
+      "KNX room controller with temperature control and push-buttons",
+      "Professional building-automation integration"
+    ],
+    "considerations": [
+      "Wired KNX and ETS/professional configuration required",
+      "Regional voltage/load checks required",
+      "Exact channel/load data must be confirmed for the variant"
+    ],
+    "faqs": [
+      {
+        "question": "Does it switch the boiler directly?",
+        "answer": "No: as a KNX room controller it sends telegrams to KNX heating actuators/valves; exact pairing must be designed."
+      },
+      {
+        "question": "Auxiliary power?",
+        "answer": "Unknown for the exact variant; some room controllers need auxiliary supply in addition to bus."
+      },
+      {
+        "question": "Finish/frame?",
+        "answer": "Confirm exact design range and frame compatibility before purchase."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "WKT511"
+      },
+      {
+        "label": "Function",
+        "value": "KNX room controller with temperature control and push-buttons"
+      },
+      {
+        "label": "Bus",
+        "value": "KNX (wired TP unless stated otherwise)"
+      },
+      {
+        "label": "Configuration",
+        "value": "ETS and/or manufacturer easy tooling as stated for the exact variant; verify before purchase"
+      },
+      {
+        "label": "Mounting",
+        "value": "As stated for the exact variant (DIN rail or flush/wall)"
+      },
+      {
+        "label": "Supply",
+        "value": "KNX bus and/or mains as stated for the exact variant; regional voltage must be checked"
+      },
+      {
+        "label": "Ecosystem compatibility",
+        "value": "Unknown beyond the manufacturer/KNX system unless evidenced"
+      },
+      {
+        "label": "Display/sensor",
+        "value": "Exact display, sensor and button details to confirm for the variant"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hager official website",
+        "url": "https://hager.com/uk",
+        "official": true
+      },
+      {
+        "title": "Hager domovea official page",
+        "url": "https://hager.com/en-tr/solutions/connected-homes/domovea",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://assets.sc.hager.com/en-tr/-/media/project/hagerdeep/turkey/hager/turkey/002-solutions/aplication-field-connected-homes/product-page-domovea/square_domovea_hager.jpg?w=800&hash=9C2FF8ABC22C51BC7CFC0931408F38F0",
+      "alt": "Hager connected-home range image (illustrative, not the exact model)",
+      "sourceUrl": "https://hager.com/en-tr/solutions/connected-homes/domovea"
+    }
+  },
+  {
+    "slug": "hager-knx-thermostat-wkt510",
+    "title": "Hager KNX Thermostat WKT510",
+    "brandSlug": "hager",
+    "productTypeSlug": "smart-thermostat",
+    "modelNumber": "WKT510",
+    "summary": "We recommend the WKT510 as our pick for individual-room heating/cooling setpoint control on KNX, because the basic listing describes a KNX room thermostat for that purpose. We would not choose it as a standalone mains boiler thermostat; it belongs in a KNX system with suitable heating actuators.",
+    "ecosystems": [],
+    "protocols": [
+      "KNX TP"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Wired KNX bus wiring, KNX power supply and professional ETS/easy configuration by a qualified installer are required; regional voltage, bus topology and exact application program must be checked before purchase. Third-party voice/platform compatibility beyond the manufacturer system is Unknown unless the exact integration is evidenced. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified KNX installer/electrician",
+      "KNX bus wiring and power supply",
+      "ETS/easy configuration as applicable",
+      "KNX heating actuator/valve pairing and wall-box bus wiring"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for KNX individual-room temperature control",
+      "recommendation": "We recommend the WKT510 as our pick for individual-room heating/cooling setpoint control on KNX, because the basic listing describes a KNX room thermostat for that purpose.",
+      "bestFor": [
+        "Room-by-room KNX heating control",
+        "Setpoint adjustment at the wall"
+      ],
+      "notFor": [
+        "Direct boiler switching without KNX actuators",
+        "Low-voltage 24 V thermostat circuits"
+      ]
+    },
+    "strengths": [
+      "Part of Hager KNX range",
+      "KNX room thermostat",
+      "Professional building-automation integration"
+    ],
+    "considerations": [
+      "Wired KNX and ETS/professional configuration required",
+      "Regional voltage/load checks required",
+      "Exact channel/load data must be confirmed for the variant"
+    ],
+    "faqs": [
+      {
+        "question": "24 V or KNX?",
+        "answer": "It is a KNX device, not a conventional 24 V wall thermostat."
+      },
+      {
+        "question": "Cooling too?",
+        "answer": "The listing states heating and cooling; exact changeover logic must be configured."
+      },
+      {
+        "question": "Auxiliary supply?",
+        "answer": "Unknown for exact variant; confirm before wiring."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "WKT510"
+      },
+      {
+        "label": "Function",
+        "value": "KNX room thermostat"
+      },
+      {
+        "label": "Bus",
+        "value": "KNX (wired TP unless stated otherwise)"
+      },
+      {
+        "label": "Configuration",
+        "value": "ETS and/or manufacturer easy tooling as stated for the exact variant; verify before purchase"
+      },
+      {
+        "label": "Mounting",
+        "value": "As stated for the exact variant (DIN rail or flush/wall)"
+      },
+      {
+        "label": "Supply",
+        "value": "KNX bus and/or mains as stated for the exact variant; regional voltage must be checked"
+      },
+      {
+        "label": "Ecosystem compatibility",
+        "value": "Unknown beyond the manufacturer/KNX system unless evidenced"
+      },
+      {
+        "label": "Control",
+        "value": "Individual-room heating/cooling; exact modes/sensor to confirm"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hager official website",
+        "url": "https://hager.com/uk",
+        "official": true
+      },
+      {
+        "title": "Hager domovea official page",
+        "url": "https://hager.com/en-tr/solutions/connected-homes/domovea",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://assets.sc.hager.com/en-tr/-/media/project/hagerdeep/turkey/hager/turkey/002-solutions/aplication-field-connected-homes/product-page-domovea/square_domovea_hager.jpg?w=800&hash=9C2FF8ABC22C51BC7CFC0931408F38F0",
+      "alt": "Hager connected-home range image (illustrative, not the exact model)",
+      "sourceUrl": "https://hager.com/en-tr/solutions/connected-homes/domovea"
+    }
+  },
+  {
+    "slug": "hager-knx-push-button-wht406",
+    "title": "Hager KNX Push-Button WHT406",
+    "brandSlug": "hager",
+    "productTypeSlug": "smart-switch",
+    "modelNumber": "WHT406",
+    "summary": "We recommend the WHT406 as our pick where six KNX push-button functions are needed at one wall point for switching, dimming, blinds and scenes, as described in the basic listing. We would choose fewer buttons where labelling/LED feedback or frame compatibility cannot be confirmed.",
+    "ecosystems": [],
+    "protocols": [
+      "KNX TP"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Wired KNX bus wiring, KNX power supply and professional ETS/easy configuration by a qualified installer are required; regional voltage, bus topology and exact application program must be checked before purchase. Third-party voice/platform compatibility beyond the manufacturer system is Unknown unless the exact integration is evidenced. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified KNX installer/electrician",
+      "KNX bus wiring and power supply",
+      "ETS/easy configuration as applicable",
+      "Wall box, KNX bus cable, design frame/finish confirmation"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for six KNX functions at one wall point",
+      "recommendation": "We recommend the WHT406 as our pick where six KNX push-button functions are needed at one wall point for switching, dimming, blinds and scenes, as described in the basic listing.",
+      "bestFor": [
+        "Scene and multi-function wall control",
+        "Reducing separate switches"
+      ],
+      "notFor": [
+        "Standalone mains switching",
+        "Unconfirmed frame/finish"
+      ]
+    },
+    "strengths": [
+      "Part of Hager KNX range",
+      "Six-button KNX push-button sensor",
+      "Professional building-automation integration"
+    ],
+    "considerations": [
+      "Wired KNX and ETS/professional configuration required",
+      "Regional voltage/load checks required",
+      "Exact channel/load data must be confirmed for the variant"
+    ],
+    "faqs": [
+      {
+        "question": "Does it switch mains directly?",
+        "answer": "No, it is a KNX sensor sending telegrams to actuators."
+      },
+      {
+        "question": "Labelling/LEDs?",
+        "answer": "Unknown from verified summary; confirm for the exact variant."
+      },
+      {
+        "question": "Frame included?",
+        "answer": "Unknown; confirm design range parts before purchase."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "WHT406"
+      },
+      {
+        "label": "Function",
+        "value": "Six-button KNX push-button sensor"
+      },
+      {
+        "label": "Bus",
+        "value": "KNX (wired TP unless stated otherwise)"
+      },
+      {
+        "label": "Configuration",
+        "value": "ETS and/or manufacturer easy tooling as stated for the exact variant; verify before purchase"
+      },
+      {
+        "label": "Mounting",
+        "value": "As stated for the exact variant (DIN rail or flush/wall)"
+      },
+      {
+        "label": "Supply",
+        "value": "KNX bus and/or mains as stated for the exact variant; regional voltage must be checked"
+      },
+      {
+        "label": "Ecosystem compatibility",
+        "value": "Unknown beyond the manufacturer/KNX system unless evidenced"
+      },
+      {
+        "label": "Buttons",
+        "value": "Six (basic listing)"
+      },
+      {
+        "label": "Functions",
+        "value": "Switching, dimming, blinds, scenes (basic listing)"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hager official website",
+        "url": "https://hager.com/uk",
+        "official": true
+      },
+      {
+        "title": "Hager domovea official page",
+        "url": "https://hager.com/en-tr/solutions/connected-homes/domovea",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://assets.sc.hager.com/en-tr/-/media/project/hagerdeep/turkey/hager/turkey/002-solutions/aplication-field-connected-homes/product-page-domovea/square_domovea_hager.jpg?w=800&hash=9C2FF8ABC22C51BC7CFC0931408F38F0",
+      "alt": "Hager connected-home range image (illustrative, not the exact model)",
+      "sourceUrl": "https://hager.com/en-tr/solutions/connected-homes/domovea"
+    }
+  },
+  {
+    "slug": "hager-knx-dali-gateway-tya670w",
+    "title": "Hager KNX DALI Gateway TYA670W",
+    "brandSlug": "hager",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "TYA670W",
+    "summary": "We recommend the TYA670W as our pick where KNX must control DALI luminaires with tunable-white support, because the basic listing describes a KNX-to-DALI gateway with tunable white and Hager states its KNX DALI gateway adjusts colour temperature and brightness dynamically. We would choose phase dimming only for confirmed dimmable mains loads, not DALI fittings.",
+    "ecosystems": [],
+    "protocols": [
+      "KNX TP",
+      "DALI"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Wired KNX bus wiring, KNX power supply and professional ETS/easy configuration by a qualified installer are required; regional voltage, bus topology and exact application program must be checked before purchase. Third-party voice/platform compatibility beyond the manufacturer system is Unknown unless the exact integration is evidenced. DALI bus wiring, DALI power supply/ballast compatibility, addressing/grouping, tunable-white device type and exact channel/device count for TYA670W are Unknown from the summary and must be confirmed. DALI is not mains phase dimming. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified KNX/DALI installer; ETS configuration",
+      "DALI bus wiring and compatible DALI drivers/luminaires",
+      "Confirm gateway channels, device count and tunable-white support for exact variant"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for KNX control of designed DALI lighting",
+      "recommendation": "We recommend the TYA670W as our pick where KNX must control DALI luminaires with tunable-white support, because the basic listing describes a KNX-to-DALI gateway with tunable white and Hager states its KNX DALI gateway adjusts colour temperature and brightness dynamically.",
+      "bestFor": [
+        "Designed DALI lighting on KNX",
+        "Tunable-white scenes"
+      ],
+      "notFor": [
+        "Phase-dimmable mains lamps only",
+        "Unconfirmed DALI driver compatibility"
+      ]
+    },
+    "strengths": [
+      "KNX-to-DALI gateway with tunable white (basic listing)",
+      "Dynamic colour-temperature/brightness stated by Hager for its DALI gateway"
+    ],
+    "considerations": [
+      "DALI design and addressing required",
+      "Exact capacity Unknown from summary",
+      "Professional commissioning"
+    ],
+    "faqs": [
+      {
+        "question": "DALI or phase dimming?",
+        "answer": "This gateway is for DALI drivers; do not use it to phase-dim mains lamps."
+      },
+      {
+        "question": "How many luminaires?",
+        "answer": "Unknown for this exact reference from verified summary; confirm before design."
+      },
+      {
+        "question": "Tunable white?",
+        "answer": "Stated in the basic listing; exact DALI device-type support must be confirmed."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "TYA670W"
+      },
+      {
+        "label": "Function",
+        "value": "KNX-to-DALI gateway with tunable-white support"
+      },
+      {
+        "label": "Bus",
+        "value": "KNX (wired TP unless stated otherwise)"
+      },
+      {
+        "label": "Configuration",
+        "value": "ETS and/or manufacturer easy tooling as stated for the exact variant; verify before purchase"
+      },
+      {
+        "label": "Mounting",
+        "value": "As stated for the exact variant (DIN rail or flush/wall)"
+      },
+      {
+        "label": "Supply",
+        "value": "KNX bus and/or mains as stated for the exact variant; regional voltage must be checked"
+      },
+      {
+        "label": "Ecosystem compatibility",
+        "value": "Unknown beyond the manufacturer/KNX system unless evidenced"
+      },
+      {
+        "label": "DALI capacity",
+        "value": "Not stated in verified official summary; confirm before purchase"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hager office solutions (KNX DALI gateway)",
+        "url": "https://hager.com/middle-east/solutions/office",
+        "official": true
+      },
+      {
+        "title": "Hager official website",
+        "url": "https://hager.com/uk",
+        "official": true
+      },
+      {
+        "title": "Hager domovea official page",
+        "url": "https://hager.com/en-tr/solutions/connected-homes/domovea",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://assets.sc.hager.com/en-tr/-/media/project/hagerdeep/turkey/hager/turkey/002-solutions/aplication-field-connected-homes/product-page-domovea/square_domovea_hager.jpg?w=800&hash=9C2FF8ABC22C51BC7CFC0931408F38F0",
+      "alt": "Hager connected-home range image (illustrative, not the exact model)",
+      "sourceUrl": "https://hager.com/en-tr/solutions/connected-homes/domovea"
+    }
+  },
+  {
+    "slug": "hager-flow-energy-manager-xem470",
+    "title": "Hager flow Energy Manager XEM470",
+    "brandSlug": "hager",
+    "productTypeSlug": "energy-monitor",
+    "modelNumber": "XEM470",
+    "summary": "We recommend the XEM470 as our pick only as the coordinator inside a designed Hager flow system, because the basic listing describes it coordinating PV, battery, charging and metering. We would not choose it as a standalone plug-in energy monitor; its value depends on compatible Hager flow components and professional meter-cabinet installation.",
+    "ecosystems": [],
+    "protocols": [
+      "Ethernet/IP (to confirm for exact variant)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Compatibility with specific inverters, batteries, wallboxes, meters, tariffs and third-party platforms is Unknown unless evidenced for the exact firmware/region. Meter-cabinet work, current transformers, phase arrangement and regional grid rules need a qualified electrician; hub/cloud dependence must be confirmed. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified electrician; meter-cabinet/DIN-rail installation",
+      "Compatible Hager flow PV/battery/charging/metering components",
+      "Network connection and flow account/app as applicable"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick as the coordinator in a Hager flow energy system",
+      "recommendation": "We recommend the XEM470 as our pick only as the coordinator inside a designed Hager flow system, because the basic listing describes it coordinating PV, battery, charging and metering.",
+      "bestFor": [
+        "Coordinating PV, battery and EV charging",
+        "Hager flow system designs"
+      ],
+      "notFor": [
+        "Standalone energy monitoring only",
+        "Unconfirmed third-party inverter/battery pairing"
+      ]
+    },
+    "strengths": [
+      "Coordinates PV, battery, charging and metering (basic listing)",
+      "System-level energy management"
+    ],
+    "considerations": [
+      "Professional electrical installation",
+      "Component compatibility must be evidenced",
+      "Cloud/hub dependence to confirm"
+    ],
+    "faqs": [
+      {
+        "question": "Is it just a meter?",
+        "answer": "No, it is described as an energy management controller coordinating system components."
+      },
+      {
+        "question": "Works with my inverter?",
+        "answer": "Unknown until exact make/model/firmware compatibility is evidenced."
+      },
+      {
+        "question": "DIY?",
+        "answer": "No: meter-cabinet and current-transformer work needs a qualified electrician."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "XEM470"
+      },
+      {
+        "label": "Function",
+        "value": "flow Energy Management Controller"
+      },
+      {
+        "label": "System",
+        "value": "Hager flow: PV, battery, charging, metering coordination"
+      },
+      {
+        "label": "Mounting",
+        "value": "Meter cabinet/DIN rail (system design to confirm)"
+      },
+      {
+        "label": "Interfaces",
+        "value": "Not stated in verified official summary; confirm LAN/RS485 etc. for exact variant"
+      },
+      {
+        "label": "Supply",
+        "value": "Regional mains; exact voltage to confirm"
+      },
+      {
+        "label": "Ecosystem compatibility",
+        "value": "Unknown beyond Hager flow unless evidenced"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hager residential energy management",
+        "url": "https://hager.com/global/en/our-business/residential-business",
+        "official": true
+      },
+      {
+        "title": "Hager official website",
+        "url": "https://hager.com/uk",
+        "official": true
+      },
+      {
+        "title": "Hager domovea official page",
+        "url": "https://hager.com/en-tr/solutions/connected-homes/domovea",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://assets.sc.hager.com/global/en/-/media/project/hagerdeep/hagercorporate/hager/global/technologies-and-innovation/our-business/residential/hager_charger_phone_rgb_1080x1080.jpg?w=800&hash=052726CC5D858C5A7DDC55208B4E27D5",
+      "alt": "Hager home energy and EV charging range image (illustrative, not the exact model)",
+      "sourceUrl": "https://hager.com/global/en/our-business/residential-business"
+    }
+  },
+  {
+    "slug": "hager-witty-solar-ev-charging-station",
+    "title": "Hager witty solar EV Charging Station",
+    "brandSlug": "hager",
+    "productTypeSlug": "home-automation-device",
+    "modelNumber": "witty solar",
+    "summary": "We would choose a Hager witty solar charging station only once the exact variant is confirmed, because Hager's witty brochure describes Type 2 Mode 3 charging up to 22 kW (3-phase), 6-32 A rated current and integrated 6 mA DC fault detection in the range, while the listing itself warns exact variant and installation checks are required. Without the reference, cable/socket, phases and flow integration are Unknown, so our stance is insufficient-evidence as named.",
+    "ecosystems": [],
+    "protocols": [
+      "Type 2 Mode 3 EV charging"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "EV charging needs a qualified electrician, dedicated circuit, load assessment, earthing/RCD arrangement under local code, phase/voltage confirmation and vehicle connector check. Solar/flow optimisation depends on compatible Hager flow components and metering; third-party platform compatibility is Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified EV-charging electrician; load and earthing assessment",
+      "Exact witty variant, phase supply and Type 2 vehicle compatibility",
+      "Hager flow components/metering if solar optimisation is required"
+    ],
+    "verdict": {
+      "stance": "insufficient-evidence",
+      "headline": "Exact witty variant must be confirmed before specifying",
+      "recommendation": "We would choose a Hager witty solar charging station only once the exact variant is confirmed, because Hager's witty brochure describes Type 2 Mode 3 charging up to 22 kW (3-phase), 6-32 A rated current and integrated 6 mA DC fault detection in the range, while the listing itself warns exact variant and installation checks are required.",
+      "bestFor": [
+        "Solar-aware home charging in a Hager flow system",
+        "Up to 22 kW range capability where supply allows"
+      ],
+      "notFor": [
+        "Buying without exact variant reference",
+        "Single-phase homes expecting 22 kW",
+        "DIY installation"
+      ]
+    },
+    "strengths": [
+      "Type 2 Mode 3, up to 22 kW in witty range brochure",
+      "Integrated DC fault detection described in range brochure"
+    ],
+    "considerations": [
+      "Exact variant not named",
+      "Professional installation and local-code checks",
+      "Flow integration must be evidenced"
+    ],
+    "faqs": [
+      {
+        "question": "22 kW at home?",
+        "answer": "Only with suitable 3-phase supply, circuit and vehicle; many homes will charge slower."
+      },
+      {
+        "question": "Socket or tethered?",
+        "answer": "Unknown for the unnamed variant; confirm reference before purchase."
+      },
+      {
+        "question": "Solar charging alone?",
+        "answer": "Solar optimisation depends on the wider flow/metering system, not the wallbox alone."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "witty solar (exact variant not stated)"
+      },
+      {
+        "label": "Connector",
+        "value": "Type 2 socket described in witty range brochure"
+      },
+      {
+        "label": "Charging mode",
+        "value": "Mode 3 (DIN EN 61851) described in range brochure"
+      },
+      {
+        "label": "Rated current",
+        "value": "6-32 A (1/3-phase) described in range brochure"
+      },
+      {
+        "label": "Charging capacity",
+        "value": "1.4-22 kW described in range brochure"
+      },
+      {
+        "label": "Protection",
+        "value": "Integrated 6 mA DC fault detection described; RCD arrangement per local code"
+      },
+      {
+        "label": "Ecosystem compatibility",
+        "value": "Unknown beyond Hager flow unless evidenced"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hager witty range brochure",
+        "url": "https://assets.sc.hager.com/gr/-/media/project/hagerdeep/shared/documents/pdf/evcs-brochures/hager-brochure-witty-family-cme-en-10-2022-web.pdf?la=el-gr",
+        "official": true
+      },
+      {
+        "title": "Hager official website",
+        "url": "https://hager.com/uk",
+        "official": true
+      },
+      {
+        "title": "Hager domovea official page",
+        "url": "https://hager.com/en-tr/solutions/connected-homes/domovea",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://assets.sc.hager.com/global/en/-/media/project/hagerdeep/hagercorporate/hager/global/technologies-and-innovation/our-business/residential/hager_charger_phone_rgb_1080x1080.jpg?w=800&hash=052726CC5D858C5A7DDC55208B4E27D5",
+      "alt": "Hager home energy and EV charging range image (illustrative, not the exact model)",
+      "sourceUrl": "https://hager.com/global/en/our-business/residential-business"
+    }
+  }
+]

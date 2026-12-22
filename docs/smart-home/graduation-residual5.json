@@ -1,0 +1,622 @@
+[
+  {
+    "slug": "yolink-water-leak-sensor-4",
+    "title": "YoLink Water Leak Sensor 4",
+    "brandSlug": "yolink",
+    "productTypeSlug": "leak-detector",
+    "modelNumber": "YS7906",
+    "summary": "We recommend the Water Leak Sensor 4 as our pick for a single indoor leak point where a local sounder plus phone alerts matter, because YoLink documents top electrodes for drips, bottom electrodes for pooling water, a configurable low-temperature freeze warning, IP66 housing and a 5+ year rating on two AAA batteries. We would choose a rope or probe model instead where water may appear along a run or away from where the body can sit.",
+    "ecosystems": [
+      "alexa"
+    ],
+    "protocols": [
+      "LoRa (YoLink protocol)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "A YoLink hub with power and internet is required for app alerts and full functionality; the sensor does not connect directly to Wi-Fi. It uses YoLink's LoRa-based protocol to a compatible YoLink hub, not standard LoRaWAN, Zigbee or Z-Wave, and the region variant (the manual checked is YS7906-UC) must match the hub and country rules, otherwise compatibility is Unknown. YoLink documents Alexa routines (the sensor appears as a contact sensor) and IFTTT; Google Home and Apple Home for this exact model are Unknown in the official sources checked, so do not borrow them from the basic listing. Indoor use only, away from continuous or frequent submersion despite the IP66 rating. It does not shut off water alone: automatic shutoff needs a compatible valve paired and tested in advance, including Control-D2D where supported. Sounder volume in decibels is not stated in the official sources checked and is Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible YoLink hub online for app alerts",
+      "Indoor placement where drips or pooling water will reach the top or bottom electrodes",
+      "2 AAA alkaline batteries (installed)",
+      "Sounder and low-temperature warning configured in the YoLink app",
+      "Optional compatible valve paired and tested for automatic shutoff"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our audible single-point leak pick, hub required",
+      "recommendation": "We recommend it for water heaters, under-sink and appliance points in a YoLink home where a local sounder matters. We would not choose it without a hub, outdoors, or where a rope/probe must cover a wider area.",
+      "bestFor": [
+        "Drips from above plus pooling water below",
+        "Local sounder plus app alerts",
+        "Freeze warning and long battery rating"
+      ],
+      "notFor": [
+        "No YoLink hub",
+        "Outdoor or frequently submerged placement",
+        "Rope-length or remote-probe coverage"
+      ]
+    },
+    "strengths": [
+      "Top and bottom water electrodes stated by YoLink",
+      "Built-in sounder when enabled",
+      "Configurable low-temperature freeze warning",
+      "IP66 housing; 5+ years on 2 AAA stated by YoLink"
+    ],
+    "considerations": [
+      "Hub and internet required for remote alerts",
+      "Covers only where water reaches the body",
+      "Google Home/Apple Home exact-model support Unknown"
+    ],
+    "faqs": [
+      {
+        "question": "Does it work without a YoLink hub?",
+        "answer": "Not for app alerts or full functionality. YoLink states a hub is required and the sensor does not connect directly to Wi-Fi; supported Control-D2D pairing is for a defined local action with a compatible responder."
+      },
+      {
+        "question": "Does it shut off the water by itself?",
+        "answer": "No. Add a compatible valve, pair it in advance and test the response before relying on it."
+      },
+      {
+        "question": "How long do the batteries last?",
+        "answer": "YoLink rates Sensor 4 at 5+ years on two replaceable AAA batteries; actual life depends on signal and environment."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "YS7906 (manual checked: YS7906-UC)"
+      },
+      {
+        "label": "Detection",
+        "value": "Top electrodes for drips; bottom electrodes for pooling water"
+      },
+      {
+        "label": "Alarm",
+        "value": "Built-in sounder when enabled; decibel rating not stated officially"
+      },
+      {
+        "label": "Temperature",
+        "value": "Configurable low-temperature freeze warning"
+      },
+      {
+        "label": "Power",
+        "value": "2 AAA alkaline batteries; 5+ years stated by YoLink"
+      },
+      {
+        "label": "Ingress rating",
+        "value": "IP66; indoor use, avoid frequent submersion"
+      },
+      {
+        "label": "Dimensions",
+        "value": "62 x 62 x 28 mm (2.44 x 2.44 x 1.10 in)"
+      },
+      {
+        "label": "Operating range",
+        "value": "0-50°C (32-122°F); up to 100% RH non-condensing"
+      },
+      {
+        "label": "Hub",
+        "value": "YoLink hub required for app alerts"
+      }
+    ],
+    "sources": [
+      {
+        "title": "YoLink Water Leak Sensor 4 official product page",
+        "url": "https://shop.yosmart.com/products/ys7906?variant=44798343708923",
+        "official": true
+      },
+      {
+        "title": "YoLink Water Leak Sensor 4 YS7906-UC official manual",
+        "url": "https://www.yosmart.com/help/docs/products/YS7906-UC/YS7906-UC_instruction.pdf",
+        "official": true
+      },
+      {
+        "title": "YoLink Smart Water Solutions official comparison",
+        "url": "https://shop.yosmart.com/pages/yolink-smart-water-solutions",
+        "official": true
+      },
+      {
+        "title": "YoLink how the system works official page",
+        "url": "https://shop.yosmart.com/pages/explore-home-page",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://shop.yosmart.com/cdn/shop/t/50/assets/yolink-aplus-sensor4-contacts-v1.webp?v=72913569933261610881794469027",
+      "alt": "Exploded YoLink Water Leak Sensor 4 showing upper and lower water contacts",
+      "sourceUrl": "https://shop.yosmart.com/products/ys7906?variant=44798343708923"
+    }
+  },
+  {
+    "slug": "feit-electric-indoor-smart-wifi-plug",
+    "title": "Feit Electric Indoor Smart Wi-Fi Plug",
+    "brandSlug": "feit-electric",
+    "productTypeSlug": "smart-plug",
+    "modelNumber": "PLUG/WIFI",
+    "summary": "We recommend this plug as our pick for simple indoor on/off scheduling of lamps and small appliances in the Feit app, because Feit states app power, groups and schedules plus Alexa or Google Assistant voice control with no hub over 2.4 GHz Wi-Fi. We would choose a plug with an officially stated load rating and energy monitoring instead for heaters or any heavy or continuous load, because the official spec sheet checked does not state amps or watts for this model.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi 2.4 GHz"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "This is the 120V North American indoor model (the official spec sheet checked is the 3-pack PLUG/WIFI/3); the regional plug type must match and it is not a voltage converter. It connects directly to 2.4 GHz Wi-Fi with no hub and is on/off only, not dimmable, so do not use it to dim lights. Maximum amps/watts and motor-load limits are not stated on the official spec sheet or help pages checked and are Unknown: verify the rating printed on the exact plug/pack before connecting heaters, motors or continuous loads, and do not borrow ratings from other Feit plugs. Matter, Apple Home and SmartThings for this exact model are Unknown; Feit states those are supported on select products only. The connected device must be left switched on for the plug to control it. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "120V indoor outlet matching the regional plug type",
+      "2.4 GHz Wi-Fi network (not 5 GHz)",
+      "Feit Electric app account",
+      "Load rating verified from the exact plug/pack before heavy loads",
+      "Connected device left switched on"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our simple indoor scheduling pick, load rating to verify",
+      "recommendation": "We recommend it for lamps and small appliances where schedules, groups and voice control are the job. We would not choose it for heavy, motor or continuous loads until the exact rating is verified, or where energy monitoring or Matter is required.",
+      "bestFor": [
+        "Lamp and small-appliance schedules",
+        "Alexa/Google voice control, no hub",
+        "Groups in the Feit app"
+      ],
+      "notFor": [
+        "Heavy or continuous loads with rating unverified",
+        "Dimming",
+        "Outdoor or 240V use"
+      ]
+    },
+    "strengths": [
+      "App on/off, groups and schedules stated by Feit",
+      "Alexa and Google Assistant voice control",
+      "No hub; direct 2.4 GHz Wi-Fi",
+      "Compact body on the official spec sheet"
+    ],
+    "considerations": [
+      "Amps/watts not stated on official sources checked",
+      "On/off only; not dimmable",
+      "Matter/HomeKit exact-model support Unknown"
+    ],
+    "faqs": [
+      {
+        "question": "What load can it handle?",
+        "answer": "Unknown from the official spec sheet and help pages checked, which do not state amps or watts. Verify the rating on the exact plug/pack before connecting heaters or large appliances."
+      },
+      {
+        "question": "Does it need a hub?",
+        "answer": "No. Feit states direct 2.4 GHz Wi-Fi control through the Feit Electric app, with Alexa or Google Assistant voice control."
+      },
+      {
+        "question": "Can it dim a lamp?",
+        "answer": "No. Feit lists it as not dimmable; it switches power on and off only."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "PLUG/WIFI (official spec sheet checked: 3-pack PLUG/WIFI/3)"
+      },
+      {
+        "label": "Voltage",
+        "value": "120V"
+      },
+      {
+        "label": "Load rating",
+        "value": "Not stated on official spec sheet checked; verify exact pack"
+      },
+      {
+        "label": "Control",
+        "value": "On/off, groups and schedules in Feit app; Alexa/Google voice"
+      },
+      {
+        "label": "Dimmable",
+        "value": "No"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "2.4 GHz, no hub"
+      },
+      {
+        "label": "Location rating",
+        "value": "Damp; indoor smart wall plug"
+      },
+      {
+        "label": "Dimensions",
+        "value": "1.9 x 2.6 x 1.4 in (3-pack spec sheet)"
+      },
+      {
+        "label": "Warranty",
+        "value": "1 year stated on spec sheet"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Feit Electric Indoor Smart Wall Plug 3-pack official spec sheet",
+        "url": "https://appshopfy.feit.com/storage/files/pdfs/PLUG-WIFI-3_SpecSheet.pdf",
+        "official": true
+      },
+      {
+        "title": "Feit Electric connecting the Smart Indoor Plug official help",
+        "url": "https://help.feit.com/hc/en-us/articles/5019366376215-Connecting-the-Smart-Indoor-Plug-or-Wall-Strip-using-the-Feit-Electric-App",
+        "official": true
+      },
+      {
+        "title": "Feit Electric app official page",
+        "url": "https://www.feit.com/pages/feit-app",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.feit.com/cdn/shop/files/feit-app-remove-control.jpg?v=1775587663&width=900",
+      "alt": "Feit Electric app remote control image (exact plug product image not exposed on official pages checked)",
+      "sourceUrl": "https://www.feit.com/pages/feit-app"
+    }
+  },
+  {
+    "slug": "wiz-spot-50w-par16-gu10",
+    "title": "WiZ Spot 50W PAR16 GU10",
+    "brandSlug": "wiz",
+    "productTypeSlug": "smart-bulb",
+    "modelNumber": "8720169076761",
+    "summary": "We recommend the WiZ Spot as our pick for GU10 downlights where full colour plus tunable white and Matter control matter, because WiZ states up to 345 lumens, a 36-degree beam, 16 million colours and Matter certification for Google Home, Alexa, Apple Home or another Matter platform, with no hub. We would choose a brighter lamp instead where a single spot must light a whole room, and check the exact regional variant first because other Spot 50W PAR16 GU10 variants are tunable-white only or differ in output.",
+    "ecosystems": [
+      "matter",
+      "alexa",
+      "google-home",
+      "apple-home"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Matter"
+    ],
+    "countriesAvailable": [
+      "GB"
+    ],
+    "compatibilityNotes": "This profile is the GB full-colour Matter variant 8720169076761; WiZ sells other Spot 50W PAR16 GU10 variants (including tunable-white-only and a 400-lumen frosted variant) under the same name, so the exact code on the pack decides colour, output and Matter support, and an unmatched variant is Unknown. It needs a GU10 socket in an indoor fixture and constant power for app/voice/Matter control; compatibility with a wall dimmer switch is not stated on the official page checked and is Unknown, so do not assume dimmer use. Wattage, voltage and colour-temperature range are not stated on the official GB page checked and are Unknown; verify them on the exact pack for the region. Matter control needs a compatible Matter platform/controller; WiZ app control uses existing Wi-Fi with no hub. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Indoor GU10 fixture with constant power",
+      "Existing Wi-Fi network and WiZ app, or a Matter platform/controller",
+      "Exact variant code 8720169076761 verified for full colour and Matter",
+      "Wall-dimmer compatibility verified before any dimmer use"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our Matter colour pick for GU10 downlights",
+      "recommendation": "We recommend it for accent and downlight colour scenes in a Matter home. We would not choose it as a room's only light source at 345 lumens, or buy a same-name variant without checking the code.",
+      "bestFor": [
+        "GU10 downlight colour scenes",
+        "Matter control across major platforms",
+        "No-hub Wi-Fi setup"
+      ],
+      "notFor": [
+        "Sole room lighting",
+        "Non-GU10 fixtures",
+        "Unverified same-name variants"
+      ]
+    },
+    "strengths": [
+      "Full colour plus tunable white stated by WiZ",
+      "Matter-certified on this variant",
+      "Up to 345 lumens, 36-degree beam",
+      "Clear glass PAR16 GU10 form"
+    ],
+    "considerations": [
+      "Same-name variants differ; check exact code",
+      "345 lumens is accent-level output",
+      "Wattage/voltage/dimmer use not stated on official page checked"
+    ],
+    "faqs": [
+      {
+        "question": "Is every WiZ Spot 50W PAR16 GU10 the same?",
+        "answer": "No. WiZ lists tunable-white-only and different-output variants under the same name. This profile is the GB full-colour Matter variant 8720169076761; verify the code on the pack."
+      },
+      {
+        "question": "Does it need a hub?",
+        "answer": "No hub is required for WiZ app control over existing Wi-Fi. Matter control needs a compatible Matter platform/controller."
+      },
+      {
+        "question": "Can I use it on a wall dimmer?",
+        "answer": "Unknown from the official page checked. Keep constant power for smart control and verify dimmer compatibility for the exact variant before dimmer use."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Spot 50W PAR16 GU10, GB variant 8720169076761"
+      },
+      {
+        "label": "Socket / shape",
+        "value": "GU10 / PAR16, clear glass"
+      },
+      {
+        "label": "Output",
+        "value": "Up to 345 lumens stated"
+      },
+      {
+        "label": "Beam angle",
+        "value": "36 degrees stated"
+      },
+      {
+        "label": "Light",
+        "value": "Full colour (16 million colours) plus tunable white"
+      },
+      {
+        "label": "Control",
+        "value": "WiZ app, voice, WiZ remote or Matter platform"
+      },
+      {
+        "label": "Hub",
+        "value": "None required for Wi-Fi app control"
+      },
+      {
+        "label": "Intended use",
+        "value": "Indoor"
+      },
+      {
+        "label": "Power / voltage",
+        "value": "Not stated on official GB page checked; verify exact pack"
+      }
+    ],
+    "sources": [
+      {
+        "title": "WiZ Spot 50W PAR16 GU10 GB official product page",
+        "url": "https://www.wizconnected.com/en-gb/p/modern-bulb-spot-50-w-par16-gu10/8720169076761",
+        "official": true
+      },
+      {
+        "title": "WiZ Spot 50W PAR16 GU10 tunable-white variant official page (contrast)",
+        "url": "https://www.wizconnected.com/en-sg/p/modern-bulb-spot-50w-par16-gu10/8720169076747",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.assets.signify.com/is/image/Signify/8720169076761-WiZ-Wifi-BLE-50W-GU10-Glass-922-65-RGB-1PF-6-RTP_01?wid=1280&hei=960&qlt=82",
+      "alt": "WiZ Spot 50W PAR16 GU10 full-colour smart spot, front view",
+      "sourceUrl": "https://www.wizconnected.com/en-gb/p/modern-bulb-spot-50-w-par16-gu10/8720169076761"
+    }
+  },
+  {
+    "slug": "treatlife-ds02-3-way-smart-dimmer-switch",
+    "title": "Treatlife DS02 3-Way Smart Dimmer Switch",
+    "brandSlug": "treatlife",
+    "productTypeSlug": "smart-dimmer",
+    "modelNumber": "DS02",
+    "summary": "We recommend the DS02 as our pick for dimming a light controlled from two locations where neutral and ground are confirmed, because Treatlife states 1-100% button or app dimming, single-pole or 3-way use with a traditional switch at the other location, and no hub over 2.4 GHz Wi-Fi. We would choose another model where there is no neutral, where both ends must be smart, or for fan, outlet, appliance or smart-bulb loads; the DS02 is not the single-pole DS02S.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi 2.4 GHz"
+    ],
+    "countriesAvailable": [
+      "US"
+    ],
+    "compatibilityNotes": "Treatlife states the DS02 is installed at the line/input end of a 3-way circuit (usually near the panel) with a traditional ordinary 3-way switch at the other location, and a neutral wire is required; Treatlife products also require ground and a 120V circuit, not 240V, indoor use only. Verify neutral, ground, line and load in the actual box with power isolated, ideally by a qualified electrician; wire colour alone is not proof. The official title rating is 400W, but the maximum for dimmable LED/CFL and the minimum load are not stated on the official DS02 page checked and are Unknown, so verify the exact pack/manual and use only dimmable bulbs within it; do not borrow load figures from the DS02S or DS01C. Treatlife dimmers are not for switch-controlled outlets, fans, appliances or smart lights. App control is via the Smart Life app over 2.4 GHz Wi-Fi with no hub, so do not assume local-only control; Alexa/Google are stated for Treatlife smart switches generally, so confirm them on the exact pack, and exact-model Matter/HomeKit are Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Confirmed neutral and ground; 120V indoor circuit, not 240V",
+      "Line/input-end switch box for 3-way use; traditional 3-way switch at the other location",
+      "Dimmable lighting load within the exact pack rating (400W title rating)",
+      "2.4 GHz Wi-Fi and Smart Life app account",
+      "No fan, outlet, appliance or smart-bulb load"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our 3-way dimming pick, neutral and line-end permitting",
+      "recommendation": "We recommend it where one smart dimmer plus the existing traditional switch solves a hallway or stairway. We would not choose it without neutral/ground, at the wrong end of the circuit, or for any non-lighting load.",
+      "bestFor": [
+        "Two-location dimmable lighting",
+        "1-100% button or app dimming",
+        "Keeping the existing traditional companion switch"
+      ],
+      "notFor": [
+        "No neutral/ground or 240V",
+        "Both ends smart",
+        "Fans, outlets, appliances, smart bulbs"
+      ]
+    },
+    "strengths": [
+      "Single-pole or 3-way use stated by Treatlife",
+      "1-100% dimming by button or app",
+      "No hub; 2.4 GHz Wi-Fi",
+      "Group control and device sharing stated"
+    ],
+    "considerations": [
+      "Neutral, ground and line-end placement required",
+      "LED/CFL maximum and minimum load Unknown officially",
+      "App-cloud dependence; Matter/HomeKit Unknown"
+    ],
+    "faqs": [
+      {
+        "question": "Is the DS02 the same as the DS02S?",
+        "answer": "No. The DS02 is the 3-way dimmer; the DS02S is a single-pole dimmer with plus/minus buttons and is not a 3-way substitute."
+      },
+      {
+        "question": "Do both switches need to be smart?",
+        "answer": "No. Treatlife states the DS02 works with a traditional ordinary 3-way switch at the other location and is installed at the line/input end."
+      },
+      {
+        "question": "What LED load can it dim?",
+        "answer": "Unknown from the official DS02 page checked, which gives a 400W title rating without an LED/CFL maximum. Verify the exact pack/manual before buying for LED loads."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "DS02"
+      },
+      {
+        "label": "Circuit",
+        "value": "Single-pole or 3-way; traditional switch at other 3-way location"
+      },
+      {
+        "label": "Dimming",
+        "value": "1-100% by button or app stated"
+      },
+      {
+        "label": "Load rating",
+        "value": "400W in official title; LED/CFL maximum not stated on page checked"
+      },
+      {
+        "label": "Voltage",
+        "value": "120V only; not 240V"
+      },
+      {
+        "label": "Wiring",
+        "value": "Neutral and ground required; line/input end for 3-way"
+      },
+      {
+        "label": "Wi-Fi / app",
+        "value": "2.4 GHz, Smart Life app, no hub"
+      },
+      {
+        "label": "Location",
+        "value": "Indoor"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Treatlife DS02 3-Way Smart Dimmer official product page",
+        "url": "https://www.treatlife.tech/products/treatlife-3-way-smart-dimmer-switch",
+        "official": true
+      },
+      {
+        "title": "Treatlife compatibility with your house official page",
+        "url": "https://www.treatlife.tech/pages/compatibility-with-your-house",
+        "official": true
+      },
+      {
+        "title": "Treatlife smart dimmer switch collection official page",
+        "url": "https://www.treatlife.tech/collections/smart-dimmer-switch",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://cdn.shopify.com/s/files/1/0246/5601/9501/files/choosing-smart-home_1200x.webp?v=1685698423",
+      "alt": "Treatlife smart dimmer guide image (exact DS02 product image not exposed on official page checked)",
+      "sourceUrl": "https://www.treatlife.tech/blogs/buyers-guide/choosing-the-right-smart-home-device-guide"
+    }
+  },
+  {
+    "slug": "emporia-smart-plug",
+    "title": "Emporia Smart Plug",
+    "brandSlug": "emporia",
+    "productTypeSlug": "smart-plug",
+    "modelNumber": "Smart Plug",
+    "summary": "We recommend the Emporia Smart Plug as our pick where per-appliance energy monitoring is the point, because Emporia states real-time device-level tracking in its app, schedules and Alexa or Google voice control over 2.4 GHz Wi-Fi, with deeper automation when paired with a Vue monitor. We would choose a higher-continuous-rated plug instead for sustained heavy loads, because Emporia limits this plug to 10A continuous despite a 15A peak figure.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi 2.4 GHz"
+    ],
+    "countriesAvailable": [
+      "US",
+      "GB"
+    ],
+    "compatibilityNotes": "Buy the exact regional variant: Emporia states 120V for North America and 240V for EU/UK outlets, and the technical specification checked (1800W at 120V, 15A peak for up to 1 hour/day, 10A maximum continuous) is the North American rating, so UK/EU load limits for the exact variant must be verified and are otherwise Unknown. The 10A continuous limit is the figure that decides sustained loads such as heaters; do not plan around the 15A peak. It connects over 2.4 GHz Wi-Fi to the Emporia app with Alexa/Google voice control; Matter and Apple Home for this exact model are Unknown in the official sources checked. Whole-home automation features such as peak-demand or excess-solar response need a paired Vue Energy Monitor and are not provided by the plug alone. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Exact regional variant for the outlet voltage and plug type",
+      "2.4 GHz Wi-Fi and Emporia app account",
+      "Connected load within 10A continuous (North American rating checked)",
+      "Optional Vue Energy Monitor for whole-home automation"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our per-appliance energy-monitoring pick, within 10A continuous",
+      "recommendation": "We recommend it for finding standby and appliance energy use and scheduling within its continuous limit, especially alongside a Vue. We would not choose it for sustained loads above 10A continuous or as a standalone whole-home automation system.",
+      "bestFor": [
+        "Per-appliance real-time energy tracking",
+        "Schedules and Alexa/Google voice control",
+        "Pairing with a Vue monitor"
+      ],
+      "notFor": [
+        "Sustained loads above 10A continuous",
+        "Wrong regional variant",
+        "Matter/Apple Home control"
+      ]
+    },
+    "strengths": [
+      "Device-level energy monitoring in Emporia app",
+      "Schedules and remote on/off stated",
+      "Alexa and Google voice control",
+      "ETL certification stated by Emporia"
+    ],
+    "considerations": [
+      "10A continuous limit despite 15A peak figure",
+      "Regional variants differ; verify UK/EU rating",
+      "Vue needed for whole-home automation features"
+    ],
+    "faqs": [
+      {
+        "question": "Can it run a 15A load continuously?",
+        "answer": "No. Emporia states 15A is the peak load for up to 1 hour/day and 10A is the maximum continuous load on the North American specification checked."
+      },
+      {
+        "question": "Does it need a Vue monitor?",
+        "answer": "No for plug-level monitoring, schedules and voice control. A paired Vue unlocks whole-home automation features."
+      },
+      {
+        "question": "Is the UK version the same rating?",
+        "answer": "Emporia states a 240V EU/UK variant exists, but the detailed rating checked is the 120V North American one. Verify the exact regional variant's limits before buying."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Emporia Smart Plug (FCC ID 2AKBP-X10S stated)"
+      },
+      {
+        "label": "Monitoring",
+        "value": "Per-appliance energy use in Emporia app"
+      },
+      {
+        "label": "Wi-Fi",
+        "value": "2.4 GHz 802.11b/g/n"
+      },
+      {
+        "label": "Max power",
+        "value": "1800W at 120V (North American specification)"
+      },
+      {
+        "label": "Peak load",
+        "value": "15A for up to 1 hour/day stated"
+      },
+      {
+        "label": "Continuous load",
+        "value": "10A maximum stated"
+      },
+      {
+        "label": "Frequency",
+        "value": "50-60Hz"
+      },
+      {
+        "label": "Self-consumption",
+        "value": "1W stated"
+      },
+      {
+        "label": "Certification",
+        "value": "ETL certified by Intertek 5015249 stated"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Emporia Smart Plug official page",
+        "url": "https://www.emporiaenergy.com/emporia-smart-plug/",
+        "official": true
+      },
+      {
+        "title": "Emporia Energy Monitoring Smart Plug official shop page",
+        "url": "https://shop.emporiaenergy.com/products/emporia-smart-plug-home-energy-monitoring-outlets?variant=46166322381055&utm_medium=feed&utm_campaign=meta_catalog&utm_content=product_card",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://shop.emporiaenergy.com/cdn/shop/files/emporia-shopify-smart-plug-1pk-1000x1000-0625_66c488bb-000b-4cee-a28d-b61e665eb212.png?v=1752511057&width=1400",
+      "alt": "Emporia Energy Monitoring Smart Plug",
+      "sourceUrl": "https://shop.emporiaenergy.com/products/emporia-smart-plug-home-energy-monitoring-outlets?variant=46166322381055&utm_medium=feed&utm_campaign=meta_catalog&utm_content=product_card"
+    }
+  }
+]

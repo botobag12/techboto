@@ -1,0 +1,512 @@
+[
+  {
+    "slug": "keen-home-smart-bridge",
+    "title": "Keen Home Smart Bridge",
+    "brandSlug": "keen-home",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "Smart Bridge",
+    "summary": "We do not recommend buying the Keen Home Smart Bridge, because it is a legacy Zigbee bridge whose value depended on the Keen Cloud and app, recorded as concluding 20 March 2026. We would choose a currently supported vent/zoning system instead of building on a cloud-dependent legacy hub.",
+    "ecosystems": [
+      "zigbee"
+    ],
+    "protocols": [
+      "Zigbee (IEEE 802.15.4)",
+      "Ethernet"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "LEGACY WARNING: Keen Home cloud and app services were recorded in our basic listing as concluding 20 March 2026, so connected features must be treated as ended or ending unless Keen Home confirms otherwise in writing before purchase. Keen states the bridge contains a Zigbee radio, microcontroller, Ethernet jack and LED, plugs into the router, and translates between Smart Vents and Keen Cloud algorithms; it is designed solely for Smart Vents and future Keen products, not as a whole-home automation hub. It works exclusively with the Keen Home app, not Ecovent, and the two systems are not cross-compatible. Historical SmartThings/Iris/Nest/ecobee integrations cannot be assumed live after cloud conclusion; current compatibility is Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Keen Smart Vents and Keen Home app/cloud (legacy, see warning)",
+      "Ethernet connection to router",
+      "Verify service status with Keen Home before any purchase"
+    ],
+    "verdict": {
+      "stance": "not-recommended",
+      "headline": "Legacy cloud hub: do not buy",
+      "recommendation": "We recommend a currently supported zoning platform. We would not choose this bridge for a new or expanded system.",
+      "bestFor": [
+        "Existing Keen systems only, if services still operate"
+      ],
+      "notFor": [
+        "New purchases",
+        "Ecovent systems (not cross-compatible)",
+        "Whole-home automation hub duty"
+      ]
+    },
+    "strengths": [
+      "Zigbee-to-Ethernet translation for Keen vents stated",
+      "Designed specifically for Smart Vents"
+    ],
+    "considerations": [
+      "Cloud/app conclusion recorded 20 March 2026",
+      "Keen-app exclusive, not Ecovent",
+      "Historical integrations unverified today"
+    ],
+    "faqs": [
+      {
+        "question": "Will connected features keep working?",
+        "answer": "Treat them as ended/ending: our listing records cloud and app services concluding 20 March 2026; get written confirmation from Keen before relying on it."
+      },
+      {
+        "question": "Does it work with Ecovent?",
+        "answer": "No. Keen states Smart Bridge works exclusively on the Keen Home app and systems are not cross-compatible."
+      },
+      {
+        "question": "Is it a general smart-home hub?",
+        "answer": "No. Keen states it is designed solely for Smart Vents and future Keen products."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Smart Bridge"
+      },
+      {
+        "label": "Radio",
+        "value": "Zigbee IEEE 802.15.4 stated"
+      },
+      {
+        "label": "Network",
+        "value": "Ethernet to router"
+      },
+      {
+        "label": "Components",
+        "value": "Zigbee radio, microcontroller, Ethernet jack, LED stated"
+      },
+      {
+        "label": "App",
+        "value": "Keen Home app exclusively"
+      },
+      {
+        "label": "Cloud",
+        "value": "Keen Cloud algorithms; conclusion recorded 20 March 2026"
+      },
+      {
+        "label": "Ecovent",
+        "value": "Not cross-compatible"
+      },
+      {
+        "label": "Availability",
+        "value": "Legacy; verify before purchase"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Keen Home Smart Bridge official page",
+        "url": "https://keenhome.io/pages/what-is-the-keen-home-smart-bridge",
+        "official": true
+      },
+      {
+        "title": "Keen Home: what's a Smart Bridge?",
+        "url": "https://keenhome.io/blogs/community/what-s-a-smart-bridge",
+        "official": true
+      },
+      {
+        "title": "Keen Home: Ecovent is now part of Keen Home",
+        "url": "https://keenhome.io/blogs/community/under-one-roof-ecovent-is-now-part-of-keen-home",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://images.pexels.com/photos/4790266/pexels-photo-4790266.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "alt": "Illustrative smart-home image, not the exact Keen Home Smart Bridge product",
+      "sourceUrl": "https://keenhome.io/pages/what-is-the-keen-home-smart-bridge"
+    }
+  },
+  {
+    "slug": "keen-home-ecovent-smart-vent",
+    "title": "Ecovent Smart Vent (Keen Home)",
+    "brandSlug": "keen-home",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "Ecovent Smart Vent",
+    "summary": "We do not recommend buying the Ecovent Smart Vent (Keen Home), because it belongs to the legacy Ecovent whole-home system with a separate app, no cross-compatibility with Keen Zoning, and current service/availability that could not be verified from Keen Home's official pages. We would choose a currently supported zoning system instead.",
+    "ecosystems": [],
+    "protocols": [],
+    "countriesAvailable": [],
+    "compatibilityNotes": "LEGACY WARNING: Keen Home cloud and app services were recorded in our basic listing as concluding 20 March 2026, so connected features must be treated as ended or ending unless Keen Home confirms otherwise in writing before purchase. Keen's official announcement states Ecovent vents, temperature sensors, hubs and thermostats work exclusively on the Ecovent app, Keen vents/bridge/sensors exclusively on the Keen Home app, and the two systems are not cross-compatible. That page is historical; current app, cloud, firmware, spare-part and thermostat/HVAC compatibility are Unknown. Vent zoning also depends on HVAC static-pressure safety and thermostat behaviour, which must be assessed professionally; do not assume pressure safeguards operate without the live system. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Complete legacy Ecovent system and Ecovent app (verify service first)",
+      "HVAC/thermostat assessment for vent zoning pressure safety",
+      "Written confirmation of current support before any purchase"
+    ],
+    "verdict": {
+      "stance": "not-recommended",
+      "headline": "Legacy separate-app system: do not buy",
+      "recommendation": "We recommend a currently supported zoning platform with confirmed app/cloud support. We would not choose legacy Ecovent components for new work.",
+      "bestFor": [
+        "Existing complete Ecovent systems only, if still supported"
+      ],
+      "notFor": [
+        "New purchases or mixing with Keen Zoning",
+        "Unverified app/cloud service",
+        "HVAC systems without pressure/thermostat assessment"
+      ]
+    },
+    "strengths": [
+      "Motorised zoning vent within Ecovent whole-home zoning as announced by Keen",
+      "Whole-home calibrated system concept stated historically"
+    ],
+    "considerations": [
+      "Separate Ecovent app, not Keen app",
+      "Not cross-compatible with Keen Zoning",
+      "Current service/availability unverified"
+    ],
+    "faqs": [
+      {
+        "question": "Does it work with Keen Zoning?",
+        "answer": "No. Keen states Ecovent components work exclusively on the Ecovent app and the systems are not cross-compatible."
+      },
+      {
+        "question": "Is support current?",
+        "answer": "Unknown from official pages checked; legacy warning applies and written confirmation is needed before purchase."
+      },
+      {
+        "question": "Can it be bought as a standalone upgrade?",
+        "answer": "We would not: it depends on the complete legacy Ecovent system, app and cloud."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Ecovent Smart Vent"
+      },
+      {
+        "label": "System",
+        "value": "Ecovent Whole Home System (legacy)"
+      },
+      {
+        "label": "App",
+        "value": "Ecovent app exclusively"
+      },
+      {
+        "label": "Keen Zoning",
+        "value": "Not cross-compatible"
+      },
+      {
+        "label": "Role",
+        "value": "Whole-home zoning vent"
+      },
+      {
+        "label": "Radio/power",
+        "value": "Unknown from official page checked"
+      },
+      {
+        "label": "Service status",
+        "value": "Unknown; verify before purchase"
+      },
+      {
+        "label": "Availability",
+        "value": "Legacy; unverified"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Keen Home: Ecovent is now part of Keen Home",
+        "url": "https://keenhome.io/blogs/community/under-one-roof-ecovent-is-now-part-of-keen-home",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://images.pexels.com/photos/4790266/pexels-photo-4790266.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "alt": "Illustrative smart-home image, not the exact Ecovent Smart Vent (Keen Home) product",
+      "sourceUrl": "https://keenhome.io/blogs/community/under-one-roof-ecovent-is-now-part-of-keen-home"
+    }
+  },
+  {
+    "slug": "keen-home-ecovent-temperature-sensor",
+    "title": "Ecovent Temperature Sensor (Keen Home)",
+    "brandSlug": "keen-home",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "Ecovent Temperature Sensor",
+    "summary": "We do not recommend buying the Ecovent Temperature Sensor (Keen Home), because it belongs to the legacy Ecovent whole-home system with a separate app, no cross-compatibility with Keen Zoning, and current service/availability that could not be verified from Keen Home's official pages. We would choose a currently supported zoning system instead.",
+    "ecosystems": [],
+    "protocols": [],
+    "countriesAvailable": [],
+    "compatibilityNotes": "LEGACY WARNING: Keen Home cloud and app services were recorded in our basic listing as concluding 20 March 2026, so connected features must be treated as ended or ending unless Keen Home confirms otherwise in writing before purchase. Keen's official announcement states Ecovent vents, temperature sensors, hubs and thermostats work exclusively on the Ecovent app, Keen vents/bridge/sensors exclusively on the Keen Home app, and the two systems are not cross-compatible. That page is historical; current app, cloud, firmware, spare-part and thermostat/HVAC compatibility are Unknown. Vent zoning also depends on HVAC static-pressure safety and thermostat behaviour, which must be assessed professionally; do not assume pressure safeguards operate without the live system. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Complete legacy Ecovent system and Ecovent app (verify service first)",
+      "HVAC/thermostat assessment for vent zoning pressure safety",
+      "Written confirmation of current support before any purchase"
+    ],
+    "verdict": {
+      "stance": "not-recommended",
+      "headline": "Legacy separate-app system: do not buy",
+      "recommendation": "We recommend a currently supported zoning platform with confirmed app/cloud support. We would not choose legacy Ecovent components for new work.",
+      "bestFor": [
+        "Existing complete Ecovent systems only, if still supported"
+      ],
+      "notFor": [
+        "New purchases or mixing with Keen Zoning",
+        "Unverified app/cloud service",
+        "HVAC systems without pressure/thermostat assessment"
+      ]
+    },
+    "strengths": [
+      "Room temperature sensor within Ecovent whole-home zoning as announced by Keen",
+      "Whole-home calibrated system concept stated historically"
+    ],
+    "considerations": [
+      "Separate Ecovent app, not Keen app",
+      "Not cross-compatible with Keen Zoning",
+      "Current service/availability unverified"
+    ],
+    "faqs": [
+      {
+        "question": "Does it work with Keen Zoning?",
+        "answer": "No. Keen states Ecovent components work exclusively on the Ecovent app and the systems are not cross-compatible."
+      },
+      {
+        "question": "Is support current?",
+        "answer": "Unknown from official pages checked; legacy warning applies and written confirmation is needed before purchase."
+      },
+      {
+        "question": "Can it be bought as a standalone upgrade?",
+        "answer": "We would not: it depends on the complete legacy Ecovent system, app and cloud."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Ecovent Temperature Sensor"
+      },
+      {
+        "label": "System",
+        "value": "Ecovent Whole Home System (legacy)"
+      },
+      {
+        "label": "App",
+        "value": "Ecovent app exclusively"
+      },
+      {
+        "label": "Keen Zoning",
+        "value": "Not cross-compatible"
+      },
+      {
+        "label": "Role",
+        "value": "Room temperature sensing for Ecovent system"
+      },
+      {
+        "label": "Radio/power",
+        "value": "Unknown from official page checked"
+      },
+      {
+        "label": "Service status",
+        "value": "Unknown; verify before purchase"
+      },
+      {
+        "label": "Availability",
+        "value": "Legacy; unverified"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Keen Home: Ecovent is now part of Keen Home",
+        "url": "https://keenhome.io/blogs/community/under-one-roof-ecovent-is-now-part-of-keen-home",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://images.pexels.com/photos/4790266/pexels-photo-4790266.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "alt": "Illustrative smart-home image, not the exact Ecovent Temperature Sensor (Keen Home) product",
+      "sourceUrl": "https://keenhome.io/blogs/community/under-one-roof-ecovent-is-now-part-of-keen-home"
+    }
+  },
+  {
+    "slug": "keen-home-ecovent-hub",
+    "title": "Ecovent Hub (Keen Home)",
+    "brandSlug": "keen-home",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "Ecovent Hub",
+    "summary": "We do not recommend buying the Ecovent Hub (Keen Home), because it belongs to the legacy Ecovent whole-home system with a separate app, no cross-compatibility with Keen Zoning, and current service/availability that could not be verified from Keen Home's official pages. We would choose a currently supported zoning system instead.",
+    "ecosystems": [],
+    "protocols": [],
+    "countriesAvailable": [],
+    "compatibilityNotes": "LEGACY WARNING: Keen Home cloud and app services were recorded in our basic listing as concluding 20 March 2026, so connected features must be treated as ended or ending unless Keen Home confirms otherwise in writing before purchase. Keen's official announcement states Ecovent vents, temperature sensors, hubs and thermostats work exclusively on the Ecovent app, Keen vents/bridge/sensors exclusively on the Keen Home app, and the two systems are not cross-compatible. That page is historical; current app, cloud, firmware, spare-part and thermostat/HVAC compatibility are Unknown. Vent zoning also depends on HVAC static-pressure safety and thermostat behaviour, which must be assessed professionally; do not assume pressure safeguards operate without the live system. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Complete legacy Ecovent system and Ecovent app (verify service first)",
+      "HVAC/thermostat assessment for vent zoning pressure safety",
+      "Written confirmation of current support before any purchase"
+    ],
+    "verdict": {
+      "stance": "not-recommended",
+      "headline": "Legacy separate-app system: do not buy",
+      "recommendation": "We recommend a currently supported zoning platform with confirmed app/cloud support. We would not choose legacy Ecovent components for new work.",
+      "bestFor": [
+        "Existing complete Ecovent systems only, if still supported"
+      ],
+      "notFor": [
+        "New purchases or mixing with Keen Zoning",
+        "Unverified app/cloud service",
+        "HVAC systems without pressure/thermostat assessment"
+      ]
+    },
+    "strengths": [
+      "System hub within Ecovent whole-home zoning as announced by Keen",
+      "Whole-home calibrated system concept stated historically"
+    ],
+    "considerations": [
+      "Separate Ecovent app, not Keen app",
+      "Not cross-compatible with Keen Zoning",
+      "Current service/availability unverified"
+    ],
+    "faqs": [
+      {
+        "question": "Does it work with Keen Zoning?",
+        "answer": "No. Keen states Ecovent components work exclusively on the Ecovent app and the systems are not cross-compatible."
+      },
+      {
+        "question": "Is support current?",
+        "answer": "Unknown from official pages checked; legacy warning applies and written confirmation is needed before purchase."
+      },
+      {
+        "question": "Can it be bought as a standalone upgrade?",
+        "answer": "We would not: it depends on the complete legacy Ecovent system, app and cloud."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Ecovent Hub"
+      },
+      {
+        "label": "System",
+        "value": "Ecovent Whole Home System (legacy)"
+      },
+      {
+        "label": "App",
+        "value": "Ecovent app exclusively"
+      },
+      {
+        "label": "Keen Zoning",
+        "value": "Not cross-compatible"
+      },
+      {
+        "label": "Role",
+        "value": "Ecovent system hub"
+      },
+      {
+        "label": "Radio/network",
+        "value": "Unknown from official page checked"
+      },
+      {
+        "label": "Service status",
+        "value": "Unknown; verify before purchase"
+      },
+      {
+        "label": "Availability",
+        "value": "Legacy; unverified"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Keen Home: Ecovent is now part of Keen Home",
+        "url": "https://keenhome.io/blogs/community/under-one-roof-ecovent-is-now-part-of-keen-home",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://images.pexels.com/photos/4790266/pexels-photo-4790266.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "alt": "Illustrative smart-home image, not the exact Ecovent Hub (Keen Home) product",
+      "sourceUrl": "https://keenhome.io/blogs/community/under-one-roof-ecovent-is-now-part-of-keen-home"
+    }
+  },
+  {
+    "slug": "keen-home-ecovent-thermostat",
+    "title": "Ecovent Thermostat (Keen Home)",
+    "brandSlug": "keen-home",
+    "productTypeSlug": "smart-thermostat",
+    "modelNumber": "Ecovent Thermostat",
+    "summary": "We do not recommend buying the Ecovent Thermostat (Keen Home), because it belongs to the legacy Ecovent whole-home system with a separate app, no cross-compatibility with Keen Zoning, and current service/availability that could not be verified from Keen Home's official pages. We would choose a currently supported zoning system instead.",
+    "ecosystems": [],
+    "protocols": [],
+    "countriesAvailable": [],
+    "compatibilityNotes": "LEGACY WARNING: Keen Home cloud and app services were recorded in our basic listing as concluding 20 March 2026, so connected features must be treated as ended or ending unless Keen Home confirms otherwise in writing before purchase. Keen's official announcement states Ecovent vents, temperature sensors, hubs and thermostats work exclusively on the Ecovent app, Keen vents/bridge/sensors exclusively on the Keen Home app, and the two systems are not cross-compatible. That page is historical; current app, cloud, firmware, spare-part and thermostat/HVAC compatibility are Unknown. Vent zoning also depends on HVAC static-pressure safety and thermostat behaviour, which must be assessed professionally; do not assume pressure safeguards operate without the live system. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Complete legacy Ecovent system and Ecovent app (verify service first)",
+      "HVAC/thermostat assessment for vent zoning pressure safety",
+      "Written confirmation of current support before any purchase"
+    ],
+    "verdict": {
+      "stance": "not-recommended",
+      "headline": "Legacy separate-app system: do not buy",
+      "recommendation": "We recommend a currently supported zoning platform with confirmed app/cloud support. We would not choose legacy Ecovent components for new work.",
+      "bestFor": [
+        "Existing complete Ecovent systems only, if still supported"
+      ],
+      "notFor": [
+        "New purchases or mixing with Keen Zoning",
+        "Unverified app/cloud service",
+        "HVAC systems without pressure/thermostat assessment"
+      ]
+    },
+    "strengths": [
+      "System thermostat within Ecovent whole-home zoning as announced by Keen",
+      "Whole-home calibrated system concept stated historically"
+    ],
+    "considerations": [
+      "Separate Ecovent app, not Keen app",
+      "Not cross-compatible with Keen Zoning",
+      "Current service/availability unverified"
+    ],
+    "faqs": [
+      {
+        "question": "Does it work with Keen Zoning?",
+        "answer": "No. Keen states Ecovent components work exclusively on the Ecovent app and the systems are not cross-compatible."
+      },
+      {
+        "question": "Is support current?",
+        "answer": "Unknown from official pages checked; legacy warning applies and written confirmation is needed before purchase."
+      },
+      {
+        "question": "Can it be bought as a standalone upgrade?",
+        "answer": "We would not: it depends on the complete legacy Ecovent system, app and cloud."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Ecovent Thermostat"
+      },
+      {
+        "label": "System",
+        "value": "Ecovent Whole Home System (legacy)"
+      },
+      {
+        "label": "App",
+        "value": "Ecovent app exclusively"
+      },
+      {
+        "label": "Keen Zoning",
+        "value": "Not cross-compatible"
+      },
+      {
+        "label": "Role",
+        "value": "Ecovent whole-home thermostat"
+      },
+      {
+        "label": "HVAC wiring",
+        "value": "Unknown from official page checked"
+      },
+      {
+        "label": "Service status",
+        "value": "Unknown; verify before purchase"
+      },
+      {
+        "label": "Availability",
+        "value": "Legacy; unverified"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Keen Home: Ecovent is now part of Keen Home",
+        "url": "https://keenhome.io/blogs/community/under-one-roof-ecovent-is-now-part-of-keen-home",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://images.pexels.com/photos/4790266/pexels-photo-4790266.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "alt": "Illustrative smart-home image, not the exact Ecovent Thermostat (Keen Home) product",
+      "sourceUrl": "https://keenhome.io/blogs/community/under-one-roof-ecovent-is-now-part-of-keen-home"
+    }
+  }
+]

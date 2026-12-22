@@ -1,0 +1,555 @@
+[
+  {
+    "slug": "sensibo-elements",
+    "title": "Sensibo Elements",
+    "brandSlug": "sensibo",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "Elements",
+    "summary": "We recommend Sensibo Elements as our pick for app-based indoor air-quality trends in a Sensibo home, because Sensibo states it tracks TVOC, PM2.5, CO2 equivalent, ethanol, temperature and humidity with alerts and PureBoost links to Sensibo devices. We would choose a direct-CO2 monitor instead where measured CO2, rather than an estimate, is the requirement.",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Wi-Fi"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "CO2 is CO2 equivalent estimated from air-quality/TVOC conditions per Sensibo, not a direct CO2 measurement; do not use it where exact CO2 compliance matters. Alexa, Google Home, SmartThings, IFTTT/API and Siri are stated; Apple Home/HomeKit is not claimed for Elements on the page checked and is Unknown. PureBoost activation of AC fan or Sensibo Pure needs those compatible Sensibo devices. Sensor accuracy, calibration and placement requirements beyond Sensibo's claims are Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Wi-Fi network and Sensibo app (iOS/Android/web)",
+      "5V 1A micro-USB power adapter; 110-240V operating voltage stated",
+      "Desktop stand/mounting as supplied",
+      "Optional Sensibo Pure/AC controller for PureBoost"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for Sensibo air-quality trends, not direct CO2",
+      "recommendation": "We recommend it for pollutant trends and alerts, especially with Sensibo Pure/AC. We would choose a direct-CO2 device where measured CO2 is essential.",
+      "bestFor": [
+        "TVOC, PM2.5, ethanol, temperature, humidity tracking",
+        "App graphs, alerts and LED indicator",
+        "PureBoost with Sensibo Pure/AC stated"
+      ],
+      "notFor": [
+        "Direct CO2 measurement requirements",
+        "Apple Home/HomeKit expectations (Unknown)",
+        "Standalone air purification (it only monitors)"
+      ]
+    },
+    "strengths": [
+      "Six tracked measures stated",
+      "Alexa/Google/SmartThings/IFTTT/API stated",
+      "Live score and historical graphs stated"
+    ],
+    "considerations": [
+      "CO2 equivalent is estimated",
+      "Mains/USB powered, not battery",
+      "Accuracy/calibration not evidenced here"
+    ],
+    "faqs": [
+      {
+        "question": "Does it measure CO2 directly?",
+        "answer": "No. Sensibo calls it CO2 equivalent, estimated from indoor air-quality and TVOC levels."
+      },
+      {
+        "question": "Can it clean the air?",
+        "answer": "No, it monitors; with Sensibo Pure or AC via PureBoost it can trigger fan/purifier response."
+      },
+      {
+        "question": "Which platforms?",
+        "answer": "Sensibo lists Google Home, Alexa, Siri, SmartThings, IFTTT and API; HomeKit is Unknown for Elements."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Elements"
+      },
+      {
+        "label": "Sensors",
+        "value": "TVOC, PM2.5, CO2 equivalent, ethanol, temperature, humidity"
+      },
+      {
+        "label": "Dimensions",
+        "value": "115 x 115 x 29 mm stated"
+      },
+      {
+        "label": "Power",
+        "value": "5V 1A micro-USB adapter; 110-240V stated"
+      },
+      {
+        "label": "Apps",
+        "value": "iOS, Android, HTML5/web"
+      },
+      {
+        "label": "Integrations",
+        "value": "Google Home, Alexa, Siri, SmartThings, IFTTT, API stated"
+      },
+      {
+        "label": "Warranty",
+        "value": "1 year limited stated"
+      },
+      {
+        "label": "Mounting",
+        "value": "Desktop stand stated"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Sensibo Elements official product page",
+        "url": "https://sensibo.com/products/sensibo-elements",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://sensibo.com/cdn/shop/files/Elements_5d969b3a-08ea-4526-86f8-19fb6b535468-196196.jpg?v=1756383987&width=1100",
+      "alt": "Sensibo Elements smart indoor air quality monitor",
+      "sourceUrl": "https://sensibo.com/products/sensibo-elements"
+    }
+  },
+  {
+    "slug": "sensibo-pure",
+    "title": "Sensibo Pure",
+    "brandSlug": "sensibo",
+    "productTypeSlug": "smart-appliance",
+    "modelNumber": "Pure",
+    "summary": "We recommend Sensibo Pure as our pick for a small room in a Sensibo ecosystem, because Sensibo states 130 CFM CADR, three-stage HEPA filtration, built-in PM2.5 sensing and app/voice control, with PureBoost circulation via a Sensibo AC controller. We would choose a larger purifier instead beyond its stated 173 ft2 room size (294 ft2 with PureBoost), and verify current availability and filter supply before buying.",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "apple-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Wi-Fi 2.4 GHz",
+      "Bluetooth Low Energy 4.0"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Room-size and CADR limits are decisive: Sensibo states up to 173 ft2, or 294 ft2 with PureBoost, 130 CFM CADR and filter life about six months depending on use; replacement filter availability must be confirmed. Availability warning: the official product page shows the Single Kit sold out/out of stock when checked; verify stock, plug type and shipping country (Sensibo lists US, EU, Australia, New Zealand, Israel and UK) before purchase. Alexa, Google Home, Apple Home/HomeKit, SmartThings and IFTTT are stated in specifications. Health outcomes are not guaranteed by filtration claims. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Wi-Fi 2.4 GHz and Sensibo app; QR setup stated",
+      "Correct regional plug (US/EU/AU/UK types stated)",
+      "Replacement HEPA filters about every 6 months as stated",
+      "Optional Sensibo Sky/Air/Air PRO or Elements for PureBoost"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our small-room Sensibo pick, subject to stock and filters",
+      "recommendation": "We recommend it for rooms within stated size/CADR limits in a Sensibo home. We would choose a larger purifier for bigger spaces.",
+      "bestFor": [
+        "Built-in PM2.5 sensor and auto fan response",
+        "Three-stage HEPA/carbon filtration stated",
+        "Alexa/Google/Apple Home/SmartThings stated"
+      ],
+      "notFor": [
+        "Rooms beyond stated coverage",
+        "Unconfirmed stock or filter supply",
+        "Countries outside Sensibo's listed shipping regions"
+      ]
+    },
+    "strengths": [
+      "130 CFM CADR stated",
+      "24-54 dB noise range stated",
+      "PureBoost AC circulation stated"
+    ],
+    "considerations": [
+      "Small-room coverage limits",
+      "Ongoing filter replacements",
+      "Official page sold out when checked; verify stock"
+    ],
+    "faqs": [
+      {
+        "question": "What room size?",
+        "answer": "Sensibo states up to 173 ft2 (16 m2), or 294 ft2 (27 m2) with PureBoost; CADR is 130 CFM."
+      },
+      {
+        "question": "How often are filters replaced?",
+        "answer": "Sensibo states filter life about six months depending on use."
+      },
+      {
+        "question": "Is it available?",
+        "answer": "Verify before buying: the official page shows the Single Kit sold out/out of stock when checked, with listed shipping countries US, EU, Australia, New Zealand, Israel and UK."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Pure"
+      },
+      {
+        "label": "Filtration",
+        "value": "Pre-filter, True HEPA, activated carbon stated"
+      },
+      {
+        "label": "CADR",
+        "value": "130 CFM stated"
+      },
+      {
+        "label": "Room size",
+        "value": "Up to 173 ft2; 294 ft2 with PureBoost stated"
+      },
+      {
+        "label": "Particle removal",
+        "value": "99.97% as small as 0.3 microns stated by Sensibo"
+      },
+      {
+        "label": "Noise",
+        "value": "24-54 dB stated"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Wi-Fi 2.4 GHz b/g/n, Bluetooth LE 4.0"
+      },
+      {
+        "label": "Dimensions/weight",
+        "value": "195 x 195 x 398 mm; 3 kg stated"
+      },
+      {
+        "label": "Power",
+        "value": "Up to 24W, DC 24V adapter, 100-240V input stated"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Sensibo Pure official product page",
+        "url": "https://sensibo.com/products/sensibo-pure",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://images.pexels.com/photos/4790266/pexels-photo-4790266.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "alt": "Illustrative smart-home image, not the exact Sensibo Pure product",
+      "sourceUrl": "https://sensibo.com/products/sensibo-pure"
+    }
+  },
+  {
+    "slug": "sensibo-room-sensor",
+    "title": "Sensibo Room Sensor",
+    "brandSlug": "sensibo",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "Room Sensor",
+    "summary": "We recommend the Sensibo Room Sensor as our pick for Sensibo Air and Air PRO owners who want temperature, humidity and motion sensing where they sit or sleep, because Sensibo states it can turn AC on when you enter and off when you leave. We would not choose it for Sensibo Sky, with which Sensibo explicitly says it is incompatible.",
+    "ecosystems": [],
+    "protocols": [
+      "Wireless (exact radio Unknown from official page checked)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Controller dependence is absolute: Sensibo states it only works with Sensibo Air (product description also names Air PRO) and is not compatible with Sensibo Sky. It is an accessory, so Alexa/Google/Apple Home/SmartThings control belongs to the controller, not the sensor alone. Placement must avoid direct sunlight, drafts/airflow, obstruction and in-wall locations per Sensibo. Battery type/life and exact radio are Unknown from the official page checked; the page's copied controller specification table must not be relied on for this sensor. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Sensibo Air or Air PRO controller already installed",
+      "Sensibo app pairing",
+      "Stand or double-sided tape wall mounting",
+      "Battery power (type/life Unknown; confirm before buying)"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for Air/Air PRO occupancy sensing",
+      "recommendation": "We recommend it to Air/Air PRO owners for room-level sensing and presence automation. We would not choose it for Sky or standalone use.",
+      "bestFor": [
+        "Temperature, humidity and motion sensing",
+        "Presence-based AC on/off stated",
+        "Truly wireless battery operation stated"
+      ],
+      "notFor": [
+        "Sensibo Sky systems",
+        "Standalone sensing without Air/Air PRO",
+        "Sunlit/drafty/obstructed placement"
+      ]
+    },
+    "strengths": [
+      "Room-level rather than controller-level sensing",
+      "Compact 65 x 65 x 17 mm stated",
+      "Stand/tape mounting stated"
+    ],
+    "considerations": [
+      "Air/Air PRO dependence",
+      "Battery/radio details Unknown",
+      "Placement-sensitive"
+    ],
+    "faqs": [
+      {
+        "question": "Does it work with Sensibo Sky?",
+        "answer": "No. Sensibo explicitly states the Room Sensor only works with Sensibo Air and is not compatible with Sky; its description also names Air PRO."
+      },
+      {
+        "question": "What does it sense?",
+        "answer": "Temperature, humidity and motion/presence, enabling AC on when entering and off when leaving."
+      },
+      {
+        "question": "Is it wired?",
+        "answer": "Sensibo describes it as truly wireless and battery operated, with stand or tape mounting."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Room Sensor"
+      },
+      {
+        "label": "Sensors",
+        "value": "Temperature, humidity, motion/presence"
+      },
+      {
+        "label": "Dimensions",
+        "value": "65 x 65 x 17 mm stated"
+      },
+      {
+        "label": "Power",
+        "value": "Battery operated stated; type/life Unknown"
+      },
+      {
+        "label": "Requires",
+        "value": "Sensibo Air or Air PRO; not Sky"
+      },
+      {
+        "label": "Mounting",
+        "value": "Stand, double-sided tape, screw-hole/table options stated"
+      },
+      {
+        "label": "Radio",
+        "value": "Unknown from official page checked"
+      },
+      {
+        "label": "Warranty",
+        "value": "1 year limited stated"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Sensibo Room Sensor official product page",
+        "url": "https://sensibo.com/products/room-sensor",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://sensibo.com/cdn/shop/files/RoomSensor_a2265571-8874-4913-8a99-f3c6ae57d7e2.jpg?v=1756384003&width=1100",
+      "alt": "Sensibo Room Sensor",
+      "sourceUrl": "https://sensibo.com/products/room-sensor"
+    }
+  },
+  {
+    "slug": "sensibo-smart-window-door-sensor",
+    "title": "Sensibo Smart Window / Door Sensor",
+    "brandSlug": "sensibo",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "Smart Window / Door Sensor",
+    "summary": "We recommend the Sensibo Smart Window/Door Sensor as our pick for Air and Air PRO owners who waste cooling through open windows, because Sensibo states it pauses AC/heat pump operation when a door or window opens and resumes on closing, with up to eight sensors per controller. We would not choose it without a Sensibo Air or Air PRO.",
+    "ecosystems": [],
+    "protocols": [
+      "Bluetooth"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Sensibo states you need a Sensibo Air or Air Pro to use this device; Sky compatibility is not stated and must be treated as Unknown/not assumed. Magnetic sensor and magnet must align within 22 mm, sensor on fixed frame and magnet on moving part, and metal surfaces should be avoided as they can interfere. It fits sliding, hinged and casement styles per Sensibo, but exact frame geometry and Bluetooth range to the controller decide success. Battery life is stated as typically one to five years depending on use; battery type is Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Sensibo Air or Air PRO controller (max 8 sensors per controller stated)",
+      "Sensibo app/dashboard configuration, QR setup stated",
+      "Sensor/magnet alignment within 22 mm; avoid metal surfaces",
+      "Battery power; replacement access"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick to pause AC on open windows",
+      "recommendation": "We recommend it for Air/Air PRO systems with doors/windows that get left open. We would not choose it standalone or assume Sky support.",
+      "bestFor": [
+        "Auto-pause/resume AC on open/close stated",
+        "Up to 8 per controller stated",
+        "No-tools installation stated"
+      ],
+      "notFor": [
+        "No Air/Air PRO controller",
+        "Metal mounting surfaces",
+        "Misaligned sensor/magnet beyond 22 mm"
+      ]
+    },
+    "strengths": [
+      "Magnetic open/close detection over Bluetooth",
+      "Battery life 1-5 years stated depending on use",
+      "Compact two-part design"
+    ],
+    "considerations": [
+      "Controller dependence",
+      "Bluetooth range/frame fit decide reliability",
+      "Battery type Unknown"
+    ],
+    "faqs": [
+      {
+        "question": "Which controllers?",
+        "answer": "Sensibo states a Sensibo Air or Air Pro is needed; do not assume Sky support."
+      },
+      {
+        "question": "How many per controller?",
+        "answer": "Sensibo states a maximum of eight sensors per controller."
+      },
+      {
+        "question": "How is it fitted?",
+        "answer": "Sensor on fixed frame, magnet on moving part, within 22 mm; avoid metal surfaces."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Smart Window / Door Sensor"
+      },
+      {
+        "label": "Detection",
+        "value": "Magnetic separation, open/close"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Bluetooth to Sensibo controller"
+      },
+      {
+        "label": "Dimensions",
+        "value": "72 x 14 x 45 mm stated"
+      },
+      {
+        "label": "Maximum",
+        "value": "8 sensors per controller stated"
+      },
+      {
+        "label": "Alignment",
+        "value": "Within 22 mm stated"
+      },
+      {
+        "label": "Battery",
+        "value": "1-5 years typical stated; type Unknown"
+      },
+      {
+        "label": "Warranty",
+        "value": "1 year limited stated"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Sensibo Smart Door and Window Sensor official product page",
+        "url": "https://sensibo.com/products/door-sensor",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://sensibo.com/cdn/shop/files/Sensor-highq.jpg?v=1740576780&width=1100",
+      "alt": "Sensibo Smart Door and Window Sensor",
+      "sourceUrl": "https://sensibo.com/products/door-sensor"
+    }
+  },
+  {
+    "slug": "sensibo-sky",
+    "title": "Sensibo Sky",
+    "brandSlug": "sensibo",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "Sky",
+    "summary": "We would choose Sensibo Air over Sky for most new buyers who want Apple Home or Room Sensor expansion, because Sensibo states Sky does not support Apple HomeKit and the Room Sensor is incompatible with Sky. Sky remains a sound entry-level infrared AC controller where Alexa/Google control, schedules, geofencing and Climate React are enough.",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "smartthings"
+    ],
+    "protocols": [
+      "Wi-Fi 2.4 GHz",
+      "Infrared (IR)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Older/entry model warning: Sky has no Apple HomeKit (Alexa, Google Assistant and Siri Shortcuts are stated), no Room Sensor support, and door/window sensor support is not stated for Sky. It controls one remote-controlled AC/heat pump per device by infrared, so exact model code-set support, line of sight and placement decide success; central AC only with a wireless remote. Needs 2.4 GHz Wi-Fi, smartphone and mains/USB power. SmartThings/IFTTT/API are listed by Sensibo; Home Assistant and other platforms beyond Sensibo's stated list are Unknown for this profile. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "One Sky per AC/heat pump unit, IR line of sight",
+      "2.4 GHz Wi-Fi with internet and Sensibo app",
+      "Power outlet/USB power as supplied",
+      "Remote-controlled AC/heat pump with supported code set"
+    ],
+    "verdict": {
+      "stance": "neutral",
+      "headline": "Entry-level pick only without HomeKit/sensor needs",
+      "recommendation": "We recommend Air for HomeKit or sensor expansion. We would choose Sky only where its stated Alexa/Google, scheduling, geofencing and Climate React set is sufficient.",
+      "bestFor": [
+        "Schedules, geofencing and Climate React stated",
+        "Alexa and Google Home stated",
+        "Temperature/humidity sensing built in"
+      ],
+      "notFor": [
+        "Apple Home/HomeKit homes",
+        "Room Sensor or assumed door-sensor expansion",
+        "ACs without supported IR remote control"
+      ]
+    },
+    "strengths": [
+      "Full AC mode/fan/swing control stated",
+      "7-day schedules and timers stated",
+      "Open API stated"
+    ],
+    "considerations": [
+      "No HomeKit",
+      "No Room Sensor compatibility",
+      "One device per AC unit; IR placement critical"
+    ],
+    "faqs": [
+      {
+        "question": "Does Sky support HomeKit?",
+        "answer": "No. Sensibo states Air supports HomeKit; Sky works with Alexa, Google Assistant and Siri instead."
+      },
+      {
+        "question": "Can it use Room Sensors?",
+        "answer": "No. Sensibo states Room Sensor is not compatible with Sky."
+      },
+      {
+        "question": "How many ACs per Sky?",
+        "answer": "One AC unit or heat pump per Sky; add one per unit in the same app."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Sky"
+      },
+      {
+        "label": "Controls",
+        "value": "One remote-controlled AC/heat pump by infrared"
+      },
+      {
+        "label": "Sensors",
+        "value": "Temperature and humidity; universal IR receiver stated"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Wi-Fi 802.11 b/g/n 2.4 GHz stated"
+      },
+      {
+        "label": "Automation",
+        "value": "7-day schedules, timers, Climate React, geofencing stated"
+      },
+      {
+        "label": "Integrations",
+        "value": "Google Home, Alexa, Siri, SmartThings, IFTTT, API stated; no HomeKit"
+      },
+      {
+        "label": "Power",
+        "value": "5V 1A micro-USB adapter, 110-240V stated"
+      },
+      {
+        "label": "Mounting",
+        "value": "Double-sided tape, screw-hole stated"
+      },
+      {
+        "label": "Warranty",
+        "value": "1 year limited stated"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Sensibo Sky official product page",
+        "url": "https://sensibo.com/products/sensibo-sky-white",
+        "official": true
+      },
+      {
+        "title": "Sensibo Room Sensor official page (Sky incompatibility)",
+        "url": "https://sensibo.com/products/room-sensor",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://sensibo.com/cdn/shop/files/Sensibo_Sky_White.jpg?v=1756384017&width=1100",
+      "alt": "Sensibo Sky smart AC controller in white",
+      "sourceUrl": "https://sensibo.com/products/sensibo-sky-white"
+    }
+  }
+]

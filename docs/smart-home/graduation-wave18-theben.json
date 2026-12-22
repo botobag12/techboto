@@ -1,0 +1,1661 @@
+[
+  {
+    "slug": "theben-luxorliving-ip1",
+    "title": "Theben LUXORliving IP1",
+    "brandSlug": "theben",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "LUXORliving IP1",
+    "summary": "We recommend the LUXORliving IP1 as our pick as the system centre for a wired LUXORliving installation, because Theben catalogues it as the system centre in sets with the P640 power supply, actuators and weather station. We would choose SMARTstart instead for a radio retrofit with no KNX bus wiring.",
+    "ecosystems": [],
+    "protocols": [
+      "KNX TP (LUXORliving)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "LUXORliving is KNX-based: wired devices need KNX bus wiring, a LUXORliving/KNX power supply (e.g. P640 in Theben sets) and professional electrical installation; programming is via Theben LUXORliving tooling/app/cloud as applicable, not generic ETS assumptions. Regional 230 V load wiring, channel limits and exact app/cloud/voice integration must be confirmed; missing integration evidence is Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified electrician/KNX installer",
+      "LUXORliving system centre/power supply as applicable",
+      "Theben programming/app setup",
+      "Wired KNX bus, P640/system power supply, LAN/internet for app/cloud functions"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick as the wired LUXORliving system centre",
+      "recommendation": "We recommend the LUXORliving IP1 as our pick as the system centre for a wired LUXORliving installation, because Theben catalogues it as the system centre in sets with the P640 power supply, actuators and weather station.",
+      "bestFor": [
+        "New wired LUXORliving installs",
+        "App control of KNX-based system"
+      ],
+      "notFor": [
+        "Retrofit with no bus cable (consider SMARTstart)",
+        "Standalone hub for non-KNX devices"
+      ]
+    },
+    "strengths": [
+      "KNX-based LUXORliving system",
+      "System centre for KNX-based LUXORliving with app control",
+      "Catalogued in Theben 2025 product catalogue"
+    ],
+    "considerations": [
+      "Professional wiring/configuration",
+      "Channel/load limits must be confirmed",
+      "Cloud/app/voice integration only where evidenced"
+    ],
+    "faqs": [
+      {
+        "question": "IP1 or SMARTstart?",
+        "answer": "IP1 is for wired LUXORliving; SMARTstart is the KNX RF retrofit centre."
+      },
+      {
+        "question": "Power supply included?",
+        "answer": "Theben sets pair IP1 with P640; confirm exact bundle contents."
+      },
+      {
+        "question": "Alexa/Google?",
+        "answer": "Unknown for IP1 from verified summary; do not assume voice integration."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "LUXORliving IP1"
+      },
+      {
+        "label": "Function",
+        "value": "System centre for KNX-based LUXORliving with app control"
+      },
+      {
+        "label": "Bus",
+        "value": "KNX (wired TP unless stated otherwise)"
+      },
+      {
+        "label": "Configuration",
+        "value": "ETS and/or manufacturer easy tooling as stated for the exact variant; verify before purchase"
+      },
+      {
+        "label": "Mounting",
+        "value": "As stated for the exact variant (DIN rail or flush/wall)"
+      },
+      {
+        "label": "Supply",
+        "value": "KNX bus and/or mains as stated for the exact variant; regional voltage must be checked"
+      },
+      {
+        "label": "Ecosystem compatibility",
+        "value": "Unknown beyond the manufacturer/KNX system unless evidenced"
+      },
+      {
+        "label": "System role",
+        "value": "System centre; sets include P640 power supply (Theben catalogue)"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Theben product catalogue 2025",
+        "url": "https://www.theben.de/assets/PDF/Downloads/THEBEN-Produktkatalog-2025-en-EN-LR.pdf",
+        "official": true
+      },
+      {
+        "title": "Theben official news",
+        "url": "https://www.theben.de/the-company-en-gb/topical-themes/news/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.theben.de/assets/Bilder/DALI-2-Loesungen/_resampled/ScaleWidthWyIxMTMwIl0/Teaser-DALI-2-Room-Solution-520x293.jpg",
+      "alt": "Theben building-automation range image (illustrative, not the exact model)",
+      "sourceUrl": "https://www.theben.de/"
+    }
+  },
+  {
+    "slug": "theben-luxorliving-smartstart",
+    "title": "Theben LUXORliving SMARTstart",
+    "brandSlug": "theben",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "LUXORliving SMARTstart",
+    "summary": "We recommend LUXORliving SMARTstart as our pick for retrofitting KNX-based functions by radio where no KNX installation exists, because Theben states the KNX wireless system needs no media couplers/power supply in the distributor and no ETS, supports up to 30 wireless actuators/push-button modules, and offers Alexa, Google Home and IFTTT integration via Theben Cloud. We would choose wired IP1 in a new build where bus cable is being run anyway.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "KNX RF",
+      "Ethernet/Wi-Fi/cloud (Theben Cloud)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "LUXORliving is KNX-based: wired devices need KNX bus wiring, a LUXORliving/KNX power supply (e.g. P640 in Theben sets) and professional electrical installation; programming is via Theben LUXORliving tooling/app/cloud as applicable, not generic ETS assumptions. Regional 230 V load wiring, channel limits and exact app/cloud/voice integration must be confirmed; missing integration evidence is Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified electrician/KNX installer",
+      "LUXORliving system centre/power supply as applicable",
+      "Theben programming/app setup",
+      "Compatible KNX RF actuators/modules; radio survey",
+      "Internet/cloud account for app and voice integrations"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for KNX RF retrofit without bus wiring",
+      "recommendation": "We recommend LUXORliving SMARTstart as our pick for retrofitting KNX-based functions by radio where no KNX installation exists, because Theben states the KNX wireless system needs no media couplers/power supply in the distributor and no ETS, supports up to 30 wireless actuators/push-button modules, and offers Alexa, Google Home and IFTTT integration via Theben Cloud.",
+      "bestFor": [
+        "Retrofit without KNX bus wiring",
+        "Up to 30 wireless devices stated"
+      ],
+      "notFor": [
+        "Large wired KNX projects",
+        "No internet/cloud for voice functions"
+      ]
+    },
+    "strengths": [
+      "KNX-based LUXORliving system",
+      "KNX RF control centre for LUXORliving SMARTstart",
+      "Catalogued in Theben 2025 product catalogue"
+    ],
+    "considerations": [
+      "Professional wiring/configuration",
+      "Channel/load limits must be confirmed",
+      "Cloud/app/voice integration only where evidenced"
+    ],
+    "faqs": [
+      {
+        "question": "ETS needed?",
+        "answer": "Theben states SMARTstart needs no ETS and no distributor system devices such as media couplers or power supply."
+      },
+      {
+        "question": "Voice control?",
+        "answer": "Alexa/Google Home/IFTTT via Theben Cloud are stated in the catalogue; exact functions must be confirmed."
+      },
+      {
+        "question": "How many devices?",
+        "answer": "Up to 30 wireless actuators or push-button actuator modules stated."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "LUXORliving SMARTstart"
+      },
+      {
+        "label": "Function",
+        "value": "KNX RF control centre for LUXORliving SMARTstart"
+      },
+      {
+        "label": "Bus",
+        "value": "KNX (wired TP unless stated otherwise)"
+      },
+      {
+        "label": "Configuration",
+        "value": "ETS and/or manufacturer easy tooling as stated for the exact variant; verify before purchase"
+      },
+      {
+        "label": "Mounting",
+        "value": "As stated for the exact variant (DIN rail or flush/wall)"
+      },
+      {
+        "label": "Supply",
+        "value": "KNX bus and/or mains as stated for the exact variant; regional voltage must be checked"
+      },
+      {
+        "label": "Ecosystem compatibility",
+        "value": "Unknown beyond the manufacturer/KNX system unless evidenced"
+      },
+      {
+        "label": "Wireless capacity",
+        "value": "Up to 30 wireless actuators/push-button modules stated in catalogue"
+      },
+      {
+        "label": "Integrations",
+        "value": "Amazon Alexa, Google Home and IFTTT via Theben Cloud stated in catalogue"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Theben product catalogue 2025",
+        "url": "https://www.theben.de/assets/PDF/Downloads/THEBEN-Produktkatalog-2025-en-EN-LR.pdf",
+        "official": true
+      },
+      {
+        "title": "Theben official news",
+        "url": "https://www.theben.de/the-company-en-gb/topical-themes/news/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.theben.de/assets/Bilder/DALI-2-Loesungen/_resampled/ScaleWidthWyIxMTMwIl0/Teaser-DALI-2-Room-Solution-520x293.jpg",
+      "alt": "Theben building-automation range image (illustrative, not the exact model)",
+      "sourceUrl": "https://www.theben.de/"
+    }
+  },
+  {
+    "slug": "theben-luxorliving-s8",
+    "title": "Theben LUXORliving S8",
+    "brandSlug": "theben",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "LUXORliving S8",
+    "summary": "We recommend this actuator as our pick for switching actuator for lighting/load circuits inside a wired LUXORliving system, because Theben catalogues it among the DIN-rail LUXORliving actuators. We would not choose it as a standalone relay/dimmer outside LUXORliving/KNX control.",
+    "ecosystems": [],
+    "protocols": [
+      "KNX TP (LUXORliving)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "LUXORliving is KNX-based: wired devices need KNX bus wiring, a LUXORliving/KNX power supply (e.g. P640 in Theben sets) and professional electrical installation; programming is via Theben LUXORliving tooling/app/cloud as applicable, not generic ETS assumptions. Regional 230 V load wiring, channel limits and exact app/cloud/voice integration must be confirmed; missing integration evidence is Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified electrician/KNX installer",
+      "LUXORliving system centre/power supply as applicable",
+      "Theben programming/app setup",
+      "DIN-rail mounting; 230 V load wiring by electrician; confirm channel limit and load type"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for switching actuator for lighting/load circuits in a wired LUXORliving system",
+      "recommendation": "We recommend this actuator as our pick for switching actuator for lighting/load circuits inside a wired LUXORliving system, because Theben catalogues it among the DIN-rail LUXORliving actuators.",
+      "bestFor": [
+        "Switching actuator for lighting/load circuits",
+        "Distribution-board LUXORliving control"
+      ],
+      "notFor": [
+        "Standalone/non-KNX control",
+        "Loads beyond confirmed limit"
+      ]
+    },
+    "strengths": [
+      "KNX-based LUXORliving system",
+      "Switching actuator for lighting/load circuits",
+      "Catalogued in Theben 2025 product catalogue"
+    ],
+    "considerations": [
+      "Professional wiring/configuration",
+      "Channel/load limits must be confirmed",
+      "Cloud/app/voice integration only where evidenced"
+    ],
+    "faqs": [
+      {
+        "question": "Standalone use?",
+        "answer": "No: it is a LUXORliving/KNX actuator needing system control and configuration."
+      },
+      {
+        "question": "Load limit?",
+        "answer": "Confirm exact per-channel limit and load type from Theben data before wiring."
+      },
+      {
+        "question": "ETS?",
+        "answer": "LUXORliving programming tooling applies; do not assume generic ETS workflow."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "LUXORliving S8"
+      },
+      {
+        "label": "Function",
+        "value": "Switching actuator for lighting/load circuits"
+      },
+      {
+        "label": "Bus",
+        "value": "KNX (wired TP unless stated otherwise)"
+      },
+      {
+        "label": "Configuration",
+        "value": "ETS and/or manufacturer easy tooling as stated for the exact variant; verify before purchase"
+      },
+      {
+        "label": "Mounting",
+        "value": "As stated for the exact variant (DIN rail or flush/wall)"
+      },
+      {
+        "label": "Supply",
+        "value": "KNX bus and/or mains as stated for the exact variant; regional voltage must be checked"
+      },
+      {
+        "label": "Ecosystem compatibility",
+        "value": "Unknown beyond the manufacturer/KNX system unless evidenced"
+      },
+      {
+        "label": "Channels",
+        "value": "S8 designation; exact channel count/limit to confirm from Theben data"
+      },
+      {
+        "label": "Load limit",
+        "value": "Not stated in verified summary; confirm"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Theben product catalogue 2025",
+        "url": "https://www.theben.de/assets/PDF/Downloads/THEBEN-Produktkatalog-2025-en-EN-LR.pdf",
+        "official": true
+      },
+      {
+        "title": "Theben official news",
+        "url": "https://www.theben.de/the-company-en-gb/topical-themes/news/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.theben.de/assets/Bilder/DALI-2-Loesungen/_resampled/ScaleWidthWyIxMTMwIl0/Teaser-DALI-2-Room-Solution-520x293.jpg",
+      "alt": "Theben building-automation range image (illustrative, not the exact model)",
+      "sourceUrl": "https://www.theben.de/"
+    }
+  },
+  {
+    "slug": "theben-luxorliving-d4",
+    "title": "Theben LUXORliving D4",
+    "brandSlug": "theben",
+    "productTypeSlug": "smart-dimmer",
+    "modelNumber": "LUXORliving D4",
+    "summary": "We recommend this actuator as our pick for dimming actuator for lighting circuits inside a wired LUXORliving system, because Theben catalogues it among the DIN-rail LUXORliving actuators. We would not choose it as a standalone relay/dimmer outside LUXORliving/KNX control.",
+    "ecosystems": [],
+    "protocols": [
+      "KNX TP (LUXORliving)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "LUXORliving is KNX-based: wired devices need KNX bus wiring, a LUXORliving/KNX power supply (e.g. P640 in Theben sets) and professional electrical installation; programming is via Theben LUXORliving tooling/app/cloud as applicable, not generic ETS assumptions. Regional 230 V load wiring, channel limits and exact app/cloud/voice integration must be confirmed; missing integration evidence is Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified electrician/KNX installer",
+      "LUXORliving system centre/power supply as applicable",
+      "Theben programming/app setup",
+      "DIN-rail mounting; 230 V load wiring by electrician; confirm channel limit and load type"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for dimming actuator for lighting circuits in a wired LUXORliving system",
+      "recommendation": "We recommend this actuator as our pick for dimming actuator for lighting circuits inside a wired LUXORliving system, because Theben catalogues it among the DIN-rail LUXORliving actuators.",
+      "bestFor": [
+        "Dimming actuator for lighting circuits",
+        "Distribution-board LUXORliving control"
+      ],
+      "notFor": [
+        "Standalone/non-KNX control",
+        "Loads beyond confirmed limit"
+      ]
+    },
+    "strengths": [
+      "KNX-based LUXORliving system",
+      "Dimming actuator for lighting circuits",
+      "Catalogued in Theben 2025 product catalogue"
+    ],
+    "considerations": [
+      "Professional wiring/configuration",
+      "Channel/load limits must be confirmed",
+      "Cloud/app/voice integration only where evidenced"
+    ],
+    "faqs": [
+      {
+        "question": "Standalone use?",
+        "answer": "No: it is a LUXORliving/KNX actuator needing system control and configuration."
+      },
+      {
+        "question": "Load limit?",
+        "answer": "Confirm exact per-channel limit and load type from Theben data before wiring."
+      },
+      {
+        "question": "ETS?",
+        "answer": "LUXORliving programming tooling applies; do not assume generic ETS workflow."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "LUXORliving D4"
+      },
+      {
+        "label": "Function",
+        "value": "Dimming actuator for lighting circuits"
+      },
+      {
+        "label": "Bus",
+        "value": "KNX (wired TP unless stated otherwise)"
+      },
+      {
+        "label": "Configuration",
+        "value": "ETS and/or manufacturer easy tooling as stated for the exact variant; verify before purchase"
+      },
+      {
+        "label": "Mounting",
+        "value": "As stated for the exact variant (DIN rail or flush/wall)"
+      },
+      {
+        "label": "Supply",
+        "value": "KNX bus and/or mains as stated for the exact variant; regional voltage must be checked"
+      },
+      {
+        "label": "Ecosystem compatibility",
+        "value": "Unknown beyond the manufacturer/KNX system unless evidenced"
+      },
+      {
+        "label": "Channels",
+        "value": "D4 designation; exact channel count/limit to confirm"
+      },
+      {
+        "label": "Load limit",
+        "value": "LED dimming method/minimum load Unknown until confirmed"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Theben product catalogue 2025",
+        "url": "https://www.theben.de/assets/PDF/Downloads/THEBEN-Produktkatalog-2025-en-EN-LR.pdf",
+        "official": true
+      },
+      {
+        "title": "Theben official news",
+        "url": "https://www.theben.de/the-company-en-gb/topical-themes/news/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.theben.de/assets/Bilder/DALI-2-Loesungen/_resampled/ScaleWidthWyIxMTMwIl0/Teaser-DALI-2-Room-Solution-520x293.jpg",
+      "alt": "Theben building-automation range image (illustrative, not the exact model)",
+      "sourceUrl": "https://www.theben.de/"
+    }
+  },
+  {
+    "slug": "theben-luxorliving-j8",
+    "title": "Theben LUXORliving J8",
+    "brandSlug": "theben",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "LUXORliving J8",
+    "summary": "We recommend this actuator as our pick for blind actuator for shutters/blinds/awnings inside a wired LUXORliving system, because Theben catalogues it among the DIN-rail LUXORliving actuators. We would not choose it as a standalone relay/dimmer outside LUXORliving/KNX control.",
+    "ecosystems": [],
+    "protocols": [
+      "KNX TP (LUXORliving)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "LUXORliving is KNX-based: wired devices need KNX bus wiring, a LUXORliving/KNX power supply (e.g. P640 in Theben sets) and professional electrical installation; programming is via Theben LUXORliving tooling/app/cloud as applicable, not generic ETS assumptions. Regional 230 V load wiring, channel limits and exact app/cloud/voice integration must be confirmed; missing integration evidence is Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified electrician/KNX installer",
+      "LUXORliving system centre/power supply as applicable",
+      "Theben programming/app setup",
+      "DIN-rail mounting; 230 V load wiring by electrician; confirm channel limit and load type"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for blind actuator for shutters/blinds/awnings in a wired LUXORliving system",
+      "recommendation": "We recommend this actuator as our pick for blind actuator for shutters/blinds/awnings inside a wired LUXORliving system, because Theben catalogues it among the DIN-rail LUXORliving actuators.",
+      "bestFor": [
+        "Blind actuator for shutters/blinds/awnings",
+        "Distribution-board LUXORliving control"
+      ],
+      "notFor": [
+        "Standalone/non-KNX control",
+        "Loads beyond confirmed limit"
+      ]
+    },
+    "strengths": [
+      "KNX-based LUXORliving system",
+      "Blind actuator for shutters/blinds/awnings",
+      "Catalogued in Theben 2025 product catalogue"
+    ],
+    "considerations": [
+      "Professional wiring/configuration",
+      "Channel/load limits must be confirmed",
+      "Cloud/app/voice integration only where evidenced"
+    ],
+    "faqs": [
+      {
+        "question": "Standalone use?",
+        "answer": "No: it is a LUXORliving/KNX actuator needing system control and configuration."
+      },
+      {
+        "question": "Load limit?",
+        "answer": "Confirm exact per-channel limit and load type from Theben data before wiring."
+      },
+      {
+        "question": "ETS?",
+        "answer": "LUXORliving programming tooling applies; do not assume generic ETS workflow."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "LUXORliving J8"
+      },
+      {
+        "label": "Function",
+        "value": "Blind actuator for shutters/blinds/awnings"
+      },
+      {
+        "label": "Bus",
+        "value": "KNX (wired TP unless stated otherwise)"
+      },
+      {
+        "label": "Configuration",
+        "value": "ETS and/or manufacturer easy tooling as stated for the exact variant; verify before purchase"
+      },
+      {
+        "label": "Mounting",
+        "value": "As stated for the exact variant (DIN rail or flush/wall)"
+      },
+      {
+        "label": "Supply",
+        "value": "KNX bus and/or mains as stated for the exact variant; regional voltage must be checked"
+      },
+      {
+        "label": "Ecosystem compatibility",
+        "value": "Unknown beyond the manufacturer/KNX system unless evidenced"
+      },
+      {
+        "label": "Channels",
+        "value": "J8 designation; exact drive count/limit to confirm"
+      },
+      {
+        "label": "Load limit",
+        "value": "Motor limit and one-motor-per-output rule to confirm"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Theben product catalogue 2025",
+        "url": "https://www.theben.de/assets/PDF/Downloads/THEBEN-Produktkatalog-2025-en-EN-LR.pdf",
+        "official": true
+      },
+      {
+        "title": "Theben official news",
+        "url": "https://www.theben.de/the-company-en-gb/topical-themes/news/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.theben.de/assets/Bilder/DALI-2-Loesungen/_resampled/ScaleWidthWyIxMTMwIl0/Teaser-DALI-2-Room-Solution-520x293.jpg",
+      "alt": "Theben building-automation range image (illustrative, not the exact model)",
+      "sourceUrl": "https://www.theben.de/"
+    }
+  },
+  {
+    "slug": "theben-luxorliving-h6",
+    "title": "Theben LUXORliving H6",
+    "brandSlug": "theben",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "LUXORliving H6",
+    "summary": "We recommend this actuator as our pick for heating actuator for room-by-room heating inside a wired LUXORliving system, because Theben catalogues it among the DIN-rail LUXORliving actuators. We would not choose it as a standalone relay/dimmer outside LUXORliving/KNX control.",
+    "ecosystems": [],
+    "protocols": [
+      "KNX TP (LUXORliving)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "LUXORliving is KNX-based: wired devices need KNX bus wiring, a LUXORliving/KNX power supply (e.g. P640 in Theben sets) and professional electrical installation; programming is via Theben LUXORliving tooling/app/cloud as applicable, not generic ETS assumptions. Regional 230 V load wiring, channel limits and exact app/cloud/voice integration must be confirmed; missing integration evidence is Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified electrician/KNX installer",
+      "LUXORliving system centre/power supply as applicable",
+      "Theben programming/app setup",
+      "DIN-rail mounting; 230 V load wiring by electrician; confirm channel limit and load type"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for heating actuator for room-by-room heating in a wired LUXORliving system",
+      "recommendation": "We recommend this actuator as our pick for heating actuator for room-by-room heating inside a wired LUXORliving system, because Theben catalogues it among the DIN-rail LUXORliving actuators.",
+      "bestFor": [
+        "Heating actuator for room-by-room heating",
+        "Distribution-board LUXORliving control"
+      ],
+      "notFor": [
+        "Standalone/non-KNX control",
+        "Loads beyond confirmed limit"
+      ]
+    },
+    "strengths": [
+      "KNX-based LUXORliving system",
+      "Heating actuator for room-by-room heating",
+      "Catalogued in Theben 2025 product catalogue"
+    ],
+    "considerations": [
+      "Professional wiring/configuration",
+      "Channel/load limits must be confirmed",
+      "Cloud/app/voice integration only where evidenced"
+    ],
+    "faqs": [
+      {
+        "question": "Standalone use?",
+        "answer": "No: it is a LUXORliving/KNX actuator needing system control and configuration."
+      },
+      {
+        "question": "Load limit?",
+        "answer": "Confirm exact per-channel limit and load type from Theben data before wiring."
+      },
+      {
+        "question": "ETS?",
+        "answer": "LUXORliving programming tooling applies; do not assume generic ETS workflow."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "LUXORliving H6"
+      },
+      {
+        "label": "Function",
+        "value": "Heating actuator for room-by-room heating"
+      },
+      {
+        "label": "Bus",
+        "value": "KNX (wired TP unless stated otherwise)"
+      },
+      {
+        "label": "Configuration",
+        "value": "ETS and/or manufacturer easy tooling as stated for the exact variant; verify before purchase"
+      },
+      {
+        "label": "Mounting",
+        "value": "As stated for the exact variant (DIN rail or flush/wall)"
+      },
+      {
+        "label": "Supply",
+        "value": "KNX bus and/or mains as stated for the exact variant; regional voltage must be checked"
+      },
+      {
+        "label": "Ecosystem compatibility",
+        "value": "Unknown beyond the manufacturer/KNX system unless evidenced"
+      },
+      {
+        "label": "Channels",
+        "value": "H6 designation; exact channel/valve data to confirm"
+      },
+      {
+        "label": "Load limit",
+        "value": "Valve voltage (e.g. 230 V vs 24 V variant) must be confirmed; catalogue also lists H6 24V"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Theben product catalogue 2025",
+        "url": "https://www.theben.de/assets/PDF/Downloads/THEBEN-Produktkatalog-2025-en-EN-LR.pdf",
+        "official": true
+      },
+      {
+        "title": "Theben official news",
+        "url": "https://www.theben.de/the-company-en-gb/topical-themes/news/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.theben.de/assets/Bilder/DALI-2-Loesungen/_resampled/ScaleWidthWyIxMTMwIl0/Teaser-DALI-2-Room-Solution-520x293.jpg",
+      "alt": "Theben building-automation range image (illustrative, not the exact model)",
+      "sourceUrl": "https://www.theben.de/"
+    }
+  },
+  {
+    "slug": "theben-luxorliving-m140-weather-station",
+    "title": "Theben LUXORliving M140 Weather Station",
+    "brandSlug": "theben",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "LUXORliving M140",
+    "summary": "We recommend the LUXORliving M140 as our pick where LUXORliving shading needs weather inputs, because Theben includes it in LUXORliving drive/lighting packages with IP1, P640 and J8. We would not specify thresholds for awning safety until exact measured variables and fail-safe behaviour are confirmed.",
+    "ecosystems": [],
+    "protocols": [
+      "KNX TP (LUXORliving)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "LUXORliving is KNX-based: wired devices need KNX bus wiring, a LUXORliving/KNX power supply (e.g. P640 in Theben sets) and professional electrical installation; programming is via Theben LUXORliving tooling/app/cloud as applicable, not generic ETS assumptions. Regional 230 V load wiring, channel limits and exact app/cloud/voice integration must be confirmed; missing integration evidence is Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified electrician/KNX installer",
+      "LUXORliving system centre/power supply as applicable",
+      "Theben programming/app setup",
+      "Outdoor mounting with representative wind/sun exposure; bus/auxiliary wiring as required"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for shading/climate inputs in LUXORliving",
+      "recommendation": "We recommend the LUXORliving M140 as our pick where LUXORliving shading needs weather inputs, because Theben includes it in LUXORliving drive/lighting packages with IP1, P640 and J8.",
+      "bestFor": [
+        "Shading automation in LUXORliving sets",
+        "Façade climate inputs"
+      ],
+      "notFor": [
+        "Safety-critical awning control without verified thresholds",
+        "Indoor mounting"
+      ]
+    },
+    "strengths": [
+      "KNX-based LUXORliving system",
+      "Weather station for LUXORliving shading/climate automation",
+      "Catalogued in Theben 2025 product catalogue"
+    ],
+    "considerations": [
+      "Professional wiring/configuration",
+      "Channel/load limits must be confirmed",
+      "Cloud/app/voice integration only where evidenced"
+    ],
+    "faqs": [
+      {
+        "question": "What does it measure?",
+        "answer": "Exact M140 variables are not stated in the verified catalogue summary; confirm before design."
+      },
+      {
+        "question": "Standalone?",
+        "answer": "No, it feeds the LUXORliving system."
+      },
+      {
+        "question": "Mounting?",
+        "answer": "Outdoors with representative exposure; exact bracket/supply to confirm."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "LUXORliving M140"
+      },
+      {
+        "label": "Function",
+        "value": "Weather station for LUXORliving shading/climate automation"
+      },
+      {
+        "label": "Bus",
+        "value": "KNX (wired TP unless stated otherwise)"
+      },
+      {
+        "label": "Configuration",
+        "value": "ETS and/or manufacturer easy tooling as stated for the exact variant; verify before purchase"
+      },
+      {
+        "label": "Mounting",
+        "value": "As stated for the exact variant (DIN rail or flush/wall)"
+      },
+      {
+        "label": "Supply",
+        "value": "KNX bus and/or mains as stated for the exact variant; regional voltage must be checked"
+      },
+      {
+        "label": "Ecosystem compatibility",
+        "value": "Unknown beyond the manufacturer/KNX system unless evidenced"
+      },
+      {
+        "label": "Measured variables",
+        "value": "Exact variables/accuracy to confirm from Theben data for M140"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Theben product catalogue 2025",
+        "url": "https://www.theben.de/assets/PDF/Downloads/THEBEN-Produktkatalog-2025-en-EN-LR.pdf",
+        "official": true
+      },
+      {
+        "title": "Theben official news",
+        "url": "https://www.theben.de/the-company-en-gb/topical-themes/news/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.theben.de/assets/Bilder/DALI-2-Loesungen/_resampled/ScaleWidthWyIxMTMwIl0/Teaser-DALI-2-Room-Solution-520x293.jpg",
+      "alt": "Theben building-automation range image (illustrative, not the exact model)",
+      "sourceUrl": "https://www.theben.de/"
+    }
+  },
+  {
+    "slug": "theben-luxorliving-t41-pushbutton-interface",
+    "title": "Theben LUXORliving T4.1 Pushbutton Interface",
+    "brandSlug": "theben",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "LUXORliving T4.1",
+    "summary": "We recommend the LUXORliving T4.1 as our pick where conventional push-buttons should be integrated into LUXORliving, because Theben includes T4.1 interfaces in its LUXORliving packages. We would choose iON glass push-buttons instead where a designed KNX wall control is wanted.",
+    "ecosystems": [],
+    "protocols": [
+      "KNX TP (LUXORliving)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "LUXORliving is KNX-based: wired devices need KNX bus wiring, a LUXORliving/KNX power supply (e.g. P640 in Theben sets) and professional electrical installation; programming is via Theben LUXORliving tooling/app/cloud as applicable, not generic ETS assumptions. Regional 230 V load wiring, channel limits and exact app/cloud/voice integration must be confirmed; missing integration evidence is Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified electrician/KNX installer",
+      "LUXORliving system centre/power supply as applicable",
+      "Theben programming/app setup",
+      "Flush box, conventional volt-free buttons and bus wiring as applicable"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for keeping conventional buttons in LUXORliving",
+      "recommendation": "We recommend the LUXORliving T4.1 as our pick where conventional push-buttons should be integrated into LUXORliving, because Theben includes T4.1 interfaces in its LUXORliving packages.",
+      "bestFor": [
+        "Retaining existing button styles",
+        "LUXORliving packages"
+      ],
+      "notFor": [
+        "Mains switching directly",
+        "Unconfirmed input type"
+      ]
+    },
+    "strengths": [
+      "KNX-based LUXORliving system",
+      "Pushbutton interface for conventional buttons",
+      "Catalogued in Theben 2025 product catalogue"
+    ],
+    "considerations": [
+      "Professional wiring/configuration",
+      "Channel/load limits must be confirmed",
+      "Cloud/app/voice integration only where evidenced"
+    ],
+    "faqs": [
+      {
+        "question": "How many buttons?",
+        "answer": "Exact input count must be confirmed from Theben data; do not infer solely from the name."
+      },
+      {
+        "question": "Mains buttons?",
+        "answer": "Conventional push-button integration; exact contact requirements must be confirmed."
+      },
+      {
+        "question": "Standalone?",
+        "answer": "No, it interfaces to LUXORliving/KNX."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "LUXORliving T4.1"
+      },
+      {
+        "label": "Function",
+        "value": "Pushbutton interface for conventional buttons"
+      },
+      {
+        "label": "Bus",
+        "value": "KNX (wired TP unless stated otherwise)"
+      },
+      {
+        "label": "Configuration",
+        "value": "ETS and/or manufacturer easy tooling as stated for the exact variant; verify before purchase"
+      },
+      {
+        "label": "Mounting",
+        "value": "As stated for the exact variant (DIN rail or flush/wall)"
+      },
+      {
+        "label": "Supply",
+        "value": "KNX bus and/or mains as stated for the exact variant; regional voltage must be checked"
+      },
+      {
+        "label": "Ecosystem compatibility",
+        "value": "Unknown beyond the manufacturer/KNX system unless evidenced"
+      },
+      {
+        "label": "Inputs",
+        "value": "T4.1 designation; exact input count/type to confirm"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Theben product catalogue 2025",
+        "url": "https://www.theben.de/assets/PDF/Downloads/THEBEN-Produktkatalog-2025-en-EN-LR.pdf",
+        "official": true
+      },
+      {
+        "title": "Theben official news",
+        "url": "https://www.theben.de/the-company-en-gb/topical-themes/news/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.theben.de/assets/Bilder/DALI-2-Loesungen/_resampled/ScaleWidthWyIxMTMwIl0/Teaser-DALI-2-Room-Solution-520x293.jpg",
+      "alt": "Theben building-automation range image (illustrative, not the exact model)",
+      "sourceUrl": "https://www.theben.de/"
+    }
+  },
+  {
+    "slug": "theben-ion-room-controller",
+    "title": "Theben iON Room Controller",
+    "brandSlug": "theben",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "iON",
+    "summary": "We would choose a Theben iON room controller where a glass-front KNX/LUXORliving wall control is wanted, because Theben states iON touch sensors/room controllers are available for KNX and LUXORliving and can control light, blinds, temperature and scenes. The listing names only 'iON' without the exact variant/button count, so our stance is insufficient-evidence as named.",
+    "ecosystems": [],
+    "protocols": [
+      "KNX TP"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Wired KNX bus wiring, KNX power supply and professional ETS/easy configuration by a qualified installer are required; regional voltage, bus topology and exact application program must be checked before purchase. Third-party voice/platform compatibility beyond the manufacturer system is Unknown unless the exact integration is evidenced. LUXORliving is KNX-based: wired devices need KNX bus wiring, a LUXORliving/KNX power supply (e.g. P640 in Theben sets) and professional electrical installation; programming is via Theben LUXORliving tooling/app/cloud as applicable, not generic ETS assumptions. Regional 230 V load wiring, channel limits and exact app/cloud/voice integration must be confirmed; missing integration evidence is Unknown. Exact iON variant, button count, temperature sensor, display and finish are Unknown from the generic listing. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified KNX installer; wall box and bus wiring",
+      "Exact iON variant/finish confirmation",
+      "KNX or LUXORliving configuration"
+    ],
+    "verdict": {
+      "stance": "insufficient-evidence",
+      "headline": "Exact iON variant must be named before specifying",
+      "recommendation": "We would choose a Theben iON room controller where a glass-front KNX/LUXORliving wall control is wanted, because Theben states iON touch sensors/room controllers are available for KNX and LUXORliving and can control light, blinds, temperature and scenes.",
+      "bestFor": [
+        "Glass-front KNX/LUXORliving room control",
+        "Light, blind, temperature and scene control stated"
+      ],
+      "notFor": [
+        "Buying generic 'iON' without variant",
+        "Standalone thermostat use"
+      ]
+    },
+    "strengths": [
+      "Glass design in black/white stated by Theben",
+      "KNX and LUXORliving versions stated"
+    ],
+    "considerations": [
+      "Exact variant not named",
+      "Button/sensor details Unknown",
+      "Professional configuration"
+    ],
+    "faqs": [
+      {
+        "question": "Which iON is it?",
+        "answer": "The listing does not name the exact variant, so button count and sensor details are Unknown."
+      },
+      {
+        "question": "KNX or LUXORliving?",
+        "answer": "Theben offers iON for both; the exact version must match the system."
+      },
+      {
+        "question": "Temperature control?",
+        "answer": "Theben states room temperature control among iON functions; exact sensor variant must be confirmed."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "iON (exact variant not stated)"
+      },
+      {
+        "label": "Function",
+        "value": "KNX/LUXORliving push-button sensor and room controller, glass front"
+      },
+      {
+        "label": "Bus",
+        "value": "KNX (wired TP unless stated otherwise)"
+      },
+      {
+        "label": "Configuration",
+        "value": "ETS and/or manufacturer easy tooling as stated for the exact variant; verify before purchase"
+      },
+      {
+        "label": "Mounting",
+        "value": "As stated for the exact variant (DIN rail or flush/wall)"
+      },
+      {
+        "label": "Supply",
+        "value": "KNX bus and/or mains as stated for the exact variant; regional voltage must be checked"
+      },
+      {
+        "label": "Ecosystem compatibility",
+        "value": "Unknown beyond the manufacturer/KNX system unless evidenced"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Theben product catalogue 2025",
+        "url": "https://www.theben.de/assets/PDF/Downloads/THEBEN-Produktkatalog-2025-en-EN-LR.pdf",
+        "official": true
+      },
+      {
+        "title": "Theben official news",
+        "url": "https://www.theben.de/the-company-en-gb/topical-themes/news/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.theben.de/assets/Bilder/DALI-2-Loesungen/_resampled/ScaleWidthWyIxMTMwIl0/Teaser-DALI-2-Room-Solution-520x293.jpg",
+      "alt": "Theben building-automation range image (illustrative, not the exact model)",
+      "sourceUrl": "https://www.theben.de/"
+    }
+  },
+  {
+    "slug": "theben-luxorliving-cp10",
+    "title": "Theben LUXORliving CP10",
+    "brandSlug": "theben",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "LUXORliving CP10",
+    "summary": "We recommend the LUXORliving CP10 as our pick where a fixed central touch panel is wanted, because Theben describes it as a touch-display indoor station for LUXORliving with app connectivity, central control via LUXORplay and optional door-communication/video integration. We would choose phone app control alone where a wall panel adds no value.",
+    "ecosystems": [],
+    "protocols": [
+      "KNX TP (LUXORliving)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "LUXORliving is KNX-based: wired devices need KNX bus wiring, a LUXORliving/KNX power supply (e.g. P640 in Theben sets) and professional electrical installation; programming is via Theben LUXORliving tooling/app/cloud as applicable, not generic ETS assumptions. Regional 230 V load wiring, channel limits and exact app/cloud/voice integration must be confirmed; missing integration evidence is Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified electrician/KNX installer",
+      "LUXORliving system centre/power supply as applicable",
+      "Theben programming/app setup",
+      "Wall mounting, power/network/bus wiring as required by exact variant",
+      "LUXORplay/app setup; door station pairing if used"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for a central LUXORliving touch panel",
+      "recommendation": "We recommend the LUXORliving CP10 as our pick where a fixed central touch panel is wanted, because Theben describes it as a touch-display indoor station for LUXORliving with app connectivity, central control via LUXORplay and optional door-communication/video integration.",
+      "bestFor": [
+        "Fixed central control point",
+        "Optional door video integration"
+      ],
+      "notFor": [
+        "Standalone intercom without compatible door station",
+        "Unconfirmed mounting/power requirements"
+      ]
+    },
+    "strengths": [
+      "KNX-based LUXORliving system",
+      "Central touch control panel / indoor station",
+      "Catalogued in Theben 2025 product catalogue"
+    ],
+    "considerations": [
+      "Professional wiring/configuration",
+      "Channel/load limits must be confirmed",
+      "Cloud/app/voice integration only where evidenced"
+    ],
+    "faqs": [
+      {
+        "question": "Is it a door intercom?",
+        "answer": "Theben states door communication with optional video can be integrated; exact door-station compatibility is Unknown until confirmed."
+      },
+      {
+        "question": "App needed?",
+        "answer": "It has app connectivity and LUXORplay central control stated."
+      },
+      {
+        "question": "Power?",
+        "answer": "Exact supply/mounting must be confirmed for the variant."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "LUXORliving CP10"
+      },
+      {
+        "label": "Function",
+        "value": "Central touch control panel / indoor station"
+      },
+      {
+        "label": "Bus",
+        "value": "KNX (wired TP unless stated otherwise)"
+      },
+      {
+        "label": "Configuration",
+        "value": "ETS and/or manufacturer easy tooling as stated for the exact variant; verify before purchase"
+      },
+      {
+        "label": "Mounting",
+        "value": "As stated for the exact variant (DIN rail or flush/wall)"
+      },
+      {
+        "label": "Supply",
+        "value": "KNX bus and/or mains as stated for the exact variant; regional voltage must be checked"
+      },
+      {
+        "label": "Ecosystem compatibility",
+        "value": "Unknown beyond the manufacturer/KNX system unless evidenced"
+      },
+      {
+        "label": "Display",
+        "value": "Touch display; exact size/resolution to confirm"
+      },
+      {
+        "label": "Door communication",
+        "value": "Optional video surveillance/door communication integration stated by Theben"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Theben product catalogue 2025",
+        "url": "https://www.theben.de/assets/PDF/Downloads/THEBEN-Produktkatalog-2025-en-EN-LR.pdf",
+        "official": true
+      },
+      {
+        "title": "Theben official news",
+        "url": "https://www.theben.de/the-company-en-gb/topical-themes/news/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.theben.de/assets/Bilder/DALI-2-Loesungen/_resampled/ScaleWidthWyIxMTMwIl0/Teaser-DALI-2-Room-Solution-520x293.jpg",
+      "alt": "Theben building-automation range image (illustrative, not the exact model)",
+      "sourceUrl": "https://www.theben.de/"
+    }
+  },
+  {
+    "slug": "theben-thepiccola-p360-knx",
+    "title": "Theben thePiccola P360 KNX",
+    "brandSlug": "theben",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "thePiccola P360 KNX",
+    "summary": "We recommend the thePiccola P360 KNX as our pick for discreet false-ceiling presence detection, because Theben states the KNX version supports motion/brightness-dependent lighting control with temperature sensor and KNX Data Secure, and catalogues a 50 m² (Ø 8 m, 360°) detection area with 2 light and 2 presence channels. We would choose a larger detector for open-plan areas beyond that zone.",
+    "ecosystems": [],
+    "protocols": [
+      "KNX TP"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Wired KNX bus wiring, KNX power supply and professional ETS/easy configuration by a qualified installer are required; regional voltage, bus topology and exact application program must be checked before purchase. Third-party voice/platform compatibility beyond the manufacturer system is Unknown unless the exact integration is evidenced. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified KNX installer/electrician",
+      "KNX bus wiring and power supply",
+      "ETS configuration; detection-zone planning"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for discreet false-ceiling KNX presence detection",
+      "recommendation": "We recommend the thePiccola P360 KNX as our pick for discreet false-ceiling presence detection, because Theben states the KNX version supports motion/brightness-dependent lighting control with temperature sensor and KNX Data Secure, and catalogues a 50 m² (Ø 8 m, 360°) detection area with 2 light and 2 presence channels.",
+      "bestFor": [
+        "Mini KNX presence detector for false ceilings",
+        "KNX lighting/HVAC automation"
+      ],
+      "notFor": [
+        "Standalone mains switching without KNX",
+        "Unplanned detection zones"
+      ]
+    },
+    "strengths": [
+      "KNX presence/motion detection",
+      "Mini KNX presence detector for false ceilings",
+      "Catalogued by Theben"
+    ],
+    "considerations": [
+      "Wired KNX and ETS required",
+      "Exact detection area/channel data must be confirmed",
+      "Mounting height/zone planning matters"
+    ],
+    "faqs": [
+      {
+        "question": "Ceiling type?",
+        "answer": "It is for false ceilings; exact cut-out/mounting must be confirmed."
+      },
+      {
+        "question": "Data Secure?",
+        "answer": "Theben states KNX Data Secure protection for thePiccola KNX."
+      },
+      {
+        "question": "Temperature?",
+        "answer": "An integrated temperature sensor is stated."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "thePiccola P360 KNX"
+      },
+      {
+        "label": "Function",
+        "value": "Mini KNX presence detector for false ceilings"
+      },
+      {
+        "label": "Bus",
+        "value": "KNX (wired TP unless stated otherwise)"
+      },
+      {
+        "label": "Configuration",
+        "value": "ETS and/or manufacturer easy tooling as stated for the exact variant; verify before purchase"
+      },
+      {
+        "label": "Mounting",
+        "value": "As stated for the exact variant (DIN rail or flush/wall)"
+      },
+      {
+        "label": "Supply",
+        "value": "KNX bus and/or mains as stated for the exact variant; regional voltage must be checked"
+      },
+      {
+        "label": "Ecosystem compatibility",
+        "value": "Unknown beyond the manufacturer/KNX system unless evidenced"
+      },
+      {
+        "label": "Detection area",
+        "value": "50 m² (Ø 8 m, 360°) catalogued"
+      },
+      {
+        "label": "Channels",
+        "value": "2 x light, 2 x presence catalogued"
+      },
+      {
+        "label": "Security",
+        "value": "KNX Data Secure stated"
+      },
+      {
+        "label": "Sensor",
+        "value": "Integrated temperature sensor stated"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Theben product catalogue 2025",
+        "url": "https://www.theben.de/assets/PDF/Downloads/THEBEN-Produktkatalog-2025-en-EN-LR.pdf",
+        "official": true
+      },
+      {
+        "title": "Theben official news",
+        "url": "https://www.theben.de/the-company-en-gb/topical-themes/news/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.theben.de/assets/media-text-block/_resampled/ScaleWidthWyIxMTMwIl0/Bewegungsmelder-16-9-2080520-9070591-09.jpg",
+      "alt": "Theben ceiling presence detector range image (illustrative, not the exact model)",
+      "sourceUrl": "https://www.theben.de/"
+    }
+  },
+  {
+    "slug": "theben-themura-p180-knx",
+    "title": "Theben theMura P180 KNX",
+    "brandSlug": "theben",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "theMura P180 KNX",
+    "summary": "We recommend the theMura P180 KNX as our pick where wall-mounted presence detection plus configurable buttons suit the room, because Theben states theMura KNX/LUXORliving versions have integrated buttons for energy-efficient lighting control. We would choose ceiling detection where wall position would create blind spots.",
+    "ecosystems": [],
+    "protocols": [
+      "KNX TP"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Wired KNX bus wiring, KNX power supply and professional ETS/easy configuration by a qualified installer are required; regional voltage, bus topology and exact application program must be checked before purchase. Third-party voice/platform compatibility beyond the manufacturer system is Unknown unless the exact integration is evidenced. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified KNX installer/electrician",
+      "KNX bus wiring and power supply",
+      "ETS configuration; detection-zone planning"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for wall-mounted KNX presence detection with buttons",
+      "recommendation": "We recommend the theMura P180 KNX as our pick where wall-mounted presence detection plus configurable buttons suit the room, because Theben states theMura KNX/LUXORliving versions have integrated buttons for energy-efficient lighting control.",
+      "bestFor": [
+        "Wall-mounted KNX presence detector with configurable buttons",
+        "KNX lighting/HVAC automation"
+      ],
+      "notFor": [
+        "Standalone mains switching without KNX",
+        "Unplanned detection zones"
+      ]
+    },
+    "strengths": [
+      "KNX presence/motion detection",
+      "Wall-mounted KNX presence detector with configurable buttons",
+      "Catalogued by Theben"
+    ],
+    "considerations": [
+      "Wired KNX and ETS required",
+      "Exact detection area/channel data must be confirmed",
+      "Mounting height/zone planning matters"
+    ],
+    "faqs": [
+      {
+        "question": "Buttons for what?",
+        "answer": "Freely configurable buttons for lighting control functions; exact assignment is configured."
+      },
+      {
+        "question": "LUXORliving too?",
+        "answer": "Theben states theMura can be used in KNX and LUXORliving."
+      },
+      {
+        "question": "Detection area?",
+        "answer": "Exact P180 area/height data must be confirmed from Theben data."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "theMura P180 KNX"
+      },
+      {
+        "label": "Function",
+        "value": "Wall-mounted KNX presence detector with configurable buttons"
+      },
+      {
+        "label": "Bus",
+        "value": "KNX (wired TP unless stated otherwise)"
+      },
+      {
+        "label": "Configuration",
+        "value": "ETS and/or manufacturer easy tooling as stated for the exact variant; verify before purchase"
+      },
+      {
+        "label": "Mounting",
+        "value": "As stated for the exact variant (DIN rail or flush/wall)"
+      },
+      {
+        "label": "Supply",
+        "value": "KNX bus and/or mains as stated for the exact variant; regional voltage must be checked"
+      },
+      {
+        "label": "Ecosystem compatibility",
+        "value": "Unknown beyond the manufacturer/KNX system unless evidenced"
+      },
+      {
+        "label": "Mounting",
+        "value": "Wall, flush (Theben)"
+      },
+      {
+        "label": "Buttons",
+        "value": "Freely configurable buttons stated"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Theben product catalogue 2025",
+        "url": "https://www.theben.de/assets/PDF/Downloads/THEBEN-Produktkatalog-2025-en-EN-LR.pdf",
+        "official": true
+      },
+      {
+        "title": "Theben official news",
+        "url": "https://www.theben.de/the-company-en-gb/topical-themes/news/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.theben.de/assets/media-text-block/_resampled/ScaleWidthWyIxMTMwIl0/Bewegungsmelder-16-9-2080520-9070591-09.jpg",
+      "alt": "Theben ceiling presence detector range image (illustrative, not the exact model)",
+      "sourceUrl": "https://www.theben.de/"
+    }
+  },
+  {
+    "slug": "theben-theluxa-p300-knx",
+    "title": "Theben theLuxa P300 KNX",
+    "brandSlug": "theben",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "theLuxa P300 KNX",
+    "summary": "We recommend the theLuxa P300 KNX as our pick for outdoor KNX motion detection at entrances/driveways, because Theben states it has integrated brightness and temperature sensors for optimal lighting control. We would not rely on it as a burglar-alarm detector; it is a lighting/automation sensor.",
+    "ecosystems": [],
+    "protocols": [
+      "KNX TP"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Wired KNX bus wiring, KNX power supply and professional ETS/easy configuration by a qualified installer are required; regional voltage, bus topology and exact application program must be checked before purchase. Third-party voice/platform compatibility beyond the manufacturer system is Unknown unless the exact integration is evidenced. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified KNX installer/electrician",
+      "KNX bus wiring and power supply",
+      "ETS configuration; detection-zone planning"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for outdoor KNX motion detection",
+      "recommendation": "We recommend the theLuxa P300 KNX as our pick for outdoor KNX motion detection at entrances/driveways, because Theben states it has integrated brightness and temperature sensors for optimal lighting control.",
+      "bestFor": [
+        "Outdoor KNX motion detector with brightness/temperature sensors",
+        "KNX lighting/HVAC automation"
+      ],
+      "notFor": [
+        "Standalone mains switching without KNX",
+        "Unplanned detection zones"
+      ]
+    },
+    "strengths": [
+      "KNX presence/motion detection",
+      "Outdoor KNX motion detector with brightness/temperature sensors",
+      "Catalogued by Theben"
+    ],
+    "considerations": [
+      "Wired KNX and ETS required",
+      "Exact detection area/channel data must be confirmed",
+      "Mounting height/zone planning matters"
+    ],
+    "faqs": [
+      {
+        "question": "Alarm use?",
+        "answer": "No: specify it for lighting/automation, not as a certified intruder detector."
+      },
+      {
+        "question": "Sensors?",
+        "answer": "Integrated brightness and temperature sensors are stated."
+      },
+      {
+        "question": "IP limit/range?",
+        "answer": "Exact IP limit and detection range must be confirmed from Theben data."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "theLuxa P300 KNX"
+      },
+      {
+        "label": "Function",
+        "value": "Outdoor KNX motion detector with brightness/temperature sensors"
+      },
+      {
+        "label": "Bus",
+        "value": "KNX (wired TP unless stated otherwise)"
+      },
+      {
+        "label": "Configuration",
+        "value": "ETS and/or manufacturer easy tooling as stated for the exact variant; verify before purchase"
+      },
+      {
+        "label": "Mounting",
+        "value": "As stated for the exact variant (DIN rail or flush/wall)"
+      },
+      {
+        "label": "Supply",
+        "value": "KNX bus and/or mains as stated for the exact variant; regional voltage must be checked"
+      },
+      {
+        "label": "Ecosystem compatibility",
+        "value": "Unknown beyond the manufacturer/KNX system unless evidenced"
+      },
+      {
+        "label": "Sensors",
+        "value": "Brightness and temperature stated"
+      },
+      {
+        "label": "Use",
+        "value": "Outdoor lighting control (entrances, parking, access areas)"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Theben product catalogue 2025",
+        "url": "https://www.theben.de/assets/PDF/Downloads/THEBEN-Produktkatalog-2025-en-EN-LR.pdf",
+        "official": true
+      },
+      {
+        "title": "Theben official news",
+        "url": "https://www.theben.de/the-company-en-gb/topical-themes/news/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.theben.de/assets/media-text-block/_resampled/ScaleWidthWyIxMTMwIl0/Bewegungsmelder-16-9-2080520-9070591-09.jpg",
+      "alt": "Theben ceiling presence detector range image (illustrative, not the exact model)",
+      "sourceUrl": "https://www.theben.de/"
+    }
+  },
+  {
+    "slug": "theben-theprema-p360-knx",
+    "title": "Theben thePrema P360 KNX",
+    "brandSlug": "theben",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "thePrema P360 KNX",
+    "summary": "We recommend the thePrema P360 KNX as our pick for ceiling presence detection controlling lighting and HVAC, because Theben catalogues thePrema KNX presence detectors for that role. We would choose the Multi/CO2 variant only where air-quality sensing is explicitly required and confirmed, rather than assuming this listing includes it.",
+    "ecosystems": [],
+    "protocols": [
+      "KNX TP"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Wired KNX bus wiring, KNX power supply and professional ETS/easy configuration by a qualified installer are required; regional voltage, bus topology and exact application program must be checked before purchase. Third-party voice/platform compatibility beyond the manufacturer system is Unknown unless the exact integration is evidenced. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified KNX installer/electrician",
+      "KNX bus wiring and power supply",
+      "ETS configuration; detection-zone planning"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for ceiling KNX presence detection for light and HVAC",
+      "recommendation": "We recommend the thePrema P360 KNX as our pick for ceiling presence detection controlling lighting and HVAC, because Theben catalogues thePrema KNX presence detectors for that role.",
+      "bestFor": [
+        "Ceiling KNX presence detector for lighting/HVAC",
+        "KNX lighting/HVAC automation"
+      ],
+      "notFor": [
+        "Standalone mains switching without KNX",
+        "Unplanned detection zones"
+      ]
+    },
+    "strengths": [
+      "KNX presence/motion detection",
+      "Ceiling KNX presence detector for lighting/HVAC",
+      "Catalogued by Theben"
+    ],
+    "considerations": [
+      "Wired KNX and ETS required",
+      "Exact detection area/channel data must be confirmed",
+      "Mounting height/zone planning matters"
+    ],
+    "faqs": [
+      {
+        "question": "CO2 included?",
+        "answer": "Unknown for this listing; Theben's CO2 model is thePrema P360 KNX Multi, a separate variant."
+      },
+      {
+        "question": "HVAC control?",
+        "answer": "Presence-based HVAC control is the catalogued role; exact channels must be confirmed."
+      },
+      {
+        "question": "Detection area?",
+        "answer": "Confirm exact area/mounting height from Theben data."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "thePrema P360 KNX"
+      },
+      {
+        "label": "Function",
+        "value": "Ceiling KNX presence detector for lighting/HVAC"
+      },
+      {
+        "label": "Bus",
+        "value": "KNX (wired TP unless stated otherwise)"
+      },
+      {
+        "label": "Configuration",
+        "value": "ETS and/or manufacturer easy tooling as stated for the exact variant; verify before purchase"
+      },
+      {
+        "label": "Mounting",
+        "value": "As stated for the exact variant (DIN rail or flush/wall)"
+      },
+      {
+        "label": "Supply",
+        "value": "KNX bus and/or mains as stated for the exact variant; regional voltage must be checked"
+      },
+      {
+        "label": "Ecosystem compatibility",
+        "value": "Unknown beyond the manufacturer/KNX system unless evidenced"
+      },
+      {
+        "label": "Variants",
+        "value": "Multi/CO2 versions exist separately; do not assume CO2 in this listing"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Theben product catalogue 2025",
+        "url": "https://www.theben.de/assets/PDF/Downloads/THEBEN-Produktkatalog-2025-en-EN-LR.pdf",
+        "official": true
+      },
+      {
+        "title": "Theben official news",
+        "url": "https://www.theben.de/the-company-en-gb/topical-themes/news/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.theben.de/assets/media-text-block/_resampled/ScaleWidthWyIxMTMwIl0/Bewegungsmelder-16-9-2080520-9070591-09.jpg",
+      "alt": "Theben ceiling presence detector range image (illustrative, not the exact model)",
+      "sourceUrl": "https://www.theben.de/"
+    }
+  },
+  {
+    "slug": "theben-theronda-p360-knx",
+    "title": "Theben theRonda P360 KNX",
+    "brandSlug": "theben",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "theRonda P360 KNX",
+    "summary": "We recommend the theRonda P360 KNX as our pick for larger rooms/open-plan ceiling detection on KNX, because Theben catalogues theRonda P360 KNX among its KNX ceiling presence detectors. We would choose thePiccola instead for small false-ceiling rooms where discreet size matters more than coverage.",
+    "ecosystems": [],
+    "protocols": [
+      "KNX TP"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Wired KNX bus wiring, KNX power supply and professional ETS/easy configuration by a qualified installer are required; regional voltage, bus topology and exact application program must be checked before purchase. Third-party voice/platform compatibility beyond the manufacturer system is Unknown unless the exact integration is evidenced. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified KNX installer/electrician",
+      "KNX bus wiring and power supply",
+      "ETS configuration; detection-zone planning"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for larger-room ceiling KNX presence detection",
+      "recommendation": "We recommend the theRonda P360 KNX as our pick for larger rooms/open-plan ceiling detection on KNX, because Theben catalogues theRonda P360 KNX among its KNX ceiling presence detectors.",
+      "bestFor": [
+        "Ceiling KNX presence detector for larger rooms",
+        "KNX lighting/HVAC automation"
+      ],
+      "notFor": [
+        "Standalone mains switching without KNX",
+        "Unplanned detection zones"
+      ]
+    },
+    "strengths": [
+      "KNX presence/motion detection",
+      "Ceiling KNX presence detector for larger rooms",
+      "Catalogued by Theben"
+    ],
+    "considerations": [
+      "Wired KNX and ETS required",
+      "Exact detection area/channel data must be confirmed",
+      "Mounting height/zone planning matters"
+    ],
+    "faqs": [
+      {
+        "question": "Room size?",
+        "answer": "Confirm exact detection area at the planned mounting height before specifying."
+      },
+      {
+        "question": "DALI version?",
+        "answer": "theRonda also exists in DALI versions; this listing is KNX, do not mix buses."
+      },
+      {
+        "question": "HVAC?",
+        "answer": "Presence output can feed KNX HVAC logic; exact channels must be confirmed."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "theRonda P360 KNX"
+      },
+      {
+        "label": "Function",
+        "value": "Ceiling KNX presence detector for larger rooms"
+      },
+      {
+        "label": "Bus",
+        "value": "KNX (wired TP unless stated otherwise)"
+      },
+      {
+        "label": "Configuration",
+        "value": "ETS and/or manufacturer easy tooling as stated for the exact variant; verify before purchase"
+      },
+      {
+        "label": "Mounting",
+        "value": "As stated for the exact variant (DIN rail or flush/wall)"
+      },
+      {
+        "label": "Supply",
+        "value": "KNX bus and/or mains as stated for the exact variant; regional voltage must be checked"
+      },
+      {
+        "label": "Ecosystem compatibility",
+        "value": "Unknown beyond the manufacturer/KNX system unless evidenced"
+      },
+      {
+        "label": "Detection area",
+        "value": "Exact area/mounting height to confirm from Theben data"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Theben product catalogue 2025",
+        "url": "https://www.theben.de/assets/PDF/Downloads/THEBEN-Produktkatalog-2025-en-EN-LR.pdf",
+        "official": true
+      },
+      {
+        "title": "Theben official news",
+        "url": "https://www.theben.de/the-company-en-gb/topical-themes/news/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.theben.de/assets/media-text-block/_resampled/ScaleWidthWyIxMTMwIl0/Bewegungsmelder-16-9-2080520-9070591-09.jpg",
+      "alt": "Theben ceiling presence detector range image (illustrative, not the exact model)",
+      "sourceUrl": "https://www.theben.de/"
+    }
+  }
+]

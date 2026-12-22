@@ -1,0 +1,680 @@
+[
+  {
+    "slug": "flair-bridge",
+    "title": "Flair Bridge",
+    "brandSlug": "flair",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "Bridge (FLAIRBRIDGE001)",
+    "summary": "We recommend the Flair Bridge as our pick for any new Flair Smart Vent system, because Flair states every new Smart Vent home needs a Bridge (or Bridge Pro) as its central networking device and that Pucks then run wire-free. We would choose Ethernet over Wi-Fi where possible for the more dependable connection Flair describes, and add Bridges rather than stretch one beyond its roughly 2,500 sq ft stated coverage.",
+    "ecosystems": [],
+    "protocols": [
+      "Wi-Fi",
+      "Ethernet",
+      "915 MHz Flair radio"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Smart Vents do not connect to Wi-Fi themselves: Flair states they need a Bridge or Bridge Pro hub, and each Smart Vent room also needs a Puck or supported integrated thermostat room sensor. Vent zoning is thermostat- and HVAC-dependent: entry-level systems limit vent closures for safety (Flair's one-third rule: no more than one-third of vents in a thermostat zone closed at once), because closing vents raises duct static pressure. Confirm thermostat integration, vent sizes and HVAC suitability before buying; a Puck 2 cannot act as gateway, and first-generation Gateway Pucks cannot serve Puck 2s. Third-party platform control belongs to the wider Flair system/Pucks, not the Bridge alone, and is otherwise Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Flair Smart Vents and/or Pucks to connect; Bridge alone controls nothing",
+      "Ethernet to router preferred, or Wi-Fi; stable internet required",
+      "Central placement; about 2,500 sq ft stated coverage, add Bridges for larger homes",
+      "Power adapter (Type A US/CA/MX in box), USB-A to USB-C cable and Ethernet cable included"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our required hub for new Smart Vent zoning",
+      "recommendation": "We recommend it as the hub for new Smart Vent systems and for wire-free Puck 2 installs. We would choose Bridge Pro instead for Pro zoning, staged heating or static-pressure monitoring.",
+      "bestFor": [
+        "New Smart Vent zoning systems",
+        "Wire-free battery Pucks",
+        "Ethernet or Wi-Fi networking, expandable with more Bridges"
+      ],
+      "notFor": [
+        "Standalone use without Flair vents/Pucks",
+        "Pro zoning/staged heating (needs Bridge Pro)",
+        "Homes where thermostat/HVAC vent-closure limits are unsuitable"
+      ]
+    },
+    "strengths": [
+      "Required central hub stated by Flair for Smart Vents",
+      "915 MHz long-range radio to Pucks/vents stated",
+      "Ethernet option for dependable connectivity",
+      "Over-the-air software updates stated"
+    ],
+    "considerations": [
+      "Accessory dependence: useless without Flair devices",
+      "Coverage depends on layout/materials",
+      "Vent closures limited by HVAC static-pressure safety rules"
+    ],
+    "faqs": [
+      {
+        "question": "Do I need a Bridge for Smart Vents?",
+        "answer": "Yes. Flair states every new Flair home using Smart Vents needs a Bridge or Bridge Pro; Smart Vents do not connect to Wi-Fi themselves."
+      },
+      {
+        "question": "Can a Puck 2 replace the Bridge?",
+        "answer": "No. Puck 2 has no gateway mode; without a Bridge it runs Solo Mode plugged into power and serves only its own room."
+      },
+      {
+        "question": "How much home does one cover?",
+        "answer": "Flair states about 2,500 sq ft centrally located; layout and materials affect range and more Bridges can be added."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model/SKU",
+        "value": "Bridge / FLAIRBRIDGE001"
+      },
+      {
+        "label": "Role",
+        "value": "Central networking hub for Flair Pucks and Smart Vents"
+      },
+      {
+        "label": "Device radio",
+        "value": "915 MHz Flair long-range radio stated"
+      },
+      {
+        "label": "Network",
+        "value": "Ethernet or Wi-Fi"
+      },
+      {
+        "label": "Coverage",
+        "value": "About 2,500 sq ft stated, layout-dependent"
+      },
+      {
+        "label": "In the box",
+        "value": "Bridge, Type A power adapter, USB-A to USB-C cable, Ethernet cable"
+      },
+      {
+        "label": "Software",
+        "value": "Over-the-air updates stated"
+      },
+      {
+        "label": "Colour",
+        "value": "White"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Flair Bridge official product page",
+        "url": "https://flair.co/products/bridge",
+        "official": true
+      },
+      {
+        "title": "Flair support: what devices do I need?",
+        "url": "https://support.flair.co/hc/en-us/articles/360045067472-What-Flair-devices-do-I-need",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://flair.co/cdn/shop/files/Bridge-on-Desk_c7a2750d-3356-47db-8eba-32ffd3c76eeb.png?v=14872039992314509033",
+      "alt": "A white Flair Bridge with its antenna up on a counter",
+      "sourceUrl": "https://flair.co/products/bridge"
+    }
+  },
+  {
+    "slug": "flair-bridge-pro",
+    "title": "Flair Bridge Pro",
+    "brandSlug": "flair",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "Bridge Pro (FLAIRBRIDGE001P)",
+    "summary": "We recommend the Bridge Pro as our pick only through a certified HVAC professional, because Flair states it is Pro-only and powers Pro Zoning with real-time static-pressure monitoring, staged heating and boiler/baseboard smart heating. We would choose the standard Bridge instead for entry-level DIY Smart Vent zoning or mini-split Pucks.",
+    "ecosystems": [],
+    "protocols": [
+      "Ethernet",
+      "Wi-Fi",
+      "915 MHz Flair radio"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Pro-only: Flair states it must be installed by a certified HVAC professional and is sold to qualified dealers, contractors, builders and distributors. Pro Zoning combines Bridge Pro, Static Pressure Kit and Smart Vents; Pro+ multi-speed fan control needs compatible HVAC equipment and a thermostat adapter (named adapter compatibility is equipment-specific). Staged heating needs a Puck 2 Pro (or Puck Pro) controlling ductless first stage by infrared, with Bridge Pro managing second-stage boiler/baseboard directly or via existing thermostat. HVAC pressure, thermostat and equipment compatibility must be assessed by the installer; anything not confirmed for the exact equipment is Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Certified HVAC professional installation; Pro account/dealer channel",
+      "Static Pressure Kit and Smart Vents for Pro Zoning",
+      "Puck 2 Pro per ductless head for staged heating first stage",
+      "Ethernet/Wi-Fi internet, power adapter and cables as supplied"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our Pro pick for pressure-aware zoning and staged heating",
+      "recommendation": "We recommend it for professionally installed Pro zoning, staged heating and boiler/baseboard control. We would not choose it as a DIY hub.",
+      "bestFor": [
+        "Pro Zoning with static-pressure monitoring",
+        "Staged heating: ductless plus boiler/baseboard",
+        "Boiler and electric baseboard zonal control"
+      ],
+      "notFor": [
+        "DIY purchase/installation",
+        "Entry-level zoning where standard Bridge suffices",
+        "Unassessed HVAC/thermostat equipment"
+      ]
+    },
+    "strengths": [
+      "Real-time static-pressure system protection with Static Pressure Kit",
+      "Direct second-stage heating management stated",
+      "Pro support and training simulator stated",
+      "Over-the-air updates stated"
+    ],
+    "considerations": [
+      "Pro-only sale and certified installation",
+      "Needs companion devices per solution",
+      "Equipment/adapter compatibility is model-specific"
+    ],
+    "faqs": [
+      {
+        "question": "Can a homeowner buy and install it?",
+        "answer": "No. Flair states Bridge Pro is Pro-only, sold to qualified trade buyers and must be installed by a certified HVAC professional."
+      },
+      {
+        "question": "What does it add over Bridge?",
+        "answer": "HVAC equipment interface roles: Pro zoning with static-pressure monitoring, staged heating second-stage control, and boiler/baseboard smart heating."
+      },
+      {
+        "question": "Which Puck for staged heating?",
+        "answer": "Flair names the Puck 2 Pro (sold separately) controlling ductless heat pumps by infrared as first stage."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model/SKU",
+        "value": "Bridge Pro / FLAIRBRIDGE001P"
+      },
+      {
+        "label": "Role",
+        "value": "Pro hub and HVAC equipment interface"
+      },
+      {
+        "label": "Solutions",
+        "value": "Pro Zoning, staged heating, boiler/baseboard smart heating"
+      },
+      {
+        "label": "Companions",
+        "value": "Static Pressure Kit, Smart Vents, Puck 2 Pro as applicable"
+      },
+      {
+        "label": "In the box",
+        "value": "Bridge Pro, Type A power adapter, USB-A to USB-C cable, Ethernet cable"
+      },
+      {
+        "label": "Software",
+        "value": "Over-the-air updates stated"
+      },
+      {
+        "label": "Availability",
+        "value": "Pro-only, certified HVAC installation"
+      },
+      {
+        "label": "Colour",
+        "value": "White"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Flair Bridge Pro official product page",
+        "url": "https://flair.co/products/bridge-pro",
+        "official": true
+      },
+      {
+        "title": "Flair Pro Zoning official page",
+        "url": "https://flair.co/pages/pro-zoning",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://flair.co/cdn/shop/files/Pro-Zoning-Diagram-White-Background.png?v=3300178812825574537&width=1600",
+      "alt": "Diagram of a Flair Pro Zoning system with Bridge Pro and Static Pressure Kit at the air handler (official Flair diagram, not a product photo)",
+      "sourceUrl": "https://flair.co/products/bridge-pro"
+    }
+  },
+  {
+    "slug": "flair-puck-2-pro",
+    "title": "Flair Puck 2 Pro",
+    "brandSlug": "flair",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "Puck 2 Pro (FLAIRPUCK2001P)",
+    "summary": "We recommend the Puck 2 Pro as our pick for professionally installed ductless and Pro zoning work, because Flair states it senses temperature and humidity, controls 200+ mini-split brands by infrared, and works wire-free with a Bridge or Bridge Pro. We would choose the homeowner Puck 2 route instead where Pro-only features and certified installation are not needed.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "915 MHz Flair radio",
+      "Infrared (IR)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Pro-only and certified-HVAC-installer fitted. One Puck is needed per mini-split indoor head, window or portable unit, and the exact unit must be infrared-remote controlled and in Flair's supported code sets; brand-level claims do not guarantee an exact model. Wire-free battery use needs a Bridge or Bridge Pro; otherwise wired USB-C power. For Smart Vent zoning it is a room sensor within a Bridge/Bridge Pro system subject to thermostat integration and HVAC static-pressure vent-closure limits. Ducted mini-splits may need a manufacturer wall-mounted IR receiver. Alexa/Google Home are stated by Flair; other platforms are Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Certified HVAC professional installation via Flair Pro channel",
+      "Bridge or Bridge Pro for wire-free use (sold separately)",
+      "One per ductless head unit; IR line of sight/placement",
+      "2 x AAA batteries included or USB-C wired power; screw/adhesive mounting"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our Pro pick for ductless control and room sensing",
+      "recommendation": "We recommend it for Pro ductless, zoning, staged-heating and boiler/baseboard installs. We would not choose it for DIY purchase.",
+      "bestFor": [
+        "200+ mini-split brands stated, infrared control",
+        "Temperature/humidity sensing at sitting height",
+        "Alexa and Google Home stated"
+      ],
+      "notFor": [
+        "DIY retail purchase",
+        "Units without supported IR remote control",
+        "Zoning without Bridge/thermostat/HVAC assessment"
+      ]
+    },
+    "strengths": [
+      "Rotate-to-adjust tactile control without phone",
+      "Auto Dry humidity mode and Smart Away stated",
+      "7-day scheduling and contractor remote access stated",
+      "Wi-Fi, 915 MHz and IR in one device"
+    ],
+    "considerations": [
+      "Pro-only availability and installation",
+      "Bridge needed for battery wire-free use",
+      "Exact IR code-set support must be confirmed"
+    ],
+    "faqs": [
+      {
+        "question": "Is it DIY?",
+        "answer": "No. Flair states Puck 2 Pro is Pro-only and must be installed by a certified HVAC professional."
+      },
+      {
+        "question": "Does it need a Bridge?",
+        "answer": "For wire-free battery use yes, a Bridge or Bridge Pro; wired USB-C power is the alternative Flair describes."
+      },
+      {
+        "question": "How many per home?",
+        "answer": "One per mini-split head, window or portable unit for ductless control; zoning rooms need a Puck or supported room sensor each."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model/SKU",
+        "value": "Puck 2 Pro / FLAIRPUCK2001P"
+      },
+      {
+        "label": "Sensors",
+        "value": "Temperature, humidity"
+      },
+      {
+        "label": "Communication",
+        "value": "Wi-Fi, 915 MHz, infrared"
+      },
+      {
+        "label": "Power",
+        "value": "2 x AAA batteries included, or USB-A to USB-C cable and adapter included"
+      },
+      {
+        "label": "Mounting",
+        "value": "Screws and adhesive included"
+      },
+      {
+        "label": "Control",
+        "value": "Rotate Puck; iOS/Android/web apps"
+      },
+      {
+        "label": "Ecosystems",
+        "value": "Alexa, Google Home stated"
+      },
+      {
+        "label": "Availability",
+        "value": "Pro-only, certified installation"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Flair Puck 2 Pro official product page",
+        "url": "https://flair.co/products/puck-2-pro",
+        "official": true
+      },
+      {
+        "title": "Flair support: what devices do I need?",
+        "url": "https://support.flair.co/hc/en-us/articles/360045067472-What-Flair-devices-do-I-need",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://flair.co/cdn/shop/files/Puck-on-Wall-with-Hand-Showing-Settings-Screen.png?v=11448349323711509655&width=900",
+      "alt": "A hand turning a Flair Puck on the wall with settings screen showing",
+      "sourceUrl": "https://flair.co/products/puck-2-pro"
+    }
+  },
+  {
+    "slug": "flair-puck-pro",
+    "title": "Flair Puck Pro",
+    "brandSlug": "flair",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "Puck Pro",
+    "summary": "We would choose the Puck 2 Pro over the earlier Puck Pro for new Pro installs, because Flair's current Puck Pro page is a refurbished listing shown out of stock when checked, while Puck 2 Pro is the current Pro model. The Puck Pro remains a capable Pro-only ductless controller where a certified installer supplies and supports it.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Infrared (IR)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Availability warning: the official page checked is for a refurbished Puck Pro, shown out of stock, sold only to qualified dealers/contractors/distributors and requiring certified HVAC installation; confirm current supply and warranty before specifying. One per mini-split head; exact unit must have a supported infrared remote code set across the 200+ brands Flair claims. A Bridge is necessary for a fully wireless multi-Puck setup, and staged heating pairs it with Bridge Pro for second stage. Smart Vent zoning use is subject to Bridge hub, thermostat integration and HVAC static-pressure limits. Alexa/Google Home stated; ecobee/Honeywell/Nest integration is system-level and exact-model dependent, otherwise Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Certified HVAC professional supply and installation",
+      "Bridge for fully wireless setup; Bridge Pro for staged heating",
+      "One per ductless head unit with supported IR remote",
+      "Flair app account; confirm refurbished stock/warranty first"
+    ],
+    "verdict": {
+      "stance": "neutral",
+      "headline": "Capable, but we would specify Puck 2 Pro for new work",
+      "recommendation": "We recommend Puck 2 Pro for new Pro installs. We would accept Puck Pro only where an installer supplies it with confirmed stock, warranty and support.",
+      "bestFor": [
+        "Pro ductless control, 200+ brands stated",
+        "Auto Dry, Smart Away, scheduling stated",
+        "Alexa and Google Home stated"
+      ],
+      "notFor": [
+        "New specifications where Puck 2 Pro is available",
+        "DIY purchase",
+        "Unconfirmed refurbished availability"
+      ]
+    },
+    "strengths": [
+      "No-wire installation stated",
+      "Own temperature sensing rather than head-unit sensing",
+      "4-year warranty stated on refurbished page",
+      "Rotate-to-adjust control"
+    ],
+    "considerations": [
+      "Earlier generation; refurbished listing out of stock when checked",
+      "Pro-only channel",
+      "Bridge/Bridge Pro dependence for wireless/staged setups"
+    ],
+    "faqs": [
+      {
+        "question": "Is Puck Pro still current?",
+        "answer": "Flair's page checked lists a refurbished Puck Pro shown out of stock; Puck 2 Pro is the current Pro model we would specify."
+      },
+      {
+        "question": "Can homeowners buy it?",
+        "answer": "No, it is Pro-only via qualified trade buyers with certified installation, per Flair."
+      },
+      {
+        "question": "What else is needed?",
+        "answer": "A Bridge for fully wireless setups, Bridge Pro for staged-heating second stage, and one Puck per ductless head."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Puck Pro (refurbished listing checked)"
+      },
+      {
+        "label": "Role",
+        "value": "Wireless smart thermostat / ductless controller"
+      },
+      {
+        "label": "Brands",
+        "value": "200+ mini-split, window and portable brands stated"
+      },
+      {
+        "label": "Sensors",
+        "value": "Temperature and humidity (Auto Dry reads humidity)"
+      },
+      {
+        "label": "Power",
+        "value": "Unknown from official page checked"
+      },
+      {
+        "label": "Warranty",
+        "value": "4 years stated on refurbished page"
+      },
+      {
+        "label": "Ecosystems",
+        "value": "Alexa, Google Home stated"
+      },
+      {
+        "label": "Availability",
+        "value": "Pro-only; refurbished listing out of stock when checked"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Flair Puck Pro refurbished official page",
+        "url": "https://flair.co/products/flair-puck-pro-refurbished",
+        "official": true
+      },
+      {
+        "title": "Flair Puck 2 Pro official product page",
+        "url": "https://flair.co/products/puck-2-pro",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://flair.co/cdn/shop/files/Puck-Pro-Product-Image-Placeholder.png?v=1723586628&width=1420",
+      "alt": "Flair Puck Pro product image from Flair's official page",
+      "sourceUrl": "https://flair.co/products/flair-puck-pro-refurbished"
+    }
+  },
+  {
+    "slug": "flair-puck",
+    "title": "Flair Puck (1st generation)",
+    "brandSlug": "flair",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "Puck (1st generation)",
+    "summary": "We do not recommend buying the first-generation Flair Puck for a new system, because Flair states gateway mode is first-generation-only, existing Gateway Puck homes still work, but any new or expanded system should use a Bridge or Bridge Pro hub with current Pucks. We would keep an existing working Gateway Puck only until expansion or reliability forces migration.",
+    "ecosystems": [],
+    "protocols": [
+      "Wi-Fi 2.4 GHz (Gateway mode)",
+      "Flair RF to Bridge/Gateway",
+      "Infrared (IR)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Legacy warning: first-generation Pucks connect through a Bridge or an existing first-generation Gateway Puck, and Gateway Pucks cannot serve as hub for Puck 2s. Flair states Bridge has longer range and supports more devices. Sensor Pucks need quality RF connection to Bridge/Gateway or supplied USB power; Gateway Pucks need supplied USB cord/adapter and 2.4 GHz Wi-Fi. One Puck per ductless head, exact IR code set must be supported. Smart Vent rooms need a Puck or supported sensor, subject to thermostat and HVAC static-pressure vent-closure limits. Current retail availability and platform integrations for this generation are Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Existing Flair system or Bridge/Gateway Puck already in place",
+      "Supplied USB cord/adapter for Gateway mode; 2.4 GHz Wi-Fi",
+      "Two AAA batteries for sensor use per Flair support",
+      "Flair app; plan migration to Bridge/Puck 2 for expansion"
+    ],
+    "verdict": {
+      "stance": "not-recommended",
+      "headline": "Legacy: keep existing, do not build new on it",
+      "recommendation": "We recommend Bridge plus current Pucks for new or expanded systems. We would not choose first-generation Puck for a new purchase.",
+      "bestFor": [
+        "Existing Gateway Puck homes that still work",
+        "Room sensing in legacy Flair systems"
+      ],
+      "notFor": [
+        "New or expanded systems",
+        "Hub duty for Puck 2s (not supported)",
+        "Large multi-floor systems needing Bridge range"
+      ]
+    },
+    "strengths": [
+      "Only Puck generation with gateway mode",
+      "Existing systems continue to work per Flair",
+      "Battery or USB power options in support docs"
+    ],
+    "considerations": [
+      "Superseded hub role; shorter range/fewer devices than Bridge",
+      "Cannot hub Puck 2s",
+      "Availability/integrations Unknown"
+    ],
+    "faqs": [
+      {
+        "question": "Can it hub a Puck 2?",
+        "answer": "No. Flair states first-generation Gateway Pucks cannot serve as hub for Puck 2s."
+      },
+      {
+        "question": "Should new systems use it as gateway?",
+        "answer": "No. Flair directs new or expanded systems to a Bridge or Bridge Pro hub."
+      },
+      {
+        "question": "Does an existing Gateway Puck still work?",
+        "answer": "Flair states homes already running a first-generation Gateway Puck continue to work."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Puck, 1st generation"
+      },
+      {
+        "label": "Modes",
+        "value": "Sensor Puck or Gateway Puck"
+      },
+      {
+        "label": "Gateway network",
+        "value": "2.4 GHz Wi-Fi stated"
+      },
+      {
+        "label": "Sensor power",
+        "value": "Two AAA batteries or supplied USB cord/adapter"
+      },
+      {
+        "label": "Hub scope",
+        "value": "Smart Vents and Sensor Pucks; not Puck 2s"
+      },
+      {
+        "label": "Display update",
+        "value": "Sensor 2F/1.1C change; Gateway 1F/0.55C change stated"
+      },
+      {
+        "label": "Availability",
+        "value": "Legacy; current retail availability Unknown"
+      },
+      {
+        "label": "Replacement",
+        "value": "Bridge/Bridge Pro plus current Pucks for new systems"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Flair support: what devices do I need?",
+        "url": "https://support.flair.co/hc/en-us/articles/360045067472-What-Flair-devices-do-I-need",
+        "official": true
+      },
+      {
+        "title": "Flair support: 1st-generation Sensor Puck online",
+        "url": "https://support.flair.co/hc/en-us/articles/30994449688845-How-to-get-a-1st-generation-Sensor-Puck-Online",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://flair.co/cdn/shop/files/Puck-2-on-Desk-with-Smart-Vent-on-Floor_a37473db-ffc8-483a-94c0-24f26db68bf0.png?v=15661126746919489279&width=900",
+      "alt": "Flair Puck and Smart Vent in a room (official Flair system image; exact first-generation Puck not confirmed)",
+      "sourceUrl": "https://flair.co/products/bridge"
+    }
+  },
+  {
+    "slug": "flair-static-pressure-kit",
+    "title": "Flair Static Pressure Kit",
+    "brandSlug": "flair",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "Static Pressure Kit (FLAIRSPK001)",
+    "summary": "We recommend the Static Pressure Kit as our pick within a professionally installed Flair Pro zoning system, because Flair states it monitors duct static pressure in real time and signals the system to adjust vent behaviour to stay within the equipment limit. We would not choose it standalone or for entry-level DIY zoning, where Flair instead limits vent closures.",
+    "ecosystems": [],
+    "protocols": [
+      "Wired to Bridge Pro (exact interface as installed)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Pro-only accessory requiring a Bridge Pro (sold separately), Smart Vents and certified HVAC professional installation. It addresses the core HVAC risk of vent zoning: closing vents raises static pressure, so the kit detects excess pressure and the system adjusts vent behaviour within a configurable limit. Pro+ fan-speed control additionally needs compatible equipment/thermostat adapter with named model compatibility. Thermostat integration, duct probe placement, pressure limit calibration and equipment suitability are installer responsibilities; unconfirmed equipment is Unknown. It has no standalone app, radio or ecosystem control. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Bridge Pro, Smart Vents and Flair Pro zoning design",
+      "Certified HVAC professional installation and calibration",
+      "Differential pressure sensor, 2 probes and tubing included",
+      "Stable internet via Flair system (Wi-Fi or Ethernet)"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for pressure-safe Pro zoning",
+      "recommendation": "We recommend it as part of Pro zoning where vent closures must respect a measured static-pressure limit. We would not choose it without Bridge Pro or professional installation.",
+      "bestFor": [
+        "Real-time duct static-pressure monitoring",
+        "Equipment protection during vent zoning",
+        "Pro systems from single-stage to variable-speed stated"
+      ],
+      "notFor": [
+        "Standalone or entry-level DIY zoning",
+        "Systems without Bridge Pro",
+        "Uncalibrated pressure limits/equipment"
+      ]
+    },
+    "strengths": [
+      "Differential sensor, probes and tubing included",
+      "Real-time excess-pressure detection stated",
+      "Works within Flair Pro app-managed system"
+    ],
+    "considerations": [
+      "Pro-only, certified installation",
+      "Bridge Pro and Smart Vents required",
+      "Calibration/equipment compatibility critical"
+    ],
+    "faqs": [
+      {
+        "question": "Does it work alone?",
+        "answer": "No. Flair states it requires a Bridge Pro and is a Pro-only accessory for Smart Vent zoning, installed by a certified HVAC professional."
+      },
+      {
+        "question": "Why measure static pressure?",
+        "answer": "Closing vents can raise duct pressure; the kit detects excess pressure so the system adjusts vent behaviour within the equipment limit."
+      },
+      {
+        "question": "What is in the box?",
+        "answer": "Flair lists one differential pressure sensor, two static pressure probes and tubing."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model/SKU",
+        "value": "Static Pressure Kit / FLAIRSPK001"
+      },
+      {
+        "label": "Measures",
+        "value": "Duct static air pressure in real time"
+      },
+      {
+        "label": "Sensor",
+        "value": "Differential pressure sensor"
+      },
+      {
+        "label": "In the box",
+        "value": "Sensor, 2 static pressure probes, tubing"
+      },
+      {
+        "label": "Requires",
+        "value": "Bridge Pro (sold separately) and Smart Vents"
+      },
+      {
+        "label": "Installation",
+        "value": "Certified HVAC professional, Pro-only"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Via Flair system; stable Wi-Fi/Ethernet internet stated"
+      },
+      {
+        "label": "Colour",
+        "value": "White"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Flair Static Pressure Kit official product page",
+        "url": "https://flair.co/products/static-pressure-kit",
+        "official": true
+      },
+      {
+        "title": "Flair Pro Zoning official page",
+        "url": "https://flair.co/pages/pro-zoning",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://flair.co/cdn/shop/files/Basement-Air-Handler-1.jpg?v=3333159148947774270&width=1000",
+      "alt": "A Flair Static Pressure Kit sensor mounted on a basement wall with tubing to ductwork",
+      "sourceUrl": "https://flair.co/products/static-pressure-kit"
+    }
+  }
+]

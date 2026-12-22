@@ -1,0 +1,1827 @@
+[
+  {
+    "slug": "gira-homeserver",
+    "title": "Gira HomeServer",
+    "brandSlug": "gira",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "HomeServer",
+    "summary": "We recommend the Gira HomeServer with conditions — our pick for large KNX homes, not a starter hub — because Gira states it links lighting, blinds, heating/climate, ventilation, security and entertainment over KNX, controls door intercoms, cameras and selected third-party systems, shows up to four camera images, and carries VDE Smart Home information-security certification with KNX Secure. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "KNX (wired bus)",
+      "Ethernet/IP"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "KNX items need a wired KNX bus (separate bus cable alongside mains), a KNX power supply and ETS commissioning by a qualified integrator/electrician; Gira One items are commissioned in Gira Project Assistant, not ETS alone. Regional voltage/frequency, bus topology and firmware must match the exact order number. Voice/app remote access is not built into most KNX devices: it needs the stated server and, for HomeServer/X1 remote/voice, a Gira S1. Third-party compatibility beyond the stated Gira/KNX integration is Unknown. Exact model: HomeServer. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified KNX integrator/electrician; KNX bus wiring, power supply and ETS (or Gira Project Assistant for Gira One) commissioning",
+      "Exact order number, region, voltage/frequency and firmware confirmed before ordering",
+      "Server/gateway stated for this product installed and configured; S1 where remote access or voice is required"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for large KNX homes, not a starter hub",
+      "recommendation": "We recommend the Gira HomeServer where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "Large/villa KNX projects",
+        "Central visualisation, scenes, presence simulation",
+        "Door, camera and selected third-party integration"
+      ],
+      "notFor": [
+        "Small flats or first smart-home steps",
+        "Homes without KNX bus wiring",
+        "Anyone expecting DIY plug-and-play"
+      ]
+    },
+    "strengths": [
+      "Large/villa KNX projects",
+      "Central visualisation, scenes, presence simulation",
+      "Door, camera and selected third-party integration"
+    ],
+    "considerations": [
+      "Small flats or first smart-home steps",
+      "Homes without KNX bus wiring",
+      "Anyone expecting DIY plug-and-play"
+    ],
+    "faqs": [
+      {
+        "question": "Does voice control work out of the box?",
+        "answer": "No. Gira states voice needs a Gira S1 plus Amazon Alexa or Google Assistant connected to the KNX system."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of Gira KNX / Gira One / eNet (exact system per product), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "HomeServer"
+      },
+      {
+        "label": "System",
+        "value": "Gira KNX / Gira One / eNet (exact system per product)"
+      },
+      {
+        "label": "Protocol",
+        "value": "KNX (wired bus), Ethernet/IP"
+      },
+      {
+        "label": "Control",
+        "value": "Gira HomeServer app / Quad Client; voice via Gira S1 + Alexa or Google Assistant"
+      },
+      {
+        "label": "Cameras",
+        "value": "Up to 4 camera images displayed simultaneously (Gira-stated)"
+      },
+      {
+        "label": "Security",
+        "value": "KNX Secure; VDE Smart Home – Information Security Tested (Gira-stated)"
+      },
+      {
+        "label": "Integration",
+        "value": "Door intercoms, cameras, selected third-party systems; Modbus node in update 4.12"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Gira partner smart-home systems overview",
+        "url": "https://partner.gira.com/en/systeme/smart-home-vorteile.html",
+        "official": true
+      },
+      {
+        "title": "Gira HomeServer official page",
+        "url": "https://www.gira.com/en/en/products/smart-home/gira-homeserver",
+        "official": true
+      },
+      {
+        "title": "Gira KNX system official page",
+        "url": "https://www.gira.com/en/en/products/systems/gira-knx",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://partner.gira.de/abbildungen/gira-homeserver-quad-client-display-miieu-wozi-1600x900_30056_1679923905.jpg",
+      "alt": "Gira HomeServer Quad Client display in a living room (range image, illustrative for server products)",
+      "sourceUrl": "https://www.gira.com/en/en/products/smart-home/gira-homeserver"
+    }
+  },
+  {
+    "slug": "gira-one-server",
+    "title": "Gira One Server",
+    "brandSlug": "gira",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "2039 00",
+    "summary": "We recommend the Gira One Server with conditions — our pick to start a gira one system — because Gira states order no. 2039 00 is the start-up server for up to 200 Gira One devices, based on KNX, with Gira Smart Home app visualisation, integrated secure remote access, KNX Data Secure and VDE information-security certification. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [],
+    "protocols": [
+      "KNX (Gira One, twisted pair)",
+      "Ethernet (2x RJ45)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "KNX items need a wired KNX bus (separate bus cable alongside mains), a KNX power supply and ETS commissioning by a qualified integrator/electrician; Gira One items are commissioned in Gira Project Assistant, not ETS alone. Regional voltage/frequency, bus topology and firmware must match the exact order number. Voice/app remote access is not built into most KNX devices: it needs the stated server and, for HomeServer/X1 remote/voice, a Gira S1. Third-party compatibility beyond the stated Gira/KNX integration is Unknown. Exact model: 2039 00. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified KNX integrator/electrician; KNX bus wiring, power supply and ETS (or Gira Project Assistant for Gira One) commissioning",
+      "Exact order number, region, voltage/frequency and firmware confirmed before ordering",
+      "Server/gateway stated for this product installed and configured; S1 where remote access or voice is required"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick to start a Gira One system",
+      "recommendation": "We recommend the Gira One Server where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "New Gira One installations up to 200 devices",
+        "App visualisation without full ETS project complexity",
+        "Secure remote access built in"
+      ],
+      "notFor": [
+        "Existing classic KNX projects needing full ETS flexibility",
+        "Systems beyond Gira One device limits",
+        "Homes without KNX/Gira One wiring"
+      ]
+    },
+    "strengths": [
+      "New Gira One installations up to 200 devices",
+      "App visualisation without full ETS project complexity",
+      "Secure remote access built in"
+    ],
+    "considerations": [
+      "Existing classic KNX projects needing full ETS flexibility",
+      "Systems beyond Gira One device limits",
+      "Homes without KNX/Gira One wiring"
+    ],
+    "faqs": [
+      {
+        "question": "Is this the same as a HomeServer?",
+        "answer": "No. We would choose the One Server for a Gira One system and the HomeServer for larger classic KNX projects; they are different commissioning paths."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of Gira KNX / Gira One / eNet (exact system per product), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "2039 00"
+      },
+      {
+        "label": "System",
+        "value": "Gira KNX / Gira One / eNet (exact system per product)"
+      },
+      {
+        "label": "Protocol",
+        "value": "KNX (Gira One, twisted pair), Ethernet (2x RJ45)"
+      },
+      {
+        "label": "Capacity",
+        "value": "Start-up server for up to 200 Gira One devices; up to 250 devices controllable per project via app (datasheet)"
+      },
+      {
+        "label": "Commissioning",
+        "value": "Gira Project Assistant (GPA)"
+      },
+      {
+        "label": "Remote access",
+        "value": "Integrated secure remote access; TLS app/server transfer"
+      },
+      {
+        "label": "Voice",
+        "value": "Apple Siri shortcuts / CarPlay stated; Alexa/Google not stated for this server — Unknown"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Gira One server official datasheet 2039 00",
+        "url": "https://api.katalog.gira.de/api/datasheet/getPDF/en_GB/203900",
+        "official": true
+      },
+      {
+        "title": "Gira HomeServer official page",
+        "url": "https://www.gira.com/en/en/products/smart-home/gira-homeserver",
+        "official": true
+      },
+      {
+        "title": "Gira KNX system official page",
+        "url": "https://www.gira.com/en/en/products/systems/gira-knx",
+        "official": true
+      },
+      {
+        "title": "Gira smart-home systems overview (partner)",
+        "url": "https://partner.gira.com/en/systeme/smart-home-vorteile.html",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://partner.gira.de/abbildungen/gira-homeserver-quad-client-display-miieu-wozi-1600x900_30056_1679923905.jpg",
+      "alt": "Gira HomeServer Quad Client display in a living room (range image, illustrative for server products)",
+      "sourceUrl": "https://www.gira.com/en/en/products/smart-home/gira-homeserver"
+    }
+  },
+  {
+    "slug": "gira-s1-remote-access-module",
+    "title": "Gira S1 Remote Access Module",
+    "brandSlug": "gira",
+    "productTypeSlug": "home-automation-device",
+    "modelNumber": "S1",
+    "summary": "We recommend the Gira S1 Remote Access Module with conditions — we recommend it wherever remote KNX access is needed — because Gira states the S1 provides encrypted remote access with an X1 or HomeServer via the Gira Smart Home app, enables Alexa/Google Assistant integration, remote maintenance by an electrician and OpenVPN access, with VDE information-security certification. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Ethernet/IP (encrypted remote access)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "KNX items need a wired KNX bus (separate bus cable alongside mains), a KNX power supply and ETS commissioning by a qualified integrator/electrician; Gira One items are commissioned in Gira Project Assistant, not ETS alone. Regional voltage/frequency, bus topology and firmware must match the exact order number. Voice/app remote access is not built into most KNX devices: it needs the stated server and, for HomeServer/X1 remote/voice, a Gira S1. Third-party compatibility beyond the stated Gira/KNX integration is Unknown. Exact model: S1. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified KNX integrator/electrician; KNX bus wiring, power supply and ETS (or Gira Project Assistant for Gira One) commissioning",
+      "Exact order number, region, voltage/frequency and firmware confirmed before ordering",
+      "Server/gateway stated for this product installed and configured; S1 where remote access or voice is required"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend it wherever remote KNX access is needed",
+      "recommendation": "We recommend the Gira S1 Remote Access Module where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "Secure remote access to X1/HomeServer",
+        "Alexa/Google voice for KNX",
+        "Electrician remote maintenance"
+      ],
+      "notFor": [
+        "Standalone use without X1/HomeServer",
+        "Homes wanting no cloud/remote path at all",
+        "Non-Gira KNX visualisation"
+      ]
+    },
+    "strengths": [
+      "Secure remote access to X1/HomeServer",
+      "Alexa/Google voice for KNX",
+      "Electrician remote maintenance"
+    ],
+    "considerations": [
+      "Standalone use without X1/HomeServer",
+      "Homes wanting no cloud/remote path at all",
+      "Non-Gira KNX visualisation"
+    ],
+    "faqs": [
+      {
+        "question": "Can it replace the server?",
+        "answer": "No. The S1 is the secure remote-access module; the X1 or HomeServer still runs the visualisation and logic."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of Gira KNX / Gira One / eNet (exact system per product), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "S1"
+      },
+      {
+        "label": "System",
+        "value": "Gira KNX / Gira One / eNet (exact system per product)"
+      },
+      {
+        "label": "Protocol",
+        "value": "Ethernet/IP (encrypted remote access)"
+      },
+      {
+        "label": "Works with",
+        "value": "Gira X1 or Gira HomeServer"
+      },
+      {
+        "label": "App",
+        "value": "Gira Smart Home app / HomeServer app via Gira device portal"
+      },
+      {
+        "label": "Extras",
+        "value": "OpenVPN route; graph display up to 40 graphs with firmware update"
+      },
+      {
+        "label": "Security",
+        "value": "VDE Smart Home – Information Security Tested (Gira-stated)"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Gira S1 official page",
+        "url": "https://www.gira.com/en/en/products/security/gira-s1",
+        "official": true
+      },
+      {
+        "title": "Gira partner smart-home systems overview",
+        "url": "https://partner.gira.com/en/systeme/smart-home-vorteile.html",
+        "official": true
+      },
+      {
+        "title": "Gira HomeServer official page",
+        "url": "https://www.gira.com/en/en/products/smart-home/gira-homeserver",
+        "official": true
+      },
+      {
+        "title": "Gira KNX system official page",
+        "url": "https://www.gira.com/en/en/products/systems/gira-knx",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://partner.gira.de/abbildungen/gira-homeserver-quad-client-display-miieu-wozi-1600x900_30056_1679923905.jpg",
+      "alt": "Gira HomeServer Quad Client display in a living room (range image, illustrative for server products)",
+      "sourceUrl": "https://www.gira.com/en/en/products/smart-home/gira-homeserver"
+    }
+  },
+  {
+    "slug": "gira-l1-logic-module",
+    "title": "Gira L1 Logic Module",
+    "brandSlug": "gira",
+    "productTypeSlug": "home-automation-device",
+    "modelNumber": "2070 00",
+    "summary": "We recommend the Gira L1 Logic Module with conditions — we recommend it for KNX logic beyond simple scenes — because the basic listing and Gira catalogue describe order no. 2070 00 as a KNX logic module with a node library, timers and scenes for Gira KNX projects, commissioned as part of the ETS project. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [],
+    "protocols": [
+      "KNX (wired bus)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "KNX items need a wired KNX bus (separate bus cable alongside mains), a KNX power supply and ETS commissioning by a qualified integrator/electrician; Gira One items are commissioned in Gira Project Assistant, not ETS alone. Regional voltage/frequency, bus topology and firmware must match the exact order number. Voice/app remote access is not built into most KNX devices: it needs the stated server and, for HomeServer/X1 remote/voice, a Gira S1. Third-party compatibility beyond the stated Gira/KNX integration is Unknown. Exact model: 2070 00. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified KNX integrator/electrician; KNX bus wiring, power supply and ETS (or Gira Project Assistant for Gira One) commissioning",
+      "Exact order number, region, voltage/frequency and firmware confirmed before ordering",
+      "Server/gateway stated for this product installed and configured; S1 where remote access or voice is required"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend it for KNX logic beyond simple scenes",
+      "recommendation": "We recommend the Gira L1 Logic Module where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "Timer/scene/logic functions in KNX",
+        "Projects outgrowing actuator-only logic",
+        "Integrator-built automations"
+      ],
+      "notFor": [
+        "DIY or app-only setups",
+        "Non-KNX homes",
+        "Anyone needing visualisation (that is a server)"
+      ]
+    },
+    "strengths": [
+      "Timer/scene/logic functions in KNX",
+      "Projects outgrowing actuator-only logic",
+      "Integrator-built automations"
+    ],
+    "considerations": [
+      "DIY or app-only setups",
+      "Non-KNX homes",
+      "Anyone needing visualisation (that is a server)"
+    ],
+    "faqs": [
+      {
+        "question": "Does it give app control?",
+        "answer": "Not by itself. We would pair logic with an X1, HomeServer or One Server for app visualisation."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of Gira KNX / Gira One / eNet (exact system per product), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "2070 00"
+      },
+      {
+        "label": "System",
+        "value": "Gira KNX / Gira One / eNet (exact system per product)"
+      },
+      {
+        "label": "Protocol",
+        "value": "KNX (wired bus)"
+      },
+      {
+        "label": "Function",
+        "value": "Logic nodes, timers and scenes (catalogue-stated)"
+      },
+      {
+        "label": "Commissioning",
+        "value": "ETS, by qualified integrator"
+      },
+      {
+        "label": "Visualisation",
+        "value": "Not stated — use X1/HomeServer/One Server for app visualisation"
+      },
+      {
+        "label": "Power",
+        "value": "KNX bus / auxiliary supply per exact datasheet — confirm before ordering"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Gira L1 official datasheet 2070 00",
+        "url": "https://api.katalog.gira.de/api/datasheet/getPDF/en_INT/207000",
+        "official": true
+      },
+      {
+        "title": "Gira HomeServer official page",
+        "url": "https://www.gira.com/en/en/products/smart-home/gira-homeserver",
+        "official": true
+      },
+      {
+        "title": "Gira KNX system official page",
+        "url": "https://www.gira.com/en/en/products/systems/gira-knx",
+        "official": true
+      },
+      {
+        "title": "Gira smart-home systems overview (partner)",
+        "url": "https://partner.gira.com/en/systeme/smart-home-vorteile.html",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://partner.gira.de/abbildungen/gira-homeserver-quad-client-display-miieu-wozi-1600x900_30056_1679923905.jpg",
+      "alt": "Gira HomeServer Quad Client display in a living room (range image, illustrative for server products)",
+      "sourceUrl": "https://www.gira.com/en/en/products/smart-home/gira-homeserver"
+    }
+  },
+  {
+    "slug": "gira-pushbutton-sensor-4-95",
+    "title": "Gira Pushbutton Sensor 4.95",
+    "brandSlug": "gira",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "4.95",
+    "summary": "We recommend the Gira Pushbutton Sensor 4.95 with conditions — our pick for a KNX wall control that also senses the room — because Gira states up to eight freely assignable buttons for switching, dimming, blinds and up to eight scenes, integrated temperature, humidity and VOC air-quality sensing with eCO2 estimation, LED status/air-quality indication and KNX Secure. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [],
+    "protocols": [
+      "KNX (wired bus)",
+      "KNX Secure"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "KNX items need a wired KNX bus (separate bus cable alongside mains), a KNX power supply and ETS commissioning by a qualified integrator/electrician; Gira One items are commissioned in Gira Project Assistant, not ETS alone. Regional voltage/frequency, bus topology and firmware must match the exact order number. Voice/app remote access is not built into most KNX devices: it needs the stated server and, for HomeServer/X1 remote/voice, a Gira S1. Third-party compatibility beyond the stated Gira/KNX integration is Unknown. Exact model: 4.95. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified KNX integrator/electrician; KNX bus wiring, power supply and ETS (or Gira Project Assistant for Gira One) commissioning",
+      "Exact order number, region, voltage/frequency and firmware confirmed before ordering",
+      "Server/gateway stated for this product installed and configured; S1 where remote access or voice is required"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for a KNX wall control that also senses the room",
+      "recommendation": "We recommend the Gira Pushbutton Sensor 4.95 where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "Replacing several switches with one control",
+        "Room climate/air-quality sensing at the wall",
+        "Scene, blind and lighting control"
+      ],
+      "notFor": [
+        "Non-KNX homes",
+        "Anyone wanting a conventional rocker feel only",
+        "Retrofits without bus cable"
+      ]
+    },
+    "strengths": [
+      "Replacing several switches with one control",
+      "Room climate/air-quality sensing at the wall",
+      "Scene, blind and lighting control"
+    ],
+    "considerations": [
+      "Non-KNX homes",
+      "Anyone wanting a conventional rocker feel only",
+      "Retrofits without bus cable"
+    ],
+    "faqs": [
+      {
+        "question": "Does it measure CO2 directly?",
+        "answer": "Gira states it detects VOCs and calculates an estimated CO2 content (eCO2); treat it as an air-quality indicator, not a calibrated CO2 meter."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of Gira KNX / Gira One / eNet (exact system per product), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "4.95"
+      },
+      {
+        "label": "System",
+        "value": "Gira KNX / Gira One / eNet (exact system per product)"
+      },
+      {
+        "label": "Protocol",
+        "value": "KNX (wired bus), KNX Secure"
+      },
+      {
+        "label": "Buttons",
+        "value": "2, 4 or 8-button sets; up to 8 freely assignable"
+      },
+      {
+        "label": "Sensors",
+        "value": "Temperature, humidity, VOC air quality (eCO2 estimate)"
+      },
+      {
+        "label": "Extras",
+        "value": "Underside additional button on newer version (e.g. panic/central off); external sensor connection"
+      },
+      {
+        "label": "Materials",
+        "value": "Glass, aluminium, stainless steel and lacquered variants stated"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Gira pushbutton sensor 4 official page",
+        "url": "https://www.gira.com/en/en/products/smart-home/gira-pushbutton-sensor-4",
+        "official": true
+      },
+      {
+        "title": "Gira HomeServer official page",
+        "url": "https://www.gira.com/en/en/products/smart-home/gira-homeserver",
+        "official": true
+      },
+      {
+        "title": "Gira KNX system official page",
+        "url": "https://www.gira.com/en/en/products/systems/gira-knx",
+        "official": true
+      },
+      {
+        "title": "Gira smart-home systems overview (partner)",
+        "url": "https://partner.gira.com/en/systeme/smart-home-vorteile.html",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://partner.gira.de/abbildungen/pushbutton_4_white_dark_bath_milieu_en_21176_1592345389.jpg",
+      "alt": "Gira pushbutton sensor 4 in white in a bathroom (range image)",
+      "sourceUrl": "https://www.gira.com/en/en/products/smart-home/gira-pushbutton-sensor-4"
+    }
+  },
+  {
+    "slug": "gira-pushbutton-sensor-4-55-plus",
+    "title": "Gira Pushbutton Sensor 4.55 Plus",
+    "brandSlug": "gira",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "4.55 Plus",
+    "summary": "We recommend the Gira Pushbutton Sensor 4.55 Plus with conditions — we recommend it for system 55 KNX rooms — because the basic listing describes a System 55 KNX pushbutton sensor with display and integrated temperature and humidity measurement, fitting Gira System 55 frames alongside conventional devices. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [],
+    "protocols": [
+      "KNX (wired bus)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "KNX items need a wired KNX bus (separate bus cable alongside mains), a KNX power supply and ETS commissioning by a qualified integrator/electrician; Gira One items are commissioned in Gira Project Assistant, not ETS alone. Regional voltage/frequency, bus topology and firmware must match the exact order number. Voice/app remote access is not built into most KNX devices: it needs the stated server and, for HomeServer/X1 remote/voice, a Gira S1. Third-party compatibility beyond the stated Gira/KNX integration is Unknown. Exact model: 4.55 Plus. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified KNX integrator/electrician; KNX bus wiring, power supply and ETS (or Gira Project Assistant for Gira One) commissioning",
+      "Exact order number, region, voltage/frequency and firmware confirmed before ordering",
+      "Server/gateway stated for this product installed and configured; S1 where remote access or voice is required"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend it for System 55 KNX rooms",
+      "recommendation": "We recommend the Gira Pushbutton Sensor 4.55 Plus where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "System 55 interiors",
+        "Display plus temperature/humidity at the wall",
+        "KNX lighting/blind/scene control"
+      ],
+      "notFor": [
+        "Non-KNX or non-System-55 installations",
+        "Rooms needing VOC air-quality sensing (choose 4.95)",
+        "DIY retrofits without bus wiring"
+      ]
+    },
+    "strengths": [
+      "System 55 interiors",
+      "Display plus temperature/humidity at the wall",
+      "KNX lighting/blind/scene control"
+    ],
+    "considerations": [
+      "Non-KNX or non-System-55 installations",
+      "Rooms needing VOC air-quality sensing (choose 4.95)",
+      "DIY retrofits without bus wiring"
+    ],
+    "faqs": [
+      {
+        "question": "How is it different from the 4.95?",
+        "answer": "We would choose the 4.55 Plus to match System 55 frames with a display; the 4.95 adds VOC air-quality sensing in its own format."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of Gira KNX / Gira One / eNet (exact system per product), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "4.55 Plus"
+      },
+      {
+        "label": "System",
+        "value": "Gira KNX / Gira One / eNet (exact system per product)"
+      },
+      {
+        "label": "Protocol",
+        "value": "KNX (wired bus)"
+      },
+      {
+        "label": "Format",
+        "value": "System 55"
+      },
+      {
+        "label": "Display",
+        "value": "Integrated display (basic listing)"
+      },
+      {
+        "label": "Sensors",
+        "value": "Temperature and humidity measurement"
+      },
+      {
+        "label": "Exact variant",
+        "value": "Button count/finish per exact order number — confirm; not stated in basic listing"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Gira pushbutton sensor 4.55 Plus official page",
+        "url": "https://www.gira.com/en/en/products/smart-home/gira-pushbutton-sensor-4-55-plus",
+        "official": true
+      },
+      {
+        "title": "Gira HomeServer official page",
+        "url": "https://www.gira.com/en/en/products/smart-home/gira-homeserver",
+        "official": true
+      },
+      {
+        "title": "Gira KNX system official page",
+        "url": "https://www.gira.com/en/en/products/systems/gira-knx",
+        "official": true
+      },
+      {
+        "title": "Gira smart-home systems overview (partner)",
+        "url": "https://partner.gira.com/en/systeme/smart-home-vorteile.html",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://partner.gira.de/abbildungen/pushbutton_4_white_dark_bath_milieu_en_21176_1592345389.jpg",
+      "alt": "Gira pushbutton sensor 4 in white in a bathroom (range image)",
+      "sourceUrl": "https://www.gira.com/en/en/products/smart-home/gira-pushbutton-sensor-4"
+    }
+  },
+  {
+    "slug": "gira-knx-button",
+    "title": "Gira KNX Button",
+    "brandSlug": "gira",
+    "productTypeSlug": "smart-switch",
+    "modelNumber": "KNX Button",
+    "summary": "We recommend the Gira KNX Button with conditions — we recommend it only inside a planned KNX project — because the basic listing describes a System 55 KNX button for switching, dimming and colour control in a conventional switch format, so the wall keeps a familiar look while functions run over KNX. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [],
+    "protocols": [
+      "KNX (wired bus)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "KNX items need a wired KNX bus (separate bus cable alongside mains), a KNX power supply and ETS commissioning by a qualified integrator/electrician; Gira One items are commissioned in Gira Project Assistant, not ETS alone. Regional voltage/frequency, bus topology and firmware must match the exact order number. Voice/app remote access is not built into most KNX devices: it needs the stated server and, for HomeServer/X1 remote/voice, a Gira S1. Third-party compatibility beyond the stated Gira/KNX integration is Unknown. Exact model: KNX Button. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified KNX integrator/electrician; KNX bus wiring, power supply and ETS (or Gira Project Assistant for Gira One) commissioning",
+      "Exact order number, region, voltage/frequency and firmware confirmed before ordering",
+      "Server/gateway stated for this product installed and configured; S1 where remote access or voice is required"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend it only inside a planned KNX project",
+      "recommendation": "We recommend the Gira KNX Button where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "Familiar switch format on KNX",
+        "Switching, dimming and colour control",
+        "System 55 interiors"
+      ],
+      "notFor": [
+        "Standalone/DIY switching",
+        "Non-KNX wiring",
+        "Anyone expecting it to dim a load directly without an actuator"
+      ]
+    },
+    "strengths": [
+      "Familiar switch format on KNX",
+      "Switching, dimming and colour control",
+      "System 55 interiors"
+    ],
+    "considerations": [
+      "Standalone/DIY switching",
+      "Non-KNX wiring",
+      "Anyone expecting it to dim a load directly without an actuator"
+    ],
+    "faqs": [
+      {
+        "question": "Does it switch the light itself?",
+        "answer": "No. As a KNX sensor it sends telegrams; a KNX actuator switches/dims the actual load."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of Gira KNX / Gira One / eNet (exact system per product), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "KNX Button"
+      },
+      {
+        "label": "System",
+        "value": "Gira KNX / Gira One / eNet (exact system per product)"
+      },
+      {
+        "label": "Protocol",
+        "value": "KNX (wired bus)"
+      },
+      {
+        "label": "Format",
+        "value": "System 55, conventional switch format"
+      },
+      {
+        "label": "Functions",
+        "value": "Switching, dimming, colour control (basic listing)"
+      },
+      {
+        "label": "Load switching",
+        "value": "Via KNX actuator — the button is a sensor, not the load switch"
+      },
+      {
+        "label": "Exact variant",
+        "value": "Gang/finish per exact order number — confirm"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Gira partner smart-home systems overview",
+        "url": "https://partner.gira.com/en/systeme/smart-home-vorteile.html",
+        "official": true
+      },
+      {
+        "title": "Gira HomeServer official page",
+        "url": "https://www.gira.com/en/en/products/smart-home/gira-homeserver",
+        "official": true
+      },
+      {
+        "title": "Gira KNX system official page",
+        "url": "https://www.gira.com/en/en/products/systems/gira-knx",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://partner.gira.de/abbildungen/pushbutton_4_white_dark_bath_milieu_en_21176_1592345389.jpg",
+      "alt": "Gira pushbutton sensor 4 in white in a bathroom (range image)",
+      "sourceUrl": "https://www.gira.com/en/en/products/smart-home/gira-pushbutton-sensor-4"
+    }
+  },
+  {
+    "slug": "gira-weather-station-plus-knx",
+    "title": "Gira Weather Station Plus KNX",
+    "brandSlug": "gira",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "Weather Station Plus",
+    "summary": "We recommend the Gira Weather Station Plus KNX with conditions — our pick for KNX shading and climate automation — because Gira states the Weather Station Plus for KNX records wind speed and direction, outdoor temperature and brightness, which is the evidence base for automatic blinds, awning protection and climate functions. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [],
+    "protocols": [
+      "KNX (wired bus)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "KNX items need a wired KNX bus (separate bus cable alongside mains), a KNX power supply and ETS commissioning by a qualified integrator/electrician; Gira One items are commissioned in Gira Project Assistant, not ETS alone. Regional voltage/frequency, bus topology and firmware must match the exact order number. Voice/app remote access is not built into most KNX devices: it needs the stated server and, for HomeServer/X1 remote/voice, a Gira S1. Third-party compatibility beyond the stated Gira/KNX integration is Unknown. Exact model: Weather Station Plus. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified KNX integrator/electrician; KNX bus wiring, power supply and ETS (or Gira Project Assistant for Gira One) commissioning",
+      "Exact order number, region, voltage/frequency and firmware confirmed before ordering",
+      "Server/gateway stated for this product installed and configured; S1 where remote access or voice is required"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for KNX shading and climate automation",
+      "recommendation": "We recommend the Gira Weather Station Plus KNX where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "Automatic shading/awning protection",
+        "Wind/brightness-driven blind logic",
+        "KNX climate automation"
+      ],
+      "notFor": [
+        "Standalone weather display use",
+        "Non-KNX homes",
+        "Sites where correct outdoor mounting is impossible"
+      ]
+    },
+    "strengths": [
+      "Automatic shading/awning protection",
+      "Wind/brightness-driven blind logic",
+      "KNX climate automation"
+    ],
+    "considerations": [
+      "Standalone weather display use",
+      "Non-KNX homes",
+      "Sites where correct outdoor mounting is impossible"
+    ],
+    "faqs": [
+      {
+        "question": "Will it retract my awning by itself?",
+        "answer": "Only as part of a KNX project: the station reports wind, and programmed logic plus a blind actuator must do the retracting."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of Gira KNX / Gira One / eNet (exact system per product), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Weather Station Plus"
+      },
+      {
+        "label": "System",
+        "value": "Gira KNX / Gira One / eNet (exact system per product)"
+      },
+      {
+        "label": "Protocol",
+        "value": "KNX (wired bus)"
+      },
+      {
+        "label": "Measures",
+        "value": "Wind speed/direction, outdoor temperature, brightness (Gira-stated)"
+      },
+      {
+        "label": "Use",
+        "value": "Shading and climate automation via KNX logic/actuators"
+      },
+      {
+        "label": "Mounting",
+        "value": "Outdoor, correctly exposed — installer to confirm position"
+      },
+      {
+        "label": "Exact variant",
+        "value": "Order number/accessories per exact datasheet — confirm"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Gira partner smart-home systems overview",
+        "url": "https://partner.gira.com/en/systeme/smart-home-vorteile.html",
+        "official": true
+      },
+      {
+        "title": "Gira HomeServer official page",
+        "url": "https://www.gira.com/en/en/products/smart-home/gira-homeserver",
+        "official": true
+      },
+      {
+        "title": "Gira KNX system official page",
+        "url": "https://www.gira.com/en/en/products/systems/gira-knx",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://partner.gira.de/abbildungen/pushbutton_4_white_dark_bath_milieu_en_21176_1592345389.jpg",
+      "alt": "Gira pushbutton sensor 4 in white in a bathroom (range image)",
+      "sourceUrl": "https://www.gira.com/en/en/products/smart-home/gira-pushbutton-sensor-4"
+    }
+  },
+  {
+    "slug": "gira-presence-detector",
+    "title": "Gira Presence Detector",
+    "brandSlug": "gira",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "Presence Detector",
+    "summary": "We cannot recommend the Gira Presence Detector as a specific purchase yet, because the basic listing describes a Gira presence detector for automatic lighting and security functions, but does not identify an exact model, detection range, mounting or KNX variant, so we cannot verify support for a specific purchase. We would choose it only when an installer specifies the exact model and confirms system, region and support.",
+    "ecosystems": [],
+    "protocols": [
+      "Unknown — exact model not stated"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "KNX items need a wired KNX bus (separate bus cable alongside mains), a KNX power supply and ETS commissioning by a qualified integrator/electrician; Gira One items are commissioned in Gira Project Assistant, not ETS alone. Regional voltage/frequency, bus topology and firmware must match the exact order number. Voice/app remote access is not built into most KNX devices: it needs the stated server and, for HomeServer/X1 remote/voice, a Gira S1. Third-party compatibility beyond the stated Gira/KNX integration is Unknown. Exact model: Presence Detector. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified KNX integrator/electrician; KNX bus wiring, power supply and ETS (or Gira Project Assistant for Gira One) commissioning",
+      "Exact order number, region, voltage/frequency and firmware confirmed before ordering",
+      "Server/gateway stated for this product installed and configured; S1 where remote access or voice is required"
+    ],
+    "verdict": {
+      "stance": "insufficient-evidence",
+      "headline": "Insufficient evidence to recommend a specific model",
+      "recommendation": "We would not buy the Gira Presence Detector on the generic listing alone. Our pick is to confirm the exact model first, then judge it inside its stated system.",
+      "bestFor": [
+        "Planned Gira/KNX projects where an integrator specifies the exact detector"
+      ],
+      "notFor": [
+        "Buying a named model on this evidence",
+        "Standalone alarm use",
+        "Any specific range/coverage expectation"
+      ]
+    },
+    "strengths": [
+      "Planned Gira/KNX projects where an integrator specifies the exact detector"
+    ],
+    "considerations": [
+      "Buying a named model on this evidence",
+      "Standalone alarm use",
+      "Any specific range/coverage expectation"
+    ],
+    "faqs": [
+      {
+        "question": "Which exact model is this?",
+        "answer": "Unknown from the basic listing. Ask the integrator for the exact order number and datasheet before buying."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of Gira KNX / Gira One / eNet (exact system per product), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Presence Detector"
+      },
+      {
+        "label": "System",
+        "value": "Gira KNX / Gira One / eNet (exact system per product)"
+      },
+      {
+        "label": "Protocol",
+        "value": "Unknown — exact model not stated"
+      },
+      {
+        "label": "Function",
+        "value": "Presence detection for lighting/security (basic listing)"
+      },
+      {
+        "label": "Detection range",
+        "value": "Not stated — Unknown"
+      },
+      {
+        "label": "Mounting",
+        "value": "Not stated — Unknown"
+      },
+      {
+        "label": "System",
+        "value": "Gira smart-home installation; exact KNX variant Unknown"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Gira partner smart-home systems overview",
+        "url": "https://partner.gira.com/en/systeme/smart-home-vorteile.html",
+        "official": true
+      },
+      {
+        "title": "Gira HomeServer official page",
+        "url": "https://www.gira.com/en/en/products/smart-home/gira-homeserver",
+        "official": true
+      },
+      {
+        "title": "Gira KNX system official page",
+        "url": "https://www.gira.com/en/en/products/systems/gira-knx",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://partner.gira.de/abbildungen/pushbutton_4_white_dark_bath_milieu_en_21176_1592345389.jpg",
+      "alt": "Gira pushbutton sensor 4 in white in a bathroom (range image)",
+      "sourceUrl": "https://www.gira.com/en/en/products/smart-home/gira-pushbutton-sensor-4"
+    }
+  },
+  {
+    "slug": "gira-smoke-alarm-dual-q",
+    "title": "Gira Smoke Alarm Dual Q",
+    "brandSlug": "gira",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "Dual Q",
+    "summary": "We recommend the Gira Smoke Alarm Dual Q with conditions — we recommend it for networked smoke/heat warning — because Gira states Dual Q combines processor-controlled scattered-light smoke detection with heat measurement, has the Q quality label to DIN EN 14604, at least 10-year battery life, a red LED ring, and networking of up to 40 devices with optional wireless/relay/KNX modules. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [],
+    "protocols": [
+      "Standalone alarm; optional wireless/relay/KNX module"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "KNX items need a wired KNX bus (separate bus cable alongside mains), a KNX power supply and ETS commissioning by a qualified integrator/electrician; Gira One items are commissioned in Gira Project Assistant, not ETS alone. Regional voltage/frequency, bus topology and firmware must match the exact order number. Voice/app remote access is not built into most KNX devices: it needs the stated server and, for HomeServer/X1 remote/voice, a Gira S1. Third-party compatibility beyond the stated Gira/KNX integration is Unknown. Exact model: Dual Q. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified KNX integrator/electrician; KNX bus wiring, power supply and ETS (or Gira Project Assistant for Gira One) commissioning",
+      "Exact order number, region, voltage/frequency and firmware confirmed before ordering",
+      "Server/gateway stated for this product installed and configured; S1 where remote access or voice is required"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend it for networked smoke/heat warning",
+      "recommendation": "We recommend the Gira Smoke Alarm Dual Q where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "Whole-home networked warning (up to 40)",
+        "Smoke plus heat detection",
+        "Optional KNX module integration"
+      ],
+      "notFor": [
+        "Anyone expecting KNX/app alerts without the optional module",
+        "CO detection (not stated)",
+        "Ignoring local smoke-alarm placement rules"
+      ]
+    },
+    "strengths": [
+      "Whole-home networked warning (up to 40)",
+      "Smoke plus heat detection",
+      "Optional KNX module integration"
+    ],
+    "considerations": [
+      "Anyone expecting KNX/app alerts without the optional module",
+      "CO detection (not stated)",
+      "Ignoring local smoke-alarm placement rules"
+    ],
+    "faqs": [
+      {
+        "question": "Does it alert my phone?",
+        "answer": "Only with the appropriate optional module/system integration; the alarm itself warns locally and across networked Dual Q devices."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of Gira KNX / Gira One / eNet (exact system per product), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Dual Q"
+      },
+      {
+        "label": "System",
+        "value": "Gira KNX / Gira One / eNet (exact system per product)"
+      },
+      {
+        "label": "Protocol",
+        "value": "Standalone alarm; optional wireless/relay/KNX module"
+      },
+      {
+        "label": "Detection",
+        "value": "Scattered-light smoke + thermal heat sensor"
+      },
+      {
+        "label": "Battery life",
+        "value": "At least 10 years (Gira-stated)"
+      },
+      {
+        "label": "Networking",
+        "value": "Up to 40 devices; module interface for wireless/relay/KNX"
+      },
+      {
+        "label": "Standard",
+        "value": "Q label, DIN EN 14604:2009-02 (Gira-stated)"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Gira smoke alarm official page",
+        "url": "https://partner.gira.com/en/produkte/sicherheit/rauchmelder.html",
+        "official": true
+      },
+      {
+        "title": "Gira HomeServer official page",
+        "url": "https://www.gira.com/en/en/products/smart-home/gira-homeserver",
+        "official": true
+      },
+      {
+        "title": "Gira KNX system official page",
+        "url": "https://www.gira.com/en/en/products/systems/gira-knx",
+        "official": true
+      },
+      {
+        "title": "Gira smart-home systems overview (partner)",
+        "url": "https://partner.gira.com/en/systeme/smart-home-vorteile.html",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://partner.gira.de/abbildungen/pushbutton_4_white_dark_bath_milieu_en_21176_1592345389.jpg",
+      "alt": "Gira pushbutton sensor 4 in white in a bathroom (range image)",
+      "sourceUrl": "https://www.gira.com/en/en/products/smart-home/gira-pushbutton-sensor-4"
+    }
+  },
+  {
+    "slug": "gira-system-106-door-station",
+    "title": "Gira System 106 Door Station",
+    "brandSlug": "gira",
+    "productTypeSlug": "video-doorbell",
+    "modelNumber": "System 106",
+    "summary": "We recommend the Gira System 106 Door Station with conditions — our pick for a modular gira door station — because Gira states System 106 modules are 106.5 x 106.5 mm, combine camera, speakerphone and call-button modules in 1- to 5-gang housings, are only 28.4 mm high, and integrate into KNX via the DCS-IP gateway. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [],
+    "protocols": [
+      "Gira door communication bus; KNX via DCS-IP gateway"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "KNX items need a wired KNX bus (separate bus cable alongside mains), a KNX power supply and ETS commissioning by a qualified integrator/electrician; Gira One items are commissioned in Gira Project Assistant, not ETS alone. Regional voltage/frequency, bus topology and firmware must match the exact order number. Voice/app remote access is not built into most KNX devices: it needs the stated server and, for HomeServer/X1 remote/voice, a Gira S1. Third-party compatibility beyond the stated Gira/KNX integration is Unknown. Exact model: System 106. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified KNX integrator/electrician; KNX bus wiring, power supply and ETS (or Gira Project Assistant for Gira One) commissioning",
+      "Exact order number, region, voltage/frequency and firmware confirmed before ordering",
+      "Server/gateway stated for this product installed and configured; S1 where remote access or voice is required"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for a modular Gira door station",
+      "recommendation": "We recommend the Gira System 106 Door Station where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "Modular camera/call-button configurations",
+        "Flush, surface or letterbox mounting",
+        "KNX integration via DCS-IP gateway"
+      ],
+      "notFor": [
+        "Standalone video-doorbell expectations",
+        "Homes without Gira door-communication infrastructure",
+        "DIY low-voltage wiring assumptions"
+      ]
+    },
+    "strengths": [
+      "Modular camera/call-button configurations",
+      "Flush, surface or letterbox mounting",
+      "KNX integration via DCS-IP gateway"
+    ],
+    "considerations": [
+      "Standalone video-doorbell expectations",
+      "Homes without Gira door-communication infrastructure",
+      "DIY low-voltage wiring assumptions"
+    ],
+    "faqs": [
+      {
+        "question": "Is it a Wi-Fi doorbell?",
+        "answer": "No. It is a wired Gira door-communication station; app/KNX functions come through the stated Gira gateways/stations."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of Gira KNX / Gira One / eNet (exact system per product), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "System 106"
+      },
+      {
+        "label": "System",
+        "value": "Gira KNX / Gira One / eNet (exact system per product)"
+      },
+      {
+        "label": "Protocol",
+        "value": "Gira door communication bus; KNX via DCS-IP gateway"
+      },
+      {
+        "label": "Module size",
+        "value": "106.5 x 106.5 mm; housing height 28.4 mm (Gira-stated)"
+      },
+      {
+        "label": "Modules",
+        "value": "Camera, speakerphone, call-button (1–4 gang), info/fingerprint options"
+      },
+      {
+        "label": "KNX",
+        "value": "Via Gira DCS-IP gateway"
+      },
+      {
+        "label": "Materials",
+        "value": "V2A/V4A stainless steel, anodised aluminium, white lacquer variants"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Gira System 106 official features page",
+        "url": "https://partner.gira.com/en/produkte/tuerkommunikation/aussen/system106/features.html",
+        "official": true
+      },
+      {
+        "title": "Gira HomeServer official page",
+        "url": "https://www.gira.com/en/en/products/smart-home/gira-homeserver",
+        "official": true
+      },
+      {
+        "title": "Gira KNX system official page",
+        "url": "https://www.gira.com/en/en/products/systems/gira-knx",
+        "official": true
+      },
+      {
+        "title": "Gira smart-home systems overview (partner)",
+        "url": "https://partner.gira.com/en/systeme/smart-home-vorteile.html",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://partner.gira.de/abbildungen/gira-collage-system55-esprit-e2-e3-hero_26214_1701350492.webp",
+      "alt": "Gira System 55 range collage (illustrative range image, not the exact door product)",
+      "sourceUrl": "https://www.gira.com/en/en/products/door-communication/gira-keyless-in-fingerprint"
+    }
+  },
+  {
+    "slug": "gira-keyless-in-fingerprint",
+    "title": "Gira Keyless In Fingerprint",
+    "brandSlug": "gira",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "Keyless In Fingerprint",
+    "summary": "We recommend the Gira Keyless In Fingerprint with conditions — we recommend it for keyless entry in gira systems — because Gira states surface-scan fingerprint recognition with liveness detection, up to 99 users managed in System 106 via the Keyless In app, and two contact relays on non-System-106 variants for door opening or lighting. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [],
+    "protocols": [
+      "Gira door communication / contact relays (variant-dependent)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "KNX items need a wired KNX bus (separate bus cable alongside mains), a KNX power supply and ETS commissioning by a qualified integrator/electrician; Gira One items are commissioned in Gira Project Assistant, not ETS alone. Regional voltage/frequency, bus topology and firmware must match the exact order number. Voice/app remote access is not built into most KNX devices: it needs the stated server and, for HomeServer/X1 remote/voice, a Gira S1. Third-party compatibility beyond the stated Gira/KNX integration is Unknown. Exact model: Keyless In Fingerprint. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified KNX integrator/electrician; KNX bus wiring, power supply and ETS (or Gira Project Assistant for Gira One) commissioning",
+      "Exact order number, region, voltage/frequency and firmware confirmed before ordering",
+      "Server/gateway stated for this product installed and configured; S1 where remote access or voice is required"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend it for keyless entry in Gira systems",
+      "recommendation": "We recommend the Gira Keyless In Fingerprint where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "Keyless family/multi-family entry (up to 99 users)",
+        "System 106, System 55 or TX_44 variants",
+        "Fingerprint or code access stated"
+      ],
+      "notFor": [
+        "Standalone smart-lock replacement expectations",
+        "Anyone unwilling to manage enrolment/permissions",
+        "Doors without a compatible electric opener/actuator"
+      ]
+    },
+    "strengths": [
+      "Keyless family/multi-family entry (up to 99 users)",
+      "System 106, System 55 or TX_44 variants",
+      "Fingerprint or code access stated"
+    ],
+    "considerations": [
+      "Standalone smart-lock replacement expectations",
+      "Anyone unwilling to manage enrolment/permissions",
+      "Doors without a compatible electric opener/actuator"
+    ],
+    "faqs": [
+      {
+        "question": "Does the app work on every variant?",
+        "answer": "No. Gira states app user management is exclusive to System 106; other variants are managed differently."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of Gira KNX / Gira One / eNet (exact system per product), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Keyless In Fingerprint"
+      },
+      {
+        "label": "System",
+        "value": "Gira KNX / Gira One / eNet (exact system per product)"
+      },
+      {
+        "label": "Protocol",
+        "value": "Gira door communication / contact relays (variant-dependent)"
+      },
+      {
+        "label": "Users",
+        "value": "Up to 99 users/fingers (Gira-stated)"
+      },
+      {
+        "label": "Recognition",
+        "value": "Surface scan with liveness detection"
+      },
+      {
+        "label": "Relays",
+        "value": "Two contact relays on applicable variants; System 106 uses separate actuators"
+      },
+      {
+        "label": "App",
+        "value": "Keyless In app management exclusive to System 106"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Gira Keyless In Fingerprint official page",
+        "url": "https://www.gira.com/en/en/products/door-communication/gira-keyless-in-fingerprint",
+        "official": true
+      },
+      {
+        "title": "Gira HomeServer official page",
+        "url": "https://www.gira.com/en/en/products/smart-home/gira-homeserver",
+        "official": true
+      },
+      {
+        "title": "Gira KNX system official page",
+        "url": "https://www.gira.com/en/en/products/systems/gira-knx",
+        "official": true
+      },
+      {
+        "title": "Gira smart-home systems overview (partner)",
+        "url": "https://partner.gira.com/en/systeme/smart-home-vorteile.html",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://partner.gira.de/abbildungen/gira-collage-system55-esprit-e2-e3-hero_26214_1701350492.webp",
+      "alt": "Gira System 55 range collage (illustrative range image, not the exact door product)",
+      "sourceUrl": "https://www.gira.com/en/en/products/door-communication/gira-keyless-in-fingerprint"
+    }
+  },
+  {
+    "slug": "gira-enet-server",
+    "title": "Gira eNet Server",
+    "brandSlug": "gira",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "eNet Server",
+    "summary": "We recommend the Gira eNet Server with conditions — we recommend it for enet retrofits up to 120 m² — because Gira states eNet SMART HOME controls homes up to 120 square metres wirelessly with app, scenes and timers, voice via Alexa skill/Google Home, and VDE-tested data-secure access — a retrofit path where KNX bus cable is not available. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "eNet wireless",
+      "Ethernet/IP (server)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "KNX items need a wired KNX bus (separate bus cable alongside mains), a KNX power supply and ETS commissioning by a qualified integrator/electrician; Gira One items are commissioned in Gira Project Assistant, not ETS alone. Regional voltage/frequency, bus topology and firmware must match the exact order number. Voice/app remote access is not built into most KNX devices: it needs the stated server and, for HomeServer/X1 remote/voice, a Gira S1. Third-party compatibility beyond the stated Gira/KNX integration is Unknown. Exact model: eNet Server. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified KNX integrator/electrician; KNX bus wiring, power supply and ETS (or Gira Project Assistant for Gira One) commissioning",
+      "Exact order number, region, voltage/frequency and firmware confirmed before ordering",
+      "Server/gateway stated for this product installed and configured; S1 where remote access or voice is required"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend it for eNet retrofits up to 120 m²",
+      "recommendation": "We recommend the Gira eNet Server where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "Retrofits/rentals without bus cable",
+        "App, scene and timer control",
+        "Alexa/Google voice via eNet linking"
+      ],
+      "notFor": [
+        "Large homes beyond the stated 120 m² scope",
+        "New builds where KNX wiring is planned",
+        "Anyone expecting KNX device compatibility"
+      ]
+    },
+    "strengths": [
+      "Retrofits/rentals without bus cable",
+      "App, scene and timer control",
+      "Alexa/Google voice via eNet linking"
+    ],
+    "considerations": [
+      "Large homes beyond the stated 120 m² scope",
+      "New builds where KNX wiring is planned",
+      "Anyone expecting KNX device compatibility"
+    ],
+    "faqs": [
+      {
+        "question": "Can it join a KNX system?",
+        "answer": "Not directly as a KNX device. Gira One/X1-class servers state eNet connection options; exact integration must be confirmed per project."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of Gira KNX / Gira One / eNet (exact system per product), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "eNet Server"
+      },
+      {
+        "label": "System",
+        "value": "Gira KNX / Gira One / eNet (exact system per product)"
+      },
+      {
+        "label": "Protocol",
+        "value": "eNet wireless, Ethernet/IP (server)"
+      },
+      {
+        "label": "Scope",
+        "value": "Homes up to 120 m² (Gira-stated)"
+      },
+      {
+        "label": "Control",
+        "value": "eNet SMART HOME app, G1, wall/hand transmitters"
+      },
+      {
+        "label": "Voice",
+        "value": "Alexa skill / Google Assistant/Home via My eNet linking"
+      },
+      {
+        "label": "Security",
+        "value": "Data-secure access tested by VDE (Gira-stated)"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Gira eNet SMART HOME official page",
+        "url": "https://www.gira.com/en/en/products/systems/gira-enet-smart-home",
+        "official": true
+      },
+      {
+        "title": "Gira HomeServer official page",
+        "url": "https://www.gira.com/en/en/products/smart-home/gira-homeserver",
+        "official": true
+      },
+      {
+        "title": "Gira KNX system official page",
+        "url": "https://www.gira.com/en/en/products/systems/gira-knx",
+        "official": true
+      },
+      {
+        "title": "Gira smart-home systems overview (partner)",
+        "url": "https://partner.gira.com/en/systeme/smart-home-vorteile.html",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://partner.gira.de/abbildungen/eNet_wireless_transmitter__1___1__21187_1592399037.png",
+      "alt": "Gira eNet wireless wall transmitter, 3-gang, Gira E2 pure white glossy",
+      "sourceUrl": "https://www.gira.com/en/en/products/systems/gira-enet-smart-home"
+    }
+  },
+  {
+    "slug": "gira-enet-wireless-wall-transmitter",
+    "title": "Gira eNet Wireless Wall Transmitter",
+    "brandSlug": "gira",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "eNet Wall Transmitter",
+    "summary": "We recommend the Gira eNet Wireless Wall Transmitter with conditions — our pick for adding an enet control point without cables — because Gira states battery-powered eNet wireless wall transmitters can replace existing switches or be screw/adhesive mounted, controlling switching, dimming and scenes in eNet SMART HOME. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [],
+    "protocols": [
+      "eNet wireless (battery)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "KNX items need a wired KNX bus (separate bus cable alongside mains), a KNX power supply and ETS commissioning by a qualified integrator/electrician; Gira One items are commissioned in Gira Project Assistant, not ETS alone. Regional voltage/frequency, bus topology and firmware must match the exact order number. Voice/app remote access is not built into most KNX devices: it needs the stated server and, for HomeServer/X1 remote/voice, a Gira S1. Third-party compatibility beyond the stated Gira/KNX integration is Unknown. Exact model: eNet Wall Transmitter. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified KNX integrator/electrician; KNX bus wiring, power supply and ETS (or Gira Project Assistant for Gira One) commissioning",
+      "Exact order number, region, voltage/frequency and firmware confirmed before ordering",
+      "Server/gateway stated for this product installed and configured; S1 where remote access or voice is required"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for adding an eNet control point without cables",
+      "recommendation": "We recommend the Gira eNet Wireless Wall Transmitter where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "Extra control point without new cable",
+        "Switching, dimming and scenes",
+        "Adhesive/screw mounting stated"
+      ],
+      "notFor": [
+        "Standalone use without eNet actuators/server",
+        "Load switching by itself",
+        "KNX projects"
+      ]
+    },
+    "strengths": [
+      "Extra control point without new cable",
+      "Switching, dimming and scenes",
+      "Adhesive/screw mounting stated"
+    ],
+    "considerations": [
+      "Standalone use without eNet actuators/server",
+      "Load switching by itself",
+      "KNX projects"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need the eNet server?",
+        "answer": "For app/voice/scenes yes; basic eNet actuator pairing must follow the exact eNet project design."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of Gira KNX / Gira One / eNet (exact system per product), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "eNet Wall Transmitter"
+      },
+      {
+        "label": "System",
+        "value": "Gira KNX / Gira One / eNet (exact system per product)"
+      },
+      {
+        "label": "Protocol",
+        "value": "eNet wireless (battery)"
+      },
+      {
+        "label": "Power",
+        "value": "Battery-powered transmitter"
+      },
+      {
+        "label": "Mounting",
+        "value": "In place of switch, screws or adhesive pads (Gira-stated)"
+      },
+      {
+        "label": "Functions",
+        "value": "Switching, dimming, scenes via eNet system"
+      },
+      {
+        "label": "Exact variant",
+        "value": "Gang count/finish per exact order number — confirm"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Gira eNet SMART HOME official page",
+        "url": "https://www.gira.com/en/en/products/systems/gira-enet-smart-home",
+        "official": true
+      },
+      {
+        "title": "Gira HomeServer official page",
+        "url": "https://www.gira.com/en/en/products/smart-home/gira-homeserver",
+        "official": true
+      },
+      {
+        "title": "Gira KNX system official page",
+        "url": "https://www.gira.com/en/en/products/systems/gira-knx",
+        "official": true
+      },
+      {
+        "title": "Gira smart-home systems overview (partner)",
+        "url": "https://partner.gira.com/en/systeme/smart-home-vorteile.html",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://partner.gira.de/abbildungen/eNet_wireless_transmitter__1___1__21187_1592399037.png",
+      "alt": "Gira eNet wireless wall transmitter, 3-gang, Gira E2 pure white glossy",
+      "sourceUrl": "https://www.gira.com/en/en/products/systems/gira-enet-smart-home"
+    }
+  },
+  {
+    "slug": "gira-ip-video-home-station",
+    "title": "Gira IP Video Home Station",
+    "brandSlug": "gira",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "IP Video Home Station",
+    "summary": "We cannot recommend the Gira IP Video Home Station as a specific purchase yet, because the basic listing describes an indoor video home station for Gira IP door communication, but gives no exact model, display size, PoE requirement or system generation, and Gira sells several distinct door-communication generations that must not be mixed. We would choose it only when an installer specifies the exact model and confirms system, region and support.",
+    "ecosystems": [],
+    "protocols": [
+      "IP door communication (exact generation Unknown)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "KNX items need a wired KNX bus (separate bus cable alongside mains), a KNX power supply and ETS commissioning by a qualified integrator/electrician; Gira One items are commissioned in Gira Project Assistant, not ETS alone. Regional voltage/frequency, bus topology and firmware must match the exact order number. Voice/app remote access is not built into most KNX devices: it needs the stated server and, for HomeServer/X1 remote/voice, a Gira S1. Third-party compatibility beyond the stated Gira/KNX integration is Unknown. Exact model: IP Video Home Station. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified KNX integrator/electrician; KNX bus wiring, power supply and ETS (or Gira Project Assistant for Gira One) commissioning",
+      "Exact order number, region, voltage/frequency and firmware confirmed before ordering",
+      "Server/gateway stated for this product installed and configured; S1 where remote access or voice is required"
+    ],
+    "verdict": {
+      "stance": "insufficient-evidence",
+      "headline": "Insufficient evidence to recommend a specific model",
+      "recommendation": "We would not buy the Gira IP Video Home Station on the generic listing alone. Our pick is to confirm the exact model first, then judge it inside its stated system.",
+      "bestFor": [
+        "Projects where a Gira installer specifies the exact station"
+      ],
+      "notFor": [
+        "Buying on the generic name",
+        "Mixing IP and classic door-communication generations",
+        "Standalone tablet/intercom use"
+      ]
+    },
+    "strengths": [
+      "Projects where a Gira installer specifies the exact station"
+    ],
+    "considerations": [
+      "Buying on the generic name",
+      "Mixing IP and classic door-communication generations",
+      "Standalone tablet/intercom use"
+    ],
+    "faqs": [
+      {
+        "question": "Which Gira system does it fit?",
+        "answer": "Unknown from the listing. Confirm the exact order number and whether the project is Gira IP or classic door communication."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of Gira KNX / Gira One / eNet (exact system per product), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "IP Video Home Station"
+      },
+      {
+        "label": "System",
+        "value": "Gira KNX / Gira One / eNet (exact system per product)"
+      },
+      {
+        "label": "Protocol",
+        "value": "IP door communication (exact generation Unknown)"
+      },
+      {
+        "label": "Function",
+        "value": "Indoor video home station (basic listing)"
+      },
+      {
+        "label": "Display",
+        "value": "Not stated — Unknown"
+      },
+      {
+        "label": "Power/PoE",
+        "value": "Not stated — Unknown"
+      },
+      {
+        "label": "System generation",
+        "value": "Not stated — must match door station/gateway exactly"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Gira partner smart-home systems overview",
+        "url": "https://partner.gira.com/en/systeme/smart-home-vorteile.html",
+        "official": true
+      },
+      {
+        "title": "Gira HomeServer official page",
+        "url": "https://www.gira.com/en/en/products/smart-home/gira-homeserver",
+        "official": true
+      },
+      {
+        "title": "Gira KNX system official page",
+        "url": "https://www.gira.com/en/en/products/systems/gira-knx",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://partner.gira.de/abbildungen/gira-collage-system55-esprit-e2-e3-hero_26214_1701350492.webp",
+      "alt": "Gira System 55 range collage (illustrative range image, not the exact door product)",
+      "sourceUrl": "https://www.gira.com/en/en/products/door-communication/gira-keyless-in-fingerprint"
+    }
+  }
+]

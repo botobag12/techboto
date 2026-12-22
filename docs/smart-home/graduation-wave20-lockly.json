@@ -1,0 +1,1289 @@
+[
+  {
+    "slug": "lockly-secure-plus",
+    "title": "Lockly Secure Plus",
+    "brandSlug": "lockly",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "Secure Plus",
+    "summary": "We recommend the Lockly Secure Plus as our pick for fingerprint and PIN Genie entry over Bluetooth where remote control is optional, because Lockly states Secure Plus uses encrypted Bluetooth with fingerprint, PIN Genie and key access in deadbolt or latch versions. We would choose Secure Pro instead where Secure Link Wi-Fi hub remote/voice features are included, or add the hub to Secure Plus.",
+    "ecosystems": [],
+    "protocols": [
+      "Bluetooth"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Door type version, thickness, backset, bore and cylinder type are mandatory and must be checked against Lockly's compatibility guide for the exact SKU/region; do not assume mortise, rim, double-cylinder, glass or sliding-door fit. Battery type/life and weather/IP rating are Unknown unless the exact SKU states them. Choose deadbolt or latch version to match the door. Bluetooth app control is local; remote control, voice assistants and Matter/Apple Home features need a compatible Secure Link Wi-Fi Hub, with Matter only on the latest Matter-supporting hub version and designated locks. Regional SKU and firmware must be confirmed. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Correct deadbolt or latch version for door",
+      "Lockly Home app and Bluetooth phone",
+      "Secure Link Wi-Fi Hub if remote/voice/Matter features are required",
+      "Physical key backup and battery plan confirmed for SKU"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for Bluetooth fingerprint/PIN entry",
+      "recommendation": "We recommend Secure Plus where local fingerprint/PIN access is enough or a hub will be added. We would choose Secure Pro for included hub remote features.",
+      "bestFor": [
+        "3D fingerprint and PIN Genie stated",
+        "Deadbolt or latch versions",
+        "Bluetooth app management"
+      ],
+      "notFor": [
+        "Remote/voice without Secure Link hub",
+        "Wrong deadbolt/latch version",
+        "Assumed battery/IP specs: Unknown"
+      ]
+    },
+    "strengths": [
+      "Shareable eKeys and auto-lock stated",
+      "Peek-proof PIN Genie keypad",
+      "Physical key access"
+    ],
+    "considerations": [
+      "Hub sold separately for remote features",
+      "Exact fit/battery/IP to confirm",
+      "Matter only with latest hub/designated lock"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a hub?",
+        "answer": "Not for local Bluetooth/fingerprint/PIN. Remote, voice and Matter features need compatible Secure Link hub."
+      },
+      {
+        "question": "Deadbolt or latch?",
+        "answer": "Choose the version matching your door; Lockly offers Secure Plus in deadbolt or latch options."
+      },
+      {
+        "question": "Battery and IP rating?",
+        "answer": "Unknown from official pages checked; confirm exact SKU."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Access",
+        "value": "Fingerprint, PIN Genie, app, physical key"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Bluetooth; Secure Link hub for remote/voice/Matter"
+      },
+      {
+        "label": "Door fit",
+        "value": "Deadbolt or latch version; exact thickness/backset Unknown, check guide"
+      },
+      {
+        "label": "Battery",
+        "value": "Unknown for exact SKU"
+      },
+      {
+        "label": "Ecosystems",
+        "value": "Unknown without hub; Alexa/Google/Matter depend on hub/lock version"
+      },
+      {
+        "label": "Weather rating",
+        "value": "Unknown"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Lockly Classics official collection",
+        "url": "https://lockly.com/collections/classics",
+        "official": true
+      },
+      {
+        "title": "Lockly Secure Plus official page",
+        "url": "https://lockly.com/products/lockly-secure-plus",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://lockly.com/cdn/shop/files/PGD628FVB_01_main.webp?v=1766972610&width=2000",
+      "alt": "Lockly Secure Plus smart lock",
+      "sourceUrl": "https://lockly.com/collections/classics"
+    }
+  },
+  {
+    "slug": "lockly-secure-proht",
+    "title": "Lockly Secure ProHT",
+    "brandSlug": "lockly",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "Secure ProHT",
+    "summary": "We recommend the Lockly Secure ProHT as our pick for a high-traffic deadbolt door, because Lockly states doubled battery capacity with eight batteries, PIN Genie, fingerprint, smartphone and voice access, plus included Secure Link hub and wired door sensor. We would choose standard Secure Pro instead for ordinary residential traffic.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Bluetooth",
+      "Wi-Fi via Secure Link hub"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Door type version, thickness, backset, bore and cylinder type are mandatory and must be checked against Lockly's compatibility guide for the exact SKU/region; do not assume mortise, rim, double-cylinder, glass or sliding-door fit. Battery type/life and weather/IP rating are Unknown unless the exact SKU states them. This is a deadbolt high-traffic edition; confirm door prep and regional SKU. Included Secure Link Wi-Fi Hub enables remote control, monitoring, alerts and Alexa/Google voice; Siri/Matter needs latest Matter-supporting hub sold separately and designated lock version. Battery capacity is eight batteries per Lockly; battery type/life and IP rating for exact SKU are Unknown here. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Deadbolt door prep confirmed against Lockly guide",
+      "Secure Link hub placement and Wi-Fi coverage",
+      "Lockly Home app account",
+      "Eight batteries as specified for SKU; wired door sensor installation"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for high-traffic deadbolt doors",
+      "recommendation": "We recommend ProHT where door traffic justifies doubled battery capacity. We would choose standard Secure Pro for normal home use.",
+      "bestFor": [
+        "Eight-battery doubled capacity stated",
+        "Included Secure Link hub and door sensor",
+        "Fingerprint, PIN Genie, app, voice and key"
+      ],
+      "notFor": [
+        "Latch doors",
+        "Matter/Siri without latest Matter hub",
+        "Assumed battery life/IP rating: Unknown"
+      ]
+    },
+    "strengths": [
+      "Remote control and activity logs via hub",
+      "Alexa and Google Assistant stated",
+      "High-traffic positioning"
+    ],
+    "considerations": [
+      "Larger battery maintenance",
+      "Exact fit/battery life/IP to confirm",
+      "Hub/Wi-Fi dependence for remote features"
+    ],
+    "faqs": [
+      {
+        "question": "How is ProHT different?",
+        "answer": "Lockly states doubled battery capacity with eight batteries for high-traffic doors, plus included hub and wired sensor."
+      },
+      {
+        "question": "Does it support Matter?",
+        "answer": "Siri/Matter needs the latest Matter-supporting Secure Link hub sold separately and a designated lock version."
+      },
+      {
+        "question": "Battery life?",
+        "answer": "Capacity is eight batteries; exact type/life for SKU are Unknown here."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Access",
+        "value": "PIN Genie, fingerprint, smartphone, voice, physical key"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Bluetooth plus included Secure Link Wi-Fi Hub"
+      },
+      {
+        "label": "Door fit",
+        "value": "Deadbolt; exact thickness/backset Unknown, check guide"
+      },
+      {
+        "label": "Power",
+        "value": "8 batteries, doubled capacity stated; type/life Unknown"
+      },
+      {
+        "label": "Included",
+        "value": "Secure Link hub (compact) and wired door sensor stated"
+      },
+      {
+        "label": "Weather rating",
+        "value": "Unknown"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Lockly Secure ProHT official page",
+        "url": "https://lockly.com/products/lockly-secure-pro-ht",
+        "official": true
+      },
+      {
+        "title": "Lockly Classics official collection",
+        "url": "https://lockly.com/collections/classics",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://lockly.com/cdn/shop/files/PGD728WPSN_01_main.webp?v=1769419472&width=2000",
+      "alt": "Lockly Secure ProHT deadbolt",
+      "sourceUrl": "https://lockly.com/collections/classics"
+    }
+  },
+  {
+    "slug": "lockly-vision-elite",
+    "title": "Lockly Vision Elite",
+    "brandSlug": "lockly",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "Vision Elite (PGD798NV)",
+    "summary": "We recommend the Lockly Vision Elite as our pick where a video doorbell and smart deadbolt in one unit matter, because Lockly states live video, two-way talk, night vision, motion detection, local recording, rechargeable battery and solar panel. We would choose a non-camera Secure model instead where Wi-Fi at the door or camera privacy rules are a problem.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Door type version, thickness, backset, bore and cylinder type are mandatory and must be checked against Lockly's compatibility guide for the exact SKU/region; do not assume mortise, rim, double-cylinder, glass or sliding-door fit. Battery type/life and weather/IP rating are Unknown unless the exact SKU states them. Wi-Fi coverage at the door is mandatory for live video, talk, remote unlock and alerts; confirm regional SKU, camera field/recording terms and any subscription/local-storage limits for exact model. Rechargeable battery plus solar panel are stated, but capacity/life and IP rating are Unknown here. Voice/ecosystem support depends on exact SKU/hub/firmware; Alexa/Google are listed in the basic record and must be confirmed for region. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Deadbolt door prep confirmed",
+      "Strong Wi-Fi coverage at door for video/remote features",
+      "Lockly Home app account and camera privacy/consent check",
+      "Rechargeable battery charging and solar panel placement"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for video lock plus doorbell",
+      "recommendation": "We recommend Vision Elite where consolidated video and locking justify Wi-Fi dependence. We would choose Secure Pro/Plus where camera features are not wanted.",
+      "bestFor": [
+        "Live video, talk, night vision and motion detection stated",
+        "Local recording stated",
+        "Rechargeable battery plus solar panel stated"
+      ],
+      "notFor": [
+        "Weak Wi-Fi at door",
+        "Camera-restricted locations",
+        "Assumed battery life/IP rating: Unknown"
+      ]
+    },
+    "strengths": [
+      "Fingerprint/PIN/app/key access family features",
+      "Remote unlock and monitoring",
+      "No separate doorbell needed"
+    ],
+    "considerations": [
+      "Camera privacy and recording terms to check",
+      "Exact fit/battery/IP to confirm",
+      "Solar benefit depends on placement"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need Wi-Fi?",
+        "answer": "Yes for live video, talk, remote unlock and alerts; confirm coverage at the door."
+      },
+      {
+        "question": "How is it powered?",
+        "answer": "Rechargeable battery with solar panel for extended life per Lockly; exact capacity/life Unknown here."
+      },
+      {
+        "question": "Does it record locally?",
+        "answer": "Lockly states local video recording; confirm storage/subscription terms for exact SKU/region."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "PGD798NV"
+      },
+      {
+        "label": "Access",
+        "value": "Fingerprint, PIN, app and physical key family features; confirm SKU"
+      },
+      {
+        "label": "Camera",
+        "value": "Live video, two-way talk, night vision, motion detection, local recording stated"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Wi-Fi and Bluetooth; ecosystem support confirm SKU"
+      },
+      {
+        "label": "Power",
+        "value": "Rechargeable battery plus solar panel; capacity/life Unknown"
+      },
+      {
+        "label": "Door fit/weather",
+        "value": "Deadbolt; exact thickness/backset/IP Unknown, check guide"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Lockly Classics official collection",
+        "url": "https://lockly.com/collections/classics",
+        "official": true
+      },
+      {
+        "title": "Lockly Vision Elite official page",
+        "url": "https://lockly.com/products/vision-elite",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://lockly.com/cdn/shop/files/PGD798NVMB_01_main.webp?v=1768553699&width=2000",
+      "alt": "Lockly Vision Elite video smart lock",
+      "sourceUrl": "https://lockly.com/collections/classics"
+    }
+  },
+  {
+    "slug": "lockly-vision-lux",
+    "title": "Lockly Vision Lux",
+    "brandSlug": "lockly",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "Vision Lux (PGD898)",
+    "summary": "We do not recommend buying the Lockly Vision Lux on current evidence beyond its model listing, because official pages checked confirm PGD898 in Lockly's Air Transfer device list but do not publish camera, power, door-fit or ecosystem specifications here. We would choose Vision Elite instead for documented video-lock features.",
+    "ecosystems": [],
+    "protocols": [
+      "Wi-Fi (to confirm)",
+      "Bluetooth (to confirm)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Door type version, thickness, backset, bore and cylinder type are mandatory and must be checked against Lockly's compatibility guide for the exact SKU/region; do not assume mortise, rim, double-cylinder, glass or sliding-door fit. Battery type/life and weather/IP rating are Unknown unless the exact SKU states them. Camera, Wi-Fi, battery/solar, door version and ecosystem details for PGD898 are Unknown; confirm exact regional SKU before ordering. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Exact PGD898 spec sheet from Lockly",
+      "Door prep and Wi-Fi-at-door confirmation",
+      "Camera privacy/recording terms check"
+    ],
+    "verdict": {
+      "stance": "insufficient-evidence",
+      "headline": "Model listed, specs unconfirmed",
+      "recommendation": "We would not recommend Vision Lux until Lockly confirms full specifications. We would choose Vision Elite for documented video features.",
+      "bestFor": [
+        "Vision Lux model code listed by Lockly",
+        "Air Transfer designated device listing"
+      ],
+      "notFor": [
+        "Buying on Lux name alone",
+        "Assumed camera/battery/IP/ecosystem specs",
+        "Weak Wi-Fi at door"
+      ]
+    },
+    "strengths": [
+      "Designated Air Transfer device per Lockly"
+    ],
+    "considerations": [
+      "Camera/power/fit specs Unknown",
+      "Ecosystems Unknown",
+      "Regional availability Unknown"
+    ],
+    "faqs": [
+      {
+        "question": "What must I check before buying?",
+        "answer": "Exact SKU door type, thickness, backset/bore, cylinder type, regional model, hub needs, battery and weather rating; unconfirmed items are Unknown."
+      },
+      {
+        "question": "Does it need a hub for remote control?",
+        "answer": "Treat remote/voice/Matter as hub-dependent unless Lockly confirms built-in Wi-Fi or included Secure Link hub for the exact SKU; Matter needs latest Matter hub and designated lock."
+      },
+      {
+        "question": "Battery and weather rating?",
+        "answer": "Unknown unless exact SKU states them; do not copy figures from other Lockly models."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "PGD898"
+      },
+      {
+        "label": "Access",
+        "value": "Unknown for exact SKU"
+      },
+      {
+        "label": "Camera",
+        "value": "Unknown"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Unknown"
+      },
+      {
+        "label": "Battery",
+        "value": "Unknown"
+      },
+      {
+        "label": "Door fit/weather",
+        "value": "Unknown"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Lockly Flex Touch Pro official page",
+        "url": "https://lockly.com/products/flex-touch-pro-retrofit-smart-lock",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://lockly.com/cdn/shop/files/PGD798NVMB_01_main.webp?v=1768553699&width=2000",
+      "alt": "Lockly Vision Elite video lock family image",
+      "sourceUrl": "https://lockly.com/products/flex-touch-pro-retrofit-smart-lock"
+    }
+  },
+  {
+    "slug": "lockly-vision-lux-plus",
+    "title": "Lockly Vision Lux+",
+    "brandSlug": "lockly",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "Vision Lux+ (PGD898D)",
+    "summary": "We do not recommend buying the Lockly Vision Lux+ on current evidence, because official pages checked only confirm PGD898D in Lockly's designated-device list without step-up camera, power or door-fit specifications. We would choose Vision Elite instead for documented features.",
+    "ecosystems": [],
+    "protocols": [
+      "Wi-Fi (to confirm)",
+      "Bluetooth (to confirm)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Door type version, thickness, backset, bore and cylinder type are mandatory and must be checked against Lockly's compatibility guide for the exact SKU/region; do not assume mortise, rim, double-cylinder, glass or sliding-door fit. Battery type/life and weather/IP rating are Unknown unless the exact SKU states them. Step-up differences from Vision Lux, camera, battery, door version and ecosystems for PGD898D are Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Exact PGD898D spec sheet and Lux comparison from Lockly",
+      "Door prep and Wi-Fi confirmation",
+      "Regional availability confirmation"
+    ],
+    "verdict": {
+      "stance": "insufficient-evidence",
+      "headline": "Step-up claim unconfirmed",
+      "recommendation": "We would not recommend Lux+ until its differences and specifications are confirmed. We would choose Vision Elite instead.",
+      "bestFor": [
+        "Vision Lux+ model code listed",
+        "Designated Air Transfer device listing"
+      ],
+      "notFor": [
+        "Paying for unconfirmed step-up features",
+        "Assumed camera/battery/IP specs",
+        "Weak Wi-Fi at door"
+      ]
+    },
+    "strengths": [
+      "Designated device listing per Lockly"
+    ],
+    "considerations": [
+      "All key specs Unknown",
+      "Difference from Lux Unknown",
+      "Availability Unknown"
+    ],
+    "faqs": [
+      {
+        "question": "What must I check before buying?",
+        "answer": "Exact SKU door type, thickness, backset/bore, cylinder type, regional model, hub needs, battery and weather rating; unconfirmed items are Unknown."
+      },
+      {
+        "question": "Does it need a hub for remote control?",
+        "answer": "Treat remote/voice/Matter as hub-dependent unless Lockly confirms built-in Wi-Fi or included Secure Link hub for the exact SKU; Matter needs latest Matter hub and designated lock."
+      },
+      {
+        "question": "Battery and weather rating?",
+        "answer": "Unknown unless exact SKU states them; do not copy figures from other Lockly models."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "PGD898D"
+      },
+      {
+        "label": "Access",
+        "value": "Unknown"
+      },
+      {
+        "label": "Camera",
+        "value": "Unknown"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Unknown"
+      },
+      {
+        "label": "Battery",
+        "value": "Unknown"
+      },
+      {
+        "label": "Door fit/weather",
+        "value": "Unknown"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Lockly Flex Touch Pro official page",
+        "url": "https://lockly.com/products/flex-touch-pro-retrofit-smart-lock",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://lockly.com/cdn/shop/files/PGD798NVMB_01_main.webp?v=1768553699&width=2000",
+      "alt": "Lockly Vision Elite video lock family image",
+      "sourceUrl": "https://lockly.com/products/flex-touch-pro-retrofit-smart-lock"
+    }
+  },
+  {
+    "slug": "lockly-guard-duo",
+    "title": "Lockly Guard Duo",
+    "brandSlug": "lockly",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "Guard Duo (PGD679D/PGD679L)",
+    "summary": "We recommend the Lockly Guard Duo only after exact deadbolt/latch variant specifications are confirmed, because Lockly lists PGD679D/PGD679L as designated devices but official pages checked do not publish fit, battery, weather or ecosystem details here. We would choose Secure ProHT or Guard models with documented high-traffic specifications instead for commercial doors.",
+    "ecosystems": [],
+    "protocols": [
+      "Bluetooth (to confirm)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Door type version, thickness, backset, bore and cylinder type are mandatory and must be checked against Lockly's compatibility guide for the exact SKU/region; do not assume mortise, rim, double-cylinder, glass or sliding-door fit. Battery type/life and weather/IP rating are Unknown unless the exact SKU states them. Choose PGD679D deadbolt or PGD679L latch only as Lockly confirms; fire rating, IP rating, battery, hub inclusion and ecosystems are Unknown and must not be copied from Guard Secure Pro. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Exact PGD679D/L spec sheet",
+      "Door type/version and compliance check",
+      "Hub/battery/weather confirmation"
+    ],
+    "verdict": {
+      "stance": "neutral",
+      "headline": "Guard variant, confirm exact SKU",
+      "recommendation": "We recommend it only after variant, compliance and hub details are confirmed. We would choose a documented high-traffic Lockly model instead.",
+      "bestFor": [
+        "Deadbolt/latch model codes listed",
+        "Guard family positioning",
+        "Designated Air Transfer device"
+      ],
+      "notFor": [
+        "Assumed fire/IP rating from other Guard models",
+        "Wrong deadbolt/latch version",
+        "Unconfirmed hub/ecosystem support"
+      ]
+    },
+    "strengths": [
+      "Two version codes listed by Lockly"
+    ],
+    "considerations": [
+      "Key specs Unknown",
+      "Compliance Unknown",
+      "Availability Unknown"
+    ],
+    "faqs": [
+      {
+        "question": "What must I check before buying?",
+        "answer": "Exact SKU door type, thickness, backset/bore, cylinder type, regional model, hub needs, battery and weather rating; unconfirmed items are Unknown."
+      },
+      {
+        "question": "Does it need a hub for remote control?",
+        "answer": "Treat remote/voice/Matter as hub-dependent unless Lockly confirms built-in Wi-Fi or included Secure Link hub for the exact SKU; Matter needs latest Matter hub and designated lock."
+      },
+      {
+        "question": "Battery and weather rating?",
+        "answer": "Unknown unless exact SKU states them; do not copy figures from other Lockly models."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "PGD679D / PGD679L"
+      },
+      {
+        "label": "Access",
+        "value": "Unknown for exact SKU"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Unknown; hub inclusion Unknown"
+      },
+      {
+        "label": "Door fit",
+        "value": "Deadbolt/latch by code; exact figures Unknown"
+      },
+      {
+        "label": "Battery",
+        "value": "Unknown"
+      },
+      {
+        "label": "Fire/weather rating",
+        "value": "Unknown"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Lockly Flex Touch Pro official page",
+        "url": "https://lockly.com/products/flex-touch-pro-retrofit-smart-lock",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://lockly.com/cdn/shop/files/PGD728WPSN_01_main.webp?v=1769419472&width=2000",
+      "alt": "Lockly high-traffic deadbolt family image",
+      "sourceUrl": "https://lockly.com/products/flex-touch-pro-retrofit-smart-lock"
+    }
+  },
+  {
+    "slug": "lockly-guard-vision-latch",
+    "title": "Lockly Guard Vision Latch",
+    "brandSlug": "lockly",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "Guard Vision Latch (PGD698)",
+    "summary": "We recommend the Lockly Guard Vision Latch only after exact camera, latch-fit and power specifications are confirmed, because Lockly lists PGD698 as a designated device but official pages checked do not publish its video or door specifications here. We would choose Vision Elite for a documented video deadbolt.",
+    "ecosystems": [],
+    "protocols": [
+      "Wi-Fi (to confirm)",
+      "Bluetooth (to confirm)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Door type version, thickness, backset, bore and cylinder type are mandatory and must be checked against Lockly's compatibility guide for the exact SKU/region; do not assume mortise, rim, double-cylinder, glass or sliding-door fit. Battery type/life and weather/IP rating are Unknown unless the exact SKU states them. Latch-door prep, camera, Wi-Fi, battery, fire/IP rating and ecosystems for PGD698 are Unknown; Wi-Fi at door should be assumed necessary for video until Lockly confirms otherwise. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Exact PGD698 spec sheet",
+      "Latch door prep and Wi-Fi coverage check",
+      "Camera privacy/compliance check"
+    ],
+    "verdict": {
+      "stance": "neutral",
+      "headline": "Video latch, confirm exact SKU",
+      "recommendation": "We recommend it only after camera, fit and power specs are confirmed. We would choose Vision Elite for documented video deadbolt features.",
+      "bestFor": [
+        "Guard Vision Latch model code listed",
+        "Latch video-lock positioning",
+        "Designated Air Transfer device"
+      ],
+      "notFor": [
+        "Deadbolt doors",
+        "Assumed camera/battery/IP specs",
+        "Weak Wi-Fi at door"
+      ]
+    },
+    "strengths": [
+      "Designated device listing per Lockly"
+    ],
+    "considerations": [
+      "Key specs Unknown",
+      "Compliance Unknown",
+      "Availability Unknown"
+    ],
+    "faqs": [
+      {
+        "question": "What must I check before buying?",
+        "answer": "Exact SKU door type, thickness, backset/bore, cylinder type, regional model, hub needs, battery and weather rating; unconfirmed items are Unknown."
+      },
+      {
+        "question": "Does it need a hub for remote control?",
+        "answer": "Treat remote/voice/Matter as hub-dependent unless Lockly confirms built-in Wi-Fi or included Secure Link hub for the exact SKU; Matter needs latest Matter hub and designated lock."
+      },
+      {
+        "question": "Battery and weather rating?",
+        "answer": "Unknown unless exact SKU states them; do not copy figures from other Lockly models."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "PGD698"
+      },
+      {
+        "label": "Access",
+        "value": "Unknown for exact SKU"
+      },
+      {
+        "label": "Camera",
+        "value": "Unknown"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Unknown; Wi-Fi to confirm"
+      },
+      {
+        "label": "Battery",
+        "value": "Unknown"
+      },
+      {
+        "label": "Door fit/weather",
+        "value": "Latch; exact figures/IP Unknown"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Lockly Flex Touch Pro official page",
+        "url": "https://lockly.com/products/flex-touch-pro-retrofit-smart-lock",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://lockly.com/cdn/shop/files/PGD798NVMB_01_main.webp?v=1768553699&width=2000",
+      "alt": "Lockly Vision Elite video lock family image",
+      "sourceUrl": "https://lockly.com/products/flex-touch-pro-retrofit-smart-lock"
+    }
+  },
+  {
+    "slug": "lockly-flex-touch",
+    "title": "Lockly Flex Touch",
+    "brandSlug": "lockly",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "Flex Touch (PGD7Y)",
+    "summary": "We recommend the Lockly Flex Touch only where fingerprint deadbolt access is wanted and exact retail SKU hub/battery details are confirmed, because Lockly lists PGD7Y among designated fingerprint devices. We would choose Flex Touch Pro instead for documented retrofit fit with included Secure Link hub, or Model X for documented Bluetooth deadbolt details.",
+    "ecosystems": [],
+    "protocols": [
+      "Bluetooth"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Door type version, thickness, backset, bore and cylinder type are mandatory and must be checked against Lockly's compatibility guide for the exact SKU/region; do not assume mortise, rim, double-cylinder, glass or sliding-door fit. Battery type/life and weather/IP rating are Unknown unless the exact SKU states them. Confirm whether exact PGD7Y SKU is full deadbolt replacement or retrofit, hub inclusion, ecosystems, battery and IP rating; all are Unknown here beyond fingerprint positioning. Remote/voice/Matter should be treated as Secure Link hub-dependent. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Exact PGD7Y SKU and door-fit confirmation",
+      "Hub requirement confirmation for remote/voice",
+      "Battery/weather spec confirmation"
+    ],
+    "verdict": {
+      "stance": "neutral",
+      "headline": "Fingerprint deadbolt, confirm retail SKU",
+      "recommendation": "We recommend it only after exact SKU fit and hub details are confirmed. We would choose Flex Touch Pro or Model X for clearer documented positioning.",
+      "bestFor": [
+        "Fingerprint access positioning",
+        "Designated Air Transfer device",
+        "Deadbolt family"
+      ],
+      "notFor": [
+        "Assumed hub inclusion/ecosystems",
+        "Mortise/rim/double-cylinder doors without confirmation",
+        "Assumed battery/IP specs"
+      ]
+    },
+    "strengths": [
+      "Designated fingerprint device per Lockly"
+    ],
+    "considerations": [
+      "Exact fit/hub/battery/IP Unknown",
+      "Retail variant confusion risk",
+      "Regional availability to confirm"
+    ],
+    "faqs": [
+      {
+        "question": "What must I check before buying?",
+        "answer": "Exact SKU door type, thickness, backset/bore, cylinder type, regional model, hub needs, battery and weather rating; unconfirmed items are Unknown."
+      },
+      {
+        "question": "Does it need a hub for remote control?",
+        "answer": "Treat remote/voice/Matter as hub-dependent unless Lockly confirms built-in Wi-Fi or included Secure Link hub for the exact SKU; Matter needs latest Matter hub and designated lock."
+      },
+      {
+        "question": "Battery and weather rating?",
+        "answer": "Unknown unless exact SKU states them; do not copy figures from other Lockly models."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "PGD7Y"
+      },
+      {
+        "label": "Access",
+        "value": "Fingerprint plus app/key as configured; confirm SKU"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Bluetooth; hub/remote Unknown"
+      },
+      {
+        "label": "Door fit",
+        "value": "Deadbolt positioning; exact figures Unknown"
+      },
+      {
+        "label": "Battery",
+        "value": "Unknown"
+      },
+      {
+        "label": "Weather rating",
+        "value": "Unknown"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Lockly Flex Touch Pro official page",
+        "url": "https://lockly.com/products/flex-touch-pro-retrofit-smart-lock",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://lockly.com/cdn/shop/files/unlock_fingerprint_7AW.webp?v=1740647098&width=2000",
+      "alt": "Lockly Flex Touch family fingerprint entry image",
+      "sourceUrl": "https://lockly.com/products/flex-touch-pro-retrofit-smart-lock"
+    }
+  },
+  {
+    "slug": "lockly-flex-touch-pro",
+    "title": "Lockly Flex Touch Pro",
+    "brandSlug": "lockly",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "Flex Touch Pro (PGD7AW)",
+    "summary": "We recommend the Lockly Flex Touch Pro as our pick for adding fingerprint access without changing the exterior deadbolt, because Lockly states it attaches to most common single-cylinder deadbolts and includes a Secure Link Wi-Fi Hub for remote control and monitoring. We would choose a full Secure deadbolt instead where the existing cylinder is worn, mortise/rim or double-cylinder.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Bluetooth",
+      "Wi-Fi via Secure Link hub"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Cylinder type is mandatory: Lockly states compatibility with most common single-cylinder deadbolts and to refer to its Compatibility Guide; mortise, rim and double-cylinder fit must not be assumed. Door thickness/backset are governed by existing deadbolt and guide check. Included Secure Link hub enables remote/real-time monitoring and Alexa/Google voice; Matter/Apple Home needs latest Matter-supporting hub sold separately. Battery type/life and IP rating Unknown here; 9V backup access is stated. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Most common single-cylinder deadbolt confirmed in Lockly guide",
+      "Secure Link hub placement and Wi-Fi coverage",
+      "Lockly Home app account",
+      "9V battery access for backup; main battery spec confirmed"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for retrofit fingerprint access",
+      "recommendation": "We recommend Flex Touch Pro where the existing single-cylinder deadbolt is sound and guide-listed. We would replace the lock instead for incompatible or worn hardware.",
+      "bestFor": [
+        "Keeps existing exterior deadbolt",
+        "Included Secure Link hub stated",
+        "Fingerprint, app, voice and virtual keypad"
+      ],
+      "notFor": [
+        "Mortise, rim or double-cylinder hardware",
+        "Matter without latest Matter hub",
+        "Assumed battery life/IP rating"
+      ]
+    },
+    "strengths": [
+      "0.3s fingerprint recognition stated by Lockly",
+      "Remote control and monitoring via hub",
+      "9V backup access stated"
+    ],
+    "considerations": [
+      "Existing cylinder security remains decisive",
+      "Exact battery/IP Unknown",
+      "Hub/Wi-Fi dependence for remote features"
+    ],
+    "faqs": [
+      {
+        "question": "Does it replace my deadbolt?",
+        "answer": "No. It attaches to a compatible existing single-cylinder deadbolt, keeping exterior hardware."
+      },
+      {
+        "question": "Does it include a hub?",
+        "answer": "Lockly states it comes with a Secure Link Wi-Fi Hub for remote control and monitoring."
+      },
+      {
+        "question": "Does it support Matter?",
+        "answer": "Matter/Apple Home needs the latest Matter-supporting Secure Link hub sold separately."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "PGD7AW"
+      },
+      {
+        "label": "Access",
+        "value": "Fingerprint, app, virtual keypad/OAC, voice via hub"
+      },
+      {
+        "label": "Cylinder fit",
+        "value": "Most common single-cylinder deadbolts; check Lockly guide"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Bluetooth plus included Secure Link Wi-Fi Hub"
+      },
+      {
+        "label": "Power",
+        "value": "Main battery Unknown; 9V backup access stated"
+      },
+      {
+        "label": "Weather rating",
+        "value": "Unknown"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Lockly Flex Touch Pro official page",
+        "url": "https://lockly.com/products/flex-touch-pro-retrofit-smart-lock",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://lockly.com/cdn/shop/files/KV_7A_01.webp?v=1725527891&width=2800",
+      "alt": "Lockly Flex Touch Pro retrofit smart lock",
+      "sourceUrl": "https://lockly.com/products/flex-touch-pro-retrofit-smart-lock"
+    }
+  },
+  {
+    "slug": "lockly-access-touch",
+    "title": "Lockly Access Touch",
+    "brandSlug": "lockly",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "Access Touch (PGD7A)",
+    "summary": "We recommend the Lockly Access Touch as our pick for discreet fingerprint retrofit access where keeping the existing deadbolt matters, because Lockly states it attaches to an existing deadbolt with 3D fingerprint and app control. We would choose Flex Touch Pro instead where included Secure Link hub remote features are required.",
+    "ecosystems": [],
+    "protocols": [
+      "Bluetooth"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Cylinder/deadbolt compatibility is mandatory and must be checked in Lockly's guide for exact PGD7A SKU; mortise, rim and double-cylinder fit must not be assumed. Bluetooth app control is local; remote/voice/Matter features need compatible Secure Link hub, with Matter only on latest hub/designated lock. Battery type/life and IP rating Unknown here; 9V backup access is stated. Regional SKU/firmware must be confirmed. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Existing deadbolt confirmed compatible in Lockly guide",
+      "Lockly Home app and Bluetooth phone",
+      "Secure Link hub if remote/voice/Matter required",
+      "9V backup access; main battery spec confirmed"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for discreet retrofit fingerprint",
+      "recommendation": "We recommend Access Touch where existing deadbolt compatibility passes and local fingerprint access is enough. We would choose Flex Touch Pro for included hub remote features.",
+      "bestFor": [
+        "Attaches to existing deadbolt",
+        "3D fingerprint and app control stated",
+        "Virtual keypad/OAC family features"
+      ],
+      "notFor": [
+        "Incompatible cylinder/deadbolt types",
+        "Remote/voice without hub",
+        "Assumed battery/IP specs"
+      ]
+    },
+    "strengths": [
+      "Discreet retrofit design",
+      "9V backup access stated",
+      "Air Transfer designated device"
+    ],
+    "considerations": [
+      "Hub separate for remote features",
+      "Exact fit/battery/IP to confirm",
+      "Existing cylinder security decisive"
+    ],
+    "faqs": [
+      {
+        "question": "Does it replace my lock?",
+        "answer": "No. It attaches to a compatible existing deadbolt."
+      },
+      {
+        "question": "Does it need a hub?",
+        "answer": "Not for local Bluetooth/fingerprint; remote, voice and Matter need compatible Secure Link hub."
+      },
+      {
+        "question": "Battery backup?",
+        "answer": "Lockly states 9V backup access; main battery type/life are Unknown here."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "PGD7A"
+      },
+      {
+        "label": "Access",
+        "value": "Fingerprint, app, virtual keypad/OAC"
+      },
+      {
+        "label": "Cylinder fit",
+        "value": "Existing deadbolt; exact compatibility check guide"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Bluetooth; Secure Link hub for remote/voice/Matter"
+      },
+      {
+        "label": "Power",
+        "value": "Main battery Unknown; 9V backup stated"
+      },
+      {
+        "label": "Weather rating",
+        "value": "Unknown"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Lockly Access Touch official page",
+        "url": "https://lockly.com/products/lockly-access-touch",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://lockly.com/cdn/shop/files/KV_7A_02.webp?v=1725527862&width=2800",
+      "alt": "Lockly Access Touch retrofit fingerprint reader family image",
+      "sourceUrl": "https://lockly.com/products/lockly-access-touch"
+    }
+  },
+  {
+    "slug": "lockly-access-touch-pro",
+    "title": "Lockly Access Touch Pro",
+    "brandSlug": "lockly",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "Access Touch Pro (PGD7YW)",
+    "summary": "We recommend the Lockly Access Touch Pro as our pick for a minimalist fingerprint deadbolt with hub remote control, because Lockly states a 3D fingerprint deadbolt that comes with Secure Link Wi-Fi Hub for remote control and real-time monitoring, plus Alexa/Google voice. We would choose Flex Touch Pro instead to keep an existing exterior deadbolt.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Bluetooth",
+      "Wi-Fi via Secure Link hub"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Door type version, thickness, backset, bore and cylinder type are mandatory and must be checked against Lockly's compatibility guide for the exact SKU/region; do not assume mortise, rim, double-cylinder, glass or sliding-door fit. Battery type/life and weather/IP rating are Unknown unless the exact SKU states them. Included Secure Link hub enables remote/monitoring and Alexa/Google; Matter/Apple Home/Siri needs latest Matter-supporting hub sold separately and designated lock. Confirm exact deadbolt prep, regional SKU and whether wireless sensors are included in your package. Battery type/life and IP rating Unknown here. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Deadbolt door prep confirmed against Lockly guide",
+      "Secure Link hub placement and Wi-Fi coverage",
+      "Lockly Home app account",
+      "Battery spec and package contents confirmed"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for minimalist fingerprint deadbolt",
+      "recommendation": "We recommend Access Touch Pro where a full fingerprint deadbolt replacement with hub remote control is wanted. We would choose Flex Touch Pro to retain existing hardware.",
+      "bestFor": [
+        "Fingerprint deadbolt with included hub stated",
+        "Alexa and Google Assistant stated",
+        "Virtual keypad and app control"
+      ],
+      "notFor": [
+        "Retrofit-only requirement",
+        "Matter without latest Matter hub",
+        "Assumed battery/IP specs"
+      ]
+    },
+    "strengths": [
+      "0.3s fingerprint recognition stated",
+      "Remote control and real-time monitoring via hub",
+      "Minimalist design stated"
+    ],
+    "considerations": [
+      "Exact fit/battery/IP to confirm",
+      "Hub/Wi-Fi dependence for remote features",
+      "Package contents vary by SKU"
+    ],
+    "faqs": [
+      {
+        "question": "Does it include a hub?",
+        "answer": "Lockly states it comes with a Secure Link Wi-Fi Hub for remote control and monitoring."
+      },
+      {
+        "question": "Does it support Matter?",
+        "answer": "Matter/Apple Home needs latest Matter-supporting Secure Link hub sold separately."
+      },
+      {
+        "question": "Is it retrofit?",
+        "answer": "No, it is a fingerprint deadbolt; choose Flex Touch Pro/Access Touch to keep existing deadbolt."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "PGD7YW"
+      },
+      {
+        "label": "Access",
+        "value": "Fingerprint, app, virtual keypad/OAC, voice via hub"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Bluetooth plus included Secure Link Wi-Fi Hub"
+      },
+      {
+        "label": "Door fit",
+        "value": "Deadbolt; exact thickness/backset Unknown, check guide"
+      },
+      {
+        "label": "Battery",
+        "value": "Unknown for exact SKU"
+      },
+      {
+        "label": "Weather rating",
+        "value": "Unknown"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Lockly Access Touch Pro official page",
+        "url": "https://lockly.com/products/access-touch-pro-deadbolt",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://lockly.com/cdn/shop/files/unlock_fingerprint_7AW.webp?v=1740647098&width=2000",
+      "alt": "Lockly fingerprint entry image from official Flex Touch Pro page",
+      "sourceUrl": "https://lockly.com/products/access-touch-pro-deadbolt"
+    }
+  },
+  {
+    "slug": "lockly-model-x",
+    "title": "Lockly Model X",
+    "brandSlug": "lockly",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "Model X (PGD7YAZ)",
+    "summary": "We recommend the Lockly Model X as our pick for a sleek Bluetooth fingerprint deadbolt where remote control is optional, because Lockly states fingerprint, smartphone, virtual keypad/OAC and physical key access with optional Secure Link hub upgrade. We would choose Access Touch Pro instead where included hub remote control is required from day one.",
+    "ecosystems": [],
+    "protocols": [
+      "Bluetooth"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Door type version, thickness, backset, bore and cylinder type are mandatory and must be checked against Lockly's compatibility guide for the exact SKU/region; do not assume mortise, rim, double-cylinder, glass or sliding-door fit. Battery type/life and weather/IP rating are Unknown unless the exact SKU states them. Bluetooth app control is local; remote features need optional Secure Link Wi-Fi Hub sold separately, and Apple Home/Siri/Alexa/Google/SmartThings via Matter Link need latest Matter-supporting hub and designated lock. Confirm exact deadbolt prep and regional SKU. Battery type/life and IP rating Unknown here; physical keys and 9V backup access are stated. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Deadbolt door prep confirmed against Lockly guide",
+      "Lockly Home app and Bluetooth phone",
+      "Secure Link hub if remote/ecosystem features required",
+      "Physical key and 9V backup plan; main battery spec confirmed"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for sleek Bluetooth fingerprint deadbolt",
+      "recommendation": "We recommend Model X where local fingerprint/app access is enough or a hub will be added. We would choose Access Touch Pro for included hub remote control.",
+      "bestFor": [
+        "Fingerprint, app, virtual keypad and key",
+        "Sleek minimalist deadbolt stated",
+        "Optional hub ecosystem upgrade"
+      ],
+      "notFor": [
+        "Remote/ecosystem control without hub",
+        "Matter without latest Matter hub",
+        "Assumed battery/IP specs"
+      ]
+    },
+    "strengths": [
+      "0.3s fingerprint recognition stated",
+      "Offline Access Code virtual keypad stated",
+      "Physical key and 9V backup stated"
+    ],
+    "considerations": [
+      "Hub sold separately",
+      "Exact fit/battery/IP to confirm",
+      "OAC free allowance/subscription terms to check"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a hub?",
+        "answer": "Not for local Bluetooth/fingerprint. Remote and ecosystem features need Secure Link hub; Matter needs latest Matter hub."
+      },
+      {
+        "question": "How do guests enter?",
+        "answer": "Virtual Keypad with Offline Access Code, eKeys/eBadges, fingerprint or physical key as configured."
+      },
+      {
+        "question": "Battery backup?",
+        "answer": "Physical keys and 9V backup access stated; main battery type/life Unknown here."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "PGD7YAZ"
+      },
+      {
+        "label": "Access",
+        "value": "Fingerprint, smartphone, virtual keypad/OAC, physical key"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Bluetooth; optional Secure Link hub for remote/Matter"
+      },
+      {
+        "label": "Door fit",
+        "value": "Deadbolt replacement; exact thickness/backset Unknown, check guide"
+      },
+      {
+        "label": "Power",
+        "value": "Main battery Unknown; 9V backup stated"
+      },
+      {
+        "label": "Weather rating",
+        "value": "Unknown"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Lockly Model X official page",
+        "url": "https://lockly.com/products/model-x",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://lockly.com/cdn/shop/files/fingerprint_06de5382-6d81-487b-8888-2b5648f63269.jpg?v=1725871147&width=2000",
+      "alt": "Fingerprint entry image from official Lockly Model X page",
+      "sourceUrl": "https://lockly.com/products/model-x"
+    }
+  },
+  {
+    "slug": "lockly-secure-link-wi-fi-hub",
+    "title": "Lockly Secure Link Wi-Fi Hub",
+    "brandSlug": "lockly",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "Secure Link Wi-Fi Hub",
+    "summary": "We recommend the Lockly Secure Link Wi-Fi Hub as our pick to add remote control and voice features to a compatible Lockly lock, because Lockly states hub-enabled remote control, real-time monitoring and Alexa/Google voice on designated models. We would buy the latest Matter-supporting version only where Matter/Apple Home is required and your exact lock is designated compatible.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "This is a hub, not a lock: paired lock door thickness, backset, cylinder type and version remain mandatory. Compatibility is lock- and version-specific; Matter/Apple Home/Siri requires the latest Secure Link hub version that supports Matter plus a designated Matter-compatible lock, and some Secure Pro versions require serial-number checking. Wi-Fi band/security, hub dimensions, power supply and placement range for exact hub SKU are Unknown from official pages checked. Indoor use should be assumed; weather rating Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Designated compatible Lockly lock and version confirmed",
+      "Home Wi-Fi coverage at hub/lock location",
+      "Lockly Home app account",
+      "Latest Matter hub version only if Matter/Apple Home required and lock designated"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for Lockly remote/voice upgrade",
+      "recommendation": "We recommend Secure Link where your exact lock is designated compatible. We would not assume Matter from an older hub or non-designated lock.",
+      "bestFor": [
+        "Remote control and real-time monitoring for compatible locks",
+        "Alexa and Google Assistant on designated models",
+        "Matter path with latest hub/designated lock"
+      ],
+      "notFor": [
+        "Non-designated lock versions",
+        "Older hub for Matter expectations",
+        "Assumed Wi-Fi/power/range specs: Unknown"
+      ]
+    },
+    "strengths": [
+      "Unlocks app-remote features for Bluetooth locks",
+      "Voice control path",
+      "Apple Home/Siri path via Matter Link where designated"
+    ],
+    "considerations": [
+      "Version compatibility is critical",
+      "Exact hub specs Unknown here",
+      "Wi-Fi placement affects reliability"
+    ],
+    "faqs": [
+      {
+        "question": "Does every Lockly lock support Matter with this hub?",
+        "answer": "No. Matter needs the latest Matter-supporting hub version and a designated Matter-compatible lock; some models require serial checks."
+      },
+      {
+        "question": "What does it add?",
+        "answer": "Remote control, real-time monitoring and voice features for compatible locks, per Lockly."
+      },
+      {
+        "question": "Wi-Fi and power specs?",
+        "answer": "Unknown for exact hub SKU from official pages checked; confirm before purchase."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Function",
+        "value": "Wi-Fi hub for compatible Lockly locks"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Wi-Fi and Bluetooth; exact band/security Unknown"
+      },
+      {
+        "label": "Ecosystems",
+        "value": "Alexa/Google on designated models; Matter/Apple Home only latest hub + designated lock"
+      },
+      {
+        "label": "Power",
+        "value": "Unknown for exact SKU"
+      },
+      {
+        "label": "Dimensions/range",
+        "value": "Unknown"
+      },
+      {
+        "label": "Weather rating",
+        "value": "Unknown; indoor assumed"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Lockly Flex Touch Pro official page",
+        "url": "https://lockly.com/products/flex-touch-pro-retrofit-smart-lock",
+        "official": true
+      },
+      {
+        "title": "Lockly Access Touch Pro official page",
+        "url": "https://lockly.com/products/access-touch-pro-deadbolt",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://lockly.com/cdn/shop/files/wifi_hub_PGH200UM_1c5d8c94-d05e-46c7-bf6d-63754cf94c4f.webp?v=1725525153&width=1500",
+      "alt": "Lockly Secure Link Wi-Fi Hub",
+      "sourceUrl": "https://lockly.com/products/model-x"
+    }
+  }
+]

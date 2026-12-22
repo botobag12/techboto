@@ -1,0 +1,1775 @@
+[
+  {
+    "slug": "jung-home-push-button",
+    "title": "JUNG HOME Push-Button",
+    "brandSlug": "jung",
+    "productTypeSlug": "smart-switch",
+    "modelNumber": "JUNG HOME Push-Button",
+    "summary": "We recommend the JUNG HOME Push-Button with conditions — our pick for JUNG home wall control — because JUNG states push-buttons control light, shade and temperature over Bluetooth Mesh on the conventional 230 V installation, in 1- or 2-gang versions with up to two/four functions, configured in the JUNG HOME app. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [],
+    "protocols": [
+      "Bluetooth Mesh"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "JUNG HOME items are Bluetooth Mesh on a conventional 230 V installation: wired inserts/sockets/actuators are electrician work, the system is limited to 60 devices, and remote access/voice needs the JUNG HOME gateway (Alexa/Google Home via that gateway, not built into each device); larger/multi-user systems may require a Smart Visu Server per JUNG limits. KNX items instead need wired KNX bus cabling, a KNX power supply and ETS commissioning by a qualified integrator. SCHUKO/230 V regional format, voltage/frequency and exact insert/cover combination must match; do not assume UK/US socket or voltage compatibility. Third-party compatibility beyond stated JUNG systems is Unknown. Exact model: JUNG HOME Push-Button. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified electrician for all 230 V wired inserts, sockets and actuators; battery push-buttons are the cable-free exception",
+      "JUNG HOME app commissioning (Bluetooth Mesh) or ETS commissioning for KNX items, by exact system",
+      "JUNG HOME gateway for remote/voice, Smart Visu Server where JUNG system limits require it; exact insert + cover + region confirmed"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for JUNG HOME wall control",
+      "recommendation": "We recommend the JUNG HOME Push-Button where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "Light, shade and temperature from the wall",
+        "1-/2-gang, app-configured functions",
+        "A/CD/LS design ranges"
+      ],
+      "notFor": [
+        "Homes without 230 V device boxes",
+        "UK/US socket/voltage assumptions",
+        "Standalone load switching without a system insert/actuator"
+      ]
+    },
+    "strengths": [
+      "Light, shade and temperature from the wall",
+      "1-/2-gang, app-configured functions",
+      "A/CD/LS design ranges"
+    ],
+    "considerations": [
+      "Homes without 230 V device boxes",
+      "UK/US socket/voltage assumptions",
+      "Standalone load switching without a system insert/actuator"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a gateway?",
+        "answer": "Not for local Bluetooth Mesh control; JUNG states the gateway adds internet remote access and Alexa/Google voice."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of JUNG HOME Bluetooth Mesh or JUNG KNX (exact system per product), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "JUNG HOME Push-Button"
+      },
+      {
+        "label": "System",
+        "value": "JUNG HOME Bluetooth Mesh or JUNG KNX (exact system per product)"
+      },
+      {
+        "label": "Protocol",
+        "value": "Bluetooth Mesh"
+      },
+      {
+        "label": "Supply",
+        "value": "Conventional 230 V installation (JUNG-stated)"
+      },
+      {
+        "label": "Versions",
+        "value": "1-gang (up to 2 functions) / 2-gang (up to 4 functions)"
+      },
+      {
+        "label": "Configuration",
+        "value": "JUNG HOME app; rocker/button/scene functions"
+      },
+      {
+        "label": "System limit",
+        "value": "Up to 60 devices per JUNG HOME system"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "JUNG HOME official page",
+        "url": "https://www.jung-group.com/en-DE/Products/Systems/JUNG-HOME/",
+        "official": true
+      },
+      {
+        "title": "JUNG KNX system official page",
+        "url": "https://www.jung-group.com/en-DE/Products/Systems/KNX-building-technology",
+        "official": true
+      },
+      {
+        "title": "JUNG HOME push-buttons official page",
+        "url": "https://www.jung-group.com/en-DE/Products/Systems/JUNG-HOME/JUNG-HOME-push-buttons/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.jung-group.com/cms-assets/shop/media/47/47873/820x820/standard/GAL_IMG_AC_F40_MO_4gang_pers_RGB.webp",
+      "alt": "JUNG KNX F 40 push-button, 4-gang (official catalogue image; illustrative range image for other JUNG controls)",
+      "sourceUrl": "https://www.jung-group.com/en-ASIA/Products/Systems/KNX-building-technology/KNX-F-40-push-button/"
+    }
+  },
+  {
+    "slug": "jung-home-battery-push-button",
+    "title": "JUNG HOME Battery Push-Button",
+    "brandSlug": "jung",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "JUNG HOME Battery Push-Button",
+    "summary": "We recommend the JUNG HOME Battery Push-Button with conditions — we recommend it where no cable exists — because JUNG states the battery version can be positioned independently of the 230 V installation, adhesive-mounted on smooth surfaces and taken when moving, while still controlling JUNG HOME functions. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [],
+    "protocols": [
+      "Bluetooth Mesh (battery)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "JUNG HOME items are Bluetooth Mesh on a conventional 230 V installation: wired inserts/sockets/actuators are electrician work, the system is limited to 60 devices, and remote access/voice needs the JUNG HOME gateway (Alexa/Google Home via that gateway, not built into each device); larger/multi-user systems may require a Smart Visu Server per JUNG limits. KNX items instead need wired KNX bus cabling, a KNX power supply and ETS commissioning by a qualified integrator. SCHUKO/230 V regional format, voltage/frequency and exact insert/cover combination must match; do not assume UK/US socket or voltage compatibility. Third-party compatibility beyond stated JUNG systems is Unknown. Exact model: JUNG HOME Battery Push-Button. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified electrician for all 230 V wired inserts, sockets and actuators; battery push-buttons are the cable-free exception",
+      "JUNG HOME app commissioning (Bluetooth Mesh) or ETS commissioning for KNX items, by exact system",
+      "JUNG HOME gateway for remote/voice, Smart Visu Server where JUNG system limits require it; exact insert + cover + region confirmed"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend it where no cable exists",
+      "recommendation": "We recommend the JUNG HOME Battery Push-Button where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "Rental/retrofit extra control point",
+        "No drilling/cable stated",
+        "Light, shade, temperature and scenes"
+      ],
+      "notFor": [
+        "Controlling loads without a JUNG HOME actuator/insert",
+        "Outdoor use (not stated)",
+        "Anyone expecting mains power"
+      ]
+    },
+    "strengths": [
+      "Rental/retrofit extra control point",
+      "No drilling/cable stated",
+      "Light, shade, temperature and scenes"
+    ],
+    "considerations": [
+      "Controlling loads without a JUNG HOME actuator/insert",
+      "Outdoor use (not stated)",
+      "Anyone expecting mains power"
+    ],
+    "faqs": [
+      {
+        "question": "Can I take it when I move?",
+        "answer": "JUNG states battery push-buttons can generally be taken along and reintegrated via the app; residue depends on the surface."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of JUNG HOME Bluetooth Mesh or JUNG KNX (exact system per product), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "JUNG HOME Battery Push-Button"
+      },
+      {
+        "label": "System",
+        "value": "JUNG HOME Bluetooth Mesh or JUNG KNX (exact system per product)"
+      },
+      {
+        "label": "Protocol",
+        "value": "Bluetooth Mesh (battery)"
+      },
+      {
+        "label": "Power",
+        "value": "Battery; independent of 230 V installation"
+      },
+      {
+        "label": "Mounting",
+        "value": "Adhesive pad on smooth surfaces (JUNG-stated)"
+      },
+      {
+        "label": "Functions",
+        "value": "JUNG HOME light/shade/temperature/scene control"
+      },
+      {
+        "label": "Exact variant",
+        "value": "Gang/design range per exact article — confirm"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "JUNG HOME official page",
+        "url": "https://www.jung-group.com/en-DE/Products/Systems/JUNG-HOME/",
+        "official": true
+      },
+      {
+        "title": "JUNG KNX system official page",
+        "url": "https://www.jung-group.com/en-DE/Products/Systems/KNX-building-technology",
+        "official": true
+      },
+      {
+        "title": "JUNG HOME push-buttons official page",
+        "url": "https://www.jung-group.com/en-DE/Products/Systems/JUNG-HOME/JUNG-HOME-push-buttons/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.jung-group.com/downloads/catalogue/images/1000x1000_webp/JUNG_BTLSCD1002.webp",
+      "alt": "JUNG HOME battery-powered push-button insert, rear view (official catalogue image)",
+      "sourceUrl": "https://www.jung-group.com/nl-NL/p/JUNG-HOME-taster-batterijgevoed-2-voudig/BT-LS-CD-1002"
+    }
+  },
+  {
+    "slug": "jung-home-motion-detector",
+    "title": "JUNG HOME Motion Detector",
+    "brandSlug": "jung",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "JUNG HOME Motion Detector",
+    "summary": "We recommend the JUNG HOME Motion Detector with conditions — we recommend it for automatic JUNG home lighting — because JUNG states motion detectors switch light when needed and are configured in the app for run-on time, sensitivity, brightness and scene linking, as part of the Bluetooth Mesh system. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [],
+    "protocols": [
+      "Bluetooth Mesh"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "JUNG HOME items are Bluetooth Mesh on a conventional 230 V installation: wired inserts/sockets/actuators are electrician work, the system is limited to 60 devices, and remote access/voice needs the JUNG HOME gateway (Alexa/Google Home via that gateway, not built into each device); larger/multi-user systems may require a Smart Visu Server per JUNG limits. KNX items instead need wired KNX bus cabling, a KNX power supply and ETS commissioning by a qualified integrator. SCHUKO/230 V regional format, voltage/frequency and exact insert/cover combination must match; do not assume UK/US socket or voltage compatibility. Third-party compatibility beyond stated JUNG systems is Unknown. Exact model: JUNG HOME Motion Detector. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified electrician for all 230 V wired inserts, sockets and actuators; battery push-buttons are the cable-free exception",
+      "JUNG HOME app commissioning (Bluetooth Mesh) or ETS commissioning for KNX items, by exact system",
+      "JUNG HOME gateway for remote/voice, Smart Visu Server where JUNG system limits require it; exact insert + cover + region confirmed"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend it for automatic JUNG HOME lighting",
+      "recommendation": "We recommend the JUNG HOME Motion Detector where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "Automatic lighting",
+        "App-set sensitivity/brightness/run-on",
+        "Scene linking"
+      ],
+      "notFor": [
+        "Security-alarm use",
+        "Standalone use without JUNG HOME devices to control",
+        "Exact coverage expectations (not stated here)"
+      ]
+    },
+    "strengths": [
+      "Automatic lighting",
+      "App-set sensitivity/brightness/run-on",
+      "Scene linking"
+    ],
+    "considerations": [
+      "Security-alarm use",
+      "Standalone use without JUNG HOME devices to control",
+      "Exact coverage expectations (not stated here)"
+    ],
+    "faqs": [
+      {
+        "question": "Is it a burglar alarm sensor?",
+        "answer": "No. We would use it for lighting/temperature automation, not as a certified alarm detector."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of JUNG HOME Bluetooth Mesh or JUNG KNX (exact system per product), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "JUNG HOME Motion Detector"
+      },
+      {
+        "label": "System",
+        "value": "JUNG HOME Bluetooth Mesh or JUNG KNX (exact system per product)"
+      },
+      {
+        "label": "Protocol",
+        "value": "Bluetooth Mesh"
+      },
+      {
+        "label": "Configuration",
+        "value": "Run-on time, sensitivity, brightness, scenes in app"
+      },
+      {
+        "label": "System",
+        "value": "JUNG HOME Bluetooth Mesh, 230 V installation basis"
+      },
+      {
+        "label": "Detection range",
+        "value": "Not stated on range page — Unknown"
+      },
+      {
+        "label": "Exact variant",
+        "value": "Height/design (e.g. 1.10 m) per exact article — confirm"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "JUNG HOME official page",
+        "url": "https://www.jung-group.com/en-DE/Products/Systems/JUNG-HOME/",
+        "official": true
+      },
+      {
+        "title": "JUNG KNX system official page",
+        "url": "https://www.jung-group.com/en-DE/Products/Systems/KNX-building-technology",
+        "official": true
+      },
+      {
+        "title": "JUNG HOME push-buttons official page",
+        "url": "https://www.jung-group.com/en-DE/Products/Systems/JUNG-HOME/JUNG-HOME-push-buttons/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.jung-group.com/cms-assets/shop/media/47/47873/820x820/standard/GAL_IMG_AC_F40_MO_4gang_pers_RGB.webp",
+      "alt": "JUNG KNX F 40 push-button, 4-gang (official catalogue image; illustrative range image for other JUNG controls)",
+      "sourceUrl": "https://www.jung-group.com/en-ASIA/Products/Systems/KNX-building-technology/KNX-F-40-push-button/"
+    }
+  },
+  {
+    "slug": "jung-home-presence-detector",
+    "title": "JUNG HOME Presence Detector",
+    "brandSlug": "jung",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "JUNG HOME Presence Detector",
+    "summary": "We cannot recommend the JUNG HOME Presence Detector as a specific purchase yet, because the basic listing places a presence detector in JUNG HOME, but the official range material we verified details motion detectors rather than an exact presence-detector model, range or mounting, so a specific purchase cannot be verified. We would choose it only when an installer specifies the exact model and confirms system, region and support.",
+    "ecosystems": [],
+    "protocols": [
+      "Bluetooth Mesh (system-stated)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "JUNG HOME items are Bluetooth Mesh on a conventional 230 V installation: wired inserts/sockets/actuators are electrician work, the system is limited to 60 devices, and remote access/voice needs the JUNG HOME gateway (Alexa/Google Home via that gateway, not built into each device); larger/multi-user systems may require a Smart Visu Server per JUNG limits. KNX items instead need wired KNX bus cabling, a KNX power supply and ETS commissioning by a qualified integrator. SCHUKO/230 V regional format, voltage/frequency and exact insert/cover combination must match; do not assume UK/US socket or voltage compatibility. Third-party compatibility beyond stated JUNG systems is Unknown. Exact model: JUNG HOME Presence Detector. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified electrician for all 230 V wired inserts, sockets and actuators; battery push-buttons are the cable-free exception",
+      "JUNG HOME app commissioning (Bluetooth Mesh) or ETS commissioning for KNX items, by exact system",
+      "JUNG HOME gateway for remote/voice, Smart Visu Server where JUNG system limits require it; exact insert + cover + region confirmed"
+    ],
+    "verdict": {
+      "stance": "insufficient-evidence",
+      "headline": "Insufficient evidence for a specific model",
+      "recommendation": "We would not buy the JUNG HOME Presence Detector on the generic listing alone. Our pick is to confirm the exact model first, then judge it inside its stated system.",
+      "bestFor": [
+        "Integrator-specified JUNG HOME projects"
+      ],
+      "notFor": [
+        "Buying a named model on this evidence",
+        "Exact coverage/sensitivity expectations",
+        "Alarm use"
+      ]
+    },
+    "strengths": [
+      "Integrator-specified JUNG HOME projects"
+    ],
+    "considerations": [
+      "Buying a named model on this evidence",
+      "Exact coverage/sensitivity expectations",
+      "Alarm use"
+    ],
+    "faqs": [
+      {
+        "question": "Is it the same as the motion detector?",
+        "answer": "Unknown. Presence and motion detectors differ in sensitivity; confirm the exact JUNG article before ordering."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of JUNG HOME Bluetooth Mesh or JUNG KNX (exact system per product), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "JUNG HOME Presence Detector"
+      },
+      {
+        "label": "System",
+        "value": "JUNG HOME Bluetooth Mesh or JUNG KNX (exact system per product)"
+      },
+      {
+        "label": "Protocol",
+        "value": "Bluetooth Mesh (system-stated)"
+      },
+      {
+        "label": "Function",
+        "value": "Presence detection in JUNG HOME (basic listing)"
+      },
+      {
+        "label": "Detection range",
+        "value": "Not verified — Unknown"
+      },
+      {
+        "label": "Mounting",
+        "value": "Not verified — Unknown"
+      },
+      {
+        "label": "Exact model",
+        "value": "Not stated — confirm article number"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "JUNG HOME official page",
+        "url": "https://www.jung-group.com/en-DE/Products/Systems/JUNG-HOME/",
+        "official": true
+      },
+      {
+        "title": "JUNG KNX system official page",
+        "url": "https://www.jung-group.com/en-DE/Products/Systems/KNX-building-technology",
+        "official": true
+      },
+      {
+        "title": "JUNG HOME push-buttons official page",
+        "url": "https://www.jung-group.com/en-DE/Products/Systems/JUNG-HOME/JUNG-HOME-push-buttons/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.jung-group.com/cms-assets/shop/media/47/47873/820x820/standard/GAL_IMG_AC_F40_MO_4gang_pers_RGB.webp",
+      "alt": "JUNG KNX F 40 push-button, 4-gang (official catalogue image; illustrative range image for other JUNG controls)",
+      "sourceUrl": "https://www.jung-group.com/en-ASIA/Products/Systems/KNX-building-technology/KNX-F-40-push-button/"
+    }
+  },
+  {
+    "slug": "jung-home-room-thermostat-display",
+    "title": "JUNG HOME Room Thermostat Display",
+    "brandSlug": "jung",
+    "productTypeSlug": "smart-thermostat",
+    "modelNumber": "JUNG HOME Room Thermostat",
+    "summary": "We recommend the JUNG HOME Room Thermostat Display with conditions — our pick for JUNG home heating control — because JUNG states manual or timer heating control with comfort, eco and frost-protection modes, holiday program and boost, plus app/push-button/voice (via gateway) temperature control. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [],
+    "protocols": [
+      "Bluetooth Mesh"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "JUNG HOME items are Bluetooth Mesh on a conventional 230 V installation: wired inserts/sockets/actuators are electrician work, the system is limited to 60 devices, and remote access/voice needs the JUNG HOME gateway (Alexa/Google Home via that gateway, not built into each device); larger/multi-user systems may require a Smart Visu Server per JUNG limits. KNX items instead need wired KNX bus cabling, a KNX power supply and ETS commissioning by a qualified integrator. SCHUKO/230 V regional format, voltage/frequency and exact insert/cover combination must match; do not assume UK/US socket or voltage compatibility. Third-party compatibility beyond stated JUNG systems is Unknown. Exact model: JUNG HOME Room Thermostat. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified electrician for all 230 V wired inserts, sockets and actuators; battery push-buttons are the cable-free exception",
+      "JUNG HOME app commissioning (Bluetooth Mesh) or ETS commissioning for KNX items, by exact system",
+      "JUNG HOME gateway for remote/voice, Smart Visu Server where JUNG system limits require it; exact insert + cover + region confirmed"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for JUNG HOME heating control",
+      "recommendation": "We recommend the JUNG HOME Room Thermostat Display where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "Comfort/eco/frost modes, holiday and boost",
+        "App and push-button control",
+        "Display at the wall"
+      ],
+      "notFor": [
+        "Boiler control without a compatible actuator/thermostat insert",
+        "Cooling expectations not stated for exact variant",
+        "Non-JUNG HOME heating systems"
+      ]
+    },
+    "strengths": [
+      "Comfort/eco/frost modes, holiday and boost",
+      "App and push-button control",
+      "Display at the wall"
+    ],
+    "considerations": [
+      "Boiler control without a compatible actuator/thermostat insert",
+      "Cooling expectations not stated for exact variant",
+      "Non-JUNG HOME heating systems"
+    ],
+    "faqs": [
+      {
+        "question": "Does voice work without extra hardware?",
+        "answer": "JUNG states remote/voice runs through the JUNG HOME gateway to Alexa/Google Home."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of JUNG HOME Bluetooth Mesh or JUNG KNX (exact system per product), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "JUNG HOME Room Thermostat"
+      },
+      {
+        "label": "System",
+        "value": "JUNG HOME Bluetooth Mesh or JUNG KNX (exact system per product)"
+      },
+      {
+        "label": "Protocol",
+        "value": "Bluetooth Mesh"
+      },
+      {
+        "label": "Modes",
+        "value": "Comfort, eco, frost protection; holiday program; boost"
+      },
+      {
+        "label": "Control",
+        "value": "Manual, timer, app, push-buttons; voice via gateway"
+      },
+      {
+        "label": "Colours",
+        "value": "White/black display variants stated"
+      },
+      {
+        "label": "Heating interface",
+        "value": "Exact actuator/insert pairing per project — confirm"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "JUNG HOME official page",
+        "url": "https://www.jung-group.com/en-DE/Products/Systems/JUNG-HOME/",
+        "official": true
+      },
+      {
+        "title": "JUNG KNX system official page",
+        "url": "https://www.jung-group.com/en-DE/Products/Systems/KNX-building-technology",
+        "official": true
+      },
+      {
+        "title": "JUNG HOME push-buttons official page",
+        "url": "https://www.jung-group.com/en-DE/Products/Systems/JUNG-HOME/JUNG-HOME-push-buttons/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.jung-group.com/cms-assets/shop/media/47/47873/820x820/standard/GAL_IMG_AC_F40_MO_4gang_pers_RGB.webp",
+      "alt": "JUNG KNX F 40 push-button, 4-gang (official catalogue image; illustrative range image for other JUNG controls)",
+      "sourceUrl": "https://www.jung-group.com/en-ASIA/Products/Systems/KNX-building-technology/KNX-F-40-push-button/"
+    }
+  },
+  {
+    "slug": "jung-home-schuko-socket",
+    "title": "JUNG HOME SCHUKO Socket",
+    "brandSlug": "jung",
+    "productTypeSlug": "smart-plug",
+    "modelNumber": "JUNG HOME SCHUKO Socket",
+    "summary": "We recommend the JUNG HOME SCHUKO Socket with conditions — we recommend it for switchable SCHUKO loads — because JUNG states the SCHUKO socket switches via push-buttons, app or at the socket itself, with time programs, on the 230 V JUNG HOME installation. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [],
+    "protocols": [
+      "Bluetooth Mesh"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "JUNG HOME items are Bluetooth Mesh on a conventional 230 V installation: wired inserts/sockets/actuators are electrician work, the system is limited to 60 devices, and remote access/voice needs the JUNG HOME gateway (Alexa/Google Home via that gateway, not built into each device); larger/multi-user systems may require a Smart Visu Server per JUNG limits. KNX items instead need wired KNX bus cabling, a KNX power supply and ETS commissioning by a qualified integrator. SCHUKO/230 V regional format, voltage/frequency and exact insert/cover combination must match; do not assume UK/US socket or voltage compatibility. Third-party compatibility beyond stated JUNG systems is Unknown. Exact model: JUNG HOME SCHUKO Socket. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified electrician for all 230 V wired inserts, sockets and actuators; battery push-buttons are the cable-free exception",
+      "JUNG HOME app commissioning (Bluetooth Mesh) or ETS commissioning for KNX items, by exact system",
+      "JUNG HOME gateway for remote/voice, Smart Visu Server where JUNG system limits require it; exact insert + cover + region confirmed"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend it for switchable SCHUKO loads",
+      "recommendation": "We recommend the JUNG HOME SCHUKO Socket where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "App/push-button/socket switching",
+        "Time programs",
+        "Matching A/CD/LS ranges"
+      ],
+      "notFor": [
+        "UK/US plug formats",
+        "High-load assumptions without exact rating",
+        "Energy measurement (choose Energy version)"
+      ]
+    },
+    "strengths": [
+      "App/push-button/socket switching",
+      "Time programs",
+      "Matching A/CD/LS ranges"
+    ],
+    "considerations": [
+      "UK/US plug formats",
+      "High-load assumptions without exact rating",
+      "Energy measurement (choose Energy version)"
+    ],
+    "faqs": [
+      {
+        "question": "Does it measure energy?",
+        "answer": "No. We would choose the SCHUKO Socket Energy version for consumption measurement."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of JUNG HOME Bluetooth Mesh or JUNG KNX (exact system per product), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "JUNG HOME SCHUKO Socket"
+      },
+      {
+        "label": "System",
+        "value": "JUNG HOME Bluetooth Mesh or JUNG KNX (exact system per product)"
+      },
+      {
+        "label": "Protocol",
+        "value": "Bluetooth Mesh"
+      },
+      {
+        "label": "Format",
+        "value": "SCHUKO, 230 V installation"
+      },
+      {
+        "label": "Control",
+        "value": "Push-buttons, app, or at socket"
+      },
+      {
+        "label": "Extras",
+        "value": "Time programs stated"
+      },
+      {
+        "label": "Load rating",
+        "value": "Not stated on range page — confirm exact article"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "JUNG HOME official page",
+        "url": "https://www.jung-group.com/en-DE/Products/Systems/JUNG-HOME/",
+        "official": true
+      },
+      {
+        "title": "JUNG KNX system official page",
+        "url": "https://www.jung-group.com/en-DE/Products/Systems/KNX-building-technology",
+        "official": true
+      },
+      {
+        "title": "JUNG HOME push-buttons official page",
+        "url": "https://www.jung-group.com/en-DE/Products/Systems/JUNG-HOME/JUNG-HOME-push-buttons/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.jung-group.com/cms-assets/shop/media/47/47873/820x820/standard/GAL_IMG_AC_F40_MO_4gang_pers_RGB.webp",
+      "alt": "JUNG KNX F 40 push-button, 4-gang (official catalogue image; illustrative range image for other JUNG controls)",
+      "sourceUrl": "https://www.jung-group.com/en-ASIA/Products/Systems/KNX-building-technology/KNX-F-40-push-button/"
+    }
+  },
+  {
+    "slug": "jung-home-schuko-socket-energy",
+    "title": "JUNG HOME SCHUKO Socket Energy",
+    "brandSlug": "jung",
+    "productTypeSlug": "energy-monitor",
+    "modelNumber": "JUNG HOME SCHUKO Socket Energy",
+    "summary": "We recommend the JUNG HOME SCHUKO Socket Energy with conditions — our pick where socket energy data matters — because JUNG states this version additionally measures electricity consumption for targeted energy management, while keeping push-button/app/socket switching. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [],
+    "protocols": [
+      "Bluetooth Mesh"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "JUNG HOME items are Bluetooth Mesh on a conventional 230 V installation: wired inserts/sockets/actuators are electrician work, the system is limited to 60 devices, and remote access/voice needs the JUNG HOME gateway (Alexa/Google Home via that gateway, not built into each device); larger/multi-user systems may require a Smart Visu Server per JUNG limits. KNX items instead need wired KNX bus cabling, a KNX power supply and ETS commissioning by a qualified integrator. SCHUKO/230 V regional format, voltage/frequency and exact insert/cover combination must match; do not assume UK/US socket or voltage compatibility. Third-party compatibility beyond stated JUNG systems is Unknown. Exact model: JUNG HOME SCHUKO Socket Energy. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified electrician for all 230 V wired inserts, sockets and actuators; battery push-buttons are the cable-free exception",
+      "JUNG HOME app commissioning (Bluetooth Mesh) or ETS commissioning for KNX items, by exact system",
+      "JUNG HOME gateway for remote/voice, Smart Visu Server where JUNG system limits require it; exact insert + cover + region confirmed"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick where socket energy data matters",
+      "recommendation": "We recommend the JUNG HOME SCHUKO Socket Energy where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "Consumption measurement at the socket",
+        "Switching plus time programs",
+        "Energy management in app"
+      ],
+      "notFor": [
+        "UK/US plug formats",
+        "Whole-home metering expectations",
+        "Loads beyond exact article rating"
+      ]
+    },
+    "strengths": [
+      "Consumption measurement at the socket",
+      "Switching plus time programs",
+      "Energy management in app"
+    ],
+    "considerations": [
+      "UK/US plug formats",
+      "Whole-home metering expectations",
+      "Loads beyond exact article rating"
+    ],
+    "faqs": [
+      {
+        "question": "Is it a whole-home energy meter?",
+        "answer": "No. It measures the load plugged into that socket, not the whole installation."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of JUNG HOME Bluetooth Mesh or JUNG KNX (exact system per product), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "JUNG HOME SCHUKO Socket Energy"
+      },
+      {
+        "label": "System",
+        "value": "JUNG HOME Bluetooth Mesh or JUNG KNX (exact system per product)"
+      },
+      {
+        "label": "Protocol",
+        "value": "Bluetooth Mesh"
+      },
+      {
+        "label": "Format",
+        "value": "SCHUKO, 230 V installation"
+      },
+      {
+        "label": "Measurement",
+        "value": "Electricity consumption (JUNG-stated)"
+      },
+      {
+        "label": "Control",
+        "value": "Push-buttons, app, or at socket"
+      },
+      {
+        "label": "Accuracy/rating",
+        "value": "Not stated on range page — Unknown"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "JUNG HOME official page",
+        "url": "https://www.jung-group.com/en-DE/Products/Systems/JUNG-HOME/",
+        "official": true
+      },
+      {
+        "title": "JUNG KNX system official page",
+        "url": "https://www.jung-group.com/en-DE/Products/Systems/KNX-building-technology",
+        "official": true
+      },
+      {
+        "title": "JUNG HOME push-buttons official page",
+        "url": "https://www.jung-group.com/en-DE/Products/Systems/JUNG-HOME/JUNG-HOME-push-buttons/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.jung-group.com/cms-assets/shop/media/47/47873/820x820/standard/GAL_IMG_AC_F40_MO_4gang_pers_RGB.webp",
+      "alt": "JUNG KNX F 40 push-button, 4-gang (official catalogue image; illustrative range image for other JUNG controls)",
+      "sourceUrl": "https://www.jung-group.com/en-ASIA/Products/Systems/KNX-building-technology/KNX-F-40-push-button/"
+    }
+  },
+  {
+    "slug": "jung-home-switch-actuator-mini",
+    "title": "JUNG HOME Switch Actuator Mini",
+    "brandSlug": "jung",
+    "productTypeSlug": "home-automation-device",
+    "modelNumber": "Switch Actuator Mini",
+    "summary": "We recommend the JUNG HOME Switch Actuator Mini with conditions — we recommend it to smarten existing circuits — because the basic listing describes a flush-mounted mini switch actuator with two binary inputs, and JUNG states actuators are controlled by push-buttons/app over encrypted Bluetooth Mesh and wirelessly connect devices via binary inputs. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [],
+    "protocols": [
+      "Bluetooth Mesh"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "JUNG HOME items are Bluetooth Mesh on a conventional 230 V installation: wired inserts/sockets/actuators are electrician work, the system is limited to 60 devices, and remote access/voice needs the JUNG HOME gateway (Alexa/Google Home via that gateway, not built into each device); larger/multi-user systems may require a Smart Visu Server per JUNG limits. KNX items instead need wired KNX bus cabling, a KNX power supply and ETS commissioning by a qualified integrator. SCHUKO/230 V regional format, voltage/frequency and exact insert/cover combination must match; do not assume UK/US socket or voltage compatibility. Third-party compatibility beyond stated JUNG systems is Unknown. Exact model: Switch Actuator Mini. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified electrician for all 230 V wired inserts, sockets and actuators; battery push-buttons are the cable-free exception",
+      "JUNG HOME app commissioning (Bluetooth Mesh) or ETS commissioning for KNX items, by exact system",
+      "JUNG HOME gateway for remote/voice, Smart Visu Server where JUNG system limits require it; exact insert + cover + region confirmed"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend it to smarten existing circuits",
+      "recommendation": "We recommend the JUNG HOME Switch Actuator Mini where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "Retrofitting existing installations",
+        "Two binary inputs for conventional contacts",
+        "Encrypted Bluetooth Mesh"
+      ],
+      "notFor": [
+        "DIY mains wiring",
+        "Loads beyond exact article rating",
+        "KNX projects"
+      ]
+    },
+    "strengths": [
+      "Retrofitting existing installations",
+      "Two binary inputs for conventional contacts",
+      "Encrypted Bluetooth Mesh"
+    ],
+    "considerations": [
+      "DIY mains wiring",
+      "Loads beyond exact article rating",
+      "KNX projects"
+    ],
+    "faqs": [
+      {
+        "question": "What are the binary inputs for?",
+        "answer": "They let conventional switches/contacts trigger JUNG HOME functions; an electrician wires them."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of JUNG HOME Bluetooth Mesh or JUNG KNX (exact system per product), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Switch Actuator Mini"
+      },
+      {
+        "label": "System",
+        "value": "JUNG HOME Bluetooth Mesh or JUNG KNX (exact system per product)"
+      },
+      {
+        "label": "Protocol",
+        "value": "Bluetooth Mesh"
+      },
+      {
+        "label": "Mounting",
+        "value": "Flush-mounted (Puck/actuator format)"
+      },
+      {
+        "label": "Inputs",
+        "value": "2 binary inputs"
+      },
+      {
+        "label": "Control",
+        "value": "JUNG HOME push-buttons and app"
+      },
+      {
+        "label": "Load rating",
+        "value": "Not stated in basic listing — confirm exact article"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "JUNG HOME official page",
+        "url": "https://www.jung-group.com/en-DE/Products/Systems/JUNG-HOME/",
+        "official": true
+      },
+      {
+        "title": "JUNG KNX system official page",
+        "url": "https://www.jung-group.com/en-DE/Products/Systems/KNX-building-technology",
+        "official": true
+      },
+      {
+        "title": "JUNG HOME push-buttons official page",
+        "url": "https://www.jung-group.com/en-DE/Products/Systems/JUNG-HOME/JUNG-HOME-push-buttons/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.jung-group.com/cms-assets/shop/media/47/47873/820x820/standard/GAL_IMG_AC_F40_MO_4gang_pers_RGB.webp",
+      "alt": "JUNG KNX F 40 push-button, 4-gang (official catalogue image; illustrative range image for other JUNG controls)",
+      "sourceUrl": "https://www.jung-group.com/en-ASIA/Products/Systems/KNX-building-technology/KNX-F-40-push-button/"
+    }
+  },
+  {
+    "slug": "jung-home-dimmer-actuator",
+    "title": "JUNG HOME Dimmer Actuator",
+    "brandSlug": "jung",
+    "productTypeSlug": "smart-dimmer",
+    "modelNumber": "JUNG HOME Dimmer",
+    "summary": "We recommend the JUNG HOME Dimmer Actuator with conditions — we recommend it for hidden JUNG home dimming — because the basic listing describes a flush-mounted dimmer actuator with two binary inputs, within JUNG HOME Bluetooth Mesh lighting control configured in the app. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [],
+    "protocols": [
+      "Bluetooth Mesh"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "JUNG HOME items are Bluetooth Mesh on a conventional 230 V installation: wired inserts/sockets/actuators are electrician work, the system is limited to 60 devices, and remote access/voice needs the JUNG HOME gateway (Alexa/Google Home via that gateway, not built into each device); larger/multi-user systems may require a Smart Visu Server per JUNG limits. KNX items instead need wired KNX bus cabling, a KNX power supply and ETS commissioning by a qualified integrator. SCHUKO/230 V regional format, voltage/frequency and exact insert/cover combination must match; do not assume UK/US socket or voltage compatibility. Third-party compatibility beyond stated JUNG systems is Unknown. Exact model: JUNG HOME Dimmer. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified electrician for all 230 V wired inserts, sockets and actuators; battery push-buttons are the cable-free exception",
+      "JUNG HOME app commissioning (Bluetooth Mesh) or ETS commissioning for KNX items, by exact system",
+      "JUNG HOME gateway for remote/voice, Smart Visu Server where JUNG system limits require it; exact insert + cover + region confirmed"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend it for hidden JUNG HOME dimming",
+      "recommendation": "We recommend the JUNG HOME Dimmer Actuator where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "Dimming without changing wall design",
+        "Two binary inputs",
+        "App/push-button control"
+      ],
+      "notFor": [
+        "Non-dimmable lamps",
+        "DIY mains wiring",
+        "Load/LED compatibility assumptions"
+      ]
+    },
+    "strengths": [
+      "Dimming without changing wall design",
+      "Two binary inputs",
+      "App/push-button control"
+    ],
+    "considerations": [
+      "Non-dimmable lamps",
+      "DIY mains wiring",
+      "Load/LED compatibility assumptions"
+    ],
+    "faqs": [
+      {
+        "question": "Will it dim my LEDs?",
+        "answer": "Only if the exact actuator rating and lamp dimmability match; that pairing is Unknown until both are checked."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of JUNG HOME Bluetooth Mesh or JUNG KNX (exact system per product), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "JUNG HOME Dimmer"
+      },
+      {
+        "label": "System",
+        "value": "JUNG HOME Bluetooth Mesh or JUNG KNX (exact system per product)"
+      },
+      {
+        "label": "Protocol",
+        "value": "Bluetooth Mesh"
+      },
+      {
+        "label": "Mounting",
+        "value": "Flush-mounted"
+      },
+      {
+        "label": "Inputs",
+        "value": "2 binary inputs"
+      },
+      {
+        "label": "Function",
+        "value": "Lighting dimming in JUNG HOME"
+      },
+      {
+        "label": "Load/LED range",
+        "value": "Not stated in basic listing — confirm exact article"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "JUNG HOME official page",
+        "url": "https://www.jung-group.com/en-DE/Products/Systems/JUNG-HOME/",
+        "official": true
+      },
+      {
+        "title": "JUNG KNX system official page",
+        "url": "https://www.jung-group.com/en-DE/Products/Systems/KNX-building-technology",
+        "official": true
+      },
+      {
+        "title": "JUNG HOME push-buttons official page",
+        "url": "https://www.jung-group.com/en-DE/Products/Systems/JUNG-HOME/JUNG-HOME-push-buttons/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.jung-group.com/cms-assets/shop/media/47/47873/820x820/standard/GAL_IMG_AC_F40_MO_4gang_pers_RGB.webp",
+      "alt": "JUNG KNX F 40 push-button, 4-gang (official catalogue image; illustrative range image for other JUNG controls)",
+      "sourceUrl": "https://www.jung-group.com/en-ASIA/Products/Systems/KNX-building-technology/KNX-F-40-push-button/"
+    }
+  },
+  {
+    "slug": "jung-home-blinds-actuator",
+    "title": "JUNG HOME Blinds Actuator",
+    "brandSlug": "jung",
+    "productTypeSlug": "home-automation-device",
+    "modelNumber": "JUNG HOME Blinds Actuator",
+    "summary": "We recommend the JUNG HOME Blinds Actuator with conditions — we recommend it for JUNG home shading — because the basic listing describes a blinds actuator with binary inputs for shading control, in a system JUNG states moves blinds up/down by push-button, app, voice via gateway or automation. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [],
+    "protocols": [
+      "Bluetooth Mesh"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "JUNG HOME items are Bluetooth Mesh on a conventional 230 V installation: wired inserts/sockets/actuators are electrician work, the system is limited to 60 devices, and remote access/voice needs the JUNG HOME gateway (Alexa/Google Home via that gateway, not built into each device); larger/multi-user systems may require a Smart Visu Server per JUNG limits. KNX items instead need wired KNX bus cabling, a KNX power supply and ETS commissioning by a qualified integrator. SCHUKO/230 V regional format, voltage/frequency and exact insert/cover combination must match; do not assume UK/US socket or voltage compatibility. Third-party compatibility beyond stated JUNG systems is Unknown. Exact model: JUNG HOME Blinds Actuator. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified electrician for all 230 V wired inserts, sockets and actuators; battery push-buttons are the cable-free exception",
+      "JUNG HOME app commissioning (Bluetooth Mesh) or ETS commissioning for KNX items, by exact system",
+      "JUNG HOME gateway for remote/voice, Smart Visu Server where JUNG system limits require it; exact insert + cover + region confirmed"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend it for JUNG HOME shading",
+      "recommendation": "We recommend the JUNG HOME Blinds Actuator where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "Blind/shutter automation",
+        "Binary-input conventional control",
+        "Scene/timer shading"
+      ],
+      "notFor": [
+        "Motors beyond exact article rating",
+        "DIY mains/motor wiring",
+        "KNX shading projects"
+      ]
+    },
+    "strengths": [
+      "Blind/shutter automation",
+      "Binary-input conventional control",
+      "Scene/timer shading"
+    ],
+    "considerations": [
+      "Motors beyond exact article rating",
+      "DIY mains/motor wiring",
+      "KNX shading projects"
+    ],
+    "faqs": [
+      {
+        "question": "Can it do slat positioning?",
+        "answer": "Unknown from the listing; confirm exact article functions before promising Venetian slat control."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of JUNG HOME Bluetooth Mesh or JUNG KNX (exact system per product), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "JUNG HOME Blinds Actuator"
+      },
+      {
+        "label": "System",
+        "value": "JUNG HOME Bluetooth Mesh or JUNG KNX (exact system per product)"
+      },
+      {
+        "label": "Protocol",
+        "value": "Bluetooth Mesh"
+      },
+      {
+        "label": "Function",
+        "value": "Blinds/shading actuator"
+      },
+      {
+        "label": "Inputs",
+        "value": "Binary inputs (basic listing)"
+      },
+      {
+        "label": "Control",
+        "value": "Push-buttons, app; voice via gateway"
+      },
+      {
+        "label": "Motor rating",
+        "value": "Not stated in basic listing — confirm"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "JUNG HOME official page",
+        "url": "https://www.jung-group.com/en-DE/Products/Systems/JUNG-HOME/",
+        "official": true
+      },
+      {
+        "title": "JUNG KNX system official page",
+        "url": "https://www.jung-group.com/en-DE/Products/Systems/KNX-building-technology",
+        "official": true
+      },
+      {
+        "title": "JUNG HOME push-buttons official page",
+        "url": "https://www.jung-group.com/en-DE/Products/Systems/JUNG-HOME/JUNG-HOME-push-buttons/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.jung-group.com/cms-assets/shop/media/47/47873/820x820/standard/GAL_IMG_AC_F40_MO_4gang_pers_RGB.webp",
+      "alt": "JUNG KNX F 40 push-button, 4-gang (official catalogue image; illustrative range image for other JUNG controls)",
+      "sourceUrl": "https://www.jung-group.com/en-ASIA/Products/Systems/KNX-building-technology/KNX-F-40-push-button/"
+    }
+  },
+  {
+    "slug": "jung-home-dali-2-control-device-tw",
+    "title": "JUNG HOME DALI-2 Control Device TW",
+    "brandSlug": "jung",
+    "productTypeSlug": "smart-lighting",
+    "modelNumber": "DALI-2 TW",
+    "summary": "We recommend the JUNG HOME DALI-2 Control Device TW with conditions — we recommend it only for planned dali-2 tw lighting — because the basic listing describes a power DALI-2 tunable-white control device with binary inputs in JUNG HOME, which is a specialist lighting interface, not a general dimmer. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [],
+    "protocols": [
+      "Bluetooth Mesh",
+      "DALI-2"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "JUNG HOME items are Bluetooth Mesh on a conventional 230 V installation: wired inserts/sockets/actuators are electrician work, the system is limited to 60 devices, and remote access/voice needs the JUNG HOME gateway (Alexa/Google Home via that gateway, not built into each device); larger/multi-user systems may require a Smart Visu Server per JUNG limits. KNX items instead need wired KNX bus cabling, a KNX power supply and ETS commissioning by a qualified integrator. SCHUKO/230 V regional format, voltage/frequency and exact insert/cover combination must match; do not assume UK/US socket or voltage compatibility. Third-party compatibility beyond stated JUNG systems is Unknown. Exact model: DALI-2 TW. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified electrician for all 230 V wired inserts, sockets and actuators; battery push-buttons are the cable-free exception",
+      "JUNG HOME app commissioning (Bluetooth Mesh) or ETS commissioning for KNX items, by exact system",
+      "JUNG HOME gateway for remote/voice, Smart Visu Server where JUNG system limits require it; exact insert + cover + region confirmed"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend it only for planned DALI-2 TW lighting",
+      "recommendation": "We recommend the JUNG HOME DALI-2 Control Device TW where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "Tunable-white DALI-2 luminaires",
+        "Binary-input control",
+        "JUNG HOME integration"
+      ],
+      "notFor": [
+        "Non-DALI lamps",
+        "DIY lighting-bus wiring",
+        "Anyone expecting simple phase dimming"
+      ]
+    },
+    "strengths": [
+      "Tunable-white DALI-2 luminaires",
+      "Binary-input control",
+      "JUNG HOME integration"
+    ],
+    "considerations": [
+      "Non-DALI lamps",
+      "DIY lighting-bus wiring",
+      "Anyone expecting simple phase dimming"
+    ],
+    "faqs": [
+      {
+        "question": "Is it a normal dimmer?",
+        "answer": "No. It controls DALI-2 tunable-white luminaires; the luminaires and DALI wiring must be planned."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of JUNG HOME Bluetooth Mesh or JUNG KNX (exact system per product), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "DALI-2 TW"
+      },
+      {
+        "label": "System",
+        "value": "JUNG HOME Bluetooth Mesh or JUNG KNX (exact system per product)"
+      },
+      {
+        "label": "Protocol",
+        "value": "Bluetooth Mesh, DALI-2"
+      },
+      {
+        "label": "Lighting bus",
+        "value": "DALI-2 tunable white (TW)"
+      },
+      {
+        "label": "Inputs",
+        "value": "Binary inputs"
+      },
+      {
+        "label": "Control",
+        "value": "JUNG HOME push-buttons/app"
+      },
+      {
+        "label": "DALI capacity",
+        "value": "Not stated in basic listing — Unknown"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "JUNG HOME official page",
+        "url": "https://www.jung-group.com/en-DE/Products/Systems/JUNG-HOME/",
+        "official": true
+      },
+      {
+        "title": "JUNG KNX system official page",
+        "url": "https://www.jung-group.com/en-DE/Products/Systems/KNX-building-technology",
+        "official": true
+      },
+      {
+        "title": "JUNG HOME push-buttons official page",
+        "url": "https://www.jung-group.com/en-DE/Products/Systems/JUNG-HOME/JUNG-HOME-push-buttons/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.jung-group.com/cms-assets/shop/media/47/47873/820x820/standard/GAL_IMG_AC_F40_MO_4gang_pers_RGB.webp",
+      "alt": "JUNG KNX F 40 push-button, 4-gang (official catalogue image; illustrative range image for other JUNG controls)",
+      "sourceUrl": "https://www.jung-group.com/en-ASIA/Products/Systems/KNX-building-technology/KNX-F-40-push-button/"
+    }
+  },
+  {
+    "slug": "jung-knx-f-40-push-button",
+    "title": "KNX F 40 Push-Button",
+    "brandSlug": "jung",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "F 40",
+    "summary": "We recommend the KNX F 40 Push-Button with conditions — our pick for large-surface KNX control — because JUNG states F 40 has large operating areas, each allocatable with multiple functions and individual labelling, in 1- to 4-gang versions, for KNX (or eNet variants) building automation. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [],
+    "protocols": [
+      "KNX (wired bus)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "JUNG HOME items are Bluetooth Mesh on a conventional 230 V installation: wired inserts/sockets/actuators are electrician work, the system is limited to 60 devices, and remote access/voice needs the JUNG HOME gateway (Alexa/Google Home via that gateway, not built into each device); larger/multi-user systems may require a Smart Visu Server per JUNG limits. KNX items instead need wired KNX bus cabling, a KNX power supply and ETS commissioning by a qualified integrator. SCHUKO/230 V regional format, voltage/frequency and exact insert/cover combination must match; do not assume UK/US socket or voltage compatibility. Third-party compatibility beyond stated JUNG systems is Unknown. Exact model: F 40. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified electrician for all 230 V wired inserts, sockets and actuators; battery push-buttons are the cable-free exception",
+      "JUNG HOME app commissioning (Bluetooth Mesh) or ETS commissioning for KNX items, by exact system",
+      "JUNG HOME gateway for remote/voice, Smart Visu Server where JUNG system limits require it; exact insert + cover + region confirmed"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for large-surface KNX control",
+      "recommendation": "We recommend the KNX F 40 Push-Button where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "Large, clearly labelled operating areas",
+        "1–4 gang versions",
+        "Light, blinds, scenes and temperature functions"
+      ],
+      "notFor": [
+        "Non-KNX homes",
+        "Retrofits without bus cable",
+        "Confusing KNX and eNet variants"
+      ]
+    },
+    "strengths": [
+      "Large, clearly labelled operating areas",
+      "1–4 gang versions",
+      "Light, blinds, scenes and temperature functions"
+    ],
+    "considerations": [
+      "Non-KNX homes",
+      "Retrofits without bus cable",
+      "Confusing KNX and eNet variants"
+    ],
+    "faqs": [
+      {
+        "question": "F 40 or F 10?",
+        "answer": "We would choose F 40 for multiple labelled functions and F 10 where a classic switch look matters most."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of JUNG HOME Bluetooth Mesh or JUNG KNX (exact system per product), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "F 40"
+      },
+      {
+        "label": "System",
+        "value": "JUNG HOME Bluetooth Mesh or JUNG KNX (exact system per product)"
+      },
+      {
+        "label": "Protocol",
+        "value": "KNX (wired bus)"
+      },
+      {
+        "label": "Versions",
+        "value": "1-, 2-, 3- and 4-gang"
+      },
+      {
+        "label": "Labelling",
+        "value": "Individual labelling / Graphic Tool"
+      },
+      {
+        "label": "Sensors",
+        "value": "Temperature sensor stated in basic listing"
+      },
+      {
+        "label": "Variant warning",
+        "value": "KNX vs eNet article numbers differ — confirm"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "JUNG KNX F 40 official page",
+        "url": "https://www.jung-group.com/en-UK/Products/Systems/KNX-building-technology/KNX-F-40-push-button/",
+        "official": true
+      },
+      {
+        "title": "JUNG HOME official system page",
+        "url": "https://www.jung-group.com/en-DE/Products/Systems/JUNG-HOME/",
+        "official": true
+      },
+      {
+        "title": "JUNG KNX system official page",
+        "url": "https://www.jung-group.com/en-DE/Products/Systems/KNX-building-technology",
+        "official": true
+      },
+      {
+        "title": "JUNG HOME push-buttons official page",
+        "url": "https://www.jung-group.com/en-DE/Products/Systems/JUNG-HOME/JUNG-HOME-push-buttons/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.jung-group.com/cms-assets/shop/media/47/47873/820x820/standard/GAL_IMG_AC_F40_MO_4gang_pers_RGB.webp",
+      "alt": "JUNG KNX F 40 push-button, 4-gang (official catalogue image; illustrative range image for other JUNG controls)",
+      "sourceUrl": "https://www.jung-group.com/en-ASIA/Products/Systems/KNX-building-technology/KNX-F-40-push-button/"
+    }
+  },
+  {
+    "slug": "jung-knx-f-10-push-button",
+    "title": "KNX F 10 Push-Button",
+    "brandSlug": "jung",
+    "productTypeSlug": "smart-switch",
+    "modelNumber": "F 10",
+    "summary": "We recommend the KNX F 10 Push-Button with conditions — we recommend it where KNX should look conventional — because JUNG states F 10 looks like a classic light switch but masters KNX technology, operable by push-button or rocker mechanics in LS/A/AS/CD ranges. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [],
+    "protocols": [
+      "KNX (wired bus)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "JUNG HOME items are Bluetooth Mesh on a conventional 230 V installation: wired inserts/sockets/actuators are electrician work, the system is limited to 60 devices, and remote access/voice needs the JUNG HOME gateway (Alexa/Google Home via that gateway, not built into each device); larger/multi-user systems may require a Smart Visu Server per JUNG limits. KNX items instead need wired KNX bus cabling, a KNX power supply and ETS commissioning by a qualified integrator. SCHUKO/230 V regional format, voltage/frequency and exact insert/cover combination must match; do not assume UK/US socket or voltage compatibility. Third-party compatibility beyond stated JUNG systems is Unknown. Exact model: F 10. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified electrician for all 230 V wired inserts, sockets and actuators; battery push-buttons are the cable-free exception",
+      "JUNG HOME app commissioning (Bluetooth Mesh) or ETS commissioning for KNX items, by exact system",
+      "JUNG HOME gateway for remote/voice, Smart Visu Server where JUNG system limits require it; exact insert + cover + region confirmed"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend it where KNX should look conventional",
+      "recommendation": "We recommend the KNX F 10 Push-Button where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "Classic switch appearance on KNX",
+        "Push-button or rocker operation",
+        "Matching conventional ranges"
+      ],
+      "notFor": [
+        "Non-KNX wiring",
+        "Many-function control points (choose F 40/F 50)",
+        "DIY bus installation"
+      ]
+    },
+    "strengths": [
+      "Classic switch appearance on KNX",
+      "Push-button or rocker operation",
+      "Matching conventional ranges"
+    ],
+    "considerations": [
+      "Non-KNX wiring",
+      "Many-function control points (choose F 40/F 50)",
+      "DIY bus installation"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need ETS?",
+        "answer": "Yes. KNX functions are designed and linked in ETS by a system integrator."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of JUNG HOME Bluetooth Mesh or JUNG KNX (exact system per product), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "F 10"
+      },
+      {
+        "label": "System",
+        "value": "JUNG HOME Bluetooth Mesh or JUNG KNX (exact system per product)"
+      },
+      {
+        "label": "Protocol",
+        "value": "KNX (wired bus)"
+      },
+      {
+        "label": "Operation",
+        "value": "Push-button or rocker mechanics"
+      },
+      {
+        "label": "Ranges",
+        "value": "LS, A, AS, CD switch ranges"
+      },
+      {
+        "label": "Functions",
+        "value": "KNX switching/dimming/blinds/scenes per ETS programming"
+      },
+      {
+        "label": "Exact variant",
+        "value": "Gang/finish per exact article — confirm"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "JUNG HOME official page",
+        "url": "https://www.jung-group.com/en-DE/Products/Systems/JUNG-HOME/",
+        "official": true
+      },
+      {
+        "title": "JUNG KNX system official page",
+        "url": "https://www.jung-group.com/en-DE/Products/Systems/KNX-building-technology",
+        "official": true
+      },
+      {
+        "title": "JUNG HOME push-buttons official page",
+        "url": "https://www.jung-group.com/en-DE/Products/Systems/JUNG-HOME/JUNG-HOME-push-buttons/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.jung-group.com/cms-assets/shop/media/47/47873/820x820/standard/GAL_IMG_AC_F40_MO_4gang_pers_RGB.webp",
+      "alt": "JUNG KNX F 40 push-button, 4-gang (official catalogue image; illustrative range image for other JUNG controls)",
+      "sourceUrl": "https://www.jung-group.com/en-ASIA/Products/Systems/KNX-building-technology/KNX-F-40-push-button/"
+    }
+  },
+  {
+    "slug": "jung-smart-control-5",
+    "title": "Smart Control 5",
+    "brandSlug": "jung",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "Smart Control 5",
+    "summary": "We recommend the Smart Control 5 with conditions — our pick for a compact KNX touch panel — because JUNG states the 5-inch touch display controls light in KNX and eNet, visualises via the Smart Visu Server, can be PoE-supplied where the network is designed for it, and fits a standard wall box. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [],
+    "protocols": [
+      "Ethernet/IP",
+      "KNX via Smart Visu Server"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "JUNG HOME items are Bluetooth Mesh on a conventional 230 V installation: wired inserts/sockets/actuators are electrician work, the system is limited to 60 devices, and remote access/voice needs the JUNG HOME gateway (Alexa/Google Home via that gateway, not built into each device); larger/multi-user systems may require a Smart Visu Server per JUNG limits. KNX items instead need wired KNX bus cabling, a KNX power supply and ETS commissioning by a qualified integrator. SCHUKO/230 V regional format, voltage/frequency and exact insert/cover combination must match; do not assume UK/US socket or voltage compatibility. Third-party compatibility beyond stated JUNG systems is Unknown. Exact model: Smart Control 5. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified electrician for all 230 V wired inserts, sockets and actuators; battery push-buttons are the cable-free exception",
+      "JUNG HOME app commissioning (Bluetooth Mesh) or ETS commissioning for KNX items, by exact system",
+      "JUNG HOME gateway for remote/voice, Smart Visu Server where JUNG system limits require it; exact insert + cover + region confirmed"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for a compact KNX touch panel",
+      "recommendation": "We recommend the Smart Control 5 where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "5-inch KNX visualisation",
+        "PoE option stated",
+        "Standard wall-box mounting stated"
+      ],
+      "notFor": [
+        "Standalone use without Smart Visu Server/KNX",
+        "Tablet replacement expectations",
+        "Projects needing door video without stated gateway"
+      ]
+    },
+    "strengths": [
+      "5-inch KNX visualisation",
+      "PoE option stated",
+      "Standard wall-box mounting stated"
+    ],
+    "considerations": [
+      "Standalone use without Smart Visu Server/KNX",
+      "Tablet replacement expectations",
+      "Projects needing door video without stated gateway"
+    ],
+    "faqs": [
+      {
+        "question": "Does it talk KNX directly?",
+        "answer": "JUNG describes visualisation through the Smart Visu Server; budget for that server in a KNX project."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of JUNG HOME Bluetooth Mesh or JUNG KNX (exact system per product), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Smart Control 5"
+      },
+      {
+        "label": "System",
+        "value": "JUNG HOME Bluetooth Mesh or JUNG KNX (exact system per product)"
+      },
+      {
+        "label": "Protocol",
+        "value": "Ethernet/IP, KNX via Smart Visu Server"
+      },
+      {
+        "label": "Display",
+        "value": "5-inch touch display"
+      },
+      {
+        "label": "Server",
+        "value": "Smart Visu Server for KNX visualisation"
+      },
+      {
+        "label": "Power",
+        "value": "PoE possible if network designed for it (JUNG-stated)"
+      },
+      {
+        "label": "Extras",
+        "value": "Automatic brightness, proximity sensor stated"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "JUNG HOME official page",
+        "url": "https://www.jung-group.com/en-DE/Products/Systems/JUNG-HOME/",
+        "official": true
+      },
+      {
+        "title": "JUNG KNX system official page",
+        "url": "https://www.jung-group.com/en-DE/Products/Systems/KNX-building-technology",
+        "official": true
+      },
+      {
+        "title": "JUNG HOME push-buttons official page",
+        "url": "https://www.jung-group.com/en-DE/Products/Systems/JUNG-HOME/JUNG-HOME-push-buttons/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.jung-group.com/cms-assets/shop/media/47/47873/820x820/standard/GAL_IMG_AC_F40_MO_4gang_pers_RGB.webp",
+      "alt": "JUNG KNX F 40 push-button, 4-gang (official catalogue image; illustrative range image for other JUNG controls)",
+      "sourceUrl": "https://www.jung-group.com/en-ASIA/Products/Systems/KNX-building-technology/KNX-F-40-push-button/"
+    }
+  },
+  {
+    "slug": "jung-knx-led-dimming-actuator",
+    "title": "KNX LED Dimming Actuator",
+    "brandSlug": "jung",
+    "productTypeSlug": "smart-dimmer",
+    "modelNumber": "KNX LED Dimming Actuator",
+    "summary": "We recommend the KNX LED Dimming Actuator with conditions — we recommend it for cabinet KNX led dimming — because JUNG material describes a KNX LED dimming actuator Universal 4-gang as an option for dimming luminaires from the distribution board, alongside DALI gateway alternatives depending on lamp type. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [],
+    "protocols": [
+      "KNX (wired bus)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "JUNG HOME items are Bluetooth Mesh on a conventional 230 V installation: wired inserts/sockets/actuators are electrician work, the system is limited to 60 devices, and remote access/voice needs the JUNG HOME gateway (Alexa/Google Home via that gateway, not built into each device); larger/multi-user systems may require a Smart Visu Server per JUNG limits. KNX items instead need wired KNX bus cabling, a KNX power supply and ETS commissioning by a qualified integrator. SCHUKO/230 V regional format, voltage/frequency and exact insert/cover combination must match; do not assume UK/US socket or voltage compatibility. Third-party compatibility beyond stated JUNG systems is Unknown. Exact model: KNX LED Dimming Actuator. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified electrician for all 230 V wired inserts, sockets and actuators; battery push-buttons are the cable-free exception",
+      "JUNG HOME app commissioning (Bluetooth Mesh) or ETS commissioning for KNX items, by exact system",
+      "JUNG HOME gateway for remote/voice, Smart Visu Server where JUNG system limits require it; exact insert + cover + region confirmed"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend it for cabinet KNX LED dimming",
+      "recommendation": "We recommend the KNX LED Dimming Actuator where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "Four-channel cabinet dimming (basic listing)",
+        "Centralised KNX lighting control",
+        "Integrator-planned LED loads"
+      ],
+      "notFor": [
+        "DIY distribution-board work",
+        "Unknown LED load compatibility",
+        "Non-KNX lighting"
+      ]
+    },
+    "strengths": [
+      "Four-channel cabinet dimming (basic listing)",
+      "Centralised KNX lighting control",
+      "Integrator-planned LED loads"
+    ],
+    "considerations": [
+      "DIY distribution-board work",
+      "Unknown LED load compatibility",
+      "Non-KNX lighting"
+    ],
+    "faqs": [
+      {
+        "question": "LED dimming actuator or DALI gateway?",
+        "answer": "We would choose by luminaire type: phase-dimmable LEDs to the dimming actuator, DALI luminaires to a DALI gateway — integrator to confirm."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of JUNG HOME Bluetooth Mesh or JUNG KNX (exact system per product), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "KNX LED Dimming Actuator"
+      },
+      {
+        "label": "System",
+        "value": "JUNG HOME Bluetooth Mesh or JUNG KNX (exact system per product)"
+      },
+      {
+        "label": "Protocol",
+        "value": "KNX (wired bus)"
+      },
+      {
+        "label": "Channels",
+        "value": "4-channel (basic listing)"
+      },
+      {
+        "label": "Mounting",
+        "value": "Rail/cabinet actuator format"
+      },
+      {
+        "label": "Load per channel",
+        "value": "Not stated in basic listing — Unknown"
+      },
+      {
+        "label": "Alternative",
+        "value": "KNX DALI gateway TW for DALI luminaires"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "JUNG HOME official page",
+        "url": "https://www.jung-group.com/en-DE/Products/Systems/JUNG-HOME/",
+        "official": true
+      },
+      {
+        "title": "JUNG KNX system official page",
+        "url": "https://www.jung-group.com/en-DE/Products/Systems/KNX-building-technology",
+        "official": true
+      },
+      {
+        "title": "JUNG HOME push-buttons official page",
+        "url": "https://www.jung-group.com/en-DE/Products/Systems/JUNG-HOME/JUNG-HOME-push-buttons/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.jung-group.com/cms-assets/shop/media/47/47873/820x820/standard/GAL_IMG_AC_F40_MO_4gang_pers_RGB.webp",
+      "alt": "JUNG KNX F 40 push-button, 4-gang (official catalogue image; illustrative range image for other JUNG controls)",
+      "sourceUrl": "https://www.jung-group.com/en-ASIA/Products/Systems/KNX-building-technology/KNX-F-40-push-button/"
+    }
+  }
+]

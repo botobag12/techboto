@@ -1,0 +1,65 @@
+-- TechBoto Smart Home graduation wave 20 (2026-12-22)
+-- tedee, igloohome, ultraloq, lockly: 52 basic products published as detailed Sanity
+-- productProfiles with specifications, compatibility notes and product
+-- images. Idempotent and reversible: marks only these basic rows
+-- graduated; no deletes.
+
+update public.directory_basic_listings
+set status = 'graduated',
+    graduated_to_slug = slug,
+    updated_at = now()
+where entity_type = 'product'
+  and slug in (
+  'tedee-go',
+  'tedee-bridge',
+  'tedee-keypad',
+  'tedee-keypad-pro',
+  'tedee-door-sensor',
+  'tedee-dry-contact',
+  'tedee-blebox-relay-module',
+  'tedee-pro-adapter',
+  'tedee-bar',
+  'tedee-go2-z-wave',
+  'igloohome-deadbolt-2s',
+  'igloohome-deadbolt-go',
+  'igloohome-retrofit-lock',
+  'igloohome-push-pull-mortise',
+  'igloohome-mortise-2',
+  'igloohome-lever-mortise',
+  'igloohome-gate-lock',
+  'igloohome-gate-lock-fingerprint',
+  'igloohome-keybox-3',
+  'igloohome-keybox-3e',
+  'igloohome-padlock-2e',
+  'igloohome-lockbox',
+  'igloohome-bridge',
+  'igloohome-rim-lock-wooden-doors',
+  'igloohome-rim-lock-metal-gates',
+  'igloohome-padlock-2',
+  'ultraloq-bolt-pro',
+  'ultraloq-latch-5-pro',
+  'ultraloq-bolt-nfc',
+  'ultraloq-bolt-se',
+  'ultraloq-bolt-z-wave',
+  'ultraloq-bolt-matter-fingerprint',
+  'ultraloq-latch-5-fingerprint',
+  'ultraloq-latch-5-nfc',
+  'ultraloq-latch-3',
+  'ultraloq-latch-7',
+  'ultraloq-u-bolt-pro-bluetooth',
+  'ultraloq-u-bolt-z-wave',
+  'ultraloq-bolt-fingerprint',
+  'lockly-secure-plus',
+  'lockly-secure-proht',
+  'lockly-vision-elite',
+  'lockly-vision-lux',
+  'lockly-vision-lux-plus',
+  'lockly-guard-duo',
+  'lockly-guard-vision-latch',
+  'lockly-flex-touch',
+  'lockly-flex-touch-pro',
+  'lockly-access-touch',
+  'lockly-access-touch-pro',
+  'lockly-model-x',
+  'lockly-secure-link-wi-fi-hub'
+  );

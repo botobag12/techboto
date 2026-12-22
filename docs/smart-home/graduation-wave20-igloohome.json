@@ -1,0 +1,1667 @@
+[
+  {
+    "slug": "igloohome-deadbolt-2s",
+    "title": "igloohome Deadbolt 2S",
+    "brandSlug": "igloohome",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "Deadbolt 2S (IGB4)",
+    "summary": "We recommend the igloohome Deadbolt 2S as our pick for offline PIN and Bluetooth-key access on a wooden deadbolt door, because igloohome states PIN, Bluetooth key and physical key entry with algoPIN working without Wi-Fi at the lock. We would choose Deadbolt Go instead if fingerprint entry matters, and add the Bridge only where remote unlock/status is required.",
+    "ecosystems": [],
+    "protocols": [
+      "Bluetooth"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Door thickness, backset and cylinder/deadbolt prep are mandatory: igloohome's door guide states wooden doors 35-60mm thick, 60 or 70mm bolt assembly/backset, at least 110mm clearance from door edge (120mm with 70mm assembly) and 30mm gate clearance. Regional SKU, door handing and existing holes must be confirmed. Offline algoPIN and Bluetooth keys need no Wi-Fi; remote unlock, real-time status and voice features need the igloohome Bridge within its stated range and a WPA/WPA2 2.4GHz router. Battery and IP rating for the exact regional SKU must be confirmed from its spec sheet; do not transfer figures from other deadbolts, so they are Unknown here unless your SKU states them. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Wooden door 35-60mm with 60/70mm backset and required clearances",
+      "igloohome app for PIN/Bluetooth key management",
+      "Bridge within stated range for remote unlock/status",
+      "Physical key backup retained"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for offline deadbolt access",
+      "recommendation": "We recommend the Deadbolt 2S where offline PINs are the priority and door measurements pass. We would choose a fingerprint model instead if biometric entry is required.",
+      "bestFor": [
+        "Offline algoPIN without Wi-Fi at lock",
+        "PIN, Bluetooth key and physical key",
+        "Bridge option for remote control"
+      ],
+      "notFor": [
+        "Non-wooden or out-of-range doors",
+        "Remote control without Bridge",
+        "Assumed battery/IP figures for exact SKU: Unknown"
+      ]
+    },
+    "strengths": [
+      "Time-sensitive PINs and Bluetooth keys",
+      "Sits above existing handle as deadbolt",
+      "Auto Unlock listed for IGB4 by igloohome support"
+    ],
+    "considerations": [
+      "No fingerprint on 2S",
+      "Bridge range and router limits apply",
+      "Exact SKU battery/IP to confirm"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need Wi-Fi?",
+        "answer": "No for algoPIN and Bluetooth keys at the door. Remote unlock/status needs the Bridge."
+      },
+      {
+        "question": "What door does it fit?",
+        "answer": "Wooden doors 35-60mm with 60/70mm backset and stated clearances per igloohome's guide."
+      },
+      {
+        "question": "Does it have fingerprint?",
+        "answer": "No. Entry is PIN, Bluetooth key and physical key; choose Deadbolt Go for fingerprint."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Deadbolt 2S Metal Grey (IGB4)"
+      },
+      {
+        "label": "Access",
+        "value": "PIN/algoPIN, Bluetooth key, physical key"
+      },
+      {
+        "label": "Door fit",
+        "value": "Wooden door 35-60mm; 60/70mm backset; 110mm+ edge clearance"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Bluetooth; Bridge for remote unlock/status"
+      },
+      {
+        "label": "Battery",
+        "value": "Unknown for exact regional SKU; confirm spec sheet"
+      },
+      {
+        "label": "Weather rating",
+        "value": "Unknown for exact regional SKU; confirm spec sheet"
+      }
+    ],
+    "sources": [
+      {
+        "title": "igloohome supported devices, official",
+        "url": "https://www.igloohome.co/developers",
+        "official": true
+      },
+      {
+        "title": "igloohome algoPIN how it works, official",
+        "url": "https://www.igloohome.co/how-it-works",
+        "official": true
+      },
+      {
+        "title": "igloohome door compatibility guide, official",
+        "url": "https://www.igloohome.co/blog/door-compatibility",
+        "official": true
+      },
+      {
+        "title": "igloohome Bridge official page",
+        "url": "https://www.igloohome.co/products/bridge",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://cdn.igloohome.co/deadbolt-2s-4.png",
+      "alt": "igloohome Deadbolt 2S",
+      "sourceUrl": "https://www.igloohome.co/developers"
+    }
+  },
+  {
+    "slug": "igloohome-deadbolt-go",
+    "title": "igloohome Deadbolt Go",
+    "brandSlug": "igloohome",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "Deadbolt Go (DBX1/DBX2)",
+    "summary": "We recommend the igloohome Deadbolt Go as our pick where fingerprint entry plus offline PINs matter on a deadbolt door, because igloohome states fingerprint, algoPIN and Bluetooth access with a physical backup key and ANSI Grade B testing. We would choose Deadbolt 2S instead if fingerprint is unnecessary, and confirm the exact DBX1/DBX2 finish and regional SKU before ordering.",
+    "ecosystems": [],
+    "protocols": [
+      "Bluetooth"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Door thickness, backset and deadbolt prep are mandatory: confirm exact SKU limits for thickness, 60/70mm backset, bore, handing and sheltered exposure before purchase; igloohome describes a zinc-alloy exterior withstanding light rainfall, but the exact IP rating and battery specification for your regional SKU are Unknown from the official page checked and must not be assumed from resellers. Offline PIN/Bluetooth/fingerprint work without Wi-Fi at the lock; remote unlock/status needs a compatible Bridge within range, and Bridge compatibility for the exact SKU must be confirmed. Physical key backup is stated. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Deadbolt door prep confirmed for exact DBX1/DBX2 SKU",
+      "igloohome app for PIN/Bluetooth management and fingerprint enrolment",
+      "Sheltered exterior exposure unless exact SKU rating states more",
+      "Bridge only if exact-SKU remote compatibility is confirmed"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for fingerprint plus offline PINs",
+      "recommendation": "We recommend Deadbolt Go where biometric entry is wanted without giving up offline PINs. We would not order until thickness, backset and exact SKU weather/battery specs are confirmed.",
+      "bestFor": [
+        "Fingerprint, PIN, Bluetooth and physical key",
+        "Offline algoPIN technology",
+        "Satin Nickel and Matte Black finishes stated"
+      ],
+      "notFor": [
+        "Unconfirmed door thickness/backset",
+        "Exposed wet locations without exact IP rating",
+        "Assumed Bridge compatibility"
+      ]
+    },
+    "strengths": [
+      "Tactile keypad per igloohome",
+      "Biometric data stays on lock per igloohome",
+      "ANSI Grade B durability stated"
+    ],
+    "considerations": [
+      "Exact IP/battery specs Unknown from official page checked",
+      "Regional SKU confirmation needed",
+      "No built-in Wi-Fi stated"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need Wi-Fi?",
+        "answer": "No for fingerprint, offline PIN and Bluetooth at the door; remote features need a confirmed compatible Bridge."
+      },
+      {
+        "question": "Which finish is which?",
+        "answer": "Igloohome lists Satin Nickel and Matte Black; confirm DBX1/DBX2 mapping for your region before ordering."
+      },
+      {
+        "question": "Is it weatherproof?",
+        "answer": "Igloohome states light-rain resistance; exact IP rating for your SKU is Unknown here, so keep it sheltered unless the spec sheet states more."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "DBX1 / DBX2 by finish/region"
+      },
+      {
+        "label": "Access",
+        "value": "Fingerprint, PIN/algoPIN, Bluetooth key, physical key"
+      },
+      {
+        "label": "Door fit",
+        "value": "Deadbolt prep; exact thickness/backset Unknown, confirm SKU"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Bluetooth; no built-in Wi-Fi stated"
+      },
+      {
+        "label": "Battery",
+        "value": "Unknown for exact SKU; confirm spec sheet"
+      },
+      {
+        "label": "Weather rating",
+        "value": "Light rainfall stated; exact IP Unknown"
+      }
+    ],
+    "sources": [
+      {
+        "title": "igloohome Deadbolt Go official page",
+        "url": "https://www.igloohome.co/products/deadbolt-go",
+        "official": true
+      },
+      {
+        "title": "igloohome algoPIN how it works, official",
+        "url": "https://www.igloohome.co/how-it-works",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://cdn.igloohome.co/igloo-deadbolt-go-installed-on-wooden-door.webp",
+      "alt": "igloohome Deadbolt Go keypad with fingerprint reader on a wooden door",
+      "sourceUrl": "https://www.igloohome.co/products/deadbolts"
+    }
+  },
+  {
+    "slug": "igloohome-retrofit-lock",
+    "title": "igloohome Retrofit Lock",
+    "brandSlug": "igloohome",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "Retrofit Lock (OE1X)",
+    "summary": "We recommend the igloohome Retrofit Lock as our pick where you must keep existing Euro-cylinder hardware and keys, because igloohome describes a single-cylinder retrofit with offline algoPIN and Bluetooth access. We would choose a replacement deadbolt or mortise instead if your cylinder, key/thumbturn dimensions or inward swing do not pass igloohome's checks.",
+    "ecosystems": [],
+    "protocols": [
+      "Bluetooth"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Cylinder type is mandatory: igloohome states Euro-profile/single-cylinder fit, and its compatibility guide requires checking existing lockset, key or thumbturn dimensions, cylinder protrusion, cassette/backset and inward-opening wooden door; door thickness alone is not sufficient. Exact dimensional limits for the OE1X regional SKU must be confirmed before ordering. Offline PIN/Bluetooth need no Wi-Fi; remote unlock/status needs Bridge within about 7m and WPA/WPA2 2.4GHz Wi-Fi. Battery type/life and weather rating for exact SKU are Unknown from official pages checked; the unit sits indoors, so do not assume outdoor rating. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Euro-profile cylinder with confirmed key/thumbturn and protrusion fit",
+      "Inward-opening wooden door and cassette/backset check",
+      "igloohome app; keypad accessory only if PIN entry at door is required",
+      "Bridge within about 7m for remote features"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick to keep existing Euro hardware",
+      "recommendation": "We recommend it where keeping keys and exterior hardware matters and every cylinder measurement passes. We would not force it onto non-Euro or outward-opening doors.",
+      "bestFor": [
+        "Keeps existing cylinder and keys",
+        "Offline algoPIN and Bluetooth access",
+        "Bridge option for remote control"
+      ],
+      "notFor": [
+        "Non-Euro cylinders",
+        "Outward-opening doors",
+        "Unmeasured key/thumbturn dimensions"
+      ]
+    },
+    "strengths": [
+      "Retrofit over existing hardware",
+      "Auto Unlock listed for OE1X",
+      "No exterior lock replacement"
+    ],
+    "considerations": [
+      "Exact battery/IP specs Unknown",
+      "PIN entry may need separate keypad accessory",
+      "Fit is measurement-critical"
+    ],
+    "faqs": [
+      {
+        "question": "Does it replace my cylinder?",
+        "answer": "No. It retrofits over compatible Euro-cylinder hardware so existing keys remain."
+      },
+      {
+        "question": "Does it need Wi-Fi?",
+        "answer": "No for offline access; Bridge is needed for remote unlock/status."
+      },
+      {
+        "question": "What must I measure?",
+        "answer": "Cylinder type/protrusion, key or thumbturn size, cassette/backset, door swing and thickness."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "OE1X"
+      },
+      {
+        "label": "Access",
+        "value": "Bluetooth key and algoPIN via app/keypad accessory as configured"
+      },
+      {
+        "label": "Door fit",
+        "value": "Euro-profile single cylinder; inward wooden door; exact limits confirm SKU"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Bluetooth; Bridge within about 7m for remote"
+      },
+      {
+        "label": "Battery",
+        "value": "Unknown for exact SKU; confirm spec sheet"
+      },
+      {
+        "label": "Weather rating",
+        "value": "Unknown; indoor retrofit unit"
+      }
+    ],
+    "sources": [
+      {
+        "title": "igloohome supported devices, official",
+        "url": "https://www.igloohome.co/developers",
+        "official": true
+      },
+      {
+        "title": "igloohome door compatibility guide, official",
+        "url": "https://www.igloohome.co/blog/door-compatibility",
+        "official": true
+      },
+      {
+        "title": "igloohome Bridge official page",
+        "url": "https://www.igloohome.co/products/bridge",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://cdn.igloohome.co/retrofit-16.png",
+      "alt": "igloohome Retrofit Lock",
+      "sourceUrl": "https://www.igloohome.co/developers"
+    }
+  },
+  {
+    "slug": "igloohome-push-pull-mortise",
+    "title": "igloohome Push-Pull Mortise",
+    "brandSlug": "igloohome",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "Push-Pull Mortise (MP1F)",
+    "summary": "We recommend the igloohome Push-Pull Mortise as our pick for a wooden mortise door where push/pull entry and fingerprint access matter, because igloohome states fingerprint, PIN, Bluetooth, RFID and physical key entry for 40-70mm doors. We would choose Mortise 2 instead if you prefer a lever handle and do not need fingerprint.",
+    "ecosystems": [],
+    "protocols": [
+      "Bluetooth",
+      "RFID"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Door thickness, mortise pocket, backset/cassette, handing and clearances are mandatory: igloohome states wooden swing door 40-70mm, 110mm clearance from door edge, front/back assemblies about 82 x 360mm, and sheltered use. Fire-door rules and regional SKU must be checked; do not assume a fire rating. Offline PIN/Bluetooth/RFID/fingerprint need no Wi-Fi; remote unlock/status needs Bridge within about 7m. Battery is 4x AA alkaline up to 10 months with 9V emergency power per igloohome. Weather rating IP54 stated, with sheltered-use advice. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Wooden swing door 40-70mm with mortise pocket and 110mm edge clearance",
+      "Handing, cassette/backset and gate clearance confirmed",
+      "4x AA alkaline batteries; 9V emergency battery access",
+      "Bridge within about 7m for remote features"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for push-pull mortise entry",
+      "recommendation": "We recommend it where the mortise measurements pass and fingerprint push-pull entry is wanted. We would use a lever mortise instead where push-pull hardware or clearances do not suit the door.",
+      "bestFor": [
+        "Fingerprint, PIN, Bluetooth, RFID and key",
+        "Push to enter, pull to exit",
+        "100 fingerprint and 100 RFID capacity stated"
+      ],
+      "notFor": [
+        "Doors outside 40-70mm or without mortise pocket",
+        "Unsheltered wet exposure beyond IP54 advice",
+        "Assumed fire rating: Unknown"
+      ]
+    },
+    "strengths": [
+      "Offline algoPIN access",
+      "Up to 10 months on 4x AA per igloohome",
+      "5 physical keys stated"
+    ],
+    "considerations": [
+      "Large 360mm assemblies need clearance",
+      "Professional mortise fitting likely",
+      "Sheltered use advised"
+    ],
+    "faqs": [
+      {
+        "question": "What door thickness?",
+        "answer": "Igloohome states 40-70mm wooden swing doors with 110mm edge clearance."
+      },
+      {
+        "question": "Does it need Wi-Fi?",
+        "answer": "No for local/offline access; Bridge is needed for remote unlock/status."
+      },
+      {
+        "question": "What battery?",
+        "answer": "4x AA alkaline, up to 10 months, with 9V emergency power per igloohome."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "MP1F"
+      },
+      {
+        "label": "Access",
+        "value": "Fingerprint, PIN, Bluetooth, RFID, physical key"
+      },
+      {
+        "label": "Door fit",
+        "value": "Wooden swing 40-70mm; 110mm edge clearance; mortise pocket"
+      },
+      {
+        "label": "Power",
+        "value": "4x AA alkaline, up to 10 months; 9V emergency"
+      },
+      {
+        "label": "Dimensions",
+        "value": "Front 82 x 360 x 71.2mm; back 82 x 360 x 71mm"
+      },
+      {
+        "label": "Weather rating",
+        "value": "IP54; sheltered use advised"
+      }
+    ],
+    "sources": [
+      {
+        "title": "igloohome Push-Pull Mortise official page",
+        "url": "https://www.igloohome.co/products/push-pull-mortise",
+        "official": true
+      },
+      {
+        "title": "igloohome Bridge official page",
+        "url": "https://www.igloohome.co/products/bridge",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://cdn.igloohome.co/push-pull-mortise-15.png",
+      "alt": "igloohome Push-Pull Mortise",
+      "sourceUrl": "https://www.igloohome.co/developers"
+    }
+  },
+  {
+    "slug": "igloohome-mortise-2",
+    "title": "igloohome Mortise 2",
+    "brandSlug": "igloohome",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "Mortise 2 (IGM3)",
+    "summary": "We recommend the igloohome Mortise 2 as our pick for a wooden mortise door needing PIN, Bluetooth and RFID without fingerprint, because igloohome states 40-70mm door fit, up to 18 months on eight AA batteries and IP64. We would choose Mortise 2+ or Push-Pull Mortise instead if fingerprint entry is required.",
+    "ecosystems": [],
+    "protocols": [
+      "Bluetooth",
+      "RFID"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Door thickness, mortise pocket, backset/cassette, handing and handle clearance are mandatory: igloohome states wooden swing door 40-70mm and over 190mm clearance from door edge with handle, with 355mm-high assemblies. Not for metal gates, glass or sliding doors in igloohome guidance; fire-door certification for exact SKU/region is Unknown and must be checked. Offline access needs no Wi-Fi; remote unlock/status needs Bridge within about 7m. Battery 8x AA alkaline up to 18 months, 9V emergency. IP64 stated but sheltered use advised. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Wooden swing door 40-70mm, mortise pocket, over 190mm handle clearance",
+      "Handing and cassette/backset confirmed; door closer where required",
+      "8x AA alkaline batteries; 9V emergency access",
+      "Bridge within about 7m for remote features"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for RFID mortise access",
+      "recommendation": "We recommend Mortise 2 where measurements pass and fingerprint is not needed. We would choose a fingerprint mortise instead for biometric entry.",
+      "bestFor": [
+        "PIN, Bluetooth, RFID and physical key",
+        "Up to 18 months battery life stated",
+        "IP64 stated"
+      ],
+      "notFor": [
+        "Fingerprint requirement",
+        "Metal gate, glass or sliding doors",
+        "Assumed fire rating: Unknown"
+      ]
+    },
+    "strengths": [
+      "100 RFID capacity and 5 keys stated",
+      "Offline algoPIN",
+      "Large mortise format for wooden doors"
+    ],
+    "considerations": [
+      "No fingerprint (Mortise 2+ adds it)",
+      "355mm assemblies need clearance",
+      "Sheltered use advised despite IP64"
+    ],
+    "faqs": [
+      {
+        "question": "Does it have fingerprint?",
+        "answer": "No. Mortise 2 entry is PIN, Bluetooth, RFID and physical key; Mortise 2+ is the fingerprint model."
+      },
+      {
+        "question": "What door fit?",
+        "answer": "Wooden swing 40-70mm with over 190mm edge clearance including handle."
+      },
+      {
+        "question": "Battery life?",
+        "answer": "Up to 18 months on 8x AA alkaline, with 9V emergency power per igloohome."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "IGM3"
+      },
+      {
+        "label": "Access",
+        "value": "PIN, Bluetooth, RFID tags/stickers, physical key"
+      },
+      {
+        "label": "Door fit",
+        "value": "Wooden swing 40-70mm; >190mm edge clearance with handle"
+      },
+      {
+        "label": "Power",
+        "value": "8x AA alkaline, up to 18 months; 9V emergency"
+      },
+      {
+        "label": "Dimensions",
+        "value": "Front 85 x 355 x 68mm; back 89 x 355 x 71mm"
+      },
+      {
+        "label": "Weather rating",
+        "value": "IP64; sheltered use advised"
+      }
+    ],
+    "sources": [
+      {
+        "title": "igloohome Mortise 2 official page",
+        "url": "https://www.igloohome.co/products/mortise-2",
+        "official": true
+      },
+      {
+        "title": "igloohome Bridge official page",
+        "url": "https://www.igloohome.co/products/bridge",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://cdn.igloohome.co/mortise-2-12.png",
+      "alt": "igloohome Mortise 2",
+      "sourceUrl": "https://www.igloohome.co/developers"
+    }
+  },
+  {
+    "slug": "igloohome-lever-mortise",
+    "title": "igloohome Lever Mortise",
+    "brandSlug": "igloohome",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "Lever Mortise (ML5X)",
+    "summary": "We recommend the igloohome Lever Mortise only for a confirmed commercial or common-door mortise installation, because igloohome positions it as a commercial lever mortise with offline algoPIN and Bluetooth access. We would choose Mortise 2 for a typical residential wooden mortise door where its published fit is clearer.",
+    "ecosystems": [],
+    "protocols": [
+      "Bluetooth",
+      "RFID"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Door thickness, mortise case/pocket, backset, handing, lever clearance and fire-door rules are mandatory and exact ML5X limits are Unknown from official pages checked, so a site survey and regional SKU spec sheet are required before ordering. Offline PIN/Bluetooth/RFID access is the igloohome model; remote unlock/status needs Bridge, which igloohome lists for Smart Lever Mortise. Battery, dimensions and weather rating for exact SKU are Unknown here and must not be copied from Mortise 2. Commercial egress and accessibility rules may govern lever choice. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Mortise case, thickness, backset and handing surveyed",
+      "Fire/egress/accessibility compliance confirmed for the building",
+      "igloohome app and credential plan",
+      "Bridge for remote unlock/status"
+    ],
+    "verdict": {
+      "stance": "neutral",
+      "headline": "Commercial mortise, survey first",
+      "recommendation": "We recommend it only after a measured commercial-door survey confirms fit and compliance. We would choose Mortise 2 instead for a standard residential mortise door.",
+      "bestFor": [
+        "Commercial lever mortise positioning",
+        "Offline algoPIN/Bluetooth access model",
+        "Bridge remote option listed"
+      ],
+      "notFor": [
+        "Unsurveyed doors",
+        "Assumed fire rating or IP rating: Unknown",
+        "Residential doors better served by Mortise 2"
+      ]
+    },
+    "strengths": [
+      "Lever handle format",
+      "API-supported device per igloohome",
+      "Auto Unlock listed for ML5X"
+    ],
+    "considerations": [
+      "Exact fit/battery/IP specs Unknown",
+      "Compliance check essential",
+      "Regional SKU confirmation needed"
+    ],
+    "faqs": [
+      {
+        "question": "Is it for homes?",
+        "answer": "Igloohome positions Lever Mortise for commercial/common doors; Mortise 2 is the clearer residential choice."
+      },
+      {
+        "question": "Does it need Wi-Fi?",
+        "answer": "Offline access does not; remote unlock/status needs Bridge."
+      },
+      {
+        "question": "What is its fire rating?",
+        "answer": "Unknown for exact SKU here; confirm certification for your door and region before fitting."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "ML5X"
+      },
+      {
+        "label": "Access",
+        "value": "PIN/algoPIN, Bluetooth and RFID as configured for SKU"
+      },
+      {
+        "label": "Door fit",
+        "value": "Lever mortise; exact thickness/backset Unknown, survey required"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Bluetooth; Bridge for remote"
+      },
+      {
+        "label": "Battery",
+        "value": "Unknown for exact SKU"
+      },
+      {
+        "label": "Weather/fire rating",
+        "value": "Unknown for exact SKU"
+      }
+    ],
+    "sources": [
+      {
+        "title": "igloohome supported devices, official",
+        "url": "https://www.igloohome.co/developers",
+        "official": true
+      },
+      {
+        "title": "igloohome Bridge official page",
+        "url": "https://www.igloohome.co/products/bridge",
+        "official": true
+      },
+      {
+        "title": "igloohome Auto Unlock FAQ, official support",
+        "url": "https://support.igloohome.co/support/solutions/articles/35000205718-auto-unlock-faq",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://cdn.igloohome.co/lever-mortise-10.png",
+      "alt": "igloohome Lever Mortise",
+      "sourceUrl": "https://www.igloohome.co/developers"
+    }
+  },
+  {
+    "slug": "igloohome-gate-lock",
+    "title": "igloohome Gate Lock",
+    "brandSlug": "igloohome",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "Gate Lock (RM2)",
+    "summary": "We recommend the igloohome Gate Lock as our pick for an outdoor gate needing offline PIN access, because igloohome lists it as an outdoor IP65 gate lock with algoPIN. We would choose the fingerprint Gate Lock variant instead only if biometric entry is essential and its exact rating is confirmed.",
+    "ecosystems": [],
+    "protocols": [
+      "Bluetooth"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Gate construction, thickness, handing, latch/rim mounting, backset/strike alignment and weather exposure are mandatory; exact RM2 dimensional and battery specifications are Unknown from official pages checked, so confirm the regional SKU spec sheet and gate survey before ordering. Igloohome lists IP65 for Gate Lock. Offline algoPIN/Bluetooth need no Wi-Fi; remote unlock/status and Bridge compatibility/range for exact SKU must be confirmed, not assumed. Cylinder/key backup arrangements for exact SKU are Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Gate material, thickness, handing and strike alignment surveyed",
+      "Outdoor mounting within IP65 limits",
+      "igloohome app for PIN/Bluetooth management",
+      "Exact SKU battery and Bridge compatibility confirmed"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for offline gate PIN access",
+      "recommendation": "We recommend it where gate fit is surveyed and IP65 exposure is sufficient. We would not order on name alone without exact RM2 dimensions and battery details.",
+      "bestFor": [
+        "Outdoor IP65 listing by igloohome",
+        "Offline algoPIN access",
+        "Gate-specific rim format"
+      ],
+      "notFor": [
+        "Unsurveyed gate construction",
+        "Exposure beyond IP65",
+        "Assumed Bridge range/battery: Unknown"
+      ]
+    },
+    "strengths": [
+      "No Wi-Fi needed at gate for PINs",
+      "API-supported device",
+      "Auto Unlock listed for RM2"
+    ],
+    "considerations": [
+      "Exact dimensions/battery Unknown",
+      "Fingerprint not on RM2",
+      "Regional SKU confirmation needed"
+    ],
+    "faqs": [
+      {
+        "question": "Is it outdoor rated?",
+        "answer": "Igloohome lists Gate Lock as outdoor IP65; keep installation within that rating."
+      },
+      {
+        "question": "Does it need Wi-Fi?",
+        "answer": "No for offline PIN/Bluetooth; remote features need confirmed Bridge compatibility."
+      },
+      {
+        "question": "Does it have fingerprint?",
+        "answer": "No, RM2 is the non-fingerprint model; RM2F is the fingerprint variant."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "RM2"
+      },
+      {
+        "label": "Access",
+        "value": "PIN/algoPIN and Bluetooth key"
+      },
+      {
+        "label": "Gate fit",
+        "value": "Rim/gate mounting; exact dimensions Unknown, survey required"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Bluetooth; Bridge compatibility Unknown for exact SKU"
+      },
+      {
+        "label": "Battery",
+        "value": "Unknown for exact SKU"
+      },
+      {
+        "label": "Weather rating",
+        "value": "IP65 per igloohome listing"
+      }
+    ],
+    "sources": [
+      {
+        "title": "igloohome supported devices, official",
+        "url": "https://www.igloohome.co/developers",
+        "official": true
+      },
+      {
+        "title": "igloohome algoPIN how it works, official",
+        "url": "https://www.igloohome.co/how-it-works",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://cdn.igloohome.co/gate-lock-non-fingerprint-5.webp",
+      "alt": "igloohome Gate Lock",
+      "sourceUrl": "https://www.igloohome.co/developers"
+    }
+  },
+  {
+    "slug": "igloohome-gate-lock-fingerprint",
+    "title": "igloohome Gate Lock Fingerprint",
+    "brandSlug": "igloohome",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "Gate Lock Fingerprint (RM2F)",
+    "summary": "We recommend the igloohome Gate Lock Fingerprint only where fingerprint gate entry is essential and the exact RM2F specification is confirmed, because igloohome lists it as the outdoor biometric gate variant. We would choose the standard Gate Lock instead where PIN access is enough and its IP65 listing is clearer.",
+    "ecosystems": [],
+    "protocols": [
+      "Bluetooth"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Gate construction, thickness, handing, rim mounting, backset/strike alignment and weather exposure are mandatory; exact RM2F dimensions, battery and IP rating are Unknown from official pages checked and must not be copied from RM2. Confirm regional SKU, fingerprint capacity, key backup and Bridge compatibility/range before ordering. Offline algoPIN/Bluetooth model applies to igloohome keypad locks; remote unlock/status needs a confirmed Bridge setup. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Gate surveyed for rim mounting and strike alignment",
+      "Exact RM2F IP, battery and dimension spec sheet confirmed",
+      "igloohome app and fingerprint enrolment plan",
+      "Bridge compatibility confirmed if remote access is needed"
+    ],
+    "verdict": {
+      "stance": "neutral",
+      "headline": "Fingerprint gate lock, confirm exact SKU",
+      "recommendation": "We recommend it only after exact RM2F weather, battery and fit specifications are confirmed. We would choose standard Gate Lock for PIN-only gate access.",
+      "bestFor": [
+        "Fingerprint gate entry",
+        "Offline algoPIN/Bluetooth model",
+        "Outdoor biometric positioning"
+      ],
+      "notFor": [
+        "Assumed IP65 from RM2: Unknown for RM2F",
+        "Unsurveyed gates",
+        "Assumed Bridge compatibility"
+      ]
+    },
+    "strengths": [
+      "Biometric convenience at gate",
+      "API-supported device family",
+      "Auto Unlock listed for RM2F"
+    ],
+    "considerations": [
+      "Exact specs Unknown",
+      "Regional availability to confirm",
+      "Fingerprint enrolment management needed"
+    ],
+    "faqs": [
+      {
+        "question": "Is it IP65 like Gate Lock?",
+        "answer": "Unknown for RM2F from official pages checked; confirm the exact SKU rating rather than assuming RM2 figures."
+      },
+      {
+        "question": "Does it need Wi-Fi?",
+        "answer": "Offline PIN/Bluetooth/fingerprint do not; remote features need confirmed Bridge compatibility."
+      },
+      {
+        "question": "What must I check?",
+        "answer": "Gate construction, thickness, handing, strike alignment, battery, IP rating and regional SKU."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "RM2F"
+      },
+      {
+        "label": "Access",
+        "value": "Fingerprint, PIN/algoPIN and Bluetooth key"
+      },
+      {
+        "label": "Gate fit",
+        "value": "Rim/gate mounting; exact dimensions Unknown"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Bluetooth; Bridge compatibility Unknown"
+      },
+      {
+        "label": "Battery",
+        "value": "Unknown for exact SKU"
+      },
+      {
+        "label": "Weather rating",
+        "value": "Unknown for exact SKU; do not assume RM2 IP65"
+      }
+    ],
+    "sources": [
+      {
+        "title": "igloohome supported devices, official",
+        "url": "https://www.igloohome.co/developers",
+        "official": true
+      },
+      {
+        "title": "igloohome algoPIN how it works, official",
+        "url": "https://www.igloohome.co/how-it-works",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://cdn.igloohome.co/gate-lock-6.png",
+      "alt": "igloohome Gate Lock Fingerprint",
+      "sourceUrl": "https://www.igloohome.co/developers"
+    }
+  },
+  {
+    "slug": "igloohome-keybox-3",
+    "title": "igloohome Keybox 3",
+    "brandSlug": "igloohome",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "Keybox 3 (IGK3)",
+    "summary": "We recommend the igloohome Keybox 3 as our pick for key handover where the door lock itself cannot be changed, because igloohome states offline PIN and Bluetooth access to stored keys/cards in an IP66 lockbox. We would choose the larger Lockbox instead where multiple key sets or car fobs must fit, after confirming internal dimensions.",
+    "ecosystems": [],
+    "protocols": [
+      "Bluetooth"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "This stores keys; it does not lock the door, so door thickness, backset and cylinder type of the underlying door remain mandatory for that door's own lock. Mounting surface, shackle clearance, internal storage size and item thickness must be confirmed for exact SKU; igloohome's lockbox range states IP66 and shackle/screw mounting. Offline PIN/Bluetooth need no Wi-Fi; remote unlock/status needs Bridge within about 4m, and only Keybox 3 MP2 onwards is listed as Bridge-compatible. Battery type/life for exact current SKU are Unknown from official pages checked. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Mounting point: handle, knob, railing or screw-mount surface surveyed",
+      "Stored keys/cards fit internal space and thickness limits",
+      "igloohome app for PIN/Bluetooth management",
+      "Bridge within about 4m and MP2-onwards unit for remote features"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for key handover",
+      "recommendation": "We recommend Keybox 3 where a lockbox solves access without changing the door lock. We would choose a smart lock instead where audit of actual door entry, not key retrieval, is required.",
+      "bestFor": [
+        "Offline PIN and Bluetooth key access",
+        "IP66 lockbox range listing",
+        "Shackle or screw mounting"
+      ],
+      "notFor": [
+        "Treating key retrieval as door-entry audit",
+        "Oversized keys/fobs for internal space",
+        "Remote use with pre-MP2 unit or Bridge beyond about 4m"
+      ]
+    },
+    "strengths": [
+      "Time-sensitive PINs for guests/contractors",
+      "No door-lock replacement",
+      "Weather-resistant outdoor mounting"
+    ],
+    "considerations": [
+      "Security depends on stored key and mounting",
+      "Exact battery/storage specs to confirm",
+      "Bridge version/range limits"
+    ],
+    "faqs": [
+      {
+        "question": "Does it lock my door?",
+        "answer": "No. It securely stores keys/cards; your existing door lock still secures the door."
+      },
+      {
+        "question": "Does it need Wi-Fi?",
+        "answer": "No for offline PIN/Bluetooth. Remote features need Bridge within about 4m and an MP2-onwards Keybox 3."
+      },
+      {
+        "question": "Is it outdoor rated?",
+        "answer": "Igloohome lists the lockbox range as IP66; mount it correctly and keep seals/cover secured."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "IGK3"
+      },
+      {
+        "label": "Access",
+        "value": "PIN/algoPIN and Bluetooth key to stored keys/cards"
+      },
+      {
+        "label": "Mounting",
+        "value": "Shackle or screw mount; exact clearances confirm SKU"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Bluetooth; Bridge within about 4m, MP2 onwards"
+      },
+      {
+        "label": "Battery",
+        "value": "Unknown for exact current SKU"
+      },
+      {
+        "label": "Weather rating",
+        "value": "IP66 per igloohome lockbox range"
+      }
+    ],
+    "sources": [
+      {
+        "title": "igloohome Keybox 3 official page",
+        "url": "https://www.igloohome.co/products/keybox-3",
+        "official": true
+      },
+      {
+        "title": "igloohome lockboxes official page",
+        "url": "https://www.igloohome.co/products/lockboxes",
+        "official": true
+      },
+      {
+        "title": "igloohome Bridge official page",
+        "url": "https://www.igloohome.co/products/bridge",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://cdn.igloohome.co/keybox-3-closed-1.webp",
+      "alt": "igloohome Keybox 3",
+      "sourceUrl": "https://www.igloohome.co/developers"
+    }
+  },
+  {
+    "slug": "igloohome-keybox-3e",
+    "title": "igloohome Keybox 3E",
+    "brandSlug": "igloohome",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "Keybox 3E (SK3E)",
+    "summary": "We recommend the igloohome Keybox 3E only where RFID credential access to stored keys is specifically required, because igloohome lists it as the BLE+RFID keybox variant. We would choose Keybox 3 instead for standard PIN/Bluetooth key handover with clearer Bridge information.",
+    "ecosystems": [],
+    "protocols": [
+      "Bluetooth",
+      "RFID"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "This stores keys; underlying door thickness, backset and cylinder type remain mandatory for the door's own lock. Mounting, shackle clearance, internal storage, RFID credential type/capacity, battery and IP rating for exact SK3E regional SKU are Unknown from official pages checked and must be confirmed; do not copy Keybox 3 figures. Offline algoPIN/Bluetooth model applies; Bridge compatibility and range for 3E are Unknown, so remote unlock/status must not be assumed. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "RFID credential requirement and type confirmed",
+      "Mounting and internal storage surveyed for exact SKU",
+      "igloohome app/credential management plan",
+      "Exact battery, IP and Bridge specifications confirmed"
+    ],
+    "verdict": {
+      "stance": "neutral",
+      "headline": "RFID keybox for specific credential needs",
+      "recommendation": "We recommend 3E only where RFID access is a stated requirement and exact SKU specs are confirmed. We would choose Keybox 3 for ordinary PIN/Bluetooth handover.",
+      "bestFor": [
+        "BLE+RFID keybox variant",
+        "Offline PIN/Bluetooth model",
+        "Stored-key handover without door-lock change"
+      ],
+      "notFor": [
+        "Assumed Keybox 3 battery/IP/Bridge specs: Unknown",
+        "Oversized stored items",
+        "Door-entry audit expectations"
+      ]
+    },
+    "strengths": [
+      "RFID option beyond PIN/Bluetooth",
+      "API-supported device",
+      "Auto Unlock listed for SK3E"
+    ],
+    "considerations": [
+      "Exact specs Unknown",
+      "Regional availability to confirm",
+      "Security depends on stored key/mounting"
+    ],
+    "faqs": [
+      {
+        "question": "How does 3E differ from Keybox 3?",
+        "answer": "Igloohome lists 3E as BLE+RFID, while Keybox 3 is Bluetooth PIN/Bluetooth keybox."
+      },
+      {
+        "question": "Does it work with Bridge?",
+        "answer": "Unknown for exact 3E SKU here; confirm before relying on remote unlock/status."
+      },
+      {
+        "question": "Does it lock the door?",
+        "answer": "No. It stores keys/cards; the existing door lock secures the door."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "SK3E"
+      },
+      {
+        "label": "Access",
+        "value": "PIN/algoPIN, Bluetooth and RFID as configured"
+      },
+      {
+        "label": "Mounting/storage",
+        "value": "Exact dimensions Unknown; confirm SKU"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Bluetooth/RFID; Bridge compatibility Unknown"
+      },
+      {
+        "label": "Battery",
+        "value": "Unknown for exact SKU"
+      },
+      {
+        "label": "Weather rating",
+        "value": "Unknown for exact SKU"
+      }
+    ],
+    "sources": [
+      {
+        "title": "igloohome supported devices, official",
+        "url": "https://www.igloohome.co/developers",
+        "official": true
+      },
+      {
+        "title": "igloohome algoPIN how it works, official",
+        "url": "https://www.igloohome.co/how-it-works",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://cdn.igloohome.co/keybox-3e.png",
+      "alt": "igloohome Keybox 3E",
+      "sourceUrl": "https://www.igloohome.co/developers"
+    }
+  },
+  {
+    "slug": "igloohome-padlock-2e",
+    "title": "igloohome Padlock 2E",
+    "brandSlug": "igloohome",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "Padlock 2E (SP2E)",
+    "summary": "We recommend the igloohome Padlock 2E only where RFID access is required on a heavy-duty smart padlock and exact SP2E specifications are confirmed, because igloohome lists it as the RFID-enabled portable variant. We would choose Padlock 2 instead for PIN/Bluetooth use with published IPX7 and battery figures.",
+    "ecosystems": [],
+    "protocols": [
+      "Bluetooth",
+      "RFID"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Shackle/hasp fit is mandatory: inner clearance, shackle diameter, gate/locker material and weather exposure must match the exact SP2E SKU, whose dimensions, battery and IP rating are Unknown from official pages checked; do not copy Padlock 2 IPX7 or battery figures. Offline algoPIN/Bluetooth model applies; Bridge compatibility/range for 2E are Unknown, so remote unlock/status must not be assumed. Regional availability and RFID credential type must be confirmed. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Hasp/shackle clearance and diameter measured",
+      "Exact SP2E IP, battery and dimension spec sheet confirmed",
+      "RFID credential type confirmed",
+      "igloohome app for PIN/Bluetooth management"
+    ],
+    "verdict": {
+      "stance": "neutral",
+      "headline": "RFID padlock, confirm exact SKU",
+      "recommendation": "We recommend 2E only for a stated RFID requirement after exact specifications are confirmed. We would choose Padlock 2 for documented PIN/Bluetooth outdoor use.",
+      "bestFor": [
+        "RFID-enabled padlock variant",
+        "Offline PIN/Bluetooth model",
+        "Portable heavy-duty positioning"
+      ],
+      "notFor": [
+        "Assumed Padlock 2 IPX7/battery: Unknown for 2E",
+        "Hasp too small for shackle",
+        "Assumed Bridge compatibility"
+      ]
+    },
+    "strengths": [
+      "No Wi-Fi needed for offline PINs",
+      "API-supported device",
+      "Auto Unlock listed for SP2E"
+    ],
+    "considerations": [
+      "Exact specs Unknown",
+      "Charging/battery plan to confirm",
+      "Regional availability to confirm"
+    ],
+    "faqs": [
+      {
+        "question": "How does 2E differ from Padlock 2?",
+        "answer": "Igloohome lists 2E as RFID-enabled; Padlock 2 is the PIN/Bluetooth model with published IPX7 specs."
+      },
+      {
+        "question": "Is it IPX7?",
+        "answer": "Unknown for SP2E from official pages checked; confirm exact SKU rating."
+      },
+      {
+        "question": "Does it need Wi-Fi?",
+        "answer": "No for offline PIN/Bluetooth/RFID; remote features need confirmed Bridge compatibility."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "SP2E"
+      },
+      {
+        "label": "Access",
+        "value": "PIN/algoPIN, Bluetooth and RFID as configured"
+      },
+      {
+        "label": "Shackle fit",
+        "value": "Exact clearance/diameter Unknown; measure hasp"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Bluetooth/RFID; Bridge compatibility Unknown"
+      },
+      {
+        "label": "Battery",
+        "value": "Unknown for exact SKU"
+      },
+      {
+        "label": "Weather rating",
+        "value": "Unknown for exact SKU"
+      }
+    ],
+    "sources": [
+      {
+        "title": "igloohome supported devices, official",
+        "url": "https://www.igloohome.co/developers",
+        "official": true
+      },
+      {
+        "title": "igloohome algoPIN how it works, official",
+        "url": "https://www.igloohome.co/how-it-works",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://cdn.igloohome.co/padlock-2e.png",
+      "alt": "igloohome Padlock 2E",
+      "sourceUrl": "https://www.igloohome.co/developers"
+    }
+  },
+  {
+    "slug": "igloohome-lockbox",
+    "title": "igloohome Lockbox",
+    "brandSlug": "igloohome",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "Lockbox",
+    "summary": "We recommend the igloohome Lockbox as our pick where larger key handover storage is needed, because igloohome states a taller vertical body for multiple keys, cards and car fobs, IP66 protection and offline PIN/Bluetooth access. We would choose Keybox 3 instead for a compact single-property handover.",
+    "ecosystems": [],
+    "protocols": [
+      "Bluetooth"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "This stores keys; underlying door thickness, backset and cylinder type remain mandatory for the door's own lock. Mounting point, shackle size, internal dimensions and item thickness must be confirmed for exact SKU; igloohome states two shackle sizes, screw mount, heavy-duty zinc alloy and IP66. Offline PIN/Bluetooth need no Wi-Fi; Bridge compatibility/range and battery type/life for exact Lockbox SKU are Unknown from official pages checked, so remote features must not be assumed. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Mounting on knob, handle, gate, railing or screw surface surveyed",
+      "Stored items fit vertical internal space",
+      "igloohome app for PIN/Bluetooth management",
+      "Exact battery and Bridge specifications confirmed if remote use is needed"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for larger key handover",
+      "recommendation": "We recommend Lockbox where storage volume matters and mounting is secure. We would choose a smart door lock instead where actual door-entry control is required.",
+      "bestFor": [
+        "Larger vertical storage stated",
+        "IP66 and zinc-alloy body stated",
+        "Offline PIN, Bluetooth and iglooKey credentials"
+      ],
+      "notFor": [
+        "Door-entry audit expectations",
+        "Unconfirmed internal dimensions for fobs",
+        "Assumed Bridge/battery specs: Unknown"
+      ]
+    },
+    "strengths": [
+      "Two shackle sizes plus screw mount",
+      "Keypad security lockout stated",
+      "Anti-slip pocket stated"
+    ],
+    "considerations": [
+      "Exact battery/Bridge specs Unknown",
+      "Security depends on stored keys/mounting",
+      "Regional SKU confirmation needed"
+    ],
+    "faqs": [
+      {
+        "question": "How is it different from Keybox 3?",
+        "answer": "Igloohome describes Lockbox as taller with more interior space; Keybox 3 is the compact option."
+      },
+      {
+        "question": "Is it outdoor rated?",
+        "answer": "Igloohome states IP66 for Lockbox."
+      },
+      {
+        "question": "Does it need Wi-Fi?",
+        "answer": "No for offline PIN/Bluetooth; Bridge compatibility for exact SKU is Unknown here."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Lockbox (exact SKU code Unknown)"
+      },
+      {
+        "label": "Access",
+        "value": "Offline PIN, Bluetooth, iglooKey"
+      },
+      {
+        "label": "Storage",
+        "value": "House keys, access cards, car key fobs; exact dimensions Unknown"
+      },
+      {
+        "label": "Mounting",
+        "value": "Two shackle sizes or screw mount"
+      },
+      {
+        "label": "Battery",
+        "value": "Unknown for exact SKU"
+      },
+      {
+        "label": "Weather rating",
+        "value": "IP66 per igloohome"
+      }
+    ],
+    "sources": [
+      {
+        "title": "igloohome lockboxes official page",
+        "url": "https://www.igloohome.co/products/lockboxes",
+        "official": true
+      },
+      {
+        "title": "igloohome algoPIN how it works, official",
+        "url": "https://www.igloohome.co/how-it-works",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://cdn.igloohome.co/keybox-3-closed-1.webp",
+      "alt": "igloohome smart lockbox range product image",
+      "sourceUrl": "https://www.igloohome.co/products/lockboxes"
+    }
+  },
+  {
+    "slug": "igloohome-bridge",
+    "title": "igloohome Bridge",
+    "brandSlug": "igloohome",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "Bridge",
+    "summary": "We recommend the igloohome Bridge as our pick to add remote unlock and real-time status to listed igloohome locks, because igloohome states one Bridge links up to five devices over 2.4GHz Wi-Fi. We would not buy it for a lock or keybox version that igloohome does not list, or for a WPA3-only router setup.",
+    "ecosystems": [],
+    "protocols": [
+      "Wi-Fi",
+      "Bluetooth"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "This is a hub, not a lock: paired door/gate thickness, backset, cylinder and mounting checks remain mandatory. Igloohome lists compatible devices including Deadbolt 2S, Keybox 3 MP2 onwards, Mortise 2/2+, Smart Lever Mortise, Push-Pull Mortise, Retrofit Lock, Rim Lock for Metal Gates and Padlock, with maximum distances under 7m for most locks, under 4m for Keybox 3 and under 1m for Padlock 2. Router must be 2.4GHz 802.11 b/g/n with WPA/WPA2-PSK; WEP, open and unsupported security will not connect. USB-C powered, indoor only 0-40C; no weather rating stated. Alexa/voice availability depends on lock, region and integration, so treat unlisted ecosystems as Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Listed compatible igloohome lock/keybox within stated distance",
+      "2.4GHz WPA/WPA2 router; SSID/password character limits checked",
+      "USB-C power and indoor socket near lock",
+      "igloohome app account"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for remote igloohome control",
+      "recommendation": "We recommend Bridge only for igloohome-listed devices within range on a WPA/WPA2 network. We would rely on offline PINs instead where remote control is not needed.",
+      "bestFor": [
+        "Remote unlock and activity logs",
+        "Links up to 5 devices",
+        "Real-time lock status"
+      ],
+      "notFor": [
+        "Unlisted lock/keybox versions",
+        "WPA3-only, WEP or open Wi-Fi",
+        "Placement beyond stated Bluetooth distance"
+      ]
+    },
+    "strengths": [
+      "Bluetooth 5.0 to locks, Wi-Fi to app",
+      "Compact 64.2mm square body",
+      "CE, UKCA, FCC, Giteki and ISED listed"
+    ],
+    "considerations": [
+      "Short range for padlocks/keyboxes",
+      "Router security restrictions",
+      "Indoor only"
+    ],
+    "faqs": [
+      {
+        "question": "How many locks can it link?",
+        "answer": "Up to five locks/ecosystem products per igloohome."
+      },
+      {
+        "question": "Which Wi-Fi does it need?",
+        "answer": "2.4GHz 802.11 b/g/n with WPA or WPA2-PSK; it will not connect to WEP or open networks."
+      },
+      {
+        "question": "How close must it be?",
+        "answer": "Under 7m for most listed locks, under 4m for Keybox 3 and under 1m for Padlock 2."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Compatibility",
+        "value": "Listed igloohome locks/keyboxes only; up to 5 devices"
+      },
+      {
+        "label": "Connectivity",
+        "value": "802.11 b/g/n 2.4GHz WPA/WPA2-PSK; Bluetooth 5.0"
+      },
+      {
+        "label": "Power",
+        "value": "USB-C"
+      },
+      {
+        "label": "Dimensions",
+        "value": "64.2 x 64.2 x 24.2mm; 0.04kg net"
+      },
+      {
+        "label": "Range",
+        "value": "<7m most locks; <4m Keybox 3; <1m Padlock 2"
+      },
+      {
+        "label": "Environment",
+        "value": "Indoor only 0-40C; IP rating Unknown/not stated"
+      }
+    ],
+    "sources": [
+      {
+        "title": "igloohome Bridge official page",
+        "url": "https://www.igloohome.co/products/bridge",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://cdn.igloohome.co/bridge-2.png",
+      "alt": "igloohome Bridge",
+      "sourceUrl": "https://www.igloohome.co/developers"
+    }
+  },
+  {
+    "slug": "igloohome-rim-lock-wooden-doors",
+    "title": "igloohome Rim Lock for Wooden Doors",
+    "brandSlug": "igloohome",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "Rim Lock Wooden Doors (RW1X)",
+    "summary": "We recommend the igloohome Rim Lock for Wooden Doors as our pick for a surface-mount wooden door needing PIN, Bluetooth and RFID access, because igloohome states 25-60mm door fit, IP54 and up to 10 months on four AA batteries. We would choose a mortise or deadbolt instead where the door construction suits those formats better.",
+    "ecosystems": [],
+    "protocols": [
+      "Bluetooth",
+      "RFID"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Door thickness, material, handing, rim mounting, backset/strike alignment and frame clearance are mandatory: igloohome states wooden swing door 25-60mm, front assembly 179 x 73 x 24mm and back assembly 89 x 166 x 47mm, sheltered use. Fire-door suitability for exact SKU/region is Unknown. Offline PIN/Bluetooth/RFID need no Wi-Fi; Bridge compatibility for RW1X is not listed on the Bridge page checked, so remote unlock/status is Unknown and must not be assumed. Battery 4x AA alkaline up to 10 months, 9V emergency. IP54 stated. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Wooden swing door 25-60mm with rim-mount space and strike alignment",
+      "Handing and frame clearance confirmed",
+      "4x AA alkaline batteries; 9V emergency access",
+      "RFID tags/stickers only as provided/compatible per igloohome"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for surface-mount wooden doors",
+      "recommendation": "We recommend it where rim mounting suits the wooden door and sheltered IP54 exposure is enough. We would not assume Bridge remote control for this model.",
+      "bestFor": [
+        "PIN, Bluetooth and RFID entry",
+        "25-60mm wooden door fit stated",
+        "Up to 10 months battery life stated"
+      ],
+      "notFor": [
+        "Metal gates or non-wooden doors",
+        "Unsheltered wet exposure",
+        "Assumed Bridge compatibility: Unknown"
+      ]
+    },
+    "strengths": [
+      "100 RFID capacity stated",
+      "Auto lock, privacy mode and decoy PIN stated",
+      "Surface-mount format"
+    ],
+    "considerations": [
+      "IP54 sheltered use advised",
+      "Large back assembly",
+      "Fire rating Unknown"
+    ],
+    "faqs": [
+      {
+        "question": "What doors does it fit?",
+        "answer": "Wooden swing doors 25-60mm thick per igloohome."
+      },
+      {
+        "question": "Does it work with Bridge?",
+        "answer": "Unknown: RW1X was not listed on the Bridge compatibility page checked, so do not assume remote control."
+      },
+      {
+        "question": "Battery and rating?",
+        "answer": "4x AA alkaline up to 10 months, 9V emergency, IP54 with sheltered use advised."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "RW1X"
+      },
+      {
+        "label": "Access",
+        "value": "PIN, Bluetooth keys, RFID tags/stickers"
+      },
+      {
+        "label": "Door fit",
+        "value": "Wooden swing 25-60mm; rim surface mount"
+      },
+      {
+        "label": "Power",
+        "value": "4x AA alkaline, up to 10 months; 9V emergency"
+      },
+      {
+        "label": "Dimensions",
+        "value": "Front 179 x 73 x 24mm; back 89 x 166 x 47mm"
+      },
+      {
+        "label": "Weather rating",
+        "value": "IP54; sheltered use advised"
+      }
+    ],
+    "sources": [
+      {
+        "title": "igloohome Rim Lock for Wooden Doors official page",
+        "url": "https://www.igloohome.co/products/rim-lock-wooden-doors",
+        "official": true
+      },
+      {
+        "title": "igloohome Bridge official page",
+        "url": "https://www.igloohome.co/products/bridge",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://cdn.igloohome.co/rim-lock-wooden-doors-17.png",
+      "alt": "igloohome Rim Lock for Wooden Doors",
+      "sourceUrl": "https://www.igloohome.co/developers"
+    }
+  },
+  {
+    "slug": "igloohome-rim-lock-metal-gates",
+    "title": "igloohome Rim Lock for Metal Gates",
+    "brandSlug": "igloohome",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "Rim Lock Metal Gates (IGR1)",
+    "summary": "We recommend the igloohome Rim Lock for Metal Gates only after a gate survey confirms fit, because igloohome lists it for metal gates and as Bridge-compatible within about 7m, but exact dimensional, battery and weather specifications were not on official pages checked. We would choose Gate Lock instead where its IP65 listing better matches the exposure.",
+    "ecosystems": [],
+    "protocols": [
+      "Bluetooth"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Gate material, thickness, handing, rim mounting, backset/strike alignment, frame clearance and weather exposure are mandatory; exact IGR1 limits, battery, access-method details and IP rating are Unknown and must be confirmed from the regional SKU spec sheet. Igloohome Bridge page lists Rim Lock for Metal Gates with maximum distance under 7m for remote features. Offline algoPIN/Bluetooth model applies to igloohome keypad locks, but exact credential set for IGR1 must be confirmed. Do not transfer wooden-door rim lock figures to this metal-gate model. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Metal gate surveyed for rim mounting and strike alignment",
+      "Exact IGR1 dimensions, battery, IP and credential spec sheet confirmed",
+      "igloohome app",
+      "Bridge within about 7m for remote features"
+    ],
+    "verdict": {
+      "stance": "neutral",
+      "headline": "Metal-gate rim lock, survey first",
+      "recommendation": "We recommend it only after gate fit and exact weather/battery specs are confirmed. We would choose Gate Lock where documented IP65 gate access is the priority.",
+      "bestFor": [
+        "Metal-gate specific positioning",
+        "Bridge listed within about 7m",
+        "Offline igloohome access model"
+      ],
+      "notFor": [
+        "Wooden doors (use wooden-door rim lock)",
+        "Assumed IP/battery specs: Unknown",
+        "Unsurveyed gate construction"
+      ]
+    },
+    "strengths": [
+      "Rim format for metal gates",
+      "Auto Unlock listed for IGR1",
+      "Remote option via Bridge"
+    ],
+    "considerations": [
+      "Exact specs Unknown",
+      "Regional availability to confirm",
+      "Weather exposure critical"
+    ],
+    "faqs": [
+      {
+        "question": "Does it work with Bridge?",
+        "answer": "Yes, igloohome lists Rim Lock for Metal Gates with maximum distance under 7m."
+      },
+      {
+        "question": "Is it weatherproof?",
+        "answer": "Exact IP rating is Unknown from official pages checked; confirm SKU before outdoor fitting."
+      },
+      {
+        "question": "Can I use wooden-door rim lock specs?",
+        "answer": "No. IGR1 is a different model; confirm its own dimensions, battery and rating."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "IGR1"
+      },
+      {
+        "label": "Access",
+        "value": "Exact credential set Unknown; confirm SKU"
+      },
+      {
+        "label": "Gate fit",
+        "value": "Metal gate rim mount; exact dimensions Unknown"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Bluetooth; Bridge within about 7m"
+      },
+      {
+        "label": "Battery",
+        "value": "Unknown for exact SKU"
+      },
+      {
+        "label": "Weather rating",
+        "value": "Unknown for exact SKU"
+      }
+    ],
+    "sources": [
+      {
+        "title": "igloohome Bridge official page",
+        "url": "https://www.igloohome.co/products/bridge",
+        "official": true
+      },
+      {
+        "title": "igloohome Auto Unlock FAQ, official support",
+        "url": "https://support.igloohome.co/support/solutions/articles/35000205718-auto-unlock-faq",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://cdn.igloohome.co/rim-lock-wooden-doors-17.png",
+      "alt": "igloohome rim lock family product image",
+      "sourceUrl": "https://www.igloohome.co/products/bridge"
+    }
+  },
+  {
+    "slug": "igloohome-padlock-2",
+    "title": "igloohome Padlock 2",
+    "brandSlug": "igloohome",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "Padlock 2 (SP2)",
+    "summary": "We recommend the igloohome Padlock 2 as our pick for outdoor keyless padlock access, because igloohome states IPX7, Bluetooth 5.0, offline PINs, an 8.7mm hardened-steel shackle and up to nine months per rechargeable battery charge. We would choose Padlock 2E instead only if RFID access is specifically required and its exact specs are confirmed.",
+    "ecosystems": [
+      "bluetooth"
+    ],
+    "protocols": [
+      "Bluetooth"
+    ],
+    "countriesAvailable": [
+      "SG",
+      "US",
+      "GB"
+    ],
+    "compatibilityNotes": "Shackle/hasp fit is mandatory: igloohome states body 55 x 78 x 38mm, inner clearance 24.3 x 35.6mm and 8.7mm shackle diameter, so measure the hasp, gate or locker before ordering. IPX7 and -20 to 50C operating range are stated; prolonged submersion beyond rating and regional SKU must be checked. Offline PIN/Bluetooth need no Wi-Fi; remote notifications/unlock need Bridge within under 1m, which severely limits remote use. Rechargeable lithium battery up to 9 months with USB-C emergency power. Basic listing countries SG, US and GB are retained; other regional availability is Unknown. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Hasp clearance fits 24.3 x 35.6mm inner space and 8.7mm shackle",
+      "igloohome app for PIN/Bluetooth management",
+      "USB-C charging/emergency power plan",
+      "Bridge within under 1m only if remote features are required"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for outdoor smart padlock access",
+      "recommendation": "We recommend Padlock 2 where shackle fit passes and offline PINs are enough. We would not rely on remote control unless a Bridge can sit within under 1m.",
+      "bestFor": [
+        "IPX7 outdoor rating stated",
+        "Offline PIN and Bluetooth keys",
+        "Up to 9 months battery stated"
+      ],
+      "notFor": [
+        "Hasp too small for shackle",
+        "Remote control from a distant Bridge",
+        "RFID requirement (see Padlock 2E)"
+      ]
+    },
+    "strengths": [
+      "Hardened steel 8.7mm shackle",
+      "USB-C emergency power",
+      "MIL-STD 810H testing stated by igloohome"
+    ],
+    "considerations": [
+      "Bridge range under 1m",
+      "Rechargeable battery must be managed",
+      "Extra-long shackle is separate accessory"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need Wi-Fi?",
+        "answer": "No for offline PIN/Bluetooth. Remote features need Bridge within under 1m."
+      },
+      {
+        "question": "Is it waterproof?",
+        "answer": "Igloohome states IPX7 and -20 to 50C operating range."
+      },
+      {
+        "question": "How long does battery last?",
+        "answer": "Up to 9 months per charge per igloohome, with USB-C emergency power."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "SP2"
+      },
+      {
+        "label": "Access",
+        "value": "PIN/algoPIN and Bluetooth key"
+      },
+      {
+        "label": "Dimensions",
+        "value": "55 x 78 x 38mm; inner clearance 24.3 x 35.6mm; shackle 8.7mm"
+      },
+      {
+        "label": "Power",
+        "value": "Rechargeable lithium, up to 9 months; USB-C emergency"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Bluetooth 5.0; Bridge within under 1m"
+      },
+      {
+        "label": "Weather rating",
+        "value": "IPX7; -20 to 50C"
+      }
+    ],
+    "sources": [
+      {
+        "title": "igloohome Padlock 2 official page",
+        "url": "https://www.igloohome.co/products/padlock-2",
+        "official": true
+      },
+      {
+        "title": "igloohome Bridge official page",
+        "url": "https://www.igloohome.co/products/bridge",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://cdn.igloohome.co/padlock-2-13.webp",
+      "alt": "igloohome Padlock 2",
+      "sourceUrl": "https://www.igloohome.co/developers"
+    }
+  }
+]

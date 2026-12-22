@@ -1,0 +1,1814 @@
+[
+  {
+    "slug": "busch-jaeger-freehome-panel",
+    "title": "Busch-Jaeger free@homePanel",
+    "brandSlug": "busch-jaeger",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "free@homePanel",
+    "summary": "We recommend the Busch-Jaeger free@homePanel with conditions — our pick for a free@home wall panel — because Busch-Jaeger states panels give central control of the whole house or rooms, with up to 16 free@home functions on the 4.3-inch panel, integrated room-temperature control, and programming via the System Access Point. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "free@home 2-wire bus"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "free@home items need a Busch-free@home System Access Point for programming/app/voice (Alexa/Google Assistant are system-level via that access point, not built into each device), a free@home power supply, and either 2-wire bus cabling (wired variants) or the wireless variant where stated; wired/flush/rail work is electrician work and the exact wired-vs-wireless article number matters. Welcome IP items are a separate IP/PoE door-communication system needing the Smart Access Point Pro, PoE network cabling/switch and professional commissioning; they are not standalone doorbells. Regional voltage/frequency and article number must match. Third-party compatibility beyond stated Busch/ABB integrations is Unknown. Exact model: free@homePanel. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified electrician/installer for bus, flush-mounted, rail-mounted and PoE door-communication wiring",
+      "Busch-free@home System Access Point + power supply, or Welcome IP Smart Access Point Pro + PoE switch, per exact system",
+      "Exact wired/wireless article number, region and firmware confirmed; app/panel commissioning by installer"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for a free@home wall panel",
+      "recommendation": "We recommend the Busch-Jaeger free@homePanel where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "Central room/house control",
+        "Up to 16 functions (4.3-inch panel)",
+        "Integrated temperature control/sensor"
+      ],
+      "notFor": [
+        "Standalone use without System Access Point",
+        "Confusing panel sizes/variants",
+        "DIY bus/power wiring"
+      ]
+    },
+    "strengths": [
+      "Central room/house control",
+      "Up to 16 functions (4.3-inch panel)",
+      "Integrated temperature control/sensor"
+    ],
+    "considerations": [
+      "Standalone use without System Access Point",
+      "Confusing panel sizes/variants",
+      "DIY bus/power wiring"
+    ],
+    "faqs": [
+      {
+        "question": "Is the panel the system hub?",
+        "answer": "No. The System Access Point is the heart/programming interface; the panel is a control point."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of Busch-free@home or Busch-Welcome IP (exact system per product), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "free@homePanel"
+      },
+      {
+        "label": "System",
+        "value": "Busch-free@home or Busch-Welcome IP (exact system per product)"
+      },
+      {
+        "label": "Protocol",
+        "value": "free@home 2-wire bus"
+      },
+      {
+        "label": "Functions",
+        "value": "Up to 16 free@home functions positioned (manual)"
+      },
+      {
+        "label": "RTC",
+        "value": "Integrated room temperature controller + sensor; optional remote sensor 6226/T"
+      },
+      {
+        "label": "Programming",
+        "value": "Via System Access Point user interface; not pre-programmed"
+      },
+      {
+        "label": "Extras",
+        "value": "Power adapter and flush box ordered separately (manual)"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Busch-free@home official system page",
+        "url": "https://www.busch-jaeger.de/en/systems/busch-freehome",
+        "official": true
+      },
+      {
+        "title": "Busch-Welcome IP official system page",
+        "url": "https://www.busch-jaeger.de/en/systeme/busch-welcomer-ip",
+        "official": true
+      },
+      {
+        "title": "Busch-Jaeger free@home manuals (official)",
+        "url": "https://manuals.busch-jaeger.de/Systems/Freeathome/EN/ABB/SETT/page_7.html",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.busch-jaeger.de/fileadmin/_processed_/3/2/csm_freeathome_Steuern_Panel_9c5e6dcb50.webp",
+      "alt": "Busch-free@home panel control (official range image)",
+      "sourceUrl": "https://www.busch-jaeger.de/en/systems/busch-freehome"
+    }
+  },
+  {
+    "slug": "busch-jaeger-freehome-sensor-switch-actuator",
+    "title": "Busch-Jaeger free@home Sensor/Switch Actuator",
+    "brandSlug": "busch-jaeger",
+    "productTypeSlug": "smart-switch",
+    "modelNumber": "SSA-F",
+    "summary": "We recommend the Busch-Jaeger free@home Sensor/Switch Actuator with conditions — we recommend it as the basic free@home wall unit — because Busch-Jaeger states a light needs only bus cable, the sensor/actuator unit, power supply and System Access Point, with switching controlled by rocker, app or panel. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "free@home wired bus or wireless (variant-dependent)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "free@home items need a Busch-free@home System Access Point for programming/app/voice (Alexa/Google Assistant are system-level via that access point, not built into each device), a free@home power supply, and either 2-wire bus cabling (wired variants) or the wireless variant where stated; wired/flush/rail work is electrician work and the exact wired-vs-wireless article number matters. Welcome IP items are a separate IP/PoE door-communication system needing the Smart Access Point Pro, PoE network cabling/switch and professional commissioning; they are not standalone doorbells. Regional voltage/frequency and article number must match. Third-party compatibility beyond stated Busch/ABB integrations is Unknown. Exact model: SSA-F. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified electrician/installer for bus, flush-mounted, rail-mounted and PoE door-communication wiring",
+      "Busch-free@home System Access Point + power supply, or Welcome IP Smart Access Point Pro + PoE switch, per exact system",
+      "Exact wired/wireless article number, region and firmware confirmed; app/panel commissioning by installer"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend it as the basic free@home wall unit",
+      "recommendation": "We recommend the Busch-Jaeger free@home Sensor/Switch Actuator where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "Switching plus wall control in one unit",
+        "Wired or wireless variants in system",
+        "App/panel/scene control via access point"
+      ],
+      "notFor": [
+        "DIY mains/bus wiring",
+        "Loads beyond exact article rating",
+        "Standalone smart-switch expectations"
+      ]
+    },
+    "strengths": [
+      "Switching plus wall control in one unit",
+      "Wired or wireless variants in system",
+      "App/panel/scene control via access point"
+    ],
+    "considerations": [
+      "DIY mains/bus wiring",
+      "Loads beyond exact article rating",
+      "Standalone smart-switch expectations"
+    ],
+    "faqs": [
+      {
+        "question": "Wired or wireless?",
+        "answer": "Both exist in free@home; the exact article number decides, and wired needs bus cable in the wall."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of Busch-free@home or Busch-Welcome IP (exact system per product), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "SSA-F"
+      },
+      {
+        "label": "System",
+        "value": "Busch-free@home or Busch-Welcome IP (exact system per product)"
+      },
+      {
+        "label": "Protocol",
+        "value": "free@home wired bus or wireless (variant-dependent)"
+      },
+      {
+        "label": "Mounting",
+        "value": "Flush-mounted sensor/switch actuator"
+      },
+      {
+        "label": "System",
+        "value": "System Access Point up to 150 participants"
+      },
+      {
+        "label": "Wireless",
+        "value": "AES-128 encrypted wireless variants stated"
+      },
+      {
+        "label": "Load rating",
+        "value": "Per exact article — confirm"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Busch-free@home official system page",
+        "url": "https://www.busch-jaeger.de/en/systems/busch-freehome",
+        "official": true
+      },
+      {
+        "title": "Busch-Welcome IP official system page",
+        "url": "https://www.busch-jaeger.de/en/systeme/busch-welcomer-ip",
+        "official": true
+      },
+      {
+        "title": "Busch-Jaeger free@home manuals (official)",
+        "url": "https://manuals.busch-jaeger.de/Systems/Freeathome/EN/ABB/SETT/page_7.html",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.busch-jaeger.de/fileadmin/_processed_/a/d/csm_freeathome_Schalter_2082fa0010.webp",
+      "alt": "Busch-free@home wall switch control (official range image, illustrative)",
+      "sourceUrl": "https://www.busch-jaeger.de/en/systems/busch-freehome"
+    }
+  },
+  {
+    "slug": "busch-jaeger-freehome-sensor-dimming-actuator",
+    "title": "Busch-Jaeger free@home Sensor/Dimming Actuator",
+    "brandSlug": "busch-jaeger",
+    "productTypeSlug": "smart-dimmer",
+    "modelNumber": "SDA-F",
+    "summary": "We recommend the Busch-Jaeger free@home Sensor/Dimming Actuator with conditions — we recommend it for free@home dimming at the wall — because Busch-Jaeger states free@home dims lights, changes light colour with suitable lamps and adds lighting to scenes, controlled by switch, app, panel or detectors. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "free@home wired bus or wireless (variant-dependent)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "free@home items need a Busch-free@home System Access Point for programming/app/voice (Alexa/Google Assistant are system-level via that access point, not built into each device), a free@home power supply, and either 2-wire bus cabling (wired variants) or the wireless variant where stated; wired/flush/rail work is electrician work and the exact wired-vs-wireless article number matters. Welcome IP items are a separate IP/PoE door-communication system needing the Smart Access Point Pro, PoE network cabling/switch and professional commissioning; they are not standalone doorbells. Regional voltage/frequency and article number must match. Third-party compatibility beyond stated Busch/ABB integrations is Unknown. Exact model: SDA-F. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified electrician/installer for bus, flush-mounted, rail-mounted and PoE door-communication wiring",
+      "Busch-free@home System Access Point + power supply, or Welcome IP Smart Access Point Pro + PoE switch, per exact system",
+      "Exact wired/wireless article number, region and firmware confirmed; app/panel commissioning by installer"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend it for free@home dimming at the wall",
+      "recommendation": "We recommend the Busch-Jaeger free@home Sensor/Dimming Actuator where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "Wall dimming plus scenes",
+        "App/panel control via access point",
+        "Detector-triggered lighting"
+      ],
+      "notFor": [
+        "Non-dimmable lamps",
+        "DIY wiring",
+        "Unknown LED load pairing"
+      ]
+    },
+    "strengths": [
+      "Wall dimming plus scenes",
+      "App/panel control via access point",
+      "Detector-triggered lighting"
+    ],
+    "considerations": [
+      "Non-dimmable lamps",
+      "DIY wiring",
+      "Unknown LED load pairing"
+    ],
+    "faqs": [
+      {
+        "question": "Will it dim my LEDs smoothly?",
+        "answer": "Only with a compatible dimmable load within the exact article rating; that pairing must be checked."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of Busch-free@home or Busch-Welcome IP (exact system per product), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "SDA-F"
+      },
+      {
+        "label": "System",
+        "value": "Busch-free@home or Busch-Welcome IP (exact system per product)"
+      },
+      {
+        "label": "Protocol",
+        "value": "free@home wired bus or wireless (variant-dependent)"
+      },
+      {
+        "label": "Mounting",
+        "value": "Flush-mounted sensor/dimming actuator"
+      },
+      {
+        "label": "Function",
+        "value": "Dimming of suitable luminaires"
+      },
+      {
+        "label": "System",
+        "value": "System Access Point required for programming/app"
+      },
+      {
+        "label": "Load/LED range",
+        "value": "Per exact article — Unknown until checked"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Busch-free@home official system page",
+        "url": "https://www.busch-jaeger.de/en/systems/busch-freehome",
+        "official": true
+      },
+      {
+        "title": "Busch-Welcome IP official system page",
+        "url": "https://www.busch-jaeger.de/en/systeme/busch-welcomer-ip",
+        "official": true
+      },
+      {
+        "title": "Busch-Jaeger free@home manuals (official)",
+        "url": "https://manuals.busch-jaeger.de/Systems/Freeathome/EN/ABB/SETT/page_7.html",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.busch-jaeger.de/fileadmin/_processed_/a/d/csm_freeathome_Schalter_2082fa0010.webp",
+      "alt": "Busch-free@home wall switch control (official range image, illustrative)",
+      "sourceUrl": "https://www.busch-jaeger.de/en/systems/busch-freehome"
+    }
+  },
+  {
+    "slug": "busch-jaeger-freehome-sensor-blind-actuator",
+    "title": "Busch-Jaeger free@home Sensor/Blind Actuator",
+    "brandSlug": "busch-jaeger",
+    "productTypeSlug": "home-automation-device",
+    "modelNumber": "SBA-F",
+    "summary": "We recommend the Busch-Jaeger free@home Sensor/Blind Actuator with conditions — our pick for free@home blind control at the wall — because Busch-Jaeger states shutters, blinds and curtains can be controlled individually or in groups, automated by weather station, timers or astro function, with window monitoring. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "free@home wired bus or wireless (variant-dependent)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "free@home items need a Busch-free@home System Access Point for programming/app/voice (Alexa/Google Assistant are system-level via that access point, not built into each device), a free@home power supply, and either 2-wire bus cabling (wired variants) or the wireless variant where stated; wired/flush/rail work is electrician work and the exact wired-vs-wireless article number matters. Welcome IP items are a separate IP/PoE door-communication system needing the Smart Access Point Pro, PoE network cabling/switch and professional commissioning; they are not standalone doorbells. Regional voltage/frequency and article number must match. Third-party compatibility beyond stated Busch/ABB integrations is Unknown. Exact model: SBA-F. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified electrician/installer for bus, flush-mounted, rail-mounted and PoE door-communication wiring",
+      "Busch-free@home System Access Point + power supply, or Welcome IP Smart Access Point Pro + PoE switch, per exact system",
+      "Exact wired/wireless article number, region and firmware confirmed; app/panel commissioning by installer"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for free@home blind control at the wall",
+      "recommendation": "We recommend the Busch-Jaeger free@home Sensor/Blind Actuator where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "Individual/group blind control",
+        "Weather/timer/astro automation",
+        "Window monitoring integration"
+      ],
+      "notFor": [
+        "Motors beyond exact rating",
+        "DIY motor wiring",
+        "Slat-control assumptions"
+      ]
+    },
+    "strengths": [
+      "Individual/group blind control",
+      "Weather/timer/astro automation",
+      "Window monitoring integration"
+    ],
+    "considerations": [
+      "Motors beyond exact rating",
+      "DIY motor wiring",
+      "Slat-control assumptions"
+    ],
+    "faqs": [
+      {
+        "question": "Can weather close my blinds?",
+        "answer": "Yes, when a free@home weather station and programmed logic are part of the project."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of Busch-free@home or Busch-Welcome IP (exact system per product), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "SBA-F"
+      },
+      {
+        "label": "System",
+        "value": "Busch-free@home or Busch-Welcome IP (exact system per product)"
+      },
+      {
+        "label": "Protocol",
+        "value": "free@home wired bus or wireless (variant-dependent)"
+      },
+      {
+        "label": "Mounting",
+        "value": "Flush-mounted sensor/blind actuator"
+      },
+      {
+        "label": "Automation",
+        "value": "Weather, timer and astro functions via system"
+      },
+      {
+        "label": "System",
+        "value": "System Access Point + power supply"
+      },
+      {
+        "label": "Motor rating",
+        "value": "Per exact article — confirm"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Busch-free@home official system page",
+        "url": "https://www.busch-jaeger.de/en/systems/busch-freehome",
+        "official": true
+      },
+      {
+        "title": "Busch-Welcome IP official system page",
+        "url": "https://www.busch-jaeger.de/en/systeme/busch-welcomer-ip",
+        "official": true
+      },
+      {
+        "title": "Busch-Jaeger free@home manuals (official)",
+        "url": "https://manuals.busch-jaeger.de/Systems/Freeathome/EN/ABB/SETT/page_7.html",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.busch-jaeger.de/fileadmin/_processed_/a/d/csm_freeathome_Schalter_2082fa0010.webp",
+      "alt": "Busch-free@home wall switch control (official range image, illustrative)",
+      "sourceUrl": "https://www.busch-jaeger.de/en/systems/busch-freehome"
+    }
+  },
+  {
+    "slug": "busch-jaeger-freehome-room-temperature-controller",
+    "title": "Busch-Jaeger free@home Room Temperature Controller",
+    "brandSlug": "busch-jaeger",
+    "productTypeSlug": "smart-thermostat",
+    "modelNumber": "RTC",
+    "summary": "We recommend the Busch-Jaeger free@home Room Temperature Controller with conditions — we recommend it for free@home room climate — because Busch-Jaeger states room temperature can be automated by routine/time, lowered in ECO mode at night/absence, and heating switches off with window-detector integration. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "free@home wired bus or wireless (variant-dependent)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "free@home items need a Busch-free@home System Access Point for programming/app/voice (Alexa/Google Assistant are system-level via that access point, not built into each device), a free@home power supply, and either 2-wire bus cabling (wired variants) or the wireless variant where stated; wired/flush/rail work is electrician work and the exact wired-vs-wireless article number matters. Welcome IP items are a separate IP/PoE door-communication system needing the Smart Access Point Pro, PoE network cabling/switch and professional commissioning; they are not standalone doorbells. Regional voltage/frequency and article number must match. Third-party compatibility beyond stated Busch/ABB integrations is Unknown. Exact model: RTC. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified electrician/installer for bus, flush-mounted, rail-mounted and PoE door-communication wiring",
+      "Busch-free@home System Access Point + power supply, or Welcome IP Smart Access Point Pro + PoE switch, per exact system",
+      "Exact wired/wireless article number, region and firmware confirmed; app/panel commissioning by installer"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend it for free@home room climate",
+      "recommendation": "We recommend the Busch-Jaeger free@home Room Temperature Controller where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "Display room temperature control",
+        "ECO/timer automation",
+        "Window-open heating shut-off"
+      ],
+      "notFor": [
+        "Boiler control without heating actuator/valves",
+        "Standalone thermostat expectations",
+        "Cooling assumptions per exact variant"
+      ]
+    },
+    "strengths": [
+      "Display room temperature control",
+      "ECO/timer automation",
+      "Window-open heating shut-off"
+    ],
+    "considerations": [
+      "Boiler control without heating actuator/valves",
+      "Standalone thermostat expectations",
+      "Cooling assumptions per exact variant"
+    ],
+    "faqs": [
+      {
+        "question": "Does it fire the boiler itself?",
+        "answer": "It is the room controller/sensor; heating actuators, radiator thermostats or boiler interfaces do the switching."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of Busch-free@home or Busch-Welcome IP (exact system per product), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "RTC"
+      },
+      {
+        "label": "System",
+        "value": "Busch-free@home or Busch-Welcome IP (exact system per product)"
+      },
+      {
+        "label": "Protocol",
+        "value": "free@home wired bus or wireless (variant-dependent)"
+      },
+      {
+        "label": "Function",
+        "value": "Room temperature controller with display"
+      },
+      {
+        "label": "Modes",
+        "value": "ECO lowering stated; schedules via system"
+      },
+      {
+        "label": "Integration",
+        "value": "Window sensor heating shut-off"
+      },
+      {
+        "label": "Heating interface",
+        "value": "Via free@home heating/radiator actuators — project-dependent"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Busch-free@home official system page",
+        "url": "https://www.busch-jaeger.de/en/systems/busch-freehome",
+        "official": true
+      },
+      {
+        "title": "Busch-Welcome IP official system page",
+        "url": "https://www.busch-jaeger.de/en/systeme/busch-welcomer-ip",
+        "official": true
+      },
+      {
+        "title": "Busch-Jaeger free@home manuals (official)",
+        "url": "https://manuals.busch-jaeger.de/Systems/Freeathome/EN/ABB/SETT/page_7.html",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.busch-jaeger.de/fileadmin/_processed_/8/c/csm_fl_6235-84_Zentralscheibe_RTR_web_071ea39c65.webp",
+      "alt": "Busch-free@home room temperature controller centre plate (official product image)",
+      "sourceUrl": "https://www.busch-jaeger.de/en/systems/busch-freehome"
+    }
+  },
+  {
+    "slug": "busch-jaeger-freehome-movement-detector-180-flex",
+    "title": "Busch-Jaeger free@home Movement Detector 180 flex",
+    "brandSlug": "busch-jaeger",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "Busch-Wächter 180 flex",
+    "summary": "We recommend the Busch-Jaeger free@home Movement Detector 180 flex with conditions — we recommend it for automatic free@home lighting — because the basic listing describes a flush-mounted Busch-Wächter 180 flex movement detector for free@home, in a system where movement/presence detectors switch lighting automatically. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "free@home wired bus or wireless (variant-dependent)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "free@home items need a Busch-free@home System Access Point for programming/app/voice (Alexa/Google Assistant are system-level via that access point, not built into each device), a free@home power supply, and either 2-wire bus cabling (wired variants) or the wireless variant where stated; wired/flush/rail work is electrician work and the exact wired-vs-wireless article number matters. Welcome IP items are a separate IP/PoE door-communication system needing the Smart Access Point Pro, PoE network cabling/switch and professional commissioning; they are not standalone doorbells. Regional voltage/frequency and article number must match. Third-party compatibility beyond stated Busch/ABB integrations is Unknown. Exact model: Busch-Wächter 180 flex. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified electrician/installer for bus, flush-mounted, rail-mounted and PoE door-communication wiring",
+      "Busch-free@home System Access Point + power supply, or Welcome IP Smart Access Point Pro + PoE switch, per exact system",
+      "Exact wired/wireless article number, region and firmware confirmed; app/panel commissioning by installer"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend it for automatic free@home lighting",
+      "recommendation": "We recommend the Busch-Jaeger free@home Movement Detector 180 flex where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "Automatic lighting",
+        "Flush-mounted 180 flex format",
+        "Scene/system linking"
+      ],
+      "notFor": [
+        "Alarm-system use",
+        "Outdoor use unless exact variant states it",
+        "Coverage expectations without datasheet"
+      ]
+    },
+    "strengths": [
+      "Automatic lighting",
+      "Flush-mounted 180 flex format",
+      "Scene/system linking"
+    ],
+    "considerations": [
+      "Alarm-system use",
+      "Outdoor use unless exact variant states it",
+      "Coverage expectations without datasheet"
+    ],
+    "faqs": [
+      {
+        "question": "Is it presence or movement detection?",
+        "answer": "It is listed as a movement detector; do not assume fine presence sensitivity for desk work."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of Busch-free@home or Busch-Welcome IP (exact system per product), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Busch-Wächter 180 flex"
+      },
+      {
+        "label": "System",
+        "value": "Busch-free@home or Busch-Welcome IP (exact system per product)"
+      },
+      {
+        "label": "Protocol",
+        "value": "free@home wired bus or wireless (variant-dependent)"
+      },
+      {
+        "label": "Format",
+        "value": "Flush-mounted, 180 flex"
+      },
+      {
+        "label": "Function",
+        "value": "Movement detection for lighting/automation"
+      },
+      {
+        "label": "Detection range",
+        "value": "Not stated in basic listing — Unknown"
+      },
+      {
+        "label": "System",
+        "value": "System Access Point for programming/app"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Busch-free@home official system page",
+        "url": "https://www.busch-jaeger.de/en/systems/busch-freehome",
+        "official": true
+      },
+      {
+        "title": "Busch-Welcome IP official system page",
+        "url": "https://www.busch-jaeger.de/en/systeme/busch-welcomer-ip",
+        "official": true
+      },
+      {
+        "title": "Busch-Jaeger free@home manuals (official)",
+        "url": "https://manuals.busch-jaeger.de/Systems/Freeathome/EN/ABB/SETT/page_7.html",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.busch-jaeger.de/fileadmin/_processed_/3/1/csm_future_linear_Busch-Waechter_180_flex_selectlinse_alusilber_ee38bf5eb5.webp",
+      "alt": "Busch-Watchdog 180 flex movement detector (official product image)",
+      "sourceUrl": "https://www.busch-jaeger.de/en/systems/busch-freehome"
+    }
+  },
+  {
+    "slug": "busch-jaeger-freehome-weather-station",
+    "title": "Busch-Jaeger free@home Weather Station",
+    "brandSlug": "busch-jaeger",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "Weather Station",
+    "summary": "We recommend the Busch-Jaeger free@home Weather Station with conditions — our pick for weather-driven free@home shading — because the basic listing states brightness, temperature, wind and rain recording, and Busch-Jaeger states weather-station integration enables shading control depending on weather conditions. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "free@home (exact wired/wireless variant to confirm)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "free@home items need a Busch-free@home System Access Point for programming/app/voice (Alexa/Google Assistant are system-level via that access point, not built into each device), a free@home power supply, and either 2-wire bus cabling (wired variants) or the wireless variant where stated; wired/flush/rail work is electrician work and the exact wired-vs-wireless article number matters. Welcome IP items are a separate IP/PoE door-communication system needing the Smart Access Point Pro, PoE network cabling/switch and professional commissioning; they are not standalone doorbells. Regional voltage/frequency and article number must match. Third-party compatibility beyond stated Busch/ABB integrations is Unknown. Exact model: Weather Station. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified electrician/installer for bus, flush-mounted, rail-mounted and PoE door-communication wiring",
+      "Busch-free@home System Access Point + power supply, or Welcome IP Smart Access Point Pro + PoE switch, per exact system",
+      "Exact wired/wireless article number, region and firmware confirmed; app/panel commissioning by installer"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for weather-driven free@home shading",
+      "recommendation": "We recommend the Busch-Jaeger free@home Weather Station where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "Brightness/temperature/wind/rain data",
+        "Weather-dependent shading",
+        "Awning/blind protection logic"
+      ],
+      "notFor": [
+        "Standalone weather display",
+        "Poorly exposed mounting positions",
+        "Non-free@home systems"
+      ]
+    },
+    "strengths": [
+      "Brightness/temperature/wind/rain data",
+      "Weather-dependent shading",
+      "Awning/blind protection logic"
+    ],
+    "considerations": [
+      "Standalone weather display",
+      "Poorly exposed mounting positions",
+      "Non-free@home systems"
+    ],
+    "faqs": [
+      {
+        "question": "Does it protect awnings alone?",
+        "answer": "It supplies the weather data; programmed logic and blind actuators must execute protection."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of Busch-free@home or Busch-Welcome IP (exact system per product), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Weather Station"
+      },
+      {
+        "label": "System",
+        "value": "Busch-free@home or Busch-Welcome IP (exact system per product)"
+      },
+      {
+        "label": "Protocol",
+        "value": "free@home (exact wired/wireless variant to confirm)"
+      },
+      {
+        "label": "Measures",
+        "value": "Brightness, temperature, wind, rain (basic listing)"
+      },
+      {
+        "label": "Use",
+        "value": "Shading automation and protection functions"
+      },
+      {
+        "label": "Mounting",
+        "value": "Outdoor, correctly exposed — installer to confirm"
+      },
+      {
+        "label": "Power/bus",
+        "value": "Per exact article — confirm"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Busch-free@home official system page",
+        "url": "https://www.busch-jaeger.de/en/systems/busch-freehome",
+        "official": true
+      },
+      {
+        "title": "Busch-Welcome IP official system page",
+        "url": "https://www.busch-jaeger.de/en/systeme/busch-welcomer-ip",
+        "official": true
+      },
+      {
+        "title": "Busch-Jaeger free@home manuals (official)",
+        "url": "https://manuals.busch-jaeger.de/Systems/Freeathome/EN/ABB/SETT/page_7.html",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.busch-jaeger.de/fileadmin/_processed_/2/c/csm_Wettersensor_freeathome_1000px_1000px_1__e8552d249b.webp",
+      "alt": "Busch-free@home weather sensor (official product image)",
+      "sourceUrl": "https://www.busch-jaeger.de/en/systems/busch-freehome"
+    }
+  },
+  {
+    "slug": "busch-jaeger-freehome-window-sensor",
+    "title": "Busch-Jaeger free@home Window Sensor",
+    "brandSlug": "busch-jaeger",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "Window Sensor",
+    "summary": "We recommend the Busch-Jaeger free@home Window Sensor with conditions — we recommend it for window monitoring and heating logic — because Busch-Jaeger states window monitoring is a free@home feature and heating switches off automatically when a window detector reports open; manuals describe window-contact linking to room temperature controllers. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "free@home wireless (variant to confirm)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "free@home items need a Busch-free@home System Access Point for programming/app/voice (Alexa/Google Assistant are system-level via that access point, not built into each device), a free@home power supply, and either 2-wire bus cabling (wired variants) or the wireless variant where stated; wired/flush/rail work is electrician work and the exact wired-vs-wireless article number matters. Welcome IP items are a separate IP/PoE door-communication system needing the Smart Access Point Pro, PoE network cabling/switch and professional commissioning; they are not standalone doorbells. Regional voltage/frequency and article number must match. Third-party compatibility beyond stated Busch/ABB integrations is Unknown. Exact model: Window Sensor. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified electrician/installer for bus, flush-mounted, rail-mounted and PoE door-communication wiring",
+      "Busch-free@home System Access Point + power supply, or Welcome IP Smart Access Point Pro + PoE switch, per exact system",
+      "Exact wired/wireless article number, region and firmware confirmed; app/panel commissioning by installer"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend it for window monitoring and heating logic",
+      "recommendation": "We recommend the Busch-Jaeger free@home Window Sensor where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "Window open/closed monitoring",
+        "Heating shut-off when open",
+        "Everything-off/scene logic"
+      ],
+      "notFor": [
+        "Certified burglar-alarm use",
+        "Standalone app alerts without access point",
+        "Metal-frame mounting assumptions"
+      ]
+    },
+    "strengths": [
+      "Window open/closed monitoring",
+      "Heating shut-off when open",
+      "Everything-off/scene logic"
+    ],
+    "considerations": [
+      "Certified burglar-alarm use",
+      "Standalone app alerts without access point",
+      "Metal-frame mounting assumptions"
+    ],
+    "faqs": [
+      {
+        "question": "Can it replace an alarm contact?",
+        "answer": "We would not treat it as a certified alarm contact; it is a home-automation window sensor."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of Busch-free@home or Busch-Welcome IP (exact system per product), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Window Sensor"
+      },
+      {
+        "label": "System",
+        "value": "Busch-free@home or Busch-Welcome IP (exact system per product)"
+      },
+      {
+        "label": "Protocol",
+        "value": "free@home wireless (variant to confirm)"
+      },
+      {
+        "label": "Function",
+        "value": "Window monitoring"
+      },
+      {
+        "label": "Heating",
+        "value": "Shut-off linking to RTC stated in manuals"
+      },
+      {
+        "label": "System",
+        "value": "System Access Point required"
+      },
+      {
+        "label": "Battery/range",
+        "value": "Not stated in basic listing — Unknown"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Busch-free@home official system page",
+        "url": "https://www.busch-jaeger.de/en/systems/busch-freehome",
+        "official": true
+      },
+      {
+        "title": "Busch-Welcome IP official system page",
+        "url": "https://www.busch-jaeger.de/en/systeme/busch-welcomer-ip",
+        "official": true
+      },
+      {
+        "title": "Busch-Jaeger free@home manuals (official)",
+        "url": "https://manuals.busch-jaeger.de/Systems/Freeathome/EN/ABB/SETT/page_7.html",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.busch-jaeger.de/fileadmin/_processed_/3/1/csm_Fenstermelder_WaveLine_141b23c4cd.webp",
+      "alt": "Busch-free@home window sensor (official product image)",
+      "sourceUrl": "https://www.busch-jaeger.de/en/systems/busch-freehome"
+    }
+  },
+  {
+    "slug": "busch-jaeger-freehome-radiator-thermostat",
+    "title": "Busch-Jaeger free@home Radiator Thermostat",
+    "brandSlug": "busch-jaeger",
+    "productTypeSlug": "smart-thermostat",
+    "modelNumber": "6256-WL",
+    "summary": "We recommend the Busch-Jaeger free@home Radiator Thermostat with conditions — our pick for per-radiator free@home control — because the basic listing states model 6256-WL is a wireless radiator thermostat with integrated temperature sensor and motorised valve drive, listed by Busch-Jaeger among free@home actuators. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "free@home wireless"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "free@home items need a Busch-free@home System Access Point for programming/app/voice (Alexa/Google Assistant are system-level via that access point, not built into each device), a free@home power supply, and either 2-wire bus cabling (wired variants) or the wireless variant where stated; wired/flush/rail work is electrician work and the exact wired-vs-wireless article number matters. Welcome IP items are a separate IP/PoE door-communication system needing the Smart Access Point Pro, PoE network cabling/switch and professional commissioning; they are not standalone doorbells. Regional voltage/frequency and article number must match. Third-party compatibility beyond stated Busch/ABB integrations is Unknown. Exact model: 6256-WL. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified electrician/installer for bus, flush-mounted, rail-mounted and PoE door-communication wiring",
+      "Busch-free@home System Access Point + power supply, or Welcome IP Smart Access Point Pro + PoE switch, per exact system",
+      "Exact wired/wireless article number, region and firmware confirmed; app/panel commissioning by installer"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for per-radiator free@home control",
+      "recommendation": "We recommend the Busch-Jaeger free@home Radiator Thermostat where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "Per-room radiator control",
+        "Wireless retrofit on radiator valve",
+        "Integrated temperature sensor"
+      ],
+      "notFor": [
+        "Boiler-only control expectations",
+        "Incompatible radiator valve bodies",
+        "Standalone app use without access point"
+      ]
+    },
+    "strengths": [
+      "Per-room radiator control",
+      "Wireless retrofit on radiator valve",
+      "Integrated temperature sensor"
+    ],
+    "considerations": [
+      "Boiler-only control expectations",
+      "Incompatible radiator valve bodies",
+      "Standalone app use without access point"
+    ],
+    "faqs": [
+      {
+        "question": "Will it fit my radiator valve?",
+        "answer": "Unknown until the valve body/thread is checked against the thermostat and adapter list."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of Busch-free@home or Busch-Welcome IP (exact system per product), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "6256-WL"
+      },
+      {
+        "label": "System",
+        "value": "Busch-free@home or Busch-Welcome IP (exact system per product)"
+      },
+      {
+        "label": "Protocol",
+        "value": "free@home wireless"
+      },
+      {
+        "label": "Model",
+        "value": "6256-WL"
+      },
+      {
+        "label": "Drive",
+        "value": "Motorised valve drive"
+      },
+      {
+        "label": "Sensor",
+        "value": "Integrated temperature sensor"
+      },
+      {
+        "label": "Valve fit",
+        "value": "Adapters/fit per exact valve body — confirm"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Busch-free@home official system page",
+        "url": "https://www.busch-jaeger.de/en/systems/busch-freehome",
+        "official": true
+      },
+      {
+        "title": "Busch-Welcome IP official system page",
+        "url": "https://www.busch-jaeger.de/en/systeme/busch-welcomer-ip",
+        "official": true
+      },
+      {
+        "title": "Busch-Jaeger free@home manuals (official)",
+        "url": "https://manuals.busch-jaeger.de/Systems/Freeathome/EN/ABB/SETT/page_7.html",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.busch-jaeger.de/fileadmin/_processed_/2/3/csm_Heizkoerperthermostat_Wireless_stwm_99331a42c8.webp",
+      "alt": "Busch-free@home wireless radiator thermostat (official product image)",
+      "sourceUrl": "https://www.busch-jaeger.de/en/systems/busch-freehome"
+    }
+  },
+  {
+    "slug": "busch-jaeger-freehome-heating-actuator",
+    "title": "Busch-Jaeger free@home Heating Actuator",
+    "brandSlug": "busch-jaeger",
+    "productTypeSlug": "home-automation-device",
+    "modelNumber": "Heating Actuator",
+    "summary": "We recommend the Busch-Jaeger free@home Heating Actuator with conditions — we recommend it for central free@home heating circuits — because Busch-Jaeger lists heating actuators among free@home rail-mounted actuators, linking room temperature controllers to heating/cooling circuits in the distribution board. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "free@home 2-wire bus"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "free@home items need a Busch-free@home System Access Point for programming/app/voice (Alexa/Google Assistant are system-level via that access point, not built into each device), a free@home power supply, and either 2-wire bus cabling (wired variants) or the wireless variant where stated; wired/flush/rail work is electrician work and the exact wired-vs-wireless article number matters. Welcome IP items are a separate IP/PoE door-communication system needing the Smart Access Point Pro, PoE network cabling/switch and professional commissioning; they are not standalone doorbells. Regional voltage/frequency and article number must match. Third-party compatibility beyond stated Busch/ABB integrations is Unknown. Exact model: Heating Actuator. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified electrician/installer for bus, flush-mounted, rail-mounted and PoE door-communication wiring",
+      "Busch-free@home System Access Point + power supply, or Welcome IP Smart Access Point Pro + PoE switch, per exact system",
+      "Exact wired/wireless article number, region and firmware confirmed; app/panel commissioning by installer"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend it for central free@home heating circuits",
+      "recommendation": "We recommend the Busch-Jaeger free@home Heating Actuator where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "Rail-mounted heating circuit control",
+        "RTC-linked climate automation",
+        "Centralised wiring"
+      ],
+      "notFor": [
+        "DIY distribution-board work",
+        "Exact channel/load assumptions",
+        "Standalone thermostat use"
+      ]
+    },
+    "strengths": [
+      "Rail-mounted heating circuit control",
+      "RTC-linked climate automation",
+      "Centralised wiring"
+    ],
+    "considerations": [
+      "DIY distribution-board work",
+      "Exact channel/load assumptions",
+      "Standalone thermostat use"
+    ],
+    "faqs": [
+      {
+        "question": "How many circuits does it drive?",
+        "answer": "Unknown from the listing; the exact article number and datasheet decide."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of Busch-free@home or Busch-Welcome IP (exact system per product), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Heating Actuator"
+      },
+      {
+        "label": "System",
+        "value": "Busch-free@home or Busch-Welcome IP (exact system per product)"
+      },
+      {
+        "label": "Protocol",
+        "value": "free@home 2-wire bus"
+      },
+      {
+        "label": "Mounting",
+        "value": "Rail-mounted (basic listing)"
+      },
+      {
+        "label": "Function",
+        "value": "Heating actuator for climate control"
+      },
+      {
+        "label": "Channels/load",
+        "value": "Not stated in basic listing — Unknown"
+      },
+      {
+        "label": "Control",
+        "value": "Room temperature controllers via System Access Point"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Busch-free@home official system page",
+        "url": "https://www.busch-jaeger.de/en/systems/busch-freehome",
+        "official": true
+      },
+      {
+        "title": "Busch-Welcome IP official system page",
+        "url": "https://www.busch-jaeger.de/en/systeme/busch-welcomer-ip",
+        "official": true
+      },
+      {
+        "title": "Busch-Jaeger free@home manuals (official)",
+        "url": "https://manuals.busch-jaeger.de/Systems/Freeathome/EN/ABB/SETT/page_7.html",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.busch-jaeger.de/fileadmin/_processed_/1/8/csm_freeathome_Steuern_ensoren_f194fe4608.webp",
+      "alt": "Busch-free@home sensors (official range image, illustrative)",
+      "sourceUrl": "https://www.busch-jaeger.de/en/systems/busch-freehome"
+    }
+  },
+  {
+    "slug": "busch-jaeger-freehome-fan-coil-actuator",
+    "title": "Busch-Jaeger free@home Fan Coil Actuator",
+    "brandSlug": "busch-jaeger",
+    "productTypeSlug": "home-automation-device",
+    "modelNumber": "Fan Coil Actuator",
+    "summary": "We recommend the Busch-Jaeger free@home Fan Coil Actuator with conditions — we recommend it only for planned fan-coil systems — because Busch-Jaeger lists fan coil actuators among free@home actuators for heating/cooling, which is specialist HVAC control rather than a general relay. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "free@home 2-wire bus"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "free@home items need a Busch-free@home System Access Point for programming/app/voice (Alexa/Google Assistant are system-level via that access point, not built into each device), a free@home power supply, and either 2-wire bus cabling (wired variants) or the wireless variant where stated; wired/flush/rail work is electrician work and the exact wired-vs-wireless article number matters. Welcome IP items are a separate IP/PoE door-communication system needing the Smart Access Point Pro, PoE network cabling/switch and professional commissioning; they are not standalone doorbells. Regional voltage/frequency and article number must match. Third-party compatibility beyond stated Busch/ABB integrations is Unknown. Exact model: Fan Coil Actuator. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified electrician/installer for bus, flush-mounted, rail-mounted and PoE door-communication wiring",
+      "Busch-free@home System Access Point + power supply, or Welcome IP Smart Access Point Pro + PoE switch, per exact system",
+      "Exact wired/wireless article number, region and firmware confirmed; app/panel commissioning by installer"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend it only for planned fan-coil systems",
+      "recommendation": "We recommend the Busch-Jaeger free@home Fan Coil Actuator where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "Fan-coil heating/cooling control",
+        "free@home climate integration",
+        "Installer-planned HVAC"
+      ],
+      "notFor": [
+        "General-purpose relay use",
+        "DIY HVAC wiring",
+        "Homes without fan-coil units"
+      ]
+    },
+    "strengths": [
+      "Fan-coil heating/cooling control",
+      "free@home climate integration",
+      "Installer-planned HVAC"
+    ],
+    "considerations": [
+      "General-purpose relay use",
+      "DIY HVAC wiring",
+      "Homes without fan-coil units"
+    ],
+    "faqs": [
+      {
+        "question": "Can it control my air conditioner?",
+        "answer": "Only if it is a compatible fan-coil setup designed by the HVAC installer; split-AC IR control is a different product."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of Busch-free@home or Busch-Welcome IP (exact system per product), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Fan Coil Actuator"
+      },
+      {
+        "label": "System",
+        "value": "Busch-free@home or Busch-Welcome IP (exact system per product)"
+      },
+      {
+        "label": "Protocol",
+        "value": "free@home 2-wire bus"
+      },
+      {
+        "label": "Function",
+        "value": "Fan coil actuator (heating/cooling)"
+      },
+      {
+        "label": "Mounting",
+        "value": "Actuator format per exact article — confirm"
+      },
+      {
+        "label": "Fan/valve outputs",
+        "value": "Not stated in basic listing — Unknown"
+      },
+      {
+        "label": "Control",
+        "value": "free@home RTC/System Access Point"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Busch-free@home official system page",
+        "url": "https://www.busch-jaeger.de/en/systems/busch-freehome",
+        "official": true
+      },
+      {
+        "title": "Busch-Welcome IP official system page",
+        "url": "https://www.busch-jaeger.de/en/systeme/busch-welcomer-ip",
+        "official": true
+      },
+      {
+        "title": "Busch-Jaeger free@home manuals (official)",
+        "url": "https://manuals.busch-jaeger.de/Systems/Freeathome/EN/ABB/SETT/page_7.html",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.busch-jaeger.de/fileadmin/_processed_/1/8/csm_freeathome_Steuern_ensoren_f194fe4608.webp",
+      "alt": "Busch-free@home sensors (official range image, illustrative)",
+      "sourceUrl": "https://www.busch-jaeger.de/en/systems/busch-freehome"
+    }
+  },
+  {
+    "slug": "busch-jaeger-welcome-ip-touch-indoor-station",
+    "title": "Busch-Jaeger Welcome IP Touch Indoor Station",
+    "brandSlug": "busch-jaeger",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "Welcome IP Touch",
+    "summary": "We recommend the Busch-Jaeger Welcome IP Touch Indoor Station with conditions — our pick for welcome ip indoor control — because Busch-Jaeger states the IP touch is a uniform panel for free@home, KNX and Welcome IP in 7- or 10-inch versions, answering door calls and controlling the building from one panel. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [],
+    "protocols": [
+      "Ethernet/IP with PoE (Welcome IP)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "free@home items need a Busch-free@home System Access Point for programming/app/voice (Alexa/Google Assistant are system-level via that access point, not built into each device), a free@home power supply, and either 2-wire bus cabling (wired variants) or the wireless variant where stated; wired/flush/rail work is electrician work and the exact wired-vs-wireless article number matters. Welcome IP items are a separate IP/PoE door-communication system needing the Smart Access Point Pro, PoE network cabling/switch and professional commissioning; they are not standalone doorbells. Regional voltage/frequency and article number must match. Third-party compatibility beyond stated Busch/ABB integrations is Unknown. Exact model: Welcome IP Touch. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified electrician/installer for bus, flush-mounted, rail-mounted and PoE door-communication wiring",
+      "Busch-free@home System Access Point + power supply, or Welcome IP Smart Access Point Pro + PoE switch, per exact system",
+      "Exact wired/wireless article number, region and firmware confirmed; app/panel commissioning by installer"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for Welcome IP indoor control",
+      "recommendation": "We recommend the Busch-Jaeger Welcome IP Touch Indoor Station where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "Door video plus building control",
+        "7-/10-inch versions",
+        "free@home/KNX/Welcome IP panel"
+      ],
+      "notFor": [
+        "Standalone intercom use",
+        "Homes without PoE network cabling",
+        "Confusing IP touch with free@home-only panels"
+      ]
+    },
+    "strengths": [
+      "Door video plus building control",
+      "7-/10-inch versions",
+      "free@home/KNX/Welcome IP panel"
+    ],
+    "considerations": [
+      "Standalone intercom use",
+      "Homes without PoE network cabling",
+      "Confusing IP touch with free@home-only panels"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a separate doorbell chime?",
+        "answer": "It is the indoor station/panel in a Welcome IP system with outdoor station and Smart Access Point Pro."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of Busch-free@home or Busch-Welcome IP (exact system per product), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Welcome IP Touch"
+      },
+      {
+        "label": "System",
+        "value": "Busch-free@home or Busch-Welcome IP (exact system per product)"
+      },
+      {
+        "label": "Protocol",
+        "value": "Ethernet/IP with PoE (Welcome IP)"
+      },
+      {
+        "label": "Display",
+        "value": "7-inch or 10-inch IP touch versions"
+      },
+      {
+        "label": "Systems",
+        "value": "Welcome IP, free@home, KNX (Busch-Jaeger-stated)"
+      },
+      {
+        "label": "Power",
+        "value": "PoE network design required"
+      },
+      {
+        "label": "Commissioning",
+        "value": "Professional Welcome IP commissioning"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Busch-Welcome IP official system page",
+        "url": "https://www.busch-jaeger.de/en/systeme/busch-welcomer-ip",
+        "official": true
+      },
+      {
+        "title": "Busch-free@home official system page",
+        "url": "https://www.busch-jaeger.de/en/systems/busch-freehome",
+        "official": true
+      },
+      {
+        "title": "Busch-Jaeger free@home manuals (official)",
+        "url": "https://manuals.busch-jaeger.de/Systems/Freeathome/EN/ABB/SETT/page_7.html",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.busch-jaeger.de/fileadmin/_processed_/9/b/csm_IP_Touch_7_Zoll_schwarzes_Glas_25ce6afd6a.webp",
+      "alt": "Busch IP touch indoor panel, 7 inch black glass (official product image)",
+      "sourceUrl": "https://www.busch-jaeger.de/en/systeme/busch-welcomer-ip"
+    }
+  },
+  {
+    "slug": "busch-jaeger-welcome-ip-outdoor-video-station",
+    "title": "Busch-Jaeger Welcome IP Outdoor Video Station",
+    "brandSlug": "busch-jaeger",
+    "productTypeSlug": "video-doorbell",
+    "modelNumber": "Welcome IP Outdoor Video Station",
+    "summary": "We recommend the Busch-Jaeger Welcome IP Outdoor Video Station with conditions — we recommend it for welcome ip entrances — because Busch-Jaeger states the outdoor video station with nameplate buttons has an HD camera with infrared for clear night images and LED status icons, within a three-part system of outdoor station, Smart Access Point Pro and indoor station. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [],
+    "protocols": [
+      "Ethernet/IP with PoE (Welcome IP)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "free@home items need a Busch-free@home System Access Point for programming/app/voice (Alexa/Google Assistant are system-level via that access point, not built into each device), a free@home power supply, and either 2-wire bus cabling (wired variants) or the wireless variant where stated; wired/flush/rail work is electrician work and the exact wired-vs-wireless article number matters. Welcome IP items are a separate IP/PoE door-communication system needing the Smart Access Point Pro, PoE network cabling/switch and professional commissioning; they are not standalone doorbells. Regional voltage/frequency and article number must match. Third-party compatibility beyond stated Busch/ABB integrations is Unknown. Exact model: Welcome IP Outdoor Video Station. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified electrician/installer for bus, flush-mounted, rail-mounted and PoE door-communication wiring",
+      "Busch-free@home System Access Point + power supply, or Welcome IP Smart Access Point Pro + PoE switch, per exact system",
+      "Exact wired/wireless article number, region and firmware confirmed; app/panel commissioning by installer"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend it for Welcome IP entrances",
+      "recommendation": "We recommend the Busch-Jaeger Welcome IP Outdoor Video Station where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "HD camera with infrared night image",
+        "Nameplate call buttons",
+        "App/panel answering"
+      ],
+      "notFor": [
+        "Standalone Wi-Fi doorbell expectations",
+        "Homes without PoE cabling",
+        "Single-button assumptions for multi-unit buildings"
+      ]
+    },
+    "strengths": [
+      "HD camera with infrared night image",
+      "Nameplate call buttons",
+      "App/panel answering"
+    ],
+    "considerations": [
+      "Standalone Wi-Fi doorbell expectations",
+      "Homes without PoE cabling",
+      "Single-button assumptions for multi-unit buildings"
+    ],
+    "faqs": [
+      {
+        "question": "Can I answer from my phone?",
+        "answer": "Busch-Jaeger states app access via Busch-Welcome app or free@home Next integration, with the full IP system installed."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of Busch-free@home or Busch-Welcome IP (exact system per product), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Welcome IP Outdoor Video Station"
+      },
+      {
+        "label": "System",
+        "value": "Busch-free@home or Busch-Welcome IP (exact system per product)"
+      },
+      {
+        "label": "Protocol",
+        "value": "Ethernet/IP with PoE (Welcome IP)"
+      },
+      {
+        "label": "Camera",
+        "value": "HD with infrared technology"
+      },
+      {
+        "label": "Buttons",
+        "value": "Nameplate buttons; count per exact variant"
+      },
+      {
+        "label": "System",
+        "value": "Outdoor station + Smart Access Point Pro + indoor station"
+      },
+      {
+        "label": "Extras",
+        "value": "LED status icons stated"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Busch-Welcome IP official system page",
+        "url": "https://www.busch-jaeger.de/en/systeme/busch-welcomer-ip",
+        "official": true
+      },
+      {
+        "title": "Busch-free@home official system page",
+        "url": "https://www.busch-jaeger.de/en/systems/busch-freehome",
+        "official": true
+      },
+      {
+        "title": "Busch-Jaeger free@home manuals (official)",
+        "url": "https://manuals.busch-jaeger.de/Systems/Freeathome/EN/ABB/SETT/page_7.html",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.busch-jaeger.de/fileadmin/_processed_/7/0/csm_IP_Aussenstation_Video_mit_Namensschildtaster_5be6cda261.webp",
+      "alt": "Busch-Welcome IP outdoor video station with nameplate buttons (official product image)",
+      "sourceUrl": "https://www.busch-jaeger.de/en/systeme/busch-welcomer-ip"
+    }
+  },
+  {
+    "slug": "busch-jaeger-welcome-ip-smart-access-point-pro",
+    "title": "Busch-Jaeger Welcome IP Smart Access Point Pro",
+    "brandSlug": "busch-jaeger",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "Smart Access Point Pro",
+    "summary": "We recommend the Busch-Jaeger Welcome IP Smart Access Point Pro with conditions — we recommend it as the required welcome ip centre — because Busch-Jaeger states the Welcome IP system consists of outdoor station, Smart Access Point Pro and indoor station, with HD video and only an internet connection required for commissioning; manuals specify PoE switching to IEEE 802.3af. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [],
+    "protocols": [
+      "Ethernet/IP with PoE (IEEE 802.3af stated in manuals)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "free@home items need a Busch-free@home System Access Point for programming/app/voice (Alexa/Google Assistant are system-level via that access point, not built into each device), a free@home power supply, and either 2-wire bus cabling (wired variants) or the wireless variant where stated; wired/flush/rail work is electrician work and the exact wired-vs-wireless article number matters. Welcome IP items are a separate IP/PoE door-communication system needing the Smart Access Point Pro, PoE network cabling/switch and professional commissioning; they are not standalone doorbells. Regional voltage/frequency and article number must match. Third-party compatibility beyond stated Busch/ABB integrations is Unknown. Exact model: Smart Access Point Pro. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified electrician/installer for bus, flush-mounted, rail-mounted and PoE door-communication wiring",
+      "Busch-free@home System Access Point + power supply, or Welcome IP Smart Access Point Pro + PoE switch, per exact system",
+      "Exact wired/wireless article number, region and firmware confirmed; app/panel commissioning by installer"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend it as the required Welcome IP centre",
+      "recommendation": "We recommend the Busch-Jaeger Welcome IP Smart Access Point Pro where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "Required centre of Welcome IP",
+        "HD video door communication",
+        "App/remote access path"
+      ],
+      "notFor": [
+        "Standalone hub use for free@home devices",
+        "Networks without PoE budget",
+        "DIY multi-unit commissioning"
+      ]
+    },
+    "strengths": [
+      "Required centre of Welcome IP",
+      "HD video door communication",
+      "App/remote access path"
+    ],
+    "considerations": [
+      "Standalone hub use for free@home devices",
+      "Networks without PoE budget",
+      "DIY multi-unit commissioning"
+    ],
+    "faqs": [
+      {
+        "question": "Is it the free@home System Access Point?",
+        "answer": "No. Despite the similar name, this is the Welcome IP door-communication centre; free@home has its own System Access Point."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of Busch-free@home or Busch-Welcome IP (exact system per product), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Smart Access Point Pro"
+      },
+      {
+        "label": "System",
+        "value": "Busch-free@home or Busch-Welcome IP (exact system per product)"
+      },
+      {
+        "label": "Protocol",
+        "value": "Ethernet/IP with PoE (IEEE 802.3af stated in manuals)"
+      },
+      {
+        "label": "Role",
+        "value": "Smart Access Point Pro — system centre"
+      },
+      {
+        "label": "Network",
+        "value": "PoE switch IEEE 802.3af; 100 Mbps minimum stated in manuals"
+      },
+      {
+        "label": "Power example",
+        "value": "10.125 W example in PoE sizing table (manual)"
+      },
+      {
+        "label": "Stations",
+        "value": "Outdoor + indoor/panel/concierge stations"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Busch-Welcome IP official system page",
+        "url": "https://www.busch-jaeger.de/en/systeme/busch-welcomer-ip",
+        "official": true
+      },
+      {
+        "title": "Busch-free@home official system page",
+        "url": "https://www.busch-jaeger.de/en/systems/busch-freehome",
+        "official": true
+      },
+      {
+        "title": "Busch-Jaeger free@home manuals (official)",
+        "url": "https://manuals.busch-jaeger.de/Systems/Freeathome/EN/ABB/SETT/page_7.html",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.busch-jaeger.de/fileadmin/_processed_/9/b/csm_IP_Touch_7_Zoll_schwarzes_Glas_25ce6afd6a.webp",
+      "alt": "Busch IP touch indoor panel, 7 inch black glass (official product image)",
+      "sourceUrl": "https://www.busch-jaeger.de/en/systeme/busch-welcomer-ip"
+    }
+  },
+  {
+    "slug": "busch-jaeger-busch-watchdog-280-wl",
+    "title": "Busch-Jaeger Busch-Watchdog 280 WL",
+    "brandSlug": "busch-jaeger",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "6251/28-133-WL",
+    "summary": "We recommend the Busch-Jaeger Busch-Watchdog 280 WL with conditions — our pick for wireless outdoor movement detection — because Busch-Jaeger states model 6251/28-133-WL detects thermal motion with an integrated switch actuator, measures outdoor temperature and brightness, offers 0.5–1000 lux brightness limits and app/web parameter adjustment via free@home. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "free@home wireless",
+      "Bluetooth (app parameter access stated)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "free@home items need a Busch-free@home System Access Point for programming/app/voice (Alexa/Google Assistant are system-level via that access point, not built into each device), a free@home power supply, and either 2-wire bus cabling (wired variants) or the wireless variant where stated; wired/flush/rail work is electrician work and the exact wired-vs-wireless article number matters. Welcome IP items are a separate IP/PoE door-communication system needing the Smart Access Point Pro, PoE network cabling/switch and professional commissioning; they are not standalone doorbells. Regional voltage/frequency and article number must match. Third-party compatibility beyond stated Busch/ABB integrations is Unknown. Exact model: 6251/28-133-WL. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Qualified electrician/installer for bus, flush-mounted, rail-mounted and PoE door-communication wiring",
+      "Busch-free@home System Access Point + power supply, or Welcome IP Smart Access Point Pro + PoE switch, per exact system",
+      "Exact wired/wireless article number, region and firmware confirmed; app/panel commissioning by installer"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for wireless outdoor movement detection",
+      "recommendation": "We recommend the Busch-Jaeger Busch-Watchdog 280 WL where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "Outdoor thermal-motion detection",
+        "Integrated switch actuator",
+        "Temperature/brightness measurement"
+      ],
+      "notFor": [
+        "Indoor presence detection",
+        "Alarm-system certification expectations",
+        "Mounting without detection planning"
+      ]
+    },
+    "strengths": [
+      "Outdoor thermal-motion detection",
+      "Integrated switch actuator",
+      "Temperature/brightness measurement"
+    ],
+    "considerations": [
+      "Indoor presence detection",
+      "Alarm-system certification expectations",
+      "Mounting without detection planning"
+    ],
+    "faqs": [
+      {
+        "question": "Does it switch a light directly?",
+        "answer": "Yes, it has an integrated switch actuator, and it can also report into free@home via the System Access Point."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of Busch-free@home or Busch-Welcome IP (exact system per product), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "6251/28-133-WL"
+      },
+      {
+        "label": "System",
+        "value": "Busch-free@home or Busch-Welcome IP (exact system per product)"
+      },
+      {
+        "label": "Protocol",
+        "value": "free@home wireless, Bluetooth (app parameter access stated)"
+      },
+      {
+        "label": "Model",
+        "value": "6251/28-133-WL"
+      },
+      {
+        "label": "Brightness",
+        "value": "0.5–1000 lux limiting values"
+      },
+      {
+        "label": "Delay",
+        "value": "Switch-off delay 10 s to 30 min or 1 s pulse"
+      },
+      {
+        "label": "Detection",
+        "value": "106 sectors / 424 switching segments; level balancing ±30°"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Busch-Watchdog 280 WL official catalogue page",
+        "url": "https://www.busch-jaeger.de/en/online-catalogue/detail/2CKA006200A0860",
+        "official": true
+      },
+      {
+        "title": "Busch-Watchdog 280 WL official catalogue page",
+        "url": "https://www.busch-jaeger.de/en/online-catalogue/detail/2CKA006200A0859",
+        "official": true
+      },
+      {
+        "title": "Busch-free@home official system page",
+        "url": "https://www.busch-jaeger.de/en/systems/busch-freehome",
+        "official": true
+      },
+      {
+        "title": "Busch-Welcome IP official system page",
+        "url": "https://www.busch-jaeger.de/en/systeme/busch-welcomer-ip",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.busch-jaeger.de/fileadmin/_processed_/3/1/csm_future_linear_Busch-Waechter_180_flex_selectlinse_alusilber_ee38bf5eb5.webp",
+      "alt": "Busch-Watchdog 180 flex movement detector (official product image)",
+      "sourceUrl": "https://www.busch-jaeger.de/en/systems/busch-freehome"
+    }
+  }
+]

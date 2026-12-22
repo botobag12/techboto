@@ -1,0 +1,1026 @@
+[
+  {
+    "slug": "tedee-go",
+    "title": "Tedee GO",
+    "brandSlug": "tedee",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "GO (TLV2.0)",
+    "summary": "We recommend the Tedee GO as our pick for a retrofit Euro-cylinder door where you want to keep your existing keys, because Tedee states it mounts over the inserted flat key, offers Matter over Thread with a Thread border router, and runs up to 6-8 months on three CR123 batteries. We would choose the GO2 instead for a newer installation where available, and we would not fit either to a cylinder without the emergency double-clutch function.",
+    "ecosystems": [
+      "matter"
+    ],
+    "protocols": [
+      "Bluetooth",
+      "Matter",
+      "Thread"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Door thickness, backset and cylinder type are mandatory checks: Tedee states easy installation is for European Euro-profile cylinders only, the cylinder must have the emergency/double-clutch function so keys on both sides rotate together, only flat keys work, and outward-opening doors are incompatible if cylinder axis to frame is under 4cm. Matter over Thread needs a compatible Thread border router; remote control and cloud integrations such as Alexa and Google Home need the Tedee Bridge on Wi-Fi. Regional plug/bridge version and firmware must match. Battery is 3x CR123/CR123A, up to 6-8 months per Tedee; rechargeables only as offered by Tedee. Indoor only (10-40C); no weather rating is stated, so outdoor exposure is Unknown/not suitable. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Euro-profile cylinder with emergency double-clutch function and flat key; check protrusion, door swing and frame clearance",
+      "Tedee app for setup and virtual keys",
+      "Thread border router for Matter, or Tedee Bridge within about 2m for remote/cloud features",
+      "3x CR123/CR123A batteries"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our retrofit pick for double-clutch Euro cylinders",
+      "recommendation": "We recommend the GO where the cylinder check passes and you value keeping existing keys. We would replace the cylinder first, or choose a different lock type, if the emergency function or flat-key requirement fails.",
+      "bestFor": [
+        "Keeping existing Euro cylinder and keys",
+        "Matter over Thread without Bridge where a border router exists",
+        "Virtual keys and auto-lock in Tedee app"
+      ],
+      "notFor": [
+        "Cylinders without emergency function or non-flat keys",
+        "Outward doors with under 4cm axis-to-frame clearance",
+        "Remote/cloud control with no Bridge or Thread border router"
+      ]
+    },
+    "strengths": [
+      "Retrofit key-turner, no cylinder replacement where compatible",
+      "Matter over Thread stated by Tedee",
+      "Up to 6-8 months on 3x CR123 per Tedee",
+      "Physical key entry from outside retained"
+    ],
+    "considerations": [
+      "Earlier generation than GO2",
+      "Bridge needed for remote and cloud integrations",
+      "Indoor only; no IP rating stated"
+    ],
+    "faqs": [
+      {
+        "question": "Does it replace my cylinder?",
+        "answer": "No, where compatible it mounts over the existing Euro cylinder and inserted flat key; Tedee requires the emergency double-clutch function."
+      },
+      {
+        "question": "Does it need a hub?",
+        "answer": "Matter needs a Thread border router. Remote control and cloud platforms need the Tedee Bridge; local Bluetooth/app use does not."
+      },
+      {
+        "question": "What batteries does it use?",
+        "answer": "Three CR123/CR123A batteries, up to 6-8 months per Tedee; use only Tedee-offered rechargeables if recharging."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "GO / TLV2.0"
+      },
+      {
+        "label": "Door fit",
+        "value": "Euro-profile cylinder with double-clutch emergency function; flat key only"
+      },
+      {
+        "label": "Power",
+        "value": "3x CR123/CR123A, up to 6-8 months per Tedee"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Bluetooth; Matter over Thread; Bridge for remote/cloud"
+      },
+      {
+        "label": "Dimensions",
+        "value": "About 57-58mm diameter x 63-65mm; about 196g"
+      },
+      {
+        "label": "Environment",
+        "value": "10-40C, indoor only, max 65% humidity; IP rating Unknown/not stated"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Tedee GO official product page",
+        "url": "https://tedee.com/product/tedee-go-black-smart-lock/",
+        "official": true
+      },
+      {
+        "title": "Tedee GO official product information",
+        "url": "https://tedee.com/product-info/tedee-go-best-keyless-access/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://tedee.com/app/uploads/2023/03/GO-B-t-675x675.png",
+      "alt": "Tedee GO smart lock in black",
+      "sourceUrl": "https://tedee.com/product/tedee-go-black-smart-lock/"
+    }
+  },
+  {
+    "slug": "tedee-bridge",
+    "title": "Tedee Bridge",
+    "brandSlug": "tedee",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "Bridge (TBV1.0)",
+    "summary": "We recommend the Tedee Bridge as our pick to add remote control, notifications and cloud integrations to a compatible Tedee lock, because Tedee states it links the lock by Bluetooth to 2.4GHz Wi-Fi and enables Alexa, Google Assistant and 15+ systems. We would not buy it for a GO2 Z-Wave, which Tedee states is Z-Wave-only and incompatible with Bridge.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Bluetooth",
+      "Wi-Fi"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "This is a hub, not a lock: door thickness, backset and cylinder type are decided by the paired Tedee lock and remain mandatory. Tedee states Bridge connects to Tedee GO, PRO and Keypad by Bluetooth, should sit within 2m of the device and 1-10m from the Wi-Fi router, and uses 2.4GHz Wi-Fi. Choose the regional power-adapter version (Type C/E/F, Type G for UK/Ireland and similar, or other regional sets). It does not add Matter by itself and is incompatible with Tedee GO2 Z-Wave. Mains powered at 5V 300mA, indoor only 10-40C; no weather rating stated. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible Tedee GO/PRO/Keypad within about 2m",
+      "2.4GHz Wi-Fi network and Tedee app account",
+      "Correct regional plug adapter for your country",
+      "Indoor mains socket or micro-USB power (cable not included)"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for remote Tedee control",
+      "recommendation": "We recommend the Bridge where remote access and cloud integrations matter. We would skip it if Matter over Thread already covers your platform needs, and never pair it with GO2 Z-Wave.",
+      "bestFor": [
+        "Remote unlock and real-time activity logs",
+        "Alexa and Google Assistant voice control",
+        "Automatic firmware updates per Tedee"
+      ],
+      "notFor": [
+        "GO2 Z-Wave installations",
+        "Wrong regional plug version",
+        "Placement far from lock or on 5GHz-only Wi-Fi"
+      ]
+    },
+    "strengths": [
+      "Bluetooth-to-Wi-Fi link for Tedee devices",
+      "15+ cloud integrations stated by Tedee",
+      "Compact 64.5 x 63.5 x 28mm body"
+    ],
+    "considerations": [
+      "Needs mains power and 2.4GHz Wi-Fi",
+      "Optimal range is within 2m of lock",
+      "Indoor only"
+    ],
+    "faqs": [
+      {
+        "question": "Which locks does it work with?",
+        "answer": "Tedee lists GO, PRO and Keypad; GO2 Z-Wave is explicitly incompatible."
+      },
+      {
+        "question": "Does it enable voice control?",
+        "answer": "Yes, Tedee states Alexa and Google Assistant on compatible devices via Bridge."
+      },
+      {
+        "question": "Which plug version do I need?",
+        "answer": "The version for your region, for example Type G for the UK and Ireland or Type C/E/F for most of Europe."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "TBV1.0"
+      },
+      {
+        "label": "Connectivity",
+        "value": "BLE 5.0 to lock; 2.4GHz Wi-Fi to network"
+      },
+      {
+        "label": "Power",
+        "value": "5V 300mA, socket plug included or micro-USB"
+      },
+      {
+        "label": "Placement",
+        "value": "Within 2m of Tedee device; 1-10m from router"
+      },
+      {
+        "label": "Dimensions",
+        "value": "64.5 x 63.5 x 28mm; 51.6g"
+      },
+      {
+        "label": "Environment",
+        "value": "10-40C indoor only; IP rating Unknown/not stated"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Tedee Bridge official product page",
+        "url": "https://tedee.com/product/tedee-bridge/",
+        "official": true
+      },
+      {
+        "title": "Tedee official shop",
+        "url": "https://tedee.com/shop/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://tedee.com/app/uploads/2024/04/Bridge-CEF-675x506.jpg",
+      "alt": "Tedee Bridge with European power adapter",
+      "sourceUrl": "https://tedee.com/product/tedee-bridge/"
+    }
+  },
+  {
+    "slug": "tedee-keypad",
+    "title": "Tedee Keypad",
+    "brandSlug": "tedee",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "Keypad",
+    "summary": "We recommend the original Tedee Keypad only where its bell-button notifications matter, because Tedee states it gives PIN entry with up to 100 codes on three AAA batteries and can be installed outdoors. We would choose the Keypad PRO instead for most doors, since it adds fingerprint entry in a smaller body.",
+    "ecosystems": [],
+    "protocols": [
+      "Bluetooth"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "This is a controller, not a lock: the paired Tedee PRO/GO door thickness, backset and cylinder type remain mandatory and are decided by that lock. Tedee states the keypad pairs by Bluetooth, is installed outside up to about 2m from the lock, uses 5-8 digit PINs with up to 100 PINs, and is water-resistant for outdoor installation; no IP rating is stated in the sources checked, so the exact weather rating is Unknown. One keypad serves one lock in normal pairing; remote PIN management and notifications need a Tedee Bridge. Battery is 3x AAA; battery life for the exact unit is Unknown from official pages checked. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible Tedee PRO or GO smart lock within about 2m",
+      "Tedee app to set and manage PINs",
+      "Adhesive or screws for outdoor mounting surface",
+      "3x AAA batteries; Bridge for remote management/notifications"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "PIN entry where the bell button matters",
+      "recommendation": "We recommend it for PIN-only access and bell notifications on a compatible Tedee lock. We would choose Keypad PRO instead if fingerprint entry matters.",
+      "bestFor": [
+        "Up to 100 PINs, 5-8 digits",
+        "Bell button notifications",
+        "Backlit keypad and padlock button per Tedee"
+      ],
+      "notFor": [
+        "Fingerprint entry (choose Keypad PRO)",
+        "More than one lock per keypad",
+        "Assumed IP rating: Unknown/not stated"
+      ]
+    },
+    "strengths": [
+      "App-less PIN entry for guests",
+      "Outdoor installation stated by Tedee",
+      "Lock from outside with padlock button"
+    ],
+    "considerations": [
+      "Older, larger design than Keypad PRO",
+      "Remote features need Bridge",
+      "Exact IP rating and battery life Unknown"
+    ],
+    "faqs": [
+      {
+        "question": "How many PINs can it hold?",
+        "answer": "Tedee states up to 100 PINs of 5-8 digits."
+      },
+      {
+        "question": "Does it need a Bridge?",
+        "answer": "Local PIN entry works with the paired lock; remote management and notifications need Bridge."
+      },
+      {
+        "question": "Is it weatherproof?",
+        "answer": "Tedee states water-resistant and suitable outdoors, but no IP rating was stated in sources checked, so treat the rating as Unknown."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Access",
+        "value": "PIN 5-8 digits, up to 100 PINs"
+      },
+      {
+        "label": "Connectivity",
+        "value": "Bluetooth to paired Tedee lock, about 2m recommended"
+      },
+      {
+        "label": "Power",
+        "value": "3x AAA batteries; life Unknown"
+      },
+      {
+        "label": "Mounting",
+        "value": "Adhesive or screws, outdoors"
+      },
+      {
+        "label": "Weather rating",
+        "value": "Water-resistant per Tedee; IP rating Unknown"
+      },
+      {
+        "label": "Compatibility",
+        "value": "Tedee PRO/GO; Bridge for remote features"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Tedee Keypad official product information",
+        "url": "https://tedee.com/enau/product-info/keypad/",
+        "official": true
+      },
+      {
+        "title": "How Tedee Keypad works, official",
+        "url": "https://tedee.com/how-does-tedee-keypad-work/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://tedee.com/app/uploads/2023/03/GO-B-t-675x675.png",
+      "alt": "Tedee GO smart lock that the Tedee Keypad pairs with",
+      "sourceUrl": "https://tedee.com/how-does-tedee-keypad-work/"
+    }
+  },
+  {
+    "slug": "tedee-keypad-pro",
+    "title": "Tedee Keypad PRO",
+    "brandSlug": "tedee",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "Keypad PRO (TKV2.0)",
+    "summary": "We recommend the Tedee Keypad PRO as our pick for phone-free entry on a Tedee PRO or GO/GO2 door, because Tedee states up to 100 PINs and 100 fingerprints, outdoor installation, and 12+ months on four AAA batteries or wired power. We would choose the original Keypad instead only if bell-button notifications are essential.",
+    "ecosystems": [],
+    "protocols": [
+      "Bluetooth"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "This is a controller, not a lock: paired lock door thickness, backset and cylinder type remain mandatory. Tedee states compatibility with Tedee PRO and GO(2), Bluetooth BLE 5.2, recommended maximum 2m from lock and Bridge, and outdoor/rain-resistant installation; no IP rating is stated, so do not assume submersion or prolonged direct water exposure. With GO2 Z-Wave, Tedee states PIN entry up to 250 codes and no biometric access over Z-Wave. Remote PIN automation needs Bridge and a compatible platform. Power is 4x AAA (12+ months) or 5-24V DC wired input installed professionally. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible Tedee PRO, GO or GO2 (PIN-only with GO2 Z-Wave)",
+      "Mounting within about 2m of lock; adhesive pad or screws",
+      "4x AAA batteries or professional 5-24V DC wired supply",
+      "Tedee app/Portal for permissions; Bridge for remote automation"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for fingerprint or PIN entry",
+      "recommendation": "We recommend Keypad PRO for most Tedee doors needing outside keypad access. We would not rely on fingerprint with GO2 Z-Wave, where Tedee states biometrics are not supported over Z-Wave.",
+      "bestFor": [
+        "100 PINs and 100 fingerprints",
+        "Battery or wired power",
+        "Outdoor installation, slim 125mm body"
+      ],
+      "notFor": [
+        "Bell-button notifications (original Keypad only)",
+        "Fingerprint use with GO2 Z-Wave",
+        "Prolonged direct water exposure; IP rating Unknown"
+      ]
+    },
+    "strengths": [
+      "No PINs stored on device per Tedee",
+      "Lock from outside by button, with or without PIN",
+      "12+ months battery life stated"
+    ],
+    "considerations": [
+      "No backlit buttons or bell notifications",
+      "Wired power needs qualified installation",
+      "NFC unlocking not enabled in sources checked"
+    ],
+    "faqs": [
+      {
+        "question": "How many credentials?",
+        "answer": "Up to 100 PINs and 100 fingerprints on PRO/GO; GO2 Z-Wave supports up to 250 PIN codes and no biometrics over Z-Wave."
+      },
+      {
+        "question": "How is it powered?",
+        "answer": "Four AAA batteries for 12+ months, or a 5-24V DC wired input."
+      },
+      {
+        "question": "Can it go outdoors?",
+        "answer": "Yes, Tedee states outdoor/rain-resistant installation; no IP rating is stated, so avoid prolonged direct water exposure."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "TKV2.0"
+      },
+      {
+        "label": "Access",
+        "value": "100 PINs (5-8 digits) and 100 fingerprints"
+      },
+      {
+        "label": "Power",
+        "value": "4x AAA, 12+ months, or 5-24V DC 0.5A wired"
+      },
+      {
+        "label": "Connectivity",
+        "value": "BLE 5.2; recommended within 2m of lock/Bridge"
+      },
+      {
+        "label": "Dimensions",
+        "value": "125 x 33 x 23.5mm; 115g with batteries"
+      },
+      {
+        "label": "Environment",
+        "value": "Outdoor/rain-resistant; IP rating Unknown; -18 to 54C on included batteries"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Tedee Keypad PRO official product page",
+        "url": "https://tedee.com/product/tedee-keypad-pro-black/",
+        "official": true
+      },
+      {
+        "title": "Tedee Keypad PRO official knowledge base",
+        "url": "https://tedee.com/knowledge-base/tedee-keypad-pro/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://tedee.com/app/uploads/2024/12/PA-A-1-1-675x506.jpg",
+      "alt": "Tedee Keypad PRO in black",
+      "sourceUrl": "https://tedee.com/product/tedee-keypad-pro-black/"
+    }
+  },
+  {
+    "slug": "tedee-door-sensor",
+    "title": "Tedee Door Sensor",
+    "brandSlug": "tedee",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "Door Sensor (TDSV1.0)",
+    "summary": "We recommend the Tedee Door Sensor as our pick alongside a Tedee PRO, GO2 or GO where knowing open versus closed matters, because Tedee states it prevents locking on an open door, enables auto-lock on closing, and runs up to two years on a CR2032. We would not buy it as a standalone sensor for another platform; Tedee describes it working through the Tedee lock.",
+    "ecosystems": [],
+    "protocols": [
+      "Bluetooth"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "This is a sensor, not a lock: paired lock door thickness, backset and cylinder type remain mandatory. Tedee states Bluetooth operation with PRO, GO2 and GO, indoor installation on the inside of the door with sensor and magnet aligned, and calibration after fitting; rebated/non-rebated door type and opening direction affect placement. Remote live status needs the lock paired with a Wi-Fi Tedee Bridge. Battery is CR2032, up to 2 years. Indoor only; weather rating is not applicable/Unknown for outdoor use. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible Tedee PRO, GO2 or GO",
+      "Inside-door surfaces where sensor and magnet align; calibration in app",
+      "CR2032 battery included",
+      "Tedee Bridge for remote live status"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for true open/closed status",
+      "recommendation": "We recommend it where auto-lock must wait until the door is actually closed. We would skip it if you only need lock-state reporting.",
+      "bestFor": [
+        "Prevents locking on an open door",
+        "Auto-lock when door closes",
+        "Up to 2 years on CR2032 per Tedee"
+      ],
+      "notFor": [
+        "Standalone use with non-Tedee platforms: Unknown",
+        "Outdoor use",
+        "Doors where sensor and magnet cannot align"
+      ]
+    },
+    "strengths": [
+      "Open/closed status and activity log in app",
+      "Wireless adhesive installation",
+      "Low-battery indication at 15% per Tedee"
+    ],
+    "considerations": [
+      "Remote status needs Bridge",
+      "Placement depends on door construction",
+      "Indoor only"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a Bridge?",
+        "answer": "Local sync with the lock works without Bridge; remote live status needs a Wi-Fi-connected Bridge."
+      },
+      {
+        "question": "How long does the battery last?",
+        "answer": "Up to 2 years on the included CR2032 per Tedee."
+      },
+      {
+        "question": "Can it go outdoors?",
+        "answer": "No. Tedee states it is designed for indoor use."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "TDSV1.0"
+      },
+      {
+        "label": "Compatibility",
+        "value": "Tedee PRO, GO2 and GO over Bluetooth"
+      },
+      {
+        "label": "Power",
+        "value": "CR2032, up to 2 years"
+      },
+      {
+        "label": "Dimensions",
+        "value": "Sensor 30 x 64 x 14mm; magnet 17 x 64 x 7mm"
+      },
+      {
+        "label": "Mounting",
+        "value": "Adhesive pads inside door; calibration required"
+      },
+      {
+        "label": "Environment",
+        "value": "Indoor only, 5-50C; outdoor rating Unknown/not suitable"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Tedee Door Sensor official product information",
+        "url": "https://tedee.com/product-info/door-sensor/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://tedee.com/app/uploads/2025/04/M-ds-Hero-500x0-c-default.jpg",
+      "alt": "Tedee Door Sensor",
+      "sourceUrl": "https://tedee.com/product-info/door-sensor/"
+    }
+  },
+  {
+    "slug": "tedee-dry-contact",
+    "title": "Tedee Dry Contact",
+    "brandSlug": "tedee",
+    "productTypeSlug": "home-automation-device",
+    "modelNumber": "Dry Contact",
+    "summary": "We recommend the Tedee Dry Contact as our pick for wiring a Tedee PRO or GO2 into switches, alarms or legacy controllers, because Tedee states two normally-open inputs and outputs, Bluetooth control without Bridge or internet, and professional installation. We would choose Bridge instead for app-remote and cloud-platform control.",
+    "ecosystems": [],
+    "protocols": [
+      "Bluetooth",
+      "Wired dry contact"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "This is a wired module, not a lock: paired lock door thickness, backset and cylinder type remain mandatory. Tedee states one module controls one Tedee PRO or GO/GO2, must be permanently installed within Bluetooth range, needs the Tedee app and owner/admin account for setup, and is intended for professional installation. Supply is 6-60V DC with no adapter included; never connect directly to mains 230V/110V. It does not work with GO2 Z-Wave. No battery; weather/IP rating Unknown, so enclosure and location must be confirmed by the installer. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "One compatible Tedee PRO or GO/GO2 within Bluetooth range",
+      "Professional installer and 6-60V DC supply (adapter not included)",
+      "Wired controller/switch with compatible dry-contact outputs",
+      "Tedee app owner/admin account for pairing and configuration"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for wired local control",
+      "recommendation": "We recommend it for local wired integrations where cloud control is not wanted. We would not use it as a substitute for Bridge remote access.",
+      "bestFor": [
+        "Local control without internet or Bridge",
+        "Two inputs and two outputs",
+        "Status and attention outputs per Tedee"
+      ],
+      "notFor": [
+        "GO2 Z-Wave",
+        "Direct mains connection",
+        "DIY electrical work without competence"
+      ]
+    },
+    "strengths": [
+      "Matchbox-sized 44.5 x 57.5 x 16mm module",
+      "BLE 5.2 link to lock",
+      "Works with switches, alarms and legacy systems"
+    ],
+    "considerations": [
+      "Professional installation intended",
+      "One lock per module",
+      "IP rating Unknown"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need a Bridge?",
+        "answer": "No. Tedee states it works independently; Bridge remains optional for remote features."
+      },
+      {
+        "question": "How many locks can it control?",
+        "answer": "One Tedee PRO or GO/GO2 per module."
+      },
+      {
+        "question": "What power does it need?",
+        "answer": "6-60V DC, adapter not included; never connect it directly to mains."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Inputs/outputs",
+        "value": "2 normally-open inputs; 2 normally-open outputs"
+      },
+      {
+        "label": "Power",
+        "value": "6-60V DC; no adapter included"
+      },
+      {
+        "label": "Connectivity",
+        "value": "BLE 5.2 to one Tedee lock"
+      },
+      {
+        "label": "Dimensions",
+        "value": "44.5 x 57.5 x 16mm"
+      },
+      {
+        "label": "Environment",
+        "value": "0-60C, 0-90% humidity; IP rating Unknown"
+      },
+      {
+        "label": "Installation",
+        "value": "Professional installation intended"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Tedee Dry Contact official product information",
+        "url": "https://tedee.com/product-info/tedee-dry-contact/",
+        "official": true
+      },
+      {
+        "title": "Introducing Tedee Dry Contact, official",
+        "url": "https://tedee.com/introducing-tedee-dry-contact-a-new-way-to-connect-smart-locks/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://tedee.com/app/uploads/2024/05/TedeeDryContact-450x0-c-default.png",
+      "alt": "Tedee Dry Contact wired module",
+      "sourceUrl": "https://tedee.com/product-info/tedee-dry-contact/"
+    }
+  },
+  {
+    "slug": "tedee-blebox-relay-module",
+    "title": "BleBox Relay Module (Tedee)",
+    "brandSlug": "tedee",
+    "productTypeSlug": "home-automation-device",
+    "modelNumber": "BleBox relay module",
+    "summary": "We recommend the BleBox relay module sold by Tedee as our pick for adding Tedee-app unlocking to a shared entrance, garage door or gate relay, because Tedee states app control, activity logs and access permissions over Wi-Fi. We would not fit it without permission for shared infrastructure and a professional check of relay wiring and load.",
+    "ecosystems": [],
+    "protocols": [
+      "Wi-Fi"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "This is a relay module, not a door lock: any associated door thickness, backset and cylinder type remain mandatory for that door's lock, and the gate/garage controller's wiring and load limits are decisive. Tedee states installation inside the relay controller, continuous Wi-Fi access, professional installation recommended, and permission needed for shared infrastructure. Electrical limits stated are 12-24V AC/DC supply, one relay output, max 6A at 24V AC/DC, three logical inputs, IP20. IP20 means indoor/enclosed use only; outdoor weather rating beyond that is Unknown/not suitable. Regional electrical rules apply. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Compatible analogue relay controller for entrance, gate or garage",
+      "Professional installer; permission for shared infrastructure",
+      "Continuous Wi-Fi coverage at controller",
+      "12-24V AC/DC supply within stated load limits"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for shared-entrance relay control",
+      "recommendation": "We recommend it where the relay controller and permissions check out. We would choose a purpose-built gate controller instead if wiring, load or Wi-Fi coverage is uncertain.",
+      "bestFor": [
+        "Tedee app unlocking for shared entrances",
+        "Activity logs and access permissions",
+        "Compact 39 x 39 x 22mm module"
+      ],
+      "notFor": [
+        "Loads above 6A at 24V",
+        "Outdoor unenclosed mounting (IP20)",
+        "Shared infrastructure without permission"
+      ]
+    },
+    "strengths": [
+      "Wi-Fi control via Tedee app",
+      "Galvanic optical isolation stated",
+      "NC/NO relay output"
+    ],
+    "considerations": [
+      "Professional installation recommended",
+      "Needs continuous Wi-Fi",
+      "IP20 only"
+    ],
+    "faqs": [
+      {
+        "question": "What does it control?",
+        "answer": "Analogue relay mechanisms such as shared entrances, garage doors and gates, via the Tedee app."
+      },
+      {
+        "question": "Does it need Wi-Fi?",
+        "answer": "Yes, Tedee states it requires access to a Wi-Fi network at the controller."
+      },
+      {
+        "question": "Can it go outdoors?",
+        "answer": "It is IP20, so it belongs inside a suitable enclosed controller; do not expose it to weather."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Supply",
+        "value": "12-24V AC/DC, under 1W"
+      },
+      {
+        "label": "Output",
+        "value": "1 relay NC/NO, max 6A 24V AC/DC, 144VA/W"
+      },
+      {
+        "label": "Inputs",
+        "value": "3 logical inputs, closed to COM"
+      },
+      {
+        "label": "Connectivity",
+        "value": "2.4GHz Wi-Fi, encrypted bidirectional"
+      },
+      {
+        "label": "Dimensions",
+        "value": "39 x 39 x 22mm"
+      },
+      {
+        "label": "Protection",
+        "value": "IP20; outdoor rating Unknown/not suitable"
+      }
+    ],
+    "sources": [
+      {
+        "title": "BleBox relay module official Tedee product page",
+        "url": "https://tedee.com/product/tedee-relay-module/",
+        "official": true
+      },
+      {
+        "title": "Tedee official shop",
+        "url": "https://tedee.com/shop/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://tedee.com/app/uploads/2024/04/Relay-675x506.jpg",
+      "alt": "BleBox relay module sold by Tedee",
+      "sourceUrl": "https://tedee.com/product/tedee-relay-module/"
+    }
+  },
+  {
+    "slug": "tedee-pro-adapter",
+    "title": "Adapter for Tedee PRO",
+    "brandSlug": "tedee",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "Adapter for Tedee PRO",
+    "summary": "We recommend the Adapter for Tedee PRO only as the exact-standard accessory Tedee specifies for your hardware, because Tedee states Euro and Nordic variants with different cylinder and escutcheon requirements. We would not buy it as a generic adapter; the wrong standard will not make a PRO fit.",
+    "ecosystems": [],
+    "protocols": [],
+    "countriesAvailable": [],
+    "compatibilityNotes": "This accessory does not lock a door by itself: Tedee PRO door thickness, backset/cylinder type and hardware standard are mandatory. For the Euro adapter Tedee states the existing cylinder must have the emergency double-clutch function, protrude at least 2mm from door or escutcheon, and the installation key must be cut and shortened per the manual by a locksmith. For Nordic, it fits Scandinavian locks and replaces a separate key escutcheon that must not be part of the handle backplate. Choose exact standard and colour; regional hardware standards differ. No battery, radio or weather rating applies to the adapter itself; those belong to the PRO lock. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Tedee PRO smart lock",
+      "Exact Euro or Nordic standard confirmed against your hardware",
+      "Euro: double-clutch cylinder protruding at least 2mm and shortened key",
+      "Nordic: Scandinavian lock with separate escutcheon"
+    ],
+    "verdict": {
+      "stance": "neutral",
+      "headline": "Buy only the exact standard",
+      "recommendation": "We recommend it only when Tedee's standard matches your door hardware exactly. We would confirm with photos/support or a locksmith before ordering if the standard is uncertain.",
+      "bestFor": [
+        "Keep existing cylinder with Euro adapter",
+        "Nordic fit for Scandinavian locks",
+        "Colour choices per Tedee shop"
+      ],
+      "notFor": [
+        "Generic or wrong-standard use",
+        "Euro cylinders without double-clutch or 2mm protrusion",
+        "Nordic escutcheons combined with handle backplate"
+      ]
+    },
+    "strengths": [
+      "Purpose-made PRO mounting hardware",
+      "Manuals for Euro and Nordic installation",
+      "No electronics to maintain"
+    ],
+    "considerations": [
+      "Key shortening needed for Euro fit",
+      "Exact standard/colour must match",
+      "Not a standalone lock"
+    ],
+    "faqs": [
+      {
+        "question": "Is it a lock?",
+        "answer": "No. It is mounting hardware for a Tedee PRO; the PRO provides locking, battery and radio."
+      },
+      {
+        "question": "Euro or Nordic?",
+        "answer": "Euro for compatible Euro cylinders; Nordic for Scandinavian locks with a separate escutcheon."
+      },
+      {
+        "question": "Does the key need modification?",
+        "answer": "For Euro installation Tedee states the installation key must be cut and shortened according to the manual."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Variants",
+        "value": "Euro and Nordic; graphite/silver options per Tedee"
+      },
+      {
+        "label": "Euro requirement",
+        "value": "Double-clutch cylinder, at least 2mm protrusion, shortened key"
+      },
+      {
+        "label": "Nordic requirement",
+        "value": "Scandinavian lock, separate key escutcheon"
+      },
+      {
+        "label": "Power/radio",
+        "value": "None in adapter; from Tedee PRO"
+      },
+      {
+        "label": "Weather rating",
+        "value": "Unknown/not applicable to adapter alone"
+      },
+      {
+        "label": "Compatibility",
+        "value": "Tedee PRO only"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Adapter for Tedee PRO official product page",
+        "url": "https://tedee.com/product/adapter/",
+        "official": true
+      },
+      {
+        "title": "Tedee official shop",
+        "url": "https://tedee.com/shop/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://tedee.com/app/uploads/2021/07/Adapter.webp",
+      "alt": "Adapter for Tedee PRO",
+      "sourceUrl": "https://tedee.com/product/adapter/"
+    }
+  },
+  {
+    "slug": "tedee-bar",
+    "title": "Tedee Bar",
+    "brandSlug": "tedee",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "Tedee bar",
+    "summary": "We recommend the Tedee Bar only where Tedee specifies this key adapter for your GO installation, because Tedee describes it simply as a key adapter allowing Tedee GO installation on a compatible cylinder. We would not treat it as a universal fix for an incompatible cylinder.",
+    "ecosystems": [],
+    "protocols": [],
+    "countriesAvailable": [],
+    "compatibilityNotes": "This accessory does not lock a door by itself: GO door thickness, backset/cylinder type, emergency double-clutch function and flat-key requirements remain mandatory. Tedee's shop page gives no dimensions, material or full compatibility list for the Bar, so exact fit for a named cylinder is Unknown until confirmed with Tedee or the GO manual for your regional hardware. No battery, radio or weather rating applies to the bar itself. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Tedee GO on a cylinder Tedee confirms as compatible",
+      "Emergency double-clutch Euro cylinder and flat key for GO",
+      "Confirmation of exact adapter need before ordering"
+    ],
+    "verdict": {
+      "stance": "neutral",
+      "headline": "Exact-fit accessory only",
+      "recommendation": "We recommend it only as the specified adapter for a confirmed GO installation. We would replace an incompatible cylinder instead of expecting the Bar to cure it.",
+      "bestFor": [
+        "Enables specified GO installations",
+        "Simple passive adapter",
+        "No battery or radio"
+      ],
+      "notFor": [
+        "Universal cylinder compatibility: Unknown",
+        "Cylinders without emergency function",
+        "Standalone locking"
+      ]
+    },
+    "strengths": [
+      "Purpose-made Tedee key adapter",
+      "No electronics",
+      "Works within GO retrofit system"
+    ],
+    "considerations": [
+      "Official page gives minimal specifications",
+      "Exact dimensions/material Unknown",
+      "Not a standalone lock"
+    ],
+    "faqs": [
+      {
+        "question": "Is it a lock?",
+        "answer": "No. It is a key adapter for installing a Tedee GO on a compatible cylinder."
+      },
+      {
+        "question": "Will it fit my cylinder?",
+        "answer": "Unknown until Tedee confirms your exact cylinder; GO still needs a double-clutch Euro cylinder and flat key."
+      },
+      {
+        "question": "Does it need power?",
+        "answer": "No. Power and radio are in the GO lock."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Function",
+        "value": "Key adapter for Tedee GO installation"
+      },
+      {
+        "label": "Compatibility",
+        "value": "Compatible cylinder only; exact list Unknown"
+      },
+      {
+        "label": "Power/radio",
+        "value": "None in adapter; from Tedee GO"
+      },
+      {
+        "label": "Dimensions/material",
+        "value": "Unknown from official shop page"
+      },
+      {
+        "label": "Weather rating",
+        "value": "Unknown/not applicable to adapter alone"
+      },
+      {
+        "label": "Door checks",
+        "value": "Cylinder type, protrusion and emergency function mandatory"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Tedee Bar official product page",
+        "url": "https://tedee.com/product/tedee-bar/",
+        "official": true
+      },
+      {
+        "title": "Tedee official shop",
+        "url": "https://tedee.com/shop/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://tedee.com/app/uploads/2023/03/GO-B-t-675x675.png",
+      "alt": "Tedee GO smart lock that the Tedee Bar adapts",
+      "sourceUrl": "https://tedee.com/product/tedee-bar/"
+    }
+  },
+  {
+    "slug": "tedee-go2-z-wave",
+    "title": "Tedee GO2 Z-Wave",
+    "brandSlug": "tedee",
+    "productTypeSlug": "smart-lock",
+    "modelNumber": "GO2 Z-Wave",
+    "summary": "We recommend the Tedee GO2 Z-Wave as our pick for a European-frequency Z-Wave alarm or smart-home installation, because Tedee states S2 Access Control, SmartStart, Z-Wave Long Range and Keypad PRO PIN entry up to 250 codes. We would choose the standard GO2 instead if you want the Tedee app, Matter, Bridge, Door Sensor or Dry Contact, which Tedee states this model does not support.",
+    "ecosystems": [
+      "z-wave"
+    ],
+    "protocols": [
+      "Z-Wave",
+      "Z-Wave Long Range",
+      "Bluetooth (firmware setup only)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Door thickness, backset and cylinder type are mandatory: Tedee states it fits existing double-clutch Euro-profile cylinders and Tedee-ready cylinders/shafts, with Scandinavian and Deadbolt adapters available. Regional model is decisive: European Z-Wave frequency 868.4/869.85MHz for EU/UK/CEPT and selected other markets, with an S2 Access Control-compatible controller; it will not join a different regional Z-Wave network. No Tedee app daily control, Matter, Bridge, Door Sensor or Dry Contact. Keypad PRO gives PIN only, no biometrics over Z-Wave. Power is 3x CR123A; battery life and IP/weather rating for this variant are Unknown from the official page checked, and the lock sits indoors. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "S2 Access Control Z-Wave controller on European frequency plan",
+      "Double-clutch Euro cylinder or correct Tedee adapter",
+      "Professional installer network purchase/installation route per Tedee",
+      "3x CR123A batteries; Keypad PRO optional for PIN entry"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for European Z-Wave systems",
+      "recommendation": "We recommend it where a European-frequency Z-Wave controller already runs the building. We would choose standard GO2 for Tedee-app, Matter or Bridge features.",
+      "bestFor": [
+        "Local Z-Wave and Long Range control",
+        "S2 Access Control and SmartStart",
+        "Up to 250 Keypad PRO PIN codes"
+      ],
+      "notFor": [
+        "Non-European Z-Wave regions",
+        "Tedee app, Matter or Bridge expectations",
+        "Biometric entry over Z-Wave"
+      ]
+    },
+    "strengths": [
+      "Standard Z-Wave end node",
+      "Retrofit Euro-cylinder mechanics",
+      "No cloud account needed for daily control per Tedee"
+    ],
+    "considerations": [
+      "Installer-network availability",
+      "Battery life and IP rating Unknown",
+      "Incompatible with several Tedee accessories"
+    ],
+    "faqs": [
+      {
+        "question": "Does it work with the Tedee app?",
+        "answer": "Only temporarily for Bluetooth firmware updates; daily control is through your Z-Wave system."
+      },
+      {
+        "question": "Does it work with Matter or Bridge?",
+        "answer": "No. Tedee states it is Z-Wave-only and incompatible with Matter, Bridge, Door Sensor and Dry Contact."
+      },
+      {
+        "question": "Which region is it for?",
+        "answer": "European Z-Wave frequency 868.4/869.85MHz, covering EU, UK and wider CEPT plus selected markets."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Radio",
+        "value": "Z-Wave and Z-Wave Long Range, 868.4/869.85MHz European plan"
+      },
+      {
+        "label": "Security",
+        "value": "S2 Access Control, SmartStart"
+      },
+      {
+        "label": "Door fit",
+        "value": "Double-clutch Euro cylinder; Scandinavian/Deadbolt adapters available"
+      },
+      {
+        "label": "Power",
+        "value": "3x CR123A; battery life Unknown"
+      },
+      {
+        "label": "Access",
+        "value": "Z-Wave controller; Keypad PRO PIN up to 250, no biometrics"
+      },
+      {
+        "label": "Weather rating",
+        "value": "Unknown/not stated; indoor lock body"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Tedee GO2 Z-Wave official product information",
+        "url": "https://tedee.com/product-info/tedee-go2-z-wave/",
+        "official": true
+      },
+      {
+        "title": "Tedee official integrations",
+        "url": "https://tedee.com/smart-home-integrations/",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://tedee.com/app/uploads/2026/08/TZW_ProductInfo-1-500x0-c-default.png",
+      "alt": "Tedee GO2 Z-Wave smart lock",
+      "sourceUrl": "https://tedee.com/product-info/tedee-go2-z-wave/"
+    }
+  }
+]

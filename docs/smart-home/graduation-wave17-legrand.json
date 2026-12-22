@@ -1,0 +1,1818 @@
+[
+  {
+    "slug": "legrand-arteor-netatmo-gateway",
+    "title": "Legrand Arteor with Netatmo Gateway",
+    "brandSlug": "legrand",
+    "productTypeSlug": "smart-hub",
+    "modelNumber": "Arteor Gateway",
+    "summary": "We recommend the Legrand Arteor with Netatmo Gateway with conditions — our pick to start an Arteor with netatmo system — because Legrand states the gateway kit is essential to start, creates the Zigbee 2.4 GHz radio network, connects to home Wi-Fi and enables Home + Control app and voice control. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "apple-home"
+    ],
+    "protocols": [
+      "Zigbee 2.4 GHz",
+      "Wi-Fi"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Arteor/CX3 with Netatmo items communicate by Zigbee 2.4 GHz and need a Legrand with Netatmo gateway/starter pack connected to home Wi-Fi for the Home + Control app and voice assistants; wireless switches alone do not create the network. Wired switches, sockets, micromodules and DIN-rail CX3/meter items are electrician work in the wall box or distribution board, with neutral/load/voltage checks per exact catalogue number and regional socket standard. Smarther/Classe items have their own app/door-entry system requirements and are not interchangeable with Arteor wiring devices. Third-party Zigbee compatibility beyond the Legrand with Netatmo system is Unknown — do not assume it pairs with a generic Zigbee hub. Exact model: Arteor Gateway. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Legrand with Netatmo gateway/starter pack on home Wi-Fi + Home + Control app, where the product requires it",
+      "Qualified electrician for wired switches/sockets/micromodules and all distribution-board (CX3/meter) work",
+      "Exact catalogue number, regional socket standard, neutral availability, load rating and voltage/frequency confirmed"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick to start an Arteor with Netatmo system",
+      "recommendation": "We recommend the Legrand Arteor with Netatmo Gateway where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "Creates Zigbee network + Wi-Fi link",
+        "Home + Control app control",
+        "Voice via Alexa/Google/Apple Siri stated"
+      ],
+      "notFor": [
+        "Using Arteor devices without a gateway",
+        "Generic Zigbee hub substitution",
+        "Homes without Wi-Fi at the gateway point"
+      ]
+    },
+    "strengths": [
+      "Creates Zigbee network + Wi-Fi link",
+      "Home + Control app control",
+      "Voice via Alexa/Google/Apple Siri stated"
+    ],
+    "considerations": [
+      "Using Arteor devices without a gateway",
+      "Generic Zigbee hub substitution",
+      "Homes without Wi-Fi at the gateway point"
+    ],
+    "faqs": [
+      {
+        "question": "Can I use my existing Zigbee hub instead?",
+        "answer": "Unknown and not stated by Legrand; we would use the Legrand gateway the system is designed around."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of Legrand with Netatmo (Arteor / CX3 / Smarther / Classe, exact range per product), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Arteor Gateway"
+      },
+      {
+        "label": "System",
+        "value": "Legrand with Netatmo (Arteor / CX3 / Smarther / Classe, exact range per product)"
+      },
+      {
+        "label": "Protocol",
+        "value": "Zigbee 2.4 GHz, Wi-Fi"
+      },
+      {
+        "label": "Radio",
+        "value": "Zigbee 2.4 GHz network creation"
+      },
+      {
+        "label": "Network",
+        "value": "Home Wi-Fi connection"
+      },
+      {
+        "label": "App",
+        "value": "Home + Control"
+      },
+      {
+        "label": "Kit",
+        "value": "Gateway + Home/Away master switch in gateway kit"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Legrand Arteor with Netatmo official range page",
+        "url": "https://www.legrand.co.za/arteor-netatmo-connected-switches-sockets.html",
+        "official": true
+      },
+      {
+        "title": "Legrand smart electrical panel official page",
+        "url": "https://www.legrand.ae/en/products/smart-electrical-panel",
+        "official": true
+      },
+      {
+        "title": "Legrand Eliot connected home official page",
+        "url": "https://www.legrand.com/en/group/eliot-connected-devices-program/experiencing-connected-home",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.legrand.co.za/custom-content/uploads/2019/09/gateway1.jpg",
+      "alt": "Legrand Arteor with Netatmo gateway (official range image)",
+      "sourceUrl": "https://www.legrand.co.za/arteor-netatmo-connected-switches-sockets.html"
+    }
+  },
+  {
+    "slug": "legrand-arteor-netatmo-connected-socket-outlet",
+    "title": "Legrand Arteor with Netatmo Connected Socket Outlet",
+    "brandSlug": "legrand",
+    "productTypeSlug": "smart-plug",
+    "modelNumber": "Arteor Connected Socket",
+    "summary": "We recommend the Legrand Arteor with Netatmo Connected Socket Outlet with conditions — we recommend it for remote socket control with metering — because Legrand states connected socket outlets remotely control appliances, measure instantaneous consumption, monitor daily/monthly consumption and send smart notifications. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "apple-home"
+    ],
+    "protocols": [
+      "Zigbee 2.4 GHz"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Arteor/CX3 with Netatmo items communicate by Zigbee 2.4 GHz and need a Legrand with Netatmo gateway/starter pack connected to home Wi-Fi for the Home + Control app and voice assistants; wireless switches alone do not create the network. Wired switches, sockets, micromodules and DIN-rail CX3/meter items are electrician work in the wall box or distribution board, with neutral/load/voltage checks per exact catalogue number and regional socket standard. Smarther/Classe items have their own app/door-entry system requirements and are not interchangeable with Arteor wiring devices. Third-party Zigbee compatibility beyond the Legrand with Netatmo system is Unknown — do not assume it pairs with a generic Zigbee hub. Exact model: Arteor Connected Socket. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Legrand with Netatmo gateway/starter pack on home Wi-Fi + Home + Control app, where the product requires it",
+      "Qualified electrician for wired switches/sockets/micromodules and all distribution-board (CX3/meter) work",
+      "Exact catalogue number, regional socket standard, neutral availability, load rating and voltage/frequency confirmed"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend it for remote socket control with metering",
+      "recommendation": "We recommend the Legrand Arteor with Netatmo Connected Socket Outlet where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "Remote appliance control",
+        "Instant/daily/monthly consumption",
+        "Power-failure/app alerts stated"
+      ],
+      "notFor": [
+        "Regional socket mismatch",
+        "Loads beyond exact rating",
+        "Use without gateway"
+      ]
+    },
+    "strengths": [
+      "Remote appliance control",
+      "Instant/daily/monthly consumption",
+      "Power-failure/app alerts stated"
+    ],
+    "considerations": [
+      "Regional socket mismatch",
+      "Loads beyond exact rating",
+      "Use without gateway"
+    ],
+    "faqs": [
+      {
+        "question": "Does it work if Wi-Fi drops?",
+        "answer": "Local wall control remains, but app/voice remote control needs the gateway and home network."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of Legrand with Netatmo (Arteor / CX3 / Smarther / Classe, exact range per product), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Arteor Connected Socket"
+      },
+      {
+        "label": "System",
+        "value": "Legrand with Netatmo (Arteor / CX3 / Smarther / Classe, exact range per product)"
+      },
+      {
+        "label": "Protocol",
+        "value": "Zigbee 2.4 GHz"
+      },
+      {
+        "label": "Measurement",
+        "value": "Instantaneous, daily and monthly consumption"
+      },
+      {
+        "label": "Control",
+        "value": "App, voice via gateway, schedules/scenarios"
+      },
+      {
+        "label": "Format",
+        "value": "Arteor regional socket standard — confirm"
+      },
+      {
+        "label": "Load rating",
+        "value": "Per exact catalogue number — confirm"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Legrand Arteor with Netatmo official range page",
+        "url": "https://www.legrand.co.za/arteor-netatmo-connected-switches-sockets.html",
+        "official": true
+      },
+      {
+        "title": "Legrand smart electrical panel official page",
+        "url": "https://www.legrand.ae/en/products/smart-electrical-panel",
+        "official": true
+      },
+      {
+        "title": "Legrand Eliot connected home official page",
+        "url": "https://www.legrand.com/en/group/eliot-connected-devices-program/experiencing-connected-home",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.legrand.co.za/custom-content/uploads/2019/09/alerts-control-power-outlets.jpg",
+      "alt": "Legrand Arteor with Netatmo connected socket outlet control (official range image, illustrative)",
+      "sourceUrl": "https://www.legrand.co.za/arteor-netatmo-connected-switches-sockets.html"
+    }
+  },
+  {
+    "slug": "legrand-arteor-netatmo-connected-micromodule-switch",
+    "title": "Legrand Arteor with Netatmo Connected Micromodule Switch",
+    "brandSlug": "legrand",
+    "productTypeSlug": "smart-switch",
+    "modelNumber": "Arteor Micromodule",
+    "summary": "We recommend the Legrand Arteor with Netatmo Connected Micromodule Switch with conditions — our pick to connect an existing light circuit — because the basic listing describes a micromodule that connects a conventional light circuit in a ceiling box, keeping existing switches while adding Arteor with Netatmo app/voice control via the gateway. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "apple-home"
+    ],
+    "protocols": [
+      "Zigbee 2.4 GHz"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Arteor/CX3 with Netatmo items communicate by Zigbee 2.4 GHz and need a Legrand with Netatmo gateway/starter pack connected to home Wi-Fi for the Home + Control app and voice assistants; wireless switches alone do not create the network. Wired switches, sockets, micromodules and DIN-rail CX3/meter items are electrician work in the wall box or distribution board, with neutral/load/voltage checks per exact catalogue number and regional socket standard. Smarther/Classe items have their own app/door-entry system requirements and are not interchangeable with Arteor wiring devices. Third-party Zigbee compatibility beyond the Legrand with Netatmo system is Unknown — do not assume it pairs with a generic Zigbee hub. Exact model: Arteor Micromodule. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Legrand with Netatmo gateway/starter pack on home Wi-Fi + Home + Control app, where the product requires it",
+      "Qualified electrician for wired switches/sockets/micromodules and all distribution-board (CX3/meter) work",
+      "Exact catalogue number, regional socket standard, neutral availability, load rating and voltage/frequency confirmed"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick to connect an existing light circuit",
+      "recommendation": "We recommend the Legrand Arteor with Netatmo Connected Micromodule Switch where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "Keeps conventional switch appearance",
+        "Ceiling-box installation",
+        "App/voice/scenario control via gateway"
+      ],
+      "notFor": [
+        "Boxes without space/neutral as required",
+        "DIY mains wiring",
+        "Dimming expectations for a switch module"
+      ]
+    },
+    "strengths": [
+      "Keeps conventional switch appearance",
+      "Ceiling-box installation",
+      "App/voice/scenario control via gateway"
+    ],
+    "considerations": [
+      "Boxes without space/neutral as required",
+      "DIY mains wiring",
+      "Dimming expectations for a switch module"
+    ],
+    "faqs": [
+      {
+        "question": "Do I keep my existing switch?",
+        "answer": "That is the point of a micromodule, subject to box space and wiring checks by an electrician."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of Legrand with Netatmo (Arteor / CX3 / Smarther / Classe, exact range per product), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Arteor Micromodule"
+      },
+      {
+        "label": "System",
+        "value": "Legrand with Netatmo (Arteor / CX3 / Smarther / Classe, exact range per product)"
+      },
+      {
+        "label": "Protocol",
+        "value": "Zigbee 2.4 GHz"
+      },
+      {
+        "label": "Mounting",
+        "value": "Ceiling box micromodule"
+      },
+      {
+        "label": "Function",
+        "value": "Connected switching of conventional light circuit"
+      },
+      {
+        "label": "Gateway",
+        "value": "Legrand with Netatmo gateway required"
+      },
+      {
+        "label": "Load/neutral",
+        "value": "Per exact catalogue number — confirm"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Legrand Arteor with Netatmo official range page",
+        "url": "https://www.legrand.co.za/arteor-netatmo-connected-switches-sockets.html",
+        "official": true
+      },
+      {
+        "title": "Legrand smart electrical panel official page",
+        "url": "https://www.legrand.ae/en/products/smart-electrical-panel",
+        "official": true
+      },
+      {
+        "title": "Legrand Eliot connected home official page",
+        "url": "https://www.legrand.com/en/group/eliot-connected-devices-program/experiencing-connected-home",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.legrand.co.za/custom-content/uploads/2019/09/connected-switch.png",
+      "alt": "Legrand Arteor with Netatmo connected switch (official range image)",
+      "sourceUrl": "https://www.legrand.co.za/arteor-netatmo-connected-switches-sockets.html"
+    }
+  },
+  {
+    "slug": "legrand-arteor-netatmo-connected-shutter-switch",
+    "title": "Legrand Arteor with Netatmo Connected Shutter Switch",
+    "brandSlug": "legrand",
+    "productTypeSlug": "home-automation-device",
+    "modelNumber": "Arteor Shutter Switch",
+    "summary": "We recommend the Legrand Arteor with Netatmo Connected Shutter Switch with conditions — we recommend it for wired roller-blind control — because Legrand states connected switches control curtains and roller blinds locally or remotely, and the basic listing adds stop and level control for the wired shutter switch. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "apple-home"
+    ],
+    "protocols": [
+      "Zigbee 2.4 GHz"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Arteor/CX3 with Netatmo items communicate by Zigbee 2.4 GHz and need a Legrand with Netatmo gateway/starter pack connected to home Wi-Fi for the Home + Control app and voice assistants; wireless switches alone do not create the network. Wired switches, sockets, micromodules and DIN-rail CX3/meter items are electrician work in the wall box or distribution board, with neutral/load/voltage checks per exact catalogue number and regional socket standard. Smarther/Classe items have their own app/door-entry system requirements and are not interchangeable with Arteor wiring devices. Third-party Zigbee compatibility beyond the Legrand with Netatmo system is Unknown — do not assume it pairs with a generic Zigbee hub. Exact model: Arteor Shutter Switch. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Legrand with Netatmo gateway/starter pack on home Wi-Fi + Home + Control app, where the product requires it",
+      "Qualified electrician for wired switches/sockets/micromodules and all distribution-board (CX3/meter) work",
+      "Exact catalogue number, regional socket standard, neutral availability, load rating and voltage/frequency confirmed"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend it for wired roller-blind control",
+      "recommendation": "We recommend the Legrand Arteor with Netatmo Connected Shutter Switch where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "Local + remote blind control",
+        "Stop and level control",
+        "Group/scenario shading via app"
+      ],
+      "notFor": [
+        "Motors beyond exact rating",
+        "DIY motor wiring",
+        "Wireless-only installations"
+      ]
+    },
+    "strengths": [
+      "Local + remote blind control",
+      "Stop and level control",
+      "Group/scenario shading via app"
+    ],
+    "considerations": [
+      "Motors beyond exact rating",
+      "DIY motor wiring",
+      "Wireless-only installations"
+    ],
+    "faqs": [
+      {
+        "question": "Can a wireless switch control it too?",
+        "answer": "Yes, Legrand wireless shutter switches are made to control connected shutter switches and groups."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of Legrand with Netatmo (Arteor / CX3 / Smarther / Classe, exact range per product), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Arteor Shutter Switch"
+      },
+      {
+        "label": "System",
+        "value": "Legrand with Netatmo (Arteor / CX3 / Smarther / Classe, exact range per product)"
+      },
+      {
+        "label": "Protocol",
+        "value": "Zigbee 2.4 GHz"
+      },
+      {
+        "label": "Function",
+        "value": "Wired curtain/roller-blind switch"
+      },
+      {
+        "label": "Control",
+        "value": "Local, app, voice via gateway"
+      },
+      {
+        "label": "Extras",
+        "value": "Stop and level control (basic listing)"
+      },
+      {
+        "label": "Motor rating",
+        "value": "Per exact catalogue number — confirm"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Legrand Arteor with Netatmo official range page",
+        "url": "https://www.legrand.co.za/arteor-netatmo-connected-switches-sockets.html",
+        "official": true
+      },
+      {
+        "title": "Legrand smart electrical panel official page",
+        "url": "https://www.legrand.ae/en/products/smart-electrical-panel",
+        "official": true
+      },
+      {
+        "title": "Legrand Eliot connected home official page",
+        "url": "https://www.legrand.com/en/group/eliot-connected-devices-program/experiencing-connected-home",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.legrand.co.za/custom-content/uploads/2019/09/connected-switch.png",
+      "alt": "Legrand Arteor with Netatmo connected switch (official range image)",
+      "sourceUrl": "https://www.legrand.co.za/arteor-netatmo-connected-switches-sockets.html"
+    }
+  },
+  {
+    "slug": "legrand-arteor-netatmo-wireless-shutter-switch",
+    "title": "Legrand Arteor with Netatmo Wireless Shutter Switch",
+    "brandSlug": "legrand",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "Arteor Wireless Shutter Switch",
+    "summary": "We recommend the Legrand Arteor with Netatmo Wireless Shutter Switch with conditions — we recommend it as an extra shading control point — because Legrand states wireless switches can be placed anywhere, repositioned as rooms change, and control roller blinds locally within the Arteor with Netatmo system. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [],
+    "protocols": [
+      "Zigbee 2.4 GHz (wireless switch)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Arteor/CX3 with Netatmo items communicate by Zigbee 2.4 GHz and need a Legrand with Netatmo gateway/starter pack connected to home Wi-Fi for the Home + Control app and voice assistants; wireless switches alone do not create the network. Wired switches, sockets, micromodules and DIN-rail CX3/meter items are electrician work in the wall box or distribution board, with neutral/load/voltage checks per exact catalogue number and regional socket standard. Smarther/Classe items have their own app/door-entry system requirements and are not interchangeable with Arteor wiring devices. Third-party Zigbee compatibility beyond the Legrand with Netatmo system is Unknown — do not assume it pairs with a generic Zigbee hub. Exact model: Arteor Wireless Shutter Switch. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Legrand with Netatmo gateway/starter pack on home Wi-Fi + Home + Control app, where the product requires it",
+      "Qualified electrician for wired switches/sockets/micromodules and all distribution-board (CX3/meter) work",
+      "Exact catalogue number, regional socket standard, neutral availability, load rating and voltage/frequency confirmed"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend it as an extra shading control point",
+      "recommendation": "We recommend the Legrand Arteor with Netatmo Wireless Shutter Switch where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "Place-anywhere blind control",
+        "Group shading operation",
+        "Repositionable wireless switch"
+      ],
+      "notFor": [
+        "Standalone motor control",
+        "Use without gateway/connected shutter switch",
+        "Outdoor use (not stated)"
+      ]
+    },
+    "strengths": [
+      "Place-anywhere blind control",
+      "Group shading operation",
+      "Repositionable wireless switch"
+    ],
+    "considerations": [
+      "Standalone motor control",
+      "Use without gateway/connected shutter switch",
+      "Outdoor use (not stated)"
+    ],
+    "faqs": [
+      {
+        "question": "Does it wire to the blind motor?",
+        "answer": "No. It wirelessly commands the wired connected shutter switch that drives the motor."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of Legrand with Netatmo (Arteor / CX3 / Smarther / Classe, exact range per product), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Arteor Wireless Shutter Switch"
+      },
+      {
+        "label": "System",
+        "value": "Legrand with Netatmo (Arteor / CX3 / Smarther / Classe, exact range per product)"
+      },
+      {
+        "label": "Protocol",
+        "value": "Zigbee 2.4 GHz (wireless switch)"
+      },
+      {
+        "label": "Power",
+        "value": "Wireless switch; exact battery type per catalogue — confirm"
+      },
+      {
+        "label": "Controls",
+        "value": "Connected shutter switches / groups"
+      },
+      {
+        "label": "Mounting",
+        "value": "Wall placement without load wiring"
+      },
+      {
+        "label": "Gateway",
+        "value": "System gateway required for full app functions"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Legrand Arteor with Netatmo official range page",
+        "url": "https://www.legrand.co.za/arteor-netatmo-connected-switches-sockets.html",
+        "official": true
+      },
+      {
+        "title": "Legrand smart electrical panel official page",
+        "url": "https://www.legrand.ae/en/products/smart-electrical-panel",
+        "official": true
+      },
+      {
+        "title": "Legrand Eliot connected home official page",
+        "url": "https://www.legrand.com/en/group/eliot-connected-devices-program/experiencing-connected-home",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.legrand.co.za/custom-content/uploads/2019/09/horizontal-wireless-switches.jpg",
+      "alt": "Legrand Arteor with Netatmo wireless switches (official range image)",
+      "sourceUrl": "https://www.legrand.co.za/arteor-netatmo-connected-switches-sockets.html"
+    }
+  },
+  {
+    "slug": "legrand-arteor-netatmo-home-away-master-switch",
+    "title": "Legrand Arteor with Netatmo Home/Away Master Switch",
+    "brandSlug": "legrand",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "Home/Away Switch",
+    "summary": "We recommend the Legrand Arteor with Netatmo Home/Away Master Switch with conditions — our pick for one-press leaving/arriving scenes — because Legrand states the Home/Away wireless master switch launches preset Leave Home and Back Home life scenes, and it is part of the essential gateway kit. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [],
+    "protocols": [
+      "Zigbee 2.4 GHz (wireless switch)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Arteor/CX3 with Netatmo items communicate by Zigbee 2.4 GHz and need a Legrand with Netatmo gateway/starter pack connected to home Wi-Fi for the Home + Control app and voice assistants; wireless switches alone do not create the network. Wired switches, sockets, micromodules and DIN-rail CX3/meter items are electrician work in the wall box or distribution board, with neutral/load/voltage checks per exact catalogue number and regional socket standard. Smarther/Classe items have their own app/door-entry system requirements and are not interchangeable with Arteor wiring devices. Third-party Zigbee compatibility beyond the Legrand with Netatmo system is Unknown — do not assume it pairs with a generic Zigbee hub. Exact model: Home/Away Switch. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Legrand with Netatmo gateway/starter pack on home Wi-Fi + Home + Control app, where the product requires it",
+      "Qualified electrician for wired switches/sockets/micromodules and all distribution-board (CX3/meter) work",
+      "Exact catalogue number, regional socket standard, neutral availability, load rating and voltage/frequency confirmed"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for one-press leaving/arriving scenes",
+      "recommendation": "We recommend the Legrand Arteor with Netatmo Home/Away Master Switch where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "Leave Home / Back Home scenes",
+        "Included in gateway kit concept",
+        "Wireless placement"
+      ],
+      "notFor": [
+        "Standalone scene control without system devices",
+        "Custom scene expectations beyond app setup",
+        "Alarm arming assumptions"
+      ]
+    },
+    "strengths": [
+      "Leave Home / Back Home scenes",
+      "Included in gateway kit concept",
+      "Wireless placement"
+    ],
+    "considerations": [
+      "Standalone scene control without system devices",
+      "Custom scene expectations beyond app setup",
+      "Alarm arming assumptions"
+    ],
+    "faqs": [
+      {
+        "question": "Does it arm a burglar alarm?",
+        "answer": "Not stated. It launches lighting/shutter/appliance scenes; treat alarm functions as Unknown."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of Legrand with Netatmo (Arteor / CX3 / Smarther / Classe, exact range per product), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Home/Away Switch"
+      },
+      {
+        "label": "System",
+        "value": "Legrand with Netatmo (Arteor / CX3 / Smarther / Classe, exact range per product)"
+      },
+      {
+        "label": "Protocol",
+        "value": "Zigbee 2.4 GHz (wireless switch)"
+      },
+      {
+        "label": "Scenes",
+        "value": "Leave Home and Back Home presets"
+      },
+      {
+        "label": "Role",
+        "value": "Wireless master switch"
+      },
+      {
+        "label": "Configuration",
+        "value": "Home + Control app"
+      },
+      {
+        "label": "Gateway",
+        "value": "Part of gateway-kit system"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Legrand Arteor with Netatmo official range page",
+        "url": "https://www.legrand.co.za/arteor-netatmo-connected-switches-sockets.html",
+        "official": true
+      },
+      {
+        "title": "Legrand smart electrical panel official page",
+        "url": "https://www.legrand.ae/en/products/smart-electrical-panel",
+        "official": true
+      },
+      {
+        "title": "Legrand Eliot connected home official page",
+        "url": "https://www.legrand.com/en/group/eliot-connected-devices-program/experiencing-connected-home",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.legrand.co.za/custom-content/uploads/2019/09/horizontal-wireless-switches.jpg",
+      "alt": "Legrand Arteor with Netatmo wireless switches (official range image)",
+      "sourceUrl": "https://www.legrand.co.za/arteor-netatmo-connected-switches-sockets.html"
+    }
+  },
+  {
+    "slug": "legrand-arteor-netatmo-wake-up-sleep-switch",
+    "title": "Legrand Arteor with Netatmo Wake Up/Sleep Switch",
+    "brandSlug": "legrand",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "Wake Up/Sleep Switch",
+    "summary": "We recommend the Legrand Arteor with Netatmo Wake Up/Sleep Switch with conditions — we recommend it for bedside scene control — because Legrand presents Wake Up/Sleep as pre-programmed life scenes in Arteor with Netatmo, launched from a wireless scenario switch placed where it is needed. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [],
+    "protocols": [
+      "Zigbee 2.4 GHz (wireless switch)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Arteor/CX3 with Netatmo items communicate by Zigbee 2.4 GHz and need a Legrand with Netatmo gateway/starter pack connected to home Wi-Fi for the Home + Control app and voice assistants; wireless switches alone do not create the network. Wired switches, sockets, micromodules and DIN-rail CX3/meter items are electrician work in the wall box or distribution board, with neutral/load/voltage checks per exact catalogue number and regional socket standard. Smarther/Classe items have their own app/door-entry system requirements and are not interchangeable with Arteor wiring devices. Third-party Zigbee compatibility beyond the Legrand with Netatmo system is Unknown — do not assume it pairs with a generic Zigbee hub. Exact model: Wake Up/Sleep Switch. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Legrand with Netatmo gateway/starter pack on home Wi-Fi + Home + Control app, where the product requires it",
+      "Qualified electrician for wired switches/sockets/micromodules and all distribution-board (CX3/meter) work",
+      "Exact catalogue number, regional socket standard, neutral availability, load rating and voltage/frequency confirmed"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend it for bedside scene control",
+      "recommendation": "We recommend the Legrand Arteor with Netatmo Wake Up/Sleep Switch where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "Wake Up / Sleep scenes",
+        "Bedside wireless placement",
+        "Lights/blinds/appliances in scenes"
+      ],
+      "notFor": [
+        "Standalone use",
+        "Scenes without connected devices to control",
+        "Alarm-clock expectations"
+      ]
+    },
+    "strengths": [
+      "Wake Up / Sleep scenes",
+      "Bedside wireless placement",
+      "Lights/blinds/appliances in scenes"
+    ],
+    "considerations": [
+      "Standalone use",
+      "Scenes without connected devices to control",
+      "Alarm-clock expectations"
+    ],
+    "faqs": [
+      {
+        "question": "Can I edit the scenes?",
+        "answer": "Legrand describes pre-programmed life scenes managed in the app; exact editability depends on app/system version."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of Legrand with Netatmo (Arteor / CX3 / Smarther / Classe, exact range per product), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Wake Up/Sleep Switch"
+      },
+      {
+        "label": "System",
+        "value": "Legrand with Netatmo (Arteor / CX3 / Smarther / Classe, exact range per product)"
+      },
+      {
+        "label": "Protocol",
+        "value": "Zigbee 2.4 GHz (wireless switch)"
+      },
+      {
+        "label": "Scenes",
+        "value": "Wake Up and Sleep presets"
+      },
+      {
+        "label": "Configuration",
+        "value": "Home + Control app"
+      },
+      {
+        "label": "Mounting",
+        "value": "Wireless, repositionable"
+      },
+      {
+        "label": "Gateway",
+        "value": "System gateway required"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Legrand Arteor with Netatmo official range page",
+        "url": "https://www.legrand.co.za/arteor-netatmo-connected-switches-sockets.html",
+        "official": true
+      },
+      {
+        "title": "Legrand smart electrical panel official page",
+        "url": "https://www.legrand.ae/en/products/smart-electrical-panel",
+        "official": true
+      },
+      {
+        "title": "Legrand Eliot connected home official page",
+        "url": "https://www.legrand.com/en/group/eliot-connected-devices-program/experiencing-connected-home",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.legrand.co.za/custom-content/uploads/2019/09/horizontal-wireless-switches.jpg",
+      "alt": "Legrand Arteor with Netatmo wireless switches (official range image)",
+      "sourceUrl": "https://www.legrand.co.za/arteor-netatmo-connected-switches-sockets.html"
+    }
+  },
+  {
+    "slug": "legrand-arteor-netatmo-4-scenes-switch",
+    "title": "Legrand Arteor with Netatmo 4 Scenes Switch",
+    "brandSlug": "legrand",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "4 Scenes Switch",
+    "summary": "We recommend the Legrand Arteor with Netatmo 4 Scenes Switch with conditions — our pick for four personalised scenes — because the basic listing describes a wireless switch for four personalised scenarios configured in Home + Control, extending Arteor with Netatmo scene control beyond the preset switches. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [],
+    "protocols": [
+      "Zigbee 2.4 GHz (wireless switch)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Arteor/CX3 with Netatmo items communicate by Zigbee 2.4 GHz and need a Legrand with Netatmo gateway/starter pack connected to home Wi-Fi for the Home + Control app and voice assistants; wireless switches alone do not create the network. Wired switches, sockets, micromodules and DIN-rail CX3/meter items are electrician work in the wall box or distribution board, with neutral/load/voltage checks per exact catalogue number and regional socket standard. Smarther/Classe items have their own app/door-entry system requirements and are not interchangeable with Arteor wiring devices. Third-party Zigbee compatibility beyond the Legrand with Netatmo system is Unknown — do not assume it pairs with a generic Zigbee hub. Exact model: 4 Scenes Switch. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Legrand with Netatmo gateway/starter pack on home Wi-Fi + Home + Control app, where the product requires it",
+      "Qualified electrician for wired switches/sockets/micromodules and all distribution-board (CX3/meter) work",
+      "Exact catalogue number, regional socket standard, neutral availability, load rating and voltage/frequency confirmed"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for four personalised scenes",
+      "recommendation": "We recommend the Legrand Arteor with Netatmo 4 Scenes Switch where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "Four personalised scenarios",
+        "Wireless placement",
+        "App-configured scenes"
+      ],
+      "notFor": [
+        "Standalone use",
+        "Scenes without connected loads",
+        "Voice-assistant substitution"
+      ]
+    },
+    "strengths": [
+      "Four personalised scenarios",
+      "Wireless placement",
+      "App-configured scenes"
+    ],
+    "considerations": [
+      "Standalone use",
+      "Scenes without connected loads",
+      "Voice-assistant substitution"
+    ],
+    "faqs": [
+      {
+        "question": "How is it different from Home/Away?",
+        "answer": "Home/Away launches two preset life scenes; this switch holds four personalised scenarios."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of Legrand with Netatmo (Arteor / CX3 / Smarther / Classe, exact range per product), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "4 Scenes Switch"
+      },
+      {
+        "label": "System",
+        "value": "Legrand with Netatmo (Arteor / CX3 / Smarther / Classe, exact range per product)"
+      },
+      {
+        "label": "Protocol",
+        "value": "Zigbee 2.4 GHz (wireless switch)"
+      },
+      {
+        "label": "Scenes",
+        "value": "4 personalised scenarios"
+      },
+      {
+        "label": "Configuration",
+        "value": "Home + Control app"
+      },
+      {
+        "label": "Mounting",
+        "value": "Wireless switch"
+      },
+      {
+        "label": "Gateway",
+        "value": "System gateway required"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Legrand Arteor with Netatmo official range page",
+        "url": "https://www.legrand.co.za/arteor-netatmo-connected-switches-sockets.html",
+        "official": true
+      },
+      {
+        "title": "Legrand smart electrical panel official page",
+        "url": "https://www.legrand.ae/en/products/smart-electrical-panel",
+        "official": true
+      },
+      {
+        "title": "Legrand Eliot connected home official page",
+        "url": "https://www.legrand.com/en/group/eliot-connected-devices-program/experiencing-connected-home",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.legrand.co.za/custom-content/uploads/2019/09/horizontal-wireless-switches.jpg",
+      "alt": "Legrand Arteor with Netatmo wireless switches (official range image)",
+      "sourceUrl": "https://www.legrand.co.za/arteor-netatmo-connected-switches-sockets.html"
+    }
+  },
+  {
+    "slug": "legrand-cx3-netatmo-connected-contactor",
+    "title": "Legrand CX3 with Netatmo Connected Contactor",
+    "brandSlug": "legrand",
+    "productTypeSlug": "home-automation-device",
+    "modelNumber": "CX3 Contactor",
+    "summary": "We recommend the Legrand CX3 with Netatmo Connected Contactor with conditions — our pick for high-energy loads in the panel — because Legrand states the CX3 contactor controls high-energy appliances such as water heaters, pool pumps, electric heating and EV charging sockets locally/remotely, silently under 10 dB, on 100–240 V, with consumption tracking and peak/off-peak or ON/OFF modes. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "apple-home"
+    ],
+    "protocols": [
+      "Zigbee 2.4 GHz"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Arteor/CX3 with Netatmo items communicate by Zigbee 2.4 GHz and need a Legrand with Netatmo gateway/starter pack connected to home Wi-Fi for the Home + Control app and voice assistants; wireless switches alone do not create the network. Wired switches, sockets, micromodules and DIN-rail CX3/meter items are electrician work in the wall box or distribution board, with neutral/load/voltage checks per exact catalogue number and regional socket standard. Smarther/Classe items have their own app/door-entry system requirements and are not interchangeable with Arteor wiring devices. Third-party Zigbee compatibility beyond the Legrand with Netatmo system is Unknown — do not assume it pairs with a generic Zigbee hub. Exact model: CX3 Contactor. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Legrand with Netatmo gateway/starter pack on home Wi-Fi + Home + Control app, where the product requires it",
+      "Qualified electrician for wired switches/sockets/micromodules and all distribution-board (CX3/meter) work",
+      "Exact catalogue number, regional socket standard, neutral availability, load rating and voltage/frequency confirmed"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for high-energy loads in the panel",
+      "recommendation": "We recommend the Legrand CX3 with Netatmo Connected Contactor where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "Water heater/pool pump/heating control",
+        "Silent operation under 10 dB",
+        "Peak/off-peak and ON/OFF modes"
+      ],
+      "notFor": [
+        "DIY distribution-board work",
+        "Loads beyond exact contactor rating",
+        "Use without gateway/starter pack"
+      ]
+    },
+    "strengths": [
+      "Water heater/pool pump/heating control",
+      "Silent operation under 10 dB",
+      "Peak/off-peak and ON/OFF modes"
+    ],
+    "considerations": [
+      "DIY distribution-board work",
+      "Loads beyond exact contactor rating",
+      "Use without gateway/starter pack"
+    ],
+    "faqs": [
+      {
+        "question": "Can it charge an EV?",
+        "answer": "Legrand lists charging sockets among controlled loads, but the exact current rating and EV circuit design must be confirmed by an electrician."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of Legrand with Netatmo (Arteor / CX3 / Smarther / Classe, exact range per product), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "CX3 Contactor"
+      },
+      {
+        "label": "System",
+        "value": "Legrand with Netatmo (Arteor / CX3 / Smarther / Classe, exact range per product)"
+      },
+      {
+        "label": "Protocol",
+        "value": "Zigbee 2.4 GHz"
+      },
+      {
+        "label": "Supply",
+        "value": "100–240 V"
+      },
+      {
+        "label": "Noise",
+        "value": "Silent contactor <10 dB"
+      },
+      {
+        "label": "Modes",
+        "value": "Peak/off-peak automatic or ON/OFF"
+      },
+      {
+        "label": "Mounting",
+        "value": "DIN-rail in electrical panel; electrician only"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Legrand smart electrical panel official page",
+        "url": "https://www.legrand.ae/en/products/smart-electrical-panel",
+        "official": true
+      },
+      {
+        "title": "Legrand Arteor with Netatmo official range page",
+        "url": "https://www.legrand.co.za/arteor-netatmo-connected-switches-sockets.html",
+        "official": true
+      },
+      {
+        "title": "Legrand Eliot connected home official page",
+        "url": "https://www.legrand.com/en/group/eliot-connected-devices-program/experiencing-connected-home",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.legrand.co.za/custom-content/uploads/2019/09/switch-outlets-app.png",
+      "alt": "Legrand with Netatmo energy management in the Home + Control app (official range image, illustrative)",
+      "sourceUrl": "https://www.legrand.co.za/arteor-netatmo-connected-switches-sockets.html"
+    }
+  },
+  {
+    "slug": "legrand-cx3-netatmo-connected-latching-relay",
+    "title": "Legrand CX3 with Netatmo Connected Latching Relay",
+    "brandSlug": "legrand",
+    "productTypeSlug": "home-automation-device",
+    "modelNumber": "CX3 Latching Relay",
+    "summary": "We recommend the Legrand CX3 with Netatmo Connected Latching Relay with conditions — we recommend it for panel-based lighting control — because Legrand states the CX3 latching relay controls push-button lighting locally/remotely with schedules/scenarios, tracks circuit consumption, works with wired push-buttons and wireless switches, and is silent under 10 dB with stated max loads of 3840 W incandescent/halogen and 650 W LED/CFL. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "apple-home"
+    ],
+    "protocols": [
+      "Zigbee 2.4 GHz"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Arteor/CX3 with Netatmo items communicate by Zigbee 2.4 GHz and need a Legrand with Netatmo gateway/starter pack connected to home Wi-Fi for the Home + Control app and voice assistants; wireless switches alone do not create the network. Wired switches, sockets, micromodules and DIN-rail CX3/meter items are electrician work in the wall box or distribution board, with neutral/load/voltage checks per exact catalogue number and regional socket standard. Smarther/Classe items have their own app/door-entry system requirements and are not interchangeable with Arteor wiring devices. Third-party Zigbee compatibility beyond the Legrand with Netatmo system is Unknown — do not assume it pairs with a generic Zigbee hub. Exact model: CX3 Latching Relay. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Legrand with Netatmo gateway/starter pack on home Wi-Fi + Home + Control app, where the product requires it",
+      "Qualified electrician for wired switches/sockets/micromodules and all distribution-board (CX3/meter) work",
+      "Exact catalogue number, regional socket standard, neutral availability, load rating and voltage/frequency confirmed"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend it for panel-based lighting control",
+      "recommendation": "We recommend the Legrand CX3 with Netatmo Connected Latching Relay where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "Lighting circuits from the panel",
+        "Wired push-button + wireless switch control",
+        "Consumption tracking"
+      ],
+      "notFor": [
+        "DIY panel work",
+        "LED loads above 650 W stated max",
+        "Dimming expectations"
+      ]
+    },
+    "strengths": [
+      "Lighting circuits from the panel",
+      "Wired push-button + wireless switch control",
+      "Consumption tracking"
+    ],
+    "considerations": [
+      "DIY panel work",
+      "LED loads above 650 W stated max",
+      "Dimming expectations"
+    ],
+    "faqs": [
+      {
+        "question": "Does it dim?",
+        "answer": "No. It is a latching relay for switching lighting circuits, not a dimmer."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of Legrand with Netatmo (Arteor / CX3 / Smarther / Classe, exact range per product), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "CX3 Latching Relay"
+      },
+      {
+        "label": "System",
+        "value": "Legrand with Netatmo (Arteor / CX3 / Smarther / Classe, exact range per product)"
+      },
+      {
+        "label": "Protocol",
+        "value": "Zigbee 2.4 GHz"
+      },
+      {
+        "label": "Max load",
+        "value": "3840 W incandescent/halogen; 650 W LED/CFL; 3000 VA transformers"
+      },
+      {
+        "label": "Noise",
+        "value": "Silent latching relay <10 dB"
+      },
+      {
+        "label": "Control",
+        "value": "Wired push-buttons, wireless switches, app, voice"
+      },
+      {
+        "label": "Mounting",
+        "value": "DIN-rail; electrician only"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Legrand smart electrical panel official page",
+        "url": "https://www.legrand.ae/en/products/smart-electrical-panel",
+        "official": true
+      },
+      {
+        "title": "Legrand Arteor with Netatmo official range page",
+        "url": "https://www.legrand.co.za/arteor-netatmo-connected-switches-sockets.html",
+        "official": true
+      },
+      {
+        "title": "Legrand Eliot connected home official page",
+        "url": "https://www.legrand.com/en/group/eliot-connected-devices-program/experiencing-connected-home",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.legrand.co.za/custom-content/uploads/2019/09/switch-outlets-app.png",
+      "alt": "Legrand with Netatmo energy management in the Home + Control app (official range image, illustrative)",
+      "sourceUrl": "https://www.legrand.co.za/arteor-netatmo-connected-switches-sockets.html"
+    }
+  },
+  {
+    "slug": "legrand-connected-electricity-meter-netatmo",
+    "title": "Legrand Connected Electricity Meter with Netatmo",
+    "brandSlug": "legrand",
+    "productTypeSlug": "energy-monitor",
+    "modelNumber": "Connected Electricity Meter",
+    "summary": "We recommend the Legrand Connected Electricity Meter with Netatmo with conditions — our pick for whole-home consumption tracking — because Legrand states the rail-mounted connected electricity meter measures total installation or a specific line, shows instantaneous power and consumption history, and can notify when an adjustable power threshold is reached, supplied with an 80 A max closed measurement coil on 100–240 V. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [
+      "alexa",
+      "google-home",
+      "apple-home"
+    ],
+    "protocols": [
+      "Zigbee 2.4 GHz"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Arteor/CX3 with Netatmo items communicate by Zigbee 2.4 GHz and need a Legrand with Netatmo gateway/starter pack connected to home Wi-Fi for the Home + Control app and voice assistants; wireless switches alone do not create the network. Wired switches, sockets, micromodules and DIN-rail CX3/meter items are electrician work in the wall box or distribution board, with neutral/load/voltage checks per exact catalogue number and regional socket standard. Smarther/Classe items have their own app/door-entry system requirements and are not interchangeable with Arteor wiring devices. Third-party Zigbee compatibility beyond the Legrand with Netatmo system is Unknown — do not assume it pairs with a generic Zigbee hub. Exact model: Connected Electricity Meter. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Legrand with Netatmo gateway/starter pack on home Wi-Fi + Home + Control app, where the product requires it",
+      "Qualified electrician for wired switches/sockets/micromodules and all distribution-board (CX3/meter) work",
+      "Exact catalogue number, regional socket standard, neutral availability, load rating and voltage/frequency confirmed"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for whole-home consumption tracking",
+      "recommendation": "We recommend the Legrand Connected Electricity Meter with Netatmo where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "Total or per-line consumption",
+        "Instantaneous power + history",
+        "Threshold notifications"
+      ],
+      "notFor": [
+        "DIY panel/coil installation",
+        "Billing-grade meter replacement",
+        "Circuits beyond coil rating"
+      ]
+    },
+    "strengths": [
+      "Total or per-line consumption",
+      "Instantaneous power + history",
+      "Threshold notifications"
+    ],
+    "considerations": [
+      "DIY panel/coil installation",
+      "Billing-grade meter replacement",
+      "Circuits beyond coil rating"
+    ],
+    "faqs": [
+      {
+        "question": "Is it a utility billing meter?",
+        "answer": "No. We would use it for home energy insight, not as a certified billing meter."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of Legrand with Netatmo (Arteor / CX3 / Smarther / Classe, exact range per product), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Connected Electricity Meter"
+      },
+      {
+        "label": "System",
+        "value": "Legrand with Netatmo (Arteor / CX3 / Smarther / Classe, exact range per product)"
+      },
+      {
+        "label": "Protocol",
+        "value": "Zigbee 2.4 GHz"
+      },
+      {
+        "label": "Supply",
+        "value": "100–240 V"
+      },
+      {
+        "label": "Coil",
+        "value": "Closed measurement coil, 80 A max supplied"
+      },
+      {
+        "label": "Mounting",
+        "value": "Electrical panel after protective breaker; electrician only"
+      },
+      {
+        "label": "Data",
+        "value": "Instantaneous power, history, threshold alerts"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Legrand smart electrical panel official page",
+        "url": "https://www.legrand.ae/en/products/smart-electrical-panel",
+        "official": true
+      },
+      {
+        "title": "Legrand Arteor with Netatmo official range page",
+        "url": "https://www.legrand.co.za/arteor-netatmo-connected-switches-sockets.html",
+        "official": true
+      },
+      {
+        "title": "Legrand Eliot connected home official page",
+        "url": "https://www.legrand.com/en/group/eliot-connected-devices-program/experiencing-connected-home",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.legrand.co.za/custom-content/uploads/2019/09/switch-outlets-app.png",
+      "alt": "Legrand with Netatmo energy management in the Home + Control app (official range image, illustrative)",
+      "sourceUrl": "https://www.legrand.co.za/arteor-netatmo-connected-switches-sockets.html"
+    }
+  },
+  {
+    "slug": "legrand-smarther-netatmo-thermostat",
+    "title": "Legrand Smarther with Netatmo Thermostat",
+    "brandSlug": "legrand",
+    "productTypeSlug": "smart-thermostat",
+    "modelNumber": "Smarther",
+    "summary": "We recommend the Legrand Smarther with Netatmo Thermostat with conditions — we recommend it for connected heating management — because Legrand describes Smarther with Netatmo as a heating management system with scenarios, real-time consumption monitoring, Netatmo radiator-valve compatibility and voice-assistant control in Home + Control. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Wi-Fi / Netatmo connected system (exact radio per variant)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Arteor/CX3 with Netatmo items communicate by Zigbee 2.4 GHz and need a Legrand with Netatmo gateway/starter pack connected to home Wi-Fi for the Home + Control app and voice assistants; wireless switches alone do not create the network. Wired switches, sockets, micromodules and DIN-rail CX3/meter items are electrician work in the wall box or distribution board, with neutral/load/voltage checks per exact catalogue number and regional socket standard. Smarther/Classe items have their own app/door-entry system requirements and are not interchangeable with Arteor wiring devices. Third-party Zigbee compatibility beyond the Legrand with Netatmo system is Unknown — do not assume it pairs with a generic Zigbee hub. Exact model: Smarther. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Legrand with Netatmo gateway/starter pack on home Wi-Fi + Home + Control app, where the product requires it",
+      "Qualified electrician for wired switches/sockets/micromodules and all distribution-board (CX3/meter) work",
+      "Exact catalogue number, regional socket standard, neutral availability, load rating and voltage/frequency confirmed"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend it for connected heating management",
+      "recommendation": "We recommend the Legrand Smarther with Netatmo Thermostat where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "Heating schedules and scenarios",
+        "Consumption monitoring stated",
+        "Radiator-valve compatibility stated"
+      ],
+      "notFor": [
+        "Boiler interfaces without compatibility check",
+        "Cooling assumptions per exact variant",
+        "Arteor gateway substitution"
+      ]
+    },
+    "strengths": [
+      "Heating schedules and scenarios",
+      "Consumption monitoring stated",
+      "Radiator-valve compatibility stated"
+    ],
+    "considerations": [
+      "Boiler interfaces without compatibility check",
+      "Cooling assumptions per exact variant",
+      "Arteor gateway substitution"
+    ],
+    "faqs": [
+      {
+        "question": "Does it work during internet outage?",
+        "answer": "Legrand support states the thermostat continues locally on its program; app control needs internet."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of Legrand with Netatmo (Arteor / CX3 / Smarther / Classe, exact range per product), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Smarther"
+      },
+      {
+        "label": "System",
+        "value": "Legrand with Netatmo (Arteor / CX3 / Smarther / Classe, exact range per product)"
+      },
+      {
+        "label": "Protocol",
+        "value": "Wi-Fi / Netatmo connected system (exact radio per variant)"
+      },
+      {
+        "label": "App",
+        "value": "Home + Control"
+      },
+      {
+        "label": "Functions",
+        "value": "Heating management, scenarios, consumption monitoring"
+      },
+      {
+        "label": "Voice",
+        "value": "Google/Amazon/Apple assistants stated in Legrand catalogue material"
+      },
+      {
+        "label": "Mounting",
+        "value": "Flush/wall variants per exact item — confirm"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Legrand developer solutions official page",
+        "url": "https://developer.legrand.com/solutions/",
+        "official": true
+      },
+      {
+        "title": "Legrand connected home official page",
+        "url": "https://www.legrand.com/en/group/eliot-connected-devices-program/experiencing-connected-home",
+        "official": true
+      },
+      {
+        "title": "Legrand Arteor with Netatmo official page",
+        "url": "https://www.legrand.co.za/arteor-netatmo-connected-switches-sockets.html",
+        "official": true
+      },
+      {
+        "title": "Legrand smart electrical panel official page",
+        "url": "https://www.legrand.ae/en/products/smart-electrical-panel",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.legrand.co.za/custom-content/uploads/2019/09/voice-control.jpg",
+      "alt": "Legrand with Netatmo voice control (official range image, illustrative)",
+      "sourceUrl": "https://www.legrand.co.za/arteor-netatmo-connected-switches-sockets.html"
+    }
+  },
+  {
+    "slug": "legrand-classe-300eos-netatmo",
+    "title": "Legrand Classe 300EOS with Netatmo",
+    "brandSlug": "legrand",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "344842",
+    "summary": "We recommend the Legrand Classe 300EOS with Netatmo with conditions — our pick for connected door entry with alexa built in — because Legrand states Classe 300EOS offers remote video-call management, live stream, remote door-lock opening, built-in Alexa voice management and integration with Netatmo Smart Security, acting as a server for system functions in Home + Control. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [
+      "alexa"
+    ],
+    "protocols": [
+      "Wi-Fi",
+      "Bus SCS / IP door entry (system-dependent)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Arteor/CX3 with Netatmo items communicate by Zigbee 2.4 GHz and need a Legrand with Netatmo gateway/starter pack connected to home Wi-Fi for the Home + Control app and voice assistants; wireless switches alone do not create the network. Wired switches, sockets, micromodules and DIN-rail CX3/meter items are electrician work in the wall box or distribution board, with neutral/load/voltage checks per exact catalogue number and regional socket standard. Smarther/Classe items have their own app/door-entry system requirements and are not interchangeable with Arteor wiring devices. Third-party Zigbee compatibility beyond the Legrand with Netatmo system is Unknown — do not assume it pairs with a generic Zigbee hub. Exact model: 344842. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Legrand with Netatmo gateway/starter pack on home Wi-Fi + Home + Control app, where the product requires it",
+      "Qualified electrician for wired switches/sockets/micromodules and all distribution-board (CX3/meter) work",
+      "Exact catalogue number, regional socket standard, neutral availability, load rating and voltage/frequency confirmed"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for connected door entry with Alexa built in",
+      "recommendation": "We recommend the Legrand Classe 300EOS with Netatmo where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "Built-in Alexa voice control",
+        "Remote video calls and door opening",
+        "Home + Control system integration"
+      ],
+      "notFor": [
+        "Standalone doorbell use",
+        "Homes without compatible entrance panel/door-entry wiring",
+        "Google/Apple voice assumptions"
+      ]
+    },
+    "strengths": [
+      "Built-in Alexa voice control",
+      "Remote video calls and door opening",
+      "Home + Control system integration"
+    ],
+    "considerations": [
+      "Standalone doorbell use",
+      "Homes without compatible entrance panel/door-entry wiring",
+      "Google/Apple voice assumptions"
+    ],
+    "faqs": [
+      {
+        "question": "Is Alexa in the outdoor station?",
+        "answer": "No. Legrand states Alexa is built into the Classe 300EOS internal unit."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of Legrand with Netatmo (Arteor / CX3 / Smarther / Classe, exact range per product), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "344842"
+      },
+      {
+        "label": "System",
+        "value": "Legrand with Netatmo (Arteor / CX3 / Smarther / Classe, exact range per product)"
+      },
+      {
+        "label": "Protocol",
+        "value": "Wi-Fi, Bus SCS / IP door entry (system-dependent)"
+      },
+      {
+        "label": "Model",
+        "value": "344842 (basic listing)"
+      },
+      {
+        "label": "Voice",
+        "value": "Alexa built in"
+      },
+      {
+        "label": "Functions",
+        "value": "Remote video calls, live stream, remote lock opening"
+      },
+      {
+        "label": "Integration",
+        "value": "Netatmo Smart Security; Home + Control"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Legrand Classe 300EOS official datasheet",
+        "url": "https://assets.legrand.com/pim/NP-FT-GT/ST-00002703-EN.pdf",
+        "official": true
+      },
+      {
+        "title": "Legrand developer solutions official page",
+        "url": "https://developer.legrand.com/solutions/",
+        "official": true
+      },
+      {
+        "title": "Legrand Arteor with Netatmo official page",
+        "url": "https://www.legrand.co.za/arteor-netatmo-connected-switches-sockets.html",
+        "official": true
+      },
+      {
+        "title": "Legrand smart electrical panel official page",
+        "url": "https://www.legrand.ae/en/products/smart-electrical-panel",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.legrand.co.za/custom-content/uploads/2019/09/voice-control.jpg",
+      "alt": "Legrand with Netatmo voice control (official range image, illustrative)",
+      "sourceUrl": "https://www.legrand.co.za/arteor-netatmo-connected-switches-sockets.html"
+    }
+  },
+  {
+    "slug": "legrand-classe-100x-connected-video-door-entry",
+    "title": "Legrand Classe 100X Connected Video Door Entry",
+    "brandSlug": "legrand",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "Classe 100X",
+    "summary": "We recommend the Legrand Classe 100X Connected Video Door Entry with conditions — we recommend it only within a planned classe system — because Legrand presents Classe 100X as a connected video door-entry internal unit for smartphone call answering and access control, rolled out alongside Classe 300X systems; exact item and entrance-panel pairing decide compatibility. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [],
+    "protocols": [
+      "Wi-Fi / door-entry bus (exact variant to confirm)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Arteor/CX3 with Netatmo items communicate by Zigbee 2.4 GHz and need a Legrand with Netatmo gateway/starter pack connected to home Wi-Fi for the Home + Control app and voice assistants; wireless switches alone do not create the network. Wired switches, sockets, micromodules and DIN-rail CX3/meter items are electrician work in the wall box or distribution board, with neutral/load/voltage checks per exact catalogue number and regional socket standard. Smarther/Classe items have their own app/door-entry system requirements and are not interchangeable with Arteor wiring devices. Third-party Zigbee compatibility beyond the Legrand with Netatmo system is Unknown — do not assume it pairs with a generic Zigbee hub. Exact model: Classe 100X. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Legrand with Netatmo gateway/starter pack on home Wi-Fi + Home + Control app, where the product requires it",
+      "Qualified electrician for wired switches/sockets/micromodules and all distribution-board (CX3/meter) work",
+      "Exact catalogue number, regional socket standard, neutral availability, load rating and voltage/frequency confirmed"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend it only within a planned Classe system",
+      "recommendation": "We recommend the Legrand Classe 100X Connected Video Door Entry where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "Smartphone door-call answering",
+        "Connected access control",
+        "Classe door-entry projects"
+      ],
+      "notFor": [
+        "Standalone doorbell use",
+        "Mixing Classe generations without checking",
+        "Voice-assistant assumptions"
+      ]
+    },
+    "strengths": [
+      "Smartphone door-call answering",
+      "Connected access control",
+      "Classe door-entry projects"
+    ],
+    "considerations": [
+      "Standalone doorbell use",
+      "Mixing Classe generations without checking",
+      "Voice-assistant assumptions"
+    ],
+    "faqs": [
+      {
+        "question": "300EOS or 100X?",
+        "answer": "We would choose 300EOS for built-in Alexa and broader system-server functions; 100X for simpler connected answering."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of Legrand with Netatmo (Arteor / CX3 / Smarther / Classe, exact range per product), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Classe 100X"
+      },
+      {
+        "label": "System",
+        "value": "Legrand with Netatmo (Arteor / CX3 / Smarther / Classe, exact range per product)"
+      },
+      {
+        "label": "Protocol",
+        "value": "Wi-Fi / door-entry bus (exact variant to confirm)"
+      },
+      {
+        "label": "Function",
+        "value": "Connected video internal unit"
+      },
+      {
+        "label": "App",
+        "value": "Door Entry Classe 100X app stated in catalogue material"
+      },
+      {
+        "label": "Exact item",
+        "value": "Classe 100X16E item 344682 appears in Legrand catalogue material — confirm"
+      },
+      {
+        "label": "Entrance panel",
+        "value": "Compatible Classe entrance panel required"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Legrand Arteor with Netatmo official range page",
+        "url": "https://www.legrand.co.za/arteor-netatmo-connected-switches-sockets.html",
+        "official": true
+      },
+      {
+        "title": "Legrand smart electrical panel official page",
+        "url": "https://www.legrand.ae/en/products/smart-electrical-panel",
+        "official": true
+      },
+      {
+        "title": "Legrand Eliot connected home official page",
+        "url": "https://www.legrand.com/en/group/eliot-connected-devices-program/experiencing-connected-home",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.legrand.co.za/custom-content/uploads/2019/09/voice-control.jpg",
+      "alt": "Legrand with Netatmo voice control (official range image, illustrative)",
+      "sourceUrl": "https://www.legrand.co.za/arteor-netatmo-connected-switches-sockets.html"
+    }
+  },
+  {
+    "slug": "legrand-drivia-netatmo",
+    "title": "Legrand Drivia with Netatmo",
+    "brandSlug": "legrand",
+    "productTypeSlug": "energy-monitor",
+    "modelNumber": "Drivia",
+    "summary": "We cannot recommend the Legrand Drivia with Netatmo as a specific purchase yet, because Legrand describes Drivia with Netatmo as its first smart connected electrical panel for predictive energy management, but the basic listing gives no exact panel model, rating, country availability or component list, so a specific recommendation cannot be verified. We would choose it only when an installer specifies the exact model and confirms system, region and support.",
+    "ecosystems": [],
+    "protocols": [
+      "Netatmo connected system (exact radio Unknown)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Arteor/CX3 with Netatmo items communicate by Zigbee 2.4 GHz and need a Legrand with Netatmo gateway/starter pack connected to home Wi-Fi for the Home + Control app and voice assistants; wireless switches alone do not create the network. Wired switches, sockets, micromodules and DIN-rail CX3/meter items are electrician work in the wall box or distribution board, with neutral/load/voltage checks per exact catalogue number and regional socket standard. Smarther/Classe items have their own app/door-entry system requirements and are not interchangeable with Arteor wiring devices. Third-party Zigbee compatibility beyond the Legrand with Netatmo system is Unknown — do not assume it pairs with a generic Zigbee hub. Exact model: Drivia. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Legrand with Netatmo gateway/starter pack on home Wi-Fi + Home + Control app, where the product requires it",
+      "Qualified electrician for wired switches/sockets/micromodules and all distribution-board (CX3/meter) work",
+      "Exact catalogue number, regional socket standard, neutral availability, load rating and voltage/frequency confirmed"
+    ],
+    "verdict": {
+      "stance": "insufficient-evidence",
+      "headline": "Insufficient evidence for a specific purchasable model",
+      "recommendation": "We would not buy the Legrand Drivia with Netatmo on the generic listing alone. Our pick is to confirm the exact model first, then judge it inside its stated system.",
+      "bestFor": [
+        "New-build panel projects specified by Legrand/electrician"
+      ],
+      "notFor": [
+        "Buying a named panel on this evidence",
+        "Retrofit assumptions",
+        "Country availability assumptions"
+      ]
+    },
+    "strengths": [
+      "New-build panel projects specified by Legrand/electrician"
+    ],
+    "considerations": [
+      "Buying a named panel on this evidence",
+      "Retrofit assumptions",
+      "Country availability assumptions"
+    ],
+    "faqs": [
+      {
+        "question": "Is Drivia a single product I can buy?",
+        "answer": "Unknown from the listing. Legrand presents it as a panel solution; exact components and availability need a Legrand/electrician specification."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of Legrand with Netatmo (Arteor / CX3 / Smarther / Classe, exact range per product), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Drivia"
+      },
+      {
+        "label": "System",
+        "value": "Legrand with Netatmo (Arteor / CX3 / Smarther / Classe, exact range per product)"
+      },
+      {
+        "label": "Protocol",
+        "value": "Netatmo connected system (exact radio Unknown)"
+      },
+      {
+        "label": "Concept",
+        "value": "Smart connected electrical panel (Legrand-stated)"
+      },
+      {
+        "label": "Function",
+        "value": "Energy consumption management / predictive features stated"
+      },
+      {
+        "label": "Exact model",
+        "value": "Not stated — Unknown"
+      },
+      {
+        "label": "Availability",
+        "value": "Country rollout not verified — Unknown"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Legrand CES 2020 connected offers official page",
+        "url": "https://www.legrand.com/en/group/eliot-connected-devices-program/legrand-las-vegas-ces-2020",
+        "official": true
+      },
+      {
+        "title": "Legrand Arteor with Netatmo official page",
+        "url": "https://www.legrand.co.za/arteor-netatmo-connected-switches-sockets.html",
+        "official": true
+      },
+      {
+        "title": "Legrand smart electrical panel official page",
+        "url": "https://www.legrand.ae/en/products/smart-electrical-panel",
+        "official": true
+      },
+      {
+        "title": "Legrand Eliot connected home official page",
+        "url": "https://www.legrand.com/en/group/eliot-connected-devices-program/experiencing-connected-home",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://www.legrand.co.za/custom-content/uploads/2019/09/switch-outlets-app.png",
+      "alt": "Legrand with Netatmo energy management in the Home + Control app (official range image, illustrative)",
+      "sourceUrl": "https://www.legrand.co.za/arteor-netatmo-connected-switches-sockets.html"
+    }
+  }
+]

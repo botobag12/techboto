@@ -1,0 +1,1728 @@
+[
+  {
+    "slug": "schneider-electric-wiser-room-thermostat",
+    "title": "Schneider Electric Wiser Room Thermostat",
+    "brandSlug": "schneider-electric-wiser",
+    "productTypeSlug": "smart-thermostat",
+    "modelNumber": "Wiser Room Thermostat",
+    "summary": "We recommend the Schneider Electric Wiser Room Thermostat with conditions — our pick for Wiser room temperature sensing/control — because Schneider lists the Wiser Room Thermostat as a Wiser Home heating device paired to the Wiser Hub, and Wiser material describes Zigbee connection to the hub with app scheduling and voice control via Alexa/Google where enabled. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Zigbee (to Wiser Hub)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Wiser Home devices pair to a Wiser Hub (hub must be installed first; mains-powered devices are added before battery devices per Schneider) and are configured in the Wiser Home app; they are not standalone app devices and generic Zigbee-hub compatibility is Unknown. Exact reference suffix/region matters — Schneider lists regional variants and some references as discontinued in some markets, so current support for the exact model in your country must be confirmed. Mains, boiler, underfloor-heating and socket work is electrician/heating-engineer work with voltage/frequency and load checks. Voice control (Alexa/Google) is via the hub/app where Schneider states it, not built into sensors. Exact model: Wiser Room Thermostat. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Wiser Hub installed and online first, Wiser Home app account; add mains-powered devices before battery devices",
+      "Qualified electrician/heating engineer for mains, boiler, underfloor-heating and socket wiring",
+      "Exact reference (including regional suffix), country support, voltage/frequency and firmware confirmed before ordering"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for Wiser room temperature sensing/control",
+      "recommendation": "We recommend the Schneider Electric Wiser Room Thermostat where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "Room temperature control in Wiser Home",
+        "App schedules via hub",
+        "Voice via hub/app where enabled"
+      ],
+      "notFor": [
+        "Standalone boiler thermostat use",
+        "Non-Wiser hubs",
+        "Exact model/region assumptions"
+      ]
+    },
+    "strengths": [
+      "Room temperature control in Wiser Home",
+      "App schedules via hub",
+      "Voice via hub/app where enabled"
+    ],
+    "considerations": [
+      "Standalone boiler thermostat use",
+      "Non-Wiser hubs",
+      "Exact model/region assumptions"
+    ],
+    "faqs": [
+      {
+        "question": "Does it switch the boiler directly?",
+        "answer": "In Wiser Home it works through the hub with boiler relay/UFH/radiator devices; exact heating wiring is project-specific."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of Schneider Electric Wiser Home (Wiser Hub + Wiser Home app), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Wiser Room Thermostat"
+      },
+      {
+        "label": "System",
+        "value": "Schneider Electric Wiser Home (Wiser Hub + Wiser Home app)"
+      },
+      {
+        "label": "Protocol",
+        "value": "Zigbee (to Wiser Hub)"
+      },
+      {
+        "label": "Hub",
+        "value": "Wiser Hub required; pair in Wiser Home app"
+      },
+      {
+        "label": "Control",
+        "value": "App scheduling; manual setpoint on device"
+      },
+      {
+        "label": "Power",
+        "value": "Battery/mains per exact variant — confirm"
+      },
+      {
+        "label": "Exact model",
+        "value": "Reference not stated in basic listing — confirm"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Wiser Home official product information",
+        "url": "https://productinfo.se.com/wiser_home",
+        "official": true
+      },
+      {
+        "title": "Wiser Micro Module Dimmer official device user guide",
+        "url": "https://productinfo.se.com/wiser_home/wiser-micro-module-dimmer_device-user-guide_wiser-home/English/Wiser_Micro_Module_Dimmer_Wiser_Home_Device%20user%20guide.pdf",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://wiser.draytoncontrols.co.uk/cdn/shop/files/Shopify-radstat-angledcopy-expanded.png?v=1763458961&width=2630",
+      "alt": "Wiser radiator thermostat (official UK Wiser range image, illustrative — not the exact product or region)",
+      "sourceUrl": "https://wiser.draytoncontrols.co.uk/smart-radiator-thermostat"
+    }
+  },
+  {
+    "slug": "schneider-electric-wiser-radiator-thermostat",
+    "title": "Schneider Electric Wiser Radiator Thermostat",
+    "brandSlug": "schneider-electric-wiser",
+    "productTypeSlug": "smart-thermostat",
+    "modelNumber": "Wiser Radiator Thermostat",
+    "summary": "We recommend the Schneider Electric Wiser Radiator Thermostat with conditions — our pick for per-radiator Wiser control — because Schneider states the radiator thermostat uses integrated temperature sensors to control water flow through a radiator, with target temperature and switching times in the Wiser Home app, boost mode, device lock and valve calibration on battery insertion. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Zigbee (to Wiser Hub)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Wiser Home devices pair to a Wiser Hub (hub must be installed first; mains-powered devices are added before battery devices per Schneider) and are configured in the Wiser Home app; they are not standalone app devices and generic Zigbee-hub compatibility is Unknown. Exact reference suffix/region matters — Schneider lists regional variants and some references as discontinued in some markets, so current support for the exact model in your country must be confirmed. Mains, boiler, underfloor-heating and socket work is electrician/heating-engineer work with voltage/frequency and load checks. Voice control (Alexa/Google) is via the hub/app where Schneider states it, not built into sensors. Exact model: Wiser Radiator Thermostat. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Wiser Hub installed and online first, Wiser Home app account; add mains-powered devices before battery devices",
+      "Qualified electrician/heating engineer for mains, boiler, underfloor-heating and socket wiring",
+      "Exact reference (including regional suffix), country support, voltage/frequency and firmware confirmed before ordering"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for per-radiator Wiser control",
+      "recommendation": "We recommend the Schneider Electric Wiser Radiator Thermostat where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "Per-room radiator control",
+        "Boost and schedules in app",
+        "Automatic valve calibration stated"
+      ],
+      "notFor": [
+        "Incompatible valve bodies",
+        "Standalone app use without hub",
+        "Boiler control by itself"
+      ]
+    },
+    "strengths": [
+      "Per-room radiator control",
+      "Boost and schedules in app",
+      "Automatic valve calibration stated"
+    ],
+    "considerations": [
+      "Incompatible valve bodies",
+      "Standalone app use without hub",
+      "Boiler control by itself"
+    ],
+    "faqs": [
+      {
+        "question": "What does boost do?",
+        "answer": "Schneider states boost raises the setpoint by 2 °C for a chosen duration."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of Schneider Electric Wiser Home (Wiser Hub + Wiser Home app), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Wiser Radiator Thermostat"
+      },
+      {
+        "label": "System",
+        "value": "Schneider Electric Wiser Home (Wiser Hub + Wiser Home app)"
+      },
+      {
+        "label": "Protocol",
+        "value": "Zigbee (to Wiser Hub)"
+      },
+      {
+        "label": "Sensor",
+        "value": "Integrated temperature sensor"
+      },
+      {
+        "label": "Boost",
+        "value": "+2 °C for set boost time; frost protection 5 °C stated"
+      },
+      {
+        "label": "Pairing",
+        "value": "Wiser Hub via app/QR or manual pairing"
+      },
+      {
+        "label": "Valve fit",
+        "value": "Per exact radiator valve/adapter — confirm"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Wiser Home official product information",
+        "url": "https://productinfo.se.com/wiser_home",
+        "official": true
+      },
+      {
+        "title": "Wiser Micro Module Dimmer official device user guide",
+        "url": "https://productinfo.se.com/wiser_home/wiser-micro-module-dimmer_device-user-guide_wiser-home/English/Wiser_Micro_Module_Dimmer_Wiser_Home_Device%20user%20guide.pdf",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://wiser.draytoncontrols.co.uk/cdn/shop/files/Shopify-radstat-angledcopy-expanded.png?v=1763458961&width=2630",
+      "alt": "Wiser radiator thermostat (official UK Wiser range image, illustrative — not the exact product or region)",
+      "sourceUrl": "https://wiser.draytoncontrols.co.uk/smart-radiator-thermostat"
+    }
+  },
+  {
+    "slug": "schneider-electric-wiser-flush-mounted-thermostat",
+    "title": "Schneider Electric Wiser Flush-Mounted Thermostat",
+    "brandSlug": "schneider-electric-wiser",
+    "productTypeSlug": "smart-thermostat",
+    "modelNumber": "Wiser Flush-Mounted Thermostat",
+    "summary": "We recommend the Schneider Electric Wiser Flush-Mounted Thermostat with conditions — we recommend it for wired Wiser temperature control — because Schneider lists a Wiser Flush-mounted Thermostat 2 A device guide in Wiser Home, and related Odace 2 A material describes water-based underfloor/radiator heating, dot-matrix display, valve protection, heat/cool changeover and app schedules — exact variant must be confirmed. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Zigbee (to Wiser Hub)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Wiser Home devices pair to a Wiser Hub (hub must be installed first; mains-powered devices are added before battery devices per Schneider) and are configured in the Wiser Home app; they are not standalone app devices and generic Zigbee-hub compatibility is Unknown. Exact reference suffix/region matters — Schneider lists regional variants and some references as discontinued in some markets, so current support for the exact model in your country must be confirmed. Mains, boiler, underfloor-heating and socket work is electrician/heating-engineer work with voltage/frequency and load checks. Voice control (Alexa/Google) is via the hub/app where Schneider states it, not built into sensors. Exact model: Wiser Flush-Mounted Thermostat. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Wiser Hub installed and online first, Wiser Home app account; add mains-powered devices before battery devices",
+      "Qualified electrician/heating engineer for mains, boiler, underfloor-heating and socket wiring",
+      "Exact reference (including regional suffix), country support, voltage/frequency and firmware confirmed before ordering"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend it for wired Wiser temperature control",
+      "recommendation": "We recommend the Schneider Electric Wiser Flush-Mounted Thermostat where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "Flush wall-box thermostat format",
+        "Water UFH/radiator applications stated for 2 A class",
+        "App schedules via hub"
+      ],
+      "notFor": [
+        "Electric UFH loads beyond 2 A class",
+        "DIY mains wiring",
+        "Assuming every flush variant is identical"
+      ]
+    },
+    "strengths": [
+      "Flush wall-box thermostat format",
+      "Water UFH/radiator applications stated for 2 A class",
+      "App schedules via hub"
+    ],
+    "considerations": [
+      "Electric UFH loads beyond 2 A class",
+      "DIY mains wiring",
+      "Assuming every flush variant is identical"
+    ],
+    "faqs": [
+      {
+        "question": "Can it run electric underfloor heating directly?",
+        "answer": "Only if the exact reference rating covers the load; 2 A-class devices are for water systems/valves, not large electric mats."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of Schneider Electric Wiser Home (Wiser Hub + Wiser Home app), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Wiser Flush-Mounted Thermostat"
+      },
+      {
+        "label": "System",
+        "value": "Schneider Electric Wiser Home (Wiser Hub + Wiser Home app)"
+      },
+      {
+        "label": "Protocol",
+        "value": "Zigbee (to Wiser Hub)"
+      },
+      {
+        "label": "Class",
+        "value": "Flush-mounted thermostat; 2 A guide listed by Schneider"
+      },
+      {
+        "label": "Display",
+        "value": "Dot-matrix current/set temperature on related 2 A model"
+      },
+      {
+        "label": "Functions",
+        "value": "Valve protection, heat/cool changeover stated for related model"
+      },
+      {
+        "label": "Load",
+        "value": "Exact current rating per reference — confirm before wiring"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Wiser Home official product information",
+        "url": "https://productinfo.se.com/wiser_home",
+        "official": true
+      },
+      {
+        "title": "Wiser Micro Module Dimmer official device user guide",
+        "url": "https://productinfo.se.com/wiser_home/wiser-micro-module-dimmer_device-user-guide_wiser-home/English/Wiser_Micro_Module_Dimmer_Wiser_Home_Device%20user%20guide.pdf",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://wiser.draytoncontrols.co.uk/cdn/shop/files/Shopify-radstat-angledcopy-expanded.png?v=1763458961&width=2630",
+      "alt": "Wiser radiator thermostat (official UK Wiser range image, illustrative — not the exact product or region)",
+      "sourceUrl": "https://wiser.draytoncontrols.co.uk/smart-radiator-thermostat"
+    }
+  },
+  {
+    "slug": "schneider-electric-wiser-boiler-relay",
+    "title": "Schneider Electric Wiser Boiler Relay",
+    "brandSlug": "schneider-electric-wiser",
+    "productTypeSlug": "home-automation-device",
+    "modelNumber": "Wiser Boiler Relay",
+    "summary": "We recommend the Schneider Electric Wiser Boiler Relay with conditions — we recommend it as the Wiser boiler interface — because Schneider lists the Wiser Boiler Relay as a Wiser Home heating device paired through the hub, making it the switching interface between Wiser thermostats/schedules and the boiler/heating circuit. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [],
+    "protocols": [
+      "Zigbee (to Wiser Hub)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Wiser Home devices pair to a Wiser Hub (hub must be installed first; mains-powered devices are added before battery devices per Schneider) and are configured in the Wiser Home app; they are not standalone app devices and generic Zigbee-hub compatibility is Unknown. Exact reference suffix/region matters — Schneider lists regional variants and some references as discontinued in some markets, so current support for the exact model in your country must be confirmed. Mains, boiler, underfloor-heating and socket work is electrician/heating-engineer work with voltage/frequency and load checks. Voice control (Alexa/Google) is via the hub/app where Schneider states it, not built into sensors. Exact model: Wiser Boiler Relay. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Wiser Hub installed and online first, Wiser Home app account; add mains-powered devices before battery devices",
+      "Qualified electrician/heating engineer for mains, boiler, underfloor-heating and socket wiring",
+      "Exact reference (including regional suffix), country support, voltage/frequency and firmware confirmed before ordering"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend it as the Wiser boiler interface",
+      "recommendation": "We recommend the Schneider Electric Wiser Boiler Relay where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "Boiler/heating circuit switching in Wiser",
+        "Hub/app schedule control",
+        "Thermostat-linked heating demand"
+      ],
+      "notFor": [
+        "DIY boiler wiring",
+        "Boilers without compatible control terminals",
+        "Standalone thermostat use"
+      ]
+    },
+    "strengths": [
+      "Boiler/heating circuit switching in Wiser",
+      "Hub/app schedule control",
+      "Thermostat-linked heating demand"
+    ],
+    "considerations": [
+      "DIY boiler wiring",
+      "Boilers without compatible control terminals",
+      "Standalone thermostat use"
+    ],
+    "faqs": [
+      {
+        "question": "Do I still need a thermostat?",
+        "answer": "Yes. The relay switches; room/radiator thermostats and schedules create the demand."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of Schneider Electric Wiser Home (Wiser Hub + Wiser Home app), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Wiser Boiler Relay"
+      },
+      {
+        "label": "System",
+        "value": "Schneider Electric Wiser Home (Wiser Hub + Wiser Home app)"
+      },
+      {
+        "label": "Protocol",
+        "value": "Zigbee (to Wiser Hub)"
+      },
+      {
+        "label": "Role",
+        "value": "Boiler relay / heating actuator"
+      },
+      {
+        "label": "Hub",
+        "value": "Wiser Hub + Wiser Home app required"
+      },
+      {
+        "label": "Wiring",
+        "value": "Heating engineer/electrician; boiler terminal compatibility to confirm"
+      },
+      {
+        "label": "Rating",
+        "value": "Not stated in basic listing — Unknown"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Wiser Home official product information",
+        "url": "https://productinfo.se.com/wiser_home",
+        "official": true
+      },
+      {
+        "title": "Wiser Micro Module Dimmer official device user guide",
+        "url": "https://productinfo.se.com/wiser_home/wiser-micro-module-dimmer_device-user-guide_wiser-home/English/Wiser_Micro_Module_Dimmer_Wiser_Home_Device%20user%20guide.pdf",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://wiser.draytoncontrols.co.uk/cdn/shop/files/Shopify-radstat-angledcopy-expanded.png?v=1763458961&width=2630",
+      "alt": "Wiser radiator thermostat (official UK Wiser range image, illustrative — not the exact product or region)",
+      "sourceUrl": "https://wiser.draytoncontrols.co.uk/smart-radiator-thermostat"
+    }
+  },
+  {
+    "slug": "schneider-electric-wiser-underfloor-heating-controller",
+    "title": "Schneider Electric Wiser Underfloor Heating Controller",
+    "brandSlug": "schneider-electric-wiser",
+    "productTypeSlug": "home-automation-device",
+    "modelNumber": "Wiser UFH Controller",
+    "summary": "We recommend the Schneider Electric Wiser Underfloor Heating Controller with conditions — our pick for Wiser underfloor-heating zones — because Schneider lists the Wiser Underfloor Heating Controller / Connection Strip as a Wiser Home heating device, pairing zone thermostats to UFH actuators through the hub/app. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [],
+    "protocols": [
+      "Zigbee (to Wiser Hub)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Wiser Home devices pair to a Wiser Hub (hub must be installed first; mains-powered devices are added before battery devices per Schneider) and are configured in the Wiser Home app; they are not standalone app devices and generic Zigbee-hub compatibility is Unknown. Exact reference suffix/region matters — Schneider lists regional variants and some references as discontinued in some markets, so current support for the exact model in your country must be confirmed. Mains, boiler, underfloor-heating and socket work is electrician/heating-engineer work with voltage/frequency and load checks. Voice control (Alexa/Google) is via the hub/app where Schneider states it, not built into sensors. Exact model: Wiser UFH Controller. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Wiser Hub installed and online first, Wiser Home app account; add mains-powered devices before battery devices",
+      "Qualified electrician/heating engineer for mains, boiler, underfloor-heating and socket wiring",
+      "Exact reference (including regional suffix), country support, voltage/frequency and firmware confirmed before ordering"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for Wiser underfloor-heating zones",
+      "recommendation": "We recommend the Schneider Electric Wiser Underfloor Heating Controller where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "Multi-zone UFH control",
+        "Connection-strip wiring format",
+        "App schedules via hub"
+      ],
+      "notFor": [
+        "DIY UFH wiring",
+        "Electric mat assumptions",
+        "Zone count assumptions"
+      ]
+    },
+    "strengths": [
+      "Multi-zone UFH control",
+      "Connection-strip wiring format",
+      "App schedules via hub"
+    ],
+    "considerations": [
+      "DIY UFH wiring",
+      "Electric mat assumptions",
+      "Zone count assumptions"
+    ],
+    "faqs": [
+      {
+        "question": "How many zones does it support?",
+        "answer": "Unknown from the listing; confirm the exact reference and zone count before design."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of Schneider Electric Wiser Home (Wiser Hub + Wiser Home app), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Wiser UFH Controller"
+      },
+      {
+        "label": "System",
+        "value": "Schneider Electric Wiser Home (Wiser Hub + Wiser Home app)"
+      },
+      {
+        "label": "Protocol",
+        "value": "Zigbee (to Wiser Hub)"
+      },
+      {
+        "label": "Role",
+        "value": "UFH controller / connection strip"
+      },
+      {
+        "label": "Zones",
+        "value": "Not stated in basic listing — Unknown"
+      },
+      {
+        "label": "Actuators",
+        "value": "Compatible UFH actuators/valves required"
+      },
+      {
+        "label": "Wiring",
+        "value": "Heating engineer/electrician only"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Wiser Home official product information",
+        "url": "https://productinfo.se.com/wiser_home",
+        "official": true
+      },
+      {
+        "title": "Wiser Micro Module Dimmer official device user guide",
+        "url": "https://productinfo.se.com/wiser_home/wiser-micro-module-dimmer_device-user-guide_wiser-home/English/Wiser_Micro_Module_Dimmer_Wiser_Home_Device%20user%20guide.pdf",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://wiser.draytoncontrols.co.uk/cdn/shop/files/Shopify-radstat-angledcopy-expanded.png?v=1763458961&width=2630",
+      "alt": "Wiser radiator thermostat (official UK Wiser range image, illustrative — not the exact product or region)",
+      "sourceUrl": "https://wiser.draytoncontrols.co.uk/smart-radiator-thermostat"
+    }
+  },
+  {
+    "slug": "schneider-electric-wiser-micro-module-dimmer",
+    "title": "Schneider Electric Wiser Micro Module Dimmer",
+    "brandSlug": "schneider-electric-wiser",
+    "productTypeSlug": "smart-dimmer",
+    "modelNumber": "CCT5010-0002",
+    "summary": "We recommend the Schneider Electric Wiser Micro Module Dimmer with conditions — our pick to make a push-button switch smart — because Schneider states model CCT5010-0002 combines smart dimming with ordinary mechanical push-buttons, switches/dims ohmic, inductive and capacitive loads and dimmable LEDs, supports up to 10 single mechanical push-buttons, dimming-range setting, schedules and overload/overheat/short-circuit protection. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Zigbee (to Wiser Hub)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Wiser Home devices pair to a Wiser Hub (hub must be installed first; mains-powered devices are added before battery devices per Schneider) and are configured in the Wiser Home app; they are not standalone app devices and generic Zigbee-hub compatibility is Unknown. Exact reference suffix/region matters — Schneider lists regional variants and some references as discontinued in some markets, so current support for the exact model in your country must be confirmed. Mains, boiler, underfloor-heating and socket work is electrician/heating-engineer work with voltage/frequency and load checks. Voice control (Alexa/Google) is via the hub/app where Schneider states it, not built into sensors. Exact model: CCT5010-0002. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Wiser Hub installed and online first, Wiser Home app account; add mains-powered devices before battery devices",
+      "Qualified electrician/heating engineer for mains, boiler, underfloor-heating and socket wiring",
+      "Exact reference (including regional suffix), country support, voltage/frequency and firmware confirmed before ordering"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick to make a push-button switch smart",
+      "recommendation": "We recommend the Schneider Electric Wiser Micro Module Dimmer where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "Keeps mechanical push-button look",
+        "Up to 10 push-buttons stated",
+        "Dimmable LED support stated"
+      ],
+      "notFor": [
+        "Non-dimmable lamps",
+        "Devices needing permanent power",
+        "DIY mains wiring"
+      ]
+    },
+    "strengths": [
+      "Keeps mechanical push-button look",
+      "Up to 10 push-buttons stated",
+      "Dimmable LED support stated"
+    ],
+    "considerations": [
+      "Non-dimmable lamps",
+      "Devices needing permanent power",
+      "DIY mains wiring"
+    ],
+    "faqs": [
+      {
+        "question": "Can it control a fridge or router?",
+        "answer": "No. Schneider warns not to control devices that depend on a permanent power supply."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of Schneider Electric Wiser Home (Wiser Hub + Wiser Home app), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "CCT5010-0002"
+      },
+      {
+        "label": "System",
+        "value": "Schneider Electric Wiser Home (Wiser Hub + Wiser Home app)"
+      },
+      {
+        "label": "Protocol",
+        "value": "Zigbee (to Wiser Hub)"
+      },
+      {
+        "label": "Model",
+        "value": "CCT5010-0002"
+      },
+      {
+        "label": "Loads",
+        "value": "Ohmic, inductive, capacitive; dimmable LEDs"
+      },
+      {
+        "label": "Push-buttons",
+        "value": "Maximum 10 single mechanical push-buttons"
+      },
+      {
+        "label": "Protection",
+        "value": "Overload, overheating, short-circuit protection stated"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Wiser Micro Module Dimmer official guide",
+        "url": "https://productinfo.se.com/wiser_home/wiser-micro-module-dimmer_device-user-guide_wiser-home/English/Wiser_Micro_Module_Dimmer_Wiser_Home_Device%20user%20guide.pdf",
+        "official": true
+      },
+      {
+        "title": "Schneider Electric Wiser Home official product information",
+        "url": "https://productinfo.se.com/wiser_home",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://wiser.draytoncontrols.co.uk/cdn/shop/files/Shopify-radstat-angledcopy-expanded.png?v=1763458961&width=2630",
+      "alt": "Wiser radiator thermostat (official UK Wiser range image, illustrative — not the exact product or region)",
+      "sourceUrl": "https://wiser.draytoncontrols.co.uk/smart-radiator-thermostat"
+    }
+  },
+  {
+    "slug": "schneider-electric-wiser-micro-module-light-switch",
+    "title": "Schneider Electric Wiser Micro Module Light Switch",
+    "brandSlug": "schneider-electric-wiser",
+    "productTypeSlug": "smart-switch",
+    "modelNumber": "CCT5011-0002",
+    "summary": "We recommend the Schneider Electric Wiser Micro Module Light Switch with conditions — we recommend it to connect existing push-buttons — because the basic listing states model CCT5011-0002 converts compatible mechanical push-buttons into smart switches in Wiser Home, paired to the hub for app/schedule control. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Zigbee (to Wiser Hub)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Wiser Home devices pair to a Wiser Hub (hub must be installed first; mains-powered devices are added before battery devices per Schneider) and are configured in the Wiser Home app; they are not standalone app devices and generic Zigbee-hub compatibility is Unknown. Exact reference suffix/region matters — Schneider lists regional variants and some references as discontinued in some markets, so current support for the exact model in your country must be confirmed. Mains, boiler, underfloor-heating and socket work is electrician/heating-engineer work with voltage/frequency and load checks. Voice control (Alexa/Google) is via the hub/app where Schneider states it, not built into sensors. Exact model: CCT5011-0002. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Wiser Hub installed and online first, Wiser Home app account; add mains-powered devices before battery devices",
+      "Qualified electrician/heating engineer for mains, boiler, underfloor-heating and socket wiring",
+      "Exact reference (including regional suffix), country support, voltage/frequency and firmware confirmed before ordering"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend it to connect existing push-buttons",
+      "recommendation": "We recommend the Schneider Electric Wiser Micro Module Light Switch where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "Keeps existing push-button design",
+        "App/schedule switching via hub",
+        "Hidden micromodule format"
+      ],
+      "notFor": [
+        "Dimming expectations",
+        "Incompatible switch mechanisms",
+        "DIY mains wiring"
+      ]
+    },
+    "strengths": [
+      "Keeps existing push-button design",
+      "App/schedule switching via hub",
+      "Hidden micromodule format"
+    ],
+    "considerations": [
+      "Dimming expectations",
+      "Incompatible switch mechanisms",
+      "DIY mains wiring"
+    ],
+    "faqs": [
+      {
+        "question": "Dimmer or light switch module?",
+        "answer": "We would choose CCT5010-0002 for dimming and this switch module for on/off circuits."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of Schneider Electric Wiser Home (Wiser Hub + Wiser Home app), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "CCT5011-0002"
+      },
+      {
+        "label": "System",
+        "value": "Schneider Electric Wiser Home (Wiser Hub + Wiser Home app)"
+      },
+      {
+        "label": "Protocol",
+        "value": "Zigbee (to Wiser Hub)"
+      },
+      {
+        "label": "Model",
+        "value": "CCT5011-0002"
+      },
+      {
+        "label": "Function",
+        "value": "Micro module light switch (on/off)"
+      },
+      {
+        "label": "Hub",
+        "value": "Wiser Hub required"
+      },
+      {
+        "label": "Load rating",
+        "value": "Not stated in basic listing — confirm"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Wiser Home official product information",
+        "url": "https://productinfo.se.com/wiser_home",
+        "official": true
+      },
+      {
+        "title": "Wiser Micro Module Dimmer official device user guide",
+        "url": "https://productinfo.se.com/wiser_home/wiser-micro-module-dimmer_device-user-guide_wiser-home/English/Wiser_Micro_Module_Dimmer_Wiser_Home_Device%20user%20guide.pdf",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://wiser.draytoncontrols.co.uk/cdn/shop/files/Shopify-radstat-angledcopy-expanded.png?v=1763458961&width=2630",
+      "alt": "Wiser radiator thermostat (official UK Wiser range image, illustrative — not the exact product or region)",
+      "sourceUrl": "https://wiser.draytoncontrols.co.uk/smart-radiator-thermostat"
+    }
+  },
+  {
+    "slug": "schneider-electric-wiser-wireless-switch",
+    "title": "Schneider Electric Wiser Wireless Switch",
+    "brandSlug": "schneider-electric-wiser",
+    "productTypeSlug": "smart-controller",
+    "modelNumber": "Wiser Wireless Switch",
+    "summary": "We recommend the Schneider Electric Wiser Wireless Switch with conditions — we recommend it as an extra Wiser control point — because the basic listing describes a battery wireless switch for controlling Wiser connected devices, and Schneider guides describe pairing wireless switches directly with micro-module dimmers as well as through the hub. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Zigbee (battery)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Wiser Home devices pair to a Wiser Hub (hub must be installed first; mains-powered devices are added before battery devices per Schneider) and are configured in the Wiser Home app; they are not standalone app devices and generic Zigbee-hub compatibility is Unknown. Exact reference suffix/region matters — Schneider lists regional variants and some references as discontinued in some markets, so current support for the exact model in your country must be confirmed. Mains, boiler, underfloor-heating and socket work is electrician/heating-engineer work with voltage/frequency and load checks. Voice control (Alexa/Google) is via the hub/app where Schneider states it, not built into sensors. Exact model: Wiser Wireless Switch. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Wiser Hub installed and online first, Wiser Home app account; add mains-powered devices before battery devices",
+      "Qualified electrician/heating engineer for mains, boiler, underfloor-heating and socket wiring",
+      "Exact reference (including regional suffix), country support, voltage/frequency and firmware confirmed before ordering"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend it as an extra Wiser control point",
+      "recommendation": "We recommend the Schneider Electric Wiser Wireless Switch where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "Extra control point without load wiring",
+        "Pairing with micro modules stated",
+        "Scene/device control in Wiser"
+      ],
+      "notFor": [
+        "Standalone load switching",
+        "Outdoor use (not stated)",
+        "Exact gang/battery assumptions"
+      ]
+    },
+    "strengths": [
+      "Extra control point without load wiring",
+      "Pairing with micro modules stated",
+      "Scene/device control in Wiser"
+    ],
+    "considerations": [
+      "Standalone load switching",
+      "Outdoor use (not stated)",
+      "Exact gang/battery assumptions"
+    ],
+    "faqs": [
+      {
+        "question": "Does it need the hub for basic pairing?",
+        "answer": "Schneider guides describe direct pairing with a micro-module dimmer; hub pairing adds app/scenes."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of Schneider Electric Wiser Home (Wiser Hub + Wiser Home app), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Wiser Wireless Switch"
+      },
+      {
+        "label": "System",
+        "value": "Schneider Electric Wiser Home (Wiser Hub + Wiser Home app)"
+      },
+      {
+        "label": "Protocol",
+        "value": "Zigbee (battery)"
+      },
+      {
+        "label": "Power",
+        "value": "Battery wireless switch"
+      },
+      {
+        "label": "Pairing",
+        "value": "Wiser Hub and/or micro-module pairing per guide"
+      },
+      {
+        "label": "Functions",
+        "value": "Control Wiser connected devices"
+      },
+      {
+        "label": "Exact variant",
+        "value": "Gang/reference per exact model — confirm"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Wiser Home official product information",
+        "url": "https://productinfo.se.com/wiser_home",
+        "official": true
+      },
+      {
+        "title": "Wiser Micro Module Dimmer official device user guide",
+        "url": "https://productinfo.se.com/wiser_home/wiser-micro-module-dimmer_device-user-guide_wiser-home/English/Wiser_Micro_Module_Dimmer_Wiser_Home_Device%20user%20guide.pdf",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://wiser.draytoncontrols.co.uk/cdn/shop/files/Shopify-radstat-angledcopy-expanded.png?v=1763458961&width=2630",
+      "alt": "Wiser radiator thermostat (official UK Wiser range image, illustrative — not the exact product or region)",
+      "sourceUrl": "https://wiser.draytoncontrols.co.uk/smart-radiator-thermostat"
+    }
+  },
+  {
+    "slug": "schneider-electric-wiser-connected-socket-outlet",
+    "title": "Schneider Electric Wiser Connected Socket Outlet",
+    "brandSlug": "schneider-electric-wiser",
+    "productTypeSlug": "smart-plug",
+    "modelNumber": "Wiser Connected Socket",
+    "summary": "We recommend the Schneider Electric Wiser Connected Socket Outlet with conditions — we recommend it only with exact regional reference confirmed — because Schneider Wiser material describes connected socket outlets for appliance switching and energy functions in Wiser Home, but socket format, current rating and reference vary by country and range (Odace/Unica/System M etc.). We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [
+      "alexa",
+      "google-home"
+    ],
+    "protocols": [
+      "Zigbee (to Wiser Hub)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Wiser Home devices pair to a Wiser Hub (hub must be installed first; mains-powered devices are added before battery devices per Schneider) and are configured in the Wiser Home app; they are not standalone app devices and generic Zigbee-hub compatibility is Unknown. Exact reference suffix/region matters — Schneider lists regional variants and some references as discontinued in some markets, so current support for the exact model in your country must be confirmed. Mains, boiler, underfloor-heating and socket work is electrician/heating-engineer work with voltage/frequency and load checks. Voice control (Alexa/Google) is via the hub/app where Schneider states it, not built into sensors. Exact model: Wiser Connected Socket. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Wiser Hub installed and online first, Wiser Home app account; add mains-powered devices before battery devices",
+      "Qualified electrician/heating engineer for mains, boiler, underfloor-heating and socket wiring",
+      "Exact reference (including regional suffix), country support, voltage/frequency and firmware confirmed before ordering"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend it only with exact regional reference confirmed",
+      "recommendation": "We recommend the Schneider Electric Wiser Connected Socket Outlet where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "Appliance switching in Wiser Home",
+        "Energy functions where stated",
+        "Matching regional wiring-device ranges"
+      ],
+      "notFor": [
+        "Wrong country socket format",
+        "High loads beyond exact rating",
+        "DIY socket wiring"
+      ]
+    },
+    "strengths": [
+      "Appliance switching in Wiser Home",
+      "Energy functions where stated",
+      "Matching regional wiring-device ranges"
+    ],
+    "considerations": [
+      "Wrong country socket format",
+      "High loads beyond exact rating",
+      "DIY socket wiring"
+    ],
+    "faqs": [
+      {
+        "question": "Which reference should I buy?",
+        "answer": "The one matching your country socket standard and wiring-device range; the generic name is not enough."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of Schneider Electric Wiser Home (Wiser Hub + Wiser Home app), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "Wiser Connected Socket"
+      },
+      {
+        "label": "System",
+        "value": "Schneider Electric Wiser Home (Wiser Hub + Wiser Home app)"
+      },
+      {
+        "label": "Protocol",
+        "value": "Zigbee (to Wiser Hub)"
+      },
+      {
+        "label": "Function",
+        "value": "Connected socket outlet"
+      },
+      {
+        "label": "Format",
+        "value": "Regional range/format per exact reference — confirm"
+      },
+      {
+        "label": "Rating",
+        "value": "16 A appears on several Schneider connected sockets; exact reference decides"
+      },
+      {
+        "label": "Energy",
+        "value": "Per exact reference — Unknown until confirmed"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Wiser Home official product information",
+        "url": "https://productinfo.se.com/wiser_home",
+        "official": true
+      },
+      {
+        "title": "Wiser Micro Module Dimmer official device user guide",
+        "url": "https://productinfo.se.com/wiser_home/wiser-micro-module-dimmer_device-user-guide_wiser-home/English/Wiser_Micro_Module_Dimmer_Wiser_Home_Device%20user%20guide.pdf",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://wiser.draytoncontrols.co.uk/cdn/shop/files/Shopify-radstat-angledcopy-expanded.png?v=1763458961&width=2630",
+      "alt": "Wiser radiator thermostat (official UK Wiser range image, illustrative — not the exact product or region)",
+      "sourceUrl": "https://wiser.draytoncontrols.co.uk/smart-radiator-thermostat"
+    }
+  },
+  {
+    "slug": "schneider-electric-wiser-motion-sensor",
+    "title": "Schneider Electric Wiser Motion Sensor",
+    "brandSlug": "schneider-electric-wiser",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "CCT595011",
+    "summary": "We recommend the Schneider Electric Wiser Motion Sensor with conditions — our pick for Wiser motion-plus-light automation — because Schneider states CCT595011 reports movement and measures luminance, detects within 4 m diameter on ceiling or 5 m/110° on wall, uses Zigbee, 3 V operation, IP20 and approximately 5-year battery life on the Egypt product page. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [],
+    "protocols": [
+      "Zigbee"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Wiser Home devices pair to a Wiser Hub (hub must be installed first; mains-powered devices are added before battery devices per Schneider) and are configured in the Wiser Home app; they are not standalone app devices and generic Zigbee-hub compatibility is Unknown. Exact reference suffix/region matters — Schneider lists regional variants and some references as discontinued in some markets, so current support for the exact model in your country must be confirmed. Mains, boiler, underfloor-heating and socket work is electrician/heating-engineer work with voltage/frequency and load checks. Voice control (Alexa/Google) is via the hub/app where Schneider states it, not built into sensors. Exact model: CCT595011. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Wiser Hub installed and online first, Wiser Home app account; add mains-powered devices before battery devices",
+      "Qualified electrician/heating engineer for mains, boiler, underfloor-heating and socket wiring",
+      "Exact reference (including regional suffix), country support, voltage/frequency and firmware confirmed before ordering"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for Wiser motion-plus-light automation",
+      "recommendation": "We recommend the Schneider Electric Wiser Motion Sensor where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "Motion + luminance sensing",
+        "Ceiling 360° / wall 110° stated",
+        "~5-year battery stated"
+      ],
+      "notFor": [
+        "Outdoor use (IP20)",
+        "Alarm certification expectations",
+        "Regional discontinued-reference risk"
+      ]
+    },
+    "strengths": [
+      "Motion + luminance sensing",
+      "Ceiling 360° / wall 110° stated",
+      "~5-year battery stated"
+    ],
+    "considerations": [
+      "Outdoor use (IP20)",
+      "Alarm certification expectations",
+      "Regional discontinued-reference risk"
+    ],
+    "faqs": [
+      {
+        "question": "Can it trigger lights only when dark?",
+        "answer": "Yes, luminance measurement lets Wiser automations combine motion with brightness conditions."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of Schneider Electric Wiser Home (Wiser Hub + Wiser Home app), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "CCT595011"
+      },
+      {
+        "label": "System",
+        "value": "Schneider Electric Wiser Home (Wiser Hub + Wiser Home app)"
+      },
+      {
+        "label": "Protocol",
+        "value": "Zigbee"
+      },
+      {
+        "label": "Model",
+        "value": "CCT595011"
+      },
+      {
+        "label": "Detection",
+        "value": "Ceiling 4 m diameter; wall 5 m, 110°"
+      },
+      {
+        "label": "Power",
+        "value": "3 V; battery life approx. 5 years stated"
+      },
+      {
+        "label": "Rating",
+        "value": "IP20; width 26.6 mm stated"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Schneider Electric CCT595011 official product page",
+        "url": "https://www.se.com/eg/en/product/CCT595011/connected-movement-detector-wiser-white/",
+        "official": true
+      },
+      {
+        "title": "Wiser Home official product information",
+        "url": "https://productinfo.se.com/wiser_home",
+        "official": true
+      },
+      {
+        "title": "Wiser Micro Module Dimmer official device user guide",
+        "url": "https://productinfo.se.com/wiser_home/wiser-micro-module-dimmer_device-user-guide_wiser-home/English/Wiser_Micro_Module_Dimmer_Wiser_Home_Device%20user%20guide.pdf",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://wiser.draytoncontrols.co.uk/cdn/shop/files/Shopify-radstat-angledcopy-expanded.png?v=1763458961&width=2630",
+      "alt": "Wiser radiator thermostat (official UK Wiser range image, illustrative — not the exact product or region)",
+      "sourceUrl": "https://wiser.draytoncontrols.co.uk/smart-radiator-thermostat"
+    }
+  },
+  {
+    "slug": "schneider-electric-wiser-window-door-sensor",
+    "title": "Schneider Electric Wiser Window/Door Sensor",
+    "brandSlug": "schneider-electric-wiser",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "CCT591011",
+    "summary": "We recommend the Schneider Electric Wiser Window/Door Sensor with conditions — we recommend it for Wiser open/closed automations — because Schneider states CCT591011 detects whether a door or window is opened or closed for Wiser Home automations and notifications through the hub. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [],
+    "protocols": [
+      "Zigbee (to Wiser Hub)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Wiser Home devices pair to a Wiser Hub (hub must be installed first; mains-powered devices are added before battery devices per Schneider) and are configured in the Wiser Home app; they are not standalone app devices and generic Zigbee-hub compatibility is Unknown. Exact reference suffix/region matters — Schneider lists regional variants and some references as discontinued in some markets, so current support for the exact model in your country must be confirmed. Mains, boiler, underfloor-heating and socket work is electrician/heating-engineer work with voltage/frequency and load checks. Voice control (Alexa/Google) is via the hub/app where Schneider states it, not built into sensors. Exact model: CCT591011. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Wiser Hub installed and online first, Wiser Home app account; add mains-powered devices before battery devices",
+      "Qualified electrician/heating engineer for mains, boiler, underfloor-heating and socket wiring",
+      "Exact reference (including regional suffix), country support, voltage/frequency and firmware confirmed before ordering"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend it for Wiser open/closed automations",
+      "recommendation": "We recommend the Schneider Electric Wiser Window/Door Sensor where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "Open/closed detection",
+        "Heating/scene automations",
+        "Hub notifications"
+      ],
+      "notFor": [
+        "Certified alarm use",
+        "Standalone app alerts without hub",
+        "Metal-frame mounting assumptions"
+      ]
+    },
+    "strengths": [
+      "Open/closed detection",
+      "Heating/scene automations",
+      "Hub notifications"
+    ],
+    "considerations": [
+      "Certified alarm use",
+      "Standalone app alerts without hub",
+      "Metal-frame mounting assumptions"
+    ],
+    "faqs": [
+      {
+        "question": "Can it turn heating off when a window opens?",
+        "answer": "That automation is possible in Wiser when linked to heating devices; exact behaviour is configured in the app."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of Schneider Electric Wiser Home (Wiser Hub + Wiser Home app), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "CCT591011"
+      },
+      {
+        "label": "System",
+        "value": "Schneider Electric Wiser Home (Wiser Hub + Wiser Home app)"
+      },
+      {
+        "label": "Protocol",
+        "value": "Zigbee (to Wiser Hub)"
+      },
+      {
+        "label": "Model",
+        "value": "CCT591011"
+      },
+      {
+        "label": "Function",
+        "value": "Door/window open-closed detection"
+      },
+      {
+        "label": "Hub",
+        "value": "Wiser Hub required for app/automations"
+      },
+      {
+        "label": "Battery/range",
+        "value": "Not stated in basic listing — Unknown"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Wiser Home official product information",
+        "url": "https://productinfo.se.com/wiser_home",
+        "official": true
+      },
+      {
+        "title": "Wiser Micro Module Dimmer official device user guide",
+        "url": "https://productinfo.se.com/wiser_home/wiser-micro-module-dimmer_device-user-guide_wiser-home/English/Wiser_Micro_Module_Dimmer_Wiser_Home_Device%20user%20guide.pdf",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://wiser.draytoncontrols.co.uk/cdn/shop/files/Shopify-radstat-angledcopy-expanded.png?v=1763458961&width=2630",
+      "alt": "Wiser radiator thermostat (official UK Wiser range image, illustrative — not the exact product or region)",
+      "sourceUrl": "https://wiser.draytoncontrols.co.uk/smart-radiator-thermostat"
+    }
+  },
+  {
+    "slug": "schneider-electric-wiser-water-leakage-sensor",
+    "title": "Schneider Electric Wiser Water Leakage Sensor",
+    "brandSlug": "schneider-electric-wiser",
+    "productTypeSlug": "leak-detector",
+    "modelNumber": "CCT592011",
+    "summary": "We recommend the Schneider Electric Wiser Water Leakage Sensor with conditions — our pick for leak warning with local alarm — because Schneider states CCT592011 has two sensing pads that activate in water, sounds a local alarm even unpaired, and reports to the app via the Wiser Hub; product pages state Zigbee 3.0, 3 V and 5-year battery life. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [],
+    "protocols": [
+      "Zigbee 3.0"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Wiser Home devices pair to a Wiser Hub (hub must be installed first; mains-powered devices are added before battery devices per Schneider) and are configured in the Wiser Home app; they are not standalone app devices and generic Zigbee-hub compatibility is Unknown. Exact reference suffix/region matters — Schneider lists regional variants and some references as discontinued in some markets, so current support for the exact model in your country must be confirmed. Mains, boiler, underfloor-heating and socket work is electrician/heating-engineer work with voltage/frequency and load checks. Voice control (Alexa/Google) is via the hub/app where Schneider states it, not built into sensors. Exact model: CCT592011. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Wiser Hub installed and online first, Wiser Home app account; add mains-powered devices before battery devices",
+      "Qualified electrician/heating engineer for mains, boiler, underfloor-heating and socket wiring",
+      "Exact reference (including regional suffix), country support, voltage/frequency and firmware confirmed before ordering"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for leak warning with local alarm",
+      "recommendation": "We recommend the Schneider Electric Wiser Water Leakage Sensor where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "Local sound alarm plus app report",
+        "Works as alarm even unpaired stated",
+        "5-year battery stated"
+      ],
+      "notFor": [
+        "Flood prevention by itself",
+        "Automatic water shut-off without a valve",
+        "Submersion use"
+      ]
+    },
+    "strengths": [
+      "Local sound alarm plus app report",
+      "Works as alarm even unpaired stated",
+      "5-year battery stated"
+    ],
+    "considerations": [
+      "Flood prevention by itself",
+      "Automatic water shut-off without a valve",
+      "Submersion use"
+    ],
+    "faqs": [
+      {
+        "question": "Does it shut off the water?",
+        "answer": "No. It alarms and notifies; shut-off needs a separate compatible valve/automation."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of Schneider Electric Wiser Home (Wiser Hub + Wiser Home app), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "CCT592011"
+      },
+      {
+        "label": "System",
+        "value": "Schneider Electric Wiser Home (Wiser Hub + Wiser Home app)"
+      },
+      {
+        "label": "Protocol",
+        "value": "Zigbee 3.0"
+      },
+      {
+        "label": "Model",
+        "value": "CCT592011"
+      },
+      {
+        "label": "Sensing",
+        "value": "Two bottom sensing pads"
+      },
+      {
+        "label": "Power",
+        "value": "3 V; battery life 5 years stated"
+      },
+      {
+        "label": "Size",
+        "value": "68.68 x 70.8 x 18.96 mm stated on product page"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Schneider Electric CCT592011 official product page",
+        "url": "https://www.se.com/eg/en/product/CCT592011/water-leakage-sensor-wiser/",
+        "official": true
+      },
+      {
+        "title": "Wiser Home official product information",
+        "url": "https://productinfo.se.com/wiser_home",
+        "official": true
+      },
+      {
+        "title": "Wiser Micro Module Dimmer official device user guide",
+        "url": "https://productinfo.se.com/wiser_home/wiser-micro-module-dimmer_device-user-guide_wiser-home/English/Wiser_Micro_Module_Dimmer_Wiser_Home_Device%20user%20guide.pdf",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://wiser.draytoncontrols.co.uk/cdn/shop/files/Shopify-radstat-angledcopy-expanded.png?v=1763458961&width=2630",
+      "alt": "Wiser radiator thermostat (official UK Wiser range image, illustrative — not the exact product or region)",
+      "sourceUrl": "https://wiser.draytoncontrols.co.uk/smart-radiator-thermostat"
+    }
+  },
+  {
+    "slug": "schneider-electric-wiser-temperature-humidity-sensor",
+    "title": "Schneider Electric Wiser Temperature/Humidity Sensor",
+    "brandSlug": "schneider-electric-wiser",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "CCT593011",
+    "summary": "We recommend the Schneider Electric Wiser Temperature/Humidity Sensor with conditions — we recommend it for room climate data in Wiser — because Schneider lists CCT593011 as a Wiser Home temperature/humidity sensor device guide, feeding environmental data to hub automations and heating/ventilation logic. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [],
+    "protocols": [
+      "Zigbee (to Wiser Hub)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Wiser Home devices pair to a Wiser Hub (hub must be installed first; mains-powered devices are added before battery devices per Schneider) and are configured in the Wiser Home app; they are not standalone app devices and generic Zigbee-hub compatibility is Unknown. Exact reference suffix/region matters — Schneider lists regional variants and some references as discontinued in some markets, so current support for the exact model in your country must be confirmed. Mains, boiler, underfloor-heating and socket work is electrician/heating-engineer work with voltage/frequency and load checks. Voice control (Alexa/Google) is via the hub/app where Schneider states it, not built into sensors. Exact model: CCT593011. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Wiser Hub installed and online first, Wiser Home app account; add mains-powered devices before battery devices",
+      "Qualified electrician/heating engineer for mains, boiler, underfloor-heating and socket wiring",
+      "Exact reference (including regional suffix), country support, voltage/frequency and firmware confirmed before ordering"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend it for room climate data in Wiser",
+      "recommendation": "We recommend the Schneider Electric Wiser Temperature/Humidity Sensor where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "Temperature + humidity data",
+        "Automation triggers via hub",
+        "Room climate monitoring"
+      ],
+      "notFor": [
+        "Calibrated lab measurement expectations",
+        "Outdoor use unless stated",
+        "Standalone display expectations"
+      ]
+    },
+    "strengths": [
+      "Temperature + humidity data",
+      "Automation triggers via hub",
+      "Room climate monitoring"
+    ],
+    "considerations": [
+      "Calibrated lab measurement expectations",
+      "Outdoor use unless stated",
+      "Standalone display expectations"
+    ],
+    "faqs": [
+      {
+        "question": "Does it control heating by itself?",
+        "answer": "It supplies data; thermostats/actuators and app automations do the control."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of Schneider Electric Wiser Home (Wiser Hub + Wiser Home app), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "CCT593011"
+      },
+      {
+        "label": "System",
+        "value": "Schneider Electric Wiser Home (Wiser Hub + Wiser Home app)"
+      },
+      {
+        "label": "Protocol",
+        "value": "Zigbee (to Wiser Hub)"
+      },
+      {
+        "label": "Model",
+        "value": "CCT593011"
+      },
+      {
+        "label": "Measures",
+        "value": "Temperature and humidity"
+      },
+      {
+        "label": "Hub",
+        "value": "Wiser Hub + app required"
+      },
+      {
+        "label": "Accuracy",
+        "value": "Not stated in basic listing — Unknown"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Wiser Home official product information",
+        "url": "https://productinfo.se.com/wiser_home",
+        "official": true
+      },
+      {
+        "title": "Wiser Micro Module Dimmer official device user guide",
+        "url": "https://productinfo.se.com/wiser_home/wiser-micro-module-dimmer_device-user-guide_wiser-home/English/Wiser_Micro_Module_Dimmer_Wiser_Home_Device%20user%20guide.pdf",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://wiser.draytoncontrols.co.uk/cdn/shop/files/Shopify-radstat-angledcopy-expanded.png?v=1763458961&width=2630",
+      "alt": "Wiser radiator thermostat (official UK Wiser range image, illustrative — not the exact product or region)",
+      "sourceUrl": "https://wiser.draytoncontrols.co.uk/smart-radiator-thermostat"
+    }
+  },
+  {
+    "slug": "schneider-electric-wiser-smoke-alarm-battery",
+    "title": "Schneider Electric Wiser Smoke Alarm Battery",
+    "brandSlug": "schneider-electric-wiser",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "CCT599001",
+    "summary": "We recommend the Schneider Electric Wiser Smoke Alarm Battery with conditions — we recommend it for connected smoke/heat warning — because Schneider states CCT599001 uses a photoelectric smoke sensor plus a temperature sensor for rapid heat rise, and sends Wiser app notifications when connected to the Wiser system. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [],
+    "protocols": [
+      "Zigbee (to Wiser Hub)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Wiser Home devices pair to a Wiser Hub (hub must be installed first; mains-powered devices are added before battery devices per Schneider) and are configured in the Wiser Home app; they are not standalone app devices and generic Zigbee-hub compatibility is Unknown. Exact reference suffix/region matters — Schneider lists regional variants and some references as discontinued in some markets, so current support for the exact model in your country must be confirmed. Mains, boiler, underfloor-heating and socket work is electrician/heating-engineer work with voltage/frequency and load checks. Voice control (Alexa/Google) is via the hub/app where Schneider states it, not built into sensors. Exact model: CCT599001. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Wiser Hub installed and online first, Wiser Home app account; add mains-powered devices before battery devices",
+      "Qualified electrician/heating engineer for mains, boiler, underfloor-heating and socket wiring",
+      "Exact reference (including regional suffix), country support, voltage/frequency and firmware confirmed before ordering"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "We recommend it for connected smoke/heat warning",
+      "recommendation": "We recommend the Schneider Electric Wiser Smoke Alarm Battery where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "Photoelectric smoke + heat sensing",
+        "App notifications via hub",
+        "Battery operation"
+      ],
+      "notFor": [
+        "CO detection (not stated)",
+        "Ignoring local alarm placement rules",
+        "App alerts without hub/internet"
+      ]
+    },
+    "strengths": [
+      "Photoelectric smoke + heat sensing",
+      "App notifications via hub",
+      "Battery operation"
+    ],
+    "considerations": [
+      "CO detection (not stated)",
+      "Ignoring local alarm placement rules",
+      "App alerts without hub/internet"
+    ],
+    "faqs": [
+      {
+        "question": "Is the 230 V version the same?",
+        "answer": "No. Schneider lists a separate 230 V smoke alarm reference; do not substitute references."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of Schneider Electric Wiser Home (Wiser Hub + Wiser Home app), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "CCT599001"
+      },
+      {
+        "label": "System",
+        "value": "Schneider Electric Wiser Home (Wiser Hub + Wiser Home app)"
+      },
+      {
+        "label": "Protocol",
+        "value": "Zigbee (to Wiser Hub)"
+      },
+      {
+        "label": "Model",
+        "value": "CCT599001"
+      },
+      {
+        "label": "Detection",
+        "value": "Photoelectric smoke + temperature/heat rise"
+      },
+      {
+        "label": "Power",
+        "value": "Battery (exact life per guide — confirm)"
+      },
+      {
+        "label": "Alerts",
+        "value": "Local alarm; app notifications when connected"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Wiser Home official product information",
+        "url": "https://productinfo.se.com/wiser_home",
+        "official": true
+      },
+      {
+        "title": "Wiser Micro Module Dimmer official device user guide",
+        "url": "https://productinfo.se.com/wiser_home/wiser-micro-module-dimmer_device-user-guide_wiser-home/English/Wiser_Micro_Module_Dimmer_Wiser_Home_Device%20user%20guide.pdf",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://wiser.draytoncontrols.co.uk/cdn/shop/files/Shopify-radstat-angledcopy-expanded.png?v=1763458961&width=2630",
+      "alt": "Wiser radiator thermostat (official UK Wiser range image, illustrative — not the exact product or region)",
+      "sourceUrl": "https://wiser.draytoncontrols.co.uk/smart-radiator-thermostat"
+    }
+  },
+  {
+    "slug": "schneider-electric-argus-motion-sensor-outdoor-360",
+    "title": "Schneider Electric ARGUS Motion Sensor Outdoor 360",
+    "brandSlug": "schneider-electric-wiser",
+    "productTypeSlug": "smart-sensor",
+    "modelNumber": "CCT564114",
+    "summary": "We recommend the Schneider Electric ARGUS Motion Sensor Outdoor 360 with conditions — our pick for outdoor Wiser motion sensing — because Schneider lists ARGUS Motion Sensor Outdoor 360 CCT564114 in Wiser Home safety/sensor guides, and the basic listing states 360-degree outdoor motion detection with lux measurement and temperature sensing. We would choose it only inside its stated system with professional installation where wiring is involved.",
+    "ecosystems": [],
+    "protocols": [
+      "Zigbee (to Wiser Hub)"
+    ],
+    "countriesAvailable": [],
+    "compatibilityNotes": "Wiser Home devices pair to a Wiser Hub (hub must be installed first; mains-powered devices are added before battery devices per Schneider) and are configured in the Wiser Home app; they are not standalone app devices and generic Zigbee-hub compatibility is Unknown. Exact reference suffix/region matters — Schneider lists regional variants and some references as discontinued in some markets, so current support for the exact model in your country must be confirmed. Mains, boiler, underfloor-heating and socket work is electrician/heating-engineer work with voltage/frequency and load checks. Voice control (Alexa/Google) is via the hub/app where Schneider states it, not built into sensors. Exact model: CCT564114. Compatibility is decided by the TechBoto deterministic checker from the exact model, region, radio, hub and firmware you enter; missing information is Unknown and never treated as compatible, and this profile does not override the checker.",
+    "setupRequirements": [
+      "Wiser Hub installed and online first, Wiser Home app account; add mains-powered devices before battery devices",
+      "Qualified electrician/heating engineer for mains, boiler, underfloor-heating and socket wiring",
+      "Exact reference (including regional suffix), country support, voltage/frequency and firmware confirmed before ordering"
+    ],
+    "verdict": {
+      "stance": "recommended-with-conditions",
+      "headline": "Our pick for outdoor Wiser motion sensing",
+      "recommendation": "We recommend the Schneider Electric ARGUS Motion Sensor Outdoor 360 where its system and installation conditions are met. We would choose an alternative rather than force it into an incompatible system, region or wiring setup.",
+      "bestFor": [
+        "Outdoor 360° motion detection",
+        "Lux + temperature sensing",
+        "Wiser automations via hub"
+      ],
+      "notFor": [
+        "Indoor ceiling-sensor substitution",
+        "Exact range/IP assumptions",
+        "DIY mains wiring if mains variant"
+      ]
+    },
+    "strengths": [
+      "Outdoor 360° motion detection",
+      "Lux + temperature sensing",
+      "Wiser automations via hub"
+    ],
+    "considerations": [
+      "Indoor ceiling-sensor substitution",
+      "Exact range/IP assumptions",
+      "DIY mains wiring if mains variant"
+    ],
+    "faqs": [
+      {
+        "question": "Is it battery or mains?",
+        "answer": "Unknown from the listing; confirm the exact CCT564114 datasheet before planning wiring."
+      },
+      {
+        "question": "Does it work standalone?",
+        "answer": "No — plan it as part of Schneider Electric Wiser Home (Wiser Hub + Wiser Home app), with the hub/server/gateway and commissioning that system requires. Missing compatibility information is Unknown, never compatible."
+      },
+      {
+        "question": "Who should install and commission it?",
+        "answer": "A qualified electrician/integrator for any mains, bus, panel, boiler or door-communication wiring, with ETS/Gira Project Assistant/app commissioning as applicable to the exact system. Confirm region, voltage/frequency and firmware first."
+      }
+    ],
+    "specifications": [
+      {
+        "label": "Model",
+        "value": "CCT564114"
+      },
+      {
+        "label": "System",
+        "value": "Schneider Electric Wiser Home (Wiser Hub + Wiser Home app)"
+      },
+      {
+        "label": "Protocol",
+        "value": "Zigbee (to Wiser Hub)"
+      },
+      {
+        "label": "Model",
+        "value": "CCT564114"
+      },
+      {
+        "label": "Detection",
+        "value": "Outdoor 360-degree motion (basic listing)"
+      },
+      {
+        "label": "Measures",
+        "value": "Lux and temperature"
+      },
+      {
+        "label": "Power/IP/range",
+        "value": "Not stated in basic listing — confirm exact datasheet"
+      },
+      {
+        "label": "Countries available",
+        "value": "Not stated in basic listing — confirm regional availability/support"
+      },
+      {
+        "label": "Third-party compatibility",
+        "value": "Unknown unless stated above"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Wiser Home official product information",
+        "url": "https://productinfo.se.com/wiser_home",
+        "official": true
+      },
+      {
+        "title": "Wiser Micro Module Dimmer official device user guide",
+        "url": "https://productinfo.se.com/wiser_home/wiser-micro-module-dimmer_device-user-guide_wiser-home/English/Wiser_Micro_Module_Dimmer_Wiser_Home_Device%20user%20guide.pdf",
+        "official": true
+      }
+    ],
+    "image": {
+      "url": "https://wiser.draytoncontrols.co.uk/cdn/shop/files/Shopify-radstat-angledcopy-expanded.png?v=1763458961&width=2630",
+      "alt": "Wiser radiator thermostat (official UK Wiser range image, illustrative — not the exact product or region)",
+      "sourceUrl": "https://wiser.draytoncontrols.co.uk/smart-radiator-thermostat"
+    }
+  }
+]
