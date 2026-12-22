@@ -20,7 +20,7 @@ import {
   getPublishedProductBySlug,
   getSpecDefinitions,
 } from "@/lib/products/queries";
-import { productCardImage } from "@/lib/products/media";
+import { productCardImage, productImageObjectPosition } from "@/lib/products/media";
 import { PRICE_POSITION_LABELS } from "@/components/products/ProductCard";
 
 // Compare pages are user-generated (any 2–4 products can be
@@ -110,7 +110,8 @@ function CompareHeader({ products }) {
                 <img
                   src={image.src}
                   alt={image.alt}
-                  className="aspect-[4/3] w-full object-contain mix-blend-multiply"
+                  className="aspect-[4/3] w-full object-cover"
+                  style={{ objectPosition: productImageObjectPosition(image) }}
                 />
               </div>
             ) : (

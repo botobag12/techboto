@@ -3,6 +3,7 @@ import Breadcrumbs from "@/components/layout/Breadcrumbs";
 import Badge from "@/components/ui/Badge";
 import DirectoryProfileSections from "@/components/directory/DirectoryProfileSections";
 import { sanityImageUrl } from "@/lib/sanity/images";
+import { productImageObjectPosition } from "@/lib/products/media";
 
 /**
  * Detailed product page for a published Sanity productProfile that
@@ -55,7 +56,10 @@ export default function SanityProductProfilePage({ profile }) {
                 <img
                   src={imageSrc}
                   alt={profile.featuredImage?.alt || `${profile.title} product image`}
-                  className="aspect-[4/3] w-full object-contain mix-blend-multiply"
+                  className="aspect-[4/3] w-full object-cover"
+                  style={{
+                    objectPosition: productImageObjectPosition(profile.featuredImage),
+                  }}
                 />
               </div>
               {provenance?.sourceName || provenance?.attributionText ? (

@@ -1,6 +1,6 @@
 import Link from "next/link";
 import CompareToggle from "@/components/compare/CompareToggle";
-import { productCardImage } from "@/lib/products/media";
+import { productCardImage, productImageObjectPosition } from "@/lib/products/media";
 import { productCardLine } from "@/lib/products/card-line";
 import { sanityProfileCardImage } from "@/lib/sanity/images";
 
@@ -19,10 +19,13 @@ export const PRICE_POSITION_LABELS = {
  * tagline; see productCardLine). No paragraph text, brand row,
  * badges or provenance caption under the image; the full summary,
  * verdict, provenance and price position live on the product page.
- * The image sits on a light-blue field (productImage token), not
- * white, so white products stay visible; mix-blend-multiply lets
- * that field show through the white background baked into most
- * manufacturer packshots instead of leaving a white rectangle.
+ * Every image fills its square frame edge to edge (object-cover,
+ * the ecommerce pattern, owner direction 2026-12-22): an opaque
+ * lifestyle photo covers the frame with no letterbox bars, and a
+ * transparent packshot shows the light-blue productImage field
+ * behind it so white products stay visible. The cover crop is
+ * focal-safe — a recorded Sanity hotspot anchors it on the
+ * product, otherwise it crops from the centre.
  * Two honest exceptions stay visible: an AI/illustrative image is
  * labelled on the image itself, and a licence-required attribution
  * renders as one tiny truncated line. Never an exact price
@@ -67,7 +70,8 @@ export default function ProductCard({ product, profile = null, brandName: brandN
             <img
               src={image.src}
               alt={image.alt}
-              className="aspect-square w-full object-contain mix-blend-multiply transition-transform duration-300 group-hover:scale-[1.02]"
+              className="aspect-square w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
+              style={{ objectPosition: productImageObjectPosition(image) }}
               loading="lazy"
             />
             {image.isIllustrative ? (

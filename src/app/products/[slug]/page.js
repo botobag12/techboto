@@ -283,7 +283,7 @@ export default async function ProductPage({ params }) {
                 <img
                   src={imageSrc}
                   alt={imageAlt}
-                  className="aspect-[4/3] w-full object-contain mix-blend-multiply"
+                  className="aspect-[4/3] w-full object-cover object-center"
                 />
                 {imageDisplay?.isIllustrative ? (
                   <span className="absolute bottom-3 left-3 rounded-full bg-ink/85 px-3 py-1 text-xs font-semibold text-white">

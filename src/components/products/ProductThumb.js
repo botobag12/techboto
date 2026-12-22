@@ -1,3 +1,5 @@
+import { productImageObjectPosition } from "@/lib/products/media";
+
 /**
  * ProductThumb — the small square product thumbnail used wherever a
  * product appears as a link or a list entry: the compatibility
@@ -5,10 +7,11 @@
  * tray and index. One component so the sizing, cropping and
  * no-image placeholder are the same everywhere.
  *
- * The photo is contained in the square on the same light-blue
- * productImage field as the listing cards, blended with
- * mix-blend-multiply so a white product and a packshot's baked-in
- * white background do not disappear into a white box. A product
+ * The photo fills the square edge to edge (object-cover, same
+ * full-bleed pattern as the listing cards, no letterbox bars);
+ * a transparent packshot shows the same light-blue productImage
+ * field behind it so a white product stays visible, and a
+ * recorded hotspot anchors the crop. A product
  * with no image shows the "No image" placeholder on that field,
  * never a fake photo. The thumbnail is decorative where the
  * product name sits next to it, so callers pass alt "" there;
@@ -43,7 +46,8 @@ export default function ProductThumb({
           src={image.src}
           alt={image.alt ?? ""}
           loading="lazy"
-          className="h-full w-full object-contain mix-blend-multiply"
+          className="h-full w-full object-cover"
+          style={{ objectPosition: productImageObjectPosition(image) }}
         />
       </span>
     );

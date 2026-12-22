@@ -52,8 +52,15 @@ export function sanityProfileCardImage(profile, fallbackName) {
   const provenanceParts = [];
   if (provenance?.sourceName) provenanceParts.push(`Image: ${provenance.sourceName}`);
   if (provenance?.licence) provenanceParts.push(provenance.licence);
+  const hotspot = profile.featuredImage?.hotspot;
   return {
     src,
+    // Recorded focal point anchors the full-bleed cover crop on
+    // the product; absent hotspot means centre crop downstream.
+    focalPoint:
+      hotspot && Number.isFinite(hotspot.x) && Number.isFinite(hotspot.y)
+        ? { x: hotspot.x, y: hotspot.y }
+        : null,
     alt:
       profile.featuredImage?.alt ||
       (isIllustrative

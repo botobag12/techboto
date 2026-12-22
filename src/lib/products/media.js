@@ -185,3 +185,26 @@ export function productCardImage(product) {
   if (!product || !product.primary_media) return null;
   return mediaDisplay(product.primary_media, product.name);
 }
+
+/**
+ * CSS object-position for a full-bleed product image frame. Every
+ * product image fills its frame edge to edge (object-cover, the
+ * ecommerce pattern): an opaque lifestyle photo covers the frame
+ * with no letterbox bars, and a transparent packshot shows the
+ * light-blue productImage field behind it. Cover crops, so the
+ * crop is focal-safe: a recorded Sanity hotspot (focalPoint, or a
+ * raw hotspot on the image value) anchors the crop on the product;
+ * with no hotspot recorded the centre is used, never a guess.
+ * @param {object|null|undefined} image Display shape, optionally
+ *   carrying focalPoint {x, y} or hotspot {x, y} in 0..1.
+ * @returns {string} e.g. "50% 50%".
+ */
+export function productImageObjectPosition(image) {
+  const point = image?.focalPoint ?? image?.hotspot ?? null;
+  const x = point && Number.isFinite(point.x) ? point.x : null;
+  const y = point && Number.isFinite(point.y) ? point.y : null;
+  if (x === null || y === null || x < 0 || x > 1 || y < 0 || y > 1) {
+    return "50% 50%";
+  }
+  return `${Math.round(x * 100)}% ${Math.round(y * 100)}%`;
+}
