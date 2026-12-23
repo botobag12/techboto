@@ -1,4 +1,7 @@
-import { loadCompatibilityProducts } from "@/lib/compatibility/product-catalogue";
+import {
+  loadCompatibilityCatalogue,
+  loadCompatibilityProductBySlug,
+} from "@/lib/compatibility/product-catalogue";
 import {
   parseCompatibilityProductQuery,
   searchCompatibilityProducts,
@@ -8,6 +11,7 @@ import {
  * Public compatibility picker list.
  *
  * GET /api/compatibility/products?q=&type=all&limit=48&offset=0
+ * GET /api/compatibility/products?slug=<product-slug>  (share link)
  *
  * Returns picker fields only (identity, brand/type, thumbnail and
  * the selected-product summary) — never exact prices or private
@@ -28,8 +32,30 @@ export async function GET(request) {
     );
   }
   try {
-    const products = await loadCompatibilityProducts();
-    const result = searchCompatibilityProducts(products, parsed);
+    if (parsed.slug) {
+      const product = await loadCompatibilityProductBySlug(parsed.slug);
+      if (!product) {
+        return Response.json(
+          { ok: false, error: "Product not found." },
+          { status: 404, headers: { "Cache-Control": "no-store" } },
+        );
+      }
+      return Response.json(
+        { ok: true, product },
+        {
+          headers: {
+            "Cache-Control":
+              "public, max-age=86400, s-maxage=86400, stale-while-revalidate=3600",
+          },
+        },
+      );
+    }
+    const catalogue = await loadCompatibilityCatalogue();
+    const result = searchCompatibilityProducts(
+      catalogue.products,
+      parsed,
+      { presorted: true, typeOptions: catalogue.typeOptions },
+    );
     return Response.json(
       {
         ok: true,

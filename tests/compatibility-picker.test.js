@@ -202,10 +202,37 @@ test("searchCompatibilityProducts searches brand and type like the old picker", 
 test("parseCompatibilityProductQuery caps page size and validates params", () => {
   assert.deepEqual(
     parseCompatibilityProductQuery(new URLSearchParams("q=lock&type=smart-lock&limit=48&offset=48")),
-    { ok: true, q: "lock", type: "smart-lock", limit: 48, offset: 48 },
+    { ok: true, slug: null, q: "lock", type: "smart-lock", limit: 48, offset: 48 },
   );
   assert.equal(parseCompatibilityProductQuery(new URLSearchParams("limit=49")).ok, false);
   assert.equal(parseCompatibilityProductQuery(new URLSearchParams("offset=-1")).ok, false);
   assert.equal(parseCompatibilityProductQuery(new URLSearchParams("type=../admin")).ok, false);
   assert.equal(parseCompatibilityProductQuery(new URLSearchParams(`q=${"x".repeat(101)}`)).ok, false);
+});
+
+test("parseCompatibilityProductQuery validates share-link slug mode", () => {
+  assert.deepEqual(
+    parseCompatibilityProductQuery(new URLSearchParams("slug=aqara-door-lock")),
+    { ok: true, slug: "aqara-door-lock", q: "", type: "all", limit: 48, offset: 0 },
+  );
+  assert.equal(parseCompatibilityProductQuery(new URLSearchParams("slug=../admin")).ok, false);
+  assert.equal(parseCompatibilityProductQuery(new URLSearchParams("slug=Aqara Lock")).ok, false);
+  assert.equal(parseCompatibilityProductQuery(new URLSearchParams("slug=")).ok, false);
+});
+
+test("searchCompatibilityProducts presorted path matches sorted path", () => {
+  const presorted = [...pickerProducts].sort((a, b) => a.name.localeCompare(b.name));
+  const typeOptions = ["security-camera", "smart-lock"];
+  const cached = searchCompatibilityProducts(
+    presorted,
+    { q: "lock", type: "smart-lock", limit: 1, offset: 1 },
+    { presorted: true, typeOptions },
+  );
+  const plain = searchCompatibilityProducts(pickerProducts, {
+    q: "lock",
+    type: "smart-lock",
+    limit: 1,
+    offset: 1,
+  });
+  assert.deepEqual(cached, plain);
 });

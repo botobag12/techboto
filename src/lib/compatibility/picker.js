@@ -91,9 +91,14 @@ export function compatibilitySanityProductView(profile) {
  * only ever needs one small page, so limit is capped at the
  * visible page size and offset is bounded to the catalogue scale.
  * @param {URLSearchParams} searchParams
- * @returns {{ ok: true, q: string, type: string, limit: number, offset: number } | { ok: false, error: string }}
+ * @returns {{ ok: true, slug: string|null, q: string, type: string, limit: number, offset: number } | { ok: false, error: string }}
  */
 export function parseCompatibilityProductQuery(searchParams) {
+  const slugRaw = searchParams.get("slug");
+  const slug = slugRaw === null ? null : slugRaw.trim();
+  if (slug !== null && !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)) {
+    return { ok: false, error: "Invalid product slug." };
+  }
   const q = (searchParams.get("q") ?? "").trim();
   const type = (searchParams.get("type") ?? "all").trim() || "all";
   const limitRaw = searchParams.get("limit");
@@ -110,7 +115,7 @@ export function parseCompatibilityProductQuery(searchParams) {
   if (!Number.isInteger(offset) || offset < 0 || offset > 10000) {
     return { ok: false, error: "Invalid offset." };
   }
-  return { ok: true, q, type, limit, offset };
+  return { ok: true, slug, q, type, limit, offset };
 }
 
 /**
@@ -121,11 +126,15 @@ export function parseCompatibilityProductQuery(searchParams) {
  * keep showing "N products" and honest show-more behaviour.
  * @param {Array<object>} products Picker product views.
  * @param {{ q?: string, type?: string, limit?: number, offset?: number }} query
+ * @param {{ presorted?: boolean, typeOptions?: string[] }} [options]
+ *   The cached catalogue is already name-sorted with precomputed
+ *   type options, so the API passes those to avoid re-sorting and
+ *   re-deriving options over all 1,534 products on every request.
  * @returns {{ products: Array<object>, total: number, typeOptions: string[], hasMore: boolean }}
  */
-export function searchCompatibilityProducts(products, { q = "", type = "all", limit = 48, offset = 0 } = {}) {
+export function searchCompatibilityProducts(products, { q = "", type = "all", limit = 48, offset = 0 } = {}, { presorted = false, typeOptions = null } = {}) {
   const needle = q.trim().toLowerCase();
-  const sorted = [...products].sort((a, b) => a.name.localeCompare(b.name));
+  const sorted = presorted ? products : [...products].sort((a, b) => a.name.localeCompare(b.name));
   const matches = sorted.filter((product) =>
     (type === "all" || product.productTypeSlug === type) &&
     (!needle || `${product.name} ${product.brandName ?? ""} ${product.productTypeSlug ?? ""}`.toLowerCase().includes(needle)));
@@ -133,7 +142,7 @@ export function searchCompatibilityProducts(products, { q = "", type = "all", li
   return {
     products: page,
     total: matches.length,
-    typeOptions: [...new Set(sorted.map((p) => p.productTypeSlug).filter(Boolean))].sort(),
+    typeOptions: typeOptions ?? [...new Set(sorted.map((p) => p.productTypeSlug).filter(Boolean))].sort(),
     hasMore: offset + page.length < matches.length,
   };
 }

@@ -19,7 +19,10 @@ import {
   profilesForCategory,
 } from "@/lib/compatibility/device-profiles";
 import { getSmartHomeWorkflow } from "@/lib/compatibility/smart-home";
-import { buildCompatibilityHref } from "@/lib/compatibility/share";
+import {
+  buildCompatibilityHref,
+  parseCompatibilitySearchParams,
+} from "@/lib/compatibility/share";
 
 /**
  * CompatibilityChecker — the /compatibility page (Phase 6).
@@ -45,22 +48,16 @@ import { buildCompatibilityHref } from "@/lib/compatibility/share";
  * and in the share link only. A question left blank (or answered
  * "I don't know") leaves that feature Unknown — never guessed.
  * @param {object} props
- * @param {object|null} props.initialProduct Share-link product, if any. The picker list itself is fetched in pages from /api/compatibility/products.
  * @param {Array<{ id: string, name: string, slug: string }>} props.categories
  * @param {boolean} props.rulesExist Whether any active rules exist.
- * @param {string|null} props.initialProductSlug Product slug from ?product=.
- * @param {Record<string, unknown>} props.initialDeviceSpecs Device specs from the share link.
  * @param {Array<import("@/lib/compatibility/device-profiles").DeviceProfile>} [props.deviceProfiles]
  *   Saved devices offered in step 2, filtered to the selected
  *   product's category.
  * @returns {import("react").ReactElement}
  */
 export default function CompatibilityChecker({
-  initialProduct = null,
   categories,
   rulesExist,
-  initialProductSlug,
-  initialDeviceSpecs,
   deviceProfiles = [],
 }) {
   const [categoryFilter, setCategoryFilter] = useState("all");
@@ -79,11 +76,11 @@ export default function CompatibilityChecker({
   // opens the modal right away (see pickProduct) — the button never
   // just flips to "Selected" and leaves the user to scroll.
   const [picker, setPicker] = useState({
-    selectedSlug: initialProductSlug,
+    selectedSlug: null,
     modalOpen: false,
   });
   const selectedSlug = picker.selectedSlug;
-  const [deviceSpecs, setDeviceSpecs] = useState(initialDeviceSpecs ?? {});
+  const [deviceSpecs, setDeviceSpecs] = useState({});
   const [result, setResult] = useState(null);
   const [checking, setChecking] = useState(false);
   const [error, setError] = useState(null);
@@ -103,6 +100,9 @@ export default function CompatibilityChecker({
     values: {},
   });
   const autoRan = useRef(false);
+  // Set when the visitor picks a product themselves, so a slow
+  // share-link product fetch can never overwrite their choice.
+  const userPickedRef = useRef(false);
   // The selected-product panel and step 3 (the inline result):
   // the view travels to them on its own, so the user never has to
   // drag or scroll anywhere in this flow. Closing the device modal
@@ -115,7 +115,7 @@ export default function CompatibilityChecker({
   // Keep the selected product object itself, not just its slug:
   // it must stay available for the showcase, questions, modal and
   // check even when the current search page does not contain it.
-  const [selectedProduct, setSelectedProduct] = useState(initialProduct);
+  const [selectedProduct, setSelectedProduct] = useState(null);
   const selectedCategory = useMemo(
     () =>
       categories.find(
@@ -232,10 +232,13 @@ export default function CompatibilityChecker({
   /**
    * Run the check for the current product and answers.
    * @param {Record<string, unknown>} specs Device specs to check.
+   * @param {object|null} [product] Product to check; defaults to
+   *   the selected product. The share-link loader passes its
+   *   fetched product explicitly because state has not updated yet.
    * @returns {Promise<void>}
    */
-  async function runCheck(specs) {
-    if (!selectedProduct) return;
+  async function runCheck(specs, product = selectedProduct) {
+    if (!product) return;
     setChecking(true);
     setError(null);
     try {
@@ -243,7 +246,7 @@ export default function CompatibilityChecker({
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
-          productSlug: selectedProduct.slug,
+          productSlug: product.slug,
           deviceSpecs: specs,
         }),
       });
@@ -262,17 +265,45 @@ export default function CompatibilityChecker({
     }
   }
 
-  // A share link with a product and answers runs once on load.
+  // Share link (?product=…&answers): the page shell is static, so
+  // the parameters are read here in the browser. That one product
+  // is fetched by slug from the cached picker API, the answers are
+  // validated against its workflow (a stale or tampered link
+  // degrades to Unknown, never a wrong verdict), the product is
+  // pre-selected with the modal closed, and a link carrying
+  // answers runs the check once — exactly as the server-rendered
+  // version behaved. An unknown slug or a failed fetch simply
+  // leaves the normal picker, as before.
   useEffect(() => {
-    if (
-      !autoRan.current &&
-      selectedProduct &&
-      initialDeviceSpecs &&
-      Object.keys(initialDeviceSpecs).length > 0
-    ) {
-      autoRan.current = true;
-      runCheck(initialDeviceSpecs);
-    }
+    if (autoRan.current) return;
+    autoRan.current = true;
+    const params = new URLSearchParams(window.location.search);
+    const { productSlug } = parseCompatibilitySearchParams(params, null);
+    if (!productSlug) return;
+    const controller = new AbortController();
+    fetch(
+      `/api/compatibility/products?slug=${encodeURIComponent(productSlug)}`,
+      { signal: controller.signal },
+    )
+      .then((response) => response.json())
+      .then((payload) => {
+        if (!payload.ok || !payload.product) return;
+        if (userPickedRef.current) return;
+        const product = payload.product;
+        const workflow = getSmartHomeWorkflow(product.productTypeSlug);
+        const { deviceSpecs: sharedSpecs } =
+          parseCompatibilitySearchParams(params, workflow);
+        setSelectedProduct(product);
+        setPicker({ selectedSlug: product.slug, modalOpen: false });
+        setDeviceSpecs(sharedSpecs);
+        if (Object.keys(sharedSpecs).length > 0) {
+          runCheck(sharedSpecs, product);
+        }
+      })
+      .catch(() => {
+        // Aborted or unreachable: leave the normal picker.
+      });
+    return () => controller.abort();
     // Only on mount: the inputs are the shared link's.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
@@ -340,6 +371,7 @@ export default function CompatibilityChecker({
    * @returns {void}
    */
   function pickProduct(product) {
+    userPickedRef.current = true;
     setSelectedProduct(product);
     setPicker((current) => pickProductState(current, product));
     setResult(null);

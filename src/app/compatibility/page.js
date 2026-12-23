@@ -6,10 +6,7 @@ import {
   getActiveCompatibilityRules,
   getPublicDeviceProfiles,
 } from "@/lib/compatibility/queries";
-import { loadCompatibilityProductBySlug } from "@/lib/compatibility/product-catalogue";
-import { parseCompatibilitySearchParams } from "@/lib/compatibility/share";
 import { getCategories } from "@/lib/products/queries";
-import { getSmartHomeWorkflow } from "@/lib/compatibility/smart-home";
 
 // The compatibility checker is a tool, not content: the check
 // depends on what the visitor enters, so like /search it is
@@ -32,33 +29,27 @@ export const revalidate = 86400;
  * deterministic rule engine. A share link (?product=…&…) carries
  * the same inputs, so the same check can be opened again or sent
  * to someone else.
- * @param {object} props
- * @param {Promise<Record<string, string|string[]|undefined>>} props.searchParams
+ *
+ * This page is a static/ISR shell: it deliberately does not read
+ * searchParams on the server, so the clean page (and every share
+ * link) serves the same daily-cached response. The checker reads
+ * the share-link parameters in the browser, fetches that one
+ * product by slug from /api/compatibility/products, validates the
+ * answers against its workflow and auto-runs the check. The
+ * 1,534-product picker list is likewise fetched in small pages
+ * from that API, never serialised into the page.
  * @returns {Promise<import("react").ReactElement>}
  */
-export default async function CompatibilityPage({ searchParams }) {
-  const params = (await searchParams) ?? {};
+export default async function CompatibilityPage() {
   let categories = [];
-  let initialProduct = null;
   let rulesExist = false;
   let deviceProfiles = [];
   let unavailable = false;
-  const { productSlug: rawProductSlug } =
-    parseCompatibilitySearchParams(params, null);
 
   try {
-    // Only the share-link product is server-rendered. The full
-    // 1,534-product picker list is fetched in small pages from
-    // /api/compatibility/products so it is not serialised into
-    // every page response.
     const [loadedCategories] = await Promise.all([
       getCategories(),
       getActiveCompatibilityRules(),
-      rawProductSlug
-        ? loadCompatibilityProductBySlug(rawProductSlug).then((product) => {
-            initialProduct = product;
-          })
-        : Promise.resolve(),
     ]);
     categories = loadedCategories;
     rulesExist = true;
@@ -101,16 +92,6 @@ export default async function CompatibilityPage({ searchParams }) {
     );
   }
 
-  // A share link pre-selects the product and its answers. The
-  // answers are parsed against the workflow for the product's
-  // category, so a stale or tampered link degrades to Unknown
-  // rather than a wrong verdict.
-  const initialWorkflow = initialProduct
-    ? getSmartHomeWorkflow(initialProduct.productTypeSlug)
-    : null;
-  const { productSlug: initialProductSlug, deviceSpecs: initialDeviceSpecs } =
-    parseCompatibilitySearchParams(params, initialWorkflow);
-
   return (
     <div>
       <PageBanner
@@ -126,15 +107,12 @@ export default async function CompatibilityPage({ searchParams }) {
         />
         <div className="mt-8">
         <CompatibilityChecker
-          initialProduct={initialProduct}
           categories={categories.map((category) => ({
             id: category.id,
             name: category.name,
             slug: category.slug,
           }))}
           rulesExist={rulesExist}
-          initialProductSlug={initialProduct?.slug ?? null}
-          initialDeviceSpecs={initialDeviceSpecs}
           deviceProfiles={deviceProfiles}
         />
         </div>
