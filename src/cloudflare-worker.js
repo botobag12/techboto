@@ -3,6 +3,7 @@ import {
   applyPreviewIndexingProtection,
   getRequestHost,
 } from "./lib/seo/indexing.js";
+import { withCompatibilityProductsEdgeCache } from "./lib/cloudflare/public-api-cache.js";
 
 /**
  * Cloudflare entrypoint. Delegates to vinext, then applies per-request
@@ -18,7 +19,11 @@ const worker = {
    * @returns {Promise<Response>} Response, protected on preview hosts.
    */
   async fetch(request, env, ctx) {
-    const response = await handler.fetch(request, env, ctx);
+    const response = await withCompatibilityProductsEdgeCache(
+      request,
+      ctx,
+      (cacheRequest) => handler.fetch(cacheRequest, env, ctx),
+    );
     return applyPreviewIndexingProtection(
       response,
       getRequestHost(request.headers),

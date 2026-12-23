@@ -33,7 +33,7 @@ export default function PageBanner({
 }) {
   return createElement(
     "section",
-    { className: "relative h-56 overflow-hidden md:h-64" },
+    { className: "relative h-56 overflow-hidden bg-surface md:h-64" },
     createElement(
       "div",
       { className: "absolute inset-0", "aria-hidden": "true" },

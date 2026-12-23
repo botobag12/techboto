@@ -691,3 +691,21 @@ export function evaluateSmartHomeCompatibility(profile, answers = {}) {
     answersUsed: answersUsed(profile, answers),
   };
 }
+
+
+/**
+ * Display label for a feature requirement. The ecosystem row must
+ * follow the user's must-work answer even if an older cached result
+ * carries a stale mandatory flag.
+ * @param {{featureKey:string,isMandatory:boolean}} feature
+ * @param {Array<{key:string,value:string}>} [answersUsed]
+ * @returns {"Mandatory"|"Preference"|"Optional"}
+ */
+export function featureRequirementLabel(feature, answersUsed = []) {
+  if (feature.featureKey === "ecosystem") {
+    const required = answersUsed.find((answer) => answer.key === "ecosystem_required");
+    if (required?.value === "No") return "Preference";
+    if (required?.value === "Yes") return "Mandatory";
+  }
+  return feature.isMandatory ? "Mandatory" : "Optional";
+}

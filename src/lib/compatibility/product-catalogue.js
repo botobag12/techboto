@@ -1,6 +1,7 @@
 import { unstable_cache } from "next/cache";
 import { getCompatibilityProducts } from "./queries.js";
 import {
+  buildCompatibilityProductIndex,
   compatibilityProductView,
   compatibilitySanityProductView,
 } from "./picker.js";
@@ -111,4 +112,46 @@ export async function loadCompatibilityProducts() {
 export async function loadCompatibilityProductBySlug(slug) {
   const { products } = await loadCompatibilityCatalogue();
   return products.find((product) => product.slug === slug) ?? null;
+}
+
+
+/**
+ * @param {{products:Array<object>,typeOptions:string[]}} catalogue
+ * @returns {{body:string,etag:string}}
+ */
+function indexPayload(catalogue) {
+  const body = JSON.stringify(
+    buildCompatibilityProductIndex(catalogue.products, catalogue.typeOptions),
+  );
+  // Small stable validator; not a security hash. It lets repeat
+  // index requests answer 304 instead of resending the catalogue.
+  let hash = 2166136261;
+  for (let i = 0; i < body.length; i += 1) {
+    hash ^= body.charCodeAt(i);
+    hash = Math.imul(hash, 16777619);
+  }
+  return { body, etag: `"compat-index-${(hash >>> 0).toString(36)}-${body.length}"` };
+}
+
+const loadCompatibilityIndexCached = unstable_cache(
+  async () => indexPayload(await loadCompatibilityCatalogue()),
+  ["compatibility-products-index-v1"],
+  {
+    revalidate: 86400,
+    tags: ["compatibility-products", "supabase-public"],
+  },
+);
+
+/**
+ * Prebuilt compact picker index JSON. Caching the serialised body
+ * avoids rebuilding dictionaries/tuples and re-stringifying 1,534
+ * products on every Worker request.
+ * @returns {Promise<{ body: string, etag: string }>}
+ */
+export async function loadCompatibilityProductIndex() {
+  try {
+    return await loadCompatibilityIndexCached();
+  } catch {
+    return indexPayload(await loadCompatibilityCatalogueUncached());
+  }
 }

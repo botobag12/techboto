@@ -7,6 +7,8 @@ import {
   getPublicDeviceProfiles,
 } from "@/lib/compatibility/queries";
 import { getCategories } from "@/lib/products/queries";
+import { loadCompatibilityCatalogue } from "@/lib/compatibility/product-catalogue";
+import { compatibilityPickerListView } from "@/lib/compatibility/picker";
 
 // The compatibility checker is a tool, not content: the check
 // depends on what the visitor enters, so like /search it is
@@ -35,15 +37,19 @@ export const revalidate = 86400;
  * link) serves the same daily-cached response. The checker reads
  * the share-link parameters in the browser, fetches that one
  * product by slug from /api/compatibility/products, validates the
- * answers against its workflow and auto-runs the check. The
- * 1,534-product picker list is likewise fetched in small pages
- * from that API, never serialised into the page.
+ * answers against its workflow and auto-runs the check. The first
+ * 48 picker cards are server-rendered in this daily shell so the
+ * tool is usable immediately; a compact index is then fetched once
+ * for instant local search across all 1,534 products.
  * @returns {Promise<import("react").ReactElement>}
  */
 export default async function CompatibilityPage() {
   let categories = [];
   let rulesExist = false;
   let deviceProfiles = [];
+  let initialProducts = [];
+  let initialTotalProducts = 0;
+  let initialTypeOptions = [];
   let unavailable = false;
 
   try {
@@ -53,6 +59,19 @@ export default async function CompatibilityPage() {
     ]);
     categories = loadedCategories;
     rulesExist = true;
+
+    // Best-effort: if the catalogue read fails, the checker still
+    // loads its local index/API in the browser.
+    try {
+      const catalogue = await loadCompatibilityCatalogue();
+      initialProducts = catalogue.products
+        .slice(0, 48)
+        .map(compatibilityPickerListView);
+      initialTotalProducts = catalogue.products.length;
+      initialTypeOptions = catalogue.typeOptions;
+    } catch {
+      initialProducts = [];
+    }
 
     // Saved devices for the step-2 picker. Best-effort on
     // purpose: a profiles failure must not mark the whole page
@@ -114,6 +133,9 @@ export default async function CompatibilityPage() {
           }))}
           rulesExist={rulesExist}
           deviceProfiles={deviceProfiles}
+          initialProducts={initialProducts}
+          initialTotalProducts={initialTotalProducts}
+          initialTypeOptions={initialTypeOptions}
         />
         </div>
       </div>

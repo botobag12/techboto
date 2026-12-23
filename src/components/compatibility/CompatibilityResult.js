@@ -5,6 +5,7 @@ import ProductThumb from "@/components/products/ProductThumb";
 import Card from "@/components/ui/Card";
 import StatusBadge from "@/components/compatibility/StatusBadge";
 import { fitScoreBreakdown } from "@/lib/compatibility/engine";
+import { featureRequirementLabel } from "@/lib/compatibility/smart-home";
 import {
   countUpValue,
   featureRowDelay,
@@ -175,11 +176,9 @@ export default function CompatibilityResult({
                   <span className="font-medium text-ink">
                     {feature.featureLabel}
                   </span>
-                  {feature.isMandatory ? (
-                    <span className="ml-2 rounded-full bg-surface px-2 py-0.5 text-xs font-medium text-muted">
-                      Mandatory
-                    </span>
-                  ) : null}
+                  <span className="ml-2 rounded-full bg-surface px-2 py-0.5 text-xs font-medium text-muted">
+                    {featureRequirementLabel(feature, result.answersUsed)}
+                  </span>
                   {feature.detail ? (
                     <span className="mt-1 block text-xs text-muted">
                       {feature.detail}

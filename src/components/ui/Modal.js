@@ -81,6 +81,7 @@ export default function Modal({ open, onClose, title, size = "md", children }) {
         role="dialog"
         aria-modal="true"
         aria-label={title}
+        data-modal-scroll="true"
         className={`relative max-h-[90vh] w-full overflow-y-auto rounded-lg border border-line bg-white p-6 shadow-lg outline-none ${widthClass}`}
         onClick={(event) => event.stopPropagation()}
       >

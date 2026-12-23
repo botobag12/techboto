@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import {
   SMART_HOME_PRODUCT_TYPES,
   evaluateSmartHomeCompatibility,
+  featureRequirementLabel,
   getSmartHomeWorkflow,
   missingCompatibilityAnswers,
   normalizeProtocol,
@@ -227,4 +228,12 @@ test("explicit fit mismatch and missing mandatory evidence remain honest", () =>
   assert.equal(evaluateSmartHomeCompatibility(lock, {
     ...baseAnswers, door_type: "Mortise",
   }).overallStatus, "unknown");
+});
+
+
+test("ecosystem requirement label follows must-work answer", () => {
+  const staleMandatory = { featureKey: "ecosystem", isMandatory: true };
+  assert.equal(featureRequirementLabel(staleMandatory, [{ key: "ecosystem_required", value: "No" }]), "Preference");
+  assert.equal(featureRequirementLabel({ featureKey: "ecosystem", isMandatory: false }, [{ key: "ecosystem_required", value: "Yes" }]), "Mandatory");
+  assert.equal(featureRequirementLabel({ featureKey: "hub", isMandatory: false }, []), "Optional");
 });

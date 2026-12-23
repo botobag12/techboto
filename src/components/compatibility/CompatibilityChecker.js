@@ -5,13 +5,15 @@ import Link from "next/link";
 import ProductThumb from "@/components/products/ProductThumb";
 import CompatibilityModal from "@/components/compatibility/CompatibilityModal";
 import CompatibilityResult from "@/components/compatibility/CompatibilityResult";
-import Reveal from "@/components/Reveal";
 import SelectedProductShowcase from "@/components/compatibility/SelectedProductShowcase";
 import DeviceSpecFields from "@/components/compatibility/DeviceSpecFields";
 import EmptyState from "@/components/ui/EmptyState";
 import {
   closeModalState,
+  decodeCompatibilityProductIndex,
+  fetchWithTimeout,
   pickProductState,
+  searchCompatibilityIndex,
 } from "@/lib/compatibility/picker";
 import {
   profileSpecsToDeviceSpecs,
@@ -22,6 +24,7 @@ import {
   getSmartHomeWorkflow,
   missingCompatibilityAnswers,
 } from "@/lib/compatibility/smart-home";
+import { countNoun } from "@/lib/utils/plural";
 import {
   buildCompatibilityHref,
   parseCompatibilitySearchParams,
@@ -56,22 +59,35 @@ import {
  * @param {Array<import("@/lib/compatibility/device-profiles").DeviceProfile>} [props.deviceProfiles]
  *   Saved devices offered in step 2, filtered to the selected
  *   product's category.
+ * @param {Array<object>} [props.initialProducts] First picker page
+ *   server-rendered in the daily shell.
+ * @param {number} [props.initialTotalProducts]
+ * @param {string[]} [props.initialTypeOptions]
  * @returns {import("react").ReactElement}
  */
 export default function CompatibilityChecker({
   categories,
   rulesExist,
   deviceProfiles = [],
+  initialProducts = [],
+  initialTotalProducts = 0,
+  initialTypeOptions = [],
 }) {
   const [categoryFilter, setCategoryFilter] = useState("all");
   const [search, setSearch] = useState("");
-  const [products, setProducts] = useState([]);
-  const [totalProducts, setTotalProducts] = useState(0);
-  const [typeOptions, setTypeOptions] = useState([]);
-  const [hasMoreProducts, setHasMoreProducts] = useState(false);
-  const [loadingProducts, setLoadingProducts] = useState(true);
+  const [products, setProducts] = useState(initialProducts);
+  const [totalProducts, setTotalProducts] = useState(initialTotalProducts);
+  const [typeOptions, setTypeOptions] = useState(initialTypeOptions);
+  const [hasMoreProducts, setHasMoreProducts] = useState(
+    initialTotalProducts > initialProducts.length,
+  );
+  const [loadingProducts, setLoadingProducts] = useState(initialProducts.length === 0);
+  const [indexProducts, setIndexProducts] = useState(null);
+  const [visibleLimit, setVisibleLimit] = useState(48);
+  const fallbackCacheRef = useRef(new Map());
   const [loadingMoreProducts, setLoadingMoreProducts] = useState(false);
   const [productListError, setProductListError] = useState(null);
+  const [indexError, setIndexError] = useState(null);
   const [productListRetry, setProductListRetry] = useState(0);
   const productRequestRef = useRef(0);
   // One product at a time: which product is selected, and whether
@@ -146,58 +162,124 @@ export default function CompatibilityChecker({
     [matchingProfiles, selectedProfileId],
   );
 
-  const visibleProducts = products;
+  const localResult = useMemo(
+    () =>
+      indexProducts
+        ? searchCompatibilityIndex(indexProducts, {
+            q: search,
+            type: categoryFilter,
+            limit: visibleLimit,
+            offset: 0,
+          })
+        : null,
+    [indexProducts, search, categoryFilter, visibleLimit],
+  );
+  const visibleProducts = localResult?.products ?? products;
+  const displayTotalProducts = localResult?.total ?? totalProducts;
+  const displayHasMoreProducts = localResult?.hasMore ?? hasMoreProducts;
 
-  // Fetch one picker page at a time. Search is debounced; type
-  // changes and the first load run immediately. AbortController
-  // plus a request sequence number ensure a slow earlier response
-  // can never overwrite a newer search.
+  // Prefetch the compact all-product index once. The first 48 cards
+  // are already server-rendered; after this lands, every keystroke,
+  // type change and show-more is local and immediate. HTTP caching
+  // makes repeat visits avoid the network entirely for a day.
   useEffect(() => {
+    const controller = new AbortController();
+    fetchWithTimeout("/api/compatibility/products?view=index", {
+      signal: controller.signal,
+      cache: "force-cache",
+    })
+      .then((response) => response.json())
+      .then((payload) => {
+        if (!payload.ok) throw new Error(payload.error || "index failed");
+        setIndexProducts(decodeCompatibilityProductIndex(payload));
+        setTypeOptions(payload.typeOptions ?? []);
+        setLoadingProducts(false);
+        setProductListError(null);
+        setIndexError(null);
+      })
+      .catch((fetchError) => {
+        if (fetchError?.name === "AbortError") return;
+        setIndexError(
+          fetchError?.name === "TimeoutError"
+            ? "Product search timed out. Your selected product and answers are safe — try again."
+            : "Product search could not be loaded. Your selected product and answers are safe — try again.",
+        );
+        if (initialProducts.length === 0) setLoadingProducts(false);
+      });
+    return () => controller.abort();
+  }, [productListRetry, initialProducts.length]);
+
+  // Fallback only while the local index is unavailable. No debounce:
+  // an exact search starts immediately, identical queries are reused
+  // from memory, and stale responses cannot overwrite newer input.
+  useEffect(() => {
+    if (indexProducts) return;
+    const cleanInitial =
+      !search.trim() && categoryFilter === "all" && initialProducts.length > 0;
+    if (cleanInitial && productListRetry === 0) return;
+    const cacheKey = `${search.trim().toLowerCase()}\u0000${categoryFilter}`;
+    const cached = fallbackCacheRef.current.get(cacheKey);
+    if (cached) {
+      setProducts(cached.products);
+      setTotalProducts(cached.total);
+      setTypeOptions(cached.typeOptions);
+      setHasMoreProducts(cached.hasMore);
+      setLoadingProducts(false);
+      setProductListError(null);
+      return;
+    }
     const requestId = ++productRequestRef.current;
     const controller = new AbortController();
-    const timer = window.setTimeout(() => {
-      setLoadingProducts(true);
-      setProductListError(null);
-      const params = new URLSearchParams({
-        q: search.trim(),
-        type: categoryFilter,
-        limit: "48",
-        offset: "0",
-      });
-      fetch(`/api/compatibility/products?${params}`, {
-        signal: controller.signal,
+    setLoadingProducts(true);
+    setProductListError(null);
+    const params = new URLSearchParams({
+      q: search.trim(),
+      type: categoryFilter,
+      limit: "48",
+      offset: "0",
+    });
+    fetchWithTimeout(`/api/compatibility/products?${params}`, {
+      signal: controller.signal,
+    })
+      .then((response) => response.json())
+      .then((payload) => {
+        if (!payload.ok) throw new Error(payload.error || "load failed");
+        const result = {
+          products: payload.products ?? [],
+          total: payload.total ?? 0,
+          typeOptions: payload.typeOptions ?? [],
+          hasMore: payload.hasMore === true,
+        };
+        fallbackCacheRef.current.set(cacheKey, result);
+        if (requestId !== productRequestRef.current) return;
+        setProducts(result.products);
+        setTotalProducts(result.total);
+        setTypeOptions(result.typeOptions);
+        setHasMoreProducts(result.hasMore);
       })
-        .then((response) => response.json())
-        .then((payload) => {
-          if (requestId !== productRequestRef.current) return;
-          if (!payload.ok) throw new Error(payload.error || "load failed");
-          setProducts(payload.products ?? []);
-          setTotalProducts(payload.total ?? 0);
-          setTypeOptions(payload.typeOptions ?? []);
-          setHasMoreProducts(payload.hasMore === true);
-        })
-        .catch((fetchError) => {
-          if (fetchError?.name === "AbortError") return;
-          if (requestId !== productRequestRef.current) return;
-          setProducts([]);
-          setTotalProducts(0);
-          setHasMoreProducts(false);
-          setProductListError("Products could not be loaded. Please try again.");
-        })
-        .finally(() => {
-          if (requestId === productRequestRef.current) {
-            setLoadingProducts(false);
-          }
-        });
-    }, search.trim() ? 250 : 0);
-    return () => {
-      window.clearTimeout(timer);
-      controller.abort();
-    };
-  }, [search, categoryFilter, productListRetry]);
+      .catch((fetchError) => {
+        if (fetchError?.name === "AbortError") return;
+        if (requestId !== productRequestRef.current) return;
+        setProductListError(
+          fetchError?.name === "TimeoutError"
+            ? "Products timed out. Your selected product and answers are safe — try again."
+            : "Products could not be loaded. Your selected product and answers are safe — try again.",
+        );
+      })
+      .finally(() => {
+        if (requestId === productRequestRef.current) {
+          setLoadingProducts(false);
+        }
+      });
+    return () => controller.abort();
+  }, [search, categoryFilter, productListRetry, indexProducts, initialProducts.length]);
 
   /** Load and append the next picker page. */
   async function showMoreProducts() {
+    if (indexProducts) {
+      setVisibleLimit((limit) => limit + 48);
+      return;
+    }
     if (loadingMoreProducts || !hasMoreProducts) return;
     const requestId = ++productRequestRef.current;
     setLoadingMoreProducts(true);
@@ -209,7 +291,7 @@ export default function CompatibilityChecker({
         limit: "48",
         offset: String(products.length),
       });
-      const response = await fetch(`/api/compatibility/products?${params}`);
+      const response = await fetchWithTimeout(`/api/compatibility/products?${params}`);
       const payload = await response.json();
       if (requestId !== productRequestRef.current) return;
       if (!payload.ok) throw new Error(payload.error || "load failed");
@@ -223,9 +305,13 @@ export default function CompatibilityChecker({
       setTotalProducts(payload.total ?? totalProducts);
       setTypeOptions(payload.typeOptions ?? typeOptions);
       setHasMoreProducts(payload.hasMore === true);
-    } catch {
+    } catch (fetchError) {
       if (requestId === productRequestRef.current) {
-        setProductListError("More products could not be loaded. Please try again.");
+        setProductListError(
+          fetchError?.name === "TimeoutError"
+            ? "More products timed out. Your selected product and answers are safe — try again."
+            : "More products could not be loaded. Your selected product and answers are safe — try again.",
+        );
       }
     } finally {
       setLoadingMoreProducts(false);
@@ -284,7 +370,7 @@ export default function CompatibilityChecker({
     const { productSlug } = parseCompatibilitySearchParams(params, null);
     if (!productSlug) return;
     const controller = new AbortController();
-    fetch(
+    fetchWithTimeout(
       `/api/compatibility/products?slug=${encodeURIComponent(productSlug)}`,
       { signal: controller.signal },
     )
@@ -364,6 +450,39 @@ export default function CompatibilityChecker({
       cancelled = true;
     };
   }, [selectedProduct]);
+
+  // The slim index omits summaries. Fetch the selected Sanity
+  // summary in the background; modal/questions render immediately
+  // from the index row and never wait for this request.
+  useEffect(() => {
+    if (!selectedProduct || selectedProduct.source !== "sanity" || selectedProduct.summary) return;
+    const slug = selectedProduct.slug;
+    const controller = new AbortController();
+    fetchWithTimeout(`/api/compatibility/products?slug=${encodeURIComponent(slug)}`, {
+      signal: controller.signal,
+      cache: "force-cache",
+    })
+      .then((response) => response.json())
+      .then((payload) => {
+        if (!payload.ok || !payload.product?.summary) return;
+        setSelectedProduct((current) =>
+          current?.slug === slug
+            ? { ...current, summary: payload.product.summary }
+            : current,
+        );
+      })
+      .catch(() => {});
+    return () => controller.abort();
+  }, [selectedProduct]);
+
+  /** Retry picker data without touching selection or answers. */
+  function retryProductList() {
+    fallbackCacheRef.current.clear();
+    setProductListError(null);
+    setIndexError(null);
+    if (!indexProducts && visibleProducts.length === 0) setLoadingProducts(true);
+    setProductListRetry((count) => count + 1);
+  }
 
   /**
    * Select a product to check AND open the modal for it right
@@ -498,31 +617,29 @@ export default function CompatibilityChecker({
           1. Pick a product
         </h2>
         <div className="mt-3 flex flex-wrap items-center gap-2">
-          <input type="search" value={search} onChange={(e) => setSearch(e.target.value)}
+          <input type="search" value={search} onChange={(e) => { setSearch(e.target.value); setVisibleLimit(48); }}
             placeholder="Search 1,534 products or brands…" aria-label="Search products"
             className="w-full max-w-md rounded-md border border-line bg-white px-3 py-2 text-sm text-ink" />
-          <select value={categoryFilter} onChange={(e) => setCategoryFilter(e.target.value)}
+          <select value={categoryFilter} onChange={(e) => { setCategoryFilter(e.target.value); setVisibleLimit(48); }}
             aria-label="Filter by product type" className="rounded-md border border-line bg-white px-3 py-2 text-sm text-ink">
             <option value="all">All product types</option>
             {typeOptions.map((type) => <option key={type} value={type}>{type.replace(/-/g, " ")}</option>)}
           </select>
-          <span className="text-sm text-muted">{loadingProducts ? "Loading products…" : `${totalProducts} products`}</span>
+          <span className="text-sm text-muted" role="status">{loadingProducts && !indexProducts ? "Loading products…" : countNoun(displayTotalProducts, "product")}</span>
         </div>
 
-        {productListError && visibleProducts.length === 0 ? (
+        {(productListError || indexError) && visibleProducts.length === 0 && !loadingProducts ? (
           <div className="mt-4">
             <EmptyState
               title="Products could not be loaded"
-              description={productListError}
+              description={productListError || indexError}
             />
-            <button type="button" onClick={() => setProductListRetry((count) => count + 1)}
+            <button type="button" onClick={retryProductList}
               className="mt-4 rounded-md border border-line bg-white px-4 py-2 text-sm font-medium text-ink">
               Try again
             </button>
           </div>
-        ) : loadingProducts && visibleProducts.length === 0 ? (
-          <p className="mt-4 text-sm text-muted" role="status">Loading products…</p>
-        ) : visibleProducts.length === 0 ? (
+        ) : visibleProducts.length === 0 && !loadingProducts ? (
           <div className="mt-4">
             <EmptyState
               title="No products match"
@@ -530,7 +647,7 @@ export default function CompatibilityChecker({
             />
           </div>
         ) : (
-          <Reveal>
+          <>
           <ul className="mt-4 grid grid-cols-2 gap-3 lg:grid-cols-3">
             {visibleProducts.map((product) => {
               const isSelected = product.slug === selectedSlug;
@@ -570,16 +687,22 @@ export default function CompatibilityChecker({
               );
             })}
           </ul>
-          {productListError ? (
-            <p role="alert" className="mt-4 text-sm text-status-incompatible">{productListError}</p>
+          {productListError || indexError ? (
+            <div role="alert" className="mt-4 flex flex-wrap items-center gap-3 text-sm text-status-incompatible">
+              <span>{productListError || indexError}</span>
+              <button type="button" onClick={retryProductList}
+                className="rounded-md border border-line bg-white px-3 py-1.5 font-medium text-ink">
+                Try again
+              </button>
+            </div>
           ) : null}
-          {hasMoreProducts ? (
-            <button type="button" onClick={showMoreProducts} disabled={loadingMoreProducts || loadingProducts}
+          {displayHasMoreProducts ? (
+            <button type="button" onClick={showMoreProducts} disabled={loadingMoreProducts || (!indexProducts && loadingProducts)}
               className="mt-4 rounded-md border border-line bg-white px-4 py-2 text-sm font-medium text-ink disabled:opacity-60">
               {loadingMoreProducts ? "Loading…" : "Show more products"}
             </button>
           ) : null}
-          </Reveal>
+          </>
         )}
       </section>
 
@@ -730,7 +853,7 @@ export default function CompatibilityChecker({
             <section
               aria-labelledby="check-result"
               aria-live="polite"
-              className="mt-10"
+              className="mt-10 scroll-mt-24"
               ref={resultRef}
             >
               <h2

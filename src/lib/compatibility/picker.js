@@ -2,6 +2,36 @@ import { productCardImage } from "../products/media.js";
 import { sanityProfileCardImage } from "../sanity/images.js";
 
 /**
+ * Picker thumbnails render at 44 CSS pixels. Sanity card images are
+ * generated at 800px for listing cards, which makes every picker
+ * result download far more than it can display; request a retina
+ * thumbnail instead. Non-Sanity/local images are unchanged.
+ * @param {string|null|undefined} src
+ * @returns {string|null}
+ */
+export function compatibilityThumbnailSrc(src) {
+  if (!src) return null;
+  try {
+    const url = new URL(src);
+    if (url.hostname !== "cdn.sanity.io") return src;
+    url.searchParams.set("w", "160");
+    url.searchParams.set("auto", "format");
+    url.searchParams.set("q", "75");
+    return url.toString();
+  } catch {
+    return src;
+  }
+}
+
+/**
+ * @param {{src:string,alt:string}|null} image
+ * @returns {{src:string|null,alt:string}|null}
+ */
+function pickerImage(image) {
+  return image ? { src: compatibilityThumbnailSrc(image.src), alt: image.alt } : null;
+}
+
+/**
  * The compatibility picker's view of one product: the smallest
  * shape the checker needs (identity, names, category/type and the
  * thumbnail image). Pure function, so it is unit-tested without a
@@ -28,7 +58,7 @@ export function compatibilityProductView(product) {
     brandSlug: product.brands?.slug ?? null,
     productTypeSlug: product.typeSlug ?? null,
     source: "catalogue",
-    image: image ? { src: image.src, alt: image.alt } : null,
+    image: pickerImage(image),
   };
 }
 
@@ -82,7 +112,7 @@ export function compatibilitySanityProductView(profile) {
     brandSlug: profile.brandSlug ?? null,
     source: "sanity",
     summary: profile.summary ?? null,
-    image: image ? { src: image.src, alt: image.alt } : null,
+    image: pickerImage(image),
   };
 }
 
@@ -91,13 +121,17 @@ export function compatibilitySanityProductView(profile) {
  * only ever needs one small page, so limit is capped at the
  * visible page size and offset is bounded to the catalogue scale.
  * @param {URLSearchParams} searchParams
- * @returns {{ ok: true, slug: string|null, q: string, type: string, limit: number, offset: number } | { ok: false, error: string }}
+ * @returns {{ ok: true, slug: string|null, view: string|null, q: string, type: string, limit: number, offset: number } | { ok: false, error: string }}
  */
 export function parseCompatibilityProductQuery(searchParams) {
   const slugRaw = searchParams.get("slug");
   const slug = slugRaw === null ? null : slugRaw.trim();
   if (slug !== null && !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)) {
     return { ok: false, error: "Invalid product slug." };
+  }
+  const view = searchParams.get("view");
+  if (view !== null && view !== "index") {
+    return { ok: false, error: "Invalid view." };
   }
   const q = (searchParams.get("q") ?? "").trim();
   const type = (searchParams.get("type") ?? "all").trim() || "all";
@@ -115,7 +149,7 @@ export function parseCompatibilityProductQuery(searchParams) {
   if (!Number.isInteger(offset) || offset < 0 || offset > 10000) {
     return { ok: false, error: "Invalid offset." };
   }
-  return { ok: true, slug, q, type, limit, offset };
+  return { ok: true, slug, view, q, type, limit, offset };
 }
 
 /**
@@ -145,4 +179,168 @@ export function searchCompatibilityProducts(products, { q = "", type = "all", li
     typeOptions: typeOptions ?? [...new Set(sorted.map((p) => p.productTypeSlug).filter(Boolean))].sort(),
     hasMore: offset + page.length < matches.length,
   };
+}
+
+
+/**
+ * Slim list view: no summary/model payload in search results. The
+ * summary is fetched by slug in the background only after selection,
+ * so questions/modal never wait for it.
+ * @param {object} product
+ * @returns {object}
+ */
+export function compatibilityPickerListView(product) {
+  const { summary, ...listProduct } = product;
+  return {
+    ...listProduct,
+    id: product.slug,
+    image: pickerImage(product.image),
+  };
+}
+
+const SANITY_IMAGE_PREFIX = "https://cdn.sanity.io/images/";
+
+/**
+ * @param {string|null|undefined} src
+ * @returns {string|null}
+ */
+function compactImageSrc(src) {
+  const thumb = compatibilityThumbnailSrc(src);
+  if (!thumb?.startsWith(SANITY_IMAGE_PREFIX)) return thumb;
+  const url = new URL(thumb);
+  return `sanity:${url.pathname.replace(/^\/images\//, "")}`;
+}
+
+/**
+ * @param {string} src
+ * @returns {string}
+ */
+function expandImageSrc(src) {
+  if (!src.startsWith("sanity:")) return src;
+  return `${SANITY_IMAGE_PREFIX}${src.slice(7)}?w=160&auto=format&q=75`;
+}
+
+/**
+ * Compact tuple index for instant in-browser search. Dictionaries
+ * avoid repeating brand/type/category strings 1,534 times. Tuple:
+ * [slug, name, brandIndex, typeIndex, sourceCode, imageSrc,
+ *  categoryIndex, productTypeIndex, brandSlugIndex]
+ * @param {Array<object>} products Presorted picker products.
+ * @param {string[]} [typeOptions]
+ * @returns {object}
+ */
+export function buildCompatibilityProductIndex(products, typeOptions = null) {
+  const dictionaries = { brands: [], brandSlugs: [], types: [], categories: [], productTypes: [] };
+  const indexes = { brands: new Map(), brandSlugs: new Map(), types: new Map(), categories: new Map(), productTypes: new Map() };
+  const intern = (kind, value) => {
+    const key = value ?? null;
+    if (!indexes[kind].has(key)) {
+      indexes[kind].set(key, dictionaries[kind].length);
+      dictionaries[kind].push(key);
+    }
+    return indexes[kind].get(key);
+  };
+  const rows = products.map((product) => [
+    product.slug,
+    product.name,
+    intern("brands", product.brandName ?? null),
+    intern("types", product.productTypeSlug ?? null),
+    product.source === "sanity" ? 1 : 0,
+    compactImageSrc(product.image?.src),
+    intern("categories", product.category_id ?? null),
+    intern("productTypes", product.product_type_id ?? null),
+    intern("brandSlugs", product.brandSlug ?? null),
+  ]);
+  return {
+    ok: true,
+    total: products.length,
+    typeOptions: typeOptions ?? [...new Set(products.map((p) => p.productTypeSlug).filter(Boolean))].sort(),
+    dictionaries,
+    products: rows,
+  };
+}
+
+/**
+ * Decode the compact index once, precomputing each search haystack.
+ * @param {object} payload
+ * @returns {Array<object>}
+ */
+export function decodeCompatibilityProductIndex(payload) {
+  const d = payload?.dictionaries ?? {};
+  return (payload?.products ?? []).map((row) => {
+    const [slug, name, brandIndex, typeIndex, sourceCode, imageSrc, categoryIndex, productTypeIndex, brandSlugIndex] = row;
+    const brandName = d.brands?.[brandIndex] ?? null;
+    const productTypeSlug = d.types?.[typeIndex] ?? null;
+    return {
+      id: slug,
+      slug,
+      name,
+      model: null,
+      category_id: d.categories?.[categoryIndex] ?? null,
+      product_type_id: d.productTypes?.[productTypeIndex] ?? null,
+      brandName,
+      brandSlug: d.brandSlugs?.[brandSlugIndex] ?? null,
+      productTypeSlug,
+      source: sourceCode === 1 ? "sanity" : "catalogue",
+      image: imageSrc ? { src: expandImageSrc(imageSrc), alt: `${name} product image` } : null,
+      searchText: `${name} ${brandName ?? ""} ${productTypeSlug ?? ""}`.toLowerCase(),
+    };
+  });
+}
+
+/**
+ * Local equivalent of searchCompatibilityProducts over decoded rows.
+ * Filtering 1,534 precomputed haystacks is sub-millisecond; no
+ * network, debounce or string rebuilding per keystroke.
+ * @param {Array<object>} products Decoded index rows.
+ * @param {{ q?: string, type?: string, limit?: number, offset?: number }} query
+ * @returns {{ products: Array<object>, total: number, hasMore: boolean }}
+ */
+export function searchCompatibilityIndex(products, { q = "", type = "all", limit = 48, offset = 0 } = {}) {
+  const needle = q.trim().toLowerCase();
+  const matches = [];
+  for (const product of products) {
+    if (type !== "all" && product.productTypeSlug !== type) continue;
+    if (needle && !product.searchText.includes(needle)) continue;
+    matches.push(product);
+  }
+  const page = matches.slice(offset, offset + limit);
+  return { products: page, total: matches.length, hasMore: offset + page.length < matches.length };
+}
+
+
+/**
+ * Fetch with a hard deadline. Picker requests must never leave the
+ * tool in an indefinite loading state when a Worker/network request
+ * hangs; callers turn TimeoutError into a clear retry message.
+ * @param {string} url
+ * @param {object} [options]
+ * @param {number} [timeoutMs]
+ * @param {typeof fetch} [fetchImpl]
+ * @returns {Promise<Response>}
+ */
+export async function fetchWithTimeout(url, options = {}, timeoutMs = 8000, fetchImpl = fetch) {
+  const controller = new AbortController();
+  const externalSignal = options.signal;
+  const onExternalAbort = () => controller.abort(externalSignal.reason);
+  if (externalSignal?.aborted) controller.abort(externalSignal.reason);
+  else externalSignal?.addEventListener("abort", onExternalAbort, { once: true });
+  let timedOut = false;
+  const timer = setTimeout(() => {
+    timedOut = true;
+    controller.abort();
+  }, timeoutMs);
+  try {
+    return await fetchImpl(url, { ...options, signal: controller.signal });
+  } catch (error) {
+    if (timedOut) {
+      const timeoutError = new Error("Product request timed out.");
+      timeoutError.name = "TimeoutError";
+      throw timeoutError;
+    }
+    throw error;
+  } finally {
+    clearTimeout(timer);
+    externalSignal?.removeEventListener("abort", onExternalAbort);
+  }
 }

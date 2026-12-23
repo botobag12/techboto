@@ -142,9 +142,17 @@ export default function CompatibilityModal({
    */
   const resultRef = useRef(null);
   useEffect(() => {
-    if (step === "result" && resultRef.current) {
-      resultRef.current.focus();
-    }
+    if (step !== "result" || !resultRef.current) return;
+    const resultElement = resultRef.current;
+    const scroller = resultElement.closest('[data-modal-scroll="true"]');
+    // Open the verdict at the dialog top: heading and status badge
+    // first, never scrolled past them to the summary/table.
+    if (scroller) scroller.scrollTop = 0;
+    resultElement.focus({ preventScroll: true });
+    const frame = requestAnimationFrame(() => {
+      if (scroller) scroller.scrollTop = 0;
+    });
+    return () => cancelAnimationFrame(frame);
   }, [step]);
 
   /**
