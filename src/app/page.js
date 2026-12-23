@@ -209,8 +209,8 @@ export default async function Home() {
             src="/images/categories/smart-home.jpg"
             alt=""
             className="h-full w-full object-cover"
-            width={2048}
-            height={1152}
+            width={1200}
+            height={627}
             fetchPriority="high"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-white/90 via-white/70 to-white/45" />
