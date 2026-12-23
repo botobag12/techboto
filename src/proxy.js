@@ -1,5 +1,10 @@
 import { createServerClient } from "@supabase/ssr";
 import { NextResponse } from "next/server";
+import {
+  PREVIEW_ROBOTS_DIRECTIVE,
+  getRequestHost,
+  shouldNoindexHost,
+} from "@/lib/seo/indexing";
 
 /**
  * Session-refresh proxy (Phase 4, slice 3 — admin access).
@@ -10,10 +15,12 @@ import { NextResponse } from "next/server";
  * proxy a session would look expired on the next request after a
  * refresh. The proxy runs the same refresh only on authenticated
  * routes and writes the refreshed cookies onto the response.
- * Public catalogue pages deliberately bypass it: they do not read
- * the session, and running authentication there would consume
- * Worker CPU and can make otherwise cacheable ISR responses
- * private/no-store.
+ * Public catalogue pages bypass authentication: they do not read the
+ * session, and running authentication there would consume Worker CPU
+ * and can make otherwise cacheable ISR responses private/no-store.
+ * The proxy still runs a tiny host check on public routes so preview
+ * hosts receive X-Robots-Tag per request, outside the host-free ISR
+ * cache; production hosts receive no extra header.
  *
  * It deliberately does NOT redirect or check roles: the admin
  * guard (src/lib/auth/guards.js, applied in the admin layout)
@@ -26,14 +33,44 @@ import { NextResponse } from "next/server";
  * @param {import("next/server").NextRequest} request - The request.
  * @returns {Promise<import("next/server").NextResponse>} The response.
  */
+const AUTH_ROUTE_PREFIXES = ["/admin", "/auth", "/api/admin", "/design-system"];
+
+/**
+ * Whether a route needs Supabase session refresh.
+ * @param {string} pathname - Request pathname.
+ * @returns {boolean} True for admin/auth routes.
+ */
+function isAuthRoute(pathname) {
+  return AUTH_ROUTE_PREFIXES.some(
+    (prefix) => pathname === prefix || pathname.startsWith(`${prefix}/`),
+  );
+}
+
+/**
+ * Proxy entrypoint: preview indexing header plus auth session refresh.
+ * @param {import("next/server").NextRequest} request - Incoming request.
+ * @returns {Promise<import("next/server").NextResponse>} Response.
+ */
 export async function proxy(request) {
+  const preview = shouldNoindexHost(getRequestHost(request.headers));
+  const withPreviewHeader = (response) => {
+    if (preview) {
+      response.headers.set("x-robots-tag", PREVIEW_ROBOTS_DIRECTIVE);
+    }
+    return response;
+  };
+
+  if (!isAuthRoute(request.nextUrl.pathname)) {
+    return withPreviewHeader(NextResponse.next());
+  }
+
   const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
   const anonKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
   if (!url || !anonKey) {
-    return NextResponse.next();
+    return withPreviewHeader(NextResponse.next());
   }
 
-  let supabaseResponse = NextResponse.next({ request });
+  let supabaseResponse = withPreviewHeader(NextResponse.next({ request }));
 
   const supabase = createServerClient(url, anonKey, {
     cookies: {
@@ -44,7 +81,9 @@ export async function proxy(request) {
         cookiesToSet.forEach(({ name, value }) =>
           request.cookies.set(name, value),
         );
-        supabaseResponse = NextResponse.next({ request });
+        supabaseResponse = withPreviewHeader(
+          NextResponse.next({ request }),
+        );
         cookiesToSet.forEach(({ name, value, options }) =>
           supabaseResponse.cookies.set(name, value, options),
         );
@@ -62,9 +101,8 @@ export async function proxy(request) {
 
 export const config = {
   matcher: [
-    "/admin/:path*",
-    "/auth/:path*",
-    "/api/admin/:path*",
-    "/design-system/:path*",
+    // All page/API/metadata routes for the preview X-Robots-Tag host
+    // check; static assets and image files do not need the header.
+    "/((?!_next/static|_next/image|favicon.ico|images/|.*\\.(?:png|jpg|jpeg|gif|webp|svg|ico|css|js|map|woff|woff2|ttf|otf)$).*)",
   ],
 };

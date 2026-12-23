@@ -10,7 +10,7 @@ export default defineConfig({
   worker: defineWorker({
     ...cache,
     name: "techboto-pilot",
-    entrypoint: "vinext/server/fetch-handler",
+    entrypoint: "./src/cloudflare-worker.js",
     compatibilityDate: "2026-12-23",
     assets: {
       htmlHandling: "none",
