@@ -123,6 +123,18 @@ export default function CompatibilityResult({
             <p className="font-semibold text-ink">{result.summary}</p>
           </div>
           <p className="mt-2 text-sm text-muted">{result.recommendation}</p>
+          {result.answersUsed?.length ? (
+            <div className="mt-3">
+              <p className="text-sm font-semibold text-ink">Your answers used</p>
+              <ul className="mt-2 flex flex-wrap gap-2" aria-label="Answers used in this check">
+                {result.answersUsed.map((answer) => (
+                  <li key={answer.key} className="rounded-full border border-line bg-surface px-2.5 py-1 text-xs text-muted">
+                    <span className="font-medium text-ink">{answer.label}:</span> {answer.value}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ) : null}
           {result.fitScore !== null && breakdown !== null ? (
             <>
               <FitScoreMeter target={result.fitScore} breakdown={breakdown} />

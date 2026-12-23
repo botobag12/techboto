@@ -18,7 +18,10 @@ import {
   profileSummary,
   profilesForCategory,
 } from "@/lib/compatibility/device-profiles";
-import { getSmartHomeWorkflow } from "@/lib/compatibility/smart-home";
+import {
+  getSmartHomeWorkflow,
+  missingCompatibilityAnswers,
+} from "@/lib/compatibility/smart-home";
 import {
   buildCompatibilityHref,
   parseCompatibilitySearchParams,
@@ -416,6 +419,8 @@ export default function CompatibilityChecker({
    * @returns {void}
    */
   function setFieldValue(key, value) {
+    setResult(null);
+    setError(null);
     setDeviceSpecs((current) => {
       const next = { ...current };
       if (value === undefined || value === null || value === "") {
@@ -469,6 +474,9 @@ export default function CompatibilityChecker({
     }
   }
 
+  const missingAnswers = workflow
+    ? missingCompatibilityAnswers(workflow, deviceSpecs)
+    : [];
   const shareHref = selectedProduct
     ? buildCompatibilityHref(selectedProduct.slug, deviceSpecs)
     : "/compatibility";
@@ -678,11 +686,20 @@ export default function CompatibilityChecker({
                 idPrefix="checker-field-"
               />
             </div>
+            {missingAnswers.length > 0 ? (
+              <p className="mt-4 rounded-md border border-line bg-surface px-3 py-2 text-sm text-muted" role="status">
+                Answer the starred questions to run a real check: {missingAnswers.map((field) => field.label).join(", ")}.
+              </p>
+            ) : (
+              <p className="mt-4 rounded-md border border-line bg-surface px-3 py-2 text-sm text-muted" role="status">
+                Ready — every starred answer below will be used in the result.
+              </p>
+            )}
             <div className="mt-4 flex flex-wrap items-center gap-3">
               <button
                 type="button"
                 onClick={() => runCheck(deviceSpecs)}
-                disabled={checking}
+                disabled={checking || missingAnswers.length > 0}
                 className="rounded-md bg-brand px-5 py-2.5 text-sm font-semibold text-white disabled:opacity-60"
               >
                 {checking ? "Checking…" : "Check compatibility"}
@@ -766,6 +783,12 @@ export default function CompatibilityChecker({
           workflow={workflow}
           deviceProfiles={deviceProfiles}
           rulesExist={rulesExist}
+          deviceSpecs={deviceSpecs}
+          onDeviceSpecsChange={(next) => {
+            setDeviceSpecs(next);
+            setResult(null);
+            setError(null);
+          }}
           open={picker.modalOpen}
           onClose={closeModal}
         />

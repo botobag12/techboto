@@ -12,6 +12,7 @@ import {
   profilesForCategory,
 } from "@/lib/compatibility/device-profiles";
 import { buildCompatibilityHref } from "@/lib/compatibility/share";
+import { missingCompatibilityAnswers } from "@/lib/compatibility/smart-home";
 
 /**
  * CompatibilityModal — check this product against your device
@@ -54,6 +55,10 @@ import { buildCompatibilityHref } from "@/lib/compatibility/share";
  * @param {boolean} [props.rulesExist] Whether any active rules
  *   exist. When false, checks come back Unknown — the modal says
  *   so up front rather than hiding it.
+ * @param {Record<string, unknown>} [props.deviceSpecs] Controlled
+ *   answers shared with the inline checker.
+ * @param {(next: Record<string, unknown>) => void} [props.onDeviceSpecsChange]
+ *   Called when controlled answers change.
  * @param {boolean} [props.open] Controlled mode: whether the modal
  *   is open. When omitted the modal is uncontrolled and renders
  *   its own trigger button.
@@ -68,13 +73,25 @@ export default function CompatibilityModal({
   workflow,
   deviceProfiles = [],
   rulesExist = true,
+  deviceSpecs: controlledDeviceSpecs,
+  onDeviceSpecsChange,
   open: controlledOpen,
   onClose,
 }) {
   const [internalOpen, setInternalOpen] = useState(false);
   const [step, setStep] = useState("device");
   const [selectedProfileId, setSelectedProfileId] = useState(null);
-  const [deviceSpecs, setDeviceSpecs] = useState({});
+  const [internalDeviceSpecs, setInternalDeviceSpecs] = useState({});
+  const deviceSpecs = controlledDeviceSpecs ?? internalDeviceSpecs;
+  const setDeviceSpecs = useCallback((next) => {
+    const value = typeof next === "function" ? next(deviceSpecs) : next;
+    if (onDeviceSpecsChange) onDeviceSpecsChange(value);
+    else setInternalDeviceSpecs(value);
+  }, [deviceSpecs, onDeviceSpecsChange]);
+  const deviceSpecsRef = useRef(deviceSpecs);
+  useEffect(() => {
+    deviceSpecsRef.current = deviceSpecs;
+  }, [deviceSpecs]);
   const [result, setResult] = useState(null);
   const [checking, setChecking] = useState(false);
   const [error, setError] = useState(null);
@@ -96,8 +113,8 @@ export default function CompatibilityModal({
   );
 
   /**
-   * Close the modal and reset it, so opening it again starts from
-   * the device question with no stale result. Stable across
+   * Close the modal without erasing answers, so opening it again
+   * continues the same check with no stale result. Stable across
    * renders on purpose: the dialog's effect depends on this
    * callback, and a fresh identity every render would yank focus
    * out of the dialog's inputs on every keystroke.
@@ -107,9 +124,10 @@ export default function CompatibilityModal({
    */
   const close = useCallback(() => {
     setInternalOpen(false);
-    setStep("device");
-    setSelectedProfileId(null);
-    setDeviceSpecs({});
+    // Preserve the selected product's answers. Closing the modal
+    // must not erase work the user just entered; the inline
+    // checker shares the same answers in controlled mode.
+    setStep(Object.keys(deviceSpecsRef.current).length > 0 ? "answers" : "device");
     setResult(null);
     setChecking(false);
     setError(null);
@@ -150,7 +168,6 @@ export default function CompatibilityModal({
    */
   function chooseManual() {
     setSelectedProfileId(null);
-    setDeviceSpecs({});
     setError(null);
     setStep("answers");
   }
@@ -163,6 +180,8 @@ export default function CompatibilityModal({
    * @returns {void}
    */
   function setFieldValue(key, value) {
+    setResult(null);
+    setError(null);
     setDeviceSpecs((current) => {
       const next = { ...current };
       if (value === undefined || value === null || value === "") {
@@ -224,6 +243,9 @@ export default function CompatibilityModal({
     }
   }
 
+  const missingAnswers = workflow
+    ? missingCompatibilityAnswers(workflow, deviceSpecs)
+    : [];
   const shareHref = buildCompatibilityHref(product.slug, deviceSpecs);
   const steps = ["Your device", "Your answers", "Result"];
   const stepIndex = step === "device" ? 0 : step === "answers" ? 1 : 2;
@@ -330,11 +352,11 @@ export default function CompatibilityModal({
               className="mt-3 w-full rounded-lg border border-dashed border-line bg-surface p-3 text-left shadow-sm transition-colors hover:border-brand"
             >
               <span className="block font-semibold text-ink">
-                Enter my home details manually
+                {Object.keys(deviceSpecs).length > 0 ? "Continue with my answers" : "Enter my home details manually"}
               </span>
               <span className="mt-0.5 block text-sm text-muted">
                 Questions about your ecosystem, hub, wiring and home
-                setup — only what this product type needs.
+                setup — only what this product type needs. Your answers are kept if you close this pop-up.
               </span>
             </button>
           </div>
@@ -356,11 +378,20 @@ export default function CompatibilityModal({
                 idPrefix="modal-field-"
               />
             </div>
+            {missingAnswers.length > 0 ? (
+              <p className="mt-4 rounded-md border border-line bg-surface px-3 py-2 text-sm text-muted" role="status">
+                Answer the starred questions to run a real check: {missingAnswers.map((field) => field.label).join(", ")}.
+              </p>
+            ) : (
+              <p className="mt-4 rounded-md border border-line bg-surface px-3 py-2 text-sm text-muted" role="status">
+                Ready — every starred answer below will be used in the result.
+              </p>
+            )}
             <div className="mt-4 flex flex-wrap items-center gap-3">
               <button
                 type="button"
                 onClick={runCheck}
-                disabled={checking}
+                disabled={checking || missingAnswers.length > 0}
                 className="rounded-md bg-brand px-5 py-2.5 text-sm font-semibold text-white disabled:opacity-60"
               >
                 {checking ? "Checking…" : "Check compatibility"}
@@ -373,7 +404,7 @@ export default function CompatibilityModal({
                 }}
                 className="rounded-md border border-line bg-white px-4 py-2.5 text-sm font-medium text-ink"
               >
-                Choose a different setup
+                Back to setup choices
               </button>
             </div>
             {error ? (
@@ -401,13 +432,13 @@ export default function CompatibilityModal({
                 <button
                   type="button"
                   onClick={() => {
-                    setStep("device");
+                    setStep("answers");
                     setResult(null);
                     setError(null);
                   }}
                   className="font-medium text-brand hover:underline"
                 >
-                  Check another device
+                  Change answers
                 </button>
                 <span aria-hidden="true">·</span>
                 <Link href={shareHref} className="font-medium text-brand hover:underline">
