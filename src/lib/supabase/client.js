@@ -28,6 +28,13 @@ export function getSupabaseBrowserClient() {
     );
   }
 
-  browserClient = createBrowserClient(url, anonKey);
+  browserClient = createBrowserClient(url, anonKey, {
+    auth: {
+      // Recovery fragments are consumed explicitly by
+      // RecoverySessionHandler so tokens are scrubbed from the URL
+      // exactly once; automatic URL detection could race it.
+      detectSessionInUrl: false,
+    },
+  });
   return browserClient;
 }

@@ -133,3 +133,85 @@ test("getRequestOrigin: a non-local host without a proto defaults to https", () 
 test("getRequestOrigin: no host returns null", () => {
   assert.equal(getRequestOrigin(new Headers()), null);
 });
+
+import {
+  parseAuthCallback,
+  parseRecoveryFragment,
+} from "../src/lib/auth/recovery.js";
+
+test("callback: PKCE code for recovery", () => {
+  const parsed = parseAuthCallback(
+    new URLSearchParams("code=abc&next=/auth/reset-password"),
+  );
+  assert.equal(parsed.kind, "code");
+  assert.equal(parsed.code, "abc");
+  assert.equal(parsed.isRecovery, true);
+  assert.equal(parsed.next, "/auth/reset-password");
+});
+
+test("callback: token_hash recovery forces reset page", () => {
+  const parsed = parseAuthCallback(
+    new URLSearchParams("token_hash=xyz&type=recovery&next=https://evil.example"),
+  );
+  assert.equal(parsed.kind, "token_hash");
+  assert.equal(parsed.next, "/auth/reset-password");
+});
+
+test("callback: non-recovery token_hash is rejected", () => {
+  assert.equal(
+    parseAuthCallback(new URLSearchParams("token_hash=xyz&type=magiclink")).kind,
+    "error",
+  );
+});
+
+test("callback: Supabase error params classify without echoing", () => {
+  for (const q of [
+    "error=access_denied&next=/auth/reset-password",
+    "error_code=otp_expired&next=/auth/reset-password",
+    "error_description=secret-detail&next=/auth/reset-password",
+  ]) {
+    const parsed = parseAuthCallback(new URLSearchParams(q));
+    assert.equal(parsed.kind, "error");
+    assert.equal(parsed.isRecovery, true);
+    assert.equal(JSON.stringify(parsed).includes("secret-detail"), false);
+  }
+});
+
+test("callback: no query credential on recovery means fragment flow", () => {
+  const parsed = parseAuthCallback(
+    new URLSearchParams("next=/auth/reset-password"),
+  );
+  assert.equal(parsed.kind, "none");
+  assert.equal(parsed.isRecovery, true);
+});
+
+test("callback: arbitrary next never leaves the site", () => {
+  const parsed = parseAuthCallback(
+    new URLSearchParams("code=abc&next=https://evil.example/phish"),
+  );
+  assert.equal(parsed.next, "/admin");
+});
+
+test("fragment: implicit recovery tokens parse", () => {
+  const parsed = parseRecoveryFragment(
+    "#access_token=a&refresh_token=r&type=recovery",
+  );
+  assert.equal(parsed.kind, "tokens");
+  assert.equal(parsed.accessToken, "a");
+  assert.equal(parsed.refreshToken, "r");
+});
+
+test("fragment: errors and partial tokens are invalid", () => {
+  assert.equal(parseRecoveryFragment("#error=access_denied").kind, "error");
+  assert.equal(
+    parseRecoveryFragment("#error_code=otp_expired").kind,
+    "error",
+  );
+  assert.equal(parseRecoveryFragment("#access_token=a").kind, "error");
+  assert.equal(
+    parseRecoveryFragment("#access_token=a&refresh_token=r&type=magiclink").kind,
+    "error",
+  );
+  assert.equal(parseRecoveryFragment("").kind, "none");
+  assert.equal(parseRecoveryFragment("#section").kind, "none");
+});
