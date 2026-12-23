@@ -124,16 +124,14 @@ export async function listAdminProducts(
     .from("products")
     .select("id", { count: "exact", head: true });
   countQuery = applyProductFilters(countQuery, { q, status, verification, categoryId });
-  const { count, error: countError } = await countQuery;
-  if (countError) throw countError;
-
   let query = client
     .from("products")
     .select(PRODUCT_LIST_COLUMNS)
     .order("created_at", { ascending: false })
     .range(offset, offset + perPage - 1);
   query = applyProductFilters(query, { q, status, verification, categoryId });
-  const { data, error } = await query;
+  const [{ count, error: countError }, { data, error }] = await Promise.all([countQuery, query]);
+  if (countError) throw countError;
   if (error) throw error;
 
   const total = count ?? 0;
@@ -265,64 +263,77 @@ export async function getAdminDashboardStats(client, { categorySlug = "all" } = 
     ? countWhere("products", column, value, "category_id", categoryId)
     : countWhere("products", column, value);
 
-  const [draft, published, archived, unverified, pending, verified, disputed] =
-    await Promise.all([
-      productCount("status", "draft"), productCount("status", "published"),
-      productCount("status", "archived"), productCount("verification_status", "unverified"),
-      productCount("verification_status", "pending"), productCount("verification_status", "verified"),
-      productCount("verification_status", "disputed"),
-    ]);
-
-  // Product-linked totals are scoped through this section's products.
-  let productIds = null;
-  let brandIds = null;
-  if (scoped) {
-    const { data, error } = await client.from("products").select("id, brand_id").eq("category_id", categoryId);
-    if (error) throw error;
-    productIds = (data ?? []).map((row) => row.id);
-    brandIds = [...new Set((data ?? []).map((row) => row.brand_id).filter(Boolean))];
-  }
-  const countLinked = async (table, column = "product_id") => {
-    if (!scoped) {
-      const { count, error } = await client.from(table).select("id", { count: "exact", head: true });
-      if (error) throw error;
-      return count ?? 0;
-    }
-    if (!productIds.length) return 0;
-    const { count, error } = await client.from(table).select("id", { count: "exact", head: true }).in(column, productIds);
+  // One parallel wave for every independent count/list. The old
+  // shape stacked five waves (status counts, scoped product ids,
+  // linked counts, audit, catalogue counts, queue), so dashboard
+  // latency was the sum of each wave's slowest round trip.
+  const tableTotal = async (table) => {
+    const { count, error } = await client.from(table).select("id", { count: "exact", head: true });
     if (error) throw error;
     return count ?? 0;
   };
-  const [openIssues, mediaCount, sourceCount] = await Promise.all([
-    scoped ? (async () => {
-      if (!productIds.length) return 0;
-      const { count, error } = await client.from("reported_data_issues").select("id", { count: "exact", head: true }).eq("status", "open").in("product_id", productIds);
-      if (error) throw error;
-      return count ?? 0;
-    })() : countWhere("reported_data_issues", "status", "open"),
-    countLinked("product_media"), countLinked("product_sources"),
-  ]);
-
-  const { data: recentAudit, error: auditError } = await client
-    .from("admin_audit_log")
-    .select("id, actor_id, action, table_name, record_id, created_at")
-    .order("created_at", { ascending: false }).limit(10);
-  if (auditError) throw auditError;
-
-  const [categories, productTypes, brands] = await Promise.all([
-    scoped ? Promise.resolve(1) : countWhere("categories", "is_active", true),
-    scoped ? countWhere("product_types", "is_active", true, "category_id", categoryId)
-      : countWhere("product_types", "is_active", true),
-    scoped ? Promise.resolve(brandIds.length) : countWhere("brands", "is_active", true),
-  ]);
-
+  const scopedProducts = scoped
+    ? client.from("products").select("id, brand_id").eq("category_id", categoryId)
+    : Promise.resolve({ data: null, error: null });
   let queueQuery = client.from("products")
     .select("id, name, slug, status, verification_status, created_at")
     .in("verification_status", ["pending", "unverified"]);
   if (scoped) queueQuery = queueQuery.eq("category_id", categoryId);
-  const { data: verificationQueue, error: queueError } = await queueQuery
-    .order("created_at", { ascending: false }).limit(8);
-  if (queueError) throw queueError;
+
+  const [
+    draft, published, archived, unverified, pending, verified, disputed,
+    scopedResult, auditResult, categories, productTypes, unscopedBrands,
+    queueResult, unscopedOpenIssues, unscopedMedia, unscopedSources,
+  ] = await Promise.all([
+    productCount("status", "draft"), productCount("status", "published"),
+    productCount("status", "archived"), productCount("verification_status", "unverified"),
+    productCount("verification_status", "pending"), productCount("verification_status", "verified"),
+    productCount("verification_status", "disputed"),
+    scopedProducts,
+    client.from("admin_audit_log")
+      .select("id, actor_id, action, table_name, record_id, created_at")
+      .order("created_at", { ascending: false }).limit(10),
+    scoped ? Promise.resolve(1) : countWhere("categories", "is_active", true),
+    scoped ? countWhere("product_types", "is_active", true, "category_id", categoryId)
+      : countWhere("product_types", "is_active", true),
+    scoped ? Promise.resolve(null) : countWhere("brands", "is_active", true),
+    queueQuery.order("created_at", { ascending: false }).limit(8),
+    scoped ? Promise.resolve(null) : countWhere("reported_data_issues", "status", "open"),
+    scoped ? Promise.resolve(null) : tableTotal("product_media"),
+    scoped ? Promise.resolve(null) : tableTotal("product_sources"),
+  ]);
+  if (scopedResult.error) throw scopedResult.error;
+  if (auditResult.error) throw auditResult.error;
+  if (queueResult.error) throw queueResult.error;
+  const recentAudit = auditResult.data;
+  const verificationQueue = queueResult.data;
+
+  // Product-linked totals are scoped through this section's
+  // products; only these three counts must wait for the id list.
+  let openIssues = unscopedOpenIssues;
+  let mediaCount = unscopedMedia;
+  let sourceCount = unscopedSources;
+  let brands = unscopedBrands;
+  if (scoped) {
+    const productIds = (scopedResult.data ?? []).map((row) => row.id);
+    brands = new Set((scopedResult.data ?? []).map((row) => row.brand_id).filter(Boolean)).size;
+    if (!productIds.length) {
+      openIssues = 0; mediaCount = 0; sourceCount = 0;
+    } else {
+      const countLinked = async (table, openOnly = false) => {
+        let query = client.from(table).select("id", { count: "exact", head: true }).in("product_id", productIds);
+        if (openOnly) query = query.eq("status", "open");
+        const { count, error } = await query;
+        if (error) throw error;
+        return count ?? 0;
+      };
+      [openIssues, mediaCount, sourceCount] = await Promise.all([
+        countLinked("reported_data_issues", true),
+        countLinked("product_media"),
+        countLinked("product_sources"),
+      ]);
+    }
+  }
 
   return {
     byStatus: { draft, published, archived },
