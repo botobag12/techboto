@@ -8,8 +8,12 @@ import { NextResponse } from "next/server";
  * reads it, but in Server Components the refreshed cookies cannot
  * be written back (cookies() is read-only there), so without this
  * proxy a session would look expired on the next request after a
- * refresh. The proxy runs the same refresh on every request and
- * writes the refreshed cookies onto the response.
+ * refresh. The proxy runs the same refresh only on authenticated
+ * routes and writes the refreshed cookies onto the response.
+ * Public catalogue pages deliberately bypass it: they do not read
+ * the session, and running authentication there would consume
+ * Worker CPU and can make otherwise cacheable ISR responses
+ * private/no-store.
  *
  * It deliberately does NOT redirect or check roles: the admin
  * guard (src/lib/auth/guards.js, applied in the admin layout)
@@ -58,6 +62,9 @@ export async function proxy(request) {
 
 export const config = {
   matcher: [
-    "/((?!_next/static|_next/image|favicon.ico|.*\\.(?:svg|png|jpg|jpeg|gif|webp)$).*)",
+    "/admin/:path*",
+    "/auth/:path*",
+    "/api/admin/:path*",
+    "/design-system/:path*",
   ],
 };
