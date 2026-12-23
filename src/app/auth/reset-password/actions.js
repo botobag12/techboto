@@ -57,6 +57,17 @@ export async function resetPasswordAction(_prevState, formData) {
     throw error;
   }
 
+  const {
+    data: { user },
+  } = await supabase.auth.getUser();
+  if (!user) {
+    return {
+      ok: false,
+      error:
+        "That reset link has expired. Request a new reset link and try again.",
+    };
+  }
+
   const { error } = await supabase.auth.updateUser({
     password: parsed.data.password,
   });

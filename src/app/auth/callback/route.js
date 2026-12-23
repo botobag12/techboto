@@ -1,44 +1,55 @@
 import { NextResponse } from "next/server";
 import { getSupabaseServerClient } from "@/lib/supabase/server";
-import { resolvePostLoginRedirect } from "@/lib/auth/redirects";
+import {
+  parseAuthCallback,
+  RESET_PASSWORD_PATH,
+} from "@/lib/auth/recovery";
 
 /**
- * Auth callback (Phase 4, slice 3 — admin access).
+ * Auth callback for Supabase email links.
  *
- * Supabase email links (confirmation, recovery, magic link) return
- * here with a `code`. The code is exchanged for a session and the
- * user is sent to the validated `next` target. Without a code — or
- * when the exchange fails — the user goes back to sign-in with a
- * plain-language reason instead of a crash page.
- * @param {Request} request - The callback request.
- * @returns {Promise<import("next/server").NextResponse>} The redirect.
+ * Handles every legitimate return shape: PKCE `?code=`, custom
+ * template `?token_hash=...&type=recovery`, and error parameters.
+ * An implicit-flow recovery return carries tokens in the URL
+ * fragment, which never reaches this handler; for a recovery
+ * callback with no query credential we redirect to the reset page
+ * (a Location without a fragment lets the browser carry the
+ * original fragment across), where the client handler consumes it.
+ * Error details from Supabase are classified, never echoed.
+ * @param {Request} request
+ * @returns {Promise<import("next/server").NextResponse>}
  */
 export async function GET(request) {
   const { searchParams } = new URL(request.url);
-  const code = searchParams.get("code");
-  const next = resolvePostLoginRedirect(searchParams.get("next"));
-  const loginUrl = (error) =>
-    new URL(`/auth/login${error ? `?error=${error}` : ""}`, request.url);
-  // A failed recovery link is a reset problem, not a sign-in
-  // problem: the reset page's own message tells the user to
-  // request a new link. Every other link keeps the existing
-  // behaviour, including the separate "callback" reason when the
-  // code exchange itself fails.
-  const linkError = next === "/auth/reset-password" ? "reset" : "link";
-  const exchangeError =
-    next === "/auth/reset-password" ? "reset" : "callback";
+  const parsed = parseAuthCallback(searchParams);
+  const loginError = parsed.isRecovery ? "reset" : "link";
+  const loginUrl = new URL(`/auth/login?error=${loginError}`, request.url);
 
-  if (searchParams.get("error") || !code) {
-    return NextResponse.redirect(loginUrl(linkError));
+  if (parsed.kind === "error") {
+    return NextResponse.redirect(loginUrl);
+  }
+  if (parsed.kind === "none") {
+    if (parsed.isRecovery) {
+      return NextResponse.redirect(
+        new URL(RESET_PASSWORD_PATH, request.url),
+      );
+    }
+    return NextResponse.redirect(loginUrl);
   }
 
   try {
     const supabase = await getSupabaseServerClient();
-    const { error } = await supabase.auth.exchangeCodeForSession(code);
+    const { error } =
+      parsed.kind === "code"
+        ? await supabase.auth.exchangeCodeForSession(parsed.code)
+        : await supabase.auth.verifyOtp({
+            token_hash: parsed.tokenHash,
+            type: "recovery",
+          });
     if (error) throw error;
   } catch {
-    return NextResponse.redirect(loginUrl(exchangeError));
+    return NextResponse.redirect(loginUrl);
   }
 
-  return NextResponse.redirect(new URL(next, request.url));
+  return NextResponse.redirect(new URL(parsed.next, request.url));
 }
