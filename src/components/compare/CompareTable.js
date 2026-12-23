@@ -43,11 +43,11 @@ export default function CompareTable({ comparison }) {
         Full specifications
       </h2>
       <p className="mt-2 max-w-3xl text-sm text-muted">
-        Every specification for this product type, grouped by area.
-        Tinted rows are the specifications where the products differ;
-        “Not specified” means the value has not been recorded for that
-        product — it is never guessed, and it never counts for or
-        against the product.
+        Available features first, grouped by area; tinted rows are
+        where the products differ. “Not specified” means the value
+        has not been recorded for that product — it is never guessed,
+        and it never counts for or against the product. Values
+        specified for nobody are listed separately at the end.
       </p>
       {areas.length > 1 ? (
         <div className="mt-4 flex flex-wrap gap-2">
@@ -80,6 +80,25 @@ export default function CompareTable({ comparison }) {
           />
         ))}
       </div>
+      {comparison.summary?.unspecifiedByProduct?.some((entry) => entry.labels.length) ? (
+        <div className="mt-6 rounded-lg border border-line bg-surface px-4 py-3">
+          <h3 className="font-semibold text-ink">Unspecified values</h3>
+          <p className="mt-1 text-sm text-muted">
+            These recorded-feature gaps are shown for honesty. They are not
+            treated as absent features and never decide the pick.
+          </p>
+          <ul className="mt-3 space-y-2 text-sm">
+            {comparison.summary.unspecifiedByProduct.map((entry) => (
+              <li key={entry.productId}>
+                <span className="font-medium text-ink">{entry.name}: </span>
+                <span className="text-muted">
+                  {entry.labels.length ? entry.labels.join(", ") : "Nothing unspecified"}
+                </span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ) : null}
     </section>
   );
 }

@@ -244,7 +244,7 @@ function evidenceText(profile) {
   ].filter(Boolean).join(" \n ").toLowerCase();
 }
 
-function explicitText(profile) {
+export function explicitProfileText(profile) {
   // Summary prose can mention alternatives ("choose X instead"),
   // so ecosystem/protocol inference uses the more specific
   // compatibility, setup and specification record.
@@ -255,7 +255,7 @@ function explicitText(profile) {
   ].filter(Boolean).join(" \n ").toLowerCase();
 }
 
-function normalizeEcosystem(value) {
+export function normalizeEcosystem(value) {
   const v = String(value ?? "").toLowerCase().trim();
   if (["alexa", "amazon alexa", "echo"].includes(v)) return "alexa";
   if (["apple-home", "apple home", "homekit", "apple homekit"].includes(v)) return "apple-home";
@@ -266,7 +266,7 @@ function normalizeEcosystem(value) {
   return null;
 }
 
-function ecosystemsFromText(text) {
+export function ecosystemsFromText(text) {
   const found = new Set();
   const patterns = [
     ["alexa", /\b(?:works with|compatible with|supports?|alexa compatibility|amazon alexa)\b[^.\n]{0,40}\balexa\b|\balexa\b[^.\n]{0,30}\b(?:support|compatible|integration)\b/],
@@ -277,17 +277,19 @@ function ecosystemsFromText(text) {
     ["matter", /\bmatter (?:support|compatible|certified|over thread|over wi-?fi)\b|\bsupports? matter\b/],
   ];
   for (const [key, pattern] of patterns) {
-    if (pattern.test(text) && !new RegExp(`(?:no|not|without)[^.\\n]{0,25}${key.replace("-", " ")}`).test(text)) {
+    const name = key.replace("-", " ");
+    const negated = new RegExp(`(?:no|not|without|unknown|unsupported)[^.\\n]{0,35}${name}|${name}[^.\\n]{0,35}(?:unknown|not supported|unsupported|no support)`).test(text);
+    if (pattern.test(text) && !negated) {
       found.add(key);
     }
   }
   return found;
 }
 
-function protocolsFromProfile(profile) {
+export function protocolsFromProfile(profile) {
   const structured = (profile.protocols ?? []).map(normalizeProtocol).filter(Boolean);
   const found = new Set(structured);
-  const text = explicitText(profile);
+  const text = explicitProfileText(profile);
   // Only fill gaps from explicit recorded text. A protocol named
   // in a specification/setup requirement is evidence; a passing
   // summary comparison is not used.
@@ -411,7 +413,7 @@ export function evaluateSmartHomeCompatibility(profile, answers = {}) {
   const structuredEcosystems = new Set(
     (profile.ecosystems ?? []).map(normalizeEcosystem).filter(Boolean),
   );
-  const ecosystems = new Set([...structuredEcosystems, ...ecosystemsFromText(explicitText(profile))]);
+  const ecosystems = new Set([...structuredEcosystems, ...ecosystemsFromText(explicitProfileText(profile))]);
   const text = evidenceText(profile);
   const specs = specificationText(profile);
   const titleText = `${profile.title ?? ""} ${profile.modelNumber ?? ""}`.toLowerCase();

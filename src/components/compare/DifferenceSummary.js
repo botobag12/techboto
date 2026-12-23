@@ -10,10 +10,14 @@ import Table from "@/components/ui/Table";
  * @param {object} props
  * @param {import("@/lib/compare/engine").ComparisonResult} props.comparison
  * @param {import("@/lib/compare/scoring").ComparisonScore} props.score
+ * @param {Array<object>} [props.priceIndicators] Relative price
+ *   indicator per product, in products order.
  * @returns {import("react").ReactElement}
  */
-export default function DifferenceSummary({ comparison, score }) {
-  const { products, biggestDifferences } = comparison;
+export default function DifferenceSummary({ comparison, score, priceIndicators = [] }) {
+  const { products } = comparison;
+  const biggestDifferences = comparison.availableDifferences ?? comparison.biggestDifferences;
+  const summary = comparison.summary;
 
   const nameOf = (productId) => {
     const product = products.find((item) => item.id === productId);
@@ -55,6 +59,24 @@ export default function DifferenceSummary({ comparison, score }) {
         The short version
       </h2>
       <p className="mt-3 max-w-3xl text-muted">{score.summary}</p>
+      {summary ? (
+        <p className="mt-3 max-w-3xl text-sm text-muted">
+          <strong className="text-ink">{summary.availableFeatures} available features compared</strong>
+          {" "}({summary.fullySpecified} specified for every product, {summary.partiallySpecified} recorded
+          for some but not others). {summary.unspecifiedCells} value{summary.unspecifiedCells === 1 ? "" : "s"} remain
+          Not specified and are listed separately below — they count for nobody.
+        </p>
+      ) : null}
+      {priceIndicators.length ? (
+        <ul className="mt-3 flex flex-wrap gap-2 text-sm">
+          {products.map((product, i) => (
+            <li key={product.id} className="rounded-full border border-line bg-surface px-3 py-1">
+              <span className="font-medium text-ink">{product.name}</span>
+              <span className="text-muted"> · Price indicator: {priceIndicators[i]?.label ?? "Not specified"}</span>
+            </li>
+          ))}
+        </ul>
+      ) : null}
 
       <details className="mt-4 max-w-3xl rounded-lg border border-line bg-surface px-4 py-3">
         <summary className="cursor-pointer text-sm font-medium text-ink">
@@ -115,7 +137,7 @@ export default function DifferenceSummary({ comparison, score }) {
                 ...row.values.map((value) =>
                   value.present ? value.display : "Not specified",
                 ),
-                formatMargin(row),
+                row.status === "missing" ? "Recorded for some only" : formatMargin(row),
                 row.leaderProductIds.length > 0
                   ? row.leaderProductIds.map(nameOf).join(", ")
                   : "—",
@@ -125,9 +147,9 @@ export default function DifferenceSummary({ comparison, score }) {
         </div>
       ) : (
         <p className="mt-6 text-sm text-muted">
-          These products are closely matched on the specifications
-          recorded — no difference is large enough to highlight. The
-          full table below has every specification.
+          No recorded feature differs enough to highlight. The full
+          table below compares every available feature and lists the
+          unspecified values separately.
         </p>
       )}
     </section>

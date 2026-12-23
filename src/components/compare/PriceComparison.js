@@ -30,7 +30,7 @@ const BADGE_CLASSES =
 function priceRow(product, entry) {
   const label = entry.hasPrice
     ? entry.positionLabel + (entry.tied ? " (tied)" : "")
-    : "Price not recorded";
+    : "Price indicator: Not specified";
   return createElement(
     "div",
     {
@@ -107,9 +107,9 @@ export default function PriceComparison({ products, ranking, loadError }) {
     body = createElement(
       "p",
       { className: "mt-3 max-w-3xl text-muted" },
-      "No price is recorded for any of these products yet, so there is " +
-        "nothing to compare on price. Prices come from manufacturer " +
-        "list prices recorded in the background data.",
+      "Price indicator: Not specified for every product here. No " +
+        "reliable relative price indicator is recorded yet, so there " +
+        "is nothing to compare on price and no indicator is invented.",
     );
   } else if (ranking.status === "single-price") {
     body = createElement(
@@ -171,7 +171,7 @@ export default function PriceComparison({ products, ranking, loadError }) {
             createElement(
               "h3",
               { className: "text-base font-semibold text-ink" },
-              "Price not recorded",
+              "Price indicator: Not specified",
             ),
             createElement(
               "div",
@@ -190,7 +190,8 @@ export default function PriceComparison({ products, ranking, loadError }) {
       createElement(
         "p",
         { className: "mt-3 max-w-3xl text-muted" },
-        "Ranked by recorded manufacturer list price, cheapest first. " +
+        "Price indicators are relative only, ranked from recorded " +
+        "manufacturer list prices held in the background data. " +
           "Bars are proportional to price \u2014 the longest bar is the " +
           "most expensive. No exact prices are shown.",
       ),

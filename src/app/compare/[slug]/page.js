@@ -11,7 +11,7 @@ import ProductThumb from "@/components/products/ProductThumb";
 import { decodeCompareSlug } from "@/lib/compare/slug";
 import { checkComparable, compareProducts } from "@/lib/compare/engine";
 import { scoreComparison, selectComparisonWinner } from "@/lib/compare/scoring";
-import { rankProductPrices } from "@/lib/compare/pricing";
+import { priceIndicatorFor, rankProductPrices } from "@/lib/compare/pricing";
 import { getLatestProductPrices } from "@/lib/products/prices";
 import {
   getCategoryById,
@@ -21,7 +21,7 @@ import {
   getSpecDefinitions,
 } from "@/lib/products/queries";
 import { productCardImage, productImageObjectPosition } from "@/lib/products/media";
-import { PRICE_POSITION_LABELS } from "@/components/products/ProductCard";
+import { formatSpecValue } from "@/lib/products/spec-values";
 import { getSanityDirectoryProfile } from "@/lib/directory/profile";
 import { compareSanityProfiles } from "@/lib/compare/sanity";
 import { sanityImageUrl } from "@/lib/sanity/images";
@@ -65,19 +65,18 @@ export async function generateMetadata({ params }) {
     return { title: "Compare products", robots: COMPARE_ROBOTS };
   }
   try {
-    const products = await Promise.all(
-      slugs.map((item) => getPublishedProductBySlug(item)),
-    );
-    if (products.some((product) => !product)) {
-      return { title: "Compare products", robots: COMPARE_ROBOTS };
-    }
-    const names = products.map((product) => product.name).join(" vs ");
+    const [products, profiles] = await Promise.all([
+      Promise.all(slugs.map((item) => getPublishedProductBySlug(item))).catch(() => []),
+      Promise.all(slugs.map((item) => getSanityDirectoryProfile("product", item))),
+    ]);
+    const names = slugs.map((item, i) => profiles[i]?.title ?? products[i]?.name).filter(Boolean).join(" vs ");
+    if (!names) return { title: "Compare products", robots: COMPARE_ROBOTS };
     return {
       title: `Compare ${names}`,
       description:
-        `Side-by-side comparison of ${names} — specifications, price ` +
-        `comparison, biggest differences, per-area leaders and a final ` +
-        `recommendation on TechBoto.`,
+        `Side-by-side comparison of ${names} — available features, ` +
+        `relative price indicators, key differences, unspecified values ` +
+        `and our pick on TechBoto.`,
       robots: COMPARE_ROBOTS,
     };
   } catch {
@@ -91,17 +90,17 @@ export async function generateMetadata({ params }) {
  * (ARCHITECTURE.md §6).
  * @param {object} props
  * @param {Array<import("@/lib/products/queries").Product>} props.products
+ * @param {Array<object>} [props.priceIndicators]
  * @returns {import("react").ReactElement}
  */
-function CompareHeader({ products }) {
+function CompareHeader({ products, priceIndicators = [] }) {
   return (
     <div className="mt-6 flex flex-wrap gap-4">
-      {products.map((product) => {
+      {products.map((product, index) => {
         const image = productCardImage(product);
         const brandName = product.brands ? product.brands.name : null;
-        const priceLabel = product.price_position
-          ? PRICE_POSITION_LABELS[product.price_position]
-          : null;
+        const priceLabel = priceIndicators[index]?.label ??
+          priceIndicatorFor({ pricePosition: product.price_position }).label;
         return (
           <article
             key={product.id}
@@ -144,11 +143,10 @@ function CompareHeader({ products }) {
                 ) : null}
               </Link>
             </h2>
-            {priceLabel ? (
-              <p className="mt-3">
-                <Badge tone="neutral">{priceLabel}</Badge>
-              </p>
-            ) : null}
+            <p className="mt-3 text-sm">
+              <span className="font-medium text-ink">Price indicator: </span>
+              <Badge tone="neutral">{priceLabel}</Badge>
+            </p>
           </article>
         );
       })}
@@ -166,17 +164,17 @@ function CompareHeader({ products }) {
  * Pure CSS sticky positioning — no JavaScript.
  * @param {object} props
  * @param {Array<import("@/lib/products/queries").Product>} props.products
+ * @param {Array<object>} [props.priceIndicators]
  * @returns {import("react").ReactElement}
  */
-function CompareStickyBar({ products }) {
+function CompareStickyBar({ products, priceIndicators = [] }) {
   return (
     <div className="sticky top-[118px] z-30 -mx-4 border-y border-line bg-white/95 px-4 py-2 shadow-sm backdrop-blur lg:top-[60px]">
       <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-x-6 gap-y-1">
-        {products.map((product) => {
+        {products.map((product, index) => {
           const image = productCardImage(product);
-          const priceLabel = product.price_position
-            ? PRICE_POSITION_LABELS[product.price_position]
-            : null;
+          const priceLabel = priceIndicators[index]?.label ??
+            priceIndicatorFor({ pricePosition: product.price_position }).label;
           return (
             <span
               key={product.id}
@@ -188,17 +186,144 @@ function CompareStickyBar({ products }) {
                 size="sm"
               />
               <span className="font-semibold text-ink">{product.name}</span>
-              {priceLabel ? (
-                <span className="hidden text-xs text-muted sm:inline">
-                  {priceLabel}
-                </span>
-              ) : null}
+              <span className="hidden text-xs text-muted sm:inline">
+                Price indicator: {priceLabel}
+              </span>
             </span>
           );
         })}
       </div>
     </div>
   );
+}
+
+
+/**
+ * One grouped available-feature table for detailed profiles.
+ * Values specified for nobody never reach this table (the compare
+ * engine only returns rows recorded for at least one product);
+ * genuinely missing values read Not specified.
+ * @param {object} props
+ * @param {object[]} props.profiles
+ * @param {object[]} props.rows
+ * @param {string} props.caption
+ * @returns {import("react").ReactElement}
+ */
+function SanityCompareTable({ profiles, rows, caption }) {
+  return (
+    <div className="overflow-x-auto rounded-xl border border-line">
+      <table className="w-full text-left text-sm">
+        <caption className="sr-only">{caption}</caption>
+        <thead>
+          <tr className="bg-surface">
+            <th scope="col" className="px-4 py-3 font-semibold text-ink">Feature</th>
+            {profiles.map((profile) => (
+              <th key={profile.slug} scope="col" className="px-4 py-3 font-semibold text-ink">
+                {profile.title}
+              </th>
+            ))}
+            <th scope="col" className="px-4 py-3 font-semibold text-ink">Leads</th>
+          </tr>
+        </thead>
+        <tbody>
+          {rows.map((row) => (
+            <tr key={row.key} className={`border-t border-line ${row.status === "different" ? "bg-brand-soft" : ""}`}>
+              <th scope="row" className="px-4 py-3 align-top font-medium text-ink">
+                {row.label}
+                {row.status === "partial" ? (
+                  <span className="mt-1 block text-xs font-normal text-muted">Recorded for some only</span>
+                ) : null}
+              </th>
+              {row.values.map((value, i) => (
+                <td key={profiles[i].slug} className="px-4 py-3 align-top text-muted">
+                  {value ? (
+                    <>
+                      <span className={row.leaderSlugs.includes(profiles[i].slug) ? "font-semibold text-ink" : ""}>{value}</span>
+                      {row.leaderSlugs.includes(profiles[i].slug) ? (
+                        <span className="mt-1 block"><Badge tone="navy">Leads</Badge></span>
+                      ) : null}
+                    </>
+                  ) : (
+                    <span>Not specified</span>
+                  )}
+                </td>
+              ))}
+              <td className="px-4 py-3 align-top text-muted">
+                {row.leaderSlugs.length
+                  ? `${row.leaderSlugs.map((slug) => profiles.find((profile) => profile.slug === slug)?.title).filter(Boolean).join(", ")}${row.leaderReason ? ` — ${row.leaderReason.toLowerCase()}` : ""}`
+                  : "—"}
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  );
+}
+
+/**
+ * Enrich detailed profiles with any matching catalogue row:
+ * structured specifications plus the relative price indicator
+ * derived from backend price records / price_position. Exact
+ * prices never leave rankProductPrices. A catalogue row whose type
+ * disagrees with the profile is ignored rather than merged wrongly.
+ * @param {object[]} profiles
+ * @param {Array<object|null>} catalogueProducts
+ * @returns {Promise<Map<string, object>>}
+ */
+async function loadCompareEnrichment(profiles, catalogueProducts) {
+  const enrichmentBySlug = new Map();
+  const catalogueBySlug = new Map(
+    catalogueProducts.filter(Boolean).map((product) => [product.slug, product]),
+  );
+  const matched = profiles
+    .map((profile) => ({ profile, catalogue: catalogueBySlug.get(profile.slug) ?? null }))
+    .filter((entry) => entry.catalogue);
+  if (!matched.length) return enrichmentBySlug;
+
+  const typeById = new Map();
+  await Promise.all([...new Set(matched.map((entry) => entry.catalogue.product_type_id))].map(async (id) => {
+    typeById.set(id, await getProductTypeById(id).catch(() => null));
+  }));
+  const usable = matched.filter(({ profile, catalogue }) => {
+    const type = typeById.get(catalogue.product_type_id);
+    return !type || type.slug === profile.productTypeSlug;
+  });
+  if (!usable.length) return enrichmentBySlug;
+
+  const definitionsByType = new Map();
+  await Promise.all([...new Set(usable.map((entry) => entry.catalogue.product_type_id))].map(async (id) => {
+    definitionsByType.set(id, await getSpecDefinitions(id).catch(() => []));
+  }));
+  const [specRows, priceRows] = await Promise.all([
+    Promise.all(usable.map(({ catalogue }) => getProductSpecs(catalogue.id).catch(() => []))),
+    getLatestProductPrices(usable.map(({ catalogue }) => catalogue.id)).catch(() => null),
+  ]);
+  const ranking = priceRows ? rankProductPrices(priceRows) : null;
+  const rankingById = new Map((ranking?.entries ?? []).map((entry) => [entry.productId, entry]));
+
+  usable.forEach(({ profile, catalogue }, index) => {
+    const definitions = definitionsByType.get(catalogue.product_type_id) ?? [];
+    const definitionById = new Map(definitions.map((definition) => [definition.id, definition]));
+    const catalogueSpecs = (specRows[index] ?? [])
+      .map((row) => {
+        const definition = definitionById.get(row.spec_definition_id);
+        return definition
+          ? { label: definition.label, value: formatSpecValue(definition, row) }
+          : null;
+      })
+      .filter((spec) => spec?.value);
+    enrichmentBySlug.set(profile.slug, {
+      catalogue,
+      catalogueSpecs,
+      priceIndicator: priceIndicatorFor({
+        pricePosition: catalogue.price_position,
+        rankingEntry: rankingById.get(catalogue.id) ?? null,
+        rankingStatus: ranking?.status ?? null,
+      }),
+    });
+  });
+  return enrichmentBySlug;
 }
 
 /**
@@ -216,22 +341,24 @@ export default async function CompareDetailPage({ params }) {
   const slugs = decodeCompareSlug(decodeParam(slug));
   if (!slugs) notFound();
 
-  let products = null;
+  let products = [];
   let loadError = false;
-  try {
-    products = await Promise.all(
-      slugs.map((item) => getPublishedProductBySlug(item)),
-    );
-  } catch {
-    loadError = true;
-  }
+  const [catalogueResult, profiles] = await Promise.all([
+    Promise.all(slugs.map((item) => getPublishedProductBySlug(item)))
+      .then((rows) => ({ rows, error: false }))
+      .catch(() => ({ rows: [], error: true })),
+    Promise.all(slugs.map((item) => getSanityDirectoryProfile("product", item))),
+  ]);
+  products = catalogueResult.rows;
+  loadError = catalogueResult.error;
+  const hasAllProfiles = profiles.every(Boolean);
 
   const breadcrumbItems = [
     { label: "Home", href: "/" },
     { label: "Compare", href: "/compare" },
   ];
 
-  if (loadError) {
+  if (loadError && !hasAllProfiles) {
     return (
       <div className="mx-auto max-w-6xl px-4 py-10">
         <Breadcrumbs items={breadcrumbItems} />
@@ -244,25 +371,33 @@ export default async function CompareDetailPage({ params }) {
       </div>
     );
   }
-  if (!products || products.some((product) => !product)) {
-    // Sanity detailed profiles (all 1,534) compare same-type from
-    // their researched specifications; missing = Not specified.
-    const profiles = await Promise.all(slugs.map((s) => getSanityDirectoryProfile("product", s)));
-    if (profiles.some((profile) => !profile)) notFound();
-    const result = compareSanityProfiles(profiles);
+  if (hasAllProfiles) {
+    // Detailed profiles (all 1,534) are the primary compare source,
+    // enriched with any matching catalogue structured specs and
+    // relative price indicator. Previously a comparison used either
+    // Sanity or Supabase and discarded the other, manufacturing
+    // Not specified cells and hiding price indicators.
+    const enrichmentBySlug = await loadCompareEnrichment(profiles, products);
+    const result = compareSanityProfiles(profiles, { enrichmentBySlug });
     const title = profiles.map((profile) => profile.title).join(" vs ");
     return (
       <div className="mx-auto max-w-6xl px-4 py-10">
         <Breadcrumbs items={[...breadcrumbItems, { label: title }]} />
         <h1 className="mt-4 text-3xl font-bold">Compare: {title}</h1>
         <div className="mt-6 flex flex-wrap gap-4">
-          {profiles.map((profile) => {
+          {profiles.map((profile, index) => {
             const src = sanityImageUrl(profile.featuredImage, { width: 800 });
+            const indicator = result.priceIndicators?.[index] ?? priceIndicatorFor();
             return (
               <article key={profile.slug} className="min-w-56 flex-1 rounded-lg border border-line bg-white p-5 shadow-sm">
                 {src ? <div className="mb-4 overflow-hidden rounded-lg border border-brand/20 bg-productImage">{/* eslint-disable-next-line @next/next/no-img-element */}<img src={src} alt={profile.featuredImage?.alt || profile.title} className="aspect-[4/3] w-full object-cover" /></div> : null}
                 <h2 className="text-lg font-semibold text-ink"><Link href={`/products/${profile.slug}`} className="hover:underline">{profile.title}</Link></h2>
                 <p className="mt-1 text-sm capitalize text-muted">{(profile.brandSlug ?? "").replace(/-/g, " ")} · {(profile.productTypeSlug ?? "").replace(/-/g, " ")}</p>
+                <p className="mt-3 text-sm">
+                  <span className="font-medium text-ink">Price indicator: </span>
+                  <Badge tone="neutral">{indicator.label}</Badge>
+                </p>
+                <p className="mt-1 text-xs text-muted">{indicator.detail}</p>
                 {result.comparable && result.pick.slug === profile.slug ? <p className="mt-3"><Badge tone="navy">Our pick</Badge></p> : null}
               </article>
             );
@@ -272,25 +407,83 @@ export default async function CompareDetailPage({ params }) {
           <div className="mt-8"><EmptyState title="These products cannot be compared" description={result.reason} /></div>
         ) : (
           <>
-            <p className="mt-8 rounded-lg border border-line bg-surface px-4 py-3 text-sm text-muted">
-              <strong className="text-ink">Our pick: {result.pick.title}.</strong>{" "}
-              We would choose it on verdict stance and recorded ecosystem, protocol and specification completeness.
-              Missing specifications read Not specified and count for nobody — resolve them on each product page before buying.
-            </p>
-            <div className="mt-6 overflow-x-auto rounded-xl border border-line">
-              <table className="w-full text-left text-sm">
-                <thead><tr className="bg-surface"><th className="px-4 py-3 font-semibold text-ink">Specification</th>{profiles.map((profile) => <th key={profile.slug} className="px-4 py-3 font-semibold text-ink">{profile.title}</th>)}</tr></thead>
-                <tbody>{result.rows.map((row) => (
-                  <tr key={row.label} className="border-t border-line"><th className="px-4 py-3 font-medium text-ink">{row.label}</th>
-                  {row.values.map((value, i) => <td key={i} className="px-4 py-3 text-muted">{value ?? "Not specified"}</td>)}</tr>
-                ))}</tbody>
-              </table>
-            </div>
+            <section aria-labelledby="compare-summary-heading" className="mt-8 rounded-lg border border-line bg-surface px-4 py-4">
+              <p className="eyebrow">Verdict</p>
+              <h2 id="compare-summary-heading" className="mt-2 text-2xl font-bold">
+                Our pick: {result.pick.title}
+              </h2>
+              <p className="mt-2 max-w-3xl text-muted">
+                We would choose it because {result.pickReasons.join("; ")}.
+              </p>
+              <p className="mt-3 max-w-3xl text-sm text-muted">
+                <strong className="text-ink">{result.summary.availableFeatures} available features compared</strong>
+                {" "}({result.summary.fullySpecified} specified for every product,{" "}
+                {result.summary.partiallySpecified} recorded for some but not others,{" "}
+                {result.summary.differences} clear differences).{" "}
+                {result.summary.unspecifiedCells} value{result.summary.unspecifiedCells === 1 ? "" : "s"} remain
+                Not specified, listed separately below, and count for nobody.
+                Price indicators are relative only and never decide our pick.
+              </p>
+            </section>
+
+            {result.keyDifferences.length ? (
+              <section aria-labelledby="key-differences-heading" className="mt-10">
+                <p className="eyebrow">Start here</p>
+                <h2 id="key-differences-heading" className="mt-2 text-2xl font-bold">Key differences</h2>
+                <p className="mt-2 max-w-3xl text-sm text-muted">
+                  Meaningful recorded differences first. One-sided rows say
+                  “Recorded for some only” rather than pretending the other
+                  product lacks the feature.
+                </p>
+                <div className="mt-4">
+                  <SanityCompareTable profiles={profiles} rows={result.keyDifferences} caption="Key recorded differences" />
+                </div>
+              </section>
+            ) : null}
+
+            <section aria-labelledby="available-features-heading" className="mt-10">
+              <p className="eyebrow">Complete record</p>
+              <h2 id="available-features-heading" className="mt-2 text-2xl font-bold">Available features compared</h2>
+              <p className="mt-2 max-w-3xl text-sm text-muted">
+                Every feature recorded for at least one product, grouped by
+                what it decides. Equivalent labels such as Battery / Lock
+                battery and Connectivity / Wireless protocols are compared
+                as one feature. Not specified is never guessed.
+              </p>
+              <div className="mt-4 space-y-8">
+                {result.groups.map(({ group, rows }) => (
+                  <div key={group}>
+                    <h3 className="mb-3 text-lg font-semibold text-ink">{group}</h3>
+                    <SanityCompareTable profiles={profiles} rows={rows} caption={`${group} compared`} />
+                  </div>
+                ))}
+              </div>
+            </section>
+
+            <section aria-labelledby="unspecified-heading" className="mt-10 rounded-lg border border-line bg-surface px-4 py-4">
+              <h2 id="unspecified-heading" className="text-xl font-bold">Unspecified values</h2>
+              <p className="mt-1 max-w-3xl text-sm text-muted">
+                Listed for honesty, separately from the available-feature
+                comparison. An unspecified value is not evidence that a
+                feature is absent.
+              </p>
+              <ul className="mt-3 space-y-2 text-sm">
+                {result.summary.unspecifiedBySlug.map((entry) => (
+                  <li key={entry.slug}>
+                    <span className="font-medium text-ink">{entry.title}: </span>
+                    <span className="text-muted">
+                      {entry.labels.length ? entry.labels.join(", ") : "Nothing unspecified"}
+                    </span>
+                  </li>
+                ))}
+              </ul>
+            </section>
           </>
         )}
       </div>
     );
   }
+  if (!products.length || products.some((product) => !product)) notFound();
 
   const loadedProducts = /** @type {Array<import("@/lib/products/queries").Product>} */ (
     products
@@ -384,18 +577,23 @@ export default async function CompareDetailPage({ params }) {
   // Amounts never reach the render: rankProductPrices() reduces
   // them to relative positions and bar widths only.
   const priceRanking = priceRows ? rankProductPrices(priceRows) : null;
+  const priceIndicators = loadedProducts.map((product) => priceIndicatorFor({
+    pricePosition: product.price_position,
+    rankingEntry: priceRanking?.entries.find((entry) => entry.productId === product.id) ?? null,
+    rankingStatus: priceRanking?.status ?? null,
+  }));
 
   return (
     <div className="mx-auto max-w-6xl px-4 py-10">
       <Breadcrumbs items={[...breadcrumbItems, { label: title }]} />
       <h1 className="mt-4 text-3xl font-bold">Compare: {title}</h1>
-      <CompareHeader products={loadedProducts} />
+      <CompareHeader products={loadedProducts} priceIndicators={priceIndicators} />
 
       <div className="mt-10">
-        <DifferenceSummary comparison={comparison} score={score} />
+        <DifferenceSummary comparison={comparison} score={score} priceIndicators={priceIndicators} />
       </div>
 
-      <CompareStickyBar products={loadedProducts} />
+      <CompareStickyBar products={loadedProducts} priceIndicators={priceIndicators} />
 
       <div className="mt-10">
         <CompareTable comparison={comparison} />

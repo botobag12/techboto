@@ -32,6 +32,8 @@ export default function AreaSection({ areaComparison, products, open, onToggle }
   ).length;
   const differences = rows.filter((row) => row.status === "different").length;
   const hasNotCompared = rows.some((row) => row.status === "not-compared");
+  const availableRows = rows.filter((row) => row.values.some((value) => value.present));
+  const unspecifiedRows = rows.filter((row) => row.values.every((value) => !value.present));
 
   const leaderLine = leaderName
     ? `Leads this area: ${leaderName} (${leaderWins} of ${comparableRows} specifications)`
@@ -108,7 +110,7 @@ export default function AreaSection({ areaComparison, products, open, onToggle }
                 </tr>
               </thead>
               <tbody>
-                {rows.map((row) => {
+                {availableRows.map((row) => {
                   const differs = row.status === "different";
                   const rowClass = differs
                     ? "border-b border-line bg-brand-soft last:border-b-0"
@@ -171,6 +173,16 @@ export default function AreaSection({ areaComparison, products, open, onToggle }
               </tbody>
             </table>
           </div>
+          {unspecifiedRows.length ? (
+            <details className="border-t border-line px-4 py-3 text-sm">
+              <summary className="cursor-pointer font-medium text-ink">
+                Not specified for any product here ({unspecifiedRows.length})
+              </summary>
+              <p className="mt-2 text-muted">
+                {unspecifiedRows.map((row) => row.definition.label).join(", ")}
+              </p>
+            </details>
+          ) : null}
           {hasNotCompared ? (
             <p className="border-t border-line px-4 py-3 text-sm text-muted">
               Specifications marked “Not compared” are shown for reference;
