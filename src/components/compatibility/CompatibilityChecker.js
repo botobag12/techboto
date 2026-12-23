@@ -542,12 +542,12 @@ export default function CompatibilityChecker({
                     <span className="min-w-0 flex-1">
                       <span className="block font-semibold text-ink">
                         {product.name}
-                        {isSelected ? (
-                          <span className="ml-2 rounded-full bg-brand-soft px-2 py-0.5 align-middle text-xs font-medium text-brand">
-                            Selected
-                          </span>
-                        ) : null}
                       </span>
+                      {isSelected ? (
+                        <span className="mt-1 inline-block w-fit rounded-full bg-brand-soft px-2 py-0.5 text-xs font-medium text-brand">
+                          Selected
+                        </span>
+                      ) : null}
                       <span className="mt-1 block text-sm capitalize text-muted">
                         {[product.brandName, (product.productTypeSlug ?? "").replace(/-/g, " ")]
                           .filter(Boolean)

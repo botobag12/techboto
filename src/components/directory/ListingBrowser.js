@@ -12,6 +12,7 @@ import {
   buildListingHref,
   parseListingFilters,
 } from "@/lib/directory/listing-filters";
+import { countNoun } from "@/lib/utils/plural";
 
 /**
  * Client browser for the /products and /brands listings.
@@ -56,6 +57,10 @@ export default function ListingBrowser({
   const [error, setError] = useState(null);
   const requestRef = useRef(0);
   const abortRef = useRef(null);
+  // Session cache of API pages already seen, so Clear, Back and
+  // revisiting a filter restore instantly instead of lagging
+  // seconds behind the URL while the API responds.
+  const cacheRef = useRef(new Map());
 
   const load = useCallback(
     async (nextFilters) => {
@@ -67,6 +72,15 @@ export default function ListingBrowser({
         requestRef.current += 1;
         abortRef.current?.abort();
         setResult(initialResult);
+        setLoading(false);
+        setError(null);
+        return;
+      }
+      const cached = cacheRef.current.get(href);
+      if (cached) {
+        requestRef.current += 1;
+        abortRef.current?.abort();
+        setResult(cached);
         setLoading(false);
         setError(null);
         return;
@@ -86,12 +100,14 @@ export default function ListingBrowser({
         const payload = await response.json();
         if (requestRef.current !== requestId) return;
         if (!payload.ok) throw new Error(payload.error || "Load failed");
-        setResult({
+        const nextResult = {
           items: payload.items,
           total: payload.total,
           page: payload.page,
           totalPages: payload.totalPages,
-        });
+        };
+        cacheRef.current.set(href, nextResult);
+        setResult(nextResult);
         // The API clamps page to range; keep the URL honest.
         if (payload.page !== nextFilters.page) {
           const clamped = { ...nextFilters, page: payload.page };
@@ -146,29 +162,31 @@ export default function ListingBrowser({
   }
 
   // Clear and pagination links keep their real hrefs (shareable,
-  // middle-clickable); a plain click pages through the API instead
-  // of reloading the shell.
-  function handleNavClick(event) {
-    if (
-      event.defaultPrevented ||
-      event.button !== 0 ||
-      event.metaKey ||
-      event.ctrlKey ||
-      event.shiftKey ||
-      event.altKey
-    ) {
-      return;
-    }
-    const anchor = event.target.closest?.("a[href]");
-    if (!anchor) return;
-    const url = new URL(anchor.href, window.location.origin);
-    if (url.origin !== window.location.origin || url.pathname !== basePath) {
-      return;
-    }
-    event.preventDefault();
-    navigate(
-      parseListingFilters(Object.fromEntries(url.searchParams), parseOptions),
+  // middle-clickable); a plain click is handled on the link itself
+  // — a wrapper-div handler runs after Next Link has already
+  // started its own navigation, which left the Aqara filter on
+  // screen after Clear changed the URL to the clean listing.
+  function plainClick(event) {
+    return (
+      !event.defaultPrevented &&
+      event.button === 0 &&
+      !event.metaKey &&
+      !event.ctrlKey &&
+      !event.shiftKey &&
+      !event.altKey
     );
+  }
+
+  function handleClear(event) {
+    if (!plainClick(event)) return;
+    event.preventDefault();
+    navigate(defaultFilters);
+  }
+
+  function handlePageNavigate(page, event) {
+    if (!plainClick(event)) return;
+    event.preventDefault();
+    navigate({ ...filters, page });
   }
 
   const detailedShown = result.items.filter((r) => r.kind === "detailed");
@@ -178,8 +196,8 @@ export default function ListingBrowser({
   const showUnavailable = unavailable && !result.total && !loading;
 
   return (
-    <div>
-      <div onClick={handleNavClick}>
+    <div aria-busy={loading}>
+      <div>
         <ListingFilterBar
           key={JSON.stringify(filters)}
           action={basePath}
@@ -188,13 +206,14 @@ export default function ListingBrowser({
           brandOptions={brandOptions.length ? brandOptions : undefined}
           typeOptions={typeOptions.length ? typeOptions : undefined}
           onSubmit={handleSubmit}
+          onClear={handleClear}
           {...filterFlags}
         />
       </div>
       <p className="mt-6 border-t border-line pt-5 text-sm text-muted" role="status">
         {showUnavailable
           ? unavailableText
-          : `${result.total} smart home ${statusNoun.toLowerCase()}${result.total === 1 ? "" : "s"} match — page ${result.page} of ${result.totalPages}.${loading ? " Loading…" : ""}`}
+          : `${countNoun(result.total, `smart home ${statusNoun.toLowerCase()}`)} match — page ${result.page} of ${result.totalPages}.${loading ? " Loading…" : ""}`}
       </p>
       {error ? (
         <p className="mt-4 text-sm text-muted" role="alert">
@@ -209,7 +228,7 @@ export default function ListingBrowser({
         </p>
       ) : null}
       {detailedShown.length ? (
-        <div className="mt-4 grid grid-cols-2 gap-4 lg:grid-cols-4">
+        <div className={`mt-4 grid grid-cols-2 gap-4 transition-opacity lg:grid-cols-4 ${loading ? "pointer-events-none opacity-50" : ""}`}>
           {kind === "products"
             ? detailedShown.map((row) => (
                 <ProductCard
@@ -246,8 +265,7 @@ export default function ListingBrowser({
                       "Smart home brand profile and verified products."}
                   </p>
                   <p className="mt-4 text-sm font-medium text-brand">
-                    {row.productCount} product
-                    {row.productCount === 1 ? "" : "s"} →
+                    {`${countNoun(row.productCount, "product")} →`}
                   </p>
                 </Link>
               ))}
@@ -275,11 +293,12 @@ export default function ListingBrowser({
           </p>
         </div>
       ) : null}
-      <div className="mt-10" onClick={handleNavClick}>
+      <div className="mt-10">
         <Pagination
           page={result.page}
           totalPages={result.totalPages}
           buildHref={(page) => buildListingHref(basePath, filters, { page })}
+          onNavigate={handlePageNavigate}
         />
       </div>
     </div>

@@ -1,4 +1,5 @@
 import { facetsFromSpecs } from "./listing-filters.js";
+import { brandDisplayName } from "../brands/display.js";
 
 /**
  * Pure transforms from merged directory sources to the serialisable
@@ -78,15 +79,15 @@ export function buildProductListingRows({
   facetSpecs = new Map(),
   typeSlugById = new Map(),
 }) {
-  const brandNameBySlug = new Map(brands.map((b) => [b.slug, b.name]));
+  const brandNameBySlug = new Map(brands.map((b) => [b.slug, brandDisplayName(b.name)]));
   for (const listing of directory.basic) {
     if (listing.brandSlug && !brandNameBySlug.has(listing.brandSlug)) {
-      brandNameBySlug.set(listing.brandSlug, listing.brandName || listing.brandSlug);
+      brandNameBySlug.set(listing.brandSlug, brandDisplayName(listing.brandName) || listing.brandSlug);
     }
   }
   for (const entry of directory.detailed) {
     if (entry.brandSlug && !brandNameBySlug.has(entry.brandSlug)) {
-      brandNameBySlug.set(entry.brandSlug, entry.brandName || entry.brandSlug);
+      brandNameBySlug.set(entry.brandSlug, brandDisplayName(entry.brandName) || entry.brandSlug);
     }
   }
   const brandOptions = [...brandNameBySlug.entries()].sort((a, b) =>
@@ -102,7 +103,7 @@ export function buildProductListingRows({
           protocols: profile?.protocols ?? [],
           ecosystems: profile?.ecosystems ?? [],
         };
-    const brandName = entry.brandName || brandNameBySlug.get(entry.brandSlug) || "";
+    const brandName = brandDisplayName(entry.brandName) || brandNameBySlug.get(entry.brandSlug) || "";
     return {
       kind: "detailed",
       name: entry.name,
@@ -153,7 +154,7 @@ export function buildProductListingRows({
     slug: listing.slug,
     tier: "basic",
     brandSlug: listing.brandSlug,
-    brandName: listing.brandName ?? "",
+    brandName: brandDisplayName(listing.brandName) ?? "",
     typeSlug: listing.productTypeSlug,
     protocols: listing.ecosystems ?? [],
     ecosystems: listing.ecosystems ?? [],
@@ -186,11 +187,11 @@ export function buildBrandListingRows({ directory, productDirectory }) {
   }
   const detailedRows = directory.detailed.map((brand) => ({
     kind: "detailed",
-    name: brand.name,
+    name: brandDisplayName(brand.name),
     slug: brand.slug,
     tier: "detailed",
     brandSlug: brand.slug,
-    brandName: brand.name,
+    brandName: brandDisplayName(brand.name),
     protocols: brand.ecosystems ?? [],
     ecosystems: brand.ecosystems ?? [],
     pricePosition: null,
@@ -203,7 +204,7 @@ export function buildBrandListingRows({ directory, productDirectory }) {
     brand: {
       id: brand.id,
       slug: brand.slug,
-      name: brand.name,
+      name: brandDisplayName(brand.name),
       description: brand.description ?? null,
       country_of_origin: brand.country_of_origin ?? null,
       logo_media: trimMedia(brand.logo_media),
@@ -212,11 +213,11 @@ export function buildBrandListingRows({ directory, productDirectory }) {
   }));
   const basicRows = directory.basic.map((listing) => ({
     kind: "basic",
-    name: listing.name,
+    name: brandDisplayName(listing.name),
     slug: listing.slug,
     tier: "basic",
     brandSlug: listing.slug,
-    brandName: listing.name,
+    brandName: brandDisplayName(listing.name),
     protocols: listing.ecosystems ?? [],
     ecosystems: listing.ecosystems ?? [],
     pricePosition: null,

@@ -8,9 +8,12 @@ import Link from "next/link";
  * @param {number} props.page Current page (1-based).
  * @param {number} props.totalPages
  * @param {(page: number) => string} props.buildHref
+ * @param {(page: number, event: object) => void} [props.onNavigate]
+ *   Client navigation handler attached to each link itself (a
+ *   wrapper handler runs after Next Link starts navigating).
  * @returns {import("react").ReactElement|null}
  */
-export default function Pagination({ page, totalPages, buildHref }) {
+export default function Pagination({ page, totalPages, buildHref, onNavigate }) {
   if (totalPages <= 1) return null;
 
   const pages = [];
@@ -34,7 +37,7 @@ export default function Pagination({ page, totalPages, buildHref }) {
   return (
     <nav aria-label="Pagination" className="flex flex-wrap items-center gap-2">
       {page > 1 ? (
-        <Link href={buildHref(page - 1)} className={linkClasses} aria-label="Previous page">
+        <Link href={buildHref(page - 1)} onClick={onNavigate ? (e) => onNavigate(page - 1, e) : undefined} className={linkClasses} aria-label="Previous page">
           ← Previous
         </Link>
       ) : null}
@@ -48,13 +51,13 @@ export default function Pagination({ page, totalPages, buildHref }) {
             {p}
           </span>
         ) : (
-          <Link key={p} href={buildHref(p)} className={linkClasses} aria-label={`Page ${p}`}>
+          <Link key={p} href={buildHref(p)} onClick={onNavigate ? (e) => onNavigate(p, e) : undefined} className={linkClasses} aria-label={`Page ${p}`}>
             {p}
           </Link>
         ),
       )}
       {page < totalPages ? (
-        <Link href={buildHref(page + 1)} className={linkClasses} aria-label="Next page">
+        <Link href={buildHref(page + 1)} onClick={onNavigate ? (e) => onNavigate(page + 1, e) : undefined} className={linkClasses} aria-label="Next page">
           Next →
         </Link>
       ) : null}

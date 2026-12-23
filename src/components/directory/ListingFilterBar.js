@@ -49,6 +49,10 @@ function FilterSelect({ label, name, value, options }) {
  * @param {boolean} [props.showSort]
  * @param {(event: object) => void} [props.onSubmit] Client submit
  *   handler; without it the form navigates with a plain GET.
+ * @param {(event: object) => void} [props.onClear] Client Clear
+ *   handler, attached to the Clear link itself: a wrapper-div
+ *   handler runs after Next Link has already started its own
+ *   navigation, which left stale filter state on screen.
  * @returns {import("react").ReactElement}
  */
 export default function ListingFilterBar({
@@ -64,6 +68,7 @@ export default function ListingFilterBar({
   showTier = false,
   showSort = true,
   onSubmit,
+  onClear,
 }) {
   const active = activeFilterCount(filters);
   return (
@@ -91,7 +96,7 @@ export default function ListingFilterBar({
             Search
           </button>
           {active ? (
-            <Link href={action} className="btn-secondary px-4 py-2">
+            <Link href={action} onClick={onClear} className="btn-secondary px-4 py-2">
               Clear ({active})
             </Link>
           ) : null}

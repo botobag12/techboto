@@ -295,7 +295,7 @@ export default function CompatibilityModal({
         ) : step === "device" ? (
           <div className="mt-4">
             <h3 className="text-base font-semibold text-ink">
-              Which device do you have?
+              Tell us about your home
             </h3>
             {matchingProfiles.length > 0 ? (
               <ul className="mt-3 space-y-2">
@@ -320,8 +320,8 @@ export default function CompatibilityModal({
               </ul>
             ) : (
               <p className="mt-2 text-sm text-muted">
-                No saved devices for this product type yet — saved laptops
-                appear here once device profiles are loaded.
+                No saved home setups for this product type yet — answer
+                the questions manually below.
               </p>
             )}
             <button
@@ -330,18 +330,18 @@ export default function CompatibilityModal({
               className="mt-3 w-full rounded-lg border border-dashed border-line bg-surface p-3 text-left shadow-sm transition-colors hover:border-brand"
             >
               <span className="block font-semibold text-ink">
-                Enter my device details manually
+                Enter my home details manually
               </span>
               <span className="mt-0.5 block text-sm text-muted">
-                Any device — a laptop, a phone, or anything else. The
-                questions ask about its ports, power and operating system.
+                Questions about your ecosystem, hub, wiring and home
+                setup — only what this product type needs.
               </span>
             </button>
           </div>
         ) : step === "answers" ? (
           <div className="mt-4">
             <h3 className="text-base font-semibold text-ink">
-              Tell us about your device
+              Tell us about your home
             </h3>
             <p className="mt-1 text-sm text-muted">
               {selectedProfile
@@ -373,7 +373,7 @@ export default function CompatibilityModal({
                 }}
                 className="rounded-md border border-line bg-white px-4 py-2.5 text-sm font-medium text-ink"
               >
-                Choose a different device
+                Choose a different setup
               </button>
             </div>
             {error ? (
