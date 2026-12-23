@@ -601,7 +601,7 @@ export async function getBrandProfileExtras(slug) {
  * so listing pages still render without facet filters matching.
  * @returns {Promise<Map<string, Array<object>>>} productId -> spec rows with `key`
  */
-export async function getPublishedProductFacetSpecs() {
+export async function getPublishedProductFacetSpecs({ strict = false } = {}) {
   try {
     const supabase = getSupabasePublicClient();
     const { data, error } = await supabase
@@ -628,7 +628,8 @@ export async function getPublishedProductFacetSpecs() {
       byProduct.set(row.product_id, list);
     }
     return byProduct;
-  } catch {
+  } catch (error) {
+    if (strict) throw error;
     return new Map();
   }
 }

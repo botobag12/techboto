@@ -45,7 +45,7 @@ test("sanity profile card image: src/alt/provenance, illustrative labelled", () 
 });
 
 test("no text-only detailed-profile cards in product listings", () => {
-  for (const path of ["src/app/products/page.js", "src/app/brands/[slug]/page.js"]) {
+  for (const path of ["src/components/directory/ListingBrowser.js", "src/app/brands/[slug]/page.js"]) {
     const source = read(path);
     assert.doesNotMatch(source, /eyebrow">Detailed profile</, path);
     assert.match(source, /profile=\{/, path);

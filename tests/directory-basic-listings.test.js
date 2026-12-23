@@ -40,8 +40,10 @@ test("list functions degrade to empty when the table is absent", () => {
   assert.match(service, /export function listBasicProductListings/);
   assert.match(service, /export async function getBasicBrandListing/);
   assert.match(service, /export async function getBasicProductListing/);
-  // Error/absent-table path returns [] rather than throwing.
-  assert.match(service, /if \(error \|\| !Array\.isArray\(data\)\) return \[\];/);
+  // Error/absent-table path returns [] rather than throwing
+  // (strict mode, for cached datasets, rethrows instead).
+  assert.match(service, /if \(error \|\| !Array\.isArray\(data\)\) \{/);
+  assert.match(service, /if \(strict\) throw/);
   // All approved rows are paged in, never capped at one response:
   // the basic product catalogue exceeds 1,000 rows.
   assert.match(service, /\.range\(from, to\)/);
@@ -99,14 +101,17 @@ test("listing UI: /brands, /products and homepage show approved basics", () => {
   const productsIndex = read("src/app/products/page.js");
   const homepage = read("src/app/page.js");
   const cards = read("src/components/directory/BasicListingCards.js");
-  assert.match(brandsIndex, /getBrandDirectoryListing/);
-  assert.match(productsIndex, /getProductDirectoryListing/);
+  const browser = read("src/components/directory/ListingBrowser.js");
+  const datasets = read("src/lib/directory/listing-datasets.js");
+  // Listing pages are cached shells over the merged dataset;
+  // the browser renders basic cards from its rows.
+  assert.match(brandsIndex, /loadListingDatasets/);
+  assert.match(productsIndex, /loadListingDatasets/);
+  assert.match(datasets, /mergeBrandDirectory/);
+  assert.match(datasets, /mergeProductDirectory/);
   assert.match(homepage, /getBrandDirectoryListing/);
-  // De-duplicated against detailed/catalogue slugs on every surface.
-  assert.match(productsIndex, /directory\.basic/);
-  for (const page of [brandsIndex, productsIndex, homepage]) {
-    assert.match(page, /BasicListingCards/);
-  }
+  assert.match(browser, /BasicListingCards/);
+  assert.match(homepage, /BasicListingCards/);
   assert.match(cards, /Basic listing — detailed profile coming soon/);
   assert.match(cards, /href=\{listing\.href\}/);
   assert.match(cards, /grid-cols-2/);
@@ -140,7 +145,8 @@ test("brand listing merges catalogue + Sanity detailed + basic (92 vs 100 fix)",
   assert.match(service, /export function mergeBrandDirectory/);
   assert.match(service, /export async function getBrandDirectoryListing/);
   assert.match(service, /listSanityBrandProfiles/);
-  assert.match(brandsPage, /getBrandDirectoryListing\(brands\)/);
+  assert.match(brandsPage, /loadListingDatasets\(\)/);
+  assert.match(read("src/lib/directory/listing-datasets.js"), /mergeBrandDirectory\(\{/);
   assert.doesNotMatch(brandsPage, /\.slice\(brands\.length\)/);
 });
 
@@ -154,11 +160,12 @@ test("brand profile shows its basic products, deduped against detailed", () => {
 });
 
 test("counts and brand filter include basic-only brands/products", () => {
-  const brandsIndex = read("src/app/brands/page.js");
-  const productsIndex = read("src/app/products/page.js");
+  const rows = read("src/lib/directory/listing-rows.js");
   const homepage = read("src/app/page.js");
-  assert.match(brandsIndex, /visibleBasicProducts/);
-  assert.match(productsIndex, /brandNameBySlug/);
+  // Brand counts include visible basic products; the brand filter
+  // includes basic-only brands (brandNameBySlug merge).
+  assert.match(rows, /productDirectory\.basic/);
+  assert.match(rows, /brandNameBySlug/);
   assert.match(homepage, /directory\.detailed\.length \+ directory\.basic\.length/);
 });
 
@@ -167,7 +174,8 @@ test("product listing merges catalogue + Sanity detailed + basic (1554/1544 vs 1
   assert.match(service, /export function mergeProductDirectory/);
   assert.match(service, /export async function getProductDirectoryListing/);
   assert.match(service, /listSanityProductProfiles/);
-  assert.match(productsPage, /getProductDirectoryListing\(products\)/);
+  assert.match(productsPage, /loadListingDatasets\(\)/);
+  assert.match(read("src/lib/directory/listing-datasets.js"), /mergeProductDirectory\(\{/);
   const archive = read("supabase/seed/smart-home-products/56_archive_superseded_old_basic_products.sql");
   assert.match(archive, /set status = 'archived'/);
   assert.doesNotMatch(archive, /\bdelete\s+from\b/i);
