@@ -85,3 +85,55 @@ export function compatibilitySanityProductView(profile) {
     image: image ? { src: image.src, alt: image.alt } : null,
   };
 }
+
+/**
+ * Validate compatibility product-list API parameters. The picker
+ * only ever needs one small page, so limit is capped at the
+ * visible page size and offset is bounded to the catalogue scale.
+ * @param {URLSearchParams} searchParams
+ * @returns {{ ok: true, q: string, type: string, limit: number, offset: number } | { ok: false, error: string }}
+ */
+export function parseCompatibilityProductQuery(searchParams) {
+  const q = (searchParams.get("q") ?? "").trim();
+  const type = (searchParams.get("type") ?? "all").trim() || "all";
+  const limitRaw = searchParams.get("limit");
+  const offsetRaw = searchParams.get("offset");
+  const limit = limitRaw === null ? 48 : Number(limitRaw);
+  const offset = offsetRaw === null ? 0 : Number(offsetRaw);
+  if (q.length > 100) return { ok: false, error: "Search is too long." };
+  if (type !== "all" && !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(type)) {
+    return { ok: false, error: "Invalid product type." };
+  }
+  if (!Number.isInteger(limit) || limit < 1 || limit > 48) {
+    return { ok: false, error: "Invalid limit." };
+  }
+  if (!Number.isInteger(offset) || offset < 0 || offset > 10000) {
+    return { ok: false, error: "Invalid offset." };
+  }
+  return { ok: true, q, type, limit, offset };
+}
+
+/**
+ * Filter, sort and paginate picker products exactly as the
+ * client-side picker did before the list moved behind an API:
+ * substring search over name, brand and product type; exact type
+ * filter; name order. Returns the full match total so the UI can
+ * keep showing "N products" and honest show-more behaviour.
+ * @param {Array<object>} products Picker product views.
+ * @param {{ q?: string, type?: string, limit?: number, offset?: number }} query
+ * @returns {{ products: Array<object>, total: number, typeOptions: string[], hasMore: boolean }}
+ */
+export function searchCompatibilityProducts(products, { q = "", type = "all", limit = 48, offset = 0 } = {}) {
+  const needle = q.trim().toLowerCase();
+  const sorted = [...products].sort((a, b) => a.name.localeCompare(b.name));
+  const matches = sorted.filter((product) =>
+    (type === "all" || product.productTypeSlug === type) &&
+    (!needle || `${product.name} ${product.brandName ?? ""} ${product.productTypeSlug ?? ""}`.toLowerCase().includes(needle)));
+  const page = matches.slice(offset, offset + limit);
+  return {
+    products: page,
+    total: matches.length,
+    typeOptions: [...new Set(sorted.map((p) => p.productTypeSlug).filter(Boolean))].sort(),
+    hasMore: offset + page.length < matches.length,
+  };
+}

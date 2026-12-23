@@ -164,3 +164,48 @@ test("closeModalState on an already-closed modal changes nothing", () => {
     modalOpen: false,
   });
 });
+
+// --- Paged product search API helpers -----------------------------------
+// The picker list is fetched 48 at a time; these pure helpers are
+// the API's validation, filtering and pagination contract.
+
+import {
+  parseCompatibilityProductQuery,
+  searchCompatibilityProducts,
+} from "../src/lib/compatibility/picker.js";
+
+const pickerProducts = [
+  { slug: "b-lock", name: "Beta Lock", brandName: "Beta", productTypeSlug: "smart-lock" },
+  { slug: "a-camera", name: "Alpha Camera", brandName: "Alpha", productTypeSlug: "security-camera" },
+  { slug: "c-lock", name: "Gamma Lock", brandName: "Gamma", productTypeSlug: "smart-lock" },
+];
+
+test("searchCompatibilityProducts preserves search, type, order and total", () => {
+  const result = searchCompatibilityProducts(pickerProducts, {
+    q: "lock",
+    type: "smart-lock",
+    limit: 1,
+    offset: 1,
+  });
+  assert.deepEqual(result.products.map((p) => p.slug), ["c-lock"]);
+  assert.equal(result.total, 2);
+  assert.equal(result.hasMore, false);
+  assert.deepEqual(result.typeOptions, ["security-camera", "smart-lock"]);
+});
+
+test("searchCompatibilityProducts searches brand and type like the old picker", () => {
+  assert.equal(searchCompatibilityProducts(pickerProducts, { q: "alpha" }).total, 1);
+  assert.equal(searchCompatibilityProducts(pickerProducts, { q: "security-camera" }).total, 1);
+  assert.equal(searchCompatibilityProducts(pickerProducts, {}).total, 3);
+});
+
+test("parseCompatibilityProductQuery caps page size and validates params", () => {
+  assert.deepEqual(
+    parseCompatibilityProductQuery(new URLSearchParams("q=lock&type=smart-lock&limit=48&offset=48")),
+    { ok: true, q: "lock", type: "smart-lock", limit: 48, offset: 48 },
+  );
+  assert.equal(parseCompatibilityProductQuery(new URLSearchParams("limit=49")).ok, false);
+  assert.equal(parseCompatibilityProductQuery(new URLSearchParams("offset=-1")).ok, false);
+  assert.equal(parseCompatibilityProductQuery(new URLSearchParams("type=../admin")).ok, false);
+  assert.equal(parseCompatibilityProductQuery(new URLSearchParams(`q=${"x".repeat(101)}`)).ok, false);
+});

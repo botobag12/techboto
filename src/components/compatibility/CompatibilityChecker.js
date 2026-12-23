@@ -45,9 +45,8 @@ import { buildCompatibilityHref } from "@/lib/compatibility/share";
  * and in the share link only. A question left blank (or answered
  * "I don't know") leaves that feature Unknown — never guessed.
  * @param {object} props
- * @param {Array<{ id: string, name: string, slug: string, model: string|null, category_id: string, product_type_id: string, brandName: string|null, image: { src: string, alt: string } | null }>} props.products
+ * @param {object|null} props.initialProduct Share-link product, if any. The picker list itself is fetched in pages from /api/compatibility/products.
  * @param {Array<{ id: string, name: string, slug: string }>} props.categories
- * @param {Record<string, string>} props.typeNames Product type id → name.
  * @param {boolean} props.rulesExist Whether any active rules exist.
  * @param {string|null} props.initialProductSlug Product slug from ?product=.
  * @param {Record<string, unknown>} props.initialDeviceSpecs Device specs from the share link.
@@ -57,9 +56,8 @@ import { buildCompatibilityHref } from "@/lib/compatibility/share";
  * @returns {import("react").ReactElement}
  */
 export default function CompatibilityChecker({
-  products,
+  initialProduct = null,
   categories,
-  typeNames,
   rulesExist,
   initialProductSlug,
   initialDeviceSpecs,
@@ -67,7 +65,15 @@ export default function CompatibilityChecker({
 }) {
   const [categoryFilter, setCategoryFilter] = useState("all");
   const [search, setSearch] = useState("");
-  const [showCount, setShowCount] = useState(48);
+  const [products, setProducts] = useState([]);
+  const [totalProducts, setTotalProducts] = useState(0);
+  const [typeOptions, setTypeOptions] = useState([]);
+  const [hasMoreProducts, setHasMoreProducts] = useState(false);
+  const [loadingProducts, setLoadingProducts] = useState(true);
+  const [loadingMoreProducts, setLoadingMoreProducts] = useState(false);
+  const [productListError, setProductListError] = useState(null);
+  const [productListRetry, setProductListRetry] = useState(0);
+  const productRequestRef = useRef(0);
   // One product at a time: which product is selected, and whether
   // the modal is open for it. Clicking a product selects it AND
   // opens the modal right away (see pickProduct) — the button never
@@ -106,10 +112,10 @@ export default function CompatibilityChecker({
   const showcaseRef = useRef(null);
   const resultRef = useRef(null);
 
-  const selectedProduct = useMemo(
-    () => products.find((product) => product.slug === selectedSlug) ?? null,
-    [products, selectedSlug],
-  );
+  // Keep the selected product object itself, not just its slug:
+  // it must stay available for the showcase, questions, modal and
+  // check even when the current search page does not contain it.
+  const [selectedProduct, setSelectedProduct] = useState(initialProduct);
   const selectedCategory = useMemo(
     () =>
       categories.find(
@@ -137,13 +143,91 @@ export default function CompatibilityChecker({
     [matchingProfiles, selectedProfileId],
   );
 
-  const visibleProducts = useMemo(() => {
-    const q = search.trim().toLowerCase();
-    return products.filter((product) =>
-      (categoryFilter === "all" || product.productTypeSlug === categoryFilter) &&
-      (!q || `${product.name} ${product.brandName ?? ""} ${product.productTypeSlug ?? ""}`.toLowerCase().includes(q)));
-  }, [products, categoryFilter, search]);
-  const typeOptions = useMemo(() => [...new Set(products.map((p) => p.productTypeSlug).filter(Boolean))].sort(), [products]);
+  const visibleProducts = products;
+
+  // Fetch one picker page at a time. Search is debounced; type
+  // changes and the first load run immediately. AbortController
+  // plus a request sequence number ensure a slow earlier response
+  // can never overwrite a newer search.
+  useEffect(() => {
+    const requestId = ++productRequestRef.current;
+    const controller = new AbortController();
+    const timer = window.setTimeout(() => {
+      setLoadingProducts(true);
+      setProductListError(null);
+      const params = new URLSearchParams({
+        q: search.trim(),
+        type: categoryFilter,
+        limit: "48",
+        offset: "0",
+      });
+      fetch(`/api/compatibility/products?${params}`, {
+        signal: controller.signal,
+      })
+        .then((response) => response.json())
+        .then((payload) => {
+          if (requestId !== productRequestRef.current) return;
+          if (!payload.ok) throw new Error(payload.error || "load failed");
+          setProducts(payload.products ?? []);
+          setTotalProducts(payload.total ?? 0);
+          setTypeOptions(payload.typeOptions ?? []);
+          setHasMoreProducts(payload.hasMore === true);
+        })
+        .catch((fetchError) => {
+          if (fetchError?.name === "AbortError") return;
+          if (requestId !== productRequestRef.current) return;
+          setProducts([]);
+          setTotalProducts(0);
+          setHasMoreProducts(false);
+          setProductListError("Products could not be loaded. Please try again.");
+        })
+        .finally(() => {
+          if (requestId === productRequestRef.current) {
+            setLoadingProducts(false);
+          }
+        });
+    }, search.trim() ? 250 : 0);
+    return () => {
+      window.clearTimeout(timer);
+      controller.abort();
+    };
+  }, [search, categoryFilter, productListRetry]);
+
+  /** Load and append the next picker page. */
+  async function showMoreProducts() {
+    if (loadingMoreProducts || !hasMoreProducts) return;
+    const requestId = ++productRequestRef.current;
+    setLoadingMoreProducts(true);
+    setProductListError(null);
+    try {
+      const params = new URLSearchParams({
+        q: search.trim(),
+        type: categoryFilter,
+        limit: "48",
+        offset: String(products.length),
+      });
+      const response = await fetch(`/api/compatibility/products?${params}`);
+      const payload = await response.json();
+      if (requestId !== productRequestRef.current) return;
+      if (!payload.ok) throw new Error(payload.error || "load failed");
+      setProducts((current) => {
+        const seen = new Set(current.map((product) => product.slug));
+        return [
+          ...current,
+          ...(payload.products ?? []).filter((product) => !seen.has(product.slug)),
+        ];
+      });
+      setTotalProducts(payload.total ?? totalProducts);
+      setTypeOptions(payload.typeOptions ?? typeOptions);
+      setHasMoreProducts(payload.hasMore === true);
+    } catch {
+      if (requestId === productRequestRef.current) {
+        setProductListError("More products could not be loaded. Please try again.");
+      }
+    } finally {
+      setLoadingMoreProducts(false);
+    }
+  }
 
   /**
    * Run the check for the current product and answers.
@@ -256,6 +340,7 @@ export default function CompatibilityChecker({
    * @returns {void}
    */
   function pickProduct(product) {
+    setSelectedProduct(product);
     setPicker((current) => pickProductState(current, product));
     setResult(null);
     setError(null);
@@ -373,18 +458,31 @@ export default function CompatibilityChecker({
           1. Pick a product
         </h2>
         <div className="mt-3 flex flex-wrap items-center gap-2">
-          <input type="search" value={search} onChange={(e) => { setSearch(e.target.value); setShowCount(48); }}
+          <input type="search" value={search} onChange={(e) => setSearch(e.target.value)}
             placeholder="Search 1,534 products or brands…" aria-label="Search products"
             className="w-full max-w-md rounded-md border border-line bg-white px-3 py-2 text-sm text-ink" />
-          <select value={categoryFilter} onChange={(e) => { setCategoryFilter(e.target.value); setShowCount(48); }}
+          <select value={categoryFilter} onChange={(e) => setCategoryFilter(e.target.value)}
             aria-label="Filter by product type" className="rounded-md border border-line bg-white px-3 py-2 text-sm text-ink">
             <option value="all">All product types</option>
             {typeOptions.map((type) => <option key={type} value={type}>{type.replace(/-/g, " ")}</option>)}
           </select>
-          <span className="text-sm text-muted">{visibleProducts.length} products</span>
+          <span className="text-sm text-muted">{loadingProducts ? "Loading products…" : `${totalProducts} products`}</span>
         </div>
 
-        {visibleProducts.length === 0 ? (
+        {productListError && visibleProducts.length === 0 ? (
+          <div className="mt-4">
+            <EmptyState
+              title="Products could not be loaded"
+              description={productListError}
+            />
+            <button type="button" onClick={() => setProductListRetry((count) => count + 1)}
+              className="mt-4 rounded-md border border-line bg-white px-4 py-2 text-sm font-medium text-ink">
+              Try again
+            </button>
+          </div>
+        ) : loadingProducts && visibleProducts.length === 0 ? (
+          <p className="mt-4 text-sm text-muted" role="status">Loading products…</p>
+        ) : visibleProducts.length === 0 ? (
           <div className="mt-4">
             <EmptyState
               title="No products match"
@@ -394,7 +492,7 @@ export default function CompatibilityChecker({
         ) : (
           <Reveal>
           <ul className="mt-4 grid grid-cols-2 gap-3 lg:grid-cols-3">
-            {visibleProducts.slice(0, showCount).map((product) => {
+            {visibleProducts.map((product) => {
               const isSelected = product.slug === selectedSlug;
               return (
                 <li key={product.id}>
@@ -432,10 +530,13 @@ export default function CompatibilityChecker({
               );
             })}
           </ul>
-          {visibleProducts.length > showCount ? (
-            <button type="button" onClick={() => setShowCount((c) => c + 48)}
-              className="mt-4 rounded-md border border-line bg-white px-4 py-2 text-sm font-medium text-ink">
-              Show more products
+          {productListError ? (
+            <p role="alert" className="mt-4 text-sm text-status-incompatible">{productListError}</p>
+          ) : null}
+          {hasMoreProducts ? (
+            <button type="button" onClick={showMoreProducts} disabled={loadingMoreProducts || loadingProducts}
+              className="mt-4 rounded-md border border-line bg-white px-4 py-2 text-sm font-medium text-ink disabled:opacity-60">
+              {loadingMoreProducts ? "Loading…" : "Show more products"}
             </button>
           ) : null}
           </Reveal>
