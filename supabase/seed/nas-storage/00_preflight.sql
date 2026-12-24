@@ -3,7 +3,7 @@
 -- Site key / category slug: 'nas-storage' (one database, one admin;
 -- Smart Home rows are untouched by this pack).
 -- Catalogue: 20 brands / 225 products.
--- Manifest hash: f90b6157cd5d95b15ceb74f5bc2ba24f3b4fb017c5d382920669a170cb8157f5
+-- Manifest hash: 7234f3c27a05c0d58d46e06bdc4a482fb5922d74d33a1d628af5851bd70a5a56
 -- Run files in exact order (see README.md). If any statement errors,
 -- STOP: do not run the next file; report the exact error.
 -- ============================================================================

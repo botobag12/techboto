@@ -13,7 +13,7 @@ Catalogue in this pack: **20 brands / 225 products**,
 (0 products honestly without an exact image),
 20 brand logos (0 brands without a
 verified logo — no substitute is inserted).
-Manifest hash: `f90b6157cd5d95b15ceb74f5bc2ba24f3b4fb017c5d382920669a170cb8157f5`
+Manifest hash: `7234f3c27a05c0d58d46e06bdc4a482fb5922d74d33a1d628af5851bd70a5a56`
 
 ## Exact run order (Supabase SQL editor, one file at a time)
 

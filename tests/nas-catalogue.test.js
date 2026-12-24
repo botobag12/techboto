@@ -1,6 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { existsSync, readFileSync } from "node:fs";
+import { createHash } from "node:crypto";
 import {
   NAS_BATCH1_BRANDS,
   NAS_BATCH1_PRODUCTS,
@@ -152,6 +153,17 @@ test("every product and brand has an exact official image/logo with provenance",
     new Set(withImages.map((product) => product.image.src)).size,
     225,
     "product image files are unique",
+  );
+  assert.equal(
+    new Set(
+      withImages.map((product) =>
+        createHash("sha256")
+          .update(readFileSync(new URL(`../public${product.image.src}`, import.meta.url)))
+          .digest("hex"),
+      ),
+    ).size,
+    225,
+    "product image contents are hash-unique; no sibling-model reuse",
   );
   for (const product of withImages) {
     const media = getNasProductMedia(product.slug);

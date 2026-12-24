@@ -4311,9 +4311,9 @@ export const NAS_BATCH1_A_PRODUCTS = [
     ],
     "media": {
       "filename": "synology-rs826-plus.webp",
-      "alt_text": "Synology RS826+ product image from the manufacturer",
-      "source_name": "Synology official product image",
-      "original_url": "https://www.synology.com/img/products/detail/RS826plus/heading.png",
+      "alt_text": "Synology RackStation RS826+ front product image from the manufacturer",
+      "source_name": "Synology Knowledge Center RS826+ Carbon Footprint Report",
+      "original_url": "https://kb.synology.cn/docs_images/CFR/RS826p_CFR/1.png",
       "licence": "Synology Website Terms of Use - personal, non-commercial use only; no commercial reuse permitted without prior written permission",
       "licence_evidence_url": "https://www.synology.com/en-ph/company/legal/terms_conditions",
       "permission_reference": "Owner decision: editorial / nominative identification use of manufacturer product photo on a comparison page, with source and licence evidence recorded; remove immediately if the brand objects. No endorsement implied.",

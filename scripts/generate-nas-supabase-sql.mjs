@@ -373,6 +373,27 @@ export function buildPackData(catalogue) {
         .map((b) => [b.slug, products.filter((p) => p.brandSlug === b.slug).length])
         .sort(),
     ),
+    // Fingerprint every media/logo provenance row so replacing an
+    // image or its source changes the manifest hash even when the
+    // catalogue counts and slugs stay the same.
+    mediaFingerprint: createHash("sha256")
+      .update(
+        JSON.stringify(
+          [...mediaRows, ...logoRows]
+            .map((row) => [
+              row.productSlug ?? row.brandSlug,
+              row.mediaType,
+              row.storagePath,
+              row.originalUrl,
+              row.altText,
+              row.sourceName,
+              row.licence,
+              row.licenceEvidenceUrl,
+            ])
+            .sort(),
+        ),
+      )
+      .digest("hex"),
   };
   manifest.hash = createHash("sha256")
     .update(JSON.stringify({ ...manifest, hash: undefined }))
