@@ -42,12 +42,16 @@ export default async function AdminDashboardPage({ searchParams }) {
   let loadError = null;
   try {
     const client = getSupabaseAdminClient();
-    stats = await getAdminDashboardStats(client, { categorySlug: site.slug });
-    // Directory status degrades on its own: absent staging /
-    // completeness / analytics tables read as unavailable in the
-    // overview, and a hard failure here must not blank the whole
-    // dashboard.
-    directory = site.slug === "smart-home" || site.isAll ? await getDirectoryOverview(client).catch(() => null) : null;
+    // Stats and directory overview are independent: run them
+    // together instead of stacking two query waterfalls. Directory
+    // status still degrades on its own so a hard failure there
+    // cannot blank the whole dashboard.
+    [stats, directory] = await Promise.all([
+      getAdminDashboardStats(client, { categorySlug: site.slug }),
+      site.slug === "smart-home" || site.isAll
+        ? getDirectoryOverview(client).catch(() => null)
+        : Promise.resolve(null),
+    ]);
   } catch (error) {
     loadError = error instanceof Error ? error.message : "Unknown error.";
   }
@@ -178,10 +182,10 @@ export default async function AdminDashboardPage({ searchParams }) {
             <>
               {directory.listings ? (
                 <>
-                  {countRow("Full published brands", directory.listings.detailedBrands)}
-                  {countRow("Full published products", directory.listings.detailedProducts)}
-                  {countRow("Basic listed brands (noindex)", directory.listings.basicBrandsVisible)}
-                  {countRow("Basic listed products (noindex)", directory.listings.basicProductsVisible)}
+                  {countRow("Detailed brands (full profiles)", directory.listings.detailedBrands)}
+                  {countRow("Detailed products (full profiles)", directory.listings.detailedProducts)}
+                  {countRow("Basic-only brands visible (noindex)", directory.listings.basicBrandsVisible)}
+                  {countRow("Basic-only products visible (noindex)", directory.listings.basicProductsVisible)}
                   {countRow("Total brands visible on site", directory.listings.totalBrandsVisible)}
                   {countRow("Total products visible on site", directory.listings.totalProductsVisible)}
                   {countRow("Basic listings awaiting full profile", directory.listings.awaitingGraduation)}
@@ -217,18 +221,18 @@ export default async function AdminDashboardPage({ searchParams }) {
         <Card title="Catalogue completeness">
           {directory?.completeness ? (
             <>
-              {countRow("Brands tracked", directory.completeness.brands)}
-              {countRow("Brands audited", directory.completeness.audited)}
+              {countRow("Smart Home detailed brands tracked", directory.completeness.brands)}
+              {countRow("Brands with recorded catalogue audit", directory.completeness.audited)}
               <p className="mt-2 text-sm text-muted">
-                Audited against each brand&apos;s official catalogue;
-                internal only, never shown publicly.
+                Scoped to the Smart Home detailed brands above.
+                Audited only where an official-catalogue audit is
+                recorded; internal only, never shown publicly.
               </p>
             </>
           ) : (
             <p className="text-sm leading-relaxed text-muted">
-              Not available yet — migration 0021 coverage has not been
-              applied or no brand has been audited. No completeness
-              figure is guessed.
+              Not available yet — catalogue-coverage records could
+              not be read. No completeness figure is guessed.
             </p>
           )}
         </Card>
@@ -243,10 +247,11 @@ export default async function AdminDashboardPage({ searchParams }) {
             </>
           ) : (
             <p className="text-sm leading-relaxed text-muted">
-              Not configured. No analytics tracking runs today; the
-              daily-aggregate table is proposed in review-only
-              migration 0022 and nothing is counted until it is
-              approved and wired.
+              Not configured. No analytics tracking runs today and
+              nothing is being counted
+              {directory?.analytics.tablePresent
+                ? " — the aggregate table exists, but no collector is wired."
+                : " — no aggregate collector is wired."}
             </p>
           )}
         </Card>

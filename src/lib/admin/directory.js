@@ -3,7 +3,7 @@ import { logAdminAction } from "./audit.js";
 
 /**
  * Admin directory operations: the human side of the worldwide
- * Smart Home directory (migrations 0019/0021, review-only 0022).
+ * Smart Home directory (migrations 0019/0021/0022).
  *
  * Tiers, in order:
  *   1. Staging candidates (directory_staging_candidates) — private,
@@ -34,9 +34,9 @@ import { logAdminAction } from "./audit.js";
  * Reads degrade honestly when a table is absent (migration not
  * applied yet): { available: false } with null/empty data, never
  * invented counts. The same applies to the privacy-friendly
- * analytics aggregate table (migration 0022, review file): until
- * it exists and a collector is wired, analytics status reads
- * "not configured" and no tracking is implied.
+ * analytics aggregate table: until a collector is wired and
+ * rows exist, analytics status reads "not configured" and no
+ * tracking is implied.
  */
 
 export const CANDIDATE_STATUSES = [
@@ -164,31 +164,6 @@ async function countRows(client, table, column, value) {
 }
 
 /**
- * Fetch every row of a slim projection, paging past the PostgREST
- * 1,000-row cap. Returns null when the table is absent.
- * @param {object} client
- * @param {string} table
- * @param {string} columns
- * @param {(query: object) => object} [apply] - Filter chain.
- * @returns {Promise<object[]|null>}
- */
-async function fetchAllRows(client, table, columns, apply) {
-  const rows = [];
-  const pageSize = 1000;
-  for (let from = 0; ; from += pageSize) {
-    let query = client.from(table).select(columns);
-    if (apply) query = apply(query);
-    const { data, error } = await query.range(from, from + pageSize - 1);
-    if (error) {
-      if (isMissingTableError(error)) return null;
-      throw error;
-    }
-    rows.push(...(data ?? []));
-    if (!data || data.length < pageSize) return rows;
-  }
-}
-
-/**
  * Full-vs-basic listing counts exactly as the public UI merges
  * them: detailed (full published profile) wins on a shared slug,
  * so a basic listing underneath a detailed profile is not double
@@ -227,52 +202,56 @@ export function summarizeListingCounts({
 }
 
 /**
- * Smart Home listing counts for the admin dashboard: full
- * published brands/products from the catalogue (a brand counts
- * once it has a published Smart Home product, matching /brands)
- * versus approved basic listings, with visible totals deduped by
- * slug the same way the public listings merge them. Null fields
- * when the basic-listings table is absent — never invented zeros
- * for a tier that cannot be read.
- * @param {object} client
+ * Listing counts from the same daily-cached merged dataset the
+ * public /products and /brands pages render (Supabase catalogue
+ * UNION Sanity detailed profiles UNION visible basic listings,
+ * deduped by slug with detailed winning). Counting only Supabase
+ * catalogue rows here understated the directory (29 brands / 58
+ * products) and treated graduated basic rows as still visible,
+ * while the public merged truth was 100 / 1,534 with no visible
+ * basic-only listings. Rows are already Smart Home scoped by the
+ * dataset builder, so no other category can leak into these counts.
+ * @param {object} datasets loadListingDatasets() result
+ * @returns {object|null} Null when the dataset shape is absent.
+ */
+export function summarizeListingDatasets(datasets) {
+  const productRows = datasets?.products?.rows;
+  const brandRows = datasets?.brands?.rows;
+  if (!Array.isArray(productRows) || !Array.isArray(brandRows)) return null;
+  const slugs = (rows, tier) =>
+    rows.filter((row) => row?.tier === tier).map((row) => row.slug);
+  return {
+    ...summarizeListingCounts({
+      detailedBrandSlugs: slugs(brandRows, "detailed"),
+      detailedProductSlugs: slugs(productRows, "detailed"),
+      basicBrandSlugs: slugs(brandRows, "basic"),
+      basicProductSlugs: slugs(productRows, "basic"),
+    }),
+    detailedBrandSlugs: [...new Set(slugs(brandRows, "detailed").filter(Boolean))],
+  };
+}
+
+/**
+ * Load listing counts, reusing the daily-cached public dataset.
+ * Injectable for tests; a failed load reads as unavailable rather
+ * than falling back to the old catalogue-only undercount.
+ * @param {object} [options]
+ * @param {object} [options.listingDatasets] Preloaded dataset.
+ * @param {() => Promise<object>} [options.loadListingDatasets] Dataset loader.
  * @returns {Promise<object|null>}
  */
-async function getListingCounts(client) {
-  const basicRows = await fetchAllRows(
-    client,
-    "directory_basic_listings",
-    "entity_type, slug",
-    (query) => query.eq("status", "basic-approved"),
-  );
-  if (basicRows === null) return null;
-
-  const categories = await fetchAllRows(client, "categories", "id, slug");
-  const smartHome = (categories ?? []).find((row) => row.slug === "smart-home");
-  let detailedProductSlugs = [];
-  let detailedBrandSlugs = [];
-  if (smartHome) {
-    const products = await fetchAllRows(
-      client,
-      "products",
-      "slug, brand_id",
-      (query) => query.eq("status", "published").eq("category_id", smartHome.id),
-    );
-    detailedProductSlugs = (products ?? []).map((row) => row.slug);
-    const brandIds = new Set((products ?? []).map((row) => row.brand_id).filter(Boolean));
-    if (brandIds.size > 0) {
-      const brands = await fetchAllRows(client, "brands", "id, slug");
-      detailedBrandSlugs = (brands ?? [])
-        .filter((row) => brandIds.has(row.id))
-        .map((row) => row.slug);
-    }
+async function getListingCounts({ listingDatasets, loadListingDatasets } = {}) {
+  try {
+    const datasets =
+      listingDatasets !== undefined
+        ? listingDatasets
+        : loadListingDatasets
+        ? await loadListingDatasets()
+        : await (await import("../directory/listing-datasets.js")).loadListingDatasets();
+    return summarizeListingDatasets(datasets);
+  } catch {
+    return null;
   }
-
-  return summarizeListingCounts({
-    detailedBrandSlugs,
-    detailedProductSlugs,
-    basicBrandSlugs: basicRows.filter((row) => row.entity_type === "brand").map((row) => row.slug),
-    basicProductSlugs: basicRows.filter((row) => row.entity_type === "product").map((row) => row.slug),
-  });
 }
 
 /**
@@ -313,13 +292,6 @@ export async function listStagingCandidates(
       .from("directory_staging_candidates")
       .select("id", { count: "exact", head: true }),
   );
-  const { count, error: countError } = await countQuery;
-  if (countError) {
-    if (isMissingTableError(countError)) {
-      return { available: false, candidates: [], total: 0, page, perPage, totalPages: 1 };
-    }
-    throw countError;
-  }
   const query = apply(
     client
       .from("directory_staging_candidates")
@@ -327,7 +299,13 @@ export async function listStagingCandidates(
       .order("created_at", { ascending: false })
       .range(offset, offset + perPage - 1),
   );
-  const { data, error } = await query;
+  const [{ count, error: countError }, { data, error }] = await Promise.all([countQuery, query]);
+  if (countError) {
+    if (isMissingTableError(countError)) {
+      return { available: false, candidates: [], total: 0, page, perPage, totalPages: 1 };
+    }
+    throw countError;
+  }
   if (error) throw error;
   const total = count ?? 0;
   return {
@@ -392,7 +370,7 @@ export async function listGraduationQueue(client, { limit = 50 } = {}) {
 
 /**
  * Privacy-friendly analytics status. Reads ONLY the daily
- * aggregate table proposed in migration 0022 (review file):
+ * aggregate table from migration 0022:
  * one row per day/path-group with a count — no cookies, no IP
  * addresses, no user agents, no per-visitor rows. Until that
  * migration is applied AND a collector is wired, this returns
@@ -448,40 +426,85 @@ export async function getAnalyticsStatus(client) {
  * Internal operations data only; none of these totals are
  * rendered on public pages.
  * @param {object} client
+ * @param {object} [options] Listing dataset injection for tests.
+ * @param {object} [options.listingDatasets] Preloaded dataset.
+ * @param {() => Promise<object>} [options.loadListingDatasets] Loader.
  * @returns {Promise<object>}
  */
-export async function getDirectoryOverview(client) {
-  const candidateCounts = {};
-  let stagingAvailable = true;
-  for (const status of CANDIDATE_STATUSES) {
-    const count = await countRows(
-      client,
-      "directory_staging_candidates",
-      "status",
-      status,
-    );
-    if (count === null) {
-      stagingAvailable = false;
-      break;
+export async function getDirectoryOverview(
+  client,
+  { listingDatasets, loadListingDatasets } = {},
+) {
+  // Every independent read starts together. The previous version
+  // awaited 13 status counts, quality, runs, coverage, analytics,
+  // listing joins and graduation rows one after another, so admin
+  // latency was the sum of ~21 round trips; now it is roughly the
+  // slowest single read (plus the daily-cached listing dataset).
+  const countByStatus = (table, statuses) =>
+    Promise.all(statuses.map((status) => countRows(client, table, "status", status)));
+  const countWhere = async (table, filters) => {
+    let query = client.from(table).select("id", { count: "exact", head: true });
+    for (const [column, value] of Object.entries(filters)) query = query.eq(column, value);
+    const { count, error } = await query;
+    if (error) {
+      if (isMissingTableError(error)) return null;
+      throw error;
     }
-    candidateCounts[status] = count;
-  }
+    return count ?? 0;
+  };
 
-  const basicCounts = {};
-  let basicAvailable = true;
-  for (const status of BASIC_LISTING_STATUSES) {
-    const count = await countRows(
-      client,
-      "directory_basic_listings",
-      "status",
-      status,
-    );
-    if (count === null) {
-      basicAvailable = false;
-      break;
-    }
-    basicCounts[status] = count;
-  }
+  const [
+    candidateCountValues,
+    basicCountValues,
+    qualityResult,
+    runsResult,
+    coverageResult,
+    analytics,
+    listings,
+    graduationBrandCount,
+    graduationProductCount,
+  ] = await Promise.all([
+    countByStatus("directory_staging_candidates", CANDIDATE_STATUSES),
+    countByStatus("directory_basic_listings", BASIC_LISTING_STATUSES),
+    client
+      .from("directory_staging_candidates")
+      .select("quality_score, quality_decision, source_id")
+      .limit(5000),
+    client
+      .from("directory_discovery_runs")
+      .select(RUN_COLUMNS)
+      .order("started_at", { ascending: false })
+      .limit(8),
+    client
+      .from("brand_coverage_summary")
+      .select(
+        "brand_slug, brand_name, completeness_status, " +
+          "expected_current_models, published_models, draft_models, " +
+          "published_coverage_pct, last_audited_at, next_audit_due",
+      )
+      .limit(500),
+    getAnalyticsStatus(client),
+    getListingCounts({ listingDatasets, loadListingDatasets }),
+    Promise.all(
+      ["detailed-candidate", "detailed-draft"].map((status) =>
+        countWhere("directory_staging_candidates", { entity_type: "brand", status }),
+      ),
+    ).then((values) => (values.includes(null) ? null : values.reduce((a, b) => a + b, 0))),
+    Promise.all(
+      ["detailed-candidate", "detailed-draft"].map((status) =>
+        countWhere("directory_staging_candidates", { entity_type: "product", status }),
+      ),
+    ).then((values) => (values.includes(null) ? null : values.reduce((a, b) => a + b, 0))),
+  ]);
+
+  const stagingAvailable = !candidateCountValues.includes(null);
+  const basicAvailable = !basicCountValues.includes(null);
+  const candidateCounts = Object.fromEntries(
+    CANDIDATE_STATUSES.map((status, index) => [status, candidateCountValues[index] ?? 0]),
+  );
+  const basicCounts = Object.fromEntries(
+    BASIC_LISTING_STATUSES.map((status, index) => [status, basicCountValues[index] ?? 0]),
+  );
 
   // Quality distribution + source breakdown from a bounded sample
   // of staging rows (operations view, not a public statistic).
@@ -489,12 +512,8 @@ export async function getDirectoryOverview(client) {
   let sources = null;
   let recentRuns = null;
   if (stagingAvailable) {
-    const { data, error } = await client
-      .from("directory_staging_candidates")
-      .select("quality_score, quality_decision, source_id")
-      .limit(5000);
-    if (error) throw error;
-    const rows = data ?? [];
+    if (qualityResult.error) throw qualityResult.error;
+    const rows = qualityResult.data ?? [];
     quality = {
       scored: rows.filter((row) => row.quality_score !== null && row.quality_score !== undefined).length,
       unscored: rows.filter((row) => row.quality_score === null || row.quality_score === undefined).length,
@@ -520,45 +539,39 @@ export async function getDirectoryOverview(client) {
       .map(([sourceId, candidates]) => ({ sourceId, candidates }))
       .sort((a, b) => b.candidates - a.candidates);
 
-    const runs = await client
-      .from("directory_discovery_runs")
-      .select(RUN_COLUMNS)
-      .order("started_at", { ascending: false })
-      .limit(8);
-    if (runs.error) {
-      if (!isMissingTableError(runs.error)) throw runs.error;
+    if (runsResult.error) {
+      if (!isMissingTableError(runsResult.error)) throw runsResult.error;
     } else {
-      recentRuns = runs.data ?? [];
+      recentRuns = runsResult.data ?? [];
     }
   }
 
-  // Completeness vs each brand's official catalogue (0021 view,
-  // service-role only). Absent view = not audited yet, said so.
+  // Completeness is scoped to the Smart Home detailed brands in
+  // the public merged dataset. The coverage view spans every row
+  // in the brands table (132 across categories), which is not the
+  // Smart Home directory; audited means a recorded audit status /
+  // timestamp for one of those detailed brands, never inferred
+  // from having products.
   let completeness = null;
-  const coverage = await client
-    .from("brand_coverage_summary")
-    .select(
-      "brand_slug, brand_name, completeness_status, " +
-        "expected_current_models, published_models, draft_models, " +
-        "published_coverage_pct, last_audited_at, next_audit_due",
-    )
-    .limit(500);
-  if (coverage.error) {
-    if (!isMissingTableError(coverage.error)) throw coverage.error;
-  } else {
-    const rows = coverage.data ?? [];
-    const byStatus = {};
-    for (const row of rows) {
+  if (coverageResult.error) {
+    if (!isMissingTableError(coverageResult.error)) throw coverageResult.error;
+  } else if (listings) {
+    const detailedSlugs = new Set(listings.detailedBrandSlugs ?? []);
+    const rows = (coverageResult.data ?? []).filter((row) => detailedSlugs.has(row.brand_slug));
+    const auditedRows = rows.filter(
+      (row) =>
+        row.last_audited_at ||
+        (row.completeness_status && row.completeness_status !== "not-audited"),
+    );
+    const byStatus = { "not-audited": detailedSlugs.size - auditedRows.length };
+    for (const row of auditedRows) {
       const key = row.completeness_status ?? "not-audited";
       byStatus[key] = (byStatus[key] ?? 0) + 1;
     }
     completeness = {
-      brands: rows.length,
+      brands: detailedSlugs.size,
       byStatus,
-      audited: rows.filter(
-        (row) => row.completeness_status && row.completeness_status !== "not-audited",
-      ).length,
-      // Brands whose audit is due soonest, for the research queue.
+      audited: auditedRows.length,
       dueNext: rows
         .filter((row) => row.next_audit_due)
         .sort((a, b) => String(a.next_audit_due).localeCompare(String(b.next_audit_due)))
@@ -566,26 +579,10 @@ export async function getDirectoryOverview(client) {
     };
   }
 
-  const analytics = await getAnalyticsStatus(client);
-  const listings = basicAvailable ? await getListingCounts(client) : null;
-
-  // Graduation queue split by entity, so the dashboard shows how
-  // many brands vs products are waiting for a full profile.
-  let graduationByEntity = null;
-  if (stagingAvailable) {
-    const rows = await fetchAllRows(
-      client,
-      "directory_staging_candidates",
-      "entity_type, status",
-      (query) => query.in("status", ["detailed-candidate", "detailed-draft"]),
-    );
-    if (rows !== null) {
-      graduationByEntity = {
-        brands: rows.filter((row) => row.entity_type === "brand").length,
-        products: rows.filter((row) => row.entity_type === "product").length,
-      };
-    }
-  }
+  const graduationByEntity =
+    stagingAvailable && graduationBrandCount !== null && graduationProductCount !== null
+      ? { brands: graduationBrandCount, products: graduationProductCount }
+      : null;
 
   return {
     listings,

@@ -3,6 +3,7 @@ import CompareToggle from "@/components/compare/CompareToggle";
 import { productCardImage, productImageObjectPosition } from "@/lib/products/media";
 import { productCardLine } from "@/lib/products/card-line";
 import { sanityProfileCardImage } from "@/lib/sanity/images";
+import { brandDisplayName } from "@/lib/brands/display";
 
 export const PRICE_POSITION_LABELS = {
   cheaper: "Cheaper than similar products",
@@ -44,7 +45,7 @@ export const PRICE_POSITION_LABELS = {
  * @returns {import("react").ReactElement}
  */
 export default function ProductCard({ product, profile = null, brandName: brandNameProp = null }) {
-  const brandName = brandNameProp || (product.brands ? product.brands.name : null);
+  const brandName = brandDisplayName(brandNameProp || (product.brands ? product.brands.name : null));
   const image =
     sanityProfileCardImage(profile, product.name) ?? productCardImage(product);
   const line = productCardLine(profile, product);
@@ -88,7 +89,7 @@ export default function ProductCard({ product, profile = null, brandName: brandN
         <h3 className="mt-3 line-clamp-2 min-h-10 text-base font-semibold leading-snug text-ink">
           {displayName}
           {product.model && !displayName.includes(product.model) ? (
-            <span className="font-normal text-muted"> {product.model}</span>
+            <span className="font-normal text-muted">{" "}{product.model}</span>
           ) : null}
         </h3>
         {line ? (

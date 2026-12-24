@@ -172,9 +172,11 @@ async function fetchBasicListing(entityType, slug) {
  * @param {object} [options]
  * @param {number} [options.limit]
  * @param {string} [options.brandSlug] - Products for one brand only.
+ * @param {boolean} [options.strict] - Throw instead of degrading to []
+ *   (cached listing datasets must not cache a partial failure).
  * @returns {Promise<object[]>} approved basic listings, or []
  */
-export async function listBasicListings(entityType, { limit, brandSlug } = {}) {
+export async function listBasicListings(entityType, { limit, brandSlug, strict = false } = {}) {
   if (entityType !== "brand" && entityType !== "product") return [];
   try {
     const supabase = getSupabasePublicClient();
@@ -198,12 +200,16 @@ export async function listBasicListings(entityType, { limit, brandSlug } = {}) {
         .order("name", { ascending: true })
         .order("slug", { ascending: true })
         .range(from, to);
-      if (error || !Array.isArray(data)) return [];
+      if (error || !Array.isArray(data)) {
+        if (strict) throw error ?? new Error("Basic listings unavailable");
+        return [];
+      }
       rows.push(...data);
       if (data.length < to - from + 1) break;
     }
     return rows.map(basicListingSummary).filter(Boolean);
-  } catch {
+  } catch (error) {
+    if (strict) throw error;
     return [];
   }
 }

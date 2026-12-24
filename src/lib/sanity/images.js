@@ -21,7 +21,7 @@ export function sanityImageUrl(source, { width } = {}) {
       projectId,
       dataset: process.env.NEXT_PUBLIC_SANITY_DATASET || "production",
     });
-    let image = builder.image(source);
+    let image = builder.image(source).auto("format").quality(75);
     if (width) image = image.width(width);
     return image.url();
   } catch {

@@ -33,12 +33,16 @@ export default function PageBanner({
 }) {
   return createElement(
     "section",
-    { className: "relative h-56 overflow-hidden md:h-64" },
+    { className: "relative h-56 overflow-hidden bg-surface md:h-64" },
     createElement(
       "div",
       { className: "absolute inset-0", "aria-hidden": "true" },
       createElement("img", {
         src: image,
+        srcSet: image.endsWith(".webp")
+          ? `${image.replace(/\.webp$/, "-768.webp")} 768w, ${image.replace(/\.webp$/, "-1280.webp")} 1280w, ${image} 2352w`
+          : undefined,
+        sizes: "100vw",
         alt: "",
         className: "h-full w-full object-cover",
         width: imageWidth,

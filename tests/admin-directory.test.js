@@ -30,6 +30,7 @@ import {
   recordGraduation,
   setCandidateReviewStatus,
   summarizeListingCounts,
+  summarizeListingDatasets,
 } from "../src/lib/admin/directory.js";
 import { FakeSupabase } from "./fake-supabase.js";
 
@@ -40,6 +41,24 @@ const CAND_QUARANTINED = "44444444-4444-4344-8444-444444444444";
 const CAND_NOSOURCE = "55555555-5555-4555-8555-555555555555";
 const LISTING_ID = "66666666-6666-4666-8666-666666666666";
 const PRODUCT_ID = "77777777-7777-4777-8777-777777777777";
+
+/**
+ * Merged public listing dataset fixture (rows as /products and
+ * /brands render them: tier + slug is all admin counts read).
+ * @param {object} [input]
+ * @param {string[]} [input.detailedBrands]
+ * @param {string[]} [input.detailedProducts]
+ * @param {string[]} [input.basicBrands]
+ * @param {string[]} [input.basicProducts]
+ * @returns {object}
+ */
+function listingDatasets({ detailedBrands = ["example-lighting"], detailedProducts = [], basicBrands = [], basicProducts = [] } = {}) {
+  const rows = (slugs, tier) => slugs.map((slug) => ({ slug, tier }));
+  return {
+    brands: { rows: [...rows(detailedBrands, "detailed"), ...rows(basicBrands, "basic")] },
+    products: { rows: [...rows(detailedProducts, "detailed"), ...rows(basicProducts, "basic")] },
+  };
+}
 
 /**
  * A staging candidate row with test defaults.
@@ -197,7 +216,7 @@ test("missing-table detection covers PostgREST and Postgres codes", () => {
 });
 
 test("overview: tiers, queues, quality, sources, completeness", async () => {
-  const overview = await getDirectoryOverview(seed());
+  const overview = await getDirectoryOverview(seed(), { listingDatasets: listingDatasets() });
   assert.equal(overview.stagingAvailable, true);
   assert.equal(overview.tiers.staging, 4);
   assert.equal(overview.tiers.basicApproved, 0);
@@ -210,7 +229,9 @@ test("overview: tiers, queues, quality, sources, completeness", async () => {
     overview.sources.map((row) => row.sourceId).sort(),
     ["matter-csa", "wikidata"],
   );
-  assert.equal(overview.completeness.brands, 2);
+  // Completeness is scoped to Smart Home detailed brands: the
+  // coverage view's other-category row must not inflate tracked.
+  assert.equal(overview.completeness.brands, 1);
   assert.equal(overview.completeness.audited, 1);
   assert.equal(overview.recentRuns[0].source_id, "wikidata");
   // Aggregate table present but empty: not configured, said honestly.
@@ -220,7 +241,7 @@ test("overview: tiers, queues, quality, sources, completeness", async () => {
 });
 
 test("overview: absent tables read unavailable, never invented zeros", async () => {
-  const overview = await getDirectoryOverview(missingTablesClient());
+  const overview = await getDirectoryOverview(missingTablesClient(), { listingDatasets: null });
   assert.equal(overview.stagingAvailable, false);
   assert.equal(overview.basicAvailable, false);
   assert.equal(overview.candidateCounts, null);
@@ -457,28 +478,23 @@ test("listing counts: full vs basic split, visible totals deduped by slug", () =
   assert.equal(counts.awaitingGraduation, 89);
 });
 
-test("overview listings: catalogue detailed vs basic-approved split", async () => {
+test("overview listings: merged dataset reconciles with public counts", async () => {
   const fake = seed();
-  fake.tables.categories = [{ id: "cat-sh", slug: "smart-home" }];
-  fake.tables.brands = [
-    { id: "b1", slug: "aqara" },
-    { id: "b2", slug: "hue" },
-    { id: "b3", slug: "draft-only" },
-  ];
-  fake.tables.products = [
-    { id: "p1", slug: "aqara-hub", status: "published", category_id: "cat-sh", brand_id: "b1" },
-    { id: "p2", slug: "aqara-sensor", status: "published", category_id: "cat-sh", brand_id: "b1" },
-    { id: "p3", slug: "hue-bulb", status: "published", category_id: "cat-sh", brand_id: "b2" },
-    { id: "p4", slug: "draft-thing", status: "draft", category_id: "cat-sh", brand_id: "b3" },
-    { id: "p5", slug: "camera", status: "published", category_id: "cat-photo", brand_id: "b3" },
-  ];
+  // Underlying basic-approved rows that already graduated to
+  // detailed profiles must not reappear as basic/awaiting: the
+  // merged dataset carries them only as detailed rows.
   fake.tables.directory_basic_listings = [
-    { id: "l1", entity_type: "brand", slug: "hive", status: "basic-approved" },
-    { id: "l2", entity_type: "brand", slug: "aqara", status: "basic-approved" },
-    { id: "l3", entity_type: "product", slug: "hive-thermostat", status: "basic-approved" },
-    { id: "l4", entity_type: "product", slug: "old-thing", status: "archived" },
+    { id: "l1", entity_type: "brand", slug: "aqara", status: "basic-approved" },
+    { id: "l2", entity_type: "product", slug: "aqara-hub", status: "basic-approved" },
   ];
-  const overview = await getDirectoryOverview(fake);
+  const overview = await getDirectoryOverview(fake, {
+    listingDatasets: listingDatasets({
+      detailedBrands: ["aqara", "hue", "aqara"],
+      detailedProducts: ["aqara-hub", "aqara-sensor", "hue-bulb"],
+      basicBrands: ["hive", "aqara"],
+      basicProducts: ["hive-thermostat", "aqara-hub"],
+    }),
+  });
   assert.equal(overview.listings.detailedBrands, 2);
   assert.equal(overview.listings.detailedProducts, 3);
   assert.equal(overview.listings.basicBrandsVisible, 1);
@@ -487,6 +503,25 @@ test("overview listings: catalogue detailed vs basic-approved split", async () =
   assert.equal(overview.listings.totalProductsVisible, 4);
   assert.equal(overview.listings.awaitingGraduation, 2);
   assert.deepEqual(overview.graduationByEntity, { brands: 1, products: 0 });
+  // Completeness tracked = detailed Smart Home brands, audited
+  // only from recorded coverage rows for those brands.
+  assert.equal(overview.completeness.brands, 2);
+  assert.equal(overview.completeness.audited, 0);
+});
+
+test("listing datasets: 100 detailed brands / 1,534 products, zero basic-only", () => {
+  const counts = summarizeListingDatasets(listingDatasets({
+    detailedBrands: Array.from({ length: 100 }, (_, i) => `brand-${i}`),
+    detailedProducts: Array.from({ length: 1534 }, (_, i) => `product-${i}`),
+  }));
+  assert.equal(counts.detailedBrands, 100);
+  assert.equal(counts.detailedProducts, 1534);
+  assert.equal(counts.basicBrandsVisible, 0);
+  assert.equal(counts.basicProductsVisible, 0);
+  assert.equal(counts.totalBrandsVisible, 100);
+  assert.equal(counts.totalProductsVisible, 1534);
+  assert.equal(counts.awaitingGraduation, 0);
+  assert.equal(summarizeListingDatasets(null), null);
 });
 
 test("staging list filters by status and entity type", async () => {
@@ -495,4 +530,21 @@ test("staging list filters by status and entity type", async () => {
   assert.equal(basic.total, 2);
   const products = await listStagingCandidates(fake, { entityType: "product" });
   assert.equal(products.total, 0);
+});
+
+test("admin labels reconcile and analytics wording is truthful", async () => {
+  const { readFile } = await import("node:fs/promises");
+  const dashboard = await readFile(new URL("../src/app/admin/page.js", import.meta.url), "utf8");
+  const directory = await readFile(new URL("../src/app/admin/directory/page.js", import.meta.url), "utf8");
+  const loading = await readFile(new URL("../src/app/admin/loading.js", import.meta.url), "utf8");
+  for (const source of [dashboard, directory]) {
+    assert.match(source, /Detailed brands \(full profiles\)/);
+    assert.match(source, /Detailed products \(full profiles\)/);
+    assert.match(source, /Basic-only brands visible \(noindex\)/);
+    assert.match(source, /Smart Home detailed brands tracked/);
+    assert.match(source, /Brands with recorded catalogue audit/);
+    assert.doesNotMatch(source, /review-only\s+migration 0022/);
+    assert.match(source, /no collector is wired/);
+  }
+  assert.match(loading, /aria-busy="true"/);
 });

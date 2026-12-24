@@ -45,7 +45,7 @@ test("sanity profile card image: src/alt/provenance, illustrative labelled", () 
 });
 
 test("no text-only detailed-profile cards in product listings", () => {
-  for (const path of ["src/app/products/page.js", "src/app/brands/[slug]/page.js"]) {
+  for (const path of ["src/components/directory/ListingBrowser.js", "src/app/brands/[slug]/page.js"]) {
     const source = read(path);
     assert.doesNotMatch(source, /eyebrow">Detailed profile</, path);
     assert.match(source, /profile=\{/, path);
@@ -57,11 +57,13 @@ test("no text-only detailed-profile cards in product listings", () => {
 test("homepage, search and category cards pass the Sanity profile", () => {
   for (const path of [
     "src/app/page.js",
-    "src/app/search/page.js",
     "src/app/categories/[slug]/page.js",
   ]) {
     assert.match(read(path), /profile=\{profileBySlug\.get\(product\.slug\)/, path);
   }
+  // Search renders merged listing rows, which carry the Sanity
+  // profile on the row itself.
+  assert.match(read("src/app/search/page.js"), /profile=\{row\.profile\}/);
 });
 
 test("card is image-dominant: name plus one line, no paragraph text", () => {

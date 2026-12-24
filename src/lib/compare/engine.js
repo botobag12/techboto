@@ -74,6 +74,10 @@ export const DEFAULT_DIFFERENCE_THRESHOLD_PCT = 5;
  * @property {ComparedSpec[]} rows
  * @property {ComparedSpec[]} biggestDifferences The "different"
  *   rows worth highlighting, key specs first, at most five.
+ * @property {ComparedSpec[]} availableDifferences Different and
+ *   one-sided recorded rows, full evidence first, at most eight.
+ * @property {object} summary Available/fully/partially specified
+ *   counts and unspecified labels per product.
  * @property {AreaComparison[]} areas
  */
 
@@ -339,6 +343,8 @@ export function compareProducts({
       products,
       rows: [],
       biggestDifferences: [],
+      availableDifferences: [],
+      summary: null,
       areas: [],
     };
   }
@@ -371,6 +377,43 @@ export function compareProducts({
     })
     .slice(0, 5);
 
+  // Available-feature differences: a row recorded for only one
+  // product is still useful comparison evidence, so it is
+  // highlighted after rows specified for everyone instead of being
+  // buried as a generic "missing" row. Rows specified for nobody
+  // never appear here; they are listed separately as unspecified.
+  const availableDifferences = rows
+    .filter((row) => row.status === "different" ||
+      (row.status === "missing" && row.values.some((value) => value.present)))
+    .sort((a, b) => {
+      const partialA = a.status === "missing" ? 1 : 0;
+      const partialB = b.status === "missing" ? 1 : 0;
+      if (partialA !== partialB) return partialA - partialB;
+      if (a.definition.is_key_spec !== b.definition.is_key_spec) {
+        return a.definition.is_key_spec ? -1 : 1;
+      }
+      return a.definition.label.localeCompare(b.definition.label);
+    })
+    .slice(0, 8);
+
+  const summary = {
+    availableFeatures: rows.filter((row) => row.values.some((v) => v.present)).length,
+    fullySpecified: rows.filter((row) => row.values.every((v) => v.present)).length,
+    partiallySpecified: rows.filter((row) =>
+      row.values.some((v) => v.present) && row.values.some((v) => !v.present)).length,
+    unspecifiedFeatures: rows.filter((row) => row.values.every((v) => !v.present)).length,
+    unspecifiedCells: rows.reduce(
+      (total, row) => total + row.values.filter((v) => !v.present).length, 0),
+    differences: rows.filter((row) => row.status === "different").length,
+    unspecifiedByProduct: products.map((product) => ({
+      productId: product.id,
+      name: product.name,
+      labels: rows
+        .filter((row) => !row.values.find((v) => v.productId === product.id)?.present)
+        .map((row) => row.definition.label),
+    })),
+  };
+
   // Per-area leaders: the product with the most sole-leader specs
   // in the area. A tie, or an area with no leader at all, has no
   // single leader — the table says so rather than picking one.
@@ -395,7 +438,15 @@ export function compareProducts({
       .map(([productId]) => productId);
     areas.push({
       area,
-      rows: areaRows,
+      // Available evidence first; rows specified for nobody sink to
+      // the end of their area instead of drowning the comparison.
+      rows: [...areaRows].sort((a, b) => {
+        const rank = (row) => row.status === "different" ? 0
+          : row.values.every((v) => v.present) ? 1
+          : row.values.some((v) => v.present) ? 2 : 3;
+        return rank(a) - rank(b) ||
+          (a.definition.display_order ?? 0) - (b.definition.display_order ?? 0);
+      }),
       leaderProductIds: leaders.length === 1 ? leaders : null,
       wins,
     });
@@ -407,6 +458,8 @@ export function compareProducts({
     products,
     rows,
     biggestDifferences,
+    availableDifferences,
+    summary,
     areas,
   };
 }

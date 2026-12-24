@@ -2,7 +2,7 @@ import Link from "next/link";
 import Breadcrumbs from "@/components/layout/Breadcrumbs";
 import PageBanner from "@/components/PageBanner";
 import JsonLd from "@/components/seo/JsonLd";
-import EmptyState from "@/components/ui/EmptyState";
+import CategoriesBrowser from "@/components/directory/CategoriesBrowser";
 import { SITE_URL, DEFAULT_OG_IMAGE } from "@/lib/site";
 import { SMART_HOME_TYPES, ECOSYSTEMS } from "@/lib/smart-home";
 import {
@@ -37,18 +37,13 @@ const breadcrumbJsonLd = {
 
 /**
  * Smart-home subcategories only, searchable, with protocol and
- * ecosystem browse paths into the filtered product listing.
- * @param {object} props
- * @param {Promise<object>} props.searchParams
- * @returns {Promise<import("react").ReactElement>}
+ * ecosystem browse paths into the filtered product listing. Daily
+ * ISR shell: every category renders server-side and the client
+ * browser applies the shareable ?q= search, so repeat visits
+ * serve the cached shell instead of a dynamic render.
+ * @returns {import("react").ReactElement}
  */
-export default async function CategoriesPage({ searchParams }) {
-  const filters = parseListingFilters(await searchParams);
-  const q = filters.q.toLowerCase();
-  const types = SMART_HOME_TYPES.filter(
-    ([slug, name, description]) =>
-      !q || `${slug} ${name} ${description}`.toLowerCase().includes(q),
-  );
+export default function CategoriesPage() {
   const empty = parseListingFilters({});
   return (
     <div>
@@ -62,55 +57,7 @@ export default async function CategoriesPage({ searchParams }) {
       />
       <div className="mx-auto max-w-6xl px-4 py-12 md:py-16">
         <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "Smart Home Categories" }]} />
-        <form
-          method="get"
-          action="/categories"
-          className="mt-6 flex flex-col gap-3 rounded-xl border border-line bg-white p-4 shadow-sm sm:flex-row"
-          aria-label="Search categories"
-        >
-          <label className="flex flex-1 flex-col gap-1 text-xs font-medium text-muted">
-            Search categories
-            <input
-              type="search"
-              name="q"
-              defaultValue={filters.q}
-              placeholder="e.g. locks, lighting, cameras"
-              inputMode="search"
-              className="w-full rounded-md border border-line px-3 py-2 text-base text-ink"
-            />
-          </label>
-          <div className="flex items-end gap-2">
-            <button type="submit" className="btn-primary px-5 py-2">Search</button>
-            {filters.q ? (
-              <Link href="/categories" className="btn-secondary px-4 py-2">Clear</Link>
-            ) : null}
-          </div>
-        </form>
-        {types.length ? (
-          <div className="mt-8 grid grid-cols-2 gap-4 lg:grid-cols-4">
-            {types.map(([slug, name, description]) => (
-              <Link
-                key={slug}
-                href={buildListingHref("/products", empty, { type: slug })}
-                className="rounded-xl border border-line bg-white p-5 shadow-sm transition hover:border-brand hover:shadow-md"
-              >
-                <p className="eyebrow">Smart Home</p>
-                <h2 className="mt-2 text-lg font-bold text-ink">{name}</h2>
-                <p className="mt-2 text-sm leading-relaxed text-muted">{description}</p>
-                <p className="mt-4 text-sm font-medium text-brand">
-                  Browse {name.toLowerCase()} →
-                </p>
-              </Link>
-            ))}
-          </div>
-        ) : (
-          <div className="mt-8">
-            <EmptyState
-              title="No categories match"
-              description="Try another word, or browse all smart home products with filters."
-            />
-          </div>
-        )}
+        <CategoriesBrowser types={SMART_HOME_TYPES} />
         <section className="mt-14 grid gap-6 md:grid-cols-2">
           <div className="rounded-2xl border border-line bg-white p-6 shadow-sm">
             <h2 className="text-xl font-bold text-ink">Browse by protocol</h2>

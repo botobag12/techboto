@@ -4,17 +4,11 @@ import EmptyState from "@/components/ui/EmptyState";
 import PageBanner from "@/components/PageBanner";
 import {
   getActiveCompatibilityRules,
-  getCompatibilityProducts,
   getPublicDeviceProfiles,
 } from "@/lib/compatibility/queries";
-import { parseCompatibilitySearchParams } from "@/lib/compatibility/share";
-import {
-  getCategories,
-  getProductTypes,
-} from "@/lib/products/queries";
-import { compatibilityProductView, compatibilitySanityProductView } from "@/lib/compatibility/picker";
-import { listSanityProductProfiles } from "@/lib/directory/service";
-import { getSmartHomeWorkflow } from "@/lib/compatibility/smart-home";
+import { getCategories } from "@/lib/products/queries";
+import { loadCompatibilityCatalogue } from "@/lib/compatibility/product-catalogue";
+import { compatibilityPickerListView } from "@/lib/compatibility/picker";
 
 // The compatibility checker is a tool, not content: the check
 // depends on what the visitor enters, so like /search it is
@@ -37,37 +31,47 @@ export const revalidate = 86400;
  * deterministic rule engine. A share link (?product=…&…) carries
  * the same inputs, so the same check can be opened again or sent
  * to someone else.
- * @param {object} props
- * @param {Promise<Record<string, string|string[]|undefined>>} props.searchParams
+ *
+ * This page is a static/ISR shell: it deliberately does not read
+ * searchParams on the server, so the clean page (and every share
+ * link) serves the same daily-cached response. The checker reads
+ * the share-link parameters in the browser, fetches that one
+ * product by slug from /api/compatibility/products, validates the
+ * answers against its workflow and auto-runs the check. The first
+ * 48 picker cards are server-rendered in this daily shell so the
+ * tool is usable immediately; a compact index is then fetched once
+ * for instant local search across all 1,534 products.
  * @returns {Promise<import("react").ReactElement>}
  */
-export default async function CompatibilityPage({ searchParams }) {
-  const params = (await searchParams) ?? {};
+export default async function CompatibilityPage() {
   let categories = [];
-  let products = [];
-  let typeNames = {};
   let rulesExist = false;
   let deviceProfiles = [];
+  let initialProducts = [];
+  let initialTotalProducts = 0;
+  let initialTypeOptions = [];
   let unavailable = false;
 
   try {
-    const [loadedCategories, loadedProducts, activeRules, sanityProfiles] =
-      await Promise.all([
-        getCategories(),
-        getCompatibilityProducts(),
-        getActiveCompatibilityRules(),
-        listSanityProductProfiles(),
-      ]);
+    const [loadedCategories] = await Promise.all([
+      getCategories(),
+      getActiveCompatibilityRules(),
+    ]);
     categories = loadedCategories;
-    // All detailed Sanity products are checkable; catalogue rows only
-    // fill slugs Sanity does not carry. Deduped by slug.
-    const bySlug = new Map();
-    for (const profile of sanityProfiles) bySlug.set(profile.slug, compatibilitySanityProductView(profile));
-    for (const product of loadedProducts) {
-      if (!bySlug.has(product.slug)) bySlug.set(product.slug, compatibilityProductView(product));
-    }
-    products = [...bySlug.values()].sort((a, b) => a.name.localeCompare(b.name));
     rulesExist = true;
+
+    // Best-effort: if the catalogue read fails, the checker still
+    // loads its local index/API in the browser.
+    try {
+      const catalogue = await loadCompatibilityCatalogue();
+      initialProducts = catalogue.products
+        .slice(0, 48)
+        .map(compatibilityPickerListView);
+      initialTotalProducts = catalogue.products.length;
+      initialTypeOptions = catalogue.typeOptions;
+    } catch {
+      initialProducts = [];
+    }
 
     // Saved devices for the step-2 picker. Best-effort on
     // purpose: a profiles failure must not mark the whole page
@@ -78,14 +82,6 @@ export default async function CompatibilityPage({ searchParams }) {
       deviceProfiles = [];
     }
 
-    // Product type names for the picker (one query per category).
-    const typesByCategory = await Promise.all(
-      categories.map((category) => getProductTypes(category.id)),
-    );
-    typeNames = {};
-    for (const types of typesByCategory) {
-      for (const type of types) typeNames[type.id] = type.name;
-    }
   } catch {
     unavailable = true;
   }
@@ -115,20 +111,6 @@ export default async function CompatibilityPage({ searchParams }) {
     );
   }
 
-  // A share link pre-selects the product and its answers. The
-  // answers are parsed against the workflow for the product's
-  // category, so a stale or tampered link degrades to Unknown
-  // rather than a wrong verdict.
-  const rawProductSlug =
-    typeof params.product === "string" ? params.product : null;
-  const initialProduct =
-    products.find((product) => product.slug === rawProductSlug) ?? null;
-  const initialWorkflow = initialProduct
-    ? getSmartHomeWorkflow(initialProduct.productTypeSlug)
-    : null;
-  const { productSlug: initialProductSlug, deviceSpecs: initialDeviceSpecs } =
-    parseCompatibilitySearchParams(params, initialWorkflow);
-
   return (
     <div>
       <PageBanner
@@ -144,17 +126,16 @@ export default async function CompatibilityPage({ searchParams }) {
         />
         <div className="mt-8">
         <CompatibilityChecker
-          products={products}
           categories={categories.map((category) => ({
             id: category.id,
             name: category.name,
             slug: category.slug,
           }))}
-          typeNames={typeNames}
           rulesExist={rulesExist}
-          initialProductSlug={initialProduct?.slug ?? null}
-          initialDeviceSpecs={initialDeviceSpecs}
           deviceProfiles={deviceProfiles}
+          initialProducts={initialProducts}
+          initialTotalProducts={initialTotalProducts}
+          initialTypeOptions={initialTypeOptions}
         />
         </div>
       </div>

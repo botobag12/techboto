@@ -26,8 +26,8 @@ import { resolveAdminSite } from "@/lib/admin/sites";
 
 /**
  * Admin directory — the human side of the worldwide Smart Home
- * directory (migrations 0019/0021; analytics aggregate is the
- * review-only migration 0022).
+ * directory. Counts reconcile with the public merged listing
+ * dataset; analytics aggregates are not collected today.
  *
  * Sections: tier/quality/source/completeness/analytics status,
  * the staging queue with basic-approval decisions, approved basic
@@ -231,10 +231,10 @@ async function DirectoryContent({ searchParams }) {
         <Card title="Directory tiers">
           {overview.listings ? (
             <>
-              {countRow("Full published brands", overview.listings.detailedBrands)}
-              {countRow("Full published products", overview.listings.detailedProducts)}
-              {countRow("Basic listed brands (noindex)", overview.listings.basicBrandsVisible)}
-              {countRow("Basic listed products (noindex)", overview.listings.basicProductsVisible)}
+              {countRow("Detailed brands (full profiles)", overview.listings.detailedBrands)}
+              {countRow("Detailed products (full profiles)", overview.listings.detailedProducts)}
+              {countRow("Basic-only brands visible (noindex)", overview.listings.basicBrandsVisible)}
+              {countRow("Basic-only products visible (noindex)", overview.listings.basicProductsVisible)}
               {countRow("Total brands visible on site", overview.listings.totalBrandsVisible)}
               {countRow("Total products visible on site", overview.listings.totalProductsVisible)}
             </>
@@ -275,12 +275,10 @@ async function DirectoryContent({ searchParams }) {
           ) : (
             <p className="text-sm leading-relaxed text-muted">
               Not configured. No analytics tracking runs on the site
-              today
+              today and nothing is being counted
               {overview.analytics.tablePresent
-                ? "; the aggregate table exists but no collector is wired yet"
-                : "; the privacy-friendly daily-aggregate table is proposed in review-only migration 0022"}
-              . Nothing is being counted until that is approved and
-              wired.
+                ? " — the aggregate table exists, but no collector is wired."
+                : " — no aggregate collector is wired."}
             </p>
           )}
         </Card>
@@ -325,8 +323,8 @@ async function DirectoryContent({ searchParams }) {
         <Card title="Catalogue completeness">
           {overview.completeness ? (
             <>
-              {countRow("Brands tracked", overview.completeness.brands)}
-              {countRow("Brands audited", overview.completeness.audited)}
+              {countRow("Smart Home detailed brands tracked", overview.completeness.brands)}
+              {countRow("Brands with recorded catalogue audit", overview.completeness.audited)}
               {Object.entries(overview.completeness.byStatus).map(([status, count]) =>
                 countRow(status, count),
               )}
@@ -341,10 +339,8 @@ async function DirectoryContent({ searchParams }) {
             </>
           ) : (
             <p className="text-sm leading-relaxed text-muted">
-              Not available yet — migration 0021 (brand catalogue
-              coverage) has not been applied, or no brand has been
-              audited against its official catalogue. No completeness
-              figure is guessed.
+              Not available yet — catalogue-coverage records could
+              not be read. No completeness figure is guessed.
             </p>
           )}
         </Card>

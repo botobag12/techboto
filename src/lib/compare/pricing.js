@@ -197,3 +197,65 @@ export function rankProductPrices(prices) {
     groups: null,
   };
 }
+
+/** Public labels for the authorised relative price_position band. */
+export const PRICE_POSITION_INDICATORS = {
+  cheaper: "Lower priced than similar products",
+  similar: "Similarly priced to similar products",
+  more_expensive: "Higher priced than similar products",
+};
+
+/**
+ * Build the one public price indicator shown in compare headers,
+ * summaries and the price row. Sources, in order: the relative
+ * ranking derived server-side from backend price records, and the
+ * authorised relative `price_position` band. Exact amounts never
+ * enter or leave this function. When neither source has reliable
+ * evidence the indicator is honestly "Not specified".
+ * @param {object} [input]
+ * @param {string|null} [input.pricePosition] cheaper|similar|more_expensive|unavailable
+ * @param {RankedPrice|null} [input.rankingEntry] rankProductPrices entry
+ * @param {string|null} [input.rankingStatus]
+ * @returns {{label: string, detail: string, source: string, hasIndicator: boolean, leader: boolean}}
+ */
+export function priceIndicatorFor({ pricePosition = null, rankingEntry = null, rankingStatus = null } = {}) {
+  const band = PRICE_POSITION_INDICATORS[pricePosition] ?? null;
+  const ranked = rankingEntry?.hasPrice ? rankingEntry.positionLabel : null;
+  const leader = ranked === "Cheapest" || (!ranked && pricePosition === "cheaper");
+  if (ranked && band) {
+    return {
+      label: `${band} · ${ranked}${rankingEntry.tied ? " (tied)" : ""} here`,
+      detail: "Relative indicator only; no exact price is shown.",
+      source: "backend-price-ranking+price-position",
+      hasIndicator: true,
+      leader,
+    };
+  }
+  if (ranked) {
+    return {
+      label: rankingStatus === "single-price"
+        ? "Price recorded · relative position not specified"
+        : `${ranked}${rankingEntry.tied ? " (tied)" : ""} in this comparison`,
+      detail: "Relative indicator only; no exact price is shown.",
+      source: "backend-price-ranking",
+      hasIndicator: rankingStatus !== "single-price",
+      leader,
+    };
+  }
+  if (band) {
+    return {
+      label: band,
+      detail: "Relative indicator only; no exact price is shown.",
+      source: "price-position",
+      hasIndicator: true,
+      leader,
+    };
+  }
+  return {
+    label: "Not specified",
+    detail: "No reliable relative price indicator is recorded yet.",
+    source: "none",
+    hasIndicator: false,
+    leader: false,
+  };
+}

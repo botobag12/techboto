@@ -13,6 +13,8 @@ import NoProductsYet from "@/components/products/NoProductsYet";
 import DirectoryProfileSections from "@/components/directory/DirectoryProfileSections";
 import BasicListingCards from "@/components/directory/BasicListingCards";
 import { getProductDirectoryListing } from "@/lib/directory/service";
+import { paginateItems } from "@/lib/directory/pagination";
+import { brandDisplayName } from "@/lib/brands/display";
 import { getSanityDirectoryProfile } from "@/lib/directory/profile";
 import {
   getBrandBySlug,
@@ -111,29 +113,29 @@ async function BrandProducts({ brand, searchParams }) {
   }
   const productDirectory = await getProductDirectoryListing(allProducts, { brandSlug: brand.slug });
   const visibleBasicProducts = productDirectory.basic;
-  const sanityDetailed = productDirectory.detailed.filter((e) => !e.product);
-  const profileBySlug = new Map(
-    productDirectory.detailed.filter((e) => e.profile).map((e) => [e.slug, e.profile]),
-  );
-  const total = productDirectory.detailed.length;
+  // One combined detailed list (catalogue + Sanity-only) paginated
+  // together. Previously catalogue rows were sliced to 12 while
+  // every Sanity-only product rendered on page 1, so Aqara showed
+  // all 20 products and still offered a Page 2.
+  const paged = paginateItems(productDirectory.detailed, page, PAGE_SIZE);
+  const total = paged.total;
   const visibleTotal = total + visibleBasicProducts.length;
-  const products = allProducts.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE);
-  const totalPages = Math.max(1, Math.ceil(total / PAGE_SIZE));
+  const totalPages = paged.totalPages;
 
   const buildPageHref = (targetPage) => {
     return targetPage > 1 ? `${basePath}?page=${targetPage}` : basePath;
   };
 
   const itemListJsonLd =
-    products.length > 0
+    paged.items.length > 0
       ? {
           "@context": "https://schema.org",
           "@type": "ItemList",
-          itemListElement: products.map((product, i) => ({
+          itemListElement: paged.items.map((entry, i) => ({
             "@type": "ListItem",
-            position: (page - 1) * PAGE_SIZE + i + 1,
-            name: product.name,
-            url: `${SITE_URL}/products/${product.slug}`,
+            position: (paged.page - 1) * PAGE_SIZE + i + 1,
+            name: entry.name,
+            url: `${SITE_URL}/products/${entry.slug}`,
           })),
         }
       : null;
@@ -148,45 +150,42 @@ async function BrandProducts({ brand, searchParams }) {
       </p>
 
       <div className="mt-4">
-        {products.length > 0 ? (
+        {paged.items.length > 0 ? (
           <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
-            {products.map((product) => (
-              <ProductCard
-                key={product.id}
-                product={product}
-                profile={profileBySlug.get(product.slug) ?? null}
-                brandName={brand.name}
-              />
-            ))}
+            {paged.items.map((entry) =>
+              entry.product ? (
+                <ProductCard
+                  key={entry.slug}
+                  product={entry.product}
+                  profile={entry.profile ?? null}
+                  brandName={brand.name}
+                />
+              ) : (
+                <ProductCard
+                  key={entry.slug}
+                  product={{
+                    id: `sanity-${entry.slug}`,
+                    slug: entry.slug,
+                    name: entry.name,
+                    model: entry.profile?.modelNumber ?? null,
+                    tagline: entry.profile?.summary ?? null,
+                    brands: { name: brand.name, slug: brand.slug },
+                    verification_status: entry.profile?.verificationStatus ?? null,
+                  }}
+                  profile={entry.profile}
+                  brandName={brand.name}
+                />
+              ),
+            )}
           </div>
         ) : total === 0 ? null : (
           <NoProductsYet />
         )}
       </div>
 
-      {sanityDetailed.length ? (
-        <div className="mt-4 grid grid-cols-2 gap-4 lg:grid-cols-4">
-          {sanityDetailed.map((entry) => (
-            <ProductCard
-              key={entry.slug}
-              product={{
-                id: `sanity-${entry.slug}`,
-                slug: entry.slug,
-                name: entry.name,
-                model: entry.profile?.modelNumber ?? null,
-                tagline: entry.profile?.summary ?? null,
-                brands: { name: brand.name, slug: brand.slug },
-                verification_status: entry.profile?.verificationStatus ?? null,
-              }}
-              profile={entry.profile}
-              brandName={brand.name}
-            />
-          ))}
-        </div>
-      ) : null}
       {total > PAGE_SIZE ? (
         <div className="mt-8">
-          <Pagination page={page} totalPages={totalPages} buildHref={buildPageHref} />
+          <Pagination page={paged.page} totalPages={totalPages} buildHref={buildPageHref} />
         </div>
       ) : null}
       <BasicListingCards
@@ -271,6 +270,7 @@ export default async function BrandPage({ params, searchParams }) {
     );
   }
   if (!brand) notFound();
+  brand = { ...brand, name: brandDisplayName(brand.name) };
 
   const breadcrumbJsonLd = {
     "@context": "https://schema.org",

@@ -5,21 +5,30 @@ import Link from "next/link";
 import ProductThumb from "@/components/products/ProductThumb";
 import CompatibilityModal from "@/components/compatibility/CompatibilityModal";
 import CompatibilityResult from "@/components/compatibility/CompatibilityResult";
-import Reveal from "@/components/Reveal";
 import SelectedProductShowcase from "@/components/compatibility/SelectedProductShowcase";
 import DeviceSpecFields from "@/components/compatibility/DeviceSpecFields";
 import EmptyState from "@/components/ui/EmptyState";
 import {
   closeModalState,
+  decodeCompatibilityProductIndex,
+  fetchWithTimeout,
   pickProductState,
+  searchCompatibilityIndex,
 } from "@/lib/compatibility/picker";
 import {
   profileSpecsToDeviceSpecs,
   profileSummary,
   profilesForCategory,
 } from "@/lib/compatibility/device-profiles";
-import { getSmartHomeWorkflow } from "@/lib/compatibility/smart-home";
-import { buildCompatibilityHref } from "@/lib/compatibility/share";
+import {
+  getSmartHomeWorkflow,
+  missingCompatibilityAnswers,
+} from "@/lib/compatibility/smart-home";
+import { countNoun } from "@/lib/utils/plural";
+import {
+  buildCompatibilityHref,
+  parseCompatibilitySearchParams,
+} from "@/lib/compatibility/share";
 
 /**
  * CompatibilityChecker — the /compatibility page (Phase 6).
@@ -45,39 +54,52 @@ import { buildCompatibilityHref } from "@/lib/compatibility/share";
  * and in the share link only. A question left blank (or answered
  * "I don't know") leaves that feature Unknown — never guessed.
  * @param {object} props
- * @param {Array<{ id: string, name: string, slug: string, model: string|null, category_id: string, product_type_id: string, brandName: string|null, image: { src: string, alt: string } | null }>} props.products
  * @param {Array<{ id: string, name: string, slug: string }>} props.categories
- * @param {Record<string, string>} props.typeNames Product type id → name.
  * @param {boolean} props.rulesExist Whether any active rules exist.
- * @param {string|null} props.initialProductSlug Product slug from ?product=.
- * @param {Record<string, unknown>} props.initialDeviceSpecs Device specs from the share link.
  * @param {Array<import("@/lib/compatibility/device-profiles").DeviceProfile>} [props.deviceProfiles]
  *   Saved devices offered in step 2, filtered to the selected
  *   product's category.
+ * @param {Array<object>} [props.initialProducts] First picker page
+ *   server-rendered in the daily shell.
+ * @param {number} [props.initialTotalProducts]
+ * @param {string[]} [props.initialTypeOptions]
  * @returns {import("react").ReactElement}
  */
 export default function CompatibilityChecker({
-  products,
   categories,
-  typeNames,
   rulesExist,
-  initialProductSlug,
-  initialDeviceSpecs,
   deviceProfiles = [],
+  initialProducts = [],
+  initialTotalProducts = 0,
+  initialTypeOptions = [],
 }) {
   const [categoryFilter, setCategoryFilter] = useState("all");
   const [search, setSearch] = useState("");
-  const [showCount, setShowCount] = useState(48);
+  const [products, setProducts] = useState(initialProducts);
+  const [totalProducts, setTotalProducts] = useState(initialTotalProducts);
+  const [typeOptions, setTypeOptions] = useState(initialTypeOptions);
+  const [hasMoreProducts, setHasMoreProducts] = useState(
+    initialTotalProducts > initialProducts.length,
+  );
+  const [loadingProducts, setLoadingProducts] = useState(initialProducts.length === 0);
+  const [indexProducts, setIndexProducts] = useState(null);
+  const [visibleLimit, setVisibleLimit] = useState(48);
+  const fallbackCacheRef = useRef(new Map());
+  const [loadingMoreProducts, setLoadingMoreProducts] = useState(false);
+  const [productListError, setProductListError] = useState(null);
+  const [indexError, setIndexError] = useState(null);
+  const [productListRetry, setProductListRetry] = useState(0);
+  const productRequestRef = useRef(0);
   // One product at a time: which product is selected, and whether
   // the modal is open for it. Clicking a product selects it AND
   // opens the modal right away (see pickProduct) — the button never
   // just flips to "Selected" and leaves the user to scroll.
   const [picker, setPicker] = useState({
-    selectedSlug: initialProductSlug,
+    selectedSlug: null,
     modalOpen: false,
   });
   const selectedSlug = picker.selectedSlug;
-  const [deviceSpecs, setDeviceSpecs] = useState(initialDeviceSpecs ?? {});
+  const [deviceSpecs, setDeviceSpecs] = useState({});
   const [result, setResult] = useState(null);
   const [checking, setChecking] = useState(false);
   const [error, setError] = useState(null);
@@ -97,6 +119,9 @@ export default function CompatibilityChecker({
     values: {},
   });
   const autoRan = useRef(false);
+  // Set when the visitor picks a product themselves, so a slow
+  // share-link product fetch can never overwrite their choice.
+  const userPickedRef = useRef(false);
   // The selected-product panel and step 3 (the inline result):
   // the view travels to them on its own, so the user never has to
   // drag or scroll anywhere in this flow. Closing the device modal
@@ -106,10 +131,10 @@ export default function CompatibilityChecker({
   const showcaseRef = useRef(null);
   const resultRef = useRef(null);
 
-  const selectedProduct = useMemo(
-    () => products.find((product) => product.slug === selectedSlug) ?? null,
-    [products, selectedSlug],
-  );
+  // Keep the selected product object itself, not just its slug:
+  // it must stay available for the showcase, questions, modal and
+  // check even when the current search page does not contain it.
+  const [selectedProduct, setSelectedProduct] = useState(null);
   const selectedCategory = useMemo(
     () =>
       categories.find(
@@ -137,21 +162,172 @@ export default function CompatibilityChecker({
     [matchingProfiles, selectedProfileId],
   );
 
-  const visibleProducts = useMemo(() => {
-    const q = search.trim().toLowerCase();
-    return products.filter((product) =>
-      (categoryFilter === "all" || product.productTypeSlug === categoryFilter) &&
-      (!q || `${product.name} ${product.brandName ?? ""} ${product.productTypeSlug ?? ""}`.toLowerCase().includes(q)));
-  }, [products, categoryFilter, search]);
-  const typeOptions = useMemo(() => [...new Set(products.map((p) => p.productTypeSlug).filter(Boolean))].sort(), [products]);
+  const localResult = useMemo(
+    () =>
+      indexProducts
+        ? searchCompatibilityIndex(indexProducts, {
+            q: search,
+            type: categoryFilter,
+            limit: visibleLimit,
+            offset: 0,
+          })
+        : null,
+    [indexProducts, search, categoryFilter, visibleLimit],
+  );
+  const visibleProducts = localResult?.products ?? products;
+  const displayTotalProducts = localResult?.total ?? totalProducts;
+  const displayHasMoreProducts = localResult?.hasMore ?? hasMoreProducts;
+
+  // Prefetch the compact all-product index once. The first 48 cards
+  // are already server-rendered; after this lands, every keystroke,
+  // type change and show-more is local and immediate. HTTP caching
+  // makes repeat visits avoid the network entirely for a day.
+  useEffect(() => {
+    const controller = new AbortController();
+    fetchWithTimeout("/api/compatibility/products?view=index", {
+      signal: controller.signal,
+      cache: "force-cache",
+    })
+      .then((response) => response.json())
+      .then((payload) => {
+        if (!payload.ok) throw new Error(payload.error || "index failed");
+        setIndexProducts(decodeCompatibilityProductIndex(payload));
+        setTypeOptions(payload.typeOptions ?? []);
+        setLoadingProducts(false);
+        setProductListError(null);
+        setIndexError(null);
+      })
+      .catch((fetchError) => {
+        if (fetchError?.name === "AbortError") return;
+        setIndexError(
+          fetchError?.name === "TimeoutError"
+            ? "Product search timed out. Your selected product and answers are safe — try again."
+            : "Product search could not be loaded. Your selected product and answers are safe — try again.",
+        );
+        if (initialProducts.length === 0) setLoadingProducts(false);
+      });
+    return () => controller.abort();
+  }, [productListRetry, initialProducts.length]);
+
+  // Fallback only while the local index is unavailable. No debounce:
+  // an exact search starts immediately, identical queries are reused
+  // from memory, and stale responses cannot overwrite newer input.
+  useEffect(() => {
+    if (indexProducts) return;
+    const cleanInitial =
+      !search.trim() && categoryFilter === "all" && initialProducts.length > 0;
+    if (cleanInitial && productListRetry === 0) return;
+    const cacheKey = `${search.trim().toLowerCase()}\u0000${categoryFilter}`;
+    const cached = fallbackCacheRef.current.get(cacheKey);
+    if (cached) {
+      setProducts(cached.products);
+      setTotalProducts(cached.total);
+      setTypeOptions(cached.typeOptions);
+      setHasMoreProducts(cached.hasMore);
+      setLoadingProducts(false);
+      setProductListError(null);
+      return;
+    }
+    const requestId = ++productRequestRef.current;
+    const controller = new AbortController();
+    setLoadingProducts(true);
+    setProductListError(null);
+    const params = new URLSearchParams({
+      q: search.trim(),
+      type: categoryFilter,
+      limit: "48",
+      offset: "0",
+    });
+    fetchWithTimeout(`/api/compatibility/products?${params}`, {
+      signal: controller.signal,
+    })
+      .then((response) => response.json())
+      .then((payload) => {
+        if (!payload.ok) throw new Error(payload.error || "load failed");
+        const result = {
+          products: payload.products ?? [],
+          total: payload.total ?? 0,
+          typeOptions: payload.typeOptions ?? [],
+          hasMore: payload.hasMore === true,
+        };
+        fallbackCacheRef.current.set(cacheKey, result);
+        if (requestId !== productRequestRef.current) return;
+        setProducts(result.products);
+        setTotalProducts(result.total);
+        setTypeOptions(result.typeOptions);
+        setHasMoreProducts(result.hasMore);
+      })
+      .catch((fetchError) => {
+        if (fetchError?.name === "AbortError") return;
+        if (requestId !== productRequestRef.current) return;
+        setProductListError(
+          fetchError?.name === "TimeoutError"
+            ? "Products timed out. Your selected product and answers are safe — try again."
+            : "Products could not be loaded. Your selected product and answers are safe — try again.",
+        );
+      })
+      .finally(() => {
+        if (requestId === productRequestRef.current) {
+          setLoadingProducts(false);
+        }
+      });
+    return () => controller.abort();
+  }, [search, categoryFilter, productListRetry, indexProducts, initialProducts.length]);
+
+  /** Load and append the next picker page. */
+  async function showMoreProducts() {
+    if (indexProducts) {
+      setVisibleLimit((limit) => limit + 48);
+      return;
+    }
+    if (loadingMoreProducts || !hasMoreProducts) return;
+    const requestId = ++productRequestRef.current;
+    setLoadingMoreProducts(true);
+    setProductListError(null);
+    try {
+      const params = new URLSearchParams({
+        q: search.trim(),
+        type: categoryFilter,
+        limit: "48",
+        offset: String(products.length),
+      });
+      const response = await fetchWithTimeout(`/api/compatibility/products?${params}`);
+      const payload = await response.json();
+      if (requestId !== productRequestRef.current) return;
+      if (!payload.ok) throw new Error(payload.error || "load failed");
+      setProducts((current) => {
+        const seen = new Set(current.map((product) => product.slug));
+        return [
+          ...current,
+          ...(payload.products ?? []).filter((product) => !seen.has(product.slug)),
+        ];
+      });
+      setTotalProducts(payload.total ?? totalProducts);
+      setTypeOptions(payload.typeOptions ?? typeOptions);
+      setHasMoreProducts(payload.hasMore === true);
+    } catch (fetchError) {
+      if (requestId === productRequestRef.current) {
+        setProductListError(
+          fetchError?.name === "TimeoutError"
+            ? "More products timed out. Your selected product and answers are safe — try again."
+            : "More products could not be loaded. Your selected product and answers are safe — try again.",
+        );
+      }
+    } finally {
+      setLoadingMoreProducts(false);
+    }
+  }
 
   /**
    * Run the check for the current product and answers.
    * @param {Record<string, unknown>} specs Device specs to check.
+   * @param {object|null} [product] Product to check; defaults to
+   *   the selected product. The share-link loader passes its
+   *   fetched product explicitly because state has not updated yet.
    * @returns {Promise<void>}
    */
-  async function runCheck(specs) {
-    if (!selectedProduct) return;
+  async function runCheck(specs, product = selectedProduct) {
+    if (!product) return;
     setChecking(true);
     setError(null);
     try {
@@ -159,7 +335,7 @@ export default function CompatibilityChecker({
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
-          productSlug: selectedProduct.slug,
+          productSlug: product.slug,
           deviceSpecs: specs,
         }),
       });
@@ -178,17 +354,45 @@ export default function CompatibilityChecker({
     }
   }
 
-  // A share link with a product and answers runs once on load.
+  // Share link (?product=…&answers): the page shell is static, so
+  // the parameters are read here in the browser. That one product
+  // is fetched by slug from the cached picker API, the answers are
+  // validated against its workflow (a stale or tampered link
+  // degrades to Unknown, never a wrong verdict), the product is
+  // pre-selected with the modal closed, and a link carrying
+  // answers runs the check once — exactly as the server-rendered
+  // version behaved. An unknown slug or a failed fetch simply
+  // leaves the normal picker, as before.
   useEffect(() => {
-    if (
-      !autoRan.current &&
-      selectedProduct &&
-      initialDeviceSpecs &&
-      Object.keys(initialDeviceSpecs).length > 0
-    ) {
-      autoRan.current = true;
-      runCheck(initialDeviceSpecs);
-    }
+    if (autoRan.current) return;
+    autoRan.current = true;
+    const params = new URLSearchParams(window.location.search);
+    const { productSlug } = parseCompatibilitySearchParams(params, null);
+    if (!productSlug) return;
+    const controller = new AbortController();
+    fetchWithTimeout(
+      `/api/compatibility/products?slug=${encodeURIComponent(productSlug)}`,
+      { signal: controller.signal },
+    )
+      .then((response) => response.json())
+      .then((payload) => {
+        if (!payload.ok || !payload.product) return;
+        if (userPickedRef.current) return;
+        const product = payload.product;
+        const workflow = getSmartHomeWorkflow(product.productTypeSlug);
+        const { deviceSpecs: sharedSpecs } =
+          parseCompatibilitySearchParams(params, workflow);
+        setSelectedProduct(product);
+        setPicker({ selectedSlug: product.slug, modalOpen: false });
+        setDeviceSpecs(sharedSpecs);
+        if (Object.keys(sharedSpecs).length > 0) {
+          runCheck(sharedSpecs, product);
+        }
+      })
+      .catch(() => {
+        // Aborted or unreachable: leave the normal picker.
+      });
+    return () => controller.abort();
     // Only on mount: the inputs are the shared link's.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
@@ -247,6 +451,39 @@ export default function CompatibilityChecker({
     };
   }, [selectedProduct]);
 
+  // The slim index omits summaries. Fetch the selected Sanity
+  // summary in the background; modal/questions render immediately
+  // from the index row and never wait for this request.
+  useEffect(() => {
+    if (!selectedProduct || selectedProduct.source !== "sanity" || selectedProduct.summary) return;
+    const slug = selectedProduct.slug;
+    const controller = new AbortController();
+    fetchWithTimeout(`/api/compatibility/products?slug=${encodeURIComponent(slug)}`, {
+      signal: controller.signal,
+      cache: "force-cache",
+    })
+      .then((response) => response.json())
+      .then((payload) => {
+        if (!payload.ok || !payload.product?.summary) return;
+        setSelectedProduct((current) =>
+          current?.slug === slug
+            ? { ...current, summary: payload.product.summary }
+            : current,
+        );
+      })
+      .catch(() => {});
+    return () => controller.abort();
+  }, [selectedProduct]);
+
+  /** Retry picker data without touching selection or answers. */
+  function retryProductList() {
+    fallbackCacheRef.current.clear();
+    setProductListError(null);
+    setIndexError(null);
+    if (!indexProducts && visibleProducts.length === 0) setLoadingProducts(true);
+    setProductListRetry((count) => count + 1);
+  }
+
   /**
    * Select a product to check AND open the modal for it right
    * away, keeping the answers the new product's category also
@@ -256,6 +493,8 @@ export default function CompatibilityChecker({
    * @returns {void}
    */
   function pickProduct(product) {
+    userPickedRef.current = true;
+    setSelectedProduct(product);
     setPicker((current) => pickProductState(current, product));
     setResult(null);
     setError(null);
@@ -299,6 +538,8 @@ export default function CompatibilityChecker({
    * @returns {void}
    */
   function setFieldValue(key, value) {
+    setResult(null);
+    setError(null);
     setDeviceSpecs((current) => {
       const next = { ...current };
       if (value === undefined || value === null || value === "") {
@@ -352,6 +593,9 @@ export default function CompatibilityChecker({
     }
   }
 
+  const missingAnswers = workflow
+    ? missingCompatibilityAnswers(workflow, deviceSpecs)
+    : [];
   const shareHref = selectedProduct
     ? buildCompatibilityHref(selectedProduct.slug, deviceSpecs)
     : "/compatibility";
@@ -373,18 +617,29 @@ export default function CompatibilityChecker({
           1. Pick a product
         </h2>
         <div className="mt-3 flex flex-wrap items-center gap-2">
-          <input type="search" value={search} onChange={(e) => { setSearch(e.target.value); setShowCount(48); }}
+          <input type="search" value={search} onChange={(e) => { setSearch(e.target.value); setVisibleLimit(48); }}
             placeholder="Search 1,534 products or brands…" aria-label="Search products"
             className="w-full max-w-md rounded-md border border-line bg-white px-3 py-2 text-sm text-ink" />
-          <select value={categoryFilter} onChange={(e) => { setCategoryFilter(e.target.value); setShowCount(48); }}
+          <select value={categoryFilter} onChange={(e) => { setCategoryFilter(e.target.value); setVisibleLimit(48); }}
             aria-label="Filter by product type" className="rounded-md border border-line bg-white px-3 py-2 text-sm text-ink">
             <option value="all">All product types</option>
             {typeOptions.map((type) => <option key={type} value={type}>{type.replace(/-/g, " ")}</option>)}
           </select>
-          <span className="text-sm text-muted">{visibleProducts.length} products</span>
+          <span className="text-sm text-muted" role="status">{loadingProducts && !indexProducts ? "Loading products…" : countNoun(displayTotalProducts, "product")}</span>
         </div>
 
-        {visibleProducts.length === 0 ? (
+        {(productListError || indexError) && visibleProducts.length === 0 && !loadingProducts ? (
+          <div className="mt-4">
+            <EmptyState
+              title="Products could not be loaded"
+              description={productListError || indexError}
+            />
+            <button type="button" onClick={retryProductList}
+              className="mt-4 rounded-md border border-line bg-white px-4 py-2 text-sm font-medium text-ink">
+              Try again
+            </button>
+          </div>
+        ) : visibleProducts.length === 0 && !loadingProducts ? (
           <div className="mt-4">
             <EmptyState
               title="No products match"
@@ -392,9 +647,9 @@ export default function CompatibilityChecker({
             />
           </div>
         ) : (
-          <Reveal>
+          <>
           <ul className="mt-4 grid grid-cols-2 gap-3 lg:grid-cols-3">
-            {visibleProducts.slice(0, showCount).map((product) => {
+            {visibleProducts.map((product) => {
               const isSelected = product.slug === selectedSlug;
               return (
                 <li key={product.id}>
@@ -412,12 +667,12 @@ export default function CompatibilityChecker({
                     <span className="min-w-0 flex-1">
                       <span className="block font-semibold text-ink">
                         {product.name}
-                        {isSelected ? (
-                          <span className="ml-2 rounded-full bg-brand-soft px-2 py-0.5 align-middle text-xs font-medium text-brand">
-                            Selected
-                          </span>
-                        ) : null}
                       </span>
+                      {isSelected ? (
+                        <span className="mt-1 inline-block w-fit rounded-full bg-brand-soft px-2 py-0.5 text-xs font-medium text-brand">
+                          Selected
+                        </span>
+                      ) : null}
                       <span className="mt-1 block text-sm capitalize text-muted">
                         {[product.brandName, (product.productTypeSlug ?? "").replace(/-/g, " ")]
                           .filter(Boolean)
@@ -432,13 +687,22 @@ export default function CompatibilityChecker({
               );
             })}
           </ul>
-          {visibleProducts.length > showCount ? (
-            <button type="button" onClick={() => setShowCount((c) => c + 48)}
-              className="mt-4 rounded-md border border-line bg-white px-4 py-2 text-sm font-medium text-ink">
-              Show more products
+          {productListError || indexError ? (
+            <div role="alert" className="mt-4 flex flex-wrap items-center gap-3 text-sm text-status-incompatible">
+              <span>{productListError || indexError}</span>
+              <button type="button" onClick={retryProductList}
+                className="rounded-md border border-line bg-white px-3 py-1.5 font-medium text-ink">
+                Try again
+              </button>
+            </div>
+          ) : null}
+          {displayHasMoreProducts ? (
+            <button type="button" onClick={showMoreProducts} disabled={loadingMoreProducts || (!indexProducts && loadingProducts)}
+              className="mt-4 rounded-md border border-line bg-white px-4 py-2 text-sm font-medium text-ink disabled:opacity-60">
+              {loadingMoreProducts ? "Loading…" : "Show more products"}
             </button>
           ) : null}
-          </Reveal>
+          </>
         )}
       </section>
 
@@ -545,11 +809,20 @@ export default function CompatibilityChecker({
                 idPrefix="checker-field-"
               />
             </div>
+            {missingAnswers.length > 0 ? (
+              <p className="mt-4 rounded-md border border-line bg-surface px-3 py-2 text-sm text-muted" role="status">
+                Answer the starred questions to run a real check: {missingAnswers.map((field) => field.label).join(", ")}.
+              </p>
+            ) : (
+              <p className="mt-4 rounded-md border border-line bg-surface px-3 py-2 text-sm text-muted" role="status">
+                Ready — every starred answer below will be used in the result.
+              </p>
+            )}
             <div className="mt-4 flex flex-wrap items-center gap-3">
               <button
                 type="button"
                 onClick={() => runCheck(deviceSpecs)}
-                disabled={checking}
+                disabled={checking || missingAnswers.length > 0}
                 className="rounded-md bg-brand px-5 py-2.5 text-sm font-semibold text-white disabled:opacity-60"
               >
                 {checking ? "Checking…" : "Check compatibility"}
@@ -580,7 +853,7 @@ export default function CompatibilityChecker({
             <section
               aria-labelledby="check-result"
               aria-live="polite"
-              className="mt-10"
+              className="mt-10 scroll-mt-24"
               ref={resultRef}
             >
               <h2
@@ -633,6 +906,12 @@ export default function CompatibilityChecker({
           workflow={workflow}
           deviceProfiles={deviceProfiles}
           rulesExist={rulesExist}
+          deviceSpecs={deviceSpecs}
+          onDeviceSpecsChange={(next) => {
+            setDeviceSpecs(next);
+            setResult(null);
+            setError(null);
+          }}
           open={picker.modalOpen}
           onClose={closeModal}
         />

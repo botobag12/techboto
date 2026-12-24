@@ -31,6 +31,9 @@
 @layer base {
   html {
     scroll-behavior: smooth;
+    /* Anchor/scroll restoration must clear the sticky header
+       (taller on mobile, where search sits under the nav row). */
+    scroll-padding-top: 10rem;
   }
 
   body {

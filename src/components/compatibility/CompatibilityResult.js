@@ -5,6 +5,7 @@ import ProductThumb from "@/components/products/ProductThumb";
 import Card from "@/components/ui/Card";
 import StatusBadge from "@/components/compatibility/StatusBadge";
 import { fitScoreBreakdown } from "@/lib/compatibility/engine";
+import { featureRequirementLabel } from "@/lib/compatibility/smart-home";
 import {
   countUpValue,
   featureRowDelay,
@@ -123,6 +124,18 @@ export default function CompatibilityResult({
             <p className="font-semibold text-ink">{result.summary}</p>
           </div>
           <p className="mt-2 text-sm text-muted">{result.recommendation}</p>
+          {result.answersUsed?.length ? (
+            <div className="mt-3">
+              <p className="text-sm font-semibold text-ink">Your answers used</p>
+              <ul className="mt-2 flex flex-wrap gap-2" aria-label="Answers used in this check">
+                {result.answersUsed.map((answer) => (
+                  <li key={answer.key} className="rounded-full border border-line bg-surface px-2.5 py-1 text-xs text-muted">
+                    <span className="font-medium text-ink">{answer.label}:</span> {answer.value}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ) : null}
           {result.fitScore !== null && breakdown !== null ? (
             <>
               <FitScoreMeter target={result.fitScore} breakdown={breakdown} />
@@ -163,11 +176,9 @@ export default function CompatibilityResult({
                   <span className="font-medium text-ink">
                     {feature.featureLabel}
                   </span>
-                  {feature.isMandatory ? (
-                    <span className="ml-2 rounded-full bg-surface px-2 py-0.5 text-xs font-medium text-muted">
-                      Mandatory
-                    </span>
-                  ) : null}
+                  <span className="ml-2 rounded-full bg-surface px-2 py-0.5 text-xs font-medium text-muted">
+                    {featureRequirementLabel(feature, result.answersUsed)}
+                  </span>
                   {feature.detail ? (
                     <span className="mt-1 block text-xs text-muted">
                       {feature.detail}

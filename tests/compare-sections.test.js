@@ -90,7 +90,7 @@ test("PriceComparison ranks products with labels and bars, and leaks no exact pr
   assert.equal(html.includes("USD 2"), false);
 });
 
-test("PriceComparison shows Price not recorded and never treats it as cheapest", () => {
+test("PriceComparison shows Price indicator: Not specified and never treats it as cheapest", () => {
   const ranking = rankingFor([
     { productId: "p-a", amount: 200, currency: "USD" },
     { productId: "p-b", amount: null, currency: null },
@@ -103,7 +103,7 @@ test("PriceComparison shows Price not recorded and never treats it as cheapest",
       loadError: false,
     }),
   );
-  assert.ok(html.includes("Price not recorded"));
+  assert.ok(html.includes("Price indicator: Not specified"));
   assert.ok(html.includes("Cheapest"));
   // The unpriced product has no bar.
   assert.equal((html.match(/width:/g) || []).length, 2);
@@ -143,7 +143,7 @@ test("PriceComparison is honest when no prices exist or prices fail to load", ()
       loadError: false,
     }),
   );
-  assert.ok(none.includes("No price is recorded for any of these products"));
+  assert.ok(none.includes("Price indicator: Not specified for every product here"));
 
   const failed = renderToStaticMarkup(
     createElement(PriceComparison, {

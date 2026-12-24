@@ -5,12 +5,13 @@ import SearchBar from "@/components/layout/SearchBar";
 import EmptyState from "@/components/ui/EmptyState";
 import Pagination from "@/components/ui/Pagination";
 import ProductCard from "@/components/products/ProductCard";
-import { listSanityProductProfiles } from "@/lib/directory/service";
+import BasicListingCards from "@/components/directory/BasicListingCards";
+import { loadListingDatasets } from "@/lib/directory/listing-datasets";
+import { searchCatalogue } from "@/lib/search/catalogue-search";
+import { getPublishedBlogPosts } from "@/lib/sanity/blog";
+import { SMART_HOME_TYPES } from "@/lib/smart-home";
+import { countNoun } from "@/lib/utils/plural";
 import { searchQuerySchema } from "@/lib/utils/validation";
-import {
-  searchPublishedProductCount,
-  searchPublishedProducts,
-} from "@/lib/products/queries";
 
 // Search result pages are not indexed: they are thin, query-dependent
 // pages, and indexing them would create the low-value pages the SEO
@@ -34,6 +35,12 @@ const PAGE_SIZE = 12;
 /**
  * The search results — reads `searchParams`, so it must live behind
  * a Suspense boundary (same pattern as the category page).
+ *
+ * Searches the merged, daily-cached listing datasets (every
+ * detailed Sanity + catalogue product and brand), not only Supabase
+ * catalogue rows: Aqara has 20 detailed products but 2 catalogue
+ * rows, and the old query showed 2. Matching brands, categories
+ * and articles are listed above the product grid.
  * @param {object} props
  * @param {Promise<{ q?: string, page?: string }>} props.searchParams
  * @returns {Promise<import("react").ReactElement>}
@@ -58,23 +65,26 @@ async function SearchResults({ searchParams }) {
   }
 
   const { q, page } = parsed.data;
-  let products = [];
-  let total = 0;
-  let loadError = false;
+  let outcome = null;
   try {
-    [products, total] = await Promise.all([
-      searchPublishedProducts({
-        q,
-        limit: PAGE_SIZE,
-        offset: (page - 1) * PAGE_SIZE,
-      }),
-      searchPublishedProductCount(q),
+    const [datasets, posts] = await Promise.all([
+      loadListingDatasets(),
+      getPublishedBlogPosts(),
     ]);
+    outcome = searchCatalogue({
+      productRows: datasets.products.rows,
+      brandRows: datasets.brands.rows,
+      types: SMART_HOME_TYPES,
+      posts,
+      q,
+      page,
+      pageSize: PAGE_SIZE,
+    });
   } catch {
-    loadError = true;
+    outcome = null;
   }
 
-  if (loadError) {
+  if (!outcome) {
     return (
       <div className="mt-8">
         <EmptyState
@@ -85,11 +95,11 @@ async function SearchResults({ searchParams }) {
     );
   }
 
-  const cardProfiles = await listSanityProductProfiles({
-    slugs: products.map((product) => product.slug),
-  }).catch(() => []);
-  const profileBySlug = new Map(cardProfiles.map((profile) => [profile.slug, profile]));
-  const totalPages = Math.max(1, Math.ceil(total / PAGE_SIZE));
+  const { products, brands, categories, articles } = outcome;
+  const detailedShown = products.items.filter((r) => r.kind === "detailed");
+  const basicShown = products.items
+    .filter((r) => r.kind === "basic")
+    .map((r) => r.listing);
   const buildPageHref = (targetPage) => {
     const query = new URLSearchParams({ q });
     if (targetPage > 1) query.set("page", String(targetPage));
@@ -99,18 +109,92 @@ async function SearchResults({ searchParams }) {
   return (
     <div className="mt-8">
       <p className="border-t border-line pt-5 text-sm text-muted" aria-live="polite">
-        {total === 0
+        {products.total === 0
           ? `No products matched “${q}”.`
-          : `${total} product${total === 1 ? "" : "s"} matched “${q}”.`}
+          : `${countNoun(products.total, "product")} matched “${q}”.`}
       </p>
 
-      {products.length > 0 ? (
+      {brands.length || categories.length || articles.length ? (
+        <div className="mt-5 space-y-4">
+          {brands.length ? (
+            <section aria-label="Matching brands">
+              <h2 className="text-sm font-semibold uppercase tracking-wide text-muted">Brands</h2>
+              <ul className="mt-2 flex flex-wrap gap-2">
+                {brands.map((row) => (
+                  <li key={row.slug}>
+                    <Link
+                      href={row.kind === "basic" ? row.listing.href : `/brands/${row.slug}`}
+                      className="inline-flex rounded-full border border-line bg-white px-3 py-1.5 text-sm font-medium text-ink shadow-sm hover:border-brand hover:text-brand"
+                    >
+                      {row.name}
+                      {row.productCount ? ` · ${countNoun(row.productCount, "product")}` : ""}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          ) : null}
+          {categories.length ? (
+            <section aria-label="Matching categories">
+              <h2 className="text-sm font-semibold uppercase tracking-wide text-muted">Categories</h2>
+              <ul className="mt-2 flex flex-wrap gap-2">
+                {categories.map((category) => (
+                  <li key={category.slug}>
+                    <Link
+                      href={category.href}
+                      className="inline-flex rounded-full border border-line bg-white px-3 py-1.5 text-sm font-medium text-ink shadow-sm hover:border-brand hover:text-brand"
+                    >
+                      {category.name}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          ) : null}
+          {articles.length ? (
+            <section aria-label="Matching articles">
+              <h2 className="text-sm font-semibold uppercase tracking-wide text-muted">Articles</h2>
+              <ul className="mt-2 space-y-2">
+                {articles.map((article) => (
+                  <li key={article.slug}>
+                    <Link href={article.href} className="font-medium text-brand hover:underline">
+                      {article.title}
+                    </Link>
+                    {article.excerpt ? (
+                      <span className="text-sm text-muted"> — {article.excerpt}</span>
+                    ) : null}
+                  </li>
+                ))}
+              </ul>
+            </section>
+          ) : null}
+        </div>
+      ) : null}
+
+      {detailedShown.length > 0 ? (
         <div className="mt-4 grid grid-cols-2 gap-4 lg:grid-cols-4">
-          {products.map((product) => (
-            <ProductCard key={product.id} product={product} profile={profileBySlug.get(product.slug) ?? null} />
+          {detailedShown.map((row) => (
+            <ProductCard
+              key={row.slug}
+              product={
+                row.product ?? {
+                  id: `sanity-${row.slug}`,
+                  slug: row.slug,
+                  name: row.name,
+                  model: row.profile?.modelNumber ?? null,
+                  tagline: row.profile?.summary ?? null,
+                  brands: row.brandName
+                    ? { name: row.brandName, slug: row.brandSlug }
+                    : null,
+                  verification_status: row.profile?.verificationStatus ?? null,
+                }
+              }
+              profile={row.profile}
+              brandName={row.brandName || null}
+            />
           ))}
         </div>
-      ) : (
+      ) : products.total === 0 ? (
         <div className="mt-4">
           <EmptyState
             title="Nothing found yet"
@@ -125,10 +209,15 @@ async function SearchResults({ searchParams }) {
             }
           />
         </div>
-      )}
+      ) : null}
+      <BasicListingCards
+        listings={basicShown}
+        heading="Basic listings"
+        description="Human-approved basic listings while we verify specifications for detailed TechBoto profiles. Basic listings make no compatibility claim."
+      />
 
       <div className="mt-8">
-        <Pagination page={page} totalPages={totalPages} buildHref={buildPageHref} />
+        <Pagination page={products.page} totalPages={products.totalPages} buildHref={buildPageHref} />
       </div>
     </div>
   );
@@ -137,7 +226,8 @@ async function SearchResults({ searchParams }) {
 /**
  * Search page — the header search bar submits here (`/search?q=…`).
  * With no query it is a search form; with one it lists matching
- * published products, 12 per page.
+ * products from the full detailed catalogue, 12 per page, plus
+ * matching brands, categories and articles.
  * @param {object} props
  * @param {Promise<{ q?: string, page?: string }>} props.searchParams
  * @returns {Promise<import("react").ReactElement>}

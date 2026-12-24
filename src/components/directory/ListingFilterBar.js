@@ -31,9 +31,10 @@ function FilterSelect({ label, name, value, options }) {
 
 /**
  * Search + filter bar for directory listings. A plain GET form, so
- * every filtered view is a shareable URL, works without JavaScript,
- * and stays server-rendered for performance. Only the filter groups
- * a page opts into are shown.
+ * every filtered view is a shareable URL; the listing browser
+ * intercepts submission to page through the cached listing API
+ * without a full reload, keeping the same URL. Only the filter
+ * groups a page opts into are shown.
  * @param {object} props
  * @param {string} props.action form action path, e.g. "/products"
  * @param {object} props.filters parsed listing filters
@@ -46,6 +47,12 @@ function FilterSelect({ label, name, value, options }) {
  * @param {boolean} [props.showAvailability]
  * @param {boolean} [props.showTier]
  * @param {boolean} [props.showSort]
+ * @param {(event: object) => void} [props.onSubmit] Client submit
+ *   handler; without it the form navigates with a plain GET.
+ * @param {(event: object) => void} [props.onClear] Client Clear
+ *   handler, attached to the Clear link itself: a wrapper-div
+ *   handler runs after Next Link has already started its own
+ *   navigation, which left stale filter state on screen.
  * @returns {import("react").ReactElement}
  */
 export default function ListingFilterBar({
@@ -60,12 +67,15 @@ export default function ListingFilterBar({
   showAvailability = false,
   showTier = false,
   showSort = true,
+  onSubmit,
+  onClear,
 }) {
   const active = activeFilterCount(filters);
   return (
     <form
       method="get"
       action={action}
+      onSubmit={onSubmit}
       className="mt-6 rounded-xl border border-line bg-white p-4 shadow-sm"
       aria-label="Search and filter listings"
     >
@@ -86,7 +96,7 @@ export default function ListingFilterBar({
             Search
           </button>
           {active ? (
-            <Link href={action} className="btn-secondary px-4 py-2">
+            <Link href={action} onClick={onClear} className="btn-secondary px-4 py-2">
               Clear ({active})
             </Link>
           ) : null}

@@ -52,6 +52,26 @@ export function getSupabasePublicClient() {
       autoRefreshToken: false,
       persistSession: false,
     },
+    global: {
+      // Public catalogue reads are identical for every visitor.
+      // Cache GET responses for a day in the framework data cache
+      // so dynamic filter/tool pages do not repeat the same large
+      // Supabase joins on every request. Writes and non-REST calls
+      // are never cached. Sanity/admin revalidation still refreshes
+      // page routes; this is the same daily freshness window the
+      // public pages already use.
+      fetch: (input, init = {}) => {
+        const method = (init.method || "GET").toUpperCase();
+        const target = typeof input === "string" ? input : input.url;
+        if (method !== "GET" || !target.includes("/rest/v1/")) {
+          return fetch(input, init);
+        }
+        return fetch(input, {
+          ...init,
+          next: { revalidate: 86400, tags: ["supabase-public"] },
+        });
+      },
+    },
   });
   return publicClient;
 }
