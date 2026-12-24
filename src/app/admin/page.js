@@ -48,8 +48,8 @@ export default async function AdminDashboardPage({ searchParams }) {
     // cannot blank the whole dashboard.
     [stats, directory] = await Promise.all([
       getAdminDashboardStats(client, { categorySlug: site.slug }),
-      site.slug === "smart-home" || site.isAll
-        ? getDirectoryOverview(client).catch(() => null)
+      site.slug === "smart-home" || site.slug === "nas-storage" || site.isAll
+        ? getDirectoryOverview(client, { siteKey: site.isAll ? "all" : site.slug }).catch(() => null)
         : Promise.resolve(null),
     ]);
   } catch (error) {
@@ -209,7 +209,7 @@ export default async function AdminDashboardPage({ searchParams }) {
             </>
           ) : (
             <p className="text-sm text-muted">
-              Directory staging is currently built for Smart Home. This section will use the same queue when its subdomain launches.
+              Directory staging is not available for this section yet.
             </p>
           )}
           <p className="mt-2 text-sm">
@@ -221,10 +221,10 @@ export default async function AdminDashboardPage({ searchParams }) {
         <Card title="Catalogue completeness">
           {directory?.completeness ? (
             <>
-              {countRow("Smart Home detailed brands tracked", directory.completeness.brands)}
+              {countRow(`${site.name} detailed brands tracked`, directory.completeness.brands)}
               {countRow("Brands with recorded catalogue audit", directory.completeness.audited)}
               <p className="mt-2 text-sm text-muted">
-                Scoped to the Smart Home detailed brands above.
+                Scoped to the {site.name} detailed brands above.
                 Audited only where an official-catalogue audit is
                 recorded; internal only, never shown publicly.
               </p>

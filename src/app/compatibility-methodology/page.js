@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { SITE } from "@/lib/site-config";
 import PolicyPage, {
   PolicyParagraph,
   PolicySection,
@@ -48,7 +49,7 @@ export default function CompatibilityMethodologyPage() {
       </PolicySection>
       <PolicyParagraph>
         The checker compares a detailed product&apos;s verified
-        specifications against your existing smart home — hub,
+        specifications against your existing setup —
         ecosystem (Alexa, Apple Home, Google Home, SmartThings) and
         protocols (Matter, Thread, Zigbee, Z-Wave) — using explicit
         rules written for that product&apos;s type. Basic listings
@@ -139,7 +140,7 @@ export default function CompatibilityMethodologyPage() {
         <li>
           <strong className="text-ink">Set intersects</strong> — the
           device and the product must share at least one value, for
-          example a smart-home hub and a device sharing a protocol.
+          example a NAS and a drive sharing an interface and form factor.
         </li>
         <li>
           <strong className="text-ink">Numeric minimum</strong> — the

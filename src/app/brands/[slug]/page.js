@@ -16,6 +16,8 @@ import { getProductDirectoryListing } from "@/lib/directory/service";
 import { paginateItems } from "@/lib/directory/pagination";
 import { brandDisplayName } from "@/lib/brands/display";
 import { getSanityDirectoryProfile } from "@/lib/directory/profile";
+import { SITE, IS_NAS_SITE } from "@/lib/site-config";
+import { NAS_SEED_BRANDS, getNasBrandBySlug, getNasProductsByBrand } from "@/lib/nas/catalogue";
 import {
   getBrandBySlug,
   getBrands,
@@ -40,10 +42,11 @@ const PAGE_SIZE = 12;
  */
 export async function generateStaticParams() {
   try {
-    const brands = await getBrands();
-    return brands.map((brand) => ({ slug: brand.slug }));
+    const slugs = new Set((await getBrands()).map((brand) => brand.slug));
+    if (IS_NAS_SITE) for (const brand of NAS_SEED_BRANDS) slugs.add(brand.slug);
+    return [...slugs].map((slug) => ({ slug }));
   } catch {
-    return [];
+    return IS_NAS_SITE ? NAS_SEED_BRANDS.map((brand) => ({ slug: brand.slug })) : [];
   }
 }
 
@@ -56,16 +59,17 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }) {
   const { slug } = await params;
   try {
-    const [brand, profile] = await Promise.all([
-      getBrandBySlug(slug),
+    let [brand, profile] = await Promise.all([
+      getBrandBySlug(slug).catch(() => null),
       getSanityDirectoryProfile("brand", slug),
     ]);
+    if (!brand && IS_NAS_SITE) brand = getNasBrandBySlug(slug);
     if (!brand && !profile) return { title: "Brand not found", robots: { index: false, follow: true } };
     const name = profile?.title || brand.name;
     const description =
       profile?.seoDescription || profile?.summary ||
       brand?.description ||
-      `${name} smart home brand profile: history, headquarters and verified products on TechBoto Smart Home.`;
+      `${name} ${SITE.name.toLowerCase()} brand profile: history, headquarters and recorded products on ${SITE.fullName}.`;
     return {
       title: profile?.seoTitle || name,
       description,
@@ -105,13 +109,35 @@ async function BrandProducts({ brand, searchParams }) {
 
   let allProducts = [];
   try {
-    allProducts = brand.id
+    allProducts = brand.id && !(IS_NAS_SITE && brand.evidenceTier === "seed-detailed")
       ? await getPublishedProducts({ brandId: brand.id, sort: "name-asc", limit: 1000 })
       : [];
   } catch {
     allProducts = [];
   }
+  if (IS_NAS_SITE) {
+    const bySlug = new Map(allProducts.map((product) => [product.slug, product]));
+    for (const seed of getNasProductsByBrand(brand.slug)) {
+      if (!bySlug.has(seed.slug)) bySlug.set(seed.slug, seed);
+    }
+    allProducts = [...bySlug.values()];
+  }
   const productDirectory = await getProductDirectoryListing(allProducts, { brandSlug: brand.slug });
+  if (IS_NAS_SITE) {
+    const detailedSlugs = new Set(productDirectory.detailed.map((entry) => entry.slug));
+    for (const seed of getNasProductsByBrand(brand.slug)) {
+      if (!detailedSlugs.has(seed.slug)) {
+        productDirectory.detailed.push({
+          slug: seed.slug, name: seed.name, brandSlug: seed.brandSlug,
+          brandName: seed.brandName, typeSlug: seed.productTypeSlug,
+          source: "nas-seed", product: seed, profile: seed.profile,
+        });
+      }
+    }
+    productDirectory.basic = productDirectory.basic.filter(
+      (entry) => !productDirectory.detailed.some((detailed) => detailed.slug === entry.slug),
+    );
+  }
   const visibleBasicProducts = productDirectory.basic;
   // One combined detailed list (catalogue + Sanity-only) paginated
   // together. Previously catalogue rows were sliced to 12 while
@@ -145,8 +171,8 @@ async function BrandProducts({ brand, searchParams }) {
       {itemListJsonLd ? <JsonLd data={itemListJsonLd} /> : null}
       <p className="mt-8 border-t border-line pt-5 text-sm text-muted" aria-live="polite">
         {visibleTotal === 0
-          ? `No smart home products from ${brand.name} listed yet.`
-          : `${visibleTotal} smart home product${visibleTotal === 1 ? "" : "s"} from ${brand.name} — ${total} detailed, ${visibleBasicProducts.length} basic listing${visibleBasicProducts.length === 1 ? "" : "s"}.`}
+          ? `No ${SITE.name.toLowerCase()} products from ${brand.name} listed yet.`
+          : `${visibleTotal} ${SITE.name.toLowerCase()} product${visibleTotal === 1 ? "" : "s"} from ${brand.name} — ${total} detailed, ${visibleBasicProducts.length} basic listing${visibleBasicProducts.length === 1 ? "" : "s"}${IS_NAS_SITE ? " — seed detailed evidence, revalidation pending" : ""}.`}
       </p>
 
       <div className="mt-4">
@@ -218,8 +244,9 @@ export default async function BrandPage({ params, searchParams }) {
       getBrandBySlug(slug).catch(() => null),
       getSanityDirectoryProfile("brand", slug),
     ]);
+    if (!brand && IS_NAS_SITE) brand = getNasBrandBySlug(slug);
     brand = brand
-      ? { ...brand, ...(await getBrandProfileExtras(slug).catch(() => ({}))) }
+      ? { ...brand, ...(brand.evidenceTier === "seed-detailed" ? {} : await getBrandProfileExtras(slug).catch(() => ({}))) }
       : brand;
     if (!brand && profile) {
       // Sanity-first brand: verified in Studio, catalogue row may
@@ -287,7 +314,7 @@ export default async function BrandPage({ params, searchParams }) {
       <Breadcrumbs
         items={[
           { label: "Home", href: "/" },
-          { label: "Smart Home Brands", href: "/brands" },
+          { label: `${SITE.name} Brands`, href: "/brands" },
           { label: brand.name },
         ]}
       />
@@ -298,7 +325,7 @@ export default async function BrandPage({ params, searchParams }) {
           <ImageProvenance image={brandLogoImage(brand)} className="mt-2 max-w-24" />
         </figure>
         <div>
-          <p className="eyebrow">Smart Home brand profile</p>
+          <p className="eyebrow">{SITE.name} brand profile{brand.evidenceLabel ? ` — ${brand.evidenceLabel}` : ""}</p>
           <h1 className="mt-2 text-3xl font-bold md:text-4xl">{brand.name}</h1>
           {brand.description ? <p className="mt-3 max-w-2xl leading-relaxed text-muted">{brand.description}</p> : null}
           {(brand.foundation_year || brand.headquarters || brand.history) ? <div className="mt-5 grid gap-3 sm:grid-cols-2">{brand.foundation_year?<p><strong>Founded:</strong> {brand.foundation_year}</p>:null}{brand.headquarters?<p><strong>Headquarters:</strong> {brand.headquarters}</p>:null}{brand.history?<p className="sm:col-span-2"><strong>History:</strong> {brand.history}</p>:null}</div> : null}

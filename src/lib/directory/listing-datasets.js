@@ -19,6 +19,8 @@ import {
   buildBrandListingRows,
   buildProductListingRows,
 } from "./listing-rows.js";
+import { SITE, getSiteConfig } from "../site-config.js";
+import { NAS_SEED_BRANDS, NAS_SEED_PRODUCTS } from "../nas/catalogue.js";
 
 /**
  * The merged /products + /brands listing datasets, built once and
@@ -45,8 +47,9 @@ import {
  * cache. Sanity publishes invalidate via the webhook's
  * revalidateTag("directory-listings", "max").
  */
-async function loadListingDatasetsUncached({ requireComplete = false } = {}) {
-  const category = await getCategoryBySlug("smart-home").catch((error) => {
+async function loadListingDatasetsUncached({ requireComplete = false, siteKey = SITE.key } = {}) {
+  const site = getSiteConfig(siteKey);
+  const category = await getCategoryBySlug(site.categorySlug).catch((error) => {
     if (requireComplete) throw error;
     return null;
   });
@@ -66,23 +69,28 @@ async function loadListingDatasetsUncached({ requireComplete = false } = {}) {
           return [];
         })
       : [],
-    getPublishedProducts({ limit: 1000, sort: "name-asc" }).catch((error) => {
-      if (requireComplete) throw error;
-      return [];
-    }),
-    getBrands().catch((error) => {
-      if (requireComplete) throw error;
-      return [];
-    }),
+    site.key === SITE.key
+      ? getPublishedProducts({ limit: 1000, sort: "name-asc" }).catch((error) => {
+          if (requireComplete && site.key !== "nas-storage") throw error;
+          return [];
+        })
+      : [],
+    site.key === SITE.key
+      ? getBrands().catch((error) => {
+          if (requireComplete && site.key !== "nas-storage") throw error;
+          return [];
+        })
+      : [],
     getPublishedProductFacetSpecs({ strict: requireComplete }),
-    listSanityProductProfiles(),
-    listBasicProductListings({ strict: requireComplete }),
-    listSanityBrandProfiles(),
-    listBasicBrandListings({ strict: requireComplete }),
+    listSanityProductProfiles({ siteKey: site.key }),
+    listBasicProductListings({ strict: requireComplete, siteKey: site.key }),
+    listSanityBrandProfiles(site.key),
+    listBasicBrandListings({ strict: requireComplete, siteKey: site.key }),
   ]);
 
   if (
     requireComplete &&
+    site.key === "smart-home" &&
     (sanityProducts.length === 0 ||
       sanityBrands.length === 0 ||
       catalogueProducts.length === 0 ||
@@ -111,38 +119,113 @@ async function loadListingDatasetsUncached({ requireComplete = false } = {}) {
     basicListings: basicBrands,
   });
 
-  return {
-    products: buildProductListingRows({
-      brands: catalogueBrands,
+  if (site.key === "nas-storage") {
+    const productSlugs = new Set(productDirectory.detailed.map((entry) => entry.slug));
+    for (const product of NAS_SEED_PRODUCTS) {
+      if (productSlugs.has(product.slug)) continue;
+      productDirectory.detailed.push({
+        slug: product.slug,
+        name: product.name,
+        brandSlug: product.brandSlug,
+        brandName: product.brandName,
+        typeSlug: product.productTypeSlug,
+        source: "nas-seed",
+        product,
+        profile: product.profile,
+      });
+    }
+    productDirectory.basic = productDirectory.basic.filter(
+      (entry) => !productDirectory.detailed.some((detailed) => detailed.slug === entry.slug),
+    );
+    const brandSlugs = new Set(brandDirectory.detailed.map((entry) => entry.slug));
+    for (const brand of NAS_SEED_BRANDS) {
+      if (!brandSlugs.has(brand.slug)) brandDirectory.detailed.push({ ...brand });
+    }
+    brandDirectory.basic = brandDirectory.basic.filter(
+      (entry) => !brandDirectory.detailed.some((detailed) => detailed.slug === entry.slug),
+    );
+  }
+
+  const typeSlugById = new Map(types.map((t) => [t.id, t.slug]));
+  for (const [slug] of site.types) if (!typeSlugById.has(slug)) typeSlugById.set(slug, slug);
+  const productDataset = buildProductListingRows({
+      brands: site.key === "nas-storage" ? [...catalogueBrands, ...NAS_SEED_BRANDS] : catalogueBrands,
       directory: productDirectory,
       facetSpecs,
-      typeSlugById: new Map(types.map((t) => [t.id, t.slug])),
-    }),
-    brands: buildBrandListingRows({
+      typeSlugById,
+    });
+  if (site.key === "nas-storage") {
+    const seedBySlug = new Map(NAS_SEED_PRODUCTS.map((product) => [product.slug, product]));
+    productDataset.rows = productDataset.rows.map((row) => {
+      const seed = seedBySlug.get(row.slug);
+      return seed && row.product?.id === seed.id ? {
+        ...row,
+        categorySlug: seed.categorySlug,
+        productTypeSlug: seed.productTypeSlug,
+        evidenceTier: seed.evidenceTier,
+        evidenceLabel: seed.evidenceLabel,
+        verificationStatus: seed.verificationStatus,
+        revalidationPending: true,
+        href: seed.href,
+        image: seed.image,
+        searchText: seed.searchText,
+      } : row;
+    });
+  }
+  const brandDataset = buildBrandListingRows({
       directory: brandDirectory,
       productDirectory,
-    }),
+    });
+  if (site.key === "nas-storage") {
+    const seedBySlug = new Map(NAS_SEED_BRANDS.map((brand) => [brand.slug, brand]));
+    brandDataset.rows = brandDataset.rows.map((row) => {
+      const seed = seedBySlug.get(row.slug);
+      return seed ? {
+        ...row,
+        categorySlug: seed.categorySlug,
+        evidenceTier: seed.evidenceTier,
+        evidenceLabel: seed.evidenceLabel,
+        verificationStatus: seed.verificationStatus,
+        revalidationPending: true,
+        href: seed.href,
+        websiteUrl: seed.websiteUrl,
+        searchText: seed.searchText,
+      } : row;
+    });
+  }
+
+  return {
+    products: productDataset,
+    brands: brandDataset,
   };
 }
 
-const loadListingDatasetsCached = unstable_cache(
-  () => loadListingDatasetsUncached({ requireComplete: true }),
-  ["directory-listings-merged-v1"],
-  {
-    revalidate: 86400,
-    tags: ["directory-listings", "supabase-public"],
-  },
-);
+function loadListingDatasetsCached(siteKey) {
+  const site = getSiteConfig(siteKey);
+  return unstable_cache(
+    () => loadListingDatasetsUncached({ requireComplete: true, siteKey: site.key }),
+    [`${site.cachePrefix}-directory-listings-merged-v2`],
+    {
+      revalidate: 86400,
+      tags: [
+        `${site.cachePrefix}-directory-listings`,
+        `${site.cachePrefix}-supabase-public`,
+        // Legacy Smart Home tags retained for the existing webhook.
+        ...(site.key === "smart-home" ? ["directory-listings", "supabase-public"] : []),
+      ],
+    },
+  )();
+}
 
 /**
  * Cached listing datasets, with an uncached degraded fallback if
  * the cached load fails (see guards above).
  * @returns {Promise<{products: object, brands: object}>}
  */
-export async function loadListingDatasets() {
+export async function loadListingDatasets(siteKey = SITE.key) {
   try {
-    return await loadListingDatasetsCached();
+    return await loadListingDatasetsCached(siteKey);
   } catch {
-    return loadListingDatasetsUncached();
+    return loadListingDatasetsUncached({ siteKey });
   }
 }

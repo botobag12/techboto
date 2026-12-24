@@ -1,3 +1,4 @@
+import { SITE } from "@/lib/site-config";
 /**
  * Web app manifest — served at /manifest.webmanifest.
  *
@@ -8,10 +9,9 @@
  */
 export default function manifest() {
   return {
-    name: "TechBoto Smart Home",
+    name: SITE.fullName,
     short_name: "TechBoto",
-    description:
-      "The smart home information centre: worldwide brand profiles and products, specification comparisons, and compatibility checks for the home you already have. Independent — not a store.",
+    description: SITE.description,
     start_url: "/",
     display: "standalone",
     background_color: "#0F2D5C",

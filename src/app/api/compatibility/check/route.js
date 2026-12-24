@@ -9,7 +9,10 @@ import { getWorkflowForCategory, sanitiseDeviceSpecs } from "@/lib/compatibility
 import { evaluateSmartHomeCompatibility, getSmartHomeWorkflow } from "@/lib/compatibility/smart-home";
 import { getSanityDirectoryProfile } from "@/lib/directory/profile";
 import { compatibilityCheckSchema } from "@/lib/compatibility/validation";
-import { getCategoryById } from "@/lib/products/queries";
+import { getCategoryById, getProductTypeById } from "@/lib/products/queries";
+import { IS_NAS_SITE } from "@/lib/site-config";
+import { evaluateNasStorageCompatibility, getNasStorageWorkflow } from "@/lib/compatibility/nas-storage";
+import { getNasCompatibilityProductBySlug } from "@/lib/nas/catalogue";
 
 /**
  * Compatibility check (Phase 6; COMPATIBILITY_ENGINE.md §3).
@@ -51,12 +54,27 @@ export async function POST(request) {
   }
 
   const { productSlug, deviceSpecs } = parsed.data;
-  // Sanity detailed profiles (all 1,534) use per-type smart-home rules.
-  const profile = await getSanityDirectoryProfile("product", productSlug);
+  // Detailed profiles use the selected site's per-type rules.
+  // Sanity directory reads are site-section filtered, so a Smart
+  // Home profile cannot be evaluated on NAS or vice versa.
+  const profile = await getSanityDirectoryProfile("product", productSlug).catch(() => null);
   if (profile) {
-    const workflow = getSmartHomeWorkflow(profile.productTypeSlug);
-    const result = evaluateSmartHomeCompatibility(profile, sanitiseDeviceSpecs(deviceSpecs, workflow));
+    const workflow = IS_NAS_SITE
+      ? getNasStorageWorkflow(profile.productTypeSlug)
+      : getSmartHomeWorkflow(profile.productTypeSlug);
+    const clean = sanitiseDeviceSpecs(deviceSpecs, workflow);
+    const result = IS_NAS_SITE
+      ? evaluateNasStorageCompatibility(profile, clean)
+      : evaluateSmartHomeCompatibility(profile, clean);
     return Response.json({ ok: true, result });
+  }
+  if (IS_NAS_SITE) {
+    const seed = getNasCompatibilityProductBySlug(productSlug);
+    if (seed) {
+      const workflow = getNasStorageWorkflow(seed.productTypeSlug);
+      const result = evaluateNasStorageCompatibility(seed, sanitiseDeviceSpecs(deviceSpecs, workflow));
+      return Response.json({ ok: true, result });
+    }
   }
   let loaded;
   try {
@@ -75,6 +93,21 @@ export async function POST(request) {
     );
   }
   const { product, productSpecs } = loaded;
+
+  if (IS_NAS_SITE) {
+    const productType = await getProductTypeById(product.product_type_id).catch(() => null);
+    const productTypeSlug = productType?.slug ?? "nas-device";
+    const workflow = getNasStorageWorkflow(productTypeSlug);
+    const specs = {};
+    for (const [key, entry] of productSpecs.entries()) {
+      if (entry?.is_verified) specs[key] = entry.value;
+    }
+    const result = evaluateNasStorageCompatibility(
+      { ...product, productTypeSlug, categorySlug: "nas-storage", specs },
+      sanitiseDeviceSpecs(deviceSpecs, workflow),
+    );
+    return Response.json({ ok: true, result });
+  }
 
   let rules;
   try {

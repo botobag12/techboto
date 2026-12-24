@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { SITE } from "@/lib/site-config";
 import Link from "next/link";
 import EmptyState from "@/components/ui/EmptyState";
 import {
@@ -72,7 +73,7 @@ export default function CategoriesBrowser({ types }) {
             type="search"
             name="q"
             defaultValue={q}
-            placeholder="e.g. locks, lighting, cameras"
+            placeholder={SITE.key === "nas-storage" ? "e.g. NAS, NVMe, RAID" : "e.g. locks, lighting, cameras"}
             inputMode="search"
             className="w-full rounded-md border border-line px-3 py-2 text-base text-ink"
           />
@@ -101,7 +102,7 @@ export default function CategoriesBrowser({ types }) {
               href={buildListingHref("/products", empty, { type: slug })}
               className="rounded-xl border border-line bg-white p-5 shadow-sm transition hover:border-brand hover:shadow-md"
             >
-              <p className="eyebrow">Smart Home</p>
+              <p className="eyebrow">{SITE.name}</p>
               <h2 className="mt-2 text-lg font-bold text-ink">{name}</h2>
               <p className="mt-2 text-sm leading-relaxed text-muted">{description}</p>
               <p className="mt-4 text-sm font-medium text-brand">
@@ -114,7 +115,7 @@ export default function CategoriesBrowser({ types }) {
         <div className="mt-8">
           <EmptyState
             title="No categories match"
-            description="Try another word, or browse all smart home products with filters."
+            description={`Try another word, or browse all ${SITE.name.toLowerCase()} products with filters.`}
           />
         </div>
       )}

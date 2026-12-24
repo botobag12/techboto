@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { SITE } from "@/lib/site-config";
 import PolicyPage, {
   PolicyParagraph,
   PolicySection,
@@ -7,7 +8,7 @@ import PolicyPage, {
 export const metadata = {
   title: "Disclaimer",
   description:
-    "TechBoto Smart Home provides general smart home information for research. Brand and product information, compatibility results and guides are guidance, not guarantees — always confirm important details with the manufacturer.",
+    SITE.fullName + " provides general " + SITE.name.toLowerCase() + " information for research. Brand and product information, compatibility results and guides are guidance, not guarantees — always confirm important details with the manufacturer.",
   alternates: {
     canonical: "/disclaimer",
   },
@@ -26,7 +27,7 @@ export default function DisclaimerPage() {
     <PolicyPage
       eyebrow="Legal"
       title="Disclaimer"
-      intro="TechBoto Smart Home is an independent smart home information centre. This page explains what its brand profiles, product information and tools are — and what they are not."
+      intro={SITE.fullName + " is an independent " + SITE.name.toLowerCase() + " information centre. This page explains what its brand profiles, product information and tools are — and what they are not."}
       effective="December 2026"
       updated="December 2026"
       toc={[
@@ -43,10 +44,10 @@ export default function DisclaimerPage() {
     >
       <PolicySection id="information-only">Information only</PolicySection>
       <PolicyParagraph>
-        Everything on TechBoto Smart Home — brand profiles, product
+        Everything on {SITE.fullName} — brand profiles, product
         specifications, comparisons, compatibility results, guides
         and blog articles — is general information provided to help
-        you research smart home products worldwide.
+        you research {SITE.name.toLowerCase()} products worldwide.
         It is not a guarantee that a product will meet your
         requirements, work in your setup, or perform in a particular
         way.
@@ -161,7 +162,7 @@ export default function DisclaimerPage() {
       </PolicySection>
       <PolicyParagraph>
         Nothing on the site is professional advice. In particular,
-        smart home content is general information, not electrical,
+        {SITE.name.toLowerCase()} content is general information, not electrical,
         installation or security advice — wiring, locks, heating and
         alarm choices can affect safety, so check them with a
         qualified professional and follow the manufacturer&apos;s

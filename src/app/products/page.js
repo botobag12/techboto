@@ -1,7 +1,7 @@
 import Breadcrumbs from "@/components/layout/Breadcrumbs";
 import PageBanner from "@/components/PageBanner";
 import ListingBrowser from "@/components/directory/ListingBrowser";
-import { SMART_HOME_TYPES } from "@/lib/smart-home";
+import { SITE } from "@/lib/site-config";
 import { loadListingDatasets } from "@/lib/directory/listing-datasets";
 import {
   applyListingFilters,
@@ -10,9 +10,9 @@ import {
 
 export const revalidate = 86400;
 export const metadata = {
-  title: "Smart Home Products Worldwide",
+  title: `${SITE.name} Products Worldwide`,
   description:
-    "Verified smart home products from every brand: search and filter by category, brand, protocol, ecosystem, price band and availability.",
+    `Verified ${SITE.name.toLowerCase()} products from every brand: search and filter by category, brand, specifications, price band and availability.`,
   alternates: { canonical: "/products" },
 };
 
@@ -37,21 +37,21 @@ export default async function ProductsPage() {
   return (
     <div>
       <PageBanner
-        title="TechBoto Smart Home Products"
-        subtitle="Every verified smart home product in one place, regardless of brand. Brand is shown on every card; compatibility decides our recommendation."
-        image="/images/banners/categories.webp"
+        title={`${SITE.fullName} Products`}
+        subtitle={`Every verified ${SITE.name.toLowerCase()} product in one place, regardless of brand. Brand is shown on every card; compatibility decides our recommendation.`}
+        image={SITE.bannerImage}
         imageWidth={2352}
         imageHeight={1008}
       />
       <div className="mx-auto max-w-6xl px-4 py-12 md:py-16">
-        <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "Smart Home Products" }]} />
+        <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: `${SITE.name} Products` }]} />
         <ListingBrowser
           kind="products"
           basePath="/products"
           initialResult={initialResult}
           brandOptions={products.brandOptions}
-          typeOptions={SMART_HOME_TYPES.map(([slug, name]) => [slug, name])}
-          searchLabel="Search products, brands or models — e.g. doorbell, Matter lock"
+          typeOptions={SITE.types.map(([slug, name]) => [slug, name])}
+          searchLabel={SITE.key === "nas-storage" ? "Search NAS, drives, brands or models — e.g. Synology, 4-bay, NVMe" : "Search products, brands or models — e.g. doorbell, Matter lock"}
           filterFlags={{
             showProtocol: true,
             showEcosystem: true,
@@ -62,7 +62,7 @@ export default async function ProductsPage() {
           statusNoun="Products"
           unavailable={!initialResult.total}
           unavailableText="Products unavailable right now."
-          emptyTitle="No smart home products match"
+          emptyTitle={`No ${SITE.name.toLowerCase()} products match`}
           emptyDescription="Try removing a filter or another search term. New brands and products are added only after official-source verification."
           basicHeading="Basic listings"
           basicDescription="Human-approved basic listings from the manufacturer's official website while we verify specifications for the detailed TechBoto profile. Basic listings make no compatibility claim."

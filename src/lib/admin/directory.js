@@ -3,7 +3,7 @@ import { logAdminAction } from "./audit.js";
 
 /**
  * Admin directory operations: the human side of the worldwide
- * Smart Home directory (migrations 0019/0021/0022).
+ * sectioned TechBoto directory (migrations 0019/0021/0022/0023).
  *
  * Tiers, in order:
  *   1. Staging candidates (directory_staging_candidates) — private,
@@ -150,12 +150,23 @@ const TABLES_NOT_APPLIED =
  * @param {string} [value]
  * @returns {Promise<number|null>} Null when the table is absent.
  */
-async function countRows(client, table, column, value) {
-  let query = client
-    .from(table)
-    .select("id", { count: "exact", head: true });
-  if (column) query = query.eq(column, value);
-  const { count, error } = await query;
+export function isMissingSiteKeyError(error) {
+  const message = String(error?.message ?? "").toLowerCase();
+  return message.includes("site_key") && (message.includes("does not exist") || message.includes("could not find") || message.includes("schema cache") || error?.code === "42703" || error?.code === "PGRST204");
+}
+function specificSiteKey(siteKey) { return siteKey && siteKey !== "all" ? siteKey : null; }
+async function countRows(client, table, column, value, siteKey = null) {
+  const run = async (withSite) => {
+    let query = client.from(table).select("id", { count: "exact", head: true });
+    if (column) query = query.eq(column, value);
+    if (withSite) query = query.eq("site_key", withSite);
+    return query;
+  };
+  let { count, error } = await run(specificSiteKey(siteKey));
+  if (error && isMissingSiteKeyError(error)) {
+    if (specificSiteKey(siteKey) && siteKey !== "smart-home") return null;
+    ({ count, error } = await run(null));
+  }
   if (error) {
     if (isMissingTableError(error)) return null;
     throw error;
@@ -209,7 +220,7 @@ export function summarizeListingCounts({
  * catalogue rows here understated the directory (29 brands / 58
  * products) and treated graduated basic rows as still visible,
  * while the public merged truth was 100 / 1,534 with no visible
- * basic-only listings. Rows are already Smart Home scoped by the
+ * basic-only listings. Rows are already site scoped by the
  * dataset builder, so no other category can leak into these counts.
  * @param {object} datasets loadListingDatasets() result
  * @returns {object|null} Null when the dataset shape is absent.
@@ -240,14 +251,14 @@ export function summarizeListingDatasets(datasets) {
  * @param {() => Promise<object>} [options.loadListingDatasets] Dataset loader.
  * @returns {Promise<object|null>}
  */
-async function getListingCounts({ listingDatasets, loadListingDatasets } = {}) {
+async function getListingCounts({ listingDatasets, loadListingDatasets, siteKey = null } = {}) {
   try {
     const datasets =
       listingDatasets !== undefined
         ? listingDatasets
         : loadListingDatasets
-        ? await loadListingDatasets()
-        : await (await import("../directory/listing-datasets.js")).loadListingDatasets();
+        ? await loadListingDatasets(specificSiteKey(siteKey) ?? undefined)
+        : await (await import("../directory/listing-datasets.js")).loadListingDatasets(specificSiteKey(siteKey) ?? undefined);
     return summarizeListingDatasets(datasets);
   } catch {
     return null;
@@ -269,11 +280,12 @@ async function getListingCounts({ listingDatasets, loadListingDatasets } = {}) {
  */
 export async function listStagingCandidates(
   client,
-  { status = "", entityType = "", q = "", minQuality = null, page = 1, perPage = DIRECTORY_PAGE_SIZE } = {},
+  { status = "", entityType = "", q = "", minQuality = null, page = 1, perPage = DIRECTORY_PAGE_SIZE, siteKey = null } = {},
 ) {
   const offset = (page - 1) * perPage;
-  const apply = (query) => {
+  const apply = (query, withSite = specificSiteKey(siteKey)) => {
     let filtered = query;
+    if (withSite) filtered = filtered.eq("site_key", withSite);
     if (status) filtered = filtered.eq("status", status);
     if (entityType) filtered = filtered.eq("entity_type", entityType);
     if (minQuality !== null && minQuality !== undefined) {
@@ -287,19 +299,15 @@ export async function listStagingCandidates(
     }
     return filtered;
   };
-  const countQuery = apply(
-    client
-      .from("directory_staging_candidates")
-      .select("id", { count: "exact", head: true }),
-  );
-  const query = apply(
-    client
-      .from("directory_staging_candidates")
-      .select(CANDIDATE_COLUMNS)
-      .order("created_at", { ascending: false })
-      .range(offset, offset + perPage - 1),
-  );
-  const [{ count, error: countError }, { data, error }] = await Promise.all([countQuery, query]);
+  const run = async (withSite) => Promise.all([
+    apply(client.from("directory_staging_candidates").select("id", { count: "exact", head: true }), withSite),
+    apply(client.from("directory_staging_candidates").select(CANDIDATE_COLUMNS).order("created_at", { ascending: false }).range(offset, offset + perPage - 1), withSite),
+  ]);
+  let [{ count, error: countError }, { data, error }] = await run(specificSiteKey(siteKey));
+  if ((isMissingSiteKeyError(countError) || isMissingSiteKeyError(error)) && specificSiteKey(siteKey)) {
+    if (siteKey !== "smart-home") return { available: false, siteKeyUnavailable: true, candidates: [], total: 0, page, perPage, totalPages: 1 };
+    [{ count, error: countError }, { data, error }] = await run(null);
+  }
   if (countError) {
     if (isMissingTableError(countError)) {
       return { available: false, candidates: [], total: 0, page, perPage, totalPages: 1 };
@@ -328,15 +336,19 @@ export async function listStagingCandidates(
  */
 export async function listBasicListings(
   client,
-  { status = "", limit = 50 } = {},
+  { status = "", limit = 50, siteKey = null } = {},
 ) {
-  let query = client
-    .from("directory_basic_listings")
-    .select(BASIC_COLUMNS)
-    .order("created_at", { ascending: false })
-    .limit(limit);
-  if (status) query = query.eq("status", status);
-  const { data, error } = await query;
+  const run = async (withSite) => {
+    let query = client.from("directory_basic_listings").select(BASIC_COLUMNS).order("created_at", { ascending: false }).limit(limit);
+    if (status) query = query.eq("status", status);
+    if (withSite) query = query.eq("site_key", withSite);
+    return query;
+  };
+  let { data, error } = await run(specificSiteKey(siteKey));
+  if (error && isMissingSiteKeyError(error) && specificSiteKey(siteKey)) {
+    if (siteKey !== "smart-home") return { available: false, siteKeyUnavailable: true, listings: [] };
+    ({ data, error } = await run(null));
+  }
   if (error) {
     if (isMissingTableError(error)) return { available: false, listings: [] };
     throw error;
@@ -354,13 +366,10 @@ export async function listBasicListings(
  * @param {number} [options.limit]
  * @returns {Promise<{available: boolean, candidates: object[]}>}
  */
-export async function listGraduationQueue(client, { limit = 50 } = {}) {
-  const { data, error } = await client
-    .from("directory_staging_candidates")
-    .select(CANDIDATE_COLUMNS)
-    .in("status", ["detailed-candidate", "detailed-draft"])
-    .order("quality_score", { ascending: false })
-    .limit(limit);
+export async function listGraduationQueue(client, { limit = 50, siteKey = null } = {}) {
+  const run = async (withSite) => { let q = client.from("directory_staging_candidates").select(CANDIDATE_COLUMNS).in("status", ["detailed-candidate", "detailed-draft"]); if (withSite) q = q.eq("site_key", withSite); return q.order("quality_score", { ascending: false }).limit(limit); };
+  let { data, error } = await run(specificSiteKey(siteKey));
+  if (error && isMissingSiteKeyError(error) && specificSiteKey(siteKey)) { if (siteKey !== "smart-home") return { available: false, siteKeyUnavailable: true, candidates: [] }; ({ data, error } = await run(null)); }
   if (error) {
     if (isMissingTableError(error)) return { available: false, candidates: [] };
     throw error;
@@ -380,16 +389,16 @@ export async function listGraduationQueue(client, { limit = 50 } = {}) {
  * @returns {Promise<{configured: boolean, tablePresent: boolean,
  *   last28Days: number|null, topPaths: object[]}>}
  */
-export async function getAnalyticsStatus(client) {
+export async function getAnalyticsStatus(client, { siteKey = null } = {}) {
   const since = new Date(Date.now() - 28 * 24 * 60 * 60 * 1000)
     .toISOString()
     .slice(0, 10);
-  const { data, error } = await client
-    .from("privacy_analytics_daily_counts")
-    .select("day, path_group, view_count")
-    .gte("day", since)
-    .order("day", { ascending: false })
-    .limit(1000);
+  const run = async (withSite) => { let q = client.from("privacy_analytics_daily_counts").select("day, path_group, view_count").gte("day", since); if (withSite) q = q.eq("site_key", withSite); return q.order("day", { ascending: false }).limit(1000); };
+  let { data, error } = await run(specificSiteKey(siteKey));
+  if (error && isMissingSiteKeyError(error) && specificSiteKey(siteKey)) {
+    if (siteKey !== "smart-home") return { configured: false, tablePresent: true, siteKeyUnavailable: true, last28Days: null, topPaths: [] };
+    ({ data, error } = await run(null));
+  }
   if (error) {
     if (isMissingTableError(error)) {
       return { configured: false, tablePresent: false, last28Days: null, topPaths: [] };
@@ -433,7 +442,7 @@ export async function getAnalyticsStatus(client) {
  */
 export async function getDirectoryOverview(
   client,
-  { listingDatasets, loadListingDatasets } = {},
+  { listingDatasets, loadListingDatasets, siteKey = null } = {},
 ) {
   // Every independent read starts together. The previous version
   // awaited 13 status counts, quality, runs, coverage, analytics,
@@ -441,11 +450,11 @@ export async function getDirectoryOverview(
   // latency was the sum of ~21 round trips; now it is roughly the
   // slowest single read (plus the daily-cached listing dataset).
   const countByStatus = (table, statuses) =>
-    Promise.all(statuses.map((status) => countRows(client, table, "status", status)));
+    Promise.all(statuses.map((status) => countRows(client, table, "status", status, siteKey)));
   const countWhere = async (table, filters) => {
-    let query = client.from(table).select("id", { count: "exact", head: true });
-    for (const [column, value] of Object.entries(filters)) query = query.eq(column, value);
-    const { count, error } = await query;
+    const run = async (withSite) => { let query = client.from(table).select("id", { count: "exact", head: true }); for (const [column, value] of Object.entries(filters)) query = query.eq(column, value); if (withSite) query = query.eq("site_key", withSite); return query; };
+    let { count, error } = await run(specificSiteKey(siteKey));
+    if (error && isMissingSiteKeyError(error) && specificSiteKey(siteKey)) { if (siteKey !== "smart-home") return null; ({ count, error } = await run(null)); }
     if (error) {
       if (isMissingTableError(error)) return null;
       throw error;
@@ -466,10 +475,7 @@ export async function getDirectoryOverview(
   ] = await Promise.all([
     countByStatus("directory_staging_candidates", CANDIDATE_STATUSES),
     countByStatus("directory_basic_listings", BASIC_LISTING_STATUSES),
-    client
-      .from("directory_staging_candidates")
-      .select("quality_score, quality_decision, source_id")
-      .limit(5000),
+    (async () => { const run = async (withSite) => { let q = client.from("directory_staging_candidates").select("quality_score, quality_decision, source_id"); if (withSite) q = q.eq("site_key", withSite); return q.limit(5000); }; let result = await run(specificSiteKey(siteKey)); if (result.error && isMissingSiteKeyError(result.error) && specificSiteKey(siteKey)) result = siteKey === "smart-home" ? await run(null) : { data: [], error: result.error }; return result; })(),
     client
       .from("directory_discovery_runs")
       .select(RUN_COLUMNS)
@@ -483,8 +489,8 @@ export async function getDirectoryOverview(
           "published_coverage_pct, last_audited_at, next_audit_due",
       )
       .limit(500),
-    getAnalyticsStatus(client),
-    getListingCounts({ listingDatasets, loadListingDatasets }),
+    getAnalyticsStatus(client, { siteKey }),
+    getListingCounts({ listingDatasets, loadListingDatasets, siteKey }),
     Promise.all(
       ["detailed-candidate", "detailed-draft"].map((status) =>
         countWhere("directory_staging_candidates", { entity_type: "brand", status }),
@@ -546,10 +552,9 @@ export async function getDirectoryOverview(
     }
   }
 
-  // Completeness is scoped to the Smart Home detailed brands in
+  // Completeness is scoped to the selected site detailed brands in
   // the public merged dataset. The coverage view spans every row
-  // in the brands table (132 across categories), which is not the
-  // Smart Home directory; audited means a recorded audit status /
+  // in the brands table across categories; audited means a recorded audit status /
   // timestamp for one of those detailed brands, never inferred
   // from having products.
   let completeness = null;
@@ -585,6 +590,7 @@ export async function getDirectoryOverview(
       : null;
 
   return {
+    siteKey: specificSiteKey(siteKey),
     listings,
     graduationByEntity,
     stagingAvailable,

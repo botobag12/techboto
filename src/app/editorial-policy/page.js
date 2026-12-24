@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { SITE } from "@/lib/site-config";
 import PolicyPage, {
   PolicyParagraph,
   PolicySection,
@@ -27,7 +28,7 @@ export default function EditorialPolicyPage() {
     <PolicyPage
       eyebrow="Legal"
       title="Editorial Policy"
-      intro="TechBoto Smart Home publishes smart home buying guides and educational articles, alongside its brand and product directory. This page explains how that content is written, checked and corrected — and how directory tiers differ from editorial."
+      intro={SITE.fullName + " publishes " + SITE.name.toLowerCase() + " buying guides and educational articles, alongside its brand and product directory. This page explains how that content is written, checked and corrected — and how directory tiers differ from editorial."}
       effective="December 2026"
       updated="December 2026"
       toc={[
@@ -48,8 +49,7 @@ export default function EditorialPolicyPage() {
         <Link href="/blog" className={linkClass}>
           blog
         </Link>{" "}
-        explains smart home technology — what Matter, Thread, Zigbee
-        or Z-Wave is, how something works, what a specification
+        explains {SITE.name.toLowerCase()} technology — {SITE.key === "nas-storage" ? "what RAID, NVMe cache, transcoding or 10GbE means" : "what Matter, Thread, Zigbee or Z-Wave is"}, how something works, what a specification
         means. The{" "}
         <Link href="/guides" className={linkClass}>
           guides

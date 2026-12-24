@@ -1,1 +1,1 @@
-export async function GET(){return Response.json({ok:true,focus:"smart-home",version:"v1"},{headers:{"cache-control":"public, s-maxage=3600, stale-while-revalidate=86400"}});}
+import {SITE} from "@/lib/site-config";export async function GET(){return Response.json({ok:true,focus:SITE.key,version:"v1"},{headers:{"cache-control":"public, s-maxage=3600, stale-while-revalidate=86400"}});}

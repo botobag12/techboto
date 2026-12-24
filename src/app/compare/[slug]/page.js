@@ -25,6 +25,8 @@ import { formatSpecValue } from "@/lib/products/spec-values";
 import { getSanityDirectoryProfile } from "@/lib/directory/profile";
 import { compareSanityProfiles } from "@/lib/compare/sanity";
 import { sanityImageUrl } from "@/lib/sanity/images";
+import { IS_NAS_SITE } from "@/lib/site-config";
+import { NAS_CATEGORY, NAS_PRODUCT_TYPE, NAS_SPEC_DEFINITIONS, buildNasComparisonInput, getNasCompareEntry } from "@/lib/nas/catalogue";
 
 // Compare pages are user-generated (any 2–4 products can be
 // compared), so they are noindex like /search and excluded from the
@@ -69,7 +71,7 @@ export async function generateMetadata({ params }) {
       Promise.all(slugs.map((item) => getPublishedProductBySlug(item))).catch(() => []),
       Promise.all(slugs.map((item) => getSanityDirectoryProfile("product", item))),
     ]);
-    const names = slugs.map((item, i) => profiles[i]?.title ?? products[i]?.name).filter(Boolean).join(" vs ");
+    const names = slugs.map((item, i) => profiles[i]?.title ?? products[i]?.name ?? (IS_NAS_SITE ? getNasCompareEntry(item)?.product.name : null)).filter(Boolean).join(" vs ");
     if (!names) return { title: "Compare products", robots: COMPARE_ROBOTS };
     return {
       title: `Compare ${names}`,
@@ -147,6 +149,7 @@ function CompareHeader({ products, priceIndicators = [] }) {
               <span className="font-medium text-ink">Price indicator: </span>
               <Badge tone="neutral">{priceLabel}</Badge>
             </p>
+            {product.evidenceTier ? <p className="mt-2 text-xs text-muted">Seed detailed evidence — revalidation pending</p> : null}
           </article>
         );
       })}
@@ -371,6 +374,35 @@ export default async function CompareDetailPage({ params }) {
       </div>
     );
   }
+  const seedEntries = IS_NAS_SITE ? slugs.map((item) => getNasCompareEntry(item)) : [];
+  const hasAllSeed = IS_NAS_SITE && seedEntries.length === slugs.length && seedEntries.every(Boolean);
+  if (hasAllSeed) {
+    const input = buildNasComparisonInput(slugs);
+    const loadedProducts = input.products;
+    const title = loadedProducts.map((product) => product.name).join(" vs ");
+    const check = checkComparable(loadedProducts, input.productTypes, input.categories);
+    if (!check.comparable) {
+      return (<div className="mx-auto max-w-6xl px-4 py-10"><Breadcrumbs items={[...breadcrumbItems, { label: title }]} /><h1 className="mt-4 text-3xl font-bold">Compare: {title}</h1><CompareHeader products={loadedProducts} /><div className="mt-8"><EmptyState title="These products cannot be compared" description={check.reason} /></div></div>);
+    }
+    const comparison = compareProducts(input);
+    const score = scoreComparison(comparison);
+    const winner = selectComparisonWinner(comparison);
+    const priceIndicators = loadedProducts.map(() => priceIndicatorFor({ pricePosition: null }));
+    return (
+      <div className="mx-auto max-w-6xl px-4 py-10">
+        <Breadcrumbs items={[...breadcrumbItems, { label: title }]} />
+        <h1 className="mt-4 text-3xl font-bold">Compare: {title}</h1>
+        <p className="mt-2 text-sm text-muted">Seed detailed evidence — revalidation pending. Missing values are Not specified and count for nobody; price indicator is Not specified until relative pricing is revalidated.</p>
+        <CompareHeader products={loadedProducts} priceIndicators={priceIndicators} />
+        <div className="mt-10"><DifferenceSummary comparison={comparison} score={score} priceIndicators={priceIndicators} /></div>
+        <CompareStickyBar products={loadedProducts} priceIndicators={priceIndicators} />
+        <div className="mt-10"><CompareTable comparison={comparison} /></div>
+        <div className="mt-10"><PriceComparison products={loadedProducts} ranking={null} loadError={false} /></div>
+        <div className="mt-10"><FinalRecommendation products={loadedProducts} winner={winner} ranking={null} /></div>
+        <p className="mt-10 text-sm text-muted">How comparisons work is explained on the <Link href="/methodology" className="text-brand hover:underline">methodology page</Link>. Specifications come from official manufacturer sources recorded in the seed catalogue; every product page lists its sources.</p>
+      </div>
+    );
+  }
   if (hasAllProfiles) {
     // Detailed profiles (all 1,534) are the primary compare source,
     // enriched with any matching catalogue structured specs and
@@ -446,8 +478,7 @@ export default async function CompareDetailPage({ params }) {
               <h2 id="available-features-heading" className="mt-2 text-2xl font-bold">Available features compared</h2>
               <p className="mt-2 max-w-3xl text-sm text-muted">
                 Every feature recorded for at least one product, grouped by
-                what it decides. Equivalent labels such as Battery / Lock
-                battery and Connectivity / Wireless protocols are compared
+                what it decides. Equivalent labels are compared
                 as one feature. Not specified is never guessed.
               </p>
               <div className="mt-4 space-y-8">

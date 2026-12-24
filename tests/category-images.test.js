@@ -7,8 +7,8 @@ import path from "node:path";
 
 const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 
-test("category images: Smart Home only thumbnail", () => {
-  const slugs = ["smart-home"];
+test("category images: Smart Home and NAS thumbnails", () => {
+  const slugs = ["nas-storage", "smart-home"];
   assert.deepEqual(Object.keys(CATEGORY_IMAGES).sort(), slugs.sort());
   for (const slug of slugs) {
     const image = categoryImage(slug);

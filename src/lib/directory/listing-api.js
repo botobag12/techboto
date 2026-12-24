@@ -1,4 +1,4 @@
-import { SMART_HOME_TYPES } from "../smart-home.js";
+import { SITE } from "../site-config.js";
 import { loadListingDatasets } from "./listing-datasets.js";
 import {
   applyListingFilters,
@@ -29,7 +29,7 @@ export async function listingApiResponse(kind, request) {
     const params = Object.fromEntries(new URL(request.url).searchParams);
     const filters = parseListingFilters(params, {
       typeSlugs:
-        kind === "products" ? SMART_HOME_TYPES.map(([slug]) => slug) : [],
+        kind === "products" ? SITE.types.map(([slug]) => slug) : [],
       brandSlugs:
         kind === "products"
           ? dataset.brandOptions.map(([slug]) => slug)

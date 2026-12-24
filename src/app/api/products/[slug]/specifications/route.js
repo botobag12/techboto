@@ -4,6 +4,8 @@ import {
   getSpecDefinitions,
 } from "@/lib/products/queries";
 import { formatSpecValues } from "@/lib/products/spec-values";
+import { IS_NAS_SITE } from "@/lib/site-config";
+import { NAS_SPEC_DEFINITIONS, getNasProductBySlug } from "@/lib/nas/catalogue";
 
 /**
  * Product specifications for the compatibility showcase
@@ -28,7 +30,22 @@ export async function GET(_request, { params }) {
 
   let product;
   try {
-    product = await getPublishedProductBySlug(slug);
+    product = await getPublishedProductBySlug(slug).catch(() => null);
+    if (!product && IS_NAS_SITE) {
+      const seed = getNasProductBySlug(slug);
+      if (seed) {
+        return Response.json({
+          ok: true,
+          product: { slug: seed.slug, name: seed.displayName },
+          definitions: NAS_SPEC_DEFINITIONS,
+          values: seed.specDisplayValues,
+          evidenceTier: seed.evidenceTier,
+          evidenceLabel: seed.evidenceLabel,
+          verificationStatus: seed.verificationStatus,
+          revalidationPending: true,
+        });
+      }
+    }
   } catch (error) {
     console.error("product specifications product lookup failed:", error);
     return Response.json(

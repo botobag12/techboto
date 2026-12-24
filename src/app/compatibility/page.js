@@ -1,6 +1,7 @@
 import Breadcrumbs from "@/components/layout/Breadcrumbs";
 import CompatibilityChecker from "@/components/compatibility/CompatibilityChecker";
 import EmptyState from "@/components/ui/EmptyState";
+import { SITE } from "@/lib/site-config";
 import PageBanner from "@/components/PageBanner";
 import {
   getActiveCompatibilityRules,
@@ -16,7 +17,7 @@ import { compatibilityPickerListView } from "@/lib/compatibility/picker";
 export const metadata = {
   title: "Check compatibility",
   description:
-    "Check whether a smart home product will work with your home and ecosystem — Alexa, Apple Home, Google Home, SmartThings, Matter, Thread, Zigbee and Z-Wave.",
+    SITE.key==="nas-storage" ? "Check whether a NAS or storage product will work with your drives, RAID, network, media and backup plan." : "Check whether a smart home product will work with your home and ecosystem — Alexa, Apple Home, Google Home, SmartThings, Matter, Thread, Zigbee and Z-Wave.",
   robots: {
     index: false,
     follow: true,
@@ -91,8 +92,8 @@ export default async function CompatibilityPage() {
       <div>
         <PageBanner
           title="Check compatibility"
-          subtitle="Will this smart home product work with your home? Pick a product, answer a few questions about your ecosystem and setup, and we check it against verified specifications and published rules — feature by feature. No AI decides the result, and anything we cannot verify is shown as Unknown, never as compatible."
-          image="/images/banners/compatibility.webp"
+          subtitle={SITE.key==="nas-storage" ? "Will this NAS work with your drives, network, media and backup plan? Pick a product, answer a few questions, and we check verified specifications feature by feature. No AI decides the result, and anything we cannot verify is Unknown, never compatible." : "Will this smart home product work with your home? Pick a product, answer a few questions about your ecosystem and setup, and we check it against verified specifications and published rules — feature by feature. No AI decides the result, and anything we cannot verify is shown as Unknown, never as compatible."}
+          image={SITE.compatibilityBannerImage}
           imageWidth={2352}
           imageHeight={1008}
         />
@@ -115,8 +116,8 @@ export default async function CompatibilityPage() {
     <div>
       <PageBanner
         title="Check compatibility"
-        subtitle="Will this smart home product work with your home? Pick a product, answer a few questions about your ecosystem and setup, and we check it against verified specifications and published rules — feature by feature. No AI decides the result, and anything we cannot verify is shown as Unknown, never as compatible."
-        image="/images/banners/compatibility.webp"
+        subtitle={SITE.key==="nas-storage" ? "Will this NAS work with your drives, network, media and backup plan? Pick a product, answer a few questions, and we check verified specifications feature by feature. No AI decides the result, and anything we cannot verify is Unknown, never compatible." : "Will this smart home product work with your home? Pick a product, answer a few questions about your ecosystem and setup, and we check it against verified specifications and published rules — feature by feature. No AI decides the result, and anything we cannot verify is shown as Unknown, never as compatible."}
+        image={SITE.compatibilityBannerImage}
         imageWidth={2352}
         imageHeight={1008}
       />

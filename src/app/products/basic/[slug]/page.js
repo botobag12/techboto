@@ -1,5 +1,6 @@
 import { notFound, redirect } from "next/navigation";
 import BasicListingPage from "@/components/directory/BasicListingPage";
+import { SITE } from "@/lib/site-config";
 import { getBasicProductListing, getDirectoryProduct } from "@/lib/directory/service";
 
 // Approved basic listings only (Menu Atlas model): labelled,
@@ -23,7 +24,7 @@ export async function generateMetadata({ params }) {
   if (!listing) return { title: "Product not found", robots: BASIC_ROBOTS };
   const description =
     listing.summary ||
-    `Basic listing for ${listing.name} on TechBoto Smart Home. Detailed product profile coming soon.`;
+    `Basic listing for ${listing.name} on ${SITE.fullName}. Detailed product profile coming soon.`;
   return {
     title: `${listing.name} (basic listing)`,
     description,

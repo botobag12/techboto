@@ -25,8 +25,7 @@ import AdminSiteSelector from "@/components/admin/AdminSiteSelector";
 import { resolveAdminSite } from "@/lib/admin/sites";
 
 /**
- * Admin directory — the human side of the worldwide Smart Home
- * directory. Counts reconcile with the public merged listing
+ * Admin directory — the human side of the sectioned TechBoto directory. Counts reconcile with the public merged listing
  * dataset; analytics aggregates are not collected today.
  *
  * Sections: tier/quality/source/completeness/analytics status,
@@ -149,7 +148,7 @@ function CandidateActions({ candidate }) {
  * @param {Promise<object>} props.searchParams
  * @returns {Promise<import("react").ReactElement>}
  */
-async function DirectoryContent({ searchParams }) {
+async function DirectoryContent({ searchParams, site }) {
   const params = await searchParams;
   const parsed = directoryListSchema.safeParse(params);
   const filters = parsed.success
@@ -169,10 +168,10 @@ async function DirectoryContent({ searchParams }) {
   try {
     const client = getSupabaseAdminClient();
     [overview, staging, basic, graduation] = await Promise.all([
-      getDirectoryOverview(client),
-      listStagingCandidates(client, filters),
-      listBasicListings(client, { status: "basic-approved", limit: 50 }),
-      listGraduationQueue(client),
+      getDirectoryOverview(client, { siteKey: site.isAll ? "all" : site.slug }),
+      listStagingCandidates(client, { ...filters, siteKey: site.isAll ? "all" : site.slug }),
+      listBasicListings(client, { status: "basic-approved", limit: 50, siteKey: site.isAll ? "all" : site.slug }),
+      listGraduationQueue(client, { siteKey: site.isAll ? "all" : site.slug }),
     ]);
   } catch (error) {
     return (
@@ -323,7 +322,7 @@ async function DirectoryContent({ searchParams }) {
         <Card title="Catalogue completeness">
           {overview.completeness ? (
             <>
-              {countRow("Smart Home detailed brands tracked", overview.completeness.brands)}
+              {countRow(`${site.name} detailed brands tracked`, overview.completeness.brands)}
               {countRow("Brands with recorded catalogue audit", overview.completeness.audited)}
               {Object.entries(overview.completeness.byStatus).map(([status, count]) =>
                 countRow(status, count),
@@ -613,18 +612,18 @@ async function DirectoryContent({ searchParams }) {
  */
 export default async function AdminDirectoryPage({ searchParams }) {
   const site = resolveAdminSite((await searchParams)?.site);
-  const directoryLive = site.slug === "smart-home" || site.isAll;
+  const directoryLive = site.slug === "smart-home" || site.slug === "nas-storage" || site.isAll;
   return (
     <div>
       <h2 className="text-xl font-semibold text-ink">{site.name} directory</h2>
       <AdminSiteSelector currentSite={site.slug} basePath="/admin/directory" />
       {!directoryLive ? (
-        <div className="mt-6"><EmptyState title={`${site.name} directory not launched yet`} description="The same staging → basic listing → detailed profile queue will serve this subdomain. Smart Home is the live directory today; no separate admin or database is needed." /></div>
+        <div className="mt-6"><EmptyState title={`${site.name} directory not launched yet`} description="The same staging → basic listing → detailed profile queue will serve this subdomain; no separate admin or database is needed." /></div>
       ) : null}
       <div className="mt-4">
         {directoryLive ? (
           <Suspense fallback={<p className="text-sm text-muted">Loading directory queues…</p>}>
-            <DirectoryContent searchParams={searchParams} />
+            <DirectoryContent searchParams={searchParams} site={site} />
           </Suspense>
         ) : null}
       </div>

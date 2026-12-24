@@ -12,7 +12,8 @@ import {
   profilesForCategory,
 } from "@/lib/compatibility/device-profiles";
 import { buildCompatibilityHref } from "@/lib/compatibility/share";
-import { missingCompatibilityAnswers } from "@/lib/compatibility/smart-home";
+import { missingSiteCompatibilityAnswers } from "@/lib/compatibility/site-workflow";
+import { SITE } from "@/lib/site-config";
 
 /**
  * CompatibilityModal — check this product against your device
@@ -252,7 +253,7 @@ export default function CompatibilityModal({
   }
 
   const missingAnswers = workflow
-    ? missingCompatibilityAnswers(workflow, deviceSpecs)
+    ? missingSiteCompatibilityAnswers(workflow, deviceSpecs)
     : [];
   const shareHref = buildCompatibilityHref(product.slug, deviceSpecs);
   const steps = ["Your device", "Your answers", "Result"];
@@ -275,7 +276,7 @@ export default function CompatibilityModal({
           <ProductThumb image={product.image} name={product.name} />
           <span>
             Will <strong className="text-ink">{product.name}</strong> work
-            with your device?
+            with your {SITE.key === "nas-storage" ? "drives, network and setup" : "device"}?
           </span>
         </p>
 
@@ -312,7 +313,7 @@ export default function CompatibilityModal({
             </p>
             <p className="mt-1 text-sm text-muted">
               There is no compatibility check for this kind of product yet —
-              the rules cover smart home products with
+              the rules cover {SITE.name.toLowerCase()} products with
               published rules. You can still open the full checker to see
               what is covered.
             </p>
@@ -325,7 +326,7 @@ export default function CompatibilityModal({
         ) : step === "device" ? (
           <div className="mt-4">
             <h3 className="text-base font-semibold text-ink">
-              Tell us about your home
+              Tell us about your {SITE.key === "nas-storage" ? "storage setup" : "home"}
             </h3>
             {matchingProfiles.length > 0 ? (
               <ul className="mt-3 space-y-2">
@@ -350,7 +351,7 @@ export default function CompatibilityModal({
               </ul>
             ) : (
               <p className="mt-2 text-sm text-muted">
-                No saved home setups for this product type yet — answer
+                No saved {SITE.key === "nas-storage" ? "storage setups" : "home setups"} for this product type yet — answer
                 the questions manually below.
               </p>
             )}
@@ -360,18 +361,17 @@ export default function CompatibilityModal({
               className="mt-3 w-full rounded-lg border border-dashed border-line bg-surface p-3 text-left shadow-sm transition-colors hover:border-brand"
             >
               <span className="block font-semibold text-ink">
-                {Object.keys(deviceSpecs).length > 0 ? "Continue with my answers" : "Enter my home details manually"}
+                {Object.keys(deviceSpecs).length > 0 ? "Continue with my answers" : SITE.key === "nas-storage" ? "Enter my storage details manually" : "Enter my home details manually"}
               </span>
               <span className="mt-0.5 block text-sm text-muted">
-                Questions about your ecosystem, hub, wiring and home
-                setup — only what this product type needs. Your answers are kept if you close this pop-up.
+                {SITE.key === "nas-storage" ? "Questions about your drives, RAID, network, media and backup plan — only what this product type needs." : "Questions about your ecosystem, hub, wiring and home setup — only what this product type needs."} Your answers are kept if you close this pop-up.
               </span>
             </button>
           </div>
         ) : step === "answers" ? (
           <div className="mt-4">
             <h3 className="text-base font-semibold text-ink">
-              Tell us about your home
+              Tell us about your {SITE.key === "nas-storage" ? "storage setup" : "home"}
             </h3>
             <p className="mt-1 text-sm text-muted">
               {selectedProfile

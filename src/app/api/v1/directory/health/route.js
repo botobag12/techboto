@@ -3,6 +3,7 @@ import {
   QUALITY_GATE,
   enabledDiscoverySources,
 } from "@/lib/directory/config";
+import { SITE } from "@/lib/site-config";
 
 /**
  * GET /api/v1/directory/health
@@ -11,7 +12,7 @@ import {
  */
 export async function GET() {
   return Response.json({
-    directory: "smart-home",
+    directory: SITE.key,
     tiers: ["staging (private)", "basic (noindex)", "detailed (indexable)"],
     autoPublish: QUALITY_GATE.autoPublish,
     basicIndexable: QUALITY_GATE.basicIndexable,

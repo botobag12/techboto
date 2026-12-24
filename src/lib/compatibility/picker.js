@@ -1,5 +1,6 @@
 import { productCardImage } from "../products/media.js";
 import { sanityProfileCardImage } from "../sanity/images.js";
+import { SITE } from "../site-config.js";
 
 /**
  * Picker thumbnails render at 44 CSS pixels. Sanity card images are
@@ -105,9 +106,9 @@ export function compatibilitySanityProductView(profile) {
     name: profile.title,
     slug: profile.slug,
     model: profile.modelNumber ?? null,
-    category_id: "smart-home",
-    product_type_id: profile.productTypeSlug ?? "home-automation-device",
-    productTypeSlug: profile.productTypeSlug ?? "home-automation-device",
+    category_id: SITE.categorySlug,
+    product_type_id: profile.productTypeSlug ?? SITE.types[0][0],
+    productTypeSlug: profile.productTypeSlug ?? SITE.types[0][0],
     brandName: profile.brandSlug ? profile.brandSlug.replace(/-/g, " ") : null,
     brandSlug: profile.brandSlug ?? null,
     source: "sanity",

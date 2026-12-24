@@ -6,6 +6,8 @@ import { sanityImageUrl } from "@/lib/sanity/images";
 import { productImageObjectPosition } from "@/lib/products/media";
 import CompatibilityModal from "@/components/compatibility/CompatibilityModal";
 import { getSmartHomeWorkflow } from "@/lib/compatibility/smart-home";
+import { getNasStorageWorkflow } from "@/lib/compatibility/nas-storage";
+import { SITE, IS_NAS_SITE } from "@/lib/site-config";
 
 /**
  * Detailed product page for a published Sanity productProfile that
@@ -114,8 +116,8 @@ export default function SanityProductProfilePage({ profile }) {
           <div className="mt-6">
             <CompatibilityModal
               product={{ slug: profile.slug, name: profile.title, image: imageSrc ? { src: imageSrc, alt: profile.featuredImage?.alt || profile.title } : null }}
-              categoryId="smart-home"
-              workflow={getSmartHomeWorkflow(profile.productTypeSlug)}
+              categoryId={SITE.categorySlug}
+              workflow={IS_NAS_SITE ? getNasStorageWorkflow(profile.productTypeSlug) : getSmartHomeWorkflow(profile.productTypeSlug)}
               deviceProfiles={[]}
               rulesExist
             />
@@ -124,7 +126,7 @@ export default function SanityProductProfilePage({ profile }) {
             Compatibility notes below explain requirements and limits. Where
             structured compatibility information is missing, TechBoto keeps the
             result Unknown rather than assuming this product will work in your
-            home.
+            {IS_NAS_SITE ? "setup." : "home."}
           </p>
         </div>
       </div>

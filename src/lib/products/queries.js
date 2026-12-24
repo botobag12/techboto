@@ -1,5 +1,6 @@
 import { getSupabasePublicClient } from "@/lib/supabase/public";
 import { fetchPrimaryMedia } from "./media";
+import { SITE } from "../site-config.js";
 
 /**
  * Server-side product catalogue reads (Supabase).
@@ -157,16 +158,16 @@ const SPEC_DEFINITION_COLUMNS =
   "id, product_type_id, key, label, area, data_type, unit, enum_values, " +
   "list_element_type, is_comparable, is_key_spec, higher_is_better, " +
   "difference_threshold_pct, display_order, help_text";
-export const FOCUS_CATEGORY_SLUG = "smart-home";
-let smartHomeCategoryIdPromise = null;
+export const FOCUS_CATEGORY_SLUG = SITE.categorySlug;
+let focusCategoryIdPromise = null;
 async function getSmartHomeCategoryId(supabase) {
-  if (!smartHomeCategoryIdPromise) {
-    smartHomeCategoryIdPromise = supabase.from("categories").select("id")
+  if (!focusCategoryIdPromise) {
+    focusCategoryIdPromise = supabase.from("categories").select("id")
       .eq("slug", FOCUS_CATEGORY_SLUG).eq("is_active", true).maybeSingle()
       .then(({data,error})=>{ if(error) throw error; return data?.id ?? null; })
-      .catch((e)=>{ smartHomeCategoryIdPromise=null; throw e; });
+      .catch((e)=>{ focusCategoryIdPromise=null; throw e; });
   }
-  return smartHomeCategoryIdPromise;
+  return focusCategoryIdPromise;
 }
 const PRODUCT_COLUMNS =
   "id, category_id, product_type_id, brand_id, name, model, slug, tagline, " +
@@ -602,6 +603,7 @@ export async function getBrandProfileExtras(slug) {
  * @returns {Promise<Map<string, Array<object>>>} productId -> spec rows with `key`
  */
 export async function getPublishedProductFacetSpecs({ strict = false } = {}) {
+  if (SITE.key !== "smart-home") return new Map();
   try {
     const supabase = getSupabasePublicClient();
     const { data, error } = await supabase

@@ -3,6 +3,8 @@ import { facetsFromSpecs, matchesListingFilters, parseListingFilters } from "@/l
 import { productSummary, matchesSmartHome } from "@/lib/smart-home";
 import { sanityProfileCardImage } from "@/lib/sanity/images";
 import { listBasicProductListings, listSanityProductProfiles, mergeBasicListings } from "@/lib/directory/service";
+import { SITE, IS_NAS_SITE } from "@/lib/site-config";
+import { NAS_PRODUCT_SEARCH_SUMMARIES } from "@/lib/nas/catalogue";
 
 /**
  * GET /api/v1/directory/products?q=&type=&brand=&protocol=&ecosystem=&price=&availability=&tier=&sort=&limit=&offset=&includeBasic=
@@ -25,8 +27,8 @@ export async function GET(req) {
     const offset = Math.max(0, Number(url.searchParams.get("offset")) || 0);
     const includeBasic = url.searchParams.get("includeBasic") !== "false";
     const filters = parseListingFilters(Object.fromEntries(url.searchParams));
-    const category = await getCategoryBySlug("smart-home");
-    const types = category ? await getProductTypes(category.id) : [];
+    const category = await getCategoryBySlug(SITE.categorySlug).catch(() => null);
+    const types = category ? await getProductTypes(category.id).catch(() => []) : SITE.types.map(([slug,name])=>({id:slug,slug,name}));
     const typeRow = types.find((t) => t.slug === type);
     const [products, sanityProfiles, basicListings, facetSpecs] = await Promise.all([
       category
@@ -35,11 +37,11 @@ export async function GET(req) {
             productTypeId: typeRow?.id,
             limit: 2000,
             sort: "name-asc",
-          })
+          }).catch(() => [])
         : [],
       listSanityProductProfiles({ brandSlug: brand || null }).catch(() => []),
-      includeBasic ? listBasicProductListings() : [],
-      getPublishedProductFacetSpecs(),
+      includeBasic ? listBasicProductListings().catch(() => []) : [],
+      getPublishedProductFacetSpecs().catch(() => new Map()),
     ]);
     const profileBySlug = new Map(sanityProfiles.map((p) => [p.slug, p]));
     let filtered = products;
@@ -98,6 +100,17 @@ export async function GET(req) {
         countriesAvailable: profile.countriesAvailable ?? [],
         lastVerifiedAt: null,
       });
+    }
+    if (IS_NAS_SITE) {
+      const seen = new Set(joined.map((entry) => entry.slug));
+      const needleSeed = q.trim().toLowerCase();
+      for (const seed of NAS_PRODUCT_SEARCH_SUMMARIES) {
+        if (seen.has(seed.slug)) continue;
+        if (brand && seed.brandSlug !== brand) continue;
+        if (type && seed.productTypeSlug !== type) continue;
+        if (needleSeed && !seed.searchText.toLowerCase().includes(needleSeed)) continue;
+        joined.push({ ...seed, brandName: seed.brand, typeSlug: seed.productTypeSlug, summary: seed.description, ecosystems: [], protocols: [], countriesAvailable: [], indexable: true });
+      }
     }
     const needle = q.trim().toLowerCase();
     const filteredBasic = basicListings.filter((basic) => {

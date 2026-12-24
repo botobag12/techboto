@@ -39,6 +39,7 @@
  * new key; no existing key changes meaning.
  */
 import { listingVisibility } from "./staging.js";
+import { SITE } from "../site-config.js";
 
 const SLUG_PATTERN = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const VERDICT_STANCES = new Set([
@@ -672,7 +673,7 @@ export function directorySitemapEntries(joinedList, siteUrl) {
  * @param {Array} [input.fallbackTypes]
  * @returns {object[]}
  */
-export function joinCategories({ sanityCategories = [], fallbackTypes = [] } = {}) {
+export function joinCategories({ sanityCategories = [], fallbackTypes = [], categorySlug = SITE.categorySlug } = {}) {
   const bySlug = new Map();
   for (const [slug, name, description] of fallbackTypes) {
     bySlug.set(slug, {
@@ -704,7 +705,7 @@ export function joinCategories({ sanityCategories = [], fallbackTypes = [] } = {
       lastVerifiedAt: null,
       sources: [],
       source: "taxonomy-seed",
-      href: `/categories/smart-home?type=${slug}`,
+      href: `/categories/${categorySlug}?type=${slug}`,
     });
   }
   for (const category of sanityCategories ?? []) {
@@ -745,7 +746,7 @@ export function joinCategories({ sanityCategories = [], fallbackTypes = [] } = {
       lastVerifiedAt: verification.lastVerifiedAt,
       sources: mergeSources(category.sources),
       source: "sanity",
-      href: `/categories/smart-home?type=${category.slug}`,
+      href: `/categories/${categorySlug}?type=${category.slug}`,
     });
   }
   return [...bySlug.values()].sort(

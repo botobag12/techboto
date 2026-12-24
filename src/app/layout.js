@@ -3,23 +3,22 @@ import Footer from "@/components/layout/Footer";
 import { CompareProvider } from "@/components/compare/CompareContext";
 import CompareTray from "@/components/compare/CompareTray";
 import { SITE_URL, DEFAULT_OG_IMAGE } from "@/lib/site";
+import { SITE } from "@/lib/site-config";
 import "./globals.css";
 
 export const metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "TechBoto Smart Home — Smart home information centre",
-    template: "%s | TechBoto Smart Home",
+    default: SITE.homeTitle,
+    template: `%s | ${SITE.fullName}`,
   },
-  description:
-    "Discover smart home brands and products worldwide, compare specifications, and check compatibility with the home you already have.",
+  description: SITE.description,
   openGraph: {
     type: "website",
-    siteName: "TechBoto Smart Home",
+    siteName: SITE.fullName,
     url: SITE_URL,
-    title: "TechBoto Smart Home — Smart home information centre",
-    description:
-      "Discover smart home brands and products worldwide, compare specifications, and check compatibility with the home you already have.",
+    title: SITE.homeTitle,
+    description: SITE.description,
     images: [DEFAULT_OG_IMAGE],
   },
   robots: {

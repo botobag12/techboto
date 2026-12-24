@@ -2,7 +2,9 @@
  * Canonical site URL for SEO (metadataBase, canonicals, sitemap,
  * JSON-LD). The www host is canonical — never the bare domain.
  */
-export const SITE_URL = "https://www.techboto.com";
+import { SITE } from "./site-config.js";
+
+export const SITE_URL = SITE.canonicalUrl;
 
 /**
  * Default Open Graph image — the logo lockup (mark + wordmark +

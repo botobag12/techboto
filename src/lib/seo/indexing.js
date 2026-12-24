@@ -9,10 +9,9 @@
  * robots meta tag per request on non-production hosts.
  */
 
-export const PRODUCTION_HOSTS = new Set([
-  "www.techboto.com",
-  "techboto.com",
-]);
+import { SITE, getSiteConfig } from "../site-config.js";
+
+export const PRODUCTION_HOSTS = new Set(SITE.productionHosts);
 
 export const PREVIEW_ROBOTS_DIRECTIVE = "noindex, nofollow";
 
@@ -41,8 +40,9 @@ export function normalizeHost(value) {
  * @param {string | null | undefined} value - Raw host header value.
  * @returns {boolean} True only for www and apex production hosts.
  */
-export function isProductionHost(value) {
-  return PRODUCTION_HOSTS.has(normalizeHost(value));
+export function isProductionHost(value, siteKey) {
+  const hosts = siteKey ? getSiteConfig(siteKey).productionHosts : SITE.productionHosts;
+  return hosts.includes(normalizeHost(value));
 }
 
 /**
@@ -50,8 +50,8 @@ export function isProductionHost(value) {
  * @param {string | null | undefined} value - Raw host header value.
  * @returns {boolean} True for workers.dev, localhost and unknown hosts.
  */
-export function shouldNoindexHost(value) {
-  return !isProductionHost(value);
+export function shouldNoindexHost(value, siteKey) {
+  return !isProductionHost(value, siteKey);
 }
 
 /**
@@ -75,7 +75,7 @@ export function getRequestHost(headers) {
 export function robotsTxtForHost(value) {
   if (shouldNoindexHost(value)) {
     return [
-      "# TechBoto preview host. Production is https://www.techboto.com.",
+      `# TechBoto preview host. Production is ${SITE.canonicalUrl}.`,
       "User-agent: *",
       "Disallow: /",
       "",
@@ -92,7 +92,7 @@ export function robotsTxtForHost(value) {
     "Disallow: /design-system",
     "Disallow: /studio",
     "",
-    "Sitemap: https://www.techboto.com/sitemap.xml",
+    `Sitemap: ${SITE.canonicalUrl}/sitemap.xml`,
     "",
   ].join("\n");
 }
@@ -112,7 +112,7 @@ export function robotsRouteForHost(value) {
       allow: "/",
       disallow: ["/admin", "/design-system", "/studio"],
     },
-    sitemap: "https://www.techboto.com/sitemap.xml",
+    sitemap: `${SITE.canonicalUrl}/sitemap.xml`,
   };
 }
 

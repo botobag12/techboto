@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { SITE } from "@/lib/site-config";
 import PolicyPage, {
   PolicyParagraph,
   PolicySection,
@@ -57,8 +58,8 @@ export default function PrivacyPolicyPage() {
     >
       <PolicySection id="introduction">1. Introduction</PolicySection>
       <PolicyParagraph>
-        This policy covers the TechBoto Smart Home website — an
-        independent smart home information centre and directory of
+        This policy covers the {SITE.fullName} website — an
+        independent {SITE.name.toLowerCase()} information centre and directory of
         brands and products, with comparisons and compatibility
         tools. It applies to everyone who visits or interacts with
         the site, whether or not they have an account. TechBoto is
