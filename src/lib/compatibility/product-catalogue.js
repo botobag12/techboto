@@ -52,6 +52,7 @@ export function mergeCompatibilityProducts(catalogueProducts, sanityProfiles, se
  */
 async function loadCompatibilityCatalogueUncached({ requireSanity = false, siteKey = SITE.key } = {}) {
   const site = getSiteConfig(siteKey);
+  if (site.key === "nas-storage") return mergeCompatibilityProducts([], [], NAS_COMPATIBILITY_PRODUCTS);
   const [catalogueProducts, sanityProfiles] = await Promise.all([
     site.key === SITE.key ? getCompatibilityProducts().catch((error) => {
       if (site.key === "nas-storage") return [];
@@ -84,7 +85,7 @@ function loadCompatibilityCatalogueCached(siteKey) {
   const site = getSiteConfig(siteKey);
   return unstable_cache(
     () => loadCompatibilityCatalogueUncached({ requireSanity: true, siteKey: site.key }),
-    [`${site.cachePrefix}-compatibility-products-merged-v2`],
+    [`${site.cachePrefix}-compatibility-products-merged-v3`],
     {
       revalidate: 86400,
       tags: [
@@ -153,7 +154,7 @@ function loadCompatibilityIndexCached(siteKey) {
   const site = getSiteConfig(siteKey);
   return unstable_cache(
     async () => indexPayload(await loadCompatibilityCatalogue(site.key)),
-    [`${site.cachePrefix}-compatibility-products-index-v2`],
+    [`${site.cachePrefix}-compatibility-products-index-v3`],
     {
       revalidate: 86400,
       tags: [

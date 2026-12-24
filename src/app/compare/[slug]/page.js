@@ -24,6 +24,7 @@ import { productCardImage, productImageObjectPosition } from "@/lib/products/med
 import { formatSpecValue } from "@/lib/products/spec-values";
 import { getSanityDirectoryProfile } from "@/lib/directory/profile";
 import { compareSanityProfiles } from "@/lib/compare/sanity";
+import { compareNasStorageProfiles } from "@/lib/compare/nas-storage";
 import { sanityImageUrl } from "@/lib/sanity/images";
 import { IS_NAS_SITE } from "@/lib/site-config";
 import { NAS_CATEGORY, NAS_PRODUCT_TYPE, NAS_SPEC_DEFINITIONS, buildNasComparisonInput, getNasCompareEntry } from "@/lib/nas/catalogue";
@@ -149,7 +150,7 @@ function CompareHeader({ products, priceIndicators = [] }) {
               <span className="font-medium text-ink">Price indicator: </span>
               <Badge tone="neutral">{priceLabel}</Badge>
             </p>
-            {product.evidenceTier ? <p className="mt-2 text-xs text-muted">Seed detailed evidence — revalidation pending</p> : null}
+            {product.evidenceTier ? <p className="mt-2 text-xs text-muted">Detailed Batch 1 profile — official sources checked</p> : null}
           </article>
         );
       })}
@@ -346,15 +347,17 @@ export default async function CompareDetailPage({ params }) {
 
   let products = [];
   let loadError = false;
-  const [catalogueResult, profiles] = await Promise.all([
-    Promise.all(slugs.map((item) => getPublishedProductBySlug(item)))
-      .then((rows) => ({ rows, error: false }))
-      .catch(() => ({ rows: [], error: true })),
-    Promise.all(slugs.map((item) => getSanityDirectoryProfile("product", item))),
-  ]);
+  const [catalogueResult, profiles] = IS_NAS_SITE
+    ? [{ rows: [], error: false }, []]
+    : await Promise.all([
+        Promise.all(slugs.map((item) => getPublishedProductBySlug(item)))
+          .then((rows) => ({ rows, error: false }))
+          .catch(() => ({ rows: [], error: true })),
+        Promise.all(slugs.map((item) => getSanityDirectoryProfile("product", item))),
+      ]);
   products = catalogueResult.rows;
   loadError = catalogueResult.error;
-  const hasAllProfiles = profiles.every(Boolean);
+  const hasAllProfiles = !IS_NAS_SITE && profiles.length === slugs.length && profiles.every(Boolean);
 
   const breadcrumbItems = [
     { label: "Home", href: "/" },
@@ -376,30 +379,54 @@ export default async function CompareDetailPage({ params }) {
   }
   const seedEntries = IS_NAS_SITE ? slugs.map((item) => getNasCompareEntry(item)) : [];
   const hasAllSeed = IS_NAS_SITE && seedEntries.length === slugs.length && seedEntries.every(Boolean);
+  if (IS_NAS_SITE && !hasAllSeed) notFound();
   if (hasAllSeed) {
-    const input = buildNasComparisonInput(slugs);
-    const loadedProducts = input.products;
+    const loadedProducts = seedEntries.map((entry) => entry.product);
     const title = loadedProducts.map((product) => product.name).join(" vs ");
-    const check = checkComparable(loadedProducts, input.productTypes, input.categories);
-    if (!check.comparable) {
-      return (<div className="mx-auto max-w-6xl px-4 py-10"><Breadcrumbs items={[...breadcrumbItems, { label: title }]} /><h1 className="mt-4 text-3xl font-bold">Compare: {title}</h1><CompareHeader products={loadedProducts} /><div className="mt-8"><EmptyState title="These products cannot be compared" description={check.reason} /></div></div>);
+    const result = compareNasStorageProfiles(loadedProducts);
+    if (!result.comparable) {
+      return (<div className="mx-auto max-w-6xl px-4 py-10"><Breadcrumbs items={[...breadcrumbItems, { label: title }]} /><h1 className="mt-4 text-3xl font-bold">Compare: {title}</h1><CompareHeader products={loadedProducts} priceIndicators={result.priceIndicators} /><div className="mt-8"><EmptyState title="These products cannot be compared" description={result.reason} /></div></div>);
     }
-    const comparison = compareProducts(input);
-    const score = scoreComparison(comparison);
-    const winner = selectComparisonWinner(comparison);
-    const priceIndicators = loadedProducts.map(() => priceIndicatorFor({ pricePosition: null }));
     return (
       <div className="mx-auto max-w-6xl px-4 py-10">
         <Breadcrumbs items={[...breadcrumbItems, { label: title }]} />
         <h1 className="mt-4 text-3xl font-bold">Compare: {title}</h1>
-        <p className="mt-2 text-sm text-muted">Seed detailed evidence — revalidation pending. Missing values are Not specified and count for nobody; price indicator is Not specified until relative pricing is revalidated.</p>
-        <CompareHeader products={loadedProducts} priceIndicators={priceIndicators} />
-        <div className="mt-10"><DifferenceSummary comparison={comparison} score={score} priceIndicators={priceIndicators} /></div>
-        <CompareStickyBar products={loadedProducts} priceIndicators={priceIndicators} />
-        <div className="mt-10"><CompareTable comparison={comparison} /></div>
-        <div className="mt-10"><PriceComparison products={loadedProducts} ranking={null} loadError={false} /></div>
-        <div className="mt-10"><FinalRecommendation products={loadedProducts} winner={winner} ranking={null} /></div>
-        <p className="mt-10 text-sm text-muted">How comparisons work is explained on the <Link href="/methodology" className="text-brand hover:underline">methodology page</Link>. Specifications come from official manufacturer sources recorded in the seed catalogue; every product page lists its sources.</p>
+        <p className="mt-2 text-sm text-muted">Detailed Batch 1 profiles from official manufacturer sources. Available features first; unspecified values are listed separately and count for nobody. Price indicators are relative only.</p>
+        <CompareHeader products={loadedProducts} priceIndicators={result.priceIndicators} />
+        <section aria-labelledby="compare-summary-heading" className="mt-8 rounded-lg border border-line bg-surface px-4 py-4">
+          <p className="eyebrow">Verdict</p>
+          <h2 id="compare-summary-heading" className="mt-2 text-2xl font-bold">Our pick: {result.pick.title}</h2>
+          <p className="mt-2 max-w-3xl text-muted">We would choose it because {result.pickReasons.join("; ")}.</p>
+          <p className="mt-3 max-w-3xl text-sm text-muted"><strong className="text-ink">{result.summary.availableFeatures} available features compared</strong> ({result.summary.fullySpecified} specified for every product, {result.summary.partiallySpecified} recorded for some but not others, {result.summary.differences} clear differences). {result.summary.unspecifiedCells} values remain Not specified. Price never decides our pick.</p>
+        </section>
+        {result.keyDifferences.length ? (
+          <section aria-labelledby="key-differences-heading" className="mt-10">
+            <p className="eyebrow">Start here</p>
+            <h2 id="key-differences-heading" className="mt-2 text-2xl font-bold">Key differences</h2>
+            <div className="mt-4"><SanityCompareTable profiles={loadedProducts} rows={result.keyDifferences} caption="Key recorded differences" /></div>
+          </section>
+        ) : null}
+        <section aria-labelledby="available-features-heading" className="mt-10">
+          <p className="eyebrow">Complete record</p>
+          <h2 id="available-features-heading" className="mt-2 text-2xl font-bold">Available features compared</h2>
+          <div className="mt-4 space-y-8">
+            {result.groups.map(({ group, rows }) => (
+              <div key={group}>
+                <h3 className="mb-3 text-lg font-semibold text-ink">{group}</h3>
+                <SanityCompareTable profiles={loadedProducts} rows={rows} caption={`${group} compared`} />
+              </div>
+            ))}
+          </div>
+        </section>
+        <section aria-labelledby="unspecified-heading" className="mt-10 rounded-lg border border-line bg-surface px-4 py-4">
+          <h2 id="unspecified-heading" className="text-xl font-bold">Unspecified values</h2>
+          <ul className="mt-3 space-y-2 text-sm">
+            {result.summary.unspecifiedBySlug.map((entry) => (
+              <li key={entry.slug}><span className="font-medium text-ink">{entry.title}: </span><span className="text-muted">{entry.labels.length ? entry.labels.join(", ") : "Nothing unspecified"}</span></li>
+            ))}
+          </ul>
+        </section>
+        <p className="mt-10 text-sm text-muted">How comparisons work is explained on the <Link href="/methodology" className="text-brand hover:underline">methodology page</Link>. Every product page lists its official sources.</p>
       </div>
     );
   }

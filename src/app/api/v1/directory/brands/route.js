@@ -25,6 +25,13 @@ export async function GET(req) {
     const offset = Math.max(0, Number(url.searchParams.get("offset")) || 0);
     const includeBasic = url.searchParams.get("includeBasic") !== "false";
     const filters = parseListingFilters(Object.fromEntries(url.searchParams));
+    if (IS_NAS_SITE) {
+      const rows = NAS_BRAND_SEARCH_SUMMARIES
+        .map((seed) => ({ ...seed, indexable: true, summary: seed.description, ecosystems: [], countriesServed: [] }))
+        .filter((entry) => matchesListingFilters({ name: entry.name, slug: entry.slug, tier: "detailed", brandSlug: entry.slug, brandName: entry.name, protocols: [], ecosystems: [], pricePosition: null, countries: [], productCount: entry.productCount, searchText: entry.searchText }, filters))
+        .sort((a, b) => filters.sort === "name-desc" ? b.name.localeCompare(a.name) : filters.sort === "products-desc" ? b.productCount - a.productCount || a.name.localeCompare(b.name) : a.name.localeCompare(b.name));
+      return Response.json({ brands: rows.slice(offset, offset + limit), hasMore: rows.length > offset + limit });
+    }
     const category = await getCategoryBySlug(SITE.categorySlug).catch(() => null);
     const [brands, products, sanityProfiles, basicListings] = await Promise.all([
       getBrands().catch(() => []),

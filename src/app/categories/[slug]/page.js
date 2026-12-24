@@ -105,12 +105,14 @@ async function CategoryProducts({ category, searchParams }) {
   const basePath = `/categories/${category.slug}`;
 
   let productTypes = [];
-  try {
-    productTypes = await getProductTypes(category.id);
-  } catch {
-    productTypes = [];
+  if (!IS_NAS_SITE) {
+    try {
+      productTypes = await getProductTypes(category.id);
+    } catch {
+      productTypes = [];
+    }
   }
-  if (IS_NAS_SITE && productTypes.length === 0) {
+  if (IS_NAS_SITE) {
     productTypes = SITE.types.map(([slug, name, description], index) => ({
       id: slug, slug, name, description, category_id: SITE.categorySlug, sort_order: index,
     }));
@@ -124,18 +126,7 @@ async function CategoryProducts({ category, searchParams }) {
   let productsError = false;
   try {
     if (IS_NAS_SITE) {
-      const catalogueProducts = await getPublishedProducts({
-        categoryId: category.id,
-        productTypeId: activeType && activeType.id !== activeType.slug ? activeType.id : undefined,
-        sort,
-        limit: 1000,
-        offset: 0,
-      }).catch(() => []);
-      const bySlug = new Map(catalogueProducts.map((product) => [product.slug, product]));
-      for (const seed of NAS_SEED_PRODUCTS) {
-        if (!bySlug.has(seed.slug)) bySlug.set(seed.slug, seed);
-      }
-      let merged = [...bySlug.values()];
+      let merged = [...NAS_SEED_PRODUCTS];
       if (activeType) {
         merged = merged.filter((product) =>
           product.productTypeSlug === activeType.slug ||
@@ -167,9 +158,11 @@ async function CategoryProducts({ category, searchParams }) {
     total = 0;
     productsError = true;
   }
-  const cardProfiles = await listSanityProductProfiles({
-    slugs: products.map((product) => product.slug),
-  }).catch(() => []);
+  const cardProfiles = IS_NAS_SITE
+    ? products.map((product) => product.profile).filter(Boolean)
+    : await listSanityProductProfiles({
+        slugs: products.map((product) => product.slug),
+      }).catch(() => []);
   const profileBySlug = new Map(cardProfiles.map((profile) => [profile.slug, profile]));
   const totalPages = Math.max(1, Math.ceil(total / PAGE_SIZE));
 

@@ -278,13 +278,16 @@ export async function getBasicProductListing(slug, siteKey = SITE.key) {
 
 export async function getDirectoryBrand(slug) {
   if (!isValidSlug(slug)) return null;
-  const [supabaseBrand, extras, sanityProfile, basicListing] = await Promise.all([
-    getBrandBySlug(slug).catch(() => null),
-    getBrandProfileExtras(slug).catch(() => null),
-    fetchSanityProfile(buildBrandProfileQuery, slug),
-    fetchBasicListing("brand", slug),
-  ]);
   const seedBrand = SITE.key === "nas-storage" ? getNasBrandBySlug(slug) : null;
+  if (SITE.key === "nas-storage" && !seedBrand) return null;
+  const [supabaseBrand, extras, sanityProfile, basicListing] = SITE.key === "nas-storage"
+    ? [null, null, null, null]
+    : await Promise.all([
+        getBrandBySlug(slug).catch(() => null),
+        getBrandProfileExtras(slug).catch(() => null),
+        fetchSanityProfile(buildBrandProfileQuery, slug),
+        fetchBasicListing("brand", slug),
+      ]);
   const brand = supabaseBrand ? { ...supabaseBrand, ...(extras ?? {}) } : seedBrand;
   const catalogueProducts = brand && !seedBrand
     ? await getPublishedProducts({ brandId: brand.id, limit: 100, sort: "name-asc" }).catch(() => [])
@@ -313,19 +316,22 @@ export async function getDirectoryBrand(slug) {
     evidenceTier: seedBrand.evidenceTier,
     evidenceLabel: seedBrand.evidenceLabel,
     verificationStatus: seedBrand.verificationStatus,
-    revalidationPending: true,
-    provenance: { ...joined.provenance, nasSeed: true },
+    revalidationPending: false,
+    provenance: { ...joined.provenance, nasBatch1: true },
   } : joined;
 }
 
 export async function getDirectoryProduct(slug, { deviceSpecs = null } = {}) {
   if (!isValidSlug(slug)) return null;
-  const [supabaseProduct, sanityProfile, basicListing] = await Promise.all([
-    getPublishedProductBySlug(slug).catch(() => null),
-    fetchSanityProfile(buildProductProfileQuery, slug),
-    fetchBasicListing("product", slug),
-  ]);
   const seedProduct = SITE.key === "nas-storage" ? getNasProductBySlug(slug) : null;
+  if (SITE.key === "nas-storage" && !seedProduct) return null;
+  const [supabaseProduct, sanityProfile, basicListing] = SITE.key === "nas-storage"
+    ? [null, null, null]
+    : await Promise.all([
+        getPublishedProductBySlug(slug).catch(() => null),
+        fetchSanityProfile(buildProductProfileQuery, slug),
+        fetchBasicListing("product", slug),
+      ]);
   if (!supabaseProduct && !sanityProfile && !basicListing && !seedProduct) return null;
 
   let specs = [];
@@ -399,9 +405,9 @@ export async function getDirectoryProduct(slug, { deviceSpecs = null } = {}) {
     evidenceTier: seedProduct.evidenceTier,
     evidenceLabel: seedProduct.evidenceLabel,
     verificationStatus: seedProduct.verificationStatus,
-    revalidationPending: true,
-    pricePosition: null,
-    provenance: { ...joined.provenance, nasSeed: true },
+    revalidationPending: false,
+    pricePosition: seedProduct.pricePosition,
+    provenance: { ...joined.provenance, nasBatch1: true },
   } : joined;
 }
 

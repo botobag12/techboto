@@ -27,6 +27,15 @@ export async function GET(req) {
     const offset = Math.max(0, Number(url.searchParams.get("offset")) || 0);
     const includeBasic = url.searchParams.get("includeBasic") !== "false";
     const filters = parseListingFilters(Object.fromEntries(url.searchParams));
+    if (IS_NAS_SITE) {
+      const needle = q.trim().toLowerCase();
+      const rows = NAS_PRODUCT_SEARCH_SUMMARIES
+        .filter((seed) => (!brand || seed.brandSlug === brand) && (!type || seed.productTypeSlug === type) && (!needle || seed.searchText.toLowerCase().includes(needle)))
+        .map((seed) => ({ ...seed, brandName: seed.brand, typeSlug: seed.productTypeSlug, summary: seed.description, ecosystems: [], protocols: [], countriesAvailable: [], indexable: true }))
+        .filter((entry) => matchesListingFilters({ name: entry.name, slug: entry.slug, tier: "detailed", brandSlug: entry.brandSlug, brandName: entry.brandName, typeSlug: entry.typeSlug, protocols: [], ecosystems: [], pricePosition: entry.pricePosition, countries: [], searchText: entry.searchText }, { ...filters, q: "", brand: "", type: "" }))
+        .sort((a, b) => filters.sort === "name-desc" ? b.name.localeCompare(a.name) : a.name.localeCompare(b.name));
+      return Response.json({ products: rows.slice(offset, offset + limit), hasMore: rows.length > offset + limit });
+    }
     const category = await getCategoryBySlug(SITE.categorySlug).catch(() => null);
     const types = category ? await getProductTypes(category.id).catch(() => []) : SITE.types.map(([slug,name])=>({id:slug,slug,name}));
     const typeRow = types.find((t) => t.slug === type);

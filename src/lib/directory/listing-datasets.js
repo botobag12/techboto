@@ -20,7 +20,7 @@ import {
   buildProductListingRows,
 } from "./listing-rows.js";
 import { SITE, getSiteConfig } from "../site-config.js";
-import { NAS_SEED_BRANDS, NAS_SEED_PRODUCTS } from "../nas/catalogue.js";
+import { NAS_SEED_BRANDS, NAS_SEED_PRODUCTS, buildNasListingDatasets } from "../nas/catalogue.js";
 
 /**
  * The merged /products + /brands listing datasets, built once and
@@ -49,6 +49,10 @@ import { NAS_SEED_BRANDS, NAS_SEED_PRODUCTS } from "../nas/catalogue.js";
  */
 async function loadListingDatasetsUncached({ requireComplete = false, siteKey = SITE.key } = {}) {
   const site = getSiteConfig(siteKey);
+  // NAS Batch 1 is the complete preview catalogue. Do not merge
+  // Supabase/Sanity/basic rows here: that could leak Smart Home or
+  // legacy NAS records and break the approved 156/10 counts.
+  if (site.key === "nas-storage") return buildNasListingDatasets();
   const category = await getCategoryBySlug(site.categorySlug).catch((error) => {
     if (requireComplete) throw error;
     return null;
@@ -204,7 +208,7 @@ function loadListingDatasetsCached(siteKey) {
   const site = getSiteConfig(siteKey);
   return unstable_cache(
     () => loadListingDatasetsUncached({ requireComplete: true, siteKey: site.key }),
-    [`${site.cachePrefix}-directory-listings-merged-v2`],
+    [`${site.cachePrefix}-directory-listings-merged-v3`],
     {
       revalidate: 86400,
       tags: [

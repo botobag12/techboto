@@ -1,63 +1,34 @@
-import {
-  NAS_SEED_CATEGORY,
-  NAS_SEED_PRODUCT_TYPE,
-  NAS_SEED_RECORDS,
-  NAS_SEED_SPEC_DEFINITIONS,
-} from "./seed-data.js";
+import { NAS_SEED_CATEGORY } from "./seed-data.js";
+import { NAS_BATCH1_A_BRANDS, NAS_BATCH1_A_PRODUCTS } from "./batch1-a.js";
+import { NAS_BATCH1_B_BRANDS, NAS_BATCH1_B_PRODUCTS } from "./batch1-b.js";
+import { NAS_BATCH1_C_BRANDS, NAS_BATCH1_C_PRODUCTS } from "./batch1-c.js";
 import {
   buildBrandListingRows,
   buildProductListingRows,
 } from "../directory/listing-rows.js";
 import { mediaDisplay, mediaProvenanceText } from "../products/media.js";
-import { formatSpecValue } from "../products/spec-values.js";
 import { getKeyFeatures } from "../products/key-features.js";
 import { searchCatalogue } from "../search/catalogue-search.js";
+import { NAS_TYPES } from "../site-config.js";
 
 /**
- * NAS seed catalogue — the 16 manufacturer-sourced NAS devices
- * (8 brands × 2, all `nas-device` in `nas-storage`) from
- * supabase/seed/products/nas-storage/, bundled as plain data in
- * ./seed-data.js so a Worker can serve them with no filesystem,
- * database or network access at runtime.
- *
- * Honest tier: these are detailed seed profiles — every spec and
- * image carries its manufacturer source — but they have not been
- * revalidated since the seed was researched (sources accessed
- * 2026-12-10). Every export therefore says so: `tier: "detailed"`
- * only because the shared listing filters know just
- * detailed/basic, alongside `evidenceTier: "seed-detailed"`,
- * `verificationStatus: "pending"` and `revalidationPending: true`.
- * Nothing here claims "verified", a verdict, a rating, a country
- * availability, a protocol/ecosystem or a brand logo that the seed
- * does not record; missing specs stay missing (never guessed).
- *
- * Exact prices are backend-only and are not in this module or in
- * ./seed-data.js at all — see ./backend-prices.js, which public
- * code must never import. The seed records no relative
- * price_position either, so every public `pricePosition` is null
- * rather than a position derived from a partial, mixed-currency,
- * stale price set.
- *
- * Ids are seed ids: a product/brand id is its slug, category_id is
- * "nas-storage" and product_type_id is "nas-device" (the reference
- * UUIDs are kept as categoryUuid/productTypeUuid, and spec
- * definitions keep their reference ids). Images are the local seed
- * files at /images/products/<filename>, with the manufacturer
- * original_url, licence, licence evidence and permission reference
- * preserved on the media/image objects.
+ * NAS Batch 1 catalogue: 156 detailed products across 10 brands,
+ * approved by Rahat on 2026-12-24 and researched from official
+ * manufacturer sources. The two ZimaCube seed products are deferred
+ * and intentionally excluded so public/admin counts are exactly
+ * 156 products / 10 brands. Exact prices and regional availability
+ * are backend-only and are not imported here.
  */
-
 export const NAS_CATEGORY_SLUG = "nas-storage";
 export const NAS_PRODUCT_TYPE_SLUG = "nas-device";
-export const NAS_EVIDENCE_TIER = "seed-detailed";
-export const NAS_VERIFICATION_STATUS = "pending";
-export const NAS_EVIDENCE_LABEL =
-  "Seed detailed evidence — revalidation pending";
+export const NAS_EVIDENCE_TIER = "detailed-batch1";
+export const NAS_VERIFICATION_STATUS = "detailed";
+export const NAS_EVIDENCE_LABEL = "Detailed Batch 1 profile — official sources checked 2026-12-24";
 
 export const NAS_CATEGORY = {
   id: NAS_CATEGORY_SLUG,
   uuid: NAS_SEED_CATEGORY.id,
-  slug: NAS_SEED_CATEGORY.slug,
+  slug: NAS_CATEGORY_SLUG,
   name: NAS_SEED_CATEGORY.name,
   shortName: NAS_SEED_CATEGORY.short_name,
   short_name: NAS_SEED_CATEGORY.short_name,
@@ -66,143 +37,129 @@ export const NAS_CATEGORY = {
   href: `/categories/${NAS_CATEGORY_SLUG}`,
 };
 
-export const NAS_PRODUCT_TYPE = {
-  id: NAS_PRODUCT_TYPE_SLUG,
-  uuid: NAS_SEED_PRODUCT_TYPE.id,
-  slug: NAS_SEED_PRODUCT_TYPE.slug,
-  name: NAS_SEED_PRODUCT_TYPE.name,
-  description: NAS_SEED_PRODUCT_TYPE.description,
+export const NAS_PRODUCT_TYPES = NAS_TYPES.map(([slug, name, description]) => ({
+  id: slug,
+  slug,
+  name,
+  description,
   categorySlug: NAS_CATEGORY_SLUG,
   category_id: NAS_CATEGORY_SLUG,
+}));
+export const NAS_PRODUCT_TYPE = NAS_PRODUCT_TYPES.find((type) => type.slug === NAS_PRODUCT_TYPE_SLUG);
+const typeBySlug = new Map(NAS_PRODUCT_TYPES.map((type) => [type.slug, type]));
+
+const RAW_BRANDS = [
+  ...NAS_BATCH1_A_BRANDS.map((brand) => ({ ...brand, batch: "a" })),
+  ...NAS_BATCH1_B_BRANDS.map((brand) => ({ ...brand, batch: "b" })),
+  ...NAS_BATCH1_C_BRANDS.map((brand) => ({ ...brand, batch: "c" })),
+];
+const RAW_PRODUCTS = [
+  ...NAS_BATCH1_A_PRODUCTS.map((product) => ({ ...product, batch: "a" })),
+  ...NAS_BATCH1_B_PRODUCTS.map((product) => ({ ...product, batch: "b" })),
+  ...NAS_BATCH1_C_PRODUCTS.map((product) => ({ ...product, batch: "c" })),
+];
+
+const SPEC_KEY_ALIASES = {
+  cpu: "cpu_model",
+  processor: "cpu_model",
+  raid: "supported_raid",
+  raid_levels: "supported_raid",
+  network: "network_ports",
+  ports: "network_ports",
+  usb: "usb_ports",
+  pcie: "pcie_slots",
+  noise: "noise_level_db",
+  max_raw_capacity: "max_raw_capacity_tb",
+  maximum_raw_capacity: "max_raw_capacity_tb",
+  max_memory: "max_memory_gb",
+  maximum_memory: "max_memory_gb",
+  system_memory: "memory_gb",
+  memory: "memory_gb",
+  recording: "recording_technology",
+  endurance: "endurance_tbw",
+  warranty: "warranty_years",
+  power: "power_consumption_w",
+  os: "operating_system",
+  interface: "drive_interface",
+  host_interface: "host_connection",
+  capacity: "capacity_tb",
+};
+const KEY_SPECS = new Set([
+  "drive_bays", "supported_drive_types", "drive_interface", "supported_raid",
+  "network_ports", "max_network_speed_gbps", "capacity_tb", "capacity_variants",
+  "form_factor", "recording_technology", "host_connection",
+]);
+const PRICE_POSITION_MAP = {
+  budget: "cheaper",
+  "entry-level": "cheaper",
+  "mid-range": "similar",
+  "upper mid-range": "similar",
+  premium: "more_expensive",
+  flagship: "more_expensive",
 };
 
-/**
- * The 12 nas-device specification definitions from
- * supabase/seed/reference.json, in display order, with the seed
- * slug ids added alongside the reference UUIDs.
- */
-export const NAS_SPEC_DEFINITIONS = NAS_SEED_SPEC_DEFINITIONS.map(
-  (definition) => ({
-    ...definition,
-    categorySlug: NAS_CATEGORY_SLUG,
-    productTypeSlug: NAS_PRODUCT_TYPE_SLUG,
-  }),
-);
-
-const definitionByKey = new Map(
-  NAS_SPEC_DEFINITIONS.map((definition) => [definition.key, definition]),
-);
-
-/**
- * Brand-prefixed display name, mirroring ProductCard's rule.
- * @param {string} brandName
- * @param {string} name
- * @returns {string}
- */
-function displayNameFor(brandName, name) {
-  return brandName && !name.toLowerCase().includes(brandName.toLowerCase())
-    ? `${brandName} ${name}`
-    : name;
+function normalizedSpecKey(key) {
+  return SPEC_KEY_ALIASES[key] ?? key;
+}
+function displayValue(value, display) {
+  if (display) return String(display);
+  if (Array.isArray(value)) return value.join("; ");
+  if (typeof value === "boolean") return value ? "Yes" : "No";
+  return value === null || value === undefined ? null : String(value);
+}
+function inferDataType(values) {
+  if (values.every((value) => typeof value === "number")) return "number";
+  if (values.every((value) => typeof value === "boolean")) return "boolean";
+  if (values.every((value) => Array.isArray(value))) return "list";
+  return "text";
 }
 
-/**
- * Stored-row shape formatSpecValue()/compare engine expect.
- * @param {string} slug
- * @param {object} spec Seed spec entry.
- * @returns {object}
- */
-function specRowFor(slug, spec) {
-  const definition = definitionByKey.get(spec.key);
-  const row = {
-    id: `${slug}:${spec.key}`,
-    product_id: slug,
-    spec_definition_id: definition?.id ?? null,
-    key: spec.key,
-    value_text: null,
-    value_number: null,
-    value_boolean: null,
-    value_json: null,
-    value_display: spec.display ?? null,
-    // Seed specs are manufacturer-sourced (the seed SQL loads them
-    // is_verified = TRUE); product-level revalidation is the
-    // separate pending flag carried on every product export.
-    is_verified: true,
-    source_title: spec.source_title,
-    source_url: spec.source_url,
-    source_type: spec.source_type,
-    accessed_at: spec.accessed_at,
-  };
-  switch (definition?.data_type) {
-    case "number":
-      row.value_number = spec.value;
-      break;
-    case "boolean":
-      row.value_boolean = spec.value;
-      break;
-    case "list":
-      row.value_json = spec.value;
-      break;
-    default:
-      row.value_text = spec.value;
-      break;
+// One definition per normalized recorded spec key. Missing values stay
+// absent/null downstream and compare as Not specified, never as a win.
+const definitionMap = new Map();
+for (const product of RAW_PRODUCTS) {
+  for (const spec of product.specs ?? []) {
+    const key = normalizedSpecKey(spec.key);
+    const existing = definitionMap.get(key) ?? {
+      id: key,
+      key,
+      label: spec.label ?? key.replace(/_/g, " "),
+      area: "Specifications",
+      values: [],
+      unit: null,
+      enum_values: null,
+      list_element_type: null,
+      is_comparable: true,
+      is_key_spec: KEY_SPECS.has(key),
+      higher_is_better: null,
+      difference_threshold_pct: null,
+      display_order: definitionMap.size + 1,
+      help_text: null,
+      categorySlug: NAS_CATEGORY_SLUG,
+    };
+    existing.values.push(spec.value);
+    definitionMap.set(key, existing);
   }
-  return row;
 }
+export const NAS_SPEC_DEFINITIONS = [...definitionMap.values()].map(({ values, ...definition }) => ({
+  ...definition,
+  data_type: inferDataType(values),
+}));
+const definitionByKey = new Map(NAS_SPEC_DEFINITIONS.map((definition) => [definition.key, definition]));
 
-/**
- * @param {string} slug
- * @param {object} spec Seed spec entry.
- * @returns {object} Spec with definition, display value and source.
- */
-function enrichSpec(slug, spec) {
-  const definition = definitionByKey.get(spec.key) ?? null;
-  const row = specRowFor(slug, spec);
-  const displayValue = definition
-    ? formatSpecValue(definition, row)
-    : (spec.display ?? String(spec.value));
-  return {
-    key: spec.key,
-    label: definition?.label ?? spec.key,
-    area: definition?.area ?? null,
-    dataType: definition?.data_type ?? null,
-    unit: definition?.unit ?? null,
-    isKeySpec: definition?.is_key_spec === true,
-    isComparable: definition?.is_comparable !== false,
-    value: spec.value,
-    display: spec.display ?? null,
-    displayValue,
-    source: {
-      title: spec.source_title,
-      url: spec.source_url,
-      type: spec.source_type,
-      accessedAt: spec.accessed_at,
-    },
-    source_title: spec.source_title,
-    source_url: spec.source_url,
-    source_type: spec.source_type,
-    accessed_at: spec.accessed_at,
-  };
-}
-
-/**
- * @param {string} slug
- * @param {object|null} media Seed media entry.
- * @param {string} fallbackName
- * @returns {object|null} Media with local src and provenance.
- */
-function enrichMedia(slug, media, fallbackName) {
+function enrichMedia(product) {
+  const media = product.media;
   if (!media) return null;
+  const folder = `nas-batch1-${product.batch}`;
   const enriched = {
     ...media,
-    id: `${slug}:primary-media`,
-    product_id: slug,
+    id: `${product.slug}:primary-media`,
+    product_id: product.slug,
     media_type: "product",
     is_primary: true,
     is_ai_generated: false,
-    // productImageSrc() serves products/<slug>/<filename> from
-    // /images/products/<filename> — the local seed file.
-    storage_path: `products/${slug}/${media.filename}`,
-    src: `/images/products/${media.filename}`,
+    storage_path: `products/${folder}/${media.filename}`,
+    src: `/images/products/${folder}/${media.filename}`,
   };
   enriched.provenanceText = mediaProvenanceText(enriched);
   enriched.provenance = {
@@ -215,7 +172,7 @@ function enrichMedia(slug, media, fallbackName) {
     attributionRequired: media.attribution_required ?? null,
     attributionText: media.attribution_text ?? null,
   };
-  const display = mediaDisplay(enriched, fallbackName);
+  const display = mediaDisplay(enriched, product.name);
   enriched.image = display
     ? {
         ...display,
@@ -231,49 +188,137 @@ function enrichMedia(slug, media, fallbackName) {
   return enriched;
 }
 
-/**
- * @param {object} record One seed record from seed-data.js.
- * @returns {object} Public seed product (no exact price).
- */
-function enrichProduct(record) {
-  const { brand, product } = record;
-  const slug = product.slug;
-  const specs = record.specs.map((spec) => enrichSpec(slug, spec));
-  const specRows = record.specs.map((spec) => specRowFor(slug, spec));
-  const specValues = Object.fromEntries(
-    specs.map((spec) => [spec.key, spec.value]),
-  );
-  // Display string per definition; a spec the seed does not record
-  // maps to null ("Not specified" downstream), never a guess.
+function enrichLogo(brand) {
+  if (!brand.logo) return null;
+  const folder = `nas-batch1-${brand.batch}`;
+  const media = {
+    ...brand.logo,
+    id: `${brand.slug}:logo-media`,
+    brand_id: brand.slug,
+    media_type: "logo",
+    is_primary: true,
+    is_ai_generated: false,
+    storage_path: `brands/${folder}/${brand.logo.filename}`,
+    src: `/images/brands/${folder}/${brand.logo.filename}`,
+  };
+  const display = mediaDisplay(media, brand.name);
+  return {
+    media,
+    image: display
+      ? {
+          ...display,
+          alt: brand.logo.alt_text || `${brand.name} logo`,
+          filename: brand.logo.filename,
+          originalUrl: brand.logo.original_url ?? null,
+          sourceName: brand.logo.source_name ?? null,
+          licence: brand.logo.licence ?? null,
+          licenceEvidenceUrl: brand.logo.licence_evidence_url ?? null,
+          permissionReference: brand.logo.permission_reference ?? null,
+          commercialUseAllowed: brand.logo.commercial_use_allowed ?? null,
+          isIllustrative: false,
+          illustrativeLabel: null,
+        }
+      : null,
+  };
+}
+
+const rawBrandBySlug = new Map(RAW_BRANDS.map((brand) => [brand.slug, brand]));
+
+function enrichProduct(product) {
+  const brand = rawBrandBySlug.get(product.brandSlug);
+  const type = typeBySlug.get(product.typeSlug) ?? NAS_PRODUCT_TYPE;
+  const specs = (product.specs ?? []).map((spec) => {
+    const key = normalizedSpecKey(spec.key);
+    const definition = definitionByKey.get(key);
+    return {
+      key,
+      originalKey: spec.key,
+      label: spec.label ?? definition?.label ?? key,
+      area: definition?.area ?? "Specifications",
+      dataType: definition?.data_type ?? "text",
+      unit: definition?.unit ?? null,
+      isKeySpec: definition?.is_key_spec === true,
+      isComparable: true,
+      value: spec.value,
+      display: spec.display ?? null,
+      displayValue: displayValue(spec.value, spec.display),
+      source: {
+        title: spec.sourceTitle,
+        url: spec.sourceUrl,
+        type: "manufacturer_website",
+        accessedAt: spec.accessedAt,
+      },
+      source_title: spec.sourceTitle,
+      source_url: spec.sourceUrl,
+      source_type: "manufacturer_website",
+      accessed_at: spec.accessedAt,
+    };
+  });
+  const specRows = specs.map((spec) => ({
+    id: `${product.slug}:${spec.key}`,
+    product_id: product.slug,
+    spec_definition_id: spec.key,
+    key: spec.key,
+    value_text: typeof spec.value === "string" ? spec.value : null,
+    value_number: typeof spec.value === "number" ? spec.value : null,
+    value_boolean: typeof spec.value === "boolean" ? spec.value : null,
+    value_json: Array.isArray(spec.value) ? spec.value : null,
+    value_display: spec.display ?? spec.displayValue,
+    is_verified: true,
+    source_title: spec.source_title,
+    source_url: spec.source_url,
+    source_type: spec.source_type,
+    accessed_at: spec.accessed_at,
+  }));
+  const specValues = Object.fromEntries(specs.map((spec) => [spec.key, spec.value]));
   const specDisplayValues = Object.fromEntries(
-    NAS_SPEC_DEFINITIONS.map((definition) => {
-      const row = specRows.find((r) => r.key === definition.key);
-      return [definition.key, row ? formatSpecValue(definition, row) : null];
-    }),
+    NAS_SPEC_DEFINITIONS.map((definition) => [
+      definition.key,
+      specs.find((spec) => spec.key === definition.key)?.displayValue ?? null,
+    ]),
   );
-  const media = enrichMedia(slug, record.media, product.name);
-  const displayName = displayNameFor(brand.name, product.name);
-  const sourceAccessedAt =
-    record.sources.map((s) => s.accessed_at).filter(Boolean).sort().at(-1) ??
-    null;
+  const media = enrichMedia(product);
+  const logo = brand ? enrichLogo(brand) : null;
+  const displayName = brand && !product.name.toLowerCase().includes(brand.name.toLowerCase())
+    ? `${brand.name} ${product.name}`
+    : product.name;
+  const pricePosition = PRICE_POSITION_MAP[product.pricePosition] ?? null;
+  const profile = {
+    title: displayName,
+    slug: product.slug,
+    modelNumber: product.model ?? null,
+    summary: product.description ?? null,
+    seoTitle: `${displayName} — specs, compatibility and our verdict`,
+    seoDescription: product.tagline ?? product.description ?? null,
+    verdict: product.verdict,
+    strengths: product.strengths ?? [],
+    considerations: product.considerations ?? [],
+    setupRequirements: product.setup ?? [],
+    compatibilityNotes: (product.compatibilityNotes ?? []).join("\n\n"),
+    faqs: product.faqs ?? [],
+    sources: (product.sources ?? []).map((source) => ({ ...source, official: true })),
+    specifications: specs.map((spec) => ({ label: spec.label, value: spec.displayValue })),
+    featuredImage: null,
+    featuredImageProvenance: media?.provenanceText ?? null,
+    verificationStatus: NAS_VERIFICATION_STATUS,
+    lastVerifiedAt: "2026-12-24",
+    protocols: [],
+    ecosystems: [],
+    countriesAvailable: [],
+    productTypeSlug: product.typeSlug,
+    pricePosition,
+    priceClass: product.pricePosition ?? null,
+  };
   const searchText = [
-    displayName,
-    product.name,
-    product.model,
-    brand.name,
-    product.tagline,
-    product.description,
-    "NAS",
-    "network-attached storage",
-    NAS_PRODUCT_TYPE_SLUG,
+    displayName, product.name, product.model, brand?.name, type.name,
+    product.tagline, product.description, "NAS", "network-attached storage",
     ...specs.map((spec) => `${spec.label} ${spec.displayValue ?? ""}`),
-  ]
-    .filter(Boolean)
-    .join(" ");
+    ...(product.compatibilityNotes ?? []),
+  ].filter(Boolean).join(" ");
 
   return {
-    id: slug,
-    slug,
+    id: product.slug,
+    slug: product.slug,
     name: product.name,
     displayName,
     model: product.model ?? null,
@@ -283,40 +328,38 @@ function enrichProduct(record) {
     categorySlug: NAS_CATEGORY_SLUG,
     category_id: NAS_CATEGORY_SLUG,
     categoryUuid: NAS_SEED_CATEGORY.id,
-    productTypeSlug: NAS_PRODUCT_TYPE_SLUG,
-    typeSlug: NAS_PRODUCT_TYPE_SLUG,
-    product_type_id: NAS_PRODUCT_TYPE_SLUG,
-    productTypeUuid: NAS_SEED_PRODUCT_TYPE.id,
-    brandSlug: brand.slug,
-    brandName: brand.name,
+    productTypeSlug: product.typeSlug,
+    typeSlug: product.typeSlug,
+    product_type_id: product.typeSlug,
+    productType: type,
+    brandSlug: product.brandSlug,
+    brandName: brand?.name ?? product.brandSlug,
     brand: {
-      id: brand.slug,
-      slug: brand.slug,
-      name: brand.name,
-      description: brand.description ?? null,
-      country_of_origin: brand.country_of_origin ?? null,
-      website_url: brand.website_url ?? null,
-      logo_media: null,
-      sanityLogo: null,
+      id: product.brandSlug,
+      slug: product.brandSlug,
+      name: brand?.name ?? product.brandSlug,
+      description: brand?.description ?? null,
+      country_of_origin: brand?.country_of_origin ?? null,
+      website_url: brand?.website_url ?? null,
+      logo_media: logo?.media ?? null,
+      sanityLogo: logo?.image ?? null,
+      logo: logo?.image ?? null,
     },
-    // ProductCard embed shape.
-    brands: { name: brand.name, slug: brand.slug },
-    releaseDate: product.release_date ?? null,
-    release_date: product.release_date ?? null,
-    pricePosition: null,
-    price_position: null,
+    brands: { name: brand?.name ?? product.brandSlug, slug: product.brandSlug },
+    releaseDate: null,
+    release_date: null,
+    pricePosition,
+    price_position: pricePosition,
+    priceClass: product.pricePosition ?? null,
     tier: "detailed",
     kind: "detailed",
     evidenceTier: NAS_EVIDENCE_TIER,
     evidenceLabel: NAS_EVIDENCE_LABEL,
     verificationStatus: NAS_VERIFICATION_STATUS,
     verification_status: NAS_VERIFICATION_STATUS,
-    revalidationPending: true,
-    sourceAccessedAt,
-    href: `/products/${slug}`,
-    // No Smart Home facets are recorded for a NAS device: empty,
-    // so a protocol/ecosystem/availability filter excludes these
-    // rows honestly instead of matching by invention.
+    revalidationPending: false,
+    sourceAccessedAt: "2026-12-24",
+    href: `/products/${product.slug}`,
     protocols: [],
     ecosystems: [],
     countries: [],
@@ -325,211 +368,132 @@ function enrichProduct(record) {
     specValues,
     specDisplayValues,
     keyFeatures: getKeyFeatures(NAS_SPEC_DEFINITIONS, specDisplayValues),
-    sources: record.sources.map((source) => ({ ...source })),
+    sources: product.sources ?? [],
     media,
     primary_media: media,
     image: media?.image ?? null,
-    // Minimal profile shape the listing rows / ProductCard read.
-    // No verdict or SEO title is invented, so the card line falls
-    // back to the seed tagline.
-    profile: {
-      modelNumber: product.model ?? null,
-      summary: product.description ?? null,
-      seoTitle: null,
-      verdict: null,
-      featuredImage: null,
-      featuredImageProvenance: null,
-      verificationStatus: NAS_VERIFICATION_STATUS,
-      protocols: [],
-      ecosystems: [],
-      countriesAvailable: [],
-    },
+    verdict: product.verdict,
+    strengths: product.strengths ?? [],
+    considerations: product.considerations ?? [],
+    setup: product.setup ?? [],
+    setupRequirements: product.setup ?? [],
+    compatibilityNotes: product.compatibilityNotes ?? [],
+    faqs: product.faqs ?? [],
+    profile,
     searchText,
   };
 }
 
-/** All 16 seed products, brand A–Z then product name. */
-export const NAS_SEED_PRODUCTS = NAS_SEED_RECORDS.map(enrichProduct);
+export const NAS_BATCH1_PRODUCTS = RAW_PRODUCTS.map(enrichProduct)
+  .sort((a, b) => a.displayName.localeCompare(b.displayName));
+export const NAS_BATCH1_BRANDS = RAW_BRANDS.map((brand) => {
+  const products = NAS_BATCH1_PRODUCTS.filter((product) => product.brandSlug === brand.slug);
+  const logo = enrichLogo(brand);
+  return {
+    id: brand.slug,
+    slug: brand.slug,
+    name: brand.name,
+    description: brand.description ?? null,
+    country_of_origin: brand.country_of_origin ?? null,
+    countryOfOrigin: brand.country_of_origin ?? null,
+    website_url: brand.website_url ?? null,
+    websiteUrl: brand.website_url ?? null,
+    logo_media: logo?.media ?? null,
+    sanityLogo: logo?.image ?? null,
+    logo: logo?.image ?? null,
+    categorySlug: NAS_CATEGORY_SLUG,
+    tier: "detailed",
+    kind: "detailed",
+    evidenceTier: NAS_EVIDENCE_TIER,
+    evidenceLabel: NAS_EVIDENCE_LABEL,
+    verificationStatus: NAS_VERIFICATION_STATUS,
+    verification_status: NAS_VERIFICATION_STATUS,
+    revalidationPending: false,
+    productCount: products.length,
+    productSlugs: products.map((product) => product.slug),
+    protocols: [],
+    ecosystems: [],
+    countries: [],
+    href: `/brands/${brand.slug}`,
+    searchText: [brand.name, brand.description, brand.country_of_origin, "NAS"].filter(Boolean).join(" "),
+  };
+}).sort((a, b) => a.name.localeCompare(b.name));
 
-const productBySlug = new Map(
-  NAS_SEED_PRODUCTS.map((product) => [product.slug, product]),
-);
+// Backwards-compatible names used across the preview surfaces.
+export const NAS_SEED_PRODUCTS = NAS_BATCH1_PRODUCTS;
+export const NAS_SEED_BRANDS = NAS_BATCH1_BRANDS;
 
-/** All 8 seed brands, name A–Z, each with its product slugs. */
-export const NAS_SEED_BRANDS = [
-  ...new Map(
-    NAS_SEED_RECORDS.map((record) => [record.brand.slug, record.brand]),
-  ).values(),
-]
-  .map((brand) => {
-    const products = NAS_SEED_PRODUCTS.filter(
-      (product) => product.brandSlug === brand.slug,
-    );
-    return {
-      id: brand.slug,
-      slug: brand.slug,
-      name: brand.name,
-      description: brand.description ?? null,
-      country_of_origin: brand.country_of_origin ?? null,
-      countryOfOrigin: brand.country_of_origin ?? null,
-      website_url: brand.website_url ?? null,
-      websiteUrl: brand.website_url ?? null,
-      // No logo is recorded in the seed; BrandLogo falls back to
-      // the initial-letter tile. Never substitute a product photo.
-      logo_media: null,
-      sanityLogo: null,
-      logo: null,
-      categorySlug: NAS_CATEGORY_SLUG,
-      tier: "detailed",
-      kind: "detailed",
-      evidenceTier: NAS_EVIDENCE_TIER,
-      evidenceLabel: NAS_EVIDENCE_LABEL,
-      verificationStatus: NAS_VERIFICATION_STATUS,
-      verification_status: NAS_VERIFICATION_STATUS,
-      revalidationPending: true,
-      productCount: products.length,
-      productSlugs: products.map((product) => product.slug),
-      protocols: [],
-      ecosystems: [],
-      countries: [],
-      href: `/brands/${brand.slug}`,
-      searchText: [brand.name, brand.description, brand.country_of_origin, "NAS"]
-        .filter(Boolean)
-        .join(" "),
-    };
-  })
-  .sort((a, b) => a.name.localeCompare(b.name));
+const productBySlug = new Map(NAS_BATCH1_PRODUCTS.map((product) => [product.slug, product]));
+const brandBySlug = new Map(NAS_BATCH1_BRANDS.map((brand) => [brand.slug, brand]));
 
-const brandBySlug = new Map(
-  NAS_SEED_BRANDS.map((brand) => [brand.slug, brand]),
-);
-
-/**
- * @param {string} slug
- * @returns {object|null} Seed product or null.
- */
 export function getNasProductBySlug(slug) {
   return productBySlug.get(slug) ?? null;
 }
-
-/**
- * @param {string} slug
- * @returns {object|null} Seed brand or null.
- */
 export function getNasBrandBySlug(slug) {
   return brandBySlug.get(slug) ?? null;
 }
-
-/**
- * @param {string} brandSlug
- * @returns {object[]} That brand's products.
- */
 export function getNasProductsByBrand(brandSlug) {
-  return NAS_SEED_PRODUCTS.filter(
-    (product) => product.brandSlug === brandSlug,
-  );
+  return NAS_BATCH1_PRODUCTS.filter((product) => product.brandSlug === brandSlug);
 }
-
-/**
- * Enriched specs (value, display, definition, source) for a product.
- * @param {string} slug
- * @returns {object[]}
- */
 export function getNasProductSpecs(slug) {
   return getNasProductBySlug(slug)?.specs ?? [];
 }
-
-/**
- * Spec values keyed by definition key; missing specs are absent.
- * @param {string} slug
- * @returns {object}
- */
 export function getNasProductSpecValues(slug) {
   return getNasProductBySlug(slug)?.specValues ?? {};
 }
-
-/**
- * Manufacturer sources for a product (exact prices redacted).
- * @param {string} slug
- * @returns {object[]}
- */
 export function getNasProductSources(slug) {
   return getNasProductBySlug(slug)?.sources ?? [];
 }
-
-/**
- * Primary media with local src and full provenance, or null.
- * @param {string} slug
- * @returns {object|null}
- */
 export function getNasProductMedia(slug) {
   return getNasProductBySlug(slug)?.media ?? null;
 }
 
 export const NAS_SPECS_BY_PRODUCT_SLUG = Object.fromEntries(
-  NAS_SEED_PRODUCTS.map((product) => [product.slug, product.specs]),
+  NAS_BATCH1_PRODUCTS.map((product) => [product.slug, product.specs]),
 );
 export const NAS_SOURCES_BY_PRODUCT_SLUG = Object.fromEntries(
-  NAS_SEED_PRODUCTS.map((product) => [product.slug, product.sources]),
+  NAS_BATCH1_PRODUCTS.map((product) => [product.slug, product.sources]),
 );
 export const NAS_MEDIA_BY_PRODUCT_SLUG = Object.fromEntries(
-  NAS_SEED_PRODUCTS.map((product) => [product.slug, product.media]),
+  NAS_BATCH1_PRODUCTS.map((product) => [product.slug, product.media]),
 );
 
-/**
- * Listing datasets in the exact shape loadListingDatasets()
- * returns — { products: { rows, brandOptions }, brands: { rows } }
- * — built through the shared buildProductListingRows /
- * buildBrandListingRows transforms so NAS rows filter, sort,
- * paginate and render as ProductCard/brand cards identically to
- * the Smart Home directory. Rows are then enriched with the NAS
- * honesty fields and full image provenance the shared trim drops.
- * A fresh build per call, so callers may sort/mutate safely.
- * @returns {{products: object, brands: object}}
- */
 export function buildNasListingDatasets() {
   const productDirectory = {
-    detailed: NAS_SEED_PRODUCTS.map((product) => ({
+    detailed: NAS_BATCH1_PRODUCTS.map((product) => ({
       slug: product.slug,
       name: product.name,
       brandSlug: product.brandSlug,
       brandName: product.brandName,
-      typeSlug: NAS_PRODUCT_TYPE_SLUG,
-      source: "nas-seed",
+      typeSlug: product.productTypeSlug,
+      source: "nas-batch1",
       product,
       profile: product.profile,
     })),
     basic: [],
   };
   const brandDirectory = {
-    detailed: NAS_SEED_BRANDS.map((brand) => ({ ...brand })),
+    detailed: NAS_BATCH1_BRANDS.map((brand) => ({ ...brand })),
     basic: [],
   };
-
-  const products = buildProductListingRows({
-    brands: NAS_SEED_BRANDS,
-    directory: productDirectory,
-  });
+  const products = buildProductListingRows({ brands: NAS_BATCH1_BRANDS, directory: productDirectory });
   products.rows = products.rows.map((row) => {
     const product = productBySlug.get(row.slug);
     return {
       ...row,
       categorySlug: NAS_CATEGORY_SLUG,
-      productTypeSlug: NAS_PRODUCT_TYPE_SLUG,
+      productTypeSlug: product.productTypeSlug,
       evidenceTier: NAS_EVIDENCE_TIER,
       evidenceLabel: NAS_EVIDENCE_LABEL,
       verificationStatus: NAS_VERIFICATION_STATUS,
-      revalidationPending: true,
+      revalidationPending: false,
+      pricePosition: product.pricePosition,
       href: product.href,
       image: product.image,
       searchText: product.searchText,
     };
   });
-
-  const brands = buildBrandListingRows({
-    directory: brandDirectory,
-    productDirectory,
-  });
+  const brands = buildBrandListingRows({ directory: brandDirectory, productDirectory });
   brands.rows = brands.rows.map((row) => {
     const brand = brandBySlug.get(row.slug);
     return {
@@ -538,18 +502,21 @@ export function buildNasListingDatasets() {
       evidenceTier: NAS_EVIDENCE_TIER,
       evidenceLabel: NAS_EVIDENCE_LABEL,
       verificationStatus: NAS_VERIFICATION_STATUS,
-      revalidationPending: true,
+      revalidationPending: false,
       href: brand.href,
       websiteUrl: brand.websiteUrl,
       searchText: brand.searchText,
       brand: {
         ...row.brand,
+        description: brand.description,
+        country_of_origin: brand.country_of_origin,
+        logo_media: brand.logo_media,
+        sanityLogo: brand.sanityLogo,
         website_url: brand.website_url,
         href: brand.href,
       },
     };
   });
-
   return { products, brands };
 }
 
@@ -558,164 +525,7 @@ export const NAS_PRODUCT_LISTING_ROWS = NAS_LISTING_DATASETS.products.rows;
 export const NAS_BRAND_LISTING_ROWS = NAS_LISTING_DATASETS.brands.rows;
 export const NAS_BRAND_OPTIONS = NAS_LISTING_DATASETS.products.brandOptions;
 
-/**
- * Public search/card summaries — no exact price, no backend field.
- * Shape mirrors the Smart Home productSummary/brandSummary.
- */
-export const NAS_PRODUCT_SEARCH_SUMMARIES = NAS_SEED_PRODUCTS.map(
-  (product) => ({
-    id: product.id,
-    slug: product.slug,
-    name: product.displayName,
-    seedName: product.name,
-    model: product.model,
-    tagline: product.tagline,
-    description: product.description,
-    brand: product.brandName,
-    brandSlug: product.brandSlug,
-    brandLogo: null,
-    image: product.image,
-    categorySlug: NAS_CATEGORY_SLUG,
-    productTypeSlug: NAS_PRODUCT_TYPE_SLUG,
-    tier: "detailed",
-    evidenceTier: NAS_EVIDENCE_TIER,
-    verificationStatus: NAS_VERIFICATION_STATUS,
-    revalidationPending: true,
-    pricePosition: null,
-    keyFeatures: product.keyFeatures,
-    href: product.href,
-    searchText: product.searchText,
-  }),
-);
-
-export const NAS_BRAND_SEARCH_SUMMARIES = NAS_SEED_BRANDS.map((brand) => ({
-  id: brand.id,
-  slug: brand.slug,
-  name: brand.name,
-  description: brand.description,
-  websiteUrl: brand.websiteUrl,
-  countryOfOrigin: brand.countryOfOrigin,
-  logo: null,
-  categorySlug: NAS_CATEGORY_SLUG,
-  tier: "detailed",
-  evidenceTier: NAS_EVIDENCE_TIER,
-  verificationStatus: NAS_VERIFICATION_STATUS,
-  revalidationPending: true,
-  productCount: brand.productCount,
-  productSlugs: brand.productSlugs,
-  href: brand.href,
-  searchText: brand.searchText,
-}));
-
-export const NAS_SEARCH_SUMMARIES = {
-  products: NAS_PRODUCT_SEARCH_SUMMARIES,
-  brands: NAS_BRAND_SEARCH_SUMMARIES,
-};
-
-/**
- * Search the NAS seed catalogue through the shared catalogue
- * search over the NAS listing rows (products paged, brands and the
- * nas-device type matched). No Smart Home type can appear.
- * @param {string} q
- * @param {{page?: number, pageSize?: number}} [options]
- * @returns {object} searchCatalogue() result.
- */
-export function searchNasCatalogue(q, { page = 1, pageSize = 12 } = {}) {
-  return searchCatalogue({
-    productRows: NAS_PRODUCT_LISTING_ROWS,
-    brandRows: NAS_BRAND_LISTING_ROWS,
-    types: [
-      [
-        NAS_PRODUCT_TYPE_SLUG,
-        "NAS devices",
-        "Network-attached storage devices",
-      ],
-    ],
-    q,
-    page,
-    pageSize,
-  });
-}
-
-/**
- * Compatibility picker entries: the picker view shape
- * (compatibilityProductView) plus the recorded spec values, so a
- * NAS check can run from seed evidence. Missing specs are absent
- * from `specs` — the engine reports them Unknown, never guessed.
- */
-export const NAS_COMPATIBILITY_PRODUCTS = NAS_SEED_PRODUCTS.map(
-  (product) => ({
-    id: product.id,
-    name: product.displayName,
-    seedName: product.name,
-    slug: product.slug,
-    model: product.model,
-    category_id: NAS_CATEGORY_SLUG,
-    categorySlug: NAS_CATEGORY_SLUG,
-    product_type_id: NAS_PRODUCT_TYPE_SLUG,
-    productTypeSlug: NAS_PRODUCT_TYPE_SLUG,
-    brandName: product.brandName,
-    brandSlug: product.brandSlug,
-    source: "nas-seed",
-    summary: product.description,
-    image: product.image
-      ? { src: product.image.src, alt: product.image.alt }
-      : null,
-    evidenceTier: NAS_EVIDENCE_TIER,
-    verificationStatus: NAS_VERIFICATION_STATUS,
-    revalidationPending: true,
-    specs: { ...product.specValues },
-  }),
-);
-
-export const NAS_COMPATIBILITY_CATALOGUE = {
-  products: NAS_COMPATIBILITY_PRODUCTS,
-  typeOptions: [NAS_PRODUCT_TYPE_SLUG],
-};
-
-/**
- * @param {string} slug
- * @returns {object|null} Picker entry or null.
- */
-export function getNasCompatibilityProductBySlug(slug) {
-  return (
-    NAS_COMPATIBILITY_PRODUCTS.find((product) => product.slug === slug) ??
-    null
-  );
-}
-
-/**
- * Product specs in the compatibility engine's Map shape
- * (key → { value, is_verified, … }). Specs are manufacturer-sourced
- * seed evidence; the pending product-level revalidation is carried
- * on each entry so a caller can disclose it.
- * @param {string} slug
- * @returns {Map<string, object>}
- */
-export function getNasCompatibilityProductSpecs(slug) {
-  const product = getNasProductBySlug(slug);
-  if (!product) return new Map();
-  return new Map(
-    product.specs.map((spec) => [
-      spec.key,
-      {
-        value: spec.value,
-        is_verified: true,
-        sourceUrl: spec.source.url,
-        sourceTitle: spec.source.title,
-        accessedAt: spec.source.accessedAt,
-        verificationStatus: NAS_VERIFICATION_STATUS,
-        revalidationPending: true,
-      },
-    ]),
-  );
-}
-
-/**
- * Compare entries: product rows in the shape compareProducts()
- * and the compare page read, with stored spec rows keyed by slug.
- */
-export const NAS_COMPARE_PRODUCTS = NAS_SEED_PRODUCTS.map((product) => ({
+export const NAS_PRODUCT_SEARCH_SUMMARIES = NAS_BATCH1_PRODUCTS.map((product) => ({
   id: product.id,
   slug: product.slug,
   name: product.displayName,
@@ -723,81 +533,174 @@ export const NAS_COMPARE_PRODUCTS = NAS_SEED_PRODUCTS.map((product) => ({
   model: product.model,
   tagline: product.tagline,
   description: product.description,
+  brand: product.brandName,
+  brandSlug: product.brandSlug,
+  brandLogo: product.brand.logo,
+  image: product.image,
+  categorySlug: NAS_CATEGORY_SLUG,
+  productTypeSlug: product.productTypeSlug,
+  tier: "detailed",
+  evidenceTier: NAS_EVIDENCE_TIER,
+  verificationStatus: NAS_VERIFICATION_STATUS,
+  revalidationPending: false,
+  pricePosition: product.pricePosition,
+  priceClass: product.priceClass,
+  keyFeatures: product.keyFeatures,
+  href: product.href,
+  searchText: product.searchText,
+}));
+export const NAS_BRAND_SEARCH_SUMMARIES = NAS_BATCH1_BRANDS.map((brand) => ({
+  id: brand.id,
+  slug: brand.slug,
+  name: brand.name,
+  description: brand.description,
+  websiteUrl: brand.websiteUrl,
+  countryOfOrigin: brand.countryOfOrigin,
+  logo: brand.logo,
+  categorySlug: NAS_CATEGORY_SLUG,
+  tier: "detailed",
+  evidenceTier: NAS_EVIDENCE_TIER,
+  verificationStatus: NAS_VERIFICATION_STATUS,
+  revalidationPending: false,
+  productCount: brand.productCount,
+  productSlugs: brand.productSlugs,
+  href: brand.href,
+  searchText: brand.searchText,
+}));
+export const NAS_SEARCH_SUMMARIES = {
+  products: NAS_PRODUCT_SEARCH_SUMMARIES,
+  brands: NAS_BRAND_SEARCH_SUMMARIES,
+};
+
+export function searchNasCatalogue(q, { page = 1, pageSize = 12 } = {}) {
+  return searchCatalogue({
+    productRows: NAS_PRODUCT_LISTING_ROWS,
+    brandRows: NAS_BRAND_LISTING_ROWS,
+    types: NAS_TYPES,
+    q,
+    page,
+    pageSize,
+  });
+}
+
+export const NAS_COMPATIBILITY_PRODUCTS = NAS_BATCH1_PRODUCTS.map((product) => ({
+  id: product.id,
+  name: product.displayName,
+  seedName: product.name,
+  slug: product.slug,
+  model: product.model,
   category_id: NAS_CATEGORY_SLUG,
   categorySlug: NAS_CATEGORY_SLUG,
-  product_type_id: NAS_PRODUCT_TYPE_SLUG,
-  productTypeSlug: NAS_PRODUCT_TYPE_SLUG,
+  product_type_id: product.productTypeSlug,
+  productTypeSlug: product.productTypeSlug,
+  brandName: product.brandName,
+  brandSlug: product.brandSlug,
+  source: "nas-batch1",
+  summary: product.description,
+  image: product.image ? { src: product.image.src, alt: product.image.alt } : null,
+  evidenceTier: NAS_EVIDENCE_TIER,
+  verificationStatus: NAS_VERIFICATION_STATUS,
+  revalidationPending: false,
+  specs: { ...product.specValues },
+  specifications: product.specs,
+  compatibilityNotes: product.compatibilityNotes,
+  verdict: product.verdict,
+}));
+export const NAS_COMPATIBILITY_CATALOGUE = {
+  products: NAS_COMPATIBILITY_PRODUCTS,
+  typeOptions: [...new Set(NAS_COMPATIBILITY_PRODUCTS.map((product) => product.productTypeSlug))].sort(),
+};
+export function getNasCompatibilityProductBySlug(slug) {
+  return NAS_COMPATIBILITY_PRODUCTS.find((product) => product.slug === slug) ?? null;
+}
+export function getNasCompatibilityProductSpecs(slug) {
+  const product = getNasProductBySlug(slug);
+  if (!product) return new Map();
+  return new Map(product.specs.map((spec) => [spec.key, {
+    value: spec.value,
+    display: spec.display,
+    label: spec.label,
+    is_verified: true,
+    sourceUrl: spec.source.url,
+    sourceTitle: spec.source.title,
+    accessedAt: spec.source.accessedAt,
+    verificationStatus: NAS_VERIFICATION_STATUS,
+    revalidationPending: false,
+  }]));
+}
+
+export const NAS_COMPARE_PRODUCTS = NAS_BATCH1_PRODUCTS.map((product) => ({
+  ...product.profile,
+  id: product.id,
+  slug: product.slug,
+  name: product.displayName,
+  title: product.displayName,
+  seedName: product.name,
+  model: product.model,
+  tagline: product.tagline,
+  description: product.description,
+  category_id: NAS_CATEGORY_SLUG,
+  categorySlug: NAS_CATEGORY_SLUG,
+  product_type_id: product.productTypeSlug,
+  productTypeSlug: product.productTypeSlug,
   brands: product.brands,
   brandSlug: product.brandSlug,
   brandName: product.brandName,
   primary_media: product.primary_media,
   image: product.image,
-  price_position: null,
-  pricePosition: null,
+  price_position: product.pricePosition,
+  pricePosition: product.pricePosition,
+  priceClass: product.priceClass,
   verification_status: NAS_VERIFICATION_STATUS,
   verificationStatus: NAS_VERIFICATION_STATUS,
   evidenceTier: NAS_EVIDENCE_TIER,
-  revalidationPending: true,
+  revalidationPending: false,
+  specs: product.specs,
+  specifications: product.profile.specifications,
   href: product.href,
 }));
-
 export const NAS_COMPARE_SPEC_ROWS_BY_PRODUCT_SLUG = Object.fromEntries(
-  NAS_SEED_PRODUCTS.map((product) => [product.slug, product.specRows]),
+  NAS_BATCH1_PRODUCTS.map((product) => [product.slug, product.specRows]),
 );
-
 export const NAS_COMPARE_CATALOGUE = {
   category: NAS_CATEGORY,
+  productTypes: NAS_PRODUCT_TYPES,
   productType: NAS_PRODUCT_TYPE,
   definitions: NAS_SPEC_DEFINITIONS,
   products: NAS_COMPARE_PRODUCTS,
   specRowsByProductSlug: NAS_COMPARE_SPEC_ROWS_BY_PRODUCT_SLUG,
 };
-
-/**
- * One compare entry with definitions, spec rows, sources, media.
- * @param {string} slug
- * @returns {object|null}
- */
 export function getNasCompareEntry(slug) {
-  const product = NAS_COMPARE_PRODUCTS.find((p) => p.slug === slug);
+  const product = NAS_COMPARE_PRODUCTS.find((entry) => entry.slug === slug);
   if (!product) return null;
-  const seed = getNasProductBySlug(slug);
+  const detailed = getNasProductBySlug(slug);
   return {
     product,
-    definitions: NAS_SPEC_DEFINITIONS,
-    specRows: seed.specRows,
-    specs: seed.specs,
-    specValues: seed.specValues,
-    specDisplayValues: seed.specDisplayValues,
-    keyFeatures: seed.keyFeatures,
-    sources: seed.sources,
-    media: seed.media,
-    image: seed.image,
+    profile: detailed.profile,
+    definitions: NAS_SPEC_DEFINITIONS.filter((definition) =>
+      detailed.specs.some((spec) => spec.key === definition.key)),
+    specRows: detailed.specRows,
+    specs: detailed.specs,
+    specValues: detailed.specValues,
+    specDisplayValues: detailed.specDisplayValues,
+    keyFeatures: detailed.keyFeatures,
+    sources: detailed.sources,
+    media: detailed.media,
+    image: detailed.image,
   };
 }
-
-/**
- * Ready-to-run compareProducts() input for the given slugs
- * (unknown slugs dropped, order preserved). All NAS seed products
- * share category and type, so any two or more are comparable;
- * missing specs classify as missing, never as a win.
- * @param {string[]} slugs
- * @returns {object} compareProducts() input.
- */
 export function buildNasComparisonInput(slugs) {
   const products = (slugs ?? [])
-    .map((slug) => NAS_COMPARE_PRODUCTS.find((p) => p.slug === slug))
+    .map((slug) => NAS_COMPARE_PRODUCTS.find((product) => product.slug === slug))
     .filter(Boolean);
   return {
     products,
-    productTypes: new Map([[NAS_PRODUCT_TYPE_SLUG, NAS_PRODUCT_TYPE]]),
+    productTypes: new Map(NAS_PRODUCT_TYPES.map((type) => [type.slug, type])),
     categories: new Map([[NAS_CATEGORY_SLUG, NAS_CATEGORY]]),
     definitions: NAS_SPEC_DEFINITIONS,
-    specsByProduct: new Map(
-      products.map((product) => [
-        product.id,
-        NAS_COMPARE_SPEC_ROWS_BY_PRODUCT_SLUG[product.slug] ?? [],
-      ]),
-    ),
+    specsByProduct: new Map(products.map((product) => [
+      product.id,
+      NAS_COMPARE_SPEC_ROWS_BY_PRODUCT_SLUG[product.slug] ?? [],
+    ])),
   };
 }

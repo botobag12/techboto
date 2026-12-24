@@ -49,6 +49,8 @@ export default function DirectoryProfileSections({ profile, name }) {
               {verdict.recommendation}
             </p>
           ) : null}
+          {verdict.bestFor ? <p className="mt-2 leading-relaxed text-muted"><strong className="text-ink">Best for:</strong> {verdict.bestFor}</p> : null}
+          {verdict.notFor ? <p className="mt-2 leading-relaxed text-muted"><strong className="text-ink">Not for:</strong> {verdict.notFor}</p> : null}
         </div>
       ) : null}
 

@@ -5,14 +5,14 @@ import { SITE, IS_NAS_SITE } from "@/lib/site-config";
 export const metadata = {
   title: `About ${SITE.fullName}`,
   description: IS_NAS_SITE
-    ? "TechBoto NAS & Storage is an independent NAS information centre in preview: 8 seed brand profiles and 16 seed products labelled while revalidation is pending, with comparisons and compatibility checks."
+    ? "TechBoto NAS & Storage is an independent NAS information centre in preview: 10 detailed brand profiles and 156 detailed products, with comparisons and compatibility checks."
     : "TechBoto Smart Home is an independent smart home information centre: 100 brand profiles, 1,534 detailed products with descriptions and specifications, guides, blogs, comparisons and compatibility checks.",
   alternates: { canonical: "/about" },
 };
 
 const CARDS = IS_NAS_SITE ? [
-  ["8 seed brand profiles", "Seed brand evidence with official sources, labelled while revalidation is pending.", "/brands"],
-  ["16 seed products", "Seed detailed specifications and sources, labelled while revalidation is pending; missing values stay Not specified.", "/products"],
+  ["10 detailed brand profiles", "Detailed brand evidence from official sources; missing logos stay as neutral initial tiles.", "/brands"],
+  ["156 detailed products", "Detailed specifications, verdicts, setup, compatibility notes, FAQs and sources; missing values stay Not specified.", "/products"],
   ["Categories", "NAS devices, home servers, DAS and expansion, drives, SSDs, networking and backup systems.", "/categories"],
   ["Compare", "Compare products of the same type side by side. We always name our pick and explain why.", "/compare"],
   ["Compatibility", "Will it work with your drives, RAID, network, media and backup plan? Deterministic checks; missing information stays Unknown.", "/compatibility"],
@@ -51,8 +51,8 @@ export default function AboutPage() {
       <p className="mt-4 leading-relaxed text-muted">
         {SITE.fullName} is an independent information centre for
         {SITE.name.toLowerCase()} brands and products worldwide. Today that means{" "}
-        <strong className="text-ink">{IS_NAS_SITE ? "8 seed brand profiles" : "100 detailed brand profiles"}</strong>{" "}
-        and <strong className="text-ink">{IS_NAS_SITE ? "16 seed products labelled while revalidation is pending" : "1,534 detailed products"}</strong>,
+        <strong className="text-ink">{IS_NAS_SITE ? "10 detailed brand profiles" : "100 detailed brand profiles"}</strong>{" "}
+        and <strong className="text-ink">{IS_NAS_SITE ? "156 detailed products" : "1,534 detailed products"}</strong>,
         each with a description, specifications and our recommendation,
         plus categories, comparisons, a deterministic compatibility
         checker, guides and a blog. We are not a store, we sell
@@ -91,7 +91,7 @@ export default function AboutPage() {
         Detailed profiles, guides and blogs
       </h2>
       <p className="mt-4 leading-relaxed text-muted">
-        {IS_NAS_SITE ? "Seed brands and products are labelled seed detailed evidence while revalidation is pending; they are not presented as a complete launch catalogue." : <>Every brand and product listed today has a{" "}<strong className="text-ink">detailed profile</strong>: editorial held in Sanity joined by slug to verified specifications, regional variants and compatibility rules.</>}
+        {IS_NAS_SITE ? "Batch 1 contains 156 detailed products across 10 brands, researched from official manufacturer sources; missing evidence remains Unknown." : <>Every brand and product listed today has a{" "}<strong className="text-ink">detailed profile</strong>: editorial held in Sanity joined by slug to verified specifications, regional variants and compatibility rules.</>}
         New discoveries are staged privately, quality-gated and
         human-approved; a future basic listing would stay
         source-labelled, noindex and out of the sitemap until it

@@ -78,7 +78,11 @@ export function productImageSrc(media) {
   const folder = ["products", "brands", "categories", "smart-home"].includes(parts[0])
     ? parts[0]
     : "products";
-  return `/images/${folder}/${filename}`;
+  // NAS Batch 1 keeps exact official images in batch subfolders so
+  // provenance batches stay auditable; legacy products/<slug>/<file>
+  // still resolves to the flat seed directory.
+  const batchFolder = parts[1]?.startsWith("nas-batch1-") ? `${parts[1]}/` : "";
+  return `/images/${folder}/${batchFolder}${filename}`;
 }
 
 /**
@@ -159,7 +163,10 @@ export function mediaDisplay(media, fallbackName) {
  */
 export function brandLogoImage(brand) {
   const media = brand?.logo_media;
-  if (!media || media.commercial_use_allowed !== true) {
+  const editorialLogo =
+    media?.commercial_use_allowed === false &&
+    /editorial\s*\/\s*nominative/i.test(media.permission_reference ?? "");
+  if (!media || (media.commercial_use_allowed !== true && !editorialLogo)) {
     // Sanity brandProfile logo, already gated on confirmed
     // commercial use + not AI-generated where it was built
     // (sanityBrandLogo); re-checked here so a hand-assembled

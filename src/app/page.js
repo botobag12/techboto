@@ -59,7 +59,7 @@ const HOW_IT_WORKS = [
     step: "01",
     title: "Discover",
     description:
-      IS_NAS_SITE ? "Search and browse NAS devices, drives and storage brands worldwide. Seed profiles are labelled while revalidation is pending, and every specification traces to its manufacturer source." : "Search and browse verified smart home products and brands worldwide. Every specification is traced to its source.",
+      IS_NAS_SITE ? "Search and browse NAS devices, drives and storage brands worldwide. 156 detailed profiles across 10 brands, and every specification traces to its manufacturer source." : "Search and browse verified smart home products and brands worldwide. Every specification is traced to its source.",
   },
   {
     step: "02",
@@ -214,25 +214,24 @@ export default async function Home() {
     brandDirectory = { detailed: NAS_SEED_BRANDS, basic: [] };
     basicBrands = [];
     profileBySlug = new Map(NAS_SEED_PRODUCTS.map((product) => [product.slug, product.profile]));
-    const byBrand = new Map();
-    for (const product of NAS_SEED_PRODUCTS) {
-      const list = byBrand.get(product.brandSlug) ?? [];
-      list.push(product);
-      byBrand.set(product.brandSlug, list);
-    }
-    featuredComparisons = [...byBrand.values()]
-      .filter((products) => products.length >= 2)
-      .slice(0, 3)
+    const preferredPairs = [
+      ["synology-ds925-plus", "qnap-ts-464"],
+      ["western-digital-wd-red-plus", "seagate-ironwolf"],
+      ["seagate-ironwolf-125-ssd", "seagate-ironwolf-pro-125-ssd"],
+    ];
+    featuredComparisons = preferredPairs
+      .map((slugs) => slugs.map((slug) => NAS_SEED_PRODUCTS.find((product) => product.slug === slug)).filter(Boolean))
+      .filter((products) => products.length === 2 && products[0].productTypeSlug === products[1].productTypeSlug)
       .map((products) => ({
-        key: products.slice(0, 2).map((product) => product.slug).join("+"),
-        productTypeId: "nas-device",
+        key: products.map((product) => product.slug).join("+"),
+        productTypeId: products[0].productTypeSlug,
         categoryId: "nas-storage",
-        products: products.slice(0, 2),
-        href: comparePageHref(products.slice(0, 2).map((product) => product.slug)),
+        products,
+        href: comparePageHref(products.map((product) => product.slug)),
       }))
       .filter((pair) => pair.href);
     featuredComparisonsError = false;
-    comparisonTypeNames = { "nas-device": "NAS devices" };
+    comparisonTypeNames = Object.fromEntries(SITE.types.map((type) => [type.slug, type.name]));
   }
 
   return (
@@ -331,7 +330,7 @@ export default async function Home() {
           <p className="eyebrow">Featured</p>
           <h2 className="mt-2 text-2xl font-bold md:text-3xl">Featured products</h2>
           <p className="mt-2 max-w-2xl text-muted">
-            {IS_NAS_SITE ? `We recommend starting with the seed NAS profiles whose recorded specifications are clearest. ${NAS_EVIDENCE_LABEL}.` : "We recommend starting with verified smart home products whose specifications and compatibility are clear."}
+            {IS_NAS_SITE ? `We recommend starting with the detailed NAS profiles whose recorded specifications are clearest. ${NAS_EVIDENCE_LABEL}.` : "We recommend starting with verified smart home products whose specifications and compatibility are clear."}
           </p>
           <div className="mt-8">
             {featuredError ? (
@@ -486,7 +485,7 @@ export default async function Home() {
       <section className="mx-auto max-w-6xl px-4 py-14 md:py-16">
         <p className="eyebrow">Worldwide brand profiles</p>
         <h2 className="mt-2 text-2xl font-bold md:text-3xl">{SITE.name} brands</h2>
-        <p className="mt-2 max-w-2xl text-muted">{IS_NAS_SITE ? "We recommend starting with the brand profile: official website, recorded seed products and the evidence status inside it." : "We recommend starting with the brand profile: history, headquarters, official website and every verified product inside it."}</p>
+        <p className="mt-2 max-w-2xl text-muted">{IS_NAS_SITE ? "We recommend starting with the brand profile: official website, detailed Batch 1 products and the evidence status inside it." : "We recommend starting with the brand profile: history, headquarters, official website and every verified product inside it."}</p>
         <div className="mt-8 grid grid-cols-2 gap-4 lg:grid-cols-4">
           {brandDirectory.detailed.slice(0,8).map((brand)=>(<Link key={brand.id} href={`/brands/${brand.slug}`} className="rounded-xl border border-line bg-white p-5 shadow-sm transition hover:border-brand hover:shadow-md"><BrandLogo brand={brand} /><h3 className="mt-3 text-lg font-bold">{brand.name}</h3><p className="mt-1 line-clamp-3 text-sm text-muted">{brand.description || `${SITE.name} brand profile and recorded products.`}</p></Link>))}
         </div>

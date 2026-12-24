@@ -47,6 +47,7 @@ export const dynamicParams = true;
 const VERIFICATION_LABELS = {
   verified: "Verified against manufacturer specifications",
   pending: "Verification pending",
+  detailed: "Detailed profile — official sources checked",
   unverified: "Not yet verified",
   disputed: "Disputed — check the sources below",
 };
@@ -68,8 +69,8 @@ const SOURCE_TYPE_LABELS = {
  */
 export async function generateStaticParams() {
   try {
+    if (IS_NAS_SITE) return NAS_SEED_PRODUCTS.map((product) => ({ slug: product.slug }));
     const slugs = new Set(await getPublishedProductSlugs());
-    if (IS_NAS_SITE) for (const product of NAS_SEED_PRODUCTS) slugs.add(product.slug);
     return [...slugs].map((slug) => ({ slug }));
   } catch {
     return IS_NAS_SITE ? NAS_SEED_PRODUCTS.map((product) => ({ slug: product.slug })) : [];
@@ -86,12 +87,17 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }) {
   const { slug } = await params;
   try {
-    let [product, profile] = await Promise.all([
-      getPublishedProductBySlug(slug).catch(() => null),
-      getSanityDirectoryProfile("product", slug),
-    ]);
-    const seedProduct = IS_NAS_SITE ? getNasProductBySlug(slug) : null;
-    if (!product && seedProduct) product = seedProduct;
+    let product = null;
+    let profile = null;
+    if (IS_NAS_SITE) {
+      product = getNasProductBySlug(slug);
+      profile = product?.profile ?? null;
+    } else {
+      [product, profile] = await Promise.all([
+        getPublishedProductBySlug(slug).catch(() => null),
+        getSanityDirectoryProfile("product", slug),
+      ]);
+    }
     if (!product && profile) {
       const title = profile.seoTitle || `${profile.title} — specs, compatibility and our verdict`;
       const description =
@@ -163,12 +169,15 @@ export default async function ProductPage({ params }) {
   let profile = null;
   let loadError = false;
   try {
-    [product, profile] = await Promise.all([
-      getPublishedProductBySlug(slug).catch(() => null),
-      getSanityDirectoryProfile("product", slug),
-    ]);
-    const seedProduct = IS_NAS_SITE ? getNasProductBySlug(slug) : null;
-    if (!product && seedProduct) product = seedProduct;
+    if (IS_NAS_SITE) {
+      product = getNasProductBySlug(slug);
+      profile = product?.profile ?? null;
+    } else {
+      [product, profile] = await Promise.all([
+        getPublishedProductBySlug(slug).catch(() => null),
+        getSanityDirectoryProfile("product", slug),
+      ]);
+    }
   } catch {
     loadError = true;
   }
@@ -194,18 +203,18 @@ export default async function ProductPage({ params }) {
   if (!product && profile) return <SanityProductProfilePage profile={profile} />;
   if (!product) notFound();
 
-  const isNasSeed = IS_NAS_SITE && product.evidenceTier === "seed-detailed";
+  const isNasSeed = IS_NAS_SITE && product.evidenceTier === "detailed-batch1";
   const [category, productType, definitions, specRows, sources, related, primaryMedia, sameType, activeRules] =
     isNasSeed
       ? [
           NAS_CATEGORY,
-          NAS_PRODUCT_TYPE,
-          NAS_SPEC_DEFINITIONS,
+          product.productType ?? NAS_PRODUCT_TYPE,
+          NAS_SPEC_DEFINITIONS.filter((definition) => product.specs.some((spec) => spec.key === definition.key)),
           product.specRows,
           product.sources,
           [],
           product.primary_media,
-          NAS_SEED_PRODUCTS.filter((other) => other.slug !== product.slug).slice(0, 5),
+          NAS_SEED_PRODUCTS.filter((other) => other.slug !== product.slug && other.productTypeSlug === product.productTypeSlug).slice(0, 5),
           [],
         ]
       : await Promise.all([

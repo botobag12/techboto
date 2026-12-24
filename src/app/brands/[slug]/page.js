@@ -42,8 +42,8 @@ const PAGE_SIZE = 12;
  */
 export async function generateStaticParams() {
   try {
+    if (IS_NAS_SITE) return NAS_SEED_BRANDS.map((brand) => ({ slug: brand.slug }));
     const slugs = new Set((await getBrands()).map((brand) => brand.slug));
-    if (IS_NAS_SITE) for (const brand of NAS_SEED_BRANDS) slugs.add(brand.slug);
     return [...slugs].map((slug) => ({ slug }));
   } catch {
     return IS_NAS_SITE ? NAS_SEED_BRANDS.map((brand) => ({ slug: brand.slug })) : [];
@@ -59,11 +59,16 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }) {
   const { slug } = await params;
   try {
-    let [brand, profile] = await Promise.all([
-      getBrandBySlug(slug).catch(() => null),
-      getSanityDirectoryProfile("brand", slug),
-    ]);
-    if (!brand && IS_NAS_SITE) brand = getNasBrandBySlug(slug);
+    let brand = null;
+    let profile = null;
+    if (IS_NAS_SITE) {
+      brand = getNasBrandBySlug(slug);
+    } else {
+      [brand, profile] = await Promise.all([
+        getBrandBySlug(slug).catch(() => null),
+        getSanityDirectoryProfile("brand", slug),
+      ]);
+    }
     if (!brand && !profile) return { title: "Brand not found", robots: { index: false, follow: true } };
     const name = profile?.title || brand.name;
     const description =
@@ -109,35 +114,22 @@ async function BrandProducts({ brand, searchParams }) {
 
   let allProducts = [];
   try {
-    allProducts = brand.id && !(IS_NAS_SITE && brand.evidenceTier === "seed-detailed")
+    allProducts = brand.id && !IS_NAS_SITE
       ? await getPublishedProducts({ brandId: brand.id, sort: "name-asc", limit: 1000 })
       : [];
   } catch {
     allProducts = [];
   }
-  if (IS_NAS_SITE) {
-    const bySlug = new Map(allProducts.map((product) => [product.slug, product]));
-    for (const seed of getNasProductsByBrand(brand.slug)) {
-      if (!bySlug.has(seed.slug)) bySlug.set(seed.slug, seed);
-    }
-    allProducts = [...bySlug.values()];
-  }
-  const productDirectory = await getProductDirectoryListing(allProducts, { brandSlug: brand.slug });
-  if (IS_NAS_SITE) {
-    const detailedSlugs = new Set(productDirectory.detailed.map((entry) => entry.slug));
-    for (const seed of getNasProductsByBrand(brand.slug)) {
-      if (!detailedSlugs.has(seed.slug)) {
-        productDirectory.detailed.push({
+  const productDirectory = IS_NAS_SITE
+    ? {
+        detailed: getNasProductsByBrand(brand.slug).map((seed) => ({
           slug: seed.slug, name: seed.name, brandSlug: seed.brandSlug,
           brandName: seed.brandName, typeSlug: seed.productTypeSlug,
-          source: "nas-seed", product: seed, profile: seed.profile,
-        });
+          source: "nas-batch1", product: seed, profile: seed.profile,
+        })),
+        basic: [],
       }
-    }
-    productDirectory.basic = productDirectory.basic.filter(
-      (entry) => !productDirectory.detailed.some((detailed) => detailed.slug === entry.slug),
-    );
-  }
+    : await getProductDirectoryListing(allProducts, { brandSlug: brand.slug });
   const visibleBasicProducts = productDirectory.basic;
   // One combined detailed list (catalogue + Sanity-only) paginated
   // together. Previously catalogue rows were sliced to 12 while
@@ -172,7 +164,7 @@ async function BrandProducts({ brand, searchParams }) {
       <p className="mt-8 border-t border-line pt-5 text-sm text-muted" aria-live="polite">
         {visibleTotal === 0
           ? `No ${SITE.name.toLowerCase()} products from ${brand.name} listed yet.`
-          : `${visibleTotal} ${SITE.name.toLowerCase()} product${visibleTotal === 1 ? "" : "s"} from ${brand.name} — ${total} detailed, ${visibleBasicProducts.length} basic listing${visibleBasicProducts.length === 1 ? "" : "s"}${IS_NAS_SITE ? " — seed detailed evidence, revalidation pending" : ""}.`}
+          : `${visibleTotal} ${SITE.name.toLowerCase()} product${visibleTotal === 1 ? "" : "s"} from ${brand.name} — ${total} detailed, ${visibleBasicProducts.length} basic listing${visibleBasicProducts.length === 1 ? "" : "s"}${IS_NAS_SITE ? " — detailed Batch 1 profiles" : ""}.`}
       </p>
 
       <div className="mt-4">
@@ -240,14 +232,17 @@ export default async function BrandPage({ params, searchParams }) {
   let profile = null;
   let loadError = false;
   try {
-    [brand, profile] = await Promise.all([
-      getBrandBySlug(slug).catch(() => null),
-      getSanityDirectoryProfile("brand", slug),
-    ]);
-    if (!brand && IS_NAS_SITE) brand = getNasBrandBySlug(slug);
-    brand = brand
-      ? { ...brand, ...(brand.evidenceTier === "seed-detailed" ? {} : await getBrandProfileExtras(slug).catch(() => ({}))) }
-      : brand;
+    if (IS_NAS_SITE) {
+      brand = getNasBrandBySlug(slug);
+    } else {
+      [brand, profile] = await Promise.all([
+        getBrandBySlug(slug).catch(() => null),
+        getSanityDirectoryProfile("brand", slug),
+      ]);
+      brand = brand
+        ? { ...brand, ...(await getBrandProfileExtras(slug).catch(() => ({}))) }
+        : brand;
+    }
     if (!brand && profile) {
       // Sanity-first brand: verified in Studio, catalogue row may
       // follow. Detailed profile renders; product list stays empty
