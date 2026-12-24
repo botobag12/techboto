@@ -4,6 +4,7 @@ import {
   getRequestHost,
 } from "./lib/seo/indexing.js";
 import { withCompatibilityProductsEdgeCache } from "./lib/cloudflare/public-api-cache.js";
+import { withSanityWebhookGuard } from "./lib/cloudflare/sanity-webhook-guard.js";
 
 /**
  * Cloudflare entrypoint. Delegates to vinext, then applies per-request
@@ -19,10 +20,10 @@ const worker = {
    * @returns {Promise<Response>} Response, protected on preview hosts.
    */
   async fetch(request, env, ctx) {
-    const response = await withCompatibilityProductsEdgeCache(
-      request,
-      ctx,
-      (cacheRequest) => handler.fetch(cacheRequest, env, ctx),
+    const response = await withSanityWebhookGuard(request, env, (guarded) =>
+      withCompatibilityProductsEdgeCache(guarded, ctx, (cacheRequest) =>
+        handler.fetch(cacheRequest, env, ctx),
+      ),
     );
     return applyPreviewIndexingProtection(
       response,
