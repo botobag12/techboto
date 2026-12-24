@@ -83,7 +83,7 @@ export default async function AdminDashboardPage({ searchParams }) {
           <Button href={adminSiteHref("/admin/products", site.slug)} variant="secondary">
             Manage products
           </Button>
-          <Button href="/admin/products/new">Add product</Button>
+          <Button href={adminSiteHref("/admin/products/new", site.slug)}>Add product</Button>
         </div>
       </div>
 
@@ -103,19 +103,20 @@ export default async function AdminDashboardPage({ searchParams }) {
         <Card title="Catalogue">
           {countRow("Site categories", stats.catalogue.categories)}
           {countRow("Subcategories (product types)", stats.catalogue.productTypes)}
-          {countRow("Brands with full published products", stats.catalogue.brands)}
+          {countRow("Brands in this section (any status)", stats.catalogue.brands)}
+          {countRow("Brands with published products", stats.catalogue.brandsPublished)}
           {countRow("Media files", stats.mediaCount)}
           {countRow("Sources", stats.sourceCount)}
           <p className="mt-2 text-sm">
             <Link
-              href="/admin/categories"
+              href={adminSiteHref("/admin/categories", site.slug)}
               className="text-brand hover:underline"
             >
               Manage categories
             </Link>
             {" · "}
             <Link
-              href="/admin/product-types"
+              href={adminSiteHref("/admin/product-types", site.slug)}
               className="text-brand hover:underline"
             >
               Types
@@ -135,7 +136,7 @@ export default async function AdminDashboardPage({ searchParams }) {
         <Card title="Reported issues">
           {countRow("Open", stats.openIssues)}
           <p className="mt-2 text-sm">
-            <Link href="/admin/issues" className="text-brand hover:underline">
+            <Link href={adminSiteHref("/admin/issues", site.slug)} className="text-brand hover:underline">
               Open the review queue
             </Link>
           </p>
@@ -189,6 +190,13 @@ export default async function AdminDashboardPage({ searchParams }) {
                   {countRow("Total brands visible on site", directory.listings.totalBrandsVisible)}
                   {countRow("Total products visible on site", directory.listings.totalProductsVisible)}
                   {countRow("Basic listings awaiting full profile", directory.listings.awaitingGraduation)}
+                </>
+              ) : null}
+              {directory.catalogueDb ? (
+                <>
+                  {countRow("Supabase published products (this section)", directory.catalogueDb.publishedProducts)}
+                  {countRow("Supabase brands behind published products", directory.catalogueDb.publishedBrands)}
+                  {countRow("Supabase products, all statuses", directory.catalogueDb.totalProducts)}
                 </>
               ) : null}
               {countRow("Staging (actionable)", directory.tiers.staging ?? "—")}

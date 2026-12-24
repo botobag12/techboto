@@ -3,6 +3,7 @@ import { getAdminReferenceData } from "@/lib/admin/products";
 import { createRuleAction } from "../actions";
 import RuleForm from "@/components/admin/RuleForm";
 import EmptyState from "@/components/ui/EmptyState";
+import { resolveAdminSite } from "@/lib/admin/sites";
 
 /**
  * Create a compatibility rule as a draft version (Phase 4, slice 2).
@@ -18,11 +19,12 @@ export const metadata = {
  * redirects to the new rule's detail page on success.
  * @returns {Promise<import("react").JSX.Element>}
  */
-export default async function AdminRuleNewPage() {
+export default async function AdminRuleNewPage({ searchParams }) {
+  const site = resolveAdminSite((await searchParams)?.site);
   let reference = null;
   let loadError = null;
   try {
-    reference = await getAdminReferenceData(getSupabaseAdminClient());
+    reference = await getAdminReferenceData(getSupabaseAdminClient(), { categorySlug: site.slug });
   } catch (error) {
     loadError = error instanceof Error ? error.message : "Unknown error.";
   }
@@ -38,7 +40,7 @@ export default async function AdminRuleNewPage() {
 
   return (
     <div>
-      <h2 className="text-xl font-semibold text-ink">Add rule</h2>
+      <h2 className="text-xl font-semibold text-ink">{site.name} — Add rule</h2>
       <p className="mt-2 max-w-2xl text-sm text-muted">
         New rules start as drafts. Review the draft, then activate it —
         activating retires the previously active version of the same

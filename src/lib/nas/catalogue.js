@@ -2,6 +2,14 @@ import { NAS_SEED_CATEGORY } from "./seed-data.js";
 import { NAS_BATCH1_A_BRANDS, NAS_BATCH1_A_PRODUCTS } from "./batch1-a.js";
 import { NAS_BATCH1_B_BRANDS, NAS_BATCH1_B_PRODUCTS } from "./batch1-b.js";
 import { NAS_BATCH1_C_BRANDS, NAS_BATCH1_C_PRODUCTS } from "./batch1-c.js";
+import { NAS_BATCH2_A_BRANDS, NAS_BATCH2_A_PRODUCTS } from "./batch2-a.js";
+import { NAS_BATCH2_B_BRANDS, NAS_BATCH2_B_PRODUCTS } from "./batch2-b.js";
+import { NAS_BATCH2_C_BRANDS, NAS_BATCH2_C_PRODUCTS } from "./batch2-c.js";
+import { NAS_BRAND_PROFILES } from "./brand-profiles.js";
+import {
+  NAS_BRAND_LOGO_OVERRIDES,
+  NAS_PRODUCT_MEDIA_OVERRIDES,
+} from "./media-overrides.js";
 import {
   buildBrandListingRows,
   buildProductListingRows,
@@ -12,18 +20,23 @@ import { searchCatalogue } from "../search/catalogue-search.js";
 import { NAS_TYPES } from "../site-config.js";
 
 /**
- * NAS Batch 1 catalogue: 156 detailed products across 10 brands,
+ * NAS catalogue: 225 detailed products across 20 brands (Batch 1:
+ * 156 products / 10 brands; Batch 2: 69 products / 10 brands),
  * approved by Rahat on 2026-12-24 and researched from official
- * manufacturer sources. The two ZimaCube seed products are deferred
- * and intentionally excluded so public/admin counts are exactly
- * 156 products / 10 brands. Exact prices and regional availability
- * are backend-only and are not imported here.
+ * manufacturer sources. Exact prices and regional availability are
+ * backend-only and are not imported here. Exact official images
+ * and logos were completed for every product and brand on
+ * 2026-12-24 (media-overrides.js); no substitutes are used.
  */
 export const NAS_CATEGORY_SLUG = "nas-storage";
 export const NAS_PRODUCT_TYPE_SLUG = "nas-device";
-export const NAS_EVIDENCE_TIER = "detailed-batch1";
+export const NAS_EVIDENCE_TIER = "detailed";
 export const NAS_VERIFICATION_STATUS = "detailed";
-export const NAS_EVIDENCE_LABEL = "Detailed Batch 1 profile — official sources checked 2026-12-24";
+export const NAS_EVIDENCE_LABEL = "Detailed profile — official sources checked 2026-12-24";
+/** Evidence tier for a catalogue batch. */
+function evidenceTierFor(batch) { return batch?.startsWith("2") ? "detailed-batch2" : "detailed-batch1"; }
+/** Evidence label for a catalogue batch. */
+function evidenceLabelFor(batch) { return `Detailed Batch ${batch?.startsWith("2") ? "2" : "1"} profile — official sources checked 2026-12-24`; }
 
 export const NAS_CATEGORY = {
   id: NAS_CATEGORY_SLUG,
@@ -49,15 +62,27 @@ export const NAS_PRODUCT_TYPE = NAS_PRODUCT_TYPES.find((type) => type.slug === N
 const typeBySlug = new Map(NAS_PRODUCT_TYPES.map((type) => [type.slug, type]));
 
 const RAW_BRANDS = [
-  ...NAS_BATCH1_A_BRANDS.map((brand) => ({ ...brand, batch: "a" })),
-  ...NAS_BATCH1_B_BRANDS.map((brand) => ({ ...brand, batch: "b" })),
-  ...NAS_BATCH1_C_BRANDS.map((brand) => ({ ...brand, batch: "c" })),
+  ...NAS_BATCH1_A_BRANDS.map((brand) => ({ ...brand, batch: "1-a" })),
+  ...NAS_BATCH1_B_BRANDS.map((brand) => ({ ...brand, batch: "1-b" })),
+  ...NAS_BATCH1_C_BRANDS.map((brand) => ({ ...brand, batch: "1-c" })),
+  ...NAS_BATCH2_A_BRANDS.map((brand) => ({ ...brand, batch: "2-a" })),
+  ...NAS_BATCH2_B_BRANDS.map((brand) => ({ ...brand, batch: "2-b" })),
+  ...NAS_BATCH2_C_BRANDS.map((brand) => ({ ...brand, batch: "2-c" })),
 ];
 const RAW_PRODUCTS = [
-  ...NAS_BATCH1_A_PRODUCTS.map((product) => ({ ...product, batch: "a" })),
-  ...NAS_BATCH1_B_PRODUCTS.map((product) => ({ ...product, batch: "b" })),
-  ...NAS_BATCH1_C_PRODUCTS.map((product) => ({ ...product, batch: "c" })),
-];
+  ...NAS_BATCH1_A_PRODUCTS.map((product) => ({ ...product, batch: "1-a" })),
+  ...NAS_BATCH1_B_PRODUCTS.map((product) => ({ ...product, batch: "1-b" })),
+  ...NAS_BATCH1_C_PRODUCTS.map((product) => ({ ...product, batch: "1-c" })),
+  ...NAS_BATCH2_A_PRODUCTS.map((product) => ({ ...product, batch: "2-a" })),
+  ...NAS_BATCH2_B_PRODUCTS.map((product) => ({ ...product, batch: "2-b" })),
+  ...NAS_BATCH2_C_PRODUCTS.map((product) => ({ ...product, batch: "2-c" })),
+].map((product) => ({
+  ...product,
+  media: product.media ?? NAS_PRODUCT_MEDIA_OVERRIDES[product.slug] ?? null,
+}));
+for (const brand of RAW_BRANDS) {
+  brand.logo = brand.logo ?? NAS_BRAND_LOGO_OVERRIDES[brand.slug] ?? null;
+}
 
 const SPEC_KEY_ALIASES = {
   cpu: "cpu_model",
@@ -150,7 +175,7 @@ const definitionByKey = new Map(NAS_SPEC_DEFINITIONS.map((definition) => [defini
 function enrichMedia(product) {
   const media = product.media;
   if (!media) return null;
-  const folder = `nas-batch1-${product.batch}`;
+  const folder = media.mediaFolder ?? `nas-batch${product.batch}`;
   const enriched = {
     ...media,
     id: `${product.slug}:primary-media`,
@@ -190,7 +215,7 @@ function enrichMedia(product) {
 
 function enrichLogo(brand) {
   if (!brand.logo) return null;
-  const folder = `nas-batch1-${brand.batch}`;
+  const folder = brand.logo.mediaFolder ?? `nas-batch${brand.batch}`;
   const media = {
     ...brand.logo,
     id: `${brand.slug}:logo-media`,
@@ -353,8 +378,9 @@ function enrichProduct(product) {
     priceClass: product.pricePosition ?? null,
     tier: "detailed",
     kind: "detailed",
-    evidenceTier: NAS_EVIDENCE_TIER,
-    evidenceLabel: NAS_EVIDENCE_LABEL,
+    batch: product.batch,
+    evidenceTier: evidenceTierFor(product.batch),
+    evidenceLabel: evidenceLabelFor(product.batch),
     verificationStatus: NAS_VERIFICATION_STATUS,
     verification_status: NAS_VERIFICATION_STATUS,
     revalidationPending: false,
@@ -384,16 +410,44 @@ function enrichProduct(product) {
   };
 }
 
-export const NAS_BATCH1_PRODUCTS = RAW_PRODUCTS.map(enrichProduct)
+export const NAS_PRODUCTS = RAW_PRODUCTS.map(enrichProduct)
   .sort((a, b) => a.displayName.localeCompare(b.displayName));
-export const NAS_BATCH1_BRANDS = RAW_BRANDS.map((brand) => {
-  const products = NAS_BATCH1_PRODUCTS.filter((product) => product.brandSlug === brand.slug);
+export const NAS_BRANDS = RAW_BRANDS.map((brand) => {
+  const products = NAS_PRODUCTS.filter((product) => product.brandSlug === brand.slug);
   const logo = enrichLogo(brand);
+  const brandProfile = NAS_BRAND_PROFILES[brand.slug] ?? null;
+  const description = brandProfile?.description ?? brand.description ?? null;
+  const typeNames = [...new Set(products.map((product) => product.productType.name))];
+  const profile = brandProfile ? {
+    title: brand.name,
+    slug: brand.slug,
+    summary: description,
+    seoTitle: `${brand.name} NAS & storage — products, compatibility and our verdict`,
+    seoDescription: description,
+    verdict: brandProfile.verdict,
+    strengths: brandProfile.strengths ?? [],
+    considerations: brandProfile.considerations ?? [],
+    compatibilityNotes: brandProfile.compatibilityNotes ?? null,
+    faqs: brandProfile.faqs ?? [],
+    sources: (brandProfile.sources ?? []).map((source) => ({ ...source, official: true })),
+    specifications: [
+      { label: "Detailed products in catalogue", value: String(products.length) },
+      { label: "Product types", value: typeNames.join(", ") },
+      ...(brand.website_url ? [{ label: "Official website", value: brand.website_url }] : []),
+    ],
+    body: (brandProfile.body ?? []).map((text, index) => ({
+      _type: "block", _key: `${brand.slug}-body-${index}`, style: "normal",
+      children: [{ _type: "span", _key: `${brand.slug}-span-${index}`, text }],
+    })),
+    verificationStatus: NAS_VERIFICATION_STATUS,
+    lastVerifiedAt: "2026-12-24",
+  } : null;
   return {
     id: brand.slug,
     slug: brand.slug,
     name: brand.name,
-    description: brand.description ?? null,
+    description,
+    profile,
     country_of_origin: brand.country_of_origin ?? null,
     countryOfOrigin: brand.country_of_origin ?? null,
     website_url: brand.website_url ?? null,
@@ -404,8 +458,9 @@ export const NAS_BATCH1_BRANDS = RAW_BRANDS.map((brand) => {
     categorySlug: NAS_CATEGORY_SLUG,
     tier: "detailed",
     kind: "detailed",
-    evidenceTier: NAS_EVIDENCE_TIER,
-    evidenceLabel: NAS_EVIDENCE_LABEL,
+    batch: brand.batch,
+    evidenceTier: evidenceTierFor(brand.batch),
+    evidenceLabel: evidenceLabelFor(brand.batch),
     verificationStatus: NAS_VERIFICATION_STATUS,
     verification_status: NAS_VERIFICATION_STATUS,
     revalidationPending: false,
@@ -415,16 +470,27 @@ export const NAS_BATCH1_BRANDS = RAW_BRANDS.map((brand) => {
     ecosystems: [],
     countries: [],
     href: `/brands/${brand.slug}`,
-    searchText: [brand.name, brand.description, brand.country_of_origin, "NAS"].filter(Boolean).join(" "),
+    searchText: [brand.name, description, brandProfile?.verdict?.headline, brand.country_of_origin, "NAS"].filter(Boolean).join(" "),
   };
 }).sort((a, b) => a.name.localeCompare(b.name));
 
-// Backwards-compatible names used across the preview surfaces.
-export const NAS_SEED_PRODUCTS = NAS_BATCH1_PRODUCTS;
-export const NAS_SEED_BRANDS = NAS_BATCH1_BRANDS;
+// Backwards-compatible names used across the preview surfaces. The
+// Batch 1 names now alias the full 225-product / 20-brand catalogue.
+export const NAS_BATCH1_PRODUCTS = NAS_PRODUCTS;
+export const NAS_BATCH1_BRANDS = NAS_BRANDS;
+export const NAS_SEED_PRODUCTS = NAS_PRODUCTS;
+export const NAS_SEED_BRANDS = NAS_BRANDS;
+export const NAS_CATALOGUE_COUNTS = {
+  products: NAS_PRODUCTS.length,
+  brands: NAS_BRANDS.length,
+  batch1Products: NAS_PRODUCTS.filter((product) => product.batch.startsWith("1")).length,
+  batch2Products: NAS_PRODUCTS.filter((product) => product.batch.startsWith("2")).length,
+  productsWithImages: NAS_PRODUCTS.filter((product) => product.image).length,
+  brandsWithLogos: NAS_BRANDS.filter((brand) => brand.logo).length,
+};
 
-const productBySlug = new Map(NAS_BATCH1_PRODUCTS.map((product) => [product.slug, product]));
-const brandBySlug = new Map(NAS_BATCH1_BRANDS.map((brand) => [brand.slug, brand]));
+const productBySlug = new Map(NAS_PRODUCTS.map((product) => [product.slug, product]));
+const brandBySlug = new Map(NAS_BRANDS.map((brand) => [brand.slug, brand]));
 
 export function getNasProductBySlug(slug) {
   return productBySlug.get(slug) ?? null;
@@ -433,7 +499,7 @@ export function getNasBrandBySlug(slug) {
   return brandBySlug.get(slug) ?? null;
 }
 export function getNasProductsByBrand(brandSlug) {
-  return NAS_BATCH1_PRODUCTS.filter((product) => product.brandSlug === brandSlug);
+  return NAS_PRODUCTS.filter((product) => product.brandSlug === brandSlug);
 }
 export function getNasProductSpecs(slug) {
   return getNasProductBySlug(slug)?.specs ?? [];
@@ -449,42 +515,42 @@ export function getNasProductMedia(slug) {
 }
 
 export const NAS_SPECS_BY_PRODUCT_SLUG = Object.fromEntries(
-  NAS_BATCH1_PRODUCTS.map((product) => [product.slug, product.specs]),
+  NAS_PRODUCTS.map((product) => [product.slug, product.specs]),
 );
 export const NAS_SOURCES_BY_PRODUCT_SLUG = Object.fromEntries(
-  NAS_BATCH1_PRODUCTS.map((product) => [product.slug, product.sources]),
+  NAS_PRODUCTS.map((product) => [product.slug, product.sources]),
 );
 export const NAS_MEDIA_BY_PRODUCT_SLUG = Object.fromEntries(
-  NAS_BATCH1_PRODUCTS.map((product) => [product.slug, product.media]),
+  NAS_PRODUCTS.map((product) => [product.slug, product.media]),
 );
 
 export function buildNasListingDatasets() {
   const productDirectory = {
-    detailed: NAS_BATCH1_PRODUCTS.map((product) => ({
+    detailed: NAS_PRODUCTS.map((product) => ({
       slug: product.slug,
       name: product.name,
       brandSlug: product.brandSlug,
       brandName: product.brandName,
       typeSlug: product.productTypeSlug,
-      source: "nas-batch1",
+      source: `nas-batch${product.batch[0]}`,
       product,
       profile: product.profile,
     })),
     basic: [],
   };
   const brandDirectory = {
-    detailed: NAS_BATCH1_BRANDS.map((brand) => ({ ...brand })),
+    detailed: NAS_BRANDS.map((brand) => ({ ...brand })),
     basic: [],
   };
-  const products = buildProductListingRows({ brands: NAS_BATCH1_BRANDS, directory: productDirectory });
+  const products = buildProductListingRows({ brands: NAS_BRANDS, directory: productDirectory });
   products.rows = products.rows.map((row) => {
     const product = productBySlug.get(row.slug);
     return {
       ...row,
       categorySlug: NAS_CATEGORY_SLUG,
       productTypeSlug: product.productTypeSlug,
-      evidenceTier: NAS_EVIDENCE_TIER,
-      evidenceLabel: NAS_EVIDENCE_LABEL,
+      evidenceTier: product.evidenceTier,
+      evidenceLabel: product.evidenceLabel,
       verificationStatus: NAS_VERIFICATION_STATUS,
       revalidationPending: false,
       pricePosition: product.pricePosition,
@@ -499,8 +565,8 @@ export function buildNasListingDatasets() {
     return {
       ...row,
       categorySlug: NAS_CATEGORY_SLUG,
-      evidenceTier: NAS_EVIDENCE_TIER,
-      evidenceLabel: NAS_EVIDENCE_LABEL,
+      evidenceTier: brand.evidenceTier,
+      evidenceLabel: brand.evidenceLabel,
       verificationStatus: NAS_VERIFICATION_STATUS,
       revalidationPending: false,
       href: brand.href,
@@ -525,7 +591,7 @@ export const NAS_PRODUCT_LISTING_ROWS = NAS_LISTING_DATASETS.products.rows;
 export const NAS_BRAND_LISTING_ROWS = NAS_LISTING_DATASETS.brands.rows;
 export const NAS_BRAND_OPTIONS = NAS_LISTING_DATASETS.products.brandOptions;
 
-export const NAS_PRODUCT_SEARCH_SUMMARIES = NAS_BATCH1_PRODUCTS.map((product) => ({
+export const NAS_PRODUCT_SEARCH_SUMMARIES = NAS_PRODUCTS.map((product) => ({
   id: product.id,
   slug: product.slug,
   name: product.displayName,
@@ -540,7 +606,7 @@ export const NAS_PRODUCT_SEARCH_SUMMARIES = NAS_BATCH1_PRODUCTS.map((product) =>
   categorySlug: NAS_CATEGORY_SLUG,
   productTypeSlug: product.productTypeSlug,
   tier: "detailed",
-  evidenceTier: NAS_EVIDENCE_TIER,
+  evidenceTier: product.evidenceTier,
   verificationStatus: NAS_VERIFICATION_STATUS,
   revalidationPending: false,
   pricePosition: product.pricePosition,
@@ -549,7 +615,7 @@ export const NAS_PRODUCT_SEARCH_SUMMARIES = NAS_BATCH1_PRODUCTS.map((product) =>
   href: product.href,
   searchText: product.searchText,
 }));
-export const NAS_BRAND_SEARCH_SUMMARIES = NAS_BATCH1_BRANDS.map((brand) => ({
+export const NAS_BRAND_SEARCH_SUMMARIES = NAS_BRANDS.map((brand) => ({
   id: brand.id,
   slug: brand.slug,
   name: brand.name,
@@ -559,7 +625,7 @@ export const NAS_BRAND_SEARCH_SUMMARIES = NAS_BATCH1_BRANDS.map((brand) => ({
   logo: brand.logo,
   categorySlug: NAS_CATEGORY_SLUG,
   tier: "detailed",
-  evidenceTier: NAS_EVIDENCE_TIER,
+  evidenceTier: brand.evidenceTier,
   verificationStatus: NAS_VERIFICATION_STATUS,
   revalidationPending: false,
   productCount: brand.productCount,
@@ -583,7 +649,7 @@ export function searchNasCatalogue(q, { page = 1, pageSize = 12 } = {}) {
   });
 }
 
-export const NAS_COMPATIBILITY_PRODUCTS = NAS_BATCH1_PRODUCTS.map((product) => ({
+export const NAS_COMPATIBILITY_PRODUCTS = NAS_PRODUCTS.map((product) => ({
   id: product.id,
   name: product.displayName,
   seedName: product.name,
@@ -595,10 +661,10 @@ export const NAS_COMPATIBILITY_PRODUCTS = NAS_BATCH1_PRODUCTS.map((product) => (
   productTypeSlug: product.productTypeSlug,
   brandName: product.brandName,
   brandSlug: product.brandSlug,
-  source: "nas-batch1",
+  source: `nas-batch${product.batch[0]}`,
   summary: product.description,
   image: product.image ? { src: product.image.src, alt: product.image.alt } : null,
-  evidenceTier: NAS_EVIDENCE_TIER,
+  evidenceTier: product.evidenceTier,
   verificationStatus: NAS_VERIFICATION_STATUS,
   revalidationPending: false,
   specs: { ...product.specValues },
@@ -629,7 +695,7 @@ export function getNasCompatibilityProductSpecs(slug) {
   }]));
 }
 
-export const NAS_COMPARE_PRODUCTS = NAS_BATCH1_PRODUCTS.map((product) => ({
+export const NAS_COMPARE_PRODUCTS = NAS_PRODUCTS.map((product) => ({
   ...product.profile,
   id: product.id,
   slug: product.slug,
@@ -653,14 +719,14 @@ export const NAS_COMPARE_PRODUCTS = NAS_BATCH1_PRODUCTS.map((product) => ({
   priceClass: product.priceClass,
   verification_status: NAS_VERIFICATION_STATUS,
   verificationStatus: NAS_VERIFICATION_STATUS,
-  evidenceTier: NAS_EVIDENCE_TIER,
+  evidenceTier: product.evidenceTier,
   revalidationPending: false,
   specs: product.specs,
   specifications: product.profile.specifications,
   href: product.href,
 }));
 export const NAS_COMPARE_SPEC_ROWS_BY_PRODUCT_SLUG = Object.fromEntries(
-  NAS_BATCH1_PRODUCTS.map((product) => [product.slug, product.specRows]),
+  NAS_PRODUCTS.map((product) => [product.slug, product.specRows]),
 );
 export const NAS_COMPARE_CATALOGUE = {
   category: NAS_CATEGORY,

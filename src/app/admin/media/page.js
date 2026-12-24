@@ -13,6 +13,8 @@ import Badge from "@/components/ui/Badge";
 import Table from "@/components/ui/Table";
 import Pagination from "@/components/ui/Pagination";
 import EmptyState from "@/components/ui/EmptyState";
+import AdminSiteSelector from "@/components/admin/AdminSiteSelector";
+import { adminSiteHref, resolveAdminSite } from "@/lib/admin/sites";
 import Card from "@/components/ui/Card";
 
 /**
@@ -43,15 +45,18 @@ const LICENCE_TONE = {
  */
 async function MediaList({ searchParams }) {
   const parsed = adminMediaListSchema.safeParse(await searchParams);
+  const site = resolveAdminSite((await searchParams)?.site);
   const filters = parsed.success
     ? {
+        site: site.slug,
+        categorySlug: site.slug,
         q: parsed.data.q,
         mediaType: parsed.data.media_type ?? "",
         licence: parsed.data.licence ?? "",
         needsReview: parsed.data.needs_review ?? false,
         page: parsed.data.page,
       }
-    : { q: "", mediaType: "", licence: "", needsReview: false, page: 1 };
+    : { site: site.slug, categorySlug: site.slug, q: "", mediaType: "", licence: "", needsReview: false, page: 1 };
 
   let result = null;
   let queue = null;
@@ -62,7 +67,7 @@ async function MediaList({ searchParams }) {
       listAdminMedia(client, { ...filters, perPage: 12 }),
       filters.needsReview
         ? Promise.resolve(null)
-        : getMediaReviewQueue(client, { limit: 5 }),
+        : getMediaReviewQueue(client, { limit: 5, categorySlug: site.slug }),
     ]);
     result = list;
     queue = reviewQueue;
@@ -81,6 +86,7 @@ async function MediaList({ searchParams }) {
 
   const buildHref = (page, extra = {}) => {
     const params = new URLSearchParams();
+    params.set("site", filters.site);
     if (filters.q) params.set("q", filters.q);
     if (filters.mediaType) params.set("media_type", filters.mediaType);
     if (filters.licence) params.set("licence", filters.licence);
@@ -136,7 +142,7 @@ async function MediaList({ searchParams }) {
                 ? "Nothing matches these filters — clear them or register media."
                 : "No media is registered yet. Register product images with their licence evidence."
             }
-            action={<Button href="/admin/media/new">Register media</Button>}
+            action={<Button href={adminSiteHref("/admin/media/new", site.slug)}>Register media</Button>}
           />
         ) : (
           <div>
@@ -195,12 +201,13 @@ async function MediaList({ searchParams }) {
  * @param {Promise<object>} props.searchParams
  * @returns {Promise<import("react").JSX.Element>}
  */
-export default function AdminMediaPage({ searchParams }) {
+export default async function AdminMediaPage({ searchParams }) {
+  const site = resolveAdminSite((await searchParams)?.site);
   return (
     <div>
       <div className="flex flex-wrap items-center justify-between gap-4">
-        <h2 className="text-xl font-semibold text-ink">Media</h2>
-        <Button href="/admin/media/new">Register media</Button>
+        <div><h2 className="text-xl font-semibold text-ink">{site.name} media</h2><p className="mt-1 text-sm text-muted">Filtered to this website section only.</p></div>
+        <Button href={adminSiteHref("/admin/media/new", site.slug)}>Register media</Button>
       </div>
       <p className="mt-2 max-w-2xl text-sm text-muted">
         The licence registry: every image with its source, licence and
@@ -208,10 +215,12 @@ export default function AdminMediaPage({ searchParams }) {
         is confirmed with evidence — unknown is never treated as yes.
       </p>
 
+      <AdminSiteSelector currentSite={site.slug} basePath="/admin/media" />
       <form
         method="get"
         className="mt-6 flex flex-wrap items-end gap-3 rounded-lg border border-line bg-surface p-4"
       >
+        <input type="hidden" name="site" value={site.slug} />
         <div className="min-w-48 flex-1">
           <label htmlFor="admin-q" className="mb-1 block text-sm font-medium text-ink">
             Search

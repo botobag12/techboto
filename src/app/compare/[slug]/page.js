@@ -150,7 +150,7 @@ function CompareHeader({ products, priceIndicators = [] }) {
               <span className="font-medium text-ink">Price indicator: </span>
               <Badge tone="neutral">{priceLabel}</Badge>
             </p>
-            {product.evidenceTier ? <p className="mt-2 text-xs text-muted">Detailed Batch 1 profile — official sources checked</p> : null}
+            {product.evidenceTier ? <p className="mt-2 text-xs text-muted">{product.evidenceLabel ?? "Detailed profile — official sources checked 2026-12-24"}</p> : null}
           </article>
         );
       })}
@@ -391,7 +391,7 @@ export default async function CompareDetailPage({ params }) {
       <div className="mx-auto max-w-6xl px-4 py-10">
         <Breadcrumbs items={[...breadcrumbItems, { label: title }]} />
         <h1 className="mt-4 text-3xl font-bold">Compare: {title}</h1>
-        <p className="mt-2 text-sm text-muted">Detailed Batch 1 profiles from official manufacturer sources. Available features first; unspecified values are listed separately and count for nobody. Price indicators are relative only.</p>
+        <p className="mt-2 text-sm text-muted">Detailed profiles from official manufacturer sources. Available features first; unspecified values are listed separately and count for nobody. Price indicators are relative only.</p>
         <CompareHeader products={loadedProducts} priceIndicators={result.priceIndicators} />
         <section aria-labelledby="compare-summary-heading" className="mt-8 rounded-lg border border-line bg-surface px-4 py-4">
           <p className="eyebrow">Verdict</p>

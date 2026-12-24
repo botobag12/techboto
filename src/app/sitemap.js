@@ -54,7 +54,7 @@ export default async function sitemap() {
   let products = [];
   let sanityDirectory = { brands: [], products: [], categories: [] };
   try {
-    if (IS_NAS_SITE) throw new Error("NAS Batch 1 catalogue only");
+    if (IS_NAS_SITE) throw new Error("NAS catalogue only");
     [categories, brands, products] = await Promise.all([
       getCategories(),
       getBrands(),
@@ -66,7 +66,7 @@ export default async function sitemap() {
     products = [];
   }
   try {
-    if (IS_NAS_SITE) throw new Error("NAS Batch 1 catalogue only");
+    if (IS_NAS_SITE) throw new Error("NAS catalogue only");
     const { query, params } = buildDirectorySitemapQuery();
     sanityDirectory =
       (await getSanityClient().fetch(query, params, { next: { revalidate: 86400 } })) ?? sanityDirectory;

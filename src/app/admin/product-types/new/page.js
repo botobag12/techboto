@@ -3,6 +3,7 @@ import { getAdminReferenceData } from "@/lib/admin/products";
 import { createProductTypeAction } from "../actions";
 import ProductTypeForm from "@/components/admin/ProductTypeForm";
 import EmptyState from "@/components/ui/EmptyState";
+import { resolveAdminSite } from "@/lib/admin/sites";
 
 /**
  * Create a product type (Phase 4, slice 3).
@@ -17,11 +18,12 @@ export const metadata = {
  * The create action redirects to the type's edit page on success.
  * @returns {Promise<import("react").JSX.Element>}
  */
-export default async function AdminProductTypeNewPage() {
+export default async function AdminProductTypeNewPage({ searchParams }) {
+  const site = resolveAdminSite((await searchParams)?.site);
   let categories = [];
   let loadError = null;
   try {
-    const reference = await getAdminReferenceData(getSupabaseAdminClient());
+    const reference = await getAdminReferenceData(getSupabaseAdminClient(), { categorySlug: site.slug });
     categories = reference.categories;
   } catch (error) {
     loadError = error instanceof Error ? error.message : "Unknown error.";
@@ -47,7 +49,7 @@ export default async function AdminProductTypeNewPage() {
 
   return (
     <div>
-      <h2 className="text-xl font-semibold text-ink">Add product type</h2>
+      <h2 className="text-xl font-semibold text-ink">{site.name} — Add product type</h2>
       <div className="mt-6">
         <ProductTypeForm
           productType={null}

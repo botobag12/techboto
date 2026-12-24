@@ -88,6 +88,18 @@ const RUN_COLUMNS =
   "id, source_id, status, started_by, started_at, finished_at, " +
   "candidates_seen, candidates_new, notes";
 
+// site_key (migrations 0023/0024) rides along on every section-aware
+// read so queues can label and preserve the section. Loaders retry
+// without it only for Smart Home / combined views when the column
+// does not exist yet; a NAS view without the column is unavailable
+// rather than leaking legacy Smart Home rows.
+const candidateColumns = (withSiteKey) =>
+  withSiteKey ? `site_key, ${CANDIDATE_COLUMNS}` : CANDIDATE_COLUMNS;
+const basicColumns = (withSiteKey) =>
+  withSiteKey ? `site_key, ${BASIC_COLUMNS}` : BASIC_COLUMNS;
+const runColumns = (withSiteKey) =>
+  withSiteKey ? `site_key, ${RUN_COLUMNS}` : RUN_COLUMNS;
+
 export const DIRECTORY_PAGE_SIZE = 25;
 
 /** Review-note form shared by every directory decision. */
@@ -253,13 +265,85 @@ export function summarizeListingDatasets(datasets) {
  */
 async function getListingCounts({ listingDatasets, loadListingDatasets, siteKey = null } = {}) {
   try {
-    const datasets =
-      listingDatasets !== undefined
-        ? listingDatasets
-        : loadListingDatasets
-        ? await loadListingDatasets(specificSiteKey(siteKey) ?? undefined)
-        : await (await import("../directory/listing-datasets.js")).loadListingDatasets(specificSiteKey(siteKey) ?? undefined);
+    const load = loadListingDatasets
+      ? (key) => loadListingDatasets(key)
+      : async (key) =>
+          (await import("../directory/listing-datasets.js")).loadListingDatasets(key);
+    if (listingDatasets !== undefined) return summarizeListingDatasets(listingDatasets);
+    if (siteKey === "all") {
+      // Combined view sums the two live sections. Slug sets are
+      // summed per section, never unioned: the same brand slug in
+      // Smart Home and NAS is one visible brand on each site.
+      const [smart, nas] = await Promise.all([load("smart-home"), load("nas-storage")]);
+      const a = summarizeListingDatasets(smart);
+      const b = summarizeListingDatasets(nas);
+      if (!a || !b) return null;
+      const sum = {};
+      for (const key of Object.keys(a)) {
+        if (key === "detailedBrandSlugs") continue;
+        sum[key] = (a[key] ?? 0) + (b[key] ?? 0);
+      }
+      return {
+        ...sum,
+        detailedBrandSlugs: [...new Set([...a.detailedBrandSlugs, ...b.detailedBrandSlugs])],
+        bySite: { "smart-home": a, "nas-storage": b },
+      };
+    }
+    const datasets = await load(specificSiteKey(siteKey) ?? undefined);
     return summarizeListingDatasets(datasets);
+  } catch {
+    return null;
+  }
+}
+
+/**
+ * Structured-catalogue counts straight from Supabase for one
+ * section (or both live sections): published products and the
+ * distinct brands behind them, scoped by category slug. This is
+ * the reconciliation counterpart to the visible listing counts
+ * above — after the NAS SQL pack runs, NAS must read 225 published
+ * products / 20 brands here as well as in the listing dataset.
+ * Null when the catalogue tables cannot be read.
+ */
+async function getCatalogueDbCounts(client, siteKey) {
+  try {
+    const slugs = siteKey === "all" ? ["smart-home", "nas-storage"] : [specificSiteKey(siteKey) ?? "smart-home"];
+    const bySite = {};
+    for (const slug of slugs) {
+      const { data: category, error: categoryError } = await client
+        .from("categories").select("id").eq("slug", slug).maybeSingle();
+      if (categoryError) throw categoryError;
+      if (!category) {
+        bySite[slug] = { publishedProducts: 0, publishedBrands: 0, totalProducts: 0, totalBrands: 0 };
+        continue;
+      }
+      const rows = [];
+      for (let from = 0; ; from += 1000) {
+        const { data, error } = await client
+          .from("products").select("id, brand_id, status")
+          .eq("category_id", category.id)
+          .order("id", { ascending: true })
+          .range(from, from + 999);
+        if (error) throw error;
+        rows.push(...(data ?? []));
+        if ((data ?? []).length < 1000) break;
+      }
+      const published = rows.filter((row) => row.status === "published");
+      bySite[slug] = {
+        publishedProducts: published.length,
+        publishedBrands: new Set(published.map((row) => row.brand_id).filter(Boolean)).size,
+        totalProducts: rows.length,
+        totalBrands: new Set(rows.map((row) => row.brand_id).filter(Boolean)).size,
+      };
+    }
+    if (siteKey === "all") {
+      const total = { publishedProducts: 0, publishedBrands: 0, totalProducts: 0, totalBrands: 0 };
+      for (const counts of Object.values(bySite)) {
+        for (const key of Object.keys(total)) total[key] += counts[key];
+      }
+      return { ...total, bySite };
+    }
+    return { ...bySite[slugs[0]], bySite };
   } catch {
     return null;
   }
@@ -299,14 +383,16 @@ export async function listStagingCandidates(
     }
     return filtered;
   };
-  const run = async (withSite) => Promise.all([
+  const run = async (withSite, withSiteKeyColumn = Boolean(specificSiteKey(siteKey)) || siteKey === "all") => Promise.all([
     apply(client.from("directory_staging_candidates").select("id", { count: "exact", head: true }), withSite),
-    apply(client.from("directory_staging_candidates").select(CANDIDATE_COLUMNS).order("created_at", { ascending: false }).range(offset, offset + perPage - 1), withSite),
+    apply(client.from("directory_staging_candidates").select(candidateColumns(withSiteKeyColumn)).order("created_at", { ascending: false }).range(offset, offset + perPage - 1), withSite),
   ]);
   let [{ count, error: countError }, { data, error }] = await run(specificSiteKey(siteKey));
-  if ((isMissingSiteKeyError(countError) || isMissingSiteKeyError(error)) && specificSiteKey(siteKey)) {
-    if (siteKey !== "smart-home") return { available: false, siteKeyUnavailable: true, candidates: [], total: 0, page, perPage, totalPages: 1 };
-    [{ count, error: countError }, { data, error }] = await run(null);
+  if (isMissingSiteKeyError(countError) || isMissingSiteKeyError(error)) {
+    if (specificSiteKey(siteKey) && siteKey !== "smart-home") return { available: false, siteKeyUnavailable: true, candidates: [], total: 0, page, perPage, totalPages: 1 };
+    // Smart Home / combined view on a pre-0023 database: every row
+    // is Smart Home by construction, so the unscoped retry is exact.
+    [{ count, error: countError }, { data, error }] = await run(null, false);
   }
   if (countError) {
     if (isMissingTableError(countError)) {
@@ -338,16 +424,16 @@ export async function listBasicListings(
   client,
   { status = "", limit = 50, siteKey = null } = {},
 ) {
-  const run = async (withSite) => {
-    let query = client.from("directory_basic_listings").select(BASIC_COLUMNS).order("created_at", { ascending: false }).limit(limit);
+  const run = async (withSite, withSiteKeyColumn = Boolean(specificSiteKey(siteKey)) || siteKey === "all") => {
+    let query = client.from("directory_basic_listings").select(basicColumns(withSiteKeyColumn)).order("created_at", { ascending: false }).limit(limit);
     if (status) query = query.eq("status", status);
     if (withSite) query = query.eq("site_key", withSite);
     return query;
   };
   let { data, error } = await run(specificSiteKey(siteKey));
-  if (error && isMissingSiteKeyError(error) && specificSiteKey(siteKey)) {
-    if (siteKey !== "smart-home") return { available: false, siteKeyUnavailable: true, listings: [] };
-    ({ data, error } = await run(null));
+  if (error && isMissingSiteKeyError(error)) {
+    if (specificSiteKey(siteKey) && siteKey !== "smart-home") return { available: false, siteKeyUnavailable: true, listings: [] };
+    ({ data, error } = await run(null, false));
   }
   if (error) {
     if (isMissingTableError(error)) return { available: false, listings: [] };
@@ -367,9 +453,9 @@ export async function listBasicListings(
  * @returns {Promise<{available: boolean, candidates: object[]}>}
  */
 export async function listGraduationQueue(client, { limit = 50, siteKey = null } = {}) {
-  const run = async (withSite) => { let q = client.from("directory_staging_candidates").select(CANDIDATE_COLUMNS).in("status", ["detailed-candidate", "detailed-draft"]); if (withSite) q = q.eq("site_key", withSite); return q.order("quality_score", { ascending: false }).limit(limit); };
+  const run = async (withSite, withSiteKeyColumn = Boolean(specificSiteKey(siteKey)) || siteKey === "all") => { let q = client.from("directory_staging_candidates").select(candidateColumns(withSiteKeyColumn)).in("status", ["detailed-candidate", "detailed-draft"]); if (withSite) q = q.eq("site_key", withSite); return q.order("quality_score", { ascending: false }).limit(limit); };
   let { data, error } = await run(specificSiteKey(siteKey));
-  if (error && isMissingSiteKeyError(error) && specificSiteKey(siteKey)) { if (siteKey !== "smart-home") return { available: false, siteKeyUnavailable: true, candidates: [] }; ({ data, error } = await run(null)); }
+  if (error && isMissingSiteKeyError(error)) { if (specificSiteKey(siteKey) && siteKey !== "smart-home") return { available: false, siteKeyUnavailable: true, candidates: [] }; ({ data, error } = await run(null, false)); }
   if (error) {
     if (isMissingTableError(error)) return { available: false, candidates: [] };
     throw error;
@@ -472,23 +558,72 @@ export async function getDirectoryOverview(
     listings,
     graduationBrandCount,
     graduationProductCount,
+    catalogueDb,
   ] = await Promise.all([
     countByStatus("directory_staging_candidates", CANDIDATE_STATUSES),
     countByStatus("directory_basic_listings", BASIC_LISTING_STATUSES),
-    (async () => { const run = async (withSite) => { let q = client.from("directory_staging_candidates").select("quality_score, quality_decision, source_id"); if (withSite) q = q.eq("site_key", withSite); return q.limit(5000); }; let result = await run(specificSiteKey(siteKey)); if (result.error && isMissingSiteKeyError(result.error) && specificSiteKey(siteKey)) result = siteKey === "smart-home" ? await run(null) : { data: [], error: result.error }; return result; })(),
-    client
-      .from("directory_discovery_runs")
-      .select(RUN_COLUMNS)
-      .order("started_at", { ascending: false })
-      .limit(8),
-    client
-      .from("brand_coverage_summary")
-      .select(
+    (async () => {
+      const run = async (withSite) => {
+        const rows = [];
+        for (let from = 0; from < 20000; from += 1000) {
+          let q = client.from("directory_staging_candidates")
+            .select("quality_score, quality_decision, source_id")
+            .order("id", { ascending: true })
+            .range(from, from + 999);
+          if (withSite) q = q.eq("site_key", withSite);
+          const { data, error } = await q;
+          if (error) return { data: null, error };
+          rows.push(...(data ?? []));
+          if ((data ?? []).length < 1000) break;
+        }
+        return { data: rows, error: null };
+      };
+      let result = await run(specificSiteKey(siteKey));
+      if (result.error && isMissingSiteKeyError(result.error)) {
+        result = specificSiteKey(siteKey) && siteKey !== "smart-home"
+          ? { data: [], error: null, siteKeyUnavailable: true }
+          : await run(null);
+      }
+      return result;
+    })(),
+    (async () => {
+      const run = async (withSite, withColumn) => {
+        let q = client.from("directory_discovery_runs").select(runColumns(withColumn));
+        if (withSite) q = q.eq("site_key", withSite);
+        return q.order("started_at", { ascending: false }).limit(8);
+      };
+      let result = await run(specificSiteKey(siteKey), true);
+      if (result.error && isMissingSiteKeyError(result.error)) {
+        result = specificSiteKey(siteKey) && siteKey !== "smart-home"
+          ? { data: [], error: null, siteKeyUnavailable: true }
+          : await run(null, false);
+      }
+      return result;
+    })(),
+    (async () => {
+      const columns =
         "brand_slug, brand_name, completeness_status, " +
-          "expected_current_models, published_models, draft_models, " +
-          "published_coverage_pct, last_audited_at, next_audit_due",
-      )
-      .limit(500),
+        "expected_current_models, published_models, draft_models, " +
+        "published_coverage_pct, last_audited_at, next_audit_due";
+      const run = async (withSiteKey) => {
+        const rows = [];
+        for (let from = 0; ; from += 1000) {
+          let q = client.from("brand_coverage_summary")
+            .select(withSiteKey ? `site_key, ${columns}` : columns)
+            .order("brand_slug", { ascending: true })
+            .range(from, from + 999);
+          if (withSiteKey && specificSiteKey(siteKey)) q = q.eq("site_key", siteKey);
+          const { data, error } = await q;
+          if (error) return { data: null, error };
+          rows.push(...(data ?? []));
+          if ((data ?? []).length < 1000) break;
+        }
+        return { data: rows, error: null };
+      };
+      let result = await run(true);
+      if (result.error && isMissingSiteKeyError(result.error)) result = await run(false);
+      return result;
+    })(),
     getAnalyticsStatus(client, { siteKey }),
     getListingCounts({ listingDatasets, loadListingDatasets, siteKey }),
     Promise.all(
@@ -501,6 +636,7 @@ export async function getDirectoryOverview(
         countWhere("directory_staging_candidates", { entity_type: "product", status }),
       ),
     ).then((values) => (values.includes(null) ? null : values.reduce((a, b) => a + b, 0))),
+    getCatalogueDbCounts(client, siteKey),
   ]);
 
   const stagingAvailable = !candidateCountValues.includes(null);
@@ -562,19 +698,34 @@ export async function getDirectoryOverview(
     if (!isMissingTableError(coverageResult.error)) throw coverageResult.error;
   } else if (listings) {
     const detailedSlugs = new Set(listings.detailedBrandSlugs ?? []);
-    const rows = (coverageResult.data ?? []).filter((row) => detailedSlugs.has(row.brand_slug));
+    const rows = (coverageResult.data ?? []).filter(
+      (row) =>
+        detailedSlugs.has(row.brand_slug) &&
+        // Legacy view rows have no site_key; slug scoping above is
+        // the fallback. Section rows must match the section (or be
+        // one of the two live sections in the combined view).
+        (!row.site_key ||
+          siteKey === "all" ||
+          !specificSiteKey(siteKey) ||
+          row.site_key === siteKey),
+    );
     const auditedRows = rows.filter(
       (row) =>
         row.last_audited_at ||
         (row.completeness_status && row.completeness_status !== "not-audited"),
     );
-    const byStatus = { "not-audited": detailedSlugs.size - auditedRows.length };
+    const detailedTotal = listings.bySite
+      ? Object.values(listings.bySite).reduce((sum, site) => sum + site.detailedBrands, 0)
+      : detailedSlugs.size;
+    const byStatus = { "not-audited": Math.max(0, detailedTotal - auditedRows.length) };
     for (const row of auditedRows) {
       const key = row.completeness_status ?? "not-audited";
       byStatus[key] = (byStatus[key] ?? 0) + 1;
     }
     completeness = {
-      brands: detailedSlugs.size,
+      brands: listings.bySite
+        ? Object.values(listings.bySite).reduce((sum, site) => sum + site.detailedBrands, 0)
+        : detailedSlugs.size,
       byStatus,
       audited: auditedRows.length,
       dueNext: rows
@@ -592,6 +743,7 @@ export async function getDirectoryOverview(
   return {
     siteKey: specificSiteKey(siteKey),
     listings,
+    catalogueDb,
     graduationByEntity,
     stagingAvailable,
     basicAvailable,
@@ -633,11 +785,17 @@ export async function getDirectoryOverview(
  * @returns {Promise<object>}
  */
 async function loadCandidate(client, id) {
-  const { data, error } = await client
+  const run = (withSiteKey) => client
     .from("directory_staging_candidates")
-    .select(CANDIDATE_COLUMNS)
+    .select(candidateColumns(withSiteKey))
     .eq("id", id)
     .maybeSingle();
+  let { data, error } = await run(true);
+  if (error && isMissingSiteKeyError(error)) {
+    // Pre-0023 database: every candidate is Smart Home.
+    ({ data, error } = await run(false));
+    if (data) data = { ...data, site_key: "smart-home" };
+  }
   if (error) {
     if (isMissingTableError(error)) return { missingTable: true, candidate: null };
     throw error;
@@ -653,12 +811,14 @@ async function loadCandidate(client, id) {
  * @returns {Promise<object>}
  */
 async function updateCandidate(client, id, update) {
-  const { data, error } = await client
+  const run = (withSiteKey) => client
     .from("directory_staging_candidates")
     .update(update)
     .eq("id", id)
-    .select(CANDIDATE_COLUMNS)
+    .select(candidateColumns(withSiteKey))
     .single();
+  let { data, error } = await run(true);
+  if (error && isMissingSiteKeyError(error)) ({ data, error } = await run(false));
   if (error) throw error;
   return data;
 }
@@ -705,12 +865,40 @@ export async function approveBasicCandidate(
       };
     }
 
-    const existing = await client
-      .from("directory_basic_listings")
-      .select(BASIC_COLUMNS)
-      .eq("entity_type", candidate.entity_type)
-      .eq("slug", candidate.slug)
-      .maybeSingle();
+    // The basic listing inherits the candidate's section. The same
+    // slug may exist as a basic listing on another site (migration
+    // 0024 makes uniqueness per site_key); only this section's row
+    // blocks or is updated here.
+    const siteKey = candidate.site_key ?? "smart-home";
+    const loadExisting = async (withSiteKey) => {
+      const { data, error } = await client
+        .from("directory_basic_listings")
+        .select(basicColumns(withSiteKey))
+        .eq("entity_type", candidate.entity_type)
+        .eq("slug", candidate.slug);
+      if (error) return { data: null, error };
+      // Match this section only; a legacy row without site_key is
+      // Smart Home by construction (pre-0023 default).
+      const match = (data ?? []).find(
+        (row) => row.site_key === siteKey || (siteKey === "smart-home" && !row.site_key),
+      );
+      return { data: match ?? null, error: null };
+    };
+    let existing = await loadExisting(true);
+    let siteKeyColumnPresent = true;
+    if (existing.error && isMissingSiteKeyError(existing.error)) {
+      if (siteKey !== "smart-home") {
+        return {
+          ok: false,
+          error:
+            "This candidate belongs to a section whose site_key " +
+            "column is not applied yet (migrations 0023/0024). " +
+            "Nothing was changed.",
+        };
+      }
+      siteKeyColumnPresent = false;
+      existing = await loadExisting(false);
+    }
     if (existing.error) {
       if (isMissingTableError(existing.error)) {
         return { ok: false, error: TABLES_NOT_APPLIED };
@@ -730,30 +918,33 @@ export async function approveBasicCandidate(
     }
 
     const now = new Date().toISOString();
-    const { data: listing, error: upsertError } = await client
-      .from("directory_basic_listings")
-      .upsert(
-        {
-          entity_type: candidate.entity_type,
-          slug: candidate.slug,
-          name: candidate.name,
-          brand_name: candidate.brand_name,
-          brand_slug: candidate.brand_slug,
-          model: candidate.model,
-          summary: candidate.summary,
-          product_type_slug: candidate.product_type_slug,
-          ecosystems: candidate.ecosystems ?? [],
-          countries: candidate.countries ?? [],
-          official_website_url: candidate.official_website_url,
-          sources: candidate.sources,
-          status: "basic-approved",
-          approved_by: actorId,
-          approved_at: now,
-          candidate_id: candidate.id,
-        },
-        { onConflict: "entity_type,slug" },
-      )
-      .select(BASIC_COLUMNS)
+    const listingValues = {
+      ...(siteKeyColumnPresent ? { site_key: siteKey } : {}),
+      entity_type: candidate.entity_type,
+      slug: candidate.slug,
+      name: candidate.name,
+      brand_name: candidate.brand_name,
+      brand_slug: candidate.brand_slug,
+      model: candidate.model,
+      summary: candidate.summary,
+      product_type_slug: candidate.product_type_slug,
+      ecosystems: candidate.ecosystems ?? [],
+      countries: candidate.countries ?? [],
+      official_website_url: candidate.official_website_url,
+      sources: candidate.sources,
+      status: "basic-approved",
+      approved_by: actorId,
+      approved_at: now,
+      candidate_id: candidate.id,
+    };
+    // Update this section's existing row by id, else insert. This
+    // avoids depending on which unique constraint the database has
+    // (legacy entity+slug vs per-site site_key+entity+slug).
+    const write = existing.data
+      ? client.from("directory_basic_listings").update(listingValues).eq("id", existing.data.id)
+      : client.from("directory_basic_listings").insert(listingValues);
+    const { data: listing, error: upsertError } = await write
+      .select(basicColumns(siteKeyColumnPresent))
       .single();
     if (upsertError) throw upsertError;
 
@@ -773,6 +964,7 @@ export async function approveBasicCandidate(
         candidate_id: candidate.id,
         entity_type: candidate.entity_type,
         slug: candidate.slug,
+        site_key: siteKey,
         note: note || null,
       },
     });

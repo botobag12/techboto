@@ -186,6 +186,7 @@ async function DirectoryContent({ searchParams, site }) {
 
   const filterHref = (status) => {
     const query = new URLSearchParams();
+    query.set("site", site.slug);
     if (status) query.set("status", status);
     if (filters.entityType) query.set("entity_type", filters.entityType);
     if (filters.q) query.set("q", filters.q);
@@ -236,6 +237,13 @@ async function DirectoryContent({ searchParams, site }) {
               {countRow("Basic-only products visible (noindex)", overview.listings.basicProductsVisible)}
               {countRow("Total brands visible on site", overview.listings.totalBrandsVisible)}
               {countRow("Total products visible on site", overview.listings.totalProductsVisible)}
+            </>
+          ) : null}
+          {overview.catalogueDb ? (
+            <>
+              {countRow("Supabase published products (this section)", overview.catalogueDb.publishedProducts)}
+              {countRow("Supabase brands behind published products", overview.catalogueDb.publishedBrands)}
+              {countRow("Supabase products, all statuses", overview.catalogueDb.totalProducts)}
             </>
           ) : null}
           {countRow("Staging (actionable)", overview.tiers.staging)}
@@ -347,7 +355,8 @@ async function DirectoryContent({ searchParams, site }) {
 
       <h3 className="mt-10 text-lg font-semibold text-ink">Staging queue</h3>
       <form method="get" action="/admin/directory" className="mt-3 flex flex-wrap items-end gap-3" aria-label="Search staging queue">
-        {filters.status ? <input type="hidden" name="status" value={filters.status} /> : null}
+        <input type="hidden" name="site" value={site.slug} />
+          {filters.status ? <input type="hidden" name="status" value={filters.status} /> : null}
         <label className="flex flex-col gap-1 text-xs font-medium text-muted">
           Search candidates
           <input type="search" name="q" defaultValue={filters.q} placeholder="Brand, product, model or slug" inputMode="search" className="rounded-md border border-line px-3 py-2 text-base text-ink" />
@@ -366,7 +375,7 @@ async function DirectoryContent({ searchParams, site }) {
         </label>
         <button type="submit" className="btn-primary px-4 py-2">Filter queue</button>
         {filters.q || filters.entityType || filters.minQuality !== null ? (
-          <Link href={filters.status ? `/admin/directory?status=${filters.status}` : "/admin/directory"} className="btn-secondary px-4 py-2">Clear search</Link>
+          <Link href={filterHref(filters.status)} className="btn-secondary px-4 py-2">Clear search</Link>
         ) : null}
       </form>
       <nav aria-label="Candidate status filter" className="mt-3 flex flex-wrap gap-3 text-sm">

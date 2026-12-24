@@ -1,9 +1,10 @@
 import { ADMIN_PAGE_SIZE, escapeIlike } from "./products.js";
+import { applyIdScope, resolveSiteScope } from "./site-scope.js";
 
 /**
  * Admin sources list (Phase 4, slice 2; DATABASE_SCHEMA.md §2.7).
  *
- * A read-only global view of every product_sources row, so an
+ * A read-only section-scoped view of product_sources rows, so an
  * admin can see what the catalogue's facts trace to without
  * opening each product. Adding and removing sources happens on
  * the product edit page (src/lib/admin/products.js); this page
@@ -22,16 +23,19 @@ const SOURCE_COLUMNS =
  * @param {string} [filters.sourceType]
  * @param {number} [filters.page]
  * @param {number} [filters.perPage]
+ * @param {string} [filters.categorySlug] Section slug (site_key); empty/all = every section.
  * @returns {Promise<{ sources: object[], products: Map<string, object>,
  *   total: number, page: number, perPage: number, totalPages: number }>}
  */
 export async function listAdminSources(
   client,
-  { q = "", sourceType = "", page = 1, perPage = ADMIN_PAGE_SIZE } = {},
+  { q = "", sourceType = "", categorySlug = "", page = 1, perPage = ADMIN_PAGE_SIZE } = {},
 ) {
   const offset = (page - 1) * perPage;
+  // Sources inherit their product's section.
+  const scope = await resolveSiteScope(client, categorySlug, { products: true });
   const applyFilters = (query) => {
-    let filtered = query;
+    let filtered = scope ? applyIdScope(query, "product_id", scope.productIds) : query;
     if (sourceType) filtered = filtered.eq("source_type", sourceType);
     if (q) {
       const pattern = `%${escapeIlike(q)}%`;

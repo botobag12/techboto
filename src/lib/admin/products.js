@@ -1,6 +1,13 @@
 import { buildSpecValueSchema } from "../utils/validation.js";
 import { logAdminAction } from "./audit.js";
 import { checkPublishGate } from "./publish-gate.js";
+import {
+  fetchAllRows,
+  fetchSiteMediaIds,
+  fetchSiteProducts,
+  isSpecificSiteSlug,
+  resolveSiteCategoryId,
+} from "./site-scope.js";
 
 /**
  * Admin product data access and mutations (Phase 4, slice 1).
@@ -93,13 +100,7 @@ function applyProductFilters(query, { q, status, verification, categoryId }) {
  * @returns {Promise<string|null>}
  */
 export async function resolveCategoryId(client, slug) {
-  const { data, error } = await client
-    .from("categories")
-    .select("id")
-    .eq("slug", slug)
-    .maybeSingle();
-  if (error) throw error;
-  return data?.id ?? null;
+  return resolveSiteCategoryId(client, slug);
 }
 
 /**
@@ -232,6 +233,8 @@ export async function getAdminProductById(client, id) {
  * source totals, and the verification queue (products still
  * waiting for a verdict, newest first, at most eight).
  * @param {import("@supabase/supabase-js").SupabaseClient} client
+ * @param {object} [options]
+ * @param {string} [options.categorySlug] Section slug; "all" = every section.
  * @returns {Promise<{ byStatus: object, byVerification: object,
  *   openIssues: number, recentAudit: object[],
  *   catalogue: { categories: number, productTypes: number,
@@ -248,7 +251,7 @@ export async function getAdminDashboardStats(client, { categorySlug = "all" } = 
       byStatus: { draft: 0, published: 0, archived: 0 },
       byVerification: { unverified: 0, pending: 0, verified: 0, disputed: 0 },
       openIssues: 0, recentAudit: [],
-      catalogue: { categories: 0, productTypes: 0, brands: 0 },
+      catalogue: { categories: 0, productTypes: 0, brands: 0, brandsPublished: 0 },
       mediaCount: 0, sourceCount: 0, verificationQueue: [],
     };
   }
@@ -273,8 +276,14 @@ export async function getAdminDashboardStats(client, { categorySlug = "all" } = 
     return count ?? 0;
   };
   const scopedProducts = scoped
-    ? client.from("products").select("id, brand_id").eq("category_id", categoryId)
+    ? fetchSiteProducts(client, categoryId).then(
+        (data) => ({ data, error: null }),
+        (error) => ({ data: null, error }),
+      )
     : Promise.resolve({ data: null, error: null });
+  const scopedMediaIds = scoped
+    ? fetchSiteMediaIds(client, categorySlug).catch(() => null)
+    : Promise.resolve(null);
   let queueQuery = client.from("products")
     .select("id, name, slug, status, verification_status, created_at")
     .in("verification_status", ["pending", "unverified"]);
@@ -284,6 +293,7 @@ export async function getAdminDashboardStats(client, { categorySlug = "all" } = 
     draft, published, archived, unverified, pending, verified, disputed,
     scopedResult, auditResult, categories, productTypes, unscopedBrands,
     queueResult, unscopedOpenIssues, unscopedMedia, unscopedSources,
+    mediaIds,
   ] = await Promise.all([
     productCount("status", "draft"), productCount("status", "published"),
     productCount("status", "archived"), productCount("verification_status", "unverified"),
@@ -301,6 +311,7 @@ export async function getAdminDashboardStats(client, { categorySlug = "all" } = 
     scoped ? Promise.resolve(null) : countWhere("reported_data_issues", "status", "open"),
     scoped ? Promise.resolve(null) : tableTotal("product_media"),
     scoped ? Promise.resolve(null) : tableTotal("product_sources"),
+    scopedMediaIds,
   ]);
   if (scopedResult.error) throw scopedResult.error;
   if (auditResult.error) throw auditResult.error;
@@ -314,22 +325,38 @@ export async function getAdminDashboardStats(client, { categorySlug = "all" } = 
   let mediaCount = unscopedMedia;
   let sourceCount = unscopedSources;
   let brands = unscopedBrands;
+  let brandsPublished = unscopedBrands;
   if (scoped) {
     const productIds = (scopedResult.data ?? []).map((row) => row.id);
     brands = new Set((scopedResult.data ?? []).map((row) => row.brand_id).filter(Boolean)).size;
+    brandsPublished = new Set(
+      (scopedResult.data ?? [])
+        .filter((row) => row.status === "published")
+        .map((row) => row.brand_id)
+        .filter(Boolean),
+    ).size;
+    // Media scope includes brand logos and category/type media of
+    // this section, not only product photos (fetchSiteMediaIds).
+    mediaCount = mediaIds ? mediaIds.length : 0;
     if (!productIds.length) {
-      openIssues = 0; mediaCount = 0; sourceCount = 0;
+      openIssues = 0; sourceCount = 0;
     } else {
       const countLinked = async (table, openOnly = false) => {
-        let query = client.from(table).select("id", { count: "exact", head: true }).in("product_id", productIds);
-        if (openOnly) query = query.eq("status", "open");
-        const { count, error } = await query;
-        if (error) throw error;
-        return count ?? 0;
+        // Chunk the id list: a section can hold more product ids
+        // than one PostgREST request should carry.
+        let total = 0;
+        for (let i = 0; i < productIds.length; i += 500) {
+          let query = client.from(table).select("id", { count: "exact", head: true })
+            .in("product_id", productIds.slice(i, i + 500));
+          if (openOnly) query = query.eq("status", "open");
+          const { count, error } = await query;
+          if (error) throw error;
+          total += count ?? 0;
+        }
+        return total;
       };
-      [openIssues, mediaCount, sourceCount] = await Promise.all([
+      [openIssues, sourceCount] = await Promise.all([
         countLinked("reported_data_issues", true),
-        countLinked("product_media"),
         countLinked("product_sources"),
       ]);
     }
@@ -339,7 +366,7 @@ export async function getAdminDashboardStats(client, { categorySlug = "all" } = 
     byStatus: { draft, published, archived },
     byVerification: { unverified, pending, verified, disputed },
     openIssues, recentAudit: recentAudit ?? [],
-    catalogue: { categories, productTypes, brands },
+    catalogue: { categories, productTypes, brands, brandsPublished },
     mediaCount, sourceCount, verificationQueue: verificationQueue ?? [],
   };
 }
@@ -347,29 +374,57 @@ export async function getAdminDashboardStats(client, { categorySlug = "all" } = 
 /**
  * Reference data for the product form: categories, brands and
  * product types (all rows, so the form can filter types by
- * category client-side).
+ * category client-side). With a section slug, categories/types are
+ * that section only; brands stay the full shared-identity list.
  * @param {import("@supabase/supabase-js").SupabaseClient} client
+ * @param {object} [options]
+ * @param {string} [options.categorySlug] Section slug (site_key).
  * @returns {Promise<{ categories: object[], brands: object[],
  *   productTypes: object[] }>}
  */
-export async function getAdminReferenceData(client) {
+export async function getAdminReferenceData(client, { categorySlug = "" } = {}) {
+  // Section-scoped reference data: categories/product types are
+  // limited to the selected website section so a NAS form can never
+  // offer Smart Home types (or vice versa). Brands stay the full
+  // shared-identity list: creating the first NAS product for a brand
+  // that already exists in Smart Home must reuse that one brand row,
+  // not duplicate it.
+  const scoped = isSpecificSiteSlug(categorySlug);
+  const categoryId = scoped ? await resolveSiteCategoryId(client, categorySlug) : null;
   const [
     { data: categories, error: categoriesError },
     { data: brands, error: brandsError },
     { data: productTypes, error: typesError },
   ] = await Promise.all([
-    client
-      .from("categories")
-      .select("id, name, slug, sort_order, is_active")
-      .order("sort_order", { ascending: true }),
-    client
-      .from("brands")
-      .select("id, name, slug, is_active")
-      .order("name", { ascending: true }),
-    client
-      .from("product_types")
-      .select("id, category_id, name, slug, sort_order, is_active")
-      .order("sort_order", { ascending: true }),
+    scoped
+      ? client
+          .from("categories")
+          .select("id, name, slug, sort_order, is_active")
+          .eq("slug", categorySlug)
+          .order("sort_order", { ascending: true })
+      : client
+          .from("categories")
+          .select("id, name, slug, sort_order, is_active")
+          .order("sort_order", { ascending: true }),
+    fetchAllRows(() =>
+      client
+        .from("brands")
+        .select("id, name, slug, is_active")
+        .order("name", { ascending: true })
+        .order("id", { ascending: true }),
+    ).then((data) => ({ data, error: null }), (error) => ({ data: null, error })),
+    scoped
+      ? categoryId
+        ? client
+            .from("product_types")
+            .select("id, category_id, name, slug, sort_order, is_active")
+            .eq("category_id", categoryId)
+            .order("sort_order", { ascending: true })
+        : Promise.resolve({ data: [], error: null })
+      : client
+          .from("product_types")
+          .select("id, category_id, name, slug, sort_order, is_active")
+          .order("sort_order", { ascending: true }),
   ]);
   if (categoriesError) throw categoriesError;
   if (brandsError) throw brandsError;

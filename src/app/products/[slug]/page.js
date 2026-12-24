@@ -203,7 +203,7 @@ export default async function ProductPage({ params }) {
   if (!product && profile) return <SanityProductProfilePage profile={profile} />;
   if (!product) notFound();
 
-  const isNasSeed = IS_NAS_SITE && product.evidenceTier === "detailed-batch1";
+  const isNasSeed = IS_NAS_SITE && product.evidenceTier?.startsWith("detailed-batch");
   const [category, productType, definitions, specRows, sources, related, primaryMedia, sameType, activeRules] =
     isNasSeed
       ? [

@@ -36,34 +36,44 @@ import { searchCompatibilityProducts } from "../src/lib/compatibility/picker.js"
 import { summarizeListingDatasets } from "../src/lib/admin/directory.js";
 
 const EXPECTED_BRAND_COUNTS = {
+  aoostar: 1,
   asustor: 25,
+  beelink: 2,
   buffalo: 15,
+  gmktec: 2,
+  lacie: 6,
+  minisforum: 4,
   netgear: 8,
+  orico: 24,
+  owc: 17,
   qnap: 36,
+  sabrent: 1,
   seagate: 6,
   synology: 25,
   terramaster: 20,
   truenas: 3,
   ugreen: 11,
   "western-digital": 7,
+  yottamaster: 9,
+  zima: 3,
 };
 const EXPECTED_TYPE_COUNTS = {
-  "external-hdd": 2,
-  "home-server": 3,
-  "nas-device": 127,
+  "external-hdd": 5,
+  "home-server": 15,
+  "nas-device": 133,
   "nas-hard-drive": 4,
   "network-card": 8,
   "nvme-ssd": 2,
   "sata-ssd": 2,
-  "storage-expansion-unit": 8,
+  "storage-expansion-unit": 56,
 };
 
-test("Batch 1 catalogue is exactly 156 detailed products across 10 brands", () => {
-  assert.equal(NAS_BATCH1_PRODUCTS.length, 156);
-  assert.equal(NAS_BATCH1_BRANDS.length, 10);
+test("catalogue is exactly 225 detailed products across 20 brands (Batch 1 + Batch 2)", () => {
+  assert.equal(NAS_BATCH1_PRODUCTS.length, 225);
+  assert.equal(NAS_BATCH1_BRANDS.length, 20);
   assert.equal(NAS_SEED_PRODUCTS, NAS_BATCH1_PRODUCTS);
   assert.equal(NAS_SEED_BRANDS, NAS_BATCH1_BRANDS);
-  assert.equal(new Set(NAS_BATCH1_PRODUCTS.map((p) => p.slug)).size, 156);
+  assert.equal(new Set(NAS_BATCH1_PRODUCTS.map((p) => p.slug)).size, 225);
   assert.deepEqual(
     Object.fromEntries(NAS_BATCH1_BRANDS.map((b) => [b.slug, b.productCount])),
     EXPECTED_BRAND_COUNTS,
@@ -74,18 +84,32 @@ test("Batch 1 catalogue is exactly 156 detailed products across 10 brands", () =
   }
   assert.deepEqual(typeCounts, EXPECTED_TYPE_COUNTS);
   assert.equal(getNasBrandBySlug("zimacube"), null);
+  assert.equal(NAS_BATCH1_PRODUCTS.filter((p) => p.batch.startsWith("1")).length, 156);
+  assert.equal(NAS_BATCH1_PRODUCTS.filter((p) => p.batch.startsWith("2")).length, 69);
   assert.equal(NAS_BATCH1_PRODUCTS.some((p) => p.brandSlug === "zimacube"), false);
+  assert.equal(getNasProductsByBrand("orico").length, 24);
+  assert.equal(getNasProductsByBrand("owc").length, 17);
   for (const brand of NAS_BATCH1_BRANDS) {
     assert.equal(getNasProductsByBrand(brand.slug).length, brand.productCount, brand.slug);
     assert.equal(getNasBrandBySlug(brand.slug), brand);
+    assert.ok(brand.description?.length > 80, brand.slug);
+    assert.ok(brand.profile?.verdict?.headline, brand.slug);
+    assert.ok(brand.profile?.verdict?.recommendation, brand.slug);
+    assert.ok(brand.profile.strengths.length > 0, brand.slug);
+    assert.ok(brand.profile.considerations.length > 0, brand.slug);
+    assert.ok(brand.profile.compatibilityNotes, brand.slug);
+    assert.equal(brand.profile.faqs.length, 3, brand.slug);
+    assert.ok(brand.profile.sources.length >= 1, brand.slug);
+    assert.ok(brand.profile.body.length >= 2, brand.slug);
+    assert.ok(brand.profile.specifications.length >= 2, brand.slug);
   }
 });
 
-test("every Batch 1 product is detailed with verdict, setup, compatibility, FAQs and sources", () => {
+test("every catalogue product is detailed with verdict, setup, compatibility, FAQs and sources", () => {
   for (const product of NAS_BATCH1_PRODUCTS) {
     assert.equal(product.categorySlug, "nas-storage", product.slug);
     assert.equal(product.tier, "detailed", product.slug);
-    assert.equal(product.evidenceTier, "detailed-batch1", product.slug);
+    assert.ok(["detailed-batch1", "detailed-batch2"].includes(product.evidenceTier), product.slug);
     assert.equal(product.verificationStatus, "detailed", product.slug);
     assert.equal(product.revalidationPending, false, product.slug);
     assert.ok(product.verdict?.headline, product.slug);
@@ -120,14 +144,23 @@ test("every Batch 1 product is detailed with verdict, setup, compatibility, FAQs
   assert.equal(json.includes('"amount":'), false);
 });
 
-test("official images have provenance; missing exact images and logos stay null", () => {
+test("every product and brand has an exact official image/logo with provenance", () => {
   const withImages = NAS_BATCH1_PRODUCTS.filter((product) => product.image);
-  assert.equal(withImages.length, 140);
-  assert.equal(NAS_BATCH1_PRODUCTS.filter((product) => !product.image).length, 16);
+  assert.equal(withImages.length, 225);
+  assert.equal(NAS_BATCH1_PRODUCTS.filter((product) => !product.image).length, 0);
+  assert.equal(
+    new Set(withImages.map((product) => product.image.src)).size,
+    225,
+    "product image files are unique",
+  );
   for (const product of withImages) {
     const media = getNasProductMedia(product.slug);
     assert.ok(media, product.slug);
-    assert.match(media.src, /^\/images\/products\/nas-batch1-[abc]\//, product.slug);
+    assert.match(
+      media.src,
+      /^\/images\/products\/nas-(batch[12]-[abc]|media)\//,
+      product.slug,
+    );
     assert.ok(media.alt_text, product.slug);
     assert.match(media.original_url, /^https:\/\//, product.slug);
     assert.ok(media.licence, product.slug);
@@ -138,40 +171,52 @@ test("official images have provenance; missing exact images and logos stay null"
     assert.equal(productCardImage(product).src, media.src, product.slug);
     assert.ok(existsSync(new URL(`../public${media.src}`, import.meta.url)), media.src);
   }
-  assert.equal(NAS_BATCH1_BRANDS.filter((brand) => brand.logo).length, 1);
+  assert.equal(NAS_BATCH1_BRANDS.filter((brand) => brand.logo).length, 20);
   assert.equal(getNasBrandBySlug("qnap").logo.src, "/images/brands/nas-batch1-a/qnap-logo.svg");
-  assert.equal(getNasBrandBySlug("synology").logo, null);
+  for (const brand of NAS_BATCH1_BRANDS) {
+    assert.ok(brand.logo.src, brand.slug);
+    assert.ok(brand.logo.alt, brand.slug);
+    assert.match(brand.logo.originalUrl, /^https:\/\//, brand.slug);
+    assert.ok(brand.logo.licence, brand.slug);
+    assert.match(brand.logo.licenceEvidenceUrl, /^https:\/\//, brand.slug);
+    assert.match(brand.logo.permissionReference, /editorial|nominative/i, brand.slug);
+    assert.equal(brand.logo.commercialUseAllowed, false, brand.slug);
+    assert.ok(
+      existsSync(new URL(`../public${brand.logo.src}`, import.meta.url)),
+      brand.logo.src,
+    );
+  }
 });
 
-test("regional availability is backend-only and covers every product", () => {
-  assert.equal(Object.keys(NAS_BACKEND_AVAILABILITY_BY_SLUG).length, 156);
-  for (const product of NAS_BATCH1_PRODUCTS) {
+test("regional availability is backend-only and covers Batch 1 (Batch 2 backend rows are owned separately)", () => {
+  assert.ok(Object.keys(NAS_BACKEND_AVAILABILITY_BY_SLUG).length >= 156);
+  for (const product of NAS_BATCH1_PRODUCTS.filter((p) => p.batch.startsWith("1"))) {
     assert.ok(NAS_BACKEND_AVAILABILITY_BY_SLUG[product.slug], product.slug);
     assert.equal("availabilityBackend" in product, false, product.slug);
   }
-  for (const file of ["catalogue.js", "batch1-a.js", "batch1-b.js", "batch1-c.js"]) {
+  for (const file of ["catalogue.js", "batch1-a.js", "batch1-b.js", "batch1-c.js", "batch2-a.js", "batch2-b.js", "batch2-c.js", "brand-profiles.js"]) {
     const source = readFileSync(new URL(`../src/lib/nas/${file}`, import.meta.url), "utf8");
     assert.equal(source.includes("backend-availability"), false, file);
     assert.equal(source.includes('"availabilityBackend"'), false, file);
   }
 });
 
-test("listing, search, compatibility and admin counts reflect 156/10", () => {
+test("listing, search, compatibility and admin counts reflect 225/20", () => {
   const datasets = buildNasListingDatasets();
-  assert.equal(datasets.products.rows.length, 156);
-  assert.equal(datasets.brands.rows.length, 10);
-  assert.equal(datasets.products.brandOptions.length, 10);
-  assert.equal(NAS_PRODUCT_LISTING_ROWS.length, 156);
-  assert.equal(NAS_BRAND_LISTING_ROWS.length, 10);
-  assert.equal(NAS_BRAND_OPTIONS.length, 10);
+  assert.equal(datasets.products.rows.length, 225);
+  assert.equal(datasets.brands.rows.length, 20);
+  assert.equal(datasets.products.brandOptions.length, 20);
+  assert.equal(NAS_PRODUCT_LISTING_ROWS.length, 225);
+  assert.equal(NAS_BRAND_LISTING_ROWS.length, 20);
+  assert.equal(NAS_BRAND_OPTIONS.length, 20);
   assert.deepEqual(JSON.parse(JSON.stringify(datasets)), datasets);
   const admin = summarizeListingDatasets(datasets);
-  assert.equal(admin.detailedProducts, 156);
-  assert.equal(admin.detailedBrands, 10);
+  assert.equal(admin.detailedProducts, 225);
+  assert.equal(admin.detailedBrands, 20);
   assert.equal(admin.basicProductsVisible, 0);
   assert.equal(admin.basicBrandsVisible, 0);
-  assert.equal(admin.totalProductsVisible, 156);
-  assert.equal(admin.totalBrandsVisible, 10);
+  assert.equal(admin.totalProductsVisible, 225);
+  assert.equal(admin.totalBrandsVisible, 20);
 
   const synology = applyListingFilters(
     datasets.products.rows,
@@ -183,10 +228,13 @@ test("listing, search, compatibility and admin counts reflect 156/10", () => {
   assert.equal(synology.total, 22);
   assert.equal(searchNasCatalogue("synology ds925").products.items[0].slug, "synology-ds925-plus");
   assert.ok(searchNasCatalogue("ironwolf").products.total >= 2);
-  assert.equal(NAS_PRODUCT_SEARCH_SUMMARIES.length, 156);
-  assert.equal(NAS_BRAND_SEARCH_SUMMARIES.length, 10);
+  assert.equal(searchNasCatalogue("zimacube").products.items[0].slug, "zima-zimacube-2");
+  assert.equal(searchNasCatalogue("wtr max").products.items[0].slug, "aoostar-wtr-max");
+  assert.ok(searchNasCatalogue("hs500").products.items.some((item) => item.slug === "orico-hs500-pro"));
+  assert.equal(NAS_PRODUCT_SEARCH_SUMMARIES.length, 225);
+  assert.equal(NAS_BRAND_SEARCH_SUMMARIES.length, 20);
 
-  assert.equal(NAS_COMPATIBILITY_PRODUCTS.length, 156);
+  assert.equal(NAS_COMPATIBILITY_PRODUCTS.length, 225);
   assert.deepEqual(NAS_COMPATIBILITY_CATALOGUE.typeOptions, Object.keys(EXPECTED_TYPE_COUNTS).sort());
   assert.equal(searchCompatibilityProducts(NAS_COMPATIBILITY_PRODUCTS, { q: "qnap", type: "nas-device" }).total, 32);
   const entry = getNasCompatibilityProductBySlug("synology-ds925-plus");

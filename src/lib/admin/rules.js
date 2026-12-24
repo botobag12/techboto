@@ -1,5 +1,6 @@
 import { logAdminAction } from "./audit.js";
-import { ADMIN_PAGE_SIZE, escapeIlike } from "./products.js";
+import { ADMIN_PAGE_SIZE, escapeIlike, resolveCategoryId } from "./products.js";
+import { isSpecificSiteSlug } from "./site-scope.js";
 
 /**
  * Admin compatibility-rule data access and mutations
@@ -56,6 +57,7 @@ function applyProductTypeFilter(query, productTypeId) {
  * @param {object} [filters]
  * @param {string} [filters.q] - Free text over feature key/label.
  * @param {string} [filters.categoryId]
+ * @param {string} [filters.categorySlug] Section slug (site_key); empty/all = every section.
  * @param {string} [filters.productTypeId]
  * @param {string} [filters.status] - draft | active | superseded | retired.
  * @param {number} [filters.page]
@@ -68,6 +70,7 @@ export async function listAdminRules(
   {
     q = "",
     categoryId = "",
+    categorySlug = "",
     productTypeId = "",
     status = "",
     page = 1,
@@ -75,8 +78,15 @@ export async function listAdminRules(
   } = {},
 ) {
   const offset = (page - 1) * perPage;
+  // Rules carry category_id directly: the section slug resolves to
+  // that category and intersects with any explicit category filter.
+  let scopeCategoryId = "";
+  if (isSpecificSiteSlug(categorySlug)) {
+    scopeCategoryId = (await resolveCategoryId(client, categorySlug)) ?? "__no_such_category__";
+  }
   const applyFilters = (query) => {
     let filtered = query;
+    if (scopeCategoryId) filtered = filtered.eq("category_id", scopeCategoryId);
     if (categoryId) filtered = filtered.eq("category_id", categoryId);
     filtered = applyProductTypeFilter(filtered, productTypeId);
     if (status) filtered = filtered.eq("status", status);

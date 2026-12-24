@@ -44,7 +44,7 @@ test("dashboard, products and brands never mix another site", async () => {
   assert.equal(stats.byStatus.published, 1);
   assert.equal(stats.openIssues, 0);
   assert.equal(stats.mediaCount, 1);
-  assert.deepEqual(stats.catalogue, { categories: 1, productTypes: 1, brands: 1 });
+  assert.deepEqual(stats.catalogue, { categories: 1, productTypes: 1, brands: 1, brandsPublished: 1 });
   const products = await listAdminProducts(seed(), { categorySlug: "smart-home" });
   assert.deepEqual(products.products.map((p) => p.slug), ["hub"]);
   const brands = await listAdminBrands(seed(), { categorySlug: "smart-home" });

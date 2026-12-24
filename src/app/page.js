@@ -59,7 +59,7 @@ const HOW_IT_WORKS = [
     step: "01",
     title: "Discover",
     description:
-      IS_NAS_SITE ? "Search and browse NAS devices, drives and storage brands worldwide. 156 detailed profiles across 10 brands, and every specification traces to its manufacturer source." : "Search and browse verified smart home products and brands worldwide. Every specification is traced to its source.",
+      IS_NAS_SITE ? "Search and browse NAS devices, drives and storage brands worldwide. 225 detailed profiles across 20 brands, and every specification traces to its manufacturer source." : "Search and browse verified smart home products and brands worldwide. Every specification is traced to its source.",
   },
   {
     step: "02",
@@ -485,7 +485,7 @@ export default async function Home() {
       <section className="mx-auto max-w-6xl px-4 py-14 md:py-16">
         <p className="eyebrow">Worldwide brand profiles</p>
         <h2 className="mt-2 text-2xl font-bold md:text-3xl">{SITE.name} brands</h2>
-        <p className="mt-2 max-w-2xl text-muted">{IS_NAS_SITE ? "We recommend starting with the brand profile: official website, detailed Batch 1 products and the evidence status inside it." : "We recommend starting with the brand profile: history, headquarters, official website and every verified product inside it."}</p>
+        <p className="mt-2 max-w-2xl text-muted">{IS_NAS_SITE ? "We recommend starting with the brand profile: official website, detailed products and the evidence status inside it." : "We recommend starting with the brand profile: history, headquarters, official website and every verified product inside it."}</p>
         <div className="mt-8 grid grid-cols-2 gap-4 lg:grid-cols-4">
           {brandDirectory.detailed.slice(0,8).map((brand)=>(<Link key={brand.id} href={`/brands/${brand.slug}`} className="rounded-xl border border-line bg-white p-5 shadow-sm transition hover:border-brand hover:shadow-md"><BrandLogo brand={brand} /><h3 className="mt-3 text-lg font-bold">{brand.name}</h3><p className="mt-1 line-clamp-3 text-sm text-muted">{brand.description || `${SITE.name} brand profile and recorded products.`}</p></Link>))}
         </div>

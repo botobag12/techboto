@@ -10,6 +10,8 @@ import Badge from "@/components/ui/Badge";
 import Table from "@/components/ui/Table";
 import Pagination from "@/components/ui/Pagination";
 import EmptyState from "@/components/ui/EmptyState";
+import AdminSiteSelector from "@/components/admin/AdminSiteSelector";
+import { adminSiteHref, resolveAdminSite } from "@/lib/admin/sites";
 
 /**
  * Admin specification-definition list (Phase 4, slice 2).
@@ -40,13 +42,16 @@ const DATA_TYPE_TONE = {
  */
 async function SpecDefinitionList({ searchParams }) {
   const parsed = adminSpecListSchema.safeParse(await searchParams);
+  const site = resolveAdminSite((await searchParams)?.site);
   const filters = parsed.success
     ? {
+        site: site.slug,
+        categorySlug: site.slug,
         q: parsed.data.q,
         productTypeId: parsed.data.product_type_id ?? "",
         page: parsed.data.page,
       }
-    : { q: "", productTypeId: "", page: 1 };
+    : { site: site.slug, categorySlug: site.slug, q: "", productTypeId: "", page: 1 };
 
   let result = null;
   let loadError = null;
@@ -55,7 +60,7 @@ async function SpecDefinitionList({ searchParams }) {
     const client = getSupabaseAdminClient();
     const [list, reference] = await Promise.all([
       listAdminSpecDefinitions(client, { ...filters, perPage: ADMIN_PAGE_SIZE }),
-      getAdminReferenceData(client),
+      getAdminReferenceData(client, { categorySlug: site.slug }),
     ]);
     result = list;
     productTypes = reference.productTypes;
@@ -77,6 +82,7 @@ async function SpecDefinitionList({ searchParams }) {
 
   const buildHref = (page) => {
     const params = new URLSearchParams();
+    params.set("site", filters.site);
     if (filters.q) params.set("q", filters.q);
     if (filters.productTypeId) params.set("product_type_id", filters.productTypeId);
     if (page > 1) params.set("page", String(page));
@@ -93,7 +99,7 @@ async function SpecDefinitionList({ searchParams }) {
             ? "Nothing matches these filters — clear them or add a definition."
             : "No specification definitions exist yet. Add the first one for a product type."
         }
-        action={<Button href="/admin/spec-definitions/new">Add definition</Button>}
+        action={<Button href={adminSiteHref("/admin/spec-definitions/new", site.slug)}>Add definition</Button>}
       />
     );
   }
@@ -149,9 +155,10 @@ async function SpecDefinitionList({ searchParams }) {
  * @returns {Promise<import("react").JSX.Element>}
  */
 export default async function AdminSpecDefinitionsPage({ searchParams }) {
+  const site = resolveAdminSite((await searchParams)?.site);
   let productTypes = [];
   try {
-    const reference = await getAdminReferenceData(getSupabaseAdminClient());
+    const reference = await getAdminReferenceData(getSupabaseAdminClient(), { categorySlug: site.slug });
     productTypes = reference.productTypes;
   } catch {
     productTypes = [];
@@ -160,8 +167,8 @@ export default async function AdminSpecDefinitionsPage({ searchParams }) {
   return (
     <div>
       <div className="flex flex-wrap items-center justify-between gap-4">
-        <h2 className="text-xl font-semibold text-ink">Spec definitions</h2>
-        <Button href="/admin/spec-definitions/new">Add definition</Button>
+        <div><h2 className="text-xl font-semibold text-ink">{site.name} spec definitions</h2><p className="mt-1 text-sm text-muted">Filtered to this website section only.</p></div>
+        <Button href={adminSiteHref("/admin/spec-definitions/new", site.slug)}>Add definition</Button>
       </div>
       <p className="mt-2 max-w-2xl text-sm text-muted">
         Definitions are the catalogue&apos;s schema: which specs exist for a
@@ -169,10 +176,12 @@ export default async function AdminSpecDefinitionsPage({ searchParams }) {
         and data type never change after creation.
       </p>
 
+      <AdminSiteSelector currentSite={site.slug} basePath="/admin/spec-definitions" />
       <form
         method="get"
         className="mt-6 flex flex-wrap items-end gap-3 rounded-lg border border-line bg-surface p-4"
       >
+        <input type="hidden" name="site" value={site.slug} />
         <div className="min-w-48 flex-1">
           <label htmlFor="admin-q" className="mb-1 block text-sm font-medium text-ink">
             Search

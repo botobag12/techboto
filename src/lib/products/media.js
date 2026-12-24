@@ -78,10 +78,13 @@ export function productImageSrc(media) {
   const folder = ["products", "brands", "categories", "smart-home"].includes(parts[0])
     ? parts[0]
     : "products";
-  // NAS Batch 1 keeps exact official images in batch subfolders so
-  // provenance batches stay auditable; legacy products/<slug>/<file>
-  // still resolves to the flat seed directory.
-  const batchFolder = parts[1]?.startsWith("nas-batch1-") ? `${parts[1]}/` : "";
+  // NAS batches keep exact official images in batch subfolders
+  // (nas-batch1-a, nas-batch2-a, nas-media) so provenance batches stay
+  // auditable; legacy products/<slug>/<file> still resolves to the
+  // flat seed directory.
+  const batchFolder = /^nas-(batch\d+-[a-z0-9-]+|media)$/.test(parts[1] ?? "")
+    ? `${parts[1]}/`
+    : "";
   return `/images/${folder}/${batchFolder}${filename}`;
 }
 

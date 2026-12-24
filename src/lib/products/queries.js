@@ -235,15 +235,29 @@ export async function getBrands() {
   const supabase = getSupabasePublicClient();
   const categoryId = await getSmartHomeCategoryId(supabase);
   if (!categoryId) return [];
-  const { data: productRows, error: productError } = await supabase.from("products")
-    .select("brand_id").eq("status", "published").eq("category_id", categoryId).range(0, 999);
-  if (productError) throw productError;
-  const brandIds = [...new Set((productRows ?? []).map((r) => r.brand_id).filter(Boolean))];
+  // Page past the 1,000-row response cap: a section with more
+  // published products than that must not lose brands.
+  const productRows = [];
+  for (let from = 0; ; from += 1000) {
+    const { data, error: productError } = await supabase.from("products")
+      .select("brand_id").eq("status", "published").eq("category_id", categoryId)
+      .order("id", { ascending: true }).range(from, from + 999);
+    if (productError) throw productError;
+    productRows.push(...(data ?? []));
+    if ((data ?? []).length < 1000) break;
+  }
+  const brandIds = [...new Set(productRows.map((r) => r.brand_id).filter(Boolean))];
   if (!brandIds.length) return [];
-  const { data, error } = await supabase.from("brands").select(BRAND_COLUMNS)
-    .eq("is_active", true).in("id", brandIds).order("name", { ascending: true });
-  if (error) throw error;
-  return /** @type {Brand[]} */ (data ?? []);
+  const brands = [];
+  for (let i = 0; i < brandIds.length; i += 200) {
+    const { data, error } = await supabase.from("brands").select(BRAND_COLUMNS)
+      .eq("is_active", true).in("id", brandIds.slice(i, i + 200))
+      .order("name", { ascending: true });
+    if (error) throw error;
+    brands.push(...(data ?? []));
+  }
+  brands.sort((a, b) => a.name.localeCompare(b.name));
+  return /** @type {Brand[]} */ (brands);
 }
 
 /** Active brand rows for known smart-home slugs (logo enrichment). */
@@ -354,21 +368,29 @@ export async function getPublishedProducts({
   const supabase = getSupabasePublicClient();
   const focusId = await getSmartHomeCategoryId(supabase);
   if (!focusId || (categoryId && categoryId !== focusId)) return [];
-  let query = supabase.from("products").select(PRODUCT_COLUMNS)
-    .eq("status", "published").eq("category_id", focusId);
-  if (productTypeId) query = query.eq("product_type_id", productTypeId);
-  if (brandId) query = query.eq("brand_id", brandId);
-  if (sort === "name-asc") {
-    query = query.order("name", { ascending: true });
-  } else if (sort === "name-desc") {
-    query = query.order("name", { ascending: false });
-  } else {
-    query = query.order("created_at", { ascending: false });
+  // Chunk past the 1,000-row response cap (callers ask for up to
+  // 2,000): one range() would silently truncate the section.
+  const rows = [];
+  for (let from = offset; rows.length < limit; from += 1000) {
+    const take = Math.min(1000, limit - rows.length);
+    let query = supabase.from("products").select(PRODUCT_COLUMNS)
+      .eq("status", "published").eq("category_id", focusId);
+    if (productTypeId) query = query.eq("product_type_id", productTypeId);
+    if (brandId) query = query.eq("brand_id", brandId);
+    if (sort === "name-asc") {
+      query = query.order("name", { ascending: true });
+    } else if (sort === "name-desc") {
+      query = query.order("name", { ascending: false });
+    } else {
+      query = query.order("created_at", { ascending: false });
+    }
+    query = query.order("slug", { ascending: true }).range(from, from + take - 1);
+    const { data, error } = await query;
+    if (error) throw error;
+    rows.push(...(data ?? []));
+    if ((data ?? []).length < take) break;
   }
-  query = query.range(offset, offset + limit - 1);
-  const { data, error } = await query;
-  if (error) throw error;
-  return /** @type {Product[]} */ (data ?? []);
+  return /** @type {Product[]} */ (rows);
 }
 
 /**
@@ -423,14 +445,21 @@ export async function getPublishedProductBySlug(slug) {
  */
 export async function getPublishedProductSlugs() {
   const supabase = getSupabasePublicClient();
-  const { data, error } = await supabase
-    .from("products")
-    .select("slug").eq("category_id", await getSmartHomeCategoryId(supabase))
-    .eq("status", "published")
-    .order("slug", { ascending: true })
-    .range(0, 999);
-  if (error) throw error;
-  return (data ?? []).map((row) => row.slug);
+  const categoryId = await getSmartHomeCategoryId(supabase);
+  if (!categoryId) return [];
+  const rows = [];
+  for (let from = 0; ; from += 1000) {
+    const { data, error } = await supabase
+      .from("products")
+      .select("slug").eq("category_id", categoryId)
+      .eq("status", "published")
+      .order("slug", { ascending: true })
+      .range(from, from + 999);
+    if (error) throw error;
+    rows.push(...(data ?? []));
+    if ((data ?? []).length < 1000) break;
+  }
+  return rows.map((row) => row.slug);
 }
 
 /**
@@ -440,14 +469,21 @@ export async function getPublishedProductSlugs() {
  */
 export async function getPublishedProductSitemapEntries() {
   const supabase = getSupabasePublicClient();
-  const { data, error } = await supabase
-    .from("products")
-    .select("slug, updated_at").eq("category_id", await getSmartHomeCategoryId(supabase))
-    .eq("status", "published")
-    .order("slug", { ascending: true })
-    .range(0, 999);
-  if (error) throw error;
-  return data ?? [];
+  const categoryId = await getSmartHomeCategoryId(supabase);
+  if (!categoryId) return [];
+  const rows = [];
+  for (let from = 0; ; from += 1000) {
+    const { data, error } = await supabase
+      .from("products")
+      .select("slug, updated_at").eq("category_id", categoryId)
+      .eq("status", "published")
+      .order("slug", { ascending: true })
+      .range(from, from + 999);
+    if (error) throw error;
+    rows.push(...(data ?? []));
+    if ((data ?? []).length < 1000) break;
+  }
+  return rows;
 }
 
 /**
@@ -606,23 +642,37 @@ export async function getPublishedProductFacetSpecs({ strict = false } = {}) {
   if (SITE.key !== "smart-home") return new Map();
   try {
     const supabase = getSupabasePublicClient();
-    const { data, error } = await supabase
-      .from("product_specifications")
-      .select(
-        "product_id, value_text, value_json, value_boolean, value_display, " +
-          "specification_definitions!inner ( key )",
-      )
-      .eq("is_verified", true)
-      .in("specification_definitions.key", [
-        "protocols",
-        "matter_support",
-        "voice_assistants",
-        "smart_home_platforms",
-      ])
-      .range(0, 4999);
-    if (error) throw error;
+    const categoryId = await getSmartHomeCategoryId(supabase);
+    if (!categoryId) return new Map();
+    // Category-scoped through the product join: spec rows of another
+    // section (e.g. NAS) can never enter Smart Home facets, and the
+    // read pages past the 1,000-row cap instead of truncating.
+    const data = [];
+    for (let from = 0; ; from += 1000) {
+      const { data: page, error } = await supabase
+        .from("product_specifications")
+        .select(
+          "product_id, value_text, value_json, value_boolean, value_display, " +
+            "specification_definitions!inner ( key ), " +
+            "products!inner ( category_id, status )",
+        )
+        .eq("is_verified", true)
+        .eq("products.category_id", categoryId)
+        .eq("products.status", "published")
+        .in("specification_definitions.key", [
+          "protocols",
+          "matter_support",
+          "voice_assistants",
+          "smart_home_platforms",
+        ])
+        .order("product_id", { ascending: true })
+        .range(from, from + 999);
+      if (error) throw error;
+      data.push(...(page ?? []));
+      if ((page ?? []).length < 1000) break;
+    }
     const byProduct = new Map();
-    for (const row of data ?? []) {
+    for (const row of data) {
       const key = row.specification_definitions?.key;
       if (!key) continue;
       const list = byProduct.get(row.product_id) ?? [];

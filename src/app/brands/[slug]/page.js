@@ -63,6 +63,7 @@ export async function generateMetadata({ params }) {
     let profile = null;
     if (IS_NAS_SITE) {
       brand = getNasBrandBySlug(slug);
+      profile = brand?.profile ?? null;
     } else {
       [brand, profile] = await Promise.all([
         getBrandBySlug(slug).catch(() => null),
@@ -125,7 +126,7 @@ async function BrandProducts({ brand, searchParams }) {
         detailed: getNasProductsByBrand(brand.slug).map((seed) => ({
           slug: seed.slug, name: seed.name, brandSlug: seed.brandSlug,
           brandName: seed.brandName, typeSlug: seed.productTypeSlug,
-          source: "nas-batch1", product: seed, profile: seed.profile,
+          source: `nas-batch${seed.batch?.[0] ?? "1"}`, product: seed, profile: seed.profile,
         })),
         basic: [],
       }
@@ -164,7 +165,7 @@ async function BrandProducts({ brand, searchParams }) {
       <p className="mt-8 border-t border-line pt-5 text-sm text-muted" aria-live="polite">
         {visibleTotal === 0
           ? `No ${SITE.name.toLowerCase()} products from ${brand.name} listed yet.`
-          : `${visibleTotal} ${SITE.name.toLowerCase()} product${visibleTotal === 1 ? "" : "s"} from ${brand.name} — ${total} detailed, ${visibleBasicProducts.length} basic listing${visibleBasicProducts.length === 1 ? "" : "s"}${IS_NAS_SITE ? " — detailed Batch 1 profiles" : ""}.`}
+          : `${visibleTotal} ${SITE.name.toLowerCase()} product${visibleTotal === 1 ? "" : "s"} from ${brand.name} — ${total} detailed, ${visibleBasicProducts.length} basic listing${visibleBasicProducts.length === 1 ? "" : "s"}${IS_NAS_SITE ? " — detailed profiles from official sources" : ""}.`}
       </p>
 
       <div className="mt-4">
@@ -234,6 +235,7 @@ export default async function BrandPage({ params, searchParams }) {
   try {
     if (IS_NAS_SITE) {
       brand = getNasBrandBySlug(slug);
+      profile = brand?.profile ?? null;
     } else {
       [brand, profile] = await Promise.all([
         getBrandBySlug(slug).catch(() => null),

@@ -8,6 +8,8 @@ import Button from "@/components/ui/Button";
 import Table from "@/components/ui/Table";
 import Pagination from "@/components/ui/Pagination";
 import EmptyState from "@/components/ui/EmptyState";
+import AdminSiteSelector from "@/components/admin/AdminSiteSelector";
+import { adminSiteHref, resolveAdminSite } from "@/lib/admin/sites";
 
 /**
  * Global source list (Phase 4, slice 2).
@@ -37,13 +39,16 @@ const SOURCE_TYPE_LABELS = {
  */
 async function SourceList({ searchParams }) {
   const parsed = adminSourceListSchema.safeParse(await searchParams);
+  const site = resolveAdminSite((await searchParams)?.site);
   const filters = parsed.success
     ? {
+        site: site.slug,
+        categorySlug: site.slug,
         q: parsed.data.q,
         sourceType: parsed.data.source_type ?? "",
         page: parsed.data.page,
       }
-    : { q: "", sourceType: "", page: 1 };
+    : { site: site.slug, categorySlug: site.slug, q: "", sourceType: "", page: 1 };
 
   let result = null;
   let loadError = null;
@@ -67,6 +72,7 @@ async function SourceList({ searchParams }) {
 
   const buildHref = (page) => {
     const params = new URLSearchParams();
+    params.set("site", filters.site);
     if (filters.q) params.set("q", filters.q);
     if (filters.sourceType) params.set("source_type", filters.sourceType);
     if (page > 1) params.set("page", String(page));
@@ -136,10 +142,11 @@ async function SourceList({ searchParams }) {
  * @returns {Promise<import("react").JSX.Element>}
  */
 export default async function AdminSourcesPage({ searchParams }) {
+  const site = resolveAdminSite((await searchParams)?.site);
   return (
     <div>
       <div className="flex flex-wrap items-center justify-between gap-4">
-        <h2 className="text-xl font-semibold text-ink">Sources</h2>
+        <div><h2 className="text-xl font-semibold text-ink">{site.name} sources</h2><p className="mt-1 text-sm text-muted">Filtered to this website section only.</p></div>
       </div>
       <p className="mt-2 max-w-2xl text-sm text-muted">
         Every product claim rests on a source. This is a read-only view
@@ -147,10 +154,12 @@ export default async function AdminSourcesPage({ searchParams }) {
         own page.
       </p>
 
+      <AdminSiteSelector currentSite={site.slug} basePath="/admin/sources" />
       <form
         method="get"
         className="mt-6 flex flex-wrap items-end gap-3 rounded-lg border border-line bg-surface p-4"
       >
+        <input type="hidden" name="site" value={site.slug} />
         <div className="min-w-48 flex-1">
           <label htmlFor="admin-q" className="mb-1 block text-sm font-medium text-ink">
             Search

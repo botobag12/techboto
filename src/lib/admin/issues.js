@@ -1,5 +1,6 @@
 import { logAdminAction } from "./audit.js";
 import { ADMIN_PAGE_SIZE } from "./products.js";
+import { applyIdScope, resolveSiteScope } from "./site-scope.js";
 
 /**
  * Admin reported-issues data access and mutations
@@ -30,16 +31,19 @@ const TERMINAL_STATUSES = ["resolved", "rejected"];
  * @param {string} [filters.issueType]
  * @param {number} [filters.page]
  * @param {number} [filters.perPage]
+ * @param {string} [filters.categorySlug] Section slug (site_key); empty/all = every section.
  * @returns {Promise<{ issues: object[], products: Map<string, object>,
  *   total: number, page: number, perPage: number, totalPages: number }>}
  */
 export async function listAdminIssues(
   client,
-  { status = "open", issueType = "", page = 1, perPage = ADMIN_PAGE_SIZE } = {},
+  { status = "open", issueType = "", categorySlug = "", page = 1, perPage = ADMIN_PAGE_SIZE } = {},
 ) {
   const offset = (page - 1) * perPage;
+  // Issues inherit their product's section.
+  const scope = await resolveSiteScope(client, categorySlug, { products: true });
   const applyFilters = (query) => {
-    let filtered = query;
+    let filtered = scope ? applyIdScope(query, "product_id", scope.productIds) : query;
     if (status) filtered = filtered.eq("status", status);
     if (issueType) filtered = filtered.eq("issue_type", issueType);
     return filtered;
@@ -113,13 +117,18 @@ export async function getAdminIssueById(client, id) {
 /**
  * Count open issues, for the dashboard.
  * @param {import("@supabase/supabase-js").SupabaseClient} client
+ * @param {object} [options]
+ * @param {string} [options.categorySlug] Section slug (site_key); empty/all = every section.
  * @returns {Promise<number>}
  */
-export async function countOpenIssues(client) {
-  const { count, error } = await client
+export async function countOpenIssues(client, { categorySlug = "" } = {}) {
+  const scope = await resolveSiteScope(client, categorySlug, { products: true });
+  let query = client
     .from("reported_data_issues")
     .select("id", { count: "exact", head: true })
     .eq("status", "open");
+  if (scope) query = applyIdScope(query, "product_id", scope.productIds);
+  const { count, error } = await query;
   if (error) throw error;
   return count ?? 0;
 }

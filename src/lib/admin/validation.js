@@ -622,12 +622,14 @@ export const adminSignUploadSchema = z.object({
 
 /** List filters for the slice 2 admin pages (GET forms). */
 export const adminSpecListSchema = z.object({
+  site: adminSiteField,
   q: z.string().trim().max(200).optional().default(""),
   product_type_id: uuidSchema.optional(),
   page: z.coerce.number().int().min(1).default(1),
 });
 
 export const adminMediaListSchema = z.object({
+  site: adminSiteField,
   q: z.string().trim().max(200).optional().default(""),
   media_type: z.enum(MEDIA_TYPES).optional(),
   licence: z.enum(["licensed", "unlicensed", "unknown"]).optional(),
@@ -639,6 +641,7 @@ export const adminMediaListSchema = z.object({
 });
 
 export const adminRuleListSchema = z.object({
+  site: adminSiteField,
   q: z.string().trim().max(200).optional().default(""),
   category_id: uuidSchema.optional(),
   status: z.enum(["draft", "active", "superseded", "retired"]).optional(),
@@ -646,12 +649,14 @@ export const adminRuleListSchema = z.object({
 });
 
 export const adminIssueListSchema = z.object({
+  site: adminSiteField,
   status: z.enum(ISSUE_STATUSES).optional().default("open"),
   issue_type: z.enum(ISSUE_TYPES).optional(),
   page: z.coerce.number().int().min(1).default(1),
 });
 
 export const adminSourceListSchema = z.object({
+  site: adminSiteField,
   q: z.string().trim().max(200).optional().default(""),
   source_type: z.enum(SOURCE_TYPES).optional(),
   page: z.coerce.number().int().min(1).default(1),
@@ -714,11 +719,13 @@ export const adminBrandUpdateSchema = z.object({
 
 /** List filters for the slice 3 admin pages (GET forms). */
 export const adminCategoryListSchema = z.object({
+  site: adminSiteField,
   q: z.string().trim().max(200).optional().default(""),
   page: z.coerce.number().int().min(1).default(1),
 });
 
 export const adminProductTypeListSchema = z.object({
+  site: adminSiteField,
   q: z.string().trim().max(200).optional().default(""),
   category_id: uuidSchema.optional(),
   page: z.coerce.number().int().min(1).default(1),

@@ -12,7 +12,7 @@ import Table from "@/components/ui/Table";
 import Pagination from "@/components/ui/Pagination";
 import EmptyState from "@/components/ui/EmptyState";
 import AdminSiteSelector from "@/components/admin/AdminSiteSelector";
-import { resolveAdminSite } from "@/lib/admin/sites";
+import { adminSiteHref, resolveAdminSite } from "@/lib/admin/sites";
 
 /**
  * Admin product list (Phase 4, slice 1).
@@ -96,7 +96,7 @@ async function ProductList({ searchParams }) {
             ? "Nothing matches these filters — clear them or add a product."
             : "No products exist yet. Add the first one from a manufacturer source."
         }
-        action={<Button href="/admin/products/new">Add product</Button>}
+        action={<Button href={adminSiteHref("/admin/products/new", site.slug)}>Add product</Button>}
       />
     );
   }
@@ -160,7 +160,7 @@ export default async function AdminProductsPage({ searchParams }) {
     <div>
       <div className="flex flex-wrap items-center justify-between gap-4">
         <div><h2 className="text-xl font-semibold text-ink">{site.name} products</h2><p className="mt-1 text-sm text-muted">Filtered to this website section only.</p></div>
-        <Button href="/admin/products/new">Add product</Button>
+        <Button href={adminSiteHref("/admin/products/new", site.slug)}>Add product</Button>
       </div>
 
       <AdminSiteSelector currentSite={site.slug} basePath="/admin/products" />

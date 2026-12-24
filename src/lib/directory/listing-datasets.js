@@ -49,7 +49,7 @@ import { NAS_SEED_BRANDS, NAS_SEED_PRODUCTS, buildNasListingDatasets } from "../
  */
 async function loadListingDatasetsUncached({ requireComplete = false, siteKey = SITE.key } = {}) {
   const site = getSiteConfig(siteKey);
-  // NAS Batch 1 is the complete preview catalogue. Do not merge
+  // The NAS catalogue (225 products / 20 brands) is the complete preview catalogue. Do not merge
   // Supabase/Sanity/basic rows here: that could leak Smart Home or
   // legacy NAS records and break the approved 156/10 counts.
   if (site.key === "nas-storage") return buildNasListingDatasets();
