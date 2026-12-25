@@ -1,14 +1,25 @@
 import Link from "next/link";
 import Breadcrumbs from "@/components/layout/Breadcrumbs";
+import { SITE, IS_NAS_SITE } from "@/lib/site-config";
 
 export const metadata = {
-  title: "About TechBoto Smart Home",
-  description:
-    "TechBoto Smart Home is an independent smart home information centre: 100 brand profiles, 1,534 detailed products with descriptions and specifications, guides, blogs, comparisons and compatibility checks.",
+  title: `About ${SITE.fullName}`,
+  description: IS_NAS_SITE
+    ? "TechBoto NAS & Storage is an independent NAS information centre in preview: 20 detailed brand profiles and 225 detailed products, with comparisons and compatibility checks."
+    : "TechBoto Smart Home is an independent smart home information centre: 100 brand profiles, 1,534 detailed products with descriptions and specifications, guides, blogs, comparisons and compatibility checks.",
   alternates: { canonical: "/about" },
 };
 
-const CARDS = [
+const CARDS = IS_NAS_SITE ? [
+  ["20 detailed brand profiles", "Detailed brand evidence from official sources; missing logos stay as neutral initial tiles.", "/brands"],
+  ["225 detailed products", "Detailed specifications, verdicts, setup, compatibility notes, FAQs and sources; missing values stay Not specified.", "/products"],
+  ["Categories", "NAS devices, home servers, DAS and expansion, drives, SSDs, networking and backup systems.", "/categories"],
+  ["Compare", "Compare products of the same type side by side. We always name our pick and explain why.", "/compare"],
+  ["Compatibility", "Will it work with your drives, RAID, network, media and backup plan? Deterministic checks; missing information stays Unknown.", "/compatibility"],
+  ["Blog", "NAS articles appear only after research, review and explicit NAS sectioning.", "/blog"],
+  ["Guides", "NAS guides appear only after research and review; legacy unsectioned articles stay hidden.", "/guides"],
+  ["Search", "Search brands, products and categories across the NAS directory.", "/search"],
+] : [
   ["100 brand profiles", "History, foundation year, headquarters, official website, our verdict and every product inside each profile.", "/brands"],
   ["1,534 detailed products", "A detailed description, specifications, features, strengths, considerations, setup requirements and FAQs for every product.", "/products"],
   ["Categories", "Controllers and hubs, lighting, security, locks, climate, sensors, energy and appliances, with searchable filters.", "/categories"],
@@ -20,7 +31,7 @@ const CARDS = [
 ];
 
 /**
- * About TechBoto Smart Home — what the directory is, its basic
+ * About the selected TechBoto site — what the directory is, its basic
  * and detailed tiers, where data lives (Sanity editorial joined
  * to Supabase catalogue data), and the rules that never bend:
  * human approval, no auto-publish, no exact prices, no invented
@@ -31,17 +42,17 @@ export default function AboutPage() {
   return (
     <div className="mx-auto max-w-3xl px-4 py-12 md:py-16">
       <Breadcrumbs
-        items={[{ label: "Home", href: "/" }, { label: "About TechBoto Smart Home" }]}
+        items={[{ label: "Home", href: "/" }, { label: `About ${SITE.fullName}` }]}
       />
-      <p className="eyebrow mt-6">About TechBoto Smart Home</p>
+      <p className="eyebrow mt-6">About {SITE.fullName}</p>
       <h1 className="mt-2 text-3xl font-bold md:text-4xl">
-        Smart home decisions should be easier.
+        {SITE.name} decisions should be easier.
       </h1>
       <p className="mt-4 leading-relaxed text-muted">
-        TechBoto Smart Home is an independent information centre for
-        smart home brands and products worldwide. Today that means{" "}
-        <strong className="text-ink">100 detailed brand profiles</strong>{" "}
-        and <strong className="text-ink">1,534 detailed products</strong>,
+        {SITE.fullName} is an independent information centre for
+        {SITE.name.toLowerCase()} brands and products worldwide. Today that means{" "}
+        <strong className="text-ink">{IS_NAS_SITE ? "20 detailed brand profiles" : "100 detailed brand profiles"}</strong>{" "}
+        and <strong className="text-ink">{IS_NAS_SITE ? "225 detailed products" : "1,534 detailed products"}</strong>,
         each with a description, specifications and our recommendation,
         plus categories, comparisons, a deterministic compatibility
         checker, guides and a blog. We are not a store, we sell
@@ -53,9 +64,8 @@ export default function AboutPage() {
         What we recommend
       </h2>
       <p className="mt-4 leading-relaxed text-muted">
-        Our pick is the product that works with your home, your
-        ecosystem and your region — Alexa, Apple Home, Google Home,
-        SmartThings, Matter, Thread, Zigbee or Z-Wave. Missing
+        Our pick is the product that works with your setup
+        {IS_NAS_SITE ? " — drives, RAID, network, media and backup plan" : ", ecosystem and region — Alexa, Apple Home, Google Home, SmartThings, Matter, Thread, Zigbee or Z-Wave"}. Missing
         information is shown as “Not specified” and compatibility is
         Unknown, never guessed. Recommendations are editorial
         judgement on verified data; we do not claim first-hand
@@ -81,10 +91,7 @@ export default function AboutPage() {
         Detailed profiles, guides and blogs
       </h2>
       <p className="mt-4 leading-relaxed text-muted">
-        Every brand and product listed today has a{" "}
-        <strong className="text-ink">detailed profile</strong>:
-        editorial held in Sanity joined by slug to verified
-        specifications, regional variants and compatibility rules.
+        {IS_NAS_SITE ? "The catalogue contains 225 detailed products across 20 brands, researched from official manufacturer sources; missing evidence remains Unknown." : <>Every brand and product listed today has a{" "}<strong className="text-ink">detailed profile</strong>: editorial held in Sanity joined by slug to verified specifications, regional variants and compatibility rules.</>}
         New discoveries are staged privately, quality-gated and
         human-approved; a future basic listing would stay
         source-labelled, noindex and out of the sitemap until it

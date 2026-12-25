@@ -1,5 +1,6 @@
 import { notFound, redirect } from "next/navigation";
 import BasicListingPage from "@/components/directory/BasicListingPage";
+import { SITE, IS_NAS_SITE } from "@/lib/site-config";
 import { getBasicProductListing, getDirectoryProduct } from "@/lib/directory/service";
 
 // Approved basic listings only (Menu Atlas model): labelled,
@@ -19,11 +20,12 @@ const BASIC_ROBOTS = { index: false, follow: true };
  */
 export async function generateMetadata({ params }) {
   const { slug } = await params;
+  if (IS_NAS_SITE) return { title: "Product not found", robots: BASIC_ROBOTS };
   const listing = await getBasicProductListing(slug).catch(() => null);
   if (!listing) return { title: "Product not found", robots: BASIC_ROBOTS };
   const description =
     listing.summary ||
-    `Basic listing for ${listing.name} on TechBoto Smart Home. Detailed product profile coming soon.`;
+    `Basic listing for ${listing.name} on ${SITE.fullName}. Detailed product profile coming soon.`;
   return {
     title: `${listing.name} (basic listing)`,
     description,
@@ -45,6 +47,7 @@ export async function generateMetadata({ params }) {
  */
 export default async function BasicProductPage({ params }) {
   const { slug } = await params;
+  if (IS_NAS_SITE) notFound();
   const [joined, listing] = await Promise.all([
     getDirectoryProduct(slug).catch(() => null),
     getBasicProductListing(slug).catch(() => null),

@@ -1,9 +1,10 @@
 import Breadcrumbs from "@/components/layout/Breadcrumbs";
+import { SITE } from "@/lib/site-config";
 
 export const metadata = {
   title: "Methodology",
   description:
-    "How TechBoto Smart Home builds its directory: discovery staging, human-approved basic listings, detailed Sanity profiles with verified Supabase specs, comparisons and compatibility — and what it never guesses.",
+    "How " + SITE.fullName + " builds its directory: discovery staging, human-approved basic listings, detailed Sanity profiles with verified Supabase specs, comparisons and compatibility — and what it never guesses.",
   alternates: {
     canonical: "/methodology",
   },
@@ -26,7 +27,7 @@ export default function MethodologyPage() {
       <h1 className="mt-2 text-3xl font-bold md:text-4xl">Methodology</h1>
 
       <p className="mt-4 leading-relaxed text-muted">
-        TechBoto Smart Home is a worldwide smart home information
+        {SITE.fullName} is a worldwide {SITE.name.toLowerCase()} information
         centre. Its value is accurate, sourced information. This page
         explains how brands and products get into the directory, how
         they are compared, and how compatibility is checked —

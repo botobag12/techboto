@@ -9,6 +9,8 @@ import Badge from "@/components/ui/Badge";
 import Table from "@/components/ui/Table";
 import Pagination from "@/components/ui/Pagination";
 import EmptyState from "@/components/ui/EmptyState";
+import AdminSiteSelector from "@/components/admin/AdminSiteSelector";
+import { adminSiteHref, resolveAdminSite } from "@/lib/admin/sites";
 
 /**
  * Admin reported-issues review queue (Phase 4, slice 2).
@@ -36,13 +38,16 @@ const STATUS_TONE = {
  */
 async function IssueList({ searchParams }) {
   const parsed = adminIssueListSchema.safeParse(await searchParams);
+  const site = resolveAdminSite((await searchParams)?.site);
   const filters = parsed.success
     ? {
+        site: site.slug,
+        categorySlug: site.slug,
         status: parsed.data.status,
         issueType: parsed.data.issue_type ?? "",
         page: parsed.data.page,
       }
-    : { status: "open", issueType: "", page: 1 };
+    : { site: site.slug, categorySlug: site.slug, status: "open", issueType: "", page: 1 };
 
   let result = null;
   let loadError = null;
@@ -66,6 +71,7 @@ async function IssueList({ searchParams }) {
 
   const buildHref = (page) => {
     const params = new URLSearchParams();
+    params.set("site", filters.site);
     if (filters.status) params.set("status", filters.status);
     if (filters.issueType) params.set("issue_type", filters.issueType);
     if (page > 1) params.set("page", String(page));
@@ -137,10 +143,11 @@ async function IssueList({ searchParams }) {
  * @returns {Promise<import("react").JSX.Element>}
  */
 export default async function AdminIssuesPage({ searchParams }) {
+  const site = resolveAdminSite((await searchParams)?.site);
   return (
     <div>
       <div className="flex flex-wrap items-center justify-between gap-4">
-        <h2 className="text-xl font-semibold text-ink">Reported issues</h2>
+        <div><h2 className="text-xl font-semibold text-ink">{site.name} reported issues</h2><p className="mt-1 text-sm text-muted">Filtered to this website section only.</p></div>
       </div>
       <p className="mt-2 max-w-2xl text-sm text-muted">
         Readers report wrong specs, prices, images or outdated data.
@@ -148,10 +155,12 @@ export default async function AdminIssuesPage({ searchParams }) {
         with a note — every decision is audit-logged.
       </p>
 
+      <AdminSiteSelector currentSite={site.slug} basePath="/admin/issues" />
       <form
         method="get"
         className="mt-6 flex flex-wrap items-end gap-3 rounded-lg border border-line bg-surface p-4"
       >
+        <input type="hidden" name="site" value={site.slug} />
         <div>
           <label htmlFor="admin-status" className="mb-1 block text-sm font-medium text-ink">
             Status

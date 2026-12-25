@@ -25,8 +25,7 @@ import AdminSiteSelector from "@/components/admin/AdminSiteSelector";
 import { resolveAdminSite } from "@/lib/admin/sites";
 
 /**
- * Admin directory — the human side of the worldwide Smart Home
- * directory. Counts reconcile with the public merged listing
+ * Admin directory — the human side of the sectioned TechBoto directory. Counts reconcile with the public merged listing
  * dataset; analytics aggregates are not collected today.
  *
  * Sections: tier/quality/source/completeness/analytics status,
@@ -149,7 +148,7 @@ function CandidateActions({ candidate }) {
  * @param {Promise<object>} props.searchParams
  * @returns {Promise<import("react").ReactElement>}
  */
-async function DirectoryContent({ searchParams }) {
+async function DirectoryContent({ searchParams, site }) {
   const params = await searchParams;
   const parsed = directoryListSchema.safeParse(params);
   const filters = parsed.success
@@ -169,10 +168,10 @@ async function DirectoryContent({ searchParams }) {
   try {
     const client = getSupabaseAdminClient();
     [overview, staging, basic, graduation] = await Promise.all([
-      getDirectoryOverview(client),
-      listStagingCandidates(client, filters),
-      listBasicListings(client, { status: "basic-approved", limit: 50 }),
-      listGraduationQueue(client),
+      getDirectoryOverview(client, { siteKey: site.isAll ? "all" : site.slug }),
+      listStagingCandidates(client, { ...filters, siteKey: site.isAll ? "all" : site.slug }),
+      listBasicListings(client, { status: "basic-approved", limit: 50, siteKey: site.isAll ? "all" : site.slug }),
+      listGraduationQueue(client, { siteKey: site.isAll ? "all" : site.slug }),
     ]);
   } catch (error) {
     return (
@@ -187,6 +186,7 @@ async function DirectoryContent({ searchParams }) {
 
   const filterHref = (status) => {
     const query = new URLSearchParams();
+    query.set("site", site.slug);
     if (status) query.set("status", status);
     if (filters.entityType) query.set("entity_type", filters.entityType);
     if (filters.q) query.set("q", filters.q);
@@ -237,6 +237,13 @@ async function DirectoryContent({ searchParams }) {
               {countRow("Basic-only products visible (noindex)", overview.listings.basicProductsVisible)}
               {countRow("Total brands visible on site", overview.listings.totalBrandsVisible)}
               {countRow("Total products visible on site", overview.listings.totalProductsVisible)}
+            </>
+          ) : null}
+          {overview.catalogueDb ? (
+            <>
+              {countRow("Supabase published products (this section)", overview.catalogueDb.publishedProducts)}
+              {countRow("Supabase brands behind published products", overview.catalogueDb.publishedBrands)}
+              {countRow("Supabase products, all statuses", overview.catalogueDb.totalProducts)}
             </>
           ) : null}
           {countRow("Staging (actionable)", overview.tiers.staging)}
@@ -323,7 +330,7 @@ async function DirectoryContent({ searchParams }) {
         <Card title="Catalogue completeness">
           {overview.completeness ? (
             <>
-              {countRow("Smart Home detailed brands tracked", overview.completeness.brands)}
+              {countRow(`${site.name} detailed brands tracked`, overview.completeness.brands)}
               {countRow("Brands with recorded catalogue audit", overview.completeness.audited)}
               {Object.entries(overview.completeness.byStatus).map(([status, count]) =>
                 countRow(status, count),
@@ -348,7 +355,8 @@ async function DirectoryContent({ searchParams }) {
 
       <h3 className="mt-10 text-lg font-semibold text-ink">Staging queue</h3>
       <form method="get" action="/admin/directory" className="mt-3 flex flex-wrap items-end gap-3" aria-label="Search staging queue">
-        {filters.status ? <input type="hidden" name="status" value={filters.status} /> : null}
+        <input type="hidden" name="site" value={site.slug} />
+          {filters.status ? <input type="hidden" name="status" value={filters.status} /> : null}
         <label className="flex flex-col gap-1 text-xs font-medium text-muted">
           Search candidates
           <input type="search" name="q" defaultValue={filters.q} placeholder="Brand, product, model or slug" inputMode="search" className="rounded-md border border-line px-3 py-2 text-base text-ink" />
@@ -367,7 +375,7 @@ async function DirectoryContent({ searchParams }) {
         </label>
         <button type="submit" className="btn-primary px-4 py-2">Filter queue</button>
         {filters.q || filters.entityType || filters.minQuality !== null ? (
-          <Link href={filters.status ? `/admin/directory?status=${filters.status}` : "/admin/directory"} className="btn-secondary px-4 py-2">Clear search</Link>
+          <Link href={filterHref(filters.status)} className="btn-secondary px-4 py-2">Clear search</Link>
         ) : null}
       </form>
       <nav aria-label="Candidate status filter" className="mt-3 flex flex-wrap gap-3 text-sm">
@@ -613,18 +621,18 @@ async function DirectoryContent({ searchParams }) {
  */
 export default async function AdminDirectoryPage({ searchParams }) {
   const site = resolveAdminSite((await searchParams)?.site);
-  const directoryLive = site.slug === "smart-home" || site.isAll;
+  const directoryLive = site.slug === "smart-home" || site.slug === "nas-storage" || site.isAll;
   return (
     <div>
       <h2 className="text-xl font-semibold text-ink">{site.name} directory</h2>
       <AdminSiteSelector currentSite={site.slug} basePath="/admin/directory" />
       {!directoryLive ? (
-        <div className="mt-6"><EmptyState title={`${site.name} directory not launched yet`} description="The same staging → basic listing → detailed profile queue will serve this subdomain. Smart Home is the live directory today; no separate admin or database is needed." /></div>
+        <div className="mt-6"><EmptyState title={`${site.name} directory not launched yet`} description="The same staging → basic listing → detailed profile queue will serve this subdomain; no separate admin or database is needed." /></div>
       ) : null}
       <div className="mt-4">
         {directoryLive ? (
           <Suspense fallback={<p className="text-sm text-muted">Loading directory queues…</p>}>
-            <DirectoryContent searchParams={searchParams} />
+            <DirectoryContent searchParams={searchParams} site={site} />
           </Suspense>
         ) : null}
       </div>

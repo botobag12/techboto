@@ -7,6 +7,7 @@ import {
   getPublishedProducts,
   getSpecDefinitions,
 } from "@/lib/products/queries";
+import { SITE } from "../site-config.js";
 
 /**
  * Server-side compatibility reads (Supabase).
@@ -30,20 +31,38 @@ const RULE_COLUMNS =
  * All active compatibility rules, in a stable order (category,
  * then feature). Draft, superseded and retired versions are never
  * returned — the engine only ever evaluates active versions.
+ * @param {object} [options]
+ * @param {string} [options.categorySlug] Section slug; defaults to this site.
  * @returns {Promise<Array<import("./engine").CompatibilityRule>>}
  */
-export async function getActiveCompatibilityRules() {
+export async function getActiveCompatibilityRules({ categorySlug = null } = {}) {
   const supabase = getSupabasePublicClient();
-  const { data, error } = await supabase
-    .from("compatibility_rules")
-    .select(RULE_COLUMNS)
-    .eq("status", "active")
-    .order("category_id", { ascending: true })
-    .order("feature_key", { ascending: true });
-  if (error) throw error;
-  return /** @type {Array<import("./engine").CompatibilityRule>} */ (
-    data ?? []
-  );
+  // Strict section isolation: rules are scoped to this site's
+  // category (categories.slug = site_key). Another section's rules
+  // are never loaded, let alone evaluated, on this site.
+  const slug = categorySlug ?? SITE.categorySlug;
+  const { data: category, error: categoryError } = await supabase
+    .from("categories")
+    .select("id")
+    .eq("slug", slug)
+    .maybeSingle();
+  if (categoryError) throw categoryError;
+  if (!category) return [];
+  const rows = [];
+  for (let from = 0; ; from += 1000) {
+    const { data, error } = await supabase
+      .from("compatibility_rules")
+      .select(RULE_COLUMNS)
+      .eq("status", "active")
+      .eq("category_id", category.id)
+      .order("feature_key", { ascending: true })
+      .order("id", { ascending: true })
+      .range(from, from + 999);
+    if (error) throw error;
+    rows.push(...(data ?? []));
+    if ((data ?? []).length < 1000) break;
+  }
+  return /** @type {Array<import("./engine").CompatibilityRule>} */ (rows);
 }
 
 /**

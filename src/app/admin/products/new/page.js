@@ -3,6 +3,7 @@ import { getAdminReferenceData } from "@/lib/admin/products";
 import { createProductAction } from "../actions";
 import ProductForm from "@/components/admin/ProductForm";
 import EmptyState from "@/components/ui/EmptyState";
+import { resolveAdminSite } from "@/lib/admin/sites";
 
 /**
  * Create a product (Phase 4, slice 1).
@@ -23,11 +24,12 @@ export const metadata = {
  * to the new product's edit page on success.
  * @returns {Promise<import("react").ReactElement>} The create page.
  */
-export default async function AdminProductNewPage() {
+export default async function AdminProductNewPage({ searchParams }) {
+  const site = resolveAdminSite((await searchParams)?.site);
   let reference = null;
   let loadError = null;
   try {
-    reference = await getAdminReferenceData(getSupabaseAdminClient());
+    reference = await getAdminReferenceData(getSupabaseAdminClient(), { categorySlug: site.slug });
   } catch (error) {
     loadError = error instanceof Error ? error.message : "Unknown error.";
   }
@@ -35,7 +37,7 @@ export default async function AdminProductNewPage() {
   if (!reference) {
     return (
       <div>
-        <h2 className="text-xl font-semibold text-ink">Add product</h2>
+        <h2 className="text-xl font-semibold text-ink">{site.name} — Add product</h2>
         <div className="mt-4">
           <EmptyState
             title="Product form unavailable"

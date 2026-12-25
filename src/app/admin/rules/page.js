@@ -10,6 +10,8 @@ import Badge from "@/components/ui/Badge";
 import Table from "@/components/ui/Table";
 import Pagination from "@/components/ui/Pagination";
 import EmptyState from "@/components/ui/EmptyState";
+import AdminSiteSelector from "@/components/admin/AdminSiteSelector";
+import { adminSiteHref, resolveAdminSite } from "@/lib/admin/sites";
 
 /**
  * Admin compatibility-rule list (Phase 4, slice 2).
@@ -38,14 +40,17 @@ const STATUS_TONE = {
  */
 async function RuleList({ searchParams }) {
   const parsed = adminRuleListSchema.safeParse(await searchParams);
+  const site = resolveAdminSite((await searchParams)?.site);
   const filters = parsed.success
     ? {
+        site: site.slug,
+        categorySlug: site.slug,
         q: parsed.data.q,
         categoryId: parsed.data.category_id ?? "",
         status: parsed.data.status ?? "",
         page: parsed.data.page,
       }
-    : { q: "", categoryId: "", status: "", page: 1 };
+    : { site: site.slug, categorySlug: site.slug, q: "", categoryId: "", status: "", page: 1 };
 
   let result = null;
   let loadError = null;
@@ -54,7 +59,7 @@ async function RuleList({ searchParams }) {
     const client = getSupabaseAdminClient();
     const [list, reference] = await Promise.all([
       listAdminRules(client, { ...filters, perPage: ADMIN_PAGE_SIZE }),
-      getAdminReferenceData(client),
+      getAdminReferenceData(client, { categorySlug: site.slug }),
     ]);
     result = list;
     categories = reference.categories;
@@ -76,6 +81,7 @@ async function RuleList({ searchParams }) {
 
   const buildHref = (page) => {
     const params = new URLSearchParams();
+    params.set("site", filters.site);
     if (filters.q) params.set("q", filters.q);
     if (filters.categoryId) params.set("category_id", filters.categoryId);
     if (filters.status) params.set("status", filters.status);
@@ -93,7 +99,7 @@ async function RuleList({ searchParams }) {
             ? "Nothing matches these filters — clear them or add a rule."
             : "No compatibility rules exist yet. Add the first one as a draft, then activate it."
         }
-        action={<Button href="/admin/rules/new">Add rule</Button>}
+        action={<Button href={adminSiteHref("/admin/rules/new", site.slug)}>Add rule</Button>}
       />
     );
   }
@@ -144,9 +150,10 @@ async function RuleList({ searchParams }) {
  * @returns {Promise<import("react").JSX.Element>}
  */
 export default async function AdminRulesPage({ searchParams }) {
+  const site = resolveAdminSite((await searchParams)?.site);
   let categories = [];
   try {
-    const reference = await getAdminReferenceData(getSupabaseAdminClient());
+    const reference = await getAdminReferenceData(getSupabaseAdminClient(), { categorySlug: site.slug });
     categories = reference.categories;
   } catch {
     categories = [];
@@ -155,8 +162,8 @@ export default async function AdminRulesPage({ searchParams }) {
   return (
     <div>
       <div className="flex flex-wrap items-center justify-between gap-4">
-        <h2 className="text-xl font-semibold text-ink">Compatibility rules</h2>
-        <Button href="/admin/rules/new">Add rule</Button>
+        <div><h2 className="text-xl font-semibold text-ink">{site.name} compatibility rules</h2><p className="mt-1 text-sm text-muted">Filtered to this website section only.</p></div>
+        <Button href={adminSiteHref("/admin/rules/new", site.slug)}>Add rule</Button>
       </div>
       <p className="mt-2 max-w-2xl text-sm text-muted">
         Rules are data, not code: each one tests a feature against a
@@ -164,10 +171,12 @@ export default async function AdminRulesPage({ searchParams }) {
         creating a new version, then activate it.
       </p>
 
+      <AdminSiteSelector currentSite={site.slug} basePath="/admin/rules" />
       <form
         method="get"
         className="mt-6 flex flex-wrap items-end gap-3 rounded-lg border border-line bg-surface p-4"
       >
+        <input type="hidden" name="site" value={site.slug} />
         <div className="min-w-48 flex-1">
           <label htmlFor="admin-q" className="mb-1 block text-sm font-medium text-ink">
             Search

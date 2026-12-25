@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { SITE } from "@/lib/site-config";
 import PolicyPage, {
   PolicyParagraph,
   PolicySection,
@@ -28,7 +29,7 @@ export default function DataAccuracyPage() {
     <PolicyPage
       eyebrow="Legal"
       title="Data Accuracy Policy"
-      intro="TechBoto Smart Home's value is accurate information. This page explains where directory data comes from, how the basic and detailed tiers are checked, what the verification labels mean, and what happens when something is wrong."
+      intro={SITE.fullName + "'s value is accurate information. This page explains where directory data comes from, how the basic and detailed tiers are checked, what the verification labels mean, and what happens when something is wrong."}
       effective="December 2026"
       updated="December 2026"
       toc={[

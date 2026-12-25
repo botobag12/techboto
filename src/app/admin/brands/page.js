@@ -10,7 +10,7 @@ import Table from "@/components/ui/Table";
 import Pagination from "@/components/ui/Pagination";
 import EmptyState from "@/components/ui/EmptyState";
 import AdminSiteSelector from "@/components/admin/AdminSiteSelector";
-import { resolveAdminSite } from "@/lib/admin/sites";
+import { adminSiteHref, resolveAdminSite } from "@/lib/admin/sites";
 
 /**
  * Admin brand list (Phase 4, slice 3).
@@ -77,7 +77,7 @@ async function BrandList({ searchParams }) {
             ? "Nothing matches this search — clear it or add a brand."
             : "No brands exist yet. Add the first one."
         }
-        action={<Button href="/admin/brands/new">Add brand</Button>}
+        action={<Button href={adminSiteHref("/admin/brands/new", site.slug)}>Add brand</Button>}
       />
     );
   }
@@ -144,7 +144,7 @@ export default async function AdminBrandsPage({ searchParams }) {
     <div>
       <div className="flex flex-wrap items-center justify-between gap-4">
         <div><h2 className="text-xl font-semibold text-ink">{site.name} brands</h2><p className="mt-1 text-sm text-muted">Brands with products in this website section.</p></div>
-        <Button href="/admin/brands/new">Add brand</Button>
+        <Button href={adminSiteHref("/admin/brands/new", site.slug)}>Add brand</Button>
       </div>
       <p className="mt-2 max-w-2xl text-sm text-muted">
         Manufacturers and brands. One row per brand; products

@@ -9,6 +9,8 @@ import Badge from "@/components/ui/Badge";
 import Table from "@/components/ui/Table";
 import Pagination from "@/components/ui/Pagination";
 import EmptyState from "@/components/ui/EmptyState";
+import AdminSiteSelector from "@/components/admin/AdminSiteSelector";
+import { adminSiteHref, resolveAdminSite } from "@/lib/admin/sites";
 
 /**
  * Admin category list (Phase 4, slice 3).
@@ -30,9 +32,10 @@ export const metadata = {
  */
 async function CategoryList({ searchParams }) {
   const parsed = adminCategoryListSchema.safeParse(await searchParams);
+  const site = resolveAdminSite((await searchParams)?.site);
   const filters = parsed.success
-    ? { q: parsed.data.q, page: parsed.data.page }
-    : { q: "", page: 1 };
+    ? { site: site.slug, categorySlug: site.slug, q: parsed.data.q, page: parsed.data.page }
+    : { site: site.slug, categorySlug: site.slug, q: "", page: 1 };
 
   let result = null;
   let loadError = null;
@@ -56,6 +59,7 @@ async function CategoryList({ searchParams }) {
 
   const buildHref = (page) => {
     const params = new URLSearchParams();
+    params.set("site", filters.site);
     if (filters.q) params.set("q", filters.q);
     if (page > 1) params.set("page", String(page));
     const query = params.toString();
@@ -71,7 +75,7 @@ async function CategoryList({ searchParams }) {
             ? "Nothing matches this search — clear it or add a category."
             : "No categories exist yet. Add the first one."
         }
-        action={<Button href="/admin/categories/new">Add category</Button>}
+        action={<Button href={adminSiteHref("/admin/categories/new", site.slug)}>Add category</Button>}
       />
     );
   }
@@ -121,11 +125,12 @@ async function CategoryList({ searchParams }) {
  * @returns {Promise<import("react").JSX.Element>}
  */
 export default async function AdminCategoriesPage({ searchParams }) {
+  const site = resolveAdminSite((await searchParams)?.site);
   return (
     <div>
       <div className="flex flex-wrap items-center justify-between gap-4">
-        <h2 className="text-xl font-semibold text-ink">Categories</h2>
-        <Button href="/admin/categories/new">Add category</Button>
+        <div><h2 className="text-xl font-semibold text-ink">{site.name} categories</h2><p className="mt-1 text-sm text-muted">Filtered to this website section only.</p></div>
+        <Button href={adminSiteHref("/admin/categories/new", site.slug)}>Add category</Button>
       </div>
       <p className="mt-2 max-w-2xl text-sm text-muted">
         The five top-level categories are the front door of the
@@ -134,10 +139,12 @@ export default async function AdminCategoriesPage({ searchParams }) {
         only possible while no product types reference the category.
       </p>
 
+      <AdminSiteSelector currentSite={site.slug} basePath="/admin/categories" />
       <form
         method="get"
         className="mt-6 flex flex-wrap items-end gap-3 rounded-lg border border-line bg-surface p-4"
       >
+        <input type="hidden" name="site" value={site.slug} />
         <div className="min-w-48 flex-1">
           <label htmlFor="admin-q" className="mb-1 block text-sm font-medium text-ink">
             Search

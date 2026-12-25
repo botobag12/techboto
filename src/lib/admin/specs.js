@@ -1,5 +1,6 @@
 import { logAdminAction } from "./audit.js";
 import { ADMIN_PAGE_SIZE, escapeIlike } from "./products.js";
+import { applyIdScope, resolveSiteScope } from "./site-scope.js";
 
 /**
  * Admin specification-definition data access and mutations
@@ -37,16 +38,21 @@ const DEFINITION_COLUMNS =
  * @param {string} [filters.productTypeId]
  * @param {number} [filters.page]
  * @param {number} [filters.perPage]
+ * @param {string} [filters.categorySlug] Section slug (site_key); empty/all = every section.
  * @returns {Promise<{ definitions: object[], total: number, page: number,
  *   perPage: number, totalPages: number }>}
  */
 export async function listAdminSpecDefinitions(
   client,
-  { q = "", productTypeId = "", page = 1, perPage = ADMIN_PAGE_SIZE } = {},
+  { q = "", productTypeId = "", categorySlug = "", page = 1, perPage = ADMIN_PAGE_SIZE } = {},
 ) {
   const offset = (page - 1) * perPage;
+  // Definitions belong to a product type, which belongs to one
+  // section category: scope by the section's type ids. An explicit
+  // product_type_id from another section intersects to zero rows.
+  const scope = await resolveSiteScope(client, categorySlug, { productTypes: true });
   const applyFilters = (query) => {
-    let filtered = query;
+    let filtered = scope ? applyIdScope(query, "product_type_id", scope.productTypeIds) : query;
     if (productTypeId) filtered = filtered.eq("product_type_id", productTypeId);
     if (q) {
       const pattern = `%${escapeIlike(q)}%`;

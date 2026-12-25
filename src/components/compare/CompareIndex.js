@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { SITE } from "@/lib/site-config";
 import Button from "@/components/ui/Button";
 import EmptyState from "@/components/ui/EmptyState";
 import Reveal from "@/components/Reveal";
@@ -93,7 +94,7 @@ export default function CompareIndex() {
         </Button>
       </div>
       <p className="mt-4 text-sm text-muted">
-        Only smart home products of the same type can be compared — a lock against a lock, a hub against a hub. If the products do
+        Only {SITE.name.toLowerCase()} products of the same type can be compared — like against like. If the products do
         not match, the comparison page will explain why instead of
         showing a meaningless table.
       </p>

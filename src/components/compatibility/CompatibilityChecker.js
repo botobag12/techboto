@@ -21,9 +21,10 @@ import {
   profilesForCategory,
 } from "@/lib/compatibility/device-profiles";
 import {
-  getSmartHomeWorkflow,
-  missingCompatibilityAnswers,
-} from "@/lib/compatibility/smart-home";
+  getSiteWorkflow,
+  missingSiteCompatibilityAnswers,
+} from "@/lib/compatibility/site-workflow";
+import { SITE } from "@/lib/site-config";
 import { countNoun } from "@/lib/utils/plural";
 import {
   buildCompatibilityHref,
@@ -143,7 +144,7 @@ export default function CompatibilityChecker({
     [categories, selectedProduct],
   );
   const workflow = useMemo(
-    () => (selectedProduct ? getSmartHomeWorkflow(selectedProduct.productTypeSlug) : null),
+    () => (selectedProduct ? getSiteWorkflow(selectedProduct.productTypeSlug) : null),
     [selectedProduct],
   );
   // Saved devices that can host this product: laptops only make
@@ -379,7 +380,7 @@ export default function CompatibilityChecker({
         if (!payload.ok || !payload.product) return;
         if (userPickedRef.current) return;
         const product = payload.product;
-        const workflow = getSmartHomeWorkflow(product.productTypeSlug);
+        const workflow = getSiteWorkflow(product.productTypeSlug);
         const { deviceSpecs: sharedSpecs } =
           parseCompatibilitySearchParams(params, workflow);
         setSelectedProduct(product);
@@ -501,7 +502,7 @@ export default function CompatibilityChecker({
     setSelectedProfileId(null);
     // Keep answers that the new product's category also asks
     // for; drop the rest.
-    const nextWorkflow = getSmartHomeWorkflow(product.productTypeSlug);
+    const nextWorkflow = getSiteWorkflow(product.productTypeSlug);
     const kept = {};
     if (nextWorkflow) {
       for (const field of nextWorkflow.fields) {
@@ -594,7 +595,7 @@ export default function CompatibilityChecker({
   }
 
   const missingAnswers = workflow
-    ? missingCompatibilityAnswers(workflow, deviceSpecs)
+    ? missingSiteCompatibilityAnswers(workflow, deviceSpecs)
     : [];
   const shareHref = selectedProduct
     ? buildCompatibilityHref(selectedProduct.slug, deviceSpecs)
@@ -618,7 +619,7 @@ export default function CompatibilityChecker({
         </h2>
         <div className="mt-3 flex flex-wrap items-center gap-2">
           <input type="search" value={search} onChange={(e) => { setSearch(e.target.value); setVisibleLimit(48); }}
-            placeholder="Search 1,534 products or brands…" aria-label="Search products"
+            placeholder={SITE.key === "nas-storage" ? "Search NAS products or brands…" : "Search 1,534 products or brands…"} aria-label="Search products"
             className="w-full max-w-md rounded-md border border-line bg-white px-3 py-2 text-sm text-ink" />
           <select value={categoryFilter} onChange={(e) => { setCategoryFilter(e.target.value); setVisibleLimit(48); }}
             aria-label="Filter by product type" className="rounded-md border border-line bg-white px-3 py-2 text-sm text-ink">

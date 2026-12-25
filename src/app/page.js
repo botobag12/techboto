@@ -17,7 +17,10 @@ import {
   getProductTypes,
   getPublishedProducts,
 } from "@/lib/products/queries";
-import { SMART_HOME_TYPES } from "@/lib/smart-home";
+import { SITE, IS_NAS_SITE } from "@/lib/site-config";
+import { NAS_SEED_BRANDS, NAS_SEED_PRODUCTS, NAS_EVIDENCE_LABEL } from "@/lib/nas/catalogue";
+import { comparePageHref } from "@/lib/compare/slug";
+import { loadListingDatasets } from "@/lib/directory/listing-datasets";
 
 // Public pages are static with revalidation (ARCHITECTURE.md §4);
 // on-demand revalidation on admin publish arrives in Phase 4.
@@ -28,17 +31,16 @@ export const metadata = {
     canonical: "/",
   },
   openGraph: {
-    title: "TechBoto — Smart Home Information Centre",
-    description:
-      "Smart home brands and products worldwide: specifications, comparisons and compatibility checks.",
+    title: SITE.homeTitle,
+    description: SITE.description,
     url: SITE_URL,
     type: "website",
     images: [
       {
-        url: `${SITE_URL}/images/categories/smart-home.jpg`,
+        url: `${SITE_URL}${SITE.heroImage}`,
         width: 2048,
         height: 1152,
-        alt: "Smart home devices in a connected home",
+        alt: IS_NAS_SITE ? "Server room aisle with rows of network and storage racks" : "Smart home devices in a connected home",
       },
     ],
   },
@@ -49,8 +51,7 @@ const websiteJsonLd = {
   "@type": "WebSite",
   name: "TechBoto",
   url: SITE_URL,
-  description:
-    "Smart home brands and products worldwide: specifications, comparisons and compatibility checks.",
+  description: SITE.description,
 };
 
 const HOW_IT_WORKS = [
@@ -58,7 +59,7 @@ const HOW_IT_WORKS = [
     step: "01",
     title: "Discover",
     description:
-      "Search and browse verified smart home products and brands worldwide. Every specification is traced to its source.",
+      IS_NAS_SITE ? "Search and browse NAS devices, drives and storage brands worldwide. 225 detailed profiles across 20 brands, and every specification traces to its manufacturer source." : "Search and browse verified smart home products and brands worldwide. Every specification is traced to its source.",
   },
   {
     step: "02",
@@ -70,7 +71,7 @@ const HOW_IT_WORKS = [
     step: "03",
     title: "Check compatibility",
     description:
-      "Test a product against the devices you already own. Explicit rules give a clear Compatible, Conditional, Incompatible or Unknown result — with the reason for each feature.",
+      IS_NAS_SITE ? "Test a NAS against your drives, RAID, network, media and backup plan. Explicit rules give Compatible, Conditional, Incompatible or Unknown — missing evidence is never assumed." : "Test a product against the devices you already own. Explicit rules give a clear Compatible, Conditional, Incompatible or Unknown result — with the reason for each feature.",
   },
 ];
 
@@ -113,7 +114,7 @@ export default async function Home() {
     stats = {
       products: directory.detailed.length + directory.basic.length,
       brands: brands.length,
-      categories: SMART_HOME_TYPES.length,
+      categories: SITE.types.length,
     };
   } catch {
     stats = null;
@@ -132,8 +133,8 @@ export default async function Home() {
   try { brands = await getBrands(); } catch { brands = []; }
   // Approved basic brand listings (labelled, noindex detail),
   // de-duplicated against detailed brands; [] renders nothing.
-  const brandDirectory = await getBrandDirectoryListing(brands);
-  const basicBrands = brandDirectory.basic.slice(0, 8);
+  let brandDirectory = await getBrandDirectoryListing(brands);
+  let basicBrands = brandDirectory.basic.slice(0, 8);
   if (stats) stats = { ...stats, brands: brandDirectory.detailed.length + brandDirectory.basic.length };
 
   // Recently added — the newest published products in the catalogue,
@@ -154,7 +155,7 @@ export default async function Home() {
   const cardProfiles = await listSanityProductProfiles({
     slugs: [...featuredProducts, ...recentlyAdded].map((product) => product.slug),
   }).catch(() => []);
-  const profileBySlug = new Map(cardProfiles.map((profile) => [profile.slug, profile]));
+  let profileBySlug = new Map(cardProfiles.map((profile) => [profile.slug, profile]));
 
   // Featured comparisons — deterministic same-type pairs from the
   // live catalogue (see src/lib/compare/featured.js). A failed fetch
@@ -194,6 +195,45 @@ export default async function Home() {
     comparisonTypeNames = {};
   }
 
+  if (IS_NAS_SITE) {
+    const datasets = await loadListingDatasets().catch(() => null);
+    stats = {
+      products: datasets?.products.rows.length ?? NAS_SEED_PRODUCTS.length,
+      brands: datasets?.brands.rows.length ?? NAS_SEED_BRANDS.length,
+      categories: SITE.types.length,
+    };
+    const seenBrands = new Set();
+    featuredProducts = NAS_SEED_PRODUCTS.filter((product) => {
+      if (seenBrands.has(product.brandSlug)) return false;
+      seenBrands.add(product.brandSlug);
+      return true;
+    }).slice(0, 8);
+    featuredError = false;
+    recentlyAdded = [...NAS_SEED_PRODUCTS].reverse().slice(0, 8);
+    recentlyAddedError = false;
+    brandDirectory = { detailed: NAS_SEED_BRANDS, basic: [] };
+    basicBrands = [];
+    profileBySlug = new Map(NAS_SEED_PRODUCTS.map((product) => [product.slug, product.profile]));
+    const preferredPairs = [
+      ["synology-ds925-plus", "qnap-ts-464"],
+      ["western-digital-wd-red-plus", "seagate-ironwolf"],
+      ["seagate-ironwolf-125-ssd", "seagate-ironwolf-pro-125-ssd"],
+    ];
+    featuredComparisons = preferredPairs
+      .map((slugs) => slugs.map((slug) => NAS_SEED_PRODUCTS.find((product) => product.slug === slug)).filter(Boolean))
+      .filter((products) => products.length === 2 && products[0].productTypeSlug === products[1].productTypeSlug)
+      .map((products) => ({
+        key: products.map((product) => product.slug).join("+"),
+        productTypeId: products[0].productTypeSlug,
+        categoryId: "nas-storage",
+        products,
+        href: comparePageHref(products.map((product) => product.slug)),
+      }))
+      .filter((pair) => pair.href);
+    featuredComparisonsError = false;
+    comparisonTypeNames = Object.fromEntries(SITE.types.map((type) => [type.slug, type.name]));
+  }
+
   return (
     <div>
       <JsonLd data={websiteJsonLd} />
@@ -206,7 +246,7 @@ export default async function Home() {
         <div className="absolute inset-0" aria-hidden="true">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/images/categories/smart-home.jpg"
+            src={SITE.heroImage}
             alt=""
             className="h-full w-full object-cover"
             width={1200}
@@ -216,19 +256,19 @@ export default async function Home() {
           <div className="absolute inset-0 bg-gradient-to-r from-white/90 via-white/70 to-white/45" />
         </div>
         <div className="relative mx-auto max-w-6xl px-4 py-16 md:py-24">
-          <p className="eyebrow">Smart home information centre — not a store</p>
+          <p className="eyebrow">{SITE.name} information centre — not a store</p>
           <h1 className="mt-3 max-w-3xl text-4xl font-bold leading-tight text-ink md:text-6xl md:leading-[1.05]">
-            TechBoto Smart Home.{" "}
+            {SITE.fullName}.{" "}
             <span className="text-brand">Know It Will Work.</span>
           </h1>
           <p className="mt-4 text-xl font-semibold text-brand">
             Discover. Compare. Check Compatibility.
           </p>
           <p className="mt-5 max-w-2xl text-lg leading-relaxed text-muted">
-            Every smart home brand and product we can verify, worldwide: brand profiles, specifications, authoritative comparisons and deterministic compatibility checks.
+            {IS_NAS_SITE ? "NAS devices, home servers, drives and storage expansion, worldwide: brand profiles, specifications, authoritative comparisons and deterministic compatibility checks for drives, RAID, networking and media." : "Every smart home brand and product we can verify, worldwide: brand profiles, specifications, authoritative comparisons and deterministic compatibility checks."}
           </p>
           <div className="mt-8 max-w-xl">
-            <SearchBar />
+            <SearchBar placeholder={SITE.searchPlaceholder} />
           </div>
           <p className="mt-4 text-sm text-muted">
             Every specification traced to its source. Relative prices only —
@@ -242,9 +282,9 @@ export default async function Home() {
         <section className="border-b border-line bg-white" aria-label="Catalogue at a glance">
           <div className="mx-auto grid max-w-6xl grid-cols-3 divide-x divide-line px-4">
             {[
-              { value: stats.products, label: "Smart Home products" },
-              { value: stats.brands, label: "Smart Home brands" },
-              { value: stats.categories, label: "Smart Home categories" },
+              { value: stats.products, label: `${SITE.name} products` },
+              { value: stats.brands, label: `${SITE.name} brands` },
+              { value: stats.categories, label: `${SITE.name} categories` },
             ].map((stat) => (
               <div key={stat.label} className="px-2 py-6 text-center md:py-8">
                 <p className="tnum text-3xl font-bold text-brand md:text-4xl">
@@ -265,7 +305,7 @@ export default async function Home() {
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
             <p className="eyebrow">Browse the catalogue</p>
-            <h2 className="mt-2 text-2xl font-bold md:text-3xl">Browse smart home categories</h2>
+            <h2 className="mt-2 text-2xl font-bold md:text-3xl">Browse {SITE.name.toLowerCase()} categories</h2>
           </div>
           <Link href="/categories" className="text-sm font-medium text-brand hover:underline">
             All categories →
@@ -273,9 +313,9 @@ export default async function Home() {
         </div>
 
         <div className="mt-8 grid grid-cols-2 gap-4 lg:grid-cols-4">
-          {SMART_HOME_TYPES.slice(0,8).map(([slug,name,description]) => (
-            <Link key={slug} href={`/categories/smart-home?type=${slug}`} className="rounded-xl border border-line bg-white p-5 shadow-sm transition hover:border-brand hover:shadow-md">
-              <p className="eyebrow">Smart Home</p><h3 className="mt-2 text-lg font-bold">{name}</h3>
+          {SITE.types.slice(0,8).map(([slug,name,description]) => (
+            <Link key={slug} href={`/categories/${SITE.categorySlug}?type=${slug}`} className="rounded-xl border border-line bg-white p-5 shadow-sm transition hover:border-brand hover:shadow-md">
+              <p className="eyebrow">{SITE.name}</p><h3 className="mt-2 text-lg font-bold">{name}</h3>
               <p className="mt-2 text-sm text-muted">{description}</p>
             </Link>))}
         </div>
@@ -290,7 +330,7 @@ export default async function Home() {
           <p className="eyebrow">Featured</p>
           <h2 className="mt-2 text-2xl font-bold md:text-3xl">Featured products</h2>
           <p className="mt-2 max-w-2xl text-muted">
-            We recommend starting with verified smart home products whose specifications and compatibility are clear.
+            {IS_NAS_SITE ? `We recommend starting with the detailed NAS profiles whose recorded specifications are clearest. ${NAS_EVIDENCE_LABEL}.` : "We recommend starting with verified smart home products whose specifications and compatibility are clear."}
           </p>
           <div className="mt-8">
             {featuredError ? (
@@ -313,7 +353,7 @@ export default async function Home() {
             ) : (
               <EmptyState
                 title="No featured products yet"
-                description="Featured smart home products appear here once verified and published."
+                description={`Featured ${SITE.name.toLowerCase()} products appear here once verified and published.`}
                 action={
                   <Link href="/categories" className="btn-primary">
                     Browse categories
@@ -424,12 +464,10 @@ export default async function Home() {
               Compatibility check
             </p>
             <h2 className="mt-2 max-w-xl text-2xl font-bold text-white md:text-3xl">
-              Will it work with what you already own?
+              {IS_NAS_SITE ? "Will it work with your drives and network?" : "Will it work with what you already own?"}
             </h2>
             <p className="mt-3 max-w-2xl leading-relaxed text-white/85">
-              Run a compatibility check before you buy. The engine tests the
-              product against your device, feature by feature, and explains
-              every result.
+              {IS_NAS_SITE ? "Run a compatibility check before you buy. The engine tests drive fit, capacity, RAID, network speed and recorded media, Docker, VM, filesystem, ECC, surveillance and expansion support — feature by feature." : "Run a compatibility check before you buy. The engine tests the product against your device, feature by feature, and explains every result."}
             </p>
             <div className="mt-6">
               <Link
@@ -446,13 +484,13 @@ export default async function Home() {
 
       <section className="mx-auto max-w-6xl px-4 py-14 md:py-16">
         <p className="eyebrow">Worldwide brand profiles</p>
-        <h2 className="mt-2 text-2xl font-bold md:text-3xl">Smart home brands</h2>
-        <p className="mt-2 max-w-2xl text-muted">We recommend starting with the brand profile: history, headquarters, official website and every verified product inside it.</p>
+        <h2 className="mt-2 text-2xl font-bold md:text-3xl">{SITE.name} brands</h2>
+        <p className="mt-2 max-w-2xl text-muted">{IS_NAS_SITE ? "We recommend starting with the brand profile: official website, detailed products and the evidence status inside it." : "We recommend starting with the brand profile: history, headquarters, official website and every verified product inside it."}</p>
         <div className="mt-8 grid grid-cols-2 gap-4 lg:grid-cols-4">
-          {brandDirectory.detailed.slice(0,8).map((brand)=>(<Link key={brand.id} href={`/brands/${brand.slug}`} className="rounded-xl border border-line bg-white p-5 shadow-sm transition hover:border-brand hover:shadow-md"><BrandLogo brand={brand} /><h3 className="mt-3 text-lg font-bold">{brand.name}</h3><p className="mt-1 line-clamp-3 text-sm text-muted">{brand.description || "Smart home brand profile and verified products."}</p></Link>))}
+          {brandDirectory.detailed.slice(0,8).map((brand)=>(<Link key={brand.id} href={`/brands/${brand.slug}`} className="rounded-xl border border-line bg-white p-5 shadow-sm transition hover:border-brand hover:shadow-md"><BrandLogo brand={brand} /><h3 className="mt-3 text-lg font-bold">{brand.name}</h3><p className="mt-1 line-clamp-3 text-sm text-muted">{brand.description || `${SITE.name} brand profile and recorded products.`}</p></Link>))}
         </div>
         <BasicListingCards listings={basicBrands} heading="More brands, basic listings" description="Human-approved basic listings from each brand's official website while their detailed TechBoto profile is researched." />
-        <Link href="/brands" className="mt-6 inline-block text-sm font-medium text-brand hover:underline">All smart home brands →</Link>
+        <Link href="/brands" className="mt-6 inline-block text-sm font-medium text-brand hover:underline">All {SITE.name.toLowerCase()} brands →</Link>
       </section>
 
       {/* How it works */}
@@ -460,7 +498,7 @@ export default async function Home() {
       <section className="border-t border-line bg-surface">
         <div className="mx-auto max-w-6xl px-4 py-14 md:py-16">
           <p className="eyebrow">How it works</p>
-          <h2 className="mt-2 text-2xl font-bold md:text-3xl">How TechBoto Smart Home works</h2>
+          <h2 className="mt-2 text-2xl font-bold md:text-3xl">How {SITE.fullName} works</h2>
           <div className="mt-8 grid gap-6 md:grid-cols-3">
             {HOW_IT_WORKS.map((item) => (
               <Card key={item.step}>

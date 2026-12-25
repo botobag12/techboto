@@ -5,12 +5,12 @@ const read=(p)=>readFileSync(new URL(`../${p}`,import.meta.url),"utf8");
 test("nav has Home and Blog, logo links home, footer Explore has Blog",()=>{
  const h=read("src/components/layout/Header.js"),f=read("src/components/layout/Footer.js");
  assert.match(h,/label: "Home", href: "\/"/);assert.match(h,/label: "Blog", href: "\/blog"/);
- assert.match(h,/href="\/"[^>]*aria-label="TechBoto Smart Home — home"/);
+ assert.match(h,/href="\/"[^>]*aria-label=\{`\$\{SITE\.fullName\} — home`\}/);
  assert.match(f,/title: "Explore"[\s\S]*label: "Blog", href: "\/blog"/);
 });
 test("blog gate hides legacy posts and future posts",()=>{
  const b=read("src/lib/sanity/blog.js");
- assert.match(b,/siteSection == "smart-home"/);assert.match(b,/published-current/);assert.match(b,/publishedAt <= now\(\)/);
+ assert.match(b,/siteSection == "\$\{SITE\.key\}"/);assert.match(b,/published-current/);assert.match(b,/publishedAt <= now\(\)/);
  assert.doesNotMatch(b.split("const SUMMARY")[1],/targetMarkets|internalNotes/);
 });
 test("blog schema has detailed judgement fields",()=>{

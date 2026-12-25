@@ -17,6 +17,9 @@ import {
   getPublicDeviceProfiles,
 } from "@/lib/compatibility/queries";
 import { getSmartHomeWorkflow } from "@/lib/compatibility/smart-home";
+import { getNasStorageWorkflow } from "@/lib/compatibility/nas-storage";
+import { SITE, IS_NAS_SITE } from "@/lib/site-config";
+import { NAS_CATEGORY, NAS_PRODUCT_TYPE, NAS_SPEC_DEFINITIONS, NAS_SEED_PRODUCTS, getNasProductBySlug } from "@/lib/nas/catalogue";
 import {
   getCategoryById,
   getPrimaryMedia,
@@ -44,6 +47,7 @@ export const dynamicParams = true;
 const VERIFICATION_LABELS = {
   verified: "Verified against manufacturer specifications",
   pending: "Verification pending",
+  detailed: "Detailed profile — official sources checked",
   unverified: "Not yet verified",
   disputed: "Disputed — check the sources below",
 };
@@ -65,10 +69,11 @@ const SOURCE_TYPE_LABELS = {
  */
 export async function generateStaticParams() {
   try {
-    const slugs = await getPublishedProductSlugs();
-    return slugs.map((slug) => ({ slug }));
+    if (IS_NAS_SITE) return NAS_SEED_PRODUCTS.map((product) => ({ slug: product.slug }));
+    const slugs = new Set(await getPublishedProductSlugs());
+    return [...slugs].map((slug) => ({ slug }));
   } catch {
-    return [];
+    return IS_NAS_SITE ? NAS_SEED_PRODUCTS.map((product) => ({ slug: product.slug })) : [];
   }
 }
 
@@ -82,10 +87,17 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }) {
   const { slug } = await params;
   try {
-    const [product, profile] = await Promise.all([
-      getPublishedProductBySlug(slug),
-      getSanityDirectoryProfile("product", slug),
-    ]);
+    let product = null;
+    let profile = null;
+    if (IS_NAS_SITE) {
+      product = getNasProductBySlug(slug);
+      profile = product?.profile ?? null;
+    } else {
+      [product, profile] = await Promise.all([
+        getPublishedProductBySlug(slug).catch(() => null),
+        getSanityDirectoryProfile("product", slug),
+      ]);
+    }
     if (!product && profile) {
       const title = profile.seoTitle || `${profile.title} — specs, compatibility and our verdict`;
       const description =
@@ -115,8 +127,8 @@ export async function generateMetadata({ params }) {
       product.tagline ||
       (product.description ? product.description.slice(0, 160) : null) ||
       `Specifications, sources and related products for ${product.name} on TechBoto.`;
-    const primaryMedia = await getPrimaryMedia(product.id).catch(() => null);
-    const imageSrc = productImageSrc(primaryMedia);
+    const primaryMedia = product.primary_media ?? await getPrimaryMedia(product.id).catch(() => null);
+    const imageSrc = product.image?.src ?? productImageSrc(primaryMedia);
     const imageUrl = imageSrc ? `${SITE_URL}${imageSrc}` : null;
     return {
       title,
@@ -157,10 +169,15 @@ export default async function ProductPage({ params }) {
   let profile = null;
   let loadError = false;
   try {
-    [product, profile] = await Promise.all([
-      getPublishedProductBySlug(slug),
-      getSanityDirectoryProfile("product", slug),
-    ]);
+    if (IS_NAS_SITE) {
+      product = getNasProductBySlug(slug);
+      profile = product?.profile ?? null;
+    } else {
+      [product, profile] = await Promise.all([
+        getPublishedProductBySlug(slug).catch(() => null),
+        getSanityDirectoryProfile("product", slug),
+      ]);
+    }
   } catch {
     loadError = true;
   }
@@ -186,22 +203,35 @@ export default async function ProductPage({ params }) {
   if (!product && profile) return <SanityProductProfilePage profile={profile} />;
   if (!product) notFound();
 
+  const isNasSeed = IS_NAS_SITE && product.evidenceTier?.startsWith("detailed-batch");
   const [category, productType, definitions, specRows, sources, related, primaryMedia, sameType, activeRules] =
-    await Promise.all([
-      getCategoryById(product.category_id).catch(() => null),
-      getProductTypeById(product.product_type_id).catch(() => null),
-      getSpecDefinitions(product.product_type_id).catch(() => []),
-      getProductSpecs(product.id).catch(() => []),
-      getProductSources(product.id).catch(() => []),
-      getRelatedProducts(product.id).catch(() => []),
-      getPrimaryMedia(product.id).catch(() => null),
-      getPublishedProducts({
-        productTypeId: product.product_type_id,
-        limit: 5,
-        sort: "newest",
-      }).catch(() => []),
-      getActiveCompatibilityRules().catch(() => []),
-    ]);
+    isNasSeed
+      ? [
+          NAS_CATEGORY,
+          product.productType ?? NAS_PRODUCT_TYPE,
+          NAS_SPEC_DEFINITIONS.filter((definition) => product.specs.some((spec) => spec.key === definition.key)),
+          product.specRows,
+          product.sources,
+          [],
+          product.primary_media,
+          NAS_SEED_PRODUCTS.filter((other) => other.slug !== product.slug && other.productTypeSlug === product.productTypeSlug).slice(0, 5),
+          [],
+        ]
+      : await Promise.all([
+          getCategoryById(product.category_id).catch(() => null),
+          getProductTypeById(product.product_type_id).catch(() => null),
+          getSpecDefinitions(product.product_type_id).catch(() => []),
+          getProductSpecs(product.id).catch(() => []),
+          getProductSources(product.id).catch(() => []),
+          getRelatedProducts(product.id).catch(() => []),
+          getPrimaryMedia(product.id).catch(() => null),
+          getPublishedProducts({
+            productTypeId: product.product_type_id,
+            limit: 5,
+            sort: "newest",
+          }).catch(() => []),
+          getActiveCompatibilityRules().catch(() => []),
+        ]);
 
   // Saved devices for the modal's picker, and the workflow for
   // this product's category. Both are best-effort: the modal falls
@@ -216,7 +246,7 @@ export default async function ProductPage({ params }) {
     deviceProfiles = [];
   }
   const rulesExist = true;
-  const workflow = getSmartHomeWorkflow(profile?.productTypeSlug);
+  const workflow = IS_NAS_SITE ? getNasStorageWorkflow(profile?.productTypeSlug ?? product.productTypeSlug) : getSmartHomeWorkflow(profile?.productTypeSlug);
 
   const values = formatSpecValues(definitions, specRows);
   // Key features — the "at a glance" summary: only the product type's
@@ -229,7 +259,7 @@ export default async function ProductPage({ params }) {
   const compareWith = sameType
     .filter((other) => other.id !== product.id)
     .slice(0, 4);
-  const imageSrc = productImageSrc(primaryMedia);
+  const imageSrc = product.image?.src ?? productImageSrc(primaryMedia);
   const imageDisplay = mediaDisplay(primaryMedia, product.name);
   const imageAlt = imageDisplay ? imageDisplay.alt : `${product.name} product photo`;
   const brandName = product.brands ? product.brands.name : null;
@@ -313,7 +343,8 @@ export default async function ProductPage({ params }) {
             <Badge tone={product.verification_status === "verified" ? "navy" : "neutral"}>
               {verificationLabel}
             </Badge>
-            {priceLabel ? <Badge tone="neutral">{priceLabel}</Badge> : null}
+            {priceLabel ? <Badge tone="neutral">{priceLabel}</Badge> : IS_NAS_SITE ? <Badge tone="neutral">Price indicator: Not specified</Badge> : null}
+            {product.evidenceLabel ? <Badge tone="neutral">{product.evidenceLabel}</Badge> : null}
           </div>
 
           <h1 className="mt-3 text-3xl font-bold md:text-4xl">
@@ -427,7 +458,7 @@ export default async function ProductPage({ params }) {
         {sources.length > 0 ? (
           <ul className="mt-6 space-y-3">
             {sources.map((source) => (
-              <li key={source.id} className="rounded-xl border border-line bg-surface px-4 py-3 transition-colors hover:border-brand/40">
+              <li key={source.id ?? source.url ?? source.title} className="rounded-xl border border-line bg-surface px-4 py-3 transition-colors hover:border-brand/40">
                 <p className="font-medium">
                   {source.url ? (
                     <a

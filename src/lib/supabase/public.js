@@ -1,4 +1,5 @@
 import { createClient } from "@supabase/supabase-js";
+import { SITE } from "../site-config.js";
 
 let publicClient;
 
@@ -68,7 +69,7 @@ export function getSupabasePublicClient() {
         }
         return fetch(input, {
           ...init,
-          next: { revalidate: 86400, tags: ["supabase-public"] },
+          next: { revalidate: 86400, tags: [`${SITE.cachePrefix}-supabase-public`, "supabase-public"] },
         });
       },
     },

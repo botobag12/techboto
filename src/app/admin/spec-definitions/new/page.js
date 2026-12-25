@@ -3,6 +3,7 @@ import { getAdminReferenceData } from "@/lib/admin/products";
 import { createSpecDefinitionAction } from "../actions";
 import SpecDefinitionForm from "@/components/admin/SpecDefinitionForm";
 import EmptyState from "@/components/ui/EmptyState";
+import { resolveAdminSite } from "@/lib/admin/sites";
 
 /**
  * Create a specification definition (Phase 4, slice 2).
@@ -18,11 +19,12 @@ export const metadata = {
  * page on success.
  * @returns {Promise<import("react").JSX.Element>}
  */
-export default async function AdminSpecDefinitionNewPage() {
+export default async function AdminSpecDefinitionNewPage({ searchParams }) {
+  const site = resolveAdminSite((await searchParams)?.site);
   let productTypes = [];
   let loadError = null;
   try {
-    const reference = await getAdminReferenceData(getSupabaseAdminClient());
+    const reference = await getAdminReferenceData(getSupabaseAdminClient(), { categorySlug: site.slug });
     productTypes = reference.productTypes;
   } catch (error) {
     loadError = error instanceof Error ? error.message : "Unknown error.";
@@ -48,7 +50,7 @@ export default async function AdminSpecDefinitionNewPage() {
 
   return (
     <div>
-      <h2 className="text-xl font-semibold text-ink">Add definition</h2>
+      <h2 className="text-xl font-semibold text-ink">{site.name} — Add definition</h2>
       <div className="mt-6">
         <SpecDefinitionForm
           definition={null}

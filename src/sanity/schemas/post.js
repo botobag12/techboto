@@ -199,7 +199,7 @@ export default defineType({
         "Set when the article is meaningfully updated after publication. Never change the publication date to make an article appear fresh.",
       type: "datetime",
     }),
-    defineField({ name: "siteSection", title: "Site section", type: "string", group: "backend", options: { list: [{ title: "Smart Home", value: "smart-home" }] }, initialValue: "smart-home", description: "Only smart-home posts can appear on the Smart Home blog. Legacy posts without this stay hidden." }),
+    defineField({ name: "siteSection", title: "Site section", type: "string", group: "backend", options: { list: [{ title: "Smart Home", value: "smart-home" }, { title: "NAS & Storage", value: "nas-storage" }] }, initialValue: "smart-home", description: "Only posts sectioned for a site can appear on that site blog. Legacy posts without this stay hidden." }),
     defineField({ name: "workflowStatus", title: "Workflow status (backend only)", type: "string", group: "backend", options: { list: ["researching","drafting","verifying","owner-review","ready-to-publish","published-current","needs-refresh","archived"] }, initialValue: "researching", description: "Public only at published-current with a past publishedAt. Never rendered." }),
     defineField({ name: "targetMarkets", title: "Target markets (backend only)", type: "array", group: "backend", of: [{ type: "string" }], options: { list: [{title:"UK",value:"uk"},{title:"USA",value:"us"},{title:"International",value:"international"}] }, description: "Editorial targeting only; never a public claim." }),
     defineField({ name: "internalNotes", title: "Internal notes (backend only)", type: "text", rows: 3, group: "backend" }),

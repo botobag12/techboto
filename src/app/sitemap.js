@@ -8,6 +8,8 @@ import { sitemapEntry } from "@/lib/seo/sitemap";
 import { getSanityClient } from "@/lib/sanity/client";
 import { buildDirectorySitemapQuery } from "@/lib/directory/sanity-queries";
 import { getPublishedBlogPosts } from "@/lib/sanity/blog";
+import { SITE, IS_NAS_SITE } from "@/lib/site-config";
+import { NAS_SEED_BRANDS, NAS_SEED_PRODUCTS } from "@/lib/nas/catalogue";
 
 // Sitemap — only routes that exist and are public. Category, brand and
 // product URLs come from the live catalogue; if Supabase is not
@@ -52,6 +54,7 @@ export default async function sitemap() {
   let products = [];
   let sanityDirectory = { brands: [], products: [], categories: [] };
   try {
+    if (IS_NAS_SITE) throw new Error("NAS catalogue only");
     [categories, brands, products] = await Promise.all([
       getCategories(),
       getBrands(),
@@ -63,6 +66,7 @@ export default async function sitemap() {
     products = [];
   }
   try {
+    if (IS_NAS_SITE) throw new Error("NAS catalogue only");
     const { query, params } = buildDirectorySitemapQuery();
     sanityDirectory =
       (await getSanityClient().fetch(query, params, { next: { revalidate: 86400 } })) ?? sanityDirectory;
@@ -81,11 +85,14 @@ export default async function sitemap() {
   );
 
   const blogPosts = await getPublishedBlogPosts().catch(() => []);
+  const seedBrands = IS_NAS_SITE ? NAS_SEED_BRANDS.filter((b) => !brandSlugs.has(b.slug) && !sanityBrands.some((x) => x.slug === b.slug)) : [];
+  const seedProducts = IS_NAS_SITE ? NAS_SEED_PRODUCTS.filter((p) => !productSlugs.has(p.slug) && !sanityProducts.some((x) => x.slug === p.slug)) : [];
+  const categoryEntries = categories.length ? categories : IS_NAS_SITE ? [{ slug: SITE.categorySlug }] : [];
   return [
     ...staticPaths.map((path) =>
       sitemapEntry(`${SITE_URL}${path === "" ? "/" : path}`),
     ),
-    ...categories.map((category) =>
+    ...categoryEntries.map((category) =>
       sitemapEntry(
         `${SITE_URL}/categories/${category.slug}`,
         category.updated_at,
@@ -109,6 +116,8 @@ export default async function sitemap() {
     ...blogPosts.map((post) =>
       sitemapEntry(`${SITE_URL}/blog/${post.slug}`, post.updatedAt || post.publishedAt),
     ),
+    ...seedBrands.map((brand) => sitemapEntry(`${SITE_URL}/brands/${brand.slug}`)),
+    ...seedProducts.map((product) => sitemapEntry(`${SITE_URL}/products/${product.slug}`)),
     ...sanityProducts.map((product) =>
       sitemapEntry(
         `${SITE_URL}/products/${product.slug}`,

@@ -95,6 +95,7 @@ test("dashboard stats count everything the dashboard shows", async () => {
     categories: 2,
     productTypes: 2,
     brands: 1,
+    brandsPublished: 1,
   });
   assert.equal(stats.mediaCount, 3);
   assert.equal(stats.sourceCount, 2);
@@ -123,6 +124,7 @@ test("an empty database gives honest zeroes and an empty queue", async () => {
     categories: 0,
     productTypes: 0,
     brands: 0,
+    brandsPublished: 0,
   });
   assert.equal(stats.mediaCount, 0);
   assert.equal(stats.sourceCount, 0);

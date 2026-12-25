@@ -23,6 +23,10 @@ export const CATEGORY_IMAGES = {
     src: "/images/categories/smart-home.jpg",
     alt: "A smart speaker on a coffee table in a living room",
   },
+  "nas-storage": {
+    src: "/images/categories/nas-storage.jpg",
+    alt: "Server room aisle with rows of network and storage racks",
+  },
 };
 
 /**

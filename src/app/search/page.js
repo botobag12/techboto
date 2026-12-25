@@ -9,7 +9,7 @@ import BasicListingCards from "@/components/directory/BasicListingCards";
 import { loadListingDatasets } from "@/lib/directory/listing-datasets";
 import { searchCatalogue } from "@/lib/search/catalogue-search";
 import { getPublishedBlogPosts } from "@/lib/sanity/blog";
-import { SMART_HOME_TYPES } from "@/lib/smart-home";
+import { SITE } from "@/lib/site-config";
 import { countNoun } from "@/lib/utils/plural";
 import { searchQuerySchema } from "@/lib/utils/validation";
 
@@ -20,7 +20,7 @@ import { searchQuerySchema } from "@/lib/utils/validation";
 export const metadata = {
   title: "Search",
   description:
-    "Search smart home products, brands and models.",
+    `Search ${SITE.name.toLowerCase()} products, brands and models.`,
   alternates: {
     canonical: "/search",
   },
@@ -58,7 +58,7 @@ async function SearchResults({ searchParams }) {
       <div className="mt-8">
         <EmptyState
           title="Type something to search"
-          description="Search by product name, brand or model number — for example, a doorbell, lock, hub or thermostat."
+          description={SITE.key==="nas-storage" ? "Search by product name, brand or model number — for example, Synology, 4-bay NAS or NVMe." : "Search by product name, brand or model number — for example, a doorbell, lock, hub or thermostat."}
         />
       </div>
     );
@@ -74,7 +74,7 @@ async function SearchResults({ searchParams }) {
     outcome = searchCatalogue({
       productRows: datasets.products.rows,
       brandRows: datasets.brands.rows,
-      types: SMART_HOME_TYPES,
+      types: SITE.types,
       posts,
       q,
       page,
@@ -242,10 +242,10 @@ export default async function SearchPage({ searchParams }) {
         items={[{ label: "Home", href: "/" }, { label: "Search" }]}
       />
       <p className="eyebrow mt-6">Search the catalogue</p>
-      <h1 className="mt-2 text-3xl font-bold md:text-4xl">Search smart home</h1>
+      <h1 className="mt-2 text-3xl font-bold md:text-4xl">Search {SITE.name.toLowerCase()}</h1>
       <div className="mt-6 max-w-2xl">
         <SearchBar
-          placeholder="Search smart home, brands and models…"
+          placeholder={`Search ${SITE.name.toLowerCase()}, brands and models…`}
           defaultValue={query}
           autoFocus
           id="search-page-search"

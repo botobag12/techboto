@@ -25,9 +25,9 @@ export const ADMIN_SITES = [
   {
     slug: "nas-storage",
     name: "NAS & Storage",
-    domain: "nas.techboto.com (planned)",
-    status: "future subdomain",
-    description: "Existing catalogue kept for its own website.",
+    domain: "nas.techboto.com",
+    status: "preview architecture",
+    description: "Separate NAS Worker and catalogue; preview noindex until launch approval.",
   },
   {
     slug: "computer-accessories",

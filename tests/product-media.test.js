@@ -216,3 +216,16 @@ test("brandLogoImage shows only a confirmed, non-AI logo", () => {
   assert.equal(brandLogoImage({ name: "Aqara" }), null);
   assert.equal(brandLogoImage(null), null);
 });
+
+test("brandLogoImage shows an official editorial/nominative logo without claiming a licence", () => {
+  const logo = mediaRow({
+    media_type: "logo",
+    storage_path: "brands/nas-batch1-a/qnap-logo.svg",
+    commercial_use_allowed: false,
+    permission_reference: "Editorial/nominative brand identification only",
+    licence: "No express commercial licence; editorial/nominative use",
+  });
+  const shown = brandLogoImage({ name: "QNAP", logo_media: logo });
+  assert.equal(shown.src, "/images/brands/nas-batch1-a/qnap-logo.svg");
+  assert.equal(brandLogoImage({ name: "QNAP", logo_media: { ...logo, permission_reference: null } }), null);
+});

@@ -1,6 +1,7 @@
 import Breadcrumbs from "@/components/layout/Breadcrumbs";
 import PageBanner from "@/components/PageBanner";
 import ListingBrowser from "@/components/directory/ListingBrowser";
+import { SITE } from "@/lib/site-config";
 import { loadListingDatasets } from "@/lib/directory/listing-datasets";
 import {
   applyListingFilters,
@@ -9,9 +10,9 @@ import {
 
 export const revalidate = 86400;
 export const metadata = {
-  title: "Smart Home Brands Worldwide",
+  title: `${SITE.name} Brands Worldwide`,
   description:
-    "TechBoto Smart Home brand profiles worldwide: search and filter brands by ecosystem, availability and listing type.",
+    `${SITE.fullName} brand profiles worldwide: search and filter brands by availability and listing type.`,
   alternates: { canonical: "/brands" },
 };
 
@@ -32,24 +33,23 @@ export default async function BrandsPage() {
   return (
     <div>
       <PageBanner
-        title="TechBoto Smart Home Brands"
-        subtitle="Brand profiles worldwide, like courier profiles: description, history, foundation year, headquarters and every verified smart home product inside."
-        image="/images/banners/categories.webp"
+        title={`${SITE.fullName} Brands`}
+        subtitle={`Brand profiles worldwide: description, history, foundation year, headquarters and every verified ${SITE.name.toLowerCase()} product inside.`}
+        image={SITE.bannerImage}
         imageWidth={2352}
         imageHeight={1008}
       />
       <div className="mx-auto max-w-6xl px-4 py-12 md:py-16">
-        <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "Smart Home Brands" }]} />
+        <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: `${SITE.name} Brands` }]} />
         <p className="mt-6 max-w-3xl text-muted">
           We recommend opening the brand profile before choosing a product:
-          ecosystem, regional availability and support decide whether a device
-          belongs in your home.
+          compatibility, regional availability and support decide whether a product belongs in your setup.
         </p>
         <ListingBrowser
           kind="brands"
           basePath="/brands"
           initialResult={initialResult}
-          searchLabel="Search brands — e.g. Aqara, Hive, locks"
+          searchLabel={SITE.key === "nas-storage" ? "Search brands — e.g. Synology, QNAP, UGREEN" : "Search brands — e.g. Aqara, Hive, locks"}
           filterFlags={{
             showEcosystem: true,
             showAvailability: true,
@@ -57,8 +57,8 @@ export default async function BrandsPage() {
           }}
           statusNoun="Brands"
           unavailable={!initialResult.total}
-          unavailableText="Smart home brands unavailable right now."
-          emptyTitle="No smart home brands match"
+          unavailableText={`${SITE.name} brands unavailable right now.`}
+          emptyTitle={`No ${SITE.name.toLowerCase()} brands match`}
           emptyDescription="Try removing a filter or another search term."
           basicHeading="Basic listings"
           basicDescription="Human-approved basic listings from the brand's official website while we research the detailed TechBoto profile. Basic listings make no compatibility claim."

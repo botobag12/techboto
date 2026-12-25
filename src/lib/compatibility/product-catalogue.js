@@ -6,6 +6,8 @@ import {
   compatibilitySanityProductView,
 } from "./picker.js";
 import { listSanityProductProfiles } from "../directory/service.js";
+import { SITE, getSiteConfig } from "../site-config.js";
+import { NAS_COMPATIBILITY_PRODUCTS } from "../nas/catalogue.js";
 
 /**
  * Merge catalogue rows and Sanity detailed profiles into picker
@@ -19,7 +21,7 @@ import { listSanityProductProfiles } from "../directory/service.js";
  * @param {Array<object>} sanityProfiles Sanity product summaries.
  * @returns {{ products: Array<object>, typeOptions: string[] }}
  */
-export function mergeCompatibilityProducts(catalogueProducts, sanityProfiles) {
+export function mergeCompatibilityProducts(catalogueProducts, sanityProfiles, seedProducts = []) {
   const bySlug = new Map();
   for (const profile of sanityProfiles) {
     bySlug.set(profile.slug, compatibilitySanityProductView(profile));
@@ -28,6 +30,9 @@ export function mergeCompatibilityProducts(catalogueProducts, sanityProfiles) {
     if (!bySlug.has(product.slug)) {
       bySlug.set(product.slug, compatibilityProductView(product));
     }
+  }
+  for (const product of seedProducts) {
+    if (!bySlug.has(product.slug)) bySlug.set(product.slug, product);
   }
   const products = [...bySlug.values()].sort((a, b) =>
     a.name.localeCompare(b.name),
@@ -45,10 +50,15 @@ export function mergeCompatibilityProducts(catalogueProducts, sanityProfiles) {
  * @param {{ requireSanity?: boolean }} [options]
  * @returns {Promise<{ products: Array<object>, typeOptions: string[] }>}
  */
-async function loadCompatibilityCatalogueUncached({ requireSanity = false } = {}) {
+async function loadCompatibilityCatalogueUncached({ requireSanity = false, siteKey = SITE.key } = {}) {
+  const site = getSiteConfig(siteKey);
+  if (site.key === "nas-storage") return mergeCompatibilityProducts([], [], NAS_COMPATIBILITY_PRODUCTS);
   const [catalogueProducts, sanityProfiles] = await Promise.all([
-    getCompatibilityProducts(),
-    listSanityProductProfiles(),
+    site.key === SITE.key ? getCompatibilityProducts().catch((error) => {
+      if (site.key === "nas-storage") return [];
+      throw error;
+    }) : [],
+    listSanityProductProfiles({ siteKey: site.key }),
   ]);
   // listSanityProductProfiles() degrades to [] on failure. The
   // detailed catalogue lives in Sanity, so an empty result on the
@@ -56,10 +66,10 @@ async function loadCompatibilityCatalogueUncached({ requireSanity = false } = {}
   // throw so the partial merge is never cached for a day. The
   // wrapper below then serves the catalogue-only merge uncached,
   // preserving availability without poisoning the cache.
-  if (requireSanity && sanityProfiles.length === 0) {
+  if (requireSanity && site.key === "smart-home" && sanityProfiles.length === 0) {
     throw new Error("Sanity product profiles unavailable");
   }
-  return mergeCompatibilityProducts(catalogueProducts, sanityProfiles);
+  return mergeCompatibilityProducts(catalogueProducts, sanityProfiles, site.key === "nas-storage" ? NAS_COMPATIBILITY_PRODUCTS : []);
 }
 
 /**
@@ -71,25 +81,32 @@ async function loadCompatibilityCatalogueUncached({ requireSanity = false } = {}
  * 1,534-product merge/sort on every request. The underlying reads
  * keep their own daily fetch cache as a second layer.
  */
-const loadCompatibilityCatalogueCached = unstable_cache(
-  () => loadCompatibilityCatalogueUncached({ requireSanity: true }),
-  ["compatibility-products-merged-v1"],
-  {
-    revalidate: 86400,
-    tags: ["compatibility-products", "supabase-public"],
-  },
-);
+function loadCompatibilityCatalogueCached(siteKey) {
+  const site = getSiteConfig(siteKey);
+  return unstable_cache(
+    () => loadCompatibilityCatalogueUncached({ requireSanity: true, siteKey: site.key }),
+    [`${site.cachePrefix}-compatibility-products-merged-v3`],
+    {
+      revalidate: 86400,
+      tags: [
+        `${site.cachePrefix}-compatibility-products`,
+        `${site.cachePrefix}-supabase-public`,
+        ...(site.key === "smart-home" ? ["compatibility-products", "supabase-public"] : []),
+      ],
+    },
+  )();
+}
 
 /**
  * Cached merged catalogue, with an uncached catalogue-only
  * fallback if the cached load fails (see requireSanity above).
  * @returns {Promise<{ products: Array<object>, typeOptions: string[] }>}
  */
-export async function loadCompatibilityCatalogue() {
+export async function loadCompatibilityCatalogue(siteKey = SITE.key) {
   try {
-    return await loadCompatibilityCatalogueCached();
+    return await loadCompatibilityCatalogueCached(siteKey);
   } catch {
-    return loadCompatibilityCatalogueUncached();
+    return loadCompatibilityCatalogueUncached({ siteKey });
   }
 }
 
@@ -97,8 +114,8 @@ export async function loadCompatibilityCatalogue() {
  * All checkable compatibility products as picker views.
  * @returns {Promise<Array<object>>}
  */
-export async function loadCompatibilityProducts() {
-  const { products } = await loadCompatibilityCatalogue();
+export async function loadCompatibilityProducts(siteKey = SITE.key) {
+  const { products } = await loadCompatibilityCatalogue(siteKey);
   return products;
 }
 
@@ -109,8 +126,8 @@ export async function loadCompatibilityProducts() {
  * @param {string} slug
  * @returns {Promise<object|null>}
  */
-export async function loadCompatibilityProductBySlug(slug) {
-  const { products } = await loadCompatibilityCatalogue();
+export async function loadCompatibilityProductBySlug(slug, siteKey = SITE.key) {
+  const { products } = await loadCompatibilityCatalogue(siteKey);
   return products.find((product) => product.slug === slug) ?? null;
 }
 
@@ -133,14 +150,21 @@ function indexPayload(catalogue) {
   return { body, etag: `"compat-index-${(hash >>> 0).toString(36)}-${body.length}"` };
 }
 
-const loadCompatibilityIndexCached = unstable_cache(
-  async () => indexPayload(await loadCompatibilityCatalogue()),
-  ["compatibility-products-index-v1"],
-  {
-    revalidate: 86400,
-    tags: ["compatibility-products", "supabase-public"],
-  },
-);
+function loadCompatibilityIndexCached(siteKey) {
+  const site = getSiteConfig(siteKey);
+  return unstable_cache(
+    async () => indexPayload(await loadCompatibilityCatalogue(site.key)),
+    [`${site.cachePrefix}-compatibility-products-index-v3`],
+    {
+      revalidate: 86400,
+      tags: [
+        `${site.cachePrefix}-compatibility-products`,
+        `${site.cachePrefix}-supabase-public`,
+        ...(site.key === "smart-home" ? ["compatibility-products", "supabase-public"] : []),
+      ],
+    },
+  )();
+}
 
 /**
  * Prebuilt compact picker index JSON. Caching the serialised body
@@ -148,10 +172,10 @@ const loadCompatibilityIndexCached = unstable_cache(
  * products on every Worker request.
  * @returns {Promise<{ body: string, etag: string }>}
  */
-export async function loadCompatibilityProductIndex() {
+export async function loadCompatibilityProductIndex(siteKey = SITE.key) {
   try {
-    return await loadCompatibilityIndexCached();
+    return await loadCompatibilityIndexCached(siteKey);
   } catch {
-    return indexPayload(await loadCompatibilityCatalogueUncached());
+    return indexPayload(await loadCompatibilityCatalogueUncached({ siteKey }));
   }
 }

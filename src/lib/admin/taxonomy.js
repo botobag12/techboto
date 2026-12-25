@@ -1,5 +1,10 @@
 import { logAdminAction } from "./audit.js";
 import { ADMIN_PAGE_SIZE, escapeIlike, resolveCategoryId } from "./products.js";
+import {
+  fetchAllRows,
+  fetchSiteBrandIds,
+  isSpecificSiteSlug,
+} from "./site-scope.js";
 
 /**
  * Admin category / product-type / brand data access and mutations
@@ -74,19 +79,24 @@ function applySearch(query, q) {
  * @param {string} [filters.q]
  * @param {number} [filters.page]
  * @param {number} [filters.perPage]
+ * @param {string} [filters.categorySlug] Section slug (site_key); empty/all = every section.
  * @returns {Promise<{ categories: object[], typeCounts: Map<string, number>,
  *   total: number, page: number, perPage: number, totalPages: number }>}
  */
 export async function listAdminCategories(
   client,
-  { q = "", page = 1, perPage = ADMIN_PAGE_SIZE } = {},
+  { q = "", categorySlug = "", page = 1, perPage = ADMIN_PAGE_SIZE } = {},
 ) {
   const offset = (page - 1) * perPage;
+  // One category row is one website section: a section view lists
+  // only its own category, "all" lists every section.
+  const applyScope = (query) =>
+    isSpecificSiteSlug(categorySlug) ? query.eq("slug", categorySlug) : query;
 
   let countQuery = client
     .from("categories")
     .select("id", { count: "exact", head: true });
-  countQuery = applySearch(countQuery, q);
+  countQuery = applyScope(applySearch(countQuery, q));
   const { count, error: countError } = await countQuery;
   if (countError) throw countError;
 
@@ -96,14 +106,13 @@ export async function listAdminCategories(
     .order("sort_order", { ascending: true })
     .order("name", { ascending: true })
     .range(offset, offset + perPage - 1);
-  query = applySearch(query, q);
+  query = applyScope(applySearch(query, q));
   const { data, error } = await query;
   if (error) throw error;
 
-  const { data: types, error: typesError } = await client
-    .from("product_types")
-    .select("id, category_id");
-  if (typesError) throw typesError;
+  const types = await fetchAllRows(() =>
+    client.from("product_types").select("id, category_id").order("id", { ascending: true }),
+  );
   const typeCounts = new Map();
   for (const type of types ?? []) {
     typeCounts.set(
@@ -263,16 +272,25 @@ export async function deleteAdminCategory(client, actorId, id) {
  * @param {string} [filters.categoryId]
  * @param {number} [filters.page]
  * @param {number} [filters.perPage]
+ * @param {string} [filters.categorySlug] Section slug (site_key); empty/all = every section.
  * @returns {Promise<{ productTypes: object[], total: number,
  *   page: number, perPage: number, totalPages: number }>}
  */
 export async function listAdminProductTypes(
   client,
-  { q = "", categoryId = "", page = 1, perPage = ADMIN_PAGE_SIZE } = {},
+  { q = "", categoryId = "", categorySlug = "", page = 1, perPage = ADMIN_PAGE_SIZE } = {},
 ) {
   const offset = (page - 1) * perPage;
+  // Section scope: types of the selected website section only. An
+  // explicit category_id filter from another section intersects to
+  // zero rows instead of leaking that section's types.
+  let scopeCategoryId = "";
+  if (isSpecificSiteSlug(categorySlug)) {
+    scopeCategoryId = (await resolveCategoryId(client, categorySlug)) ?? "__no_such_category__";
+  }
   const applyFilters = (query) => {
     let filtered = query;
+    if (scopeCategoryId) filtered = filtered.eq("category_id", scopeCategoryId);
     if (categoryId) filtered = filtered.eq("category_id", categoryId);
     return applySearch(filtered, q);
   };
@@ -471,6 +489,7 @@ export async function deleteAdminProductType(client, actorId, id) {
  * @param {string} [filters.q]
  * @param {number} [filters.page]
  * @param {number} [filters.perPage]
+ * @param {string} [filters.categorySlug] Section slug (site_key); empty/all = every section.
  * @returns {Promise<{ brands: object[], total: number, page: number,
  *   perPage: number, totalPages: number }>}
  */
@@ -483,10 +502,7 @@ export async function listAdminBrands(
   if (categorySlug && categorySlug !== "all") {
     const categoryId = await resolveCategoryId(client, categorySlug);
     if (!categoryId) return { brands: [], total: 0, page, perPage, totalPages: 1 };
-    const { data: linked, error: linkedError } = await client
-      .from("products").select("brand_id").eq("category_id", categoryId);
-    if (linkedError) throw linkedError;
-    brandIds = [...new Set((linked ?? []).map((row) => row.brand_id).filter(Boolean))];
+    brandIds = await fetchSiteBrandIds(client, categoryId);
     if (!brandIds.length) return { brands: [], total: 0, page, perPage, totalPages: 1 };
   }
   const applyBrandScope = (query) => brandIds ? query.in("id", brandIds) : query;

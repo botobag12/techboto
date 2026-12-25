@@ -541,7 +541,7 @@ test("admin labels reconcile and analytics wording is truthful", async () => {
     assert.match(source, /Detailed brands \(full profiles\)/);
     assert.match(source, /Detailed products \(full profiles\)/);
     assert.match(source, /Basic-only brands visible \(noindex\)/);
-    assert.match(source, /Smart Home detailed brands tracked/);
+    assert.match(source, /\$\{site\.name\} detailed brands tracked/);
     assert.match(source, /Brands with recorded catalogue audit/);
     assert.doesNotMatch(source, /review-only\s+migration 0022/);
     assert.match(source, /no collector is wired/);

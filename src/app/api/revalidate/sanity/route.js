@@ -1,6 +1,7 @@
 import { timingSafeEqual } from "node:crypto";
 import { revalidatePath, revalidateTag } from "next/cache";
 import { revalidationTargets } from "@/lib/sanity/revalidate-paths";
+import { SITE } from "@/lib/site-config";
 
 export const dynamic = "force-dynamic";
 
@@ -33,6 +34,8 @@ export async function POST(request) {
   // Merged listing/compatibility datasets live in the data cache
   // under these tags; a publish marks them stale (SWR) alongside
   // the page paths so filtered views refresh too.
+  revalidateTag(`${SITE.cachePrefix}-directory-listings`, "max");
+  revalidateTag(`${SITE.cachePrefix}-compatibility-products`, "max");
   revalidateTag("directory-listings", "max");
   revalidateTag("compatibility-products", "max");
   return Response.json({ ok: true, revalidated: targets.map((t) => t.path) });

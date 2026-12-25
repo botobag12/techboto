@@ -1,10 +1,11 @@
 import { getSanityClient } from "./client";
+import { SITE } from "../site-config.js";
 
 /**
- * Smart Home blog (Sanity `post`) queries.
+ * Category blog (Sanity `post`) queries.
  *
  * A post reaches the public site only when it is explicitly a
- * Smart Home post (`siteSection == "smart-home"`), its backend
+ * Category post (`siteSection == "smart-home"`), its backend
  * workflow is published-current, and its publishedAt is not in the
  * future. Legacy five-category posts carry none of the new fields,
  * so they can never surface here. Backend-only fields
@@ -12,7 +13,7 @@ import { getSanityClient } from "./client";
  * or omitted — never projected to the page.
  */
 export const BLOG_GATE =
-  'siteSection == "smart-home" && workflowStatus == "published-current" && defined(slug.current) && defined(publishedAt) && publishedAt <= now()';
+  `siteSection == "${SITE.key}" && workflowStatus == "published-current" && defined(slug.current) && defined(publishedAt) && publishedAt <= now()`;
 
 const SUMMARY = `{
   title, "slug": slug.current, excerpt, category, subjectType,
@@ -28,7 +29,7 @@ const DETAIL = `{
   seoTitle, seoDescription
 }`;
 
-/** @returns {Promise<Array<object>>} Published Smart Home posts, newest first. */
+/** @returns {Promise<Array<object>>} Published Category posts, newest first. */
 export async function getPublishedBlogPosts() {
   try {
     return (

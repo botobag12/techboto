@@ -1,6 +1,7 @@
 import { randomUUID } from "node:crypto";
 import { logAdminAction } from "./audit.js";
 import { ADMIN_PAGE_SIZE, escapeIlike } from "./products.js";
+import { applyIdScope, fetchSiteMediaIds } from "./site-scope.js";
 
 /**
  * Admin media data access and mutations (Phase 4, slice 2;
@@ -84,6 +85,7 @@ export function reviewReasons(row, now = new Date()) {
  * @param {boolean} [filters.needsReview] - Only rows in the review queue.
  * @param {number} [filters.page]
  * @param {number} [filters.perPage]
+ * @param {string} [filters.categorySlug] Section slug (site_key); empty/all = every section.
  * @returns {Promise<{ media: object[], products: Map<string, object>,
  *   total: number, page: number, perPage: number, totalPages: number }>}
  */
@@ -94,13 +96,17 @@ export async function listAdminMedia(
     mediaType = "",
     licence = "",
     needsReview = false,
+    categorySlug = "",
     page = 1,
     perPage = ADMIN_PAGE_SIZE,
   } = {},
 ) {
   const now = new Date().toISOString();
+  // Section media = product photos of the section's products +
+  // logos of its brands + its category/type media (site-scope.js).
+  const mediaIds = await fetchSiteMediaIds(client, categorySlug);
   const applyFilters = (query) => {
-    let filtered = query;
+    let filtered = mediaIds ? applyIdScope(query, "id", mediaIds) : query;
     if (mediaType) filtered = filtered.eq("media_type", mediaType);
     if (licence === "licensed") {
       filtered = filtered.eq("commercial_use_allowed", true);
@@ -174,18 +180,22 @@ export async function listAdminMedia(
  * @param {import("@supabase/supabase-js").SupabaseClient} client
  * @param {object} [options]
  * @param {number} [options.limit] - Rows to return.
+ * @param {string} [options.categorySlug] Section slug (site_key); empty/all = every section.
  * @returns {Promise<{ rows: object[], reasons: Map<string, string[]> }>}
  */
-export async function getMediaReviewQueue(client, { limit = 20 } = {}) {
+export async function getMediaReviewQueue(client, { limit = 20, categorySlug = "" } = {}) {
   const now = new Date();
-  const { data, error } = await client
+  const mediaIds = await fetchSiteMediaIds(client, categorySlug);
+  let query = client
     .from("product_media")
     .select(MEDIA_COLUMNS)
     .or(
       `review_due_at.lte.${now.toISOString()},` +
         `licence_expires_at.lte.${now.toISOString()},` +
         "commercial_use_allowed.is.null,commercial_use_allowed.eq.false",
-    )
+    );
+  if (mediaIds) query = applyIdScope(query, "id", mediaIds);
+  const { data, error } = await query
     .order("review_due_at", { ascending: true })
     .limit(limit);
   if (error) throw error;

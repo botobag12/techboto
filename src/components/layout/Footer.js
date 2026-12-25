@@ -1,5 +1,6 @@
 import Link from "next/link";
 import LogoMark from "@/components/LogoMark";
+import { SITE } from "@/lib/site-config";
 
 const COLUMNS = [
   {
@@ -11,20 +12,17 @@ const COLUMNS = [
       { label: "All categories", href: "/categories" },
       { label: "Compare products", href: "/compare" },
       { label: "Check compatibility", href: "/compatibility" },
-      { label: "Smart home products", href: "/products" },
-      { label: "Smart home brands", href: "/brands" },
+      { label: `${SITE.name} products`, href: "/products" },
+      { label: `${SITE.name} brands`, href: "/brands" },
       { label: "Search", href: "/search" },
     ],
   },
   {
     title: "Categories",
-    links: [
-      { label: "Controllers & hubs", href: "/categories/smart-home?type=smart-hub" },
-      { label: "Lighting", href: "/categories/smart-home?type=smart-lighting" },
-      { label: "Security & cameras", href: "/categories/smart-home?type=security-camera" },
-      { label: "Locks & access", href: "/categories/smart-home?type=smart-lock" },
-      { label: "Climate & sensors", href: "/categories/smart-home?type=smart-thermostat" },
-    ],
+    links: SITE.types.slice(0, 5).map(([slug, name]) => ({
+      label: name,
+      href: `/categories/${SITE.categorySlug}?type=${slug}`,
+    })),
   },
   {
     title: "Company",
@@ -64,10 +62,10 @@ export default function Footer() {
           <div>
             <p className="flex items-center gap-2.5 text-lg font-bold">
               <LogoMark className="h-8 w-8" />
-              TechBoto Smart Home
+              {SITE.fullName}
             </p>
             <p className="mt-3 text-sm leading-relaxed text-white/70">
-              The smart home information centre: 100 brands, 1,534 products, descriptions, guides, blogs, comparisons and compatibility. Not a store.
+              {SITE.footerSummary}
             </p>
           </div>
           {COLUMNS.map((column) => (
@@ -89,7 +87,7 @@ export default function Footer() {
         </div>
         <div className="mt-10 flex flex-col gap-2 border-t border-white/20 pt-5 text-xs text-white/60 md:flex-row md:items-center md:justify-between">
           <p>
-            TechBoto is an independent smart home information centre.
+            TechBoto is an independent {SITE.name.toLowerCase()} information centre.
             Detailed profiles are verified against manufacturer
             specifications; basic listings are source-labelled and marked
             as basic. Compatibility results are computed from explicit

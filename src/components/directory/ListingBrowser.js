@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
+import { SITE } from "@/lib/site-config";
 import Link from "next/link";
 import ProductCard from "@/components/products/ProductCard";
 import BrandLogo from "@/components/products/BrandLogo";
@@ -213,7 +214,7 @@ export default function ListingBrowser({
       <p className="mt-6 border-t border-line pt-5 text-sm text-muted" role="status">
         {showUnavailable
           ? unavailableText
-          : `${countNoun(result.total, `smart home ${statusNoun.toLowerCase()}`)} match — page ${result.page} of ${result.totalPages}.${loading ? " Loading…" : ""}`}
+          : `${countNoun(result.total, `${SITE.name.toLowerCase()} ${statusNoun.toLowerCase()}`)} match — page ${result.page} of ${result.totalPages}.${loading ? " Loading…" : ""}`}
       </p>
       {error ? (
         <p className="mt-4 text-sm text-muted" role="alert">
@@ -258,7 +259,7 @@ export default function ListingBrowser({
                   className="rounded-xl border border-line bg-white p-5 shadow-sm transition hover:border-brand hover:shadow-md"
                 >
                   <BrandLogo brand={row.brand} />
-                  <p className="eyebrow mt-4">Smart Home brand</p>
+                  <p className="eyebrow mt-4">{SITE.name} brand</p>
                   <h2 className="mt-1 text-lg font-bold">{row.brand.name}</h2>
                   <p className="mt-2 line-clamp-3 text-sm text-muted">
                     {row.brand.description ||

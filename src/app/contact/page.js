@@ -1,11 +1,12 @@
 import Image from "next/image";
+import { SITE } from "@/lib/site-config";
 import Link from "next/link";
 import Breadcrumbs from "@/components/layout/Breadcrumbs";
 
 export const metadata = {
   title: "Contact TechBoto — Get in Touch",
   description:
-    "Contact TechBoto Smart Home by email, phone or WhatsApp — for questions, directory corrections, compatibility feedback or business inquiries.",
+    "Contact " + SITE.fullName + " by email, phone or WhatsApp — for questions, directory corrections, compatibility feedback or business inquiries.",
   alternates: {
     canonical: "/contact",
   },
@@ -33,11 +34,11 @@ export default function ContactPage() {
         We&apos;re Here to Help.
       </h1>
       <p className="mt-4 leading-relaxed text-muted">
-        Have a question about a smart home brand or product, need
+        Have a question about a {SITE.name.toLowerCase()} brand or product, need
         help understanding compatibility information, noticed an
         incorrect specification or a basic listing that should be
         corrected or removed, or want to discuss a potential
-        collaboration? Get in touch with the TechBoto Smart Home
+        collaboration? Get in touch with the {SITE.fullName}
         team. Brand owners may also write here about logo or image
         use — legitimate objections are acted on promptly.
       </p>

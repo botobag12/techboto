@@ -45,6 +45,8 @@ import {
 } from "./sanity-queries.js";
 import { isValidSlug } from "./normalize.js";
 import { sanityBrandLogo } from "../sanity/images.js";
+import { SITE, getSiteConfig } from "../site-config.js";
+import { getNasBrandBySlug, getNasProductBySlug, getNasProductsByBrand } from "../nas/catalogue.js";
 
 async function fetchSanityProfile(builder, slug) {
   try {
@@ -121,6 +123,7 @@ export function basicListingSummary(row) {
     indexable: false,
     inSitemap: false,
     detailedProfileStatus: "coming-soon",
+    siteKey: row.site_key ?? null,
     href: entityType === "brand" ? `/brands/basic/${row.slug}` : `/products/basic/${row.slug}`,
   };
 }
@@ -145,16 +148,32 @@ export function mergeBasicListings(existing, basicListings) {
   return merged;
 }
 
-async function fetchBasicListing(entityType, slug) {
+function isMissingSiteKeyColumn(error) {
+  const message = String(error?.message ?? "").toLowerCase();
+  return error?.code === "42703" || error?.code === "PGRST204" ||
+    (message.includes("site_key") && (message.includes("does not exist") || message.includes("could not find") || message.includes("schema cache")));
+}
+
+async function fetchBasicListing(entityType, slug, siteKey = SITE.key) {
   try {
     const supabase = getSupabasePublicClient();
-    const { data, error } = await supabase
-      .from("directory_basic_listings")
-      .select(BASIC_LISTING_COLUMNS)
-      .eq("entity_type", entityType)
-      .eq("slug", slug)
-      .eq("status", "basic-approved")
-      .maybeSingle();
+    const run = (withSiteKey) => {
+      let query = supabase
+        .from("directory_basic_listings")
+        .select(BASIC_LISTING_COLUMNS)
+        .eq("entity_type", entityType)
+        .eq("slug", slug)
+        .eq("status", "basic-approved");
+      if (withSiteKey) query = query.eq("site_key", siteKey);
+      return query.maybeSingle();
+    };
+    let { data, error } = await run(true);
+    if (error && isMissingSiteKeyColumn(error)) {
+      // Migration 0023 not applied: legacy rows belong to Smart Home.
+      // Another site must see none of them rather than leak them.
+      if (siteKey !== "smart-home") return null;
+      ({ data, error } = await run(false));
+    }
     if (error || !data) return null;
     return basicListingSummary(data);
   } catch {
@@ -176,7 +195,7 @@ async function fetchBasicListing(entityType, slug) {
  *   (cached listing datasets must not cache a partial failure).
  * @returns {Promise<object[]>} approved basic listings, or []
  */
-export async function listBasicListings(entityType, { limit, brandSlug, strict = false } = {}) {
+export async function listBasicListings(entityType, { limit, brandSlug, strict = false, siteKey = SITE.key } = {}) {
   if (entityType !== "brand" && entityType !== "product") return [];
   try {
     const supabase = getSupabasePublicClient();
@@ -187,6 +206,7 @@ export async function listBasicListings(entityType, { limit, brandSlug, strict =
     const pageSize = 1000;
     const wanted = limit == null ? Infinity : Math.max(1, limit);
     const rows = [];
+    let withSiteKey = true;
     while (rows.length < wanted) {
       const from = rows.length;
       const to = Math.min(from + pageSize, wanted) - 1;
@@ -195,11 +215,17 @@ export async function listBasicListings(entityType, { limit, brandSlug, strict =
         .select(BASIC_LISTING_COLUMNS)
         .eq("entity_type", entityType)
         .eq("status", "basic-approved");
+      if (withSiteKey) query = query.eq("site_key", siteKey);
       if (brandSlug) query = query.eq("brand_slug", brandSlug);
       const { data, error } = await query
         .order("name", { ascending: true })
         .order("slug", { ascending: true })
         .range(from, to);
+      if (error && withSiteKey && isMissingSiteKeyColumn(error)) {
+        if (siteKey !== "smart-home") return [];
+        withSiteKey = false;
+        continue;
+      }
       if (error || !Array.isArray(data)) {
         if (strict) throw error ?? new Error("Basic listings unavailable");
         return [];
@@ -237,8 +263,8 @@ export function listBasicProductListings(options) {
  * @param {string} slug
  * @returns {Promise<object|null>}
  */
-export async function getBasicBrandListing(slug) {
-  return isValidSlug(slug) ? fetchBasicListing("brand", slug) : null;
+export async function getBasicBrandListing(slug, siteKey = SITE.key) {
+  return isValidSlug(slug) ? fetchBasicListing("brand", slug, siteKey) : null;
 }
 
 /**
@@ -246,23 +272,30 @@ export async function getBasicBrandListing(slug) {
  * @param {string} slug
  * @returns {Promise<object|null>}
  */
-export async function getBasicProductListing(slug) {
-  return isValidSlug(slug) ? fetchBasicListing("product", slug) : null;
+export async function getBasicProductListing(slug, siteKey = SITE.key) {
+  return isValidSlug(slug) ? fetchBasicListing("product", slug, siteKey) : null;
 }
 
 export async function getDirectoryBrand(slug) {
   if (!isValidSlug(slug)) return null;
-  const [supabaseBrand, extras, sanityProfile, basicListing] = await Promise.all([
-    getBrandBySlug(slug).catch(() => null),
-    getBrandProfileExtras(slug).catch(() => null),
-    fetchSanityProfile(buildBrandProfileQuery, slug),
-    fetchBasicListing("brand", slug),
-  ]);
-  const brand = supabaseBrand ? { ...supabaseBrand, ...(extras ?? {}) } : null;
-  const products = brand
+  const seedBrand = SITE.key === "nas-storage" ? getNasBrandBySlug(slug) : null;
+  if (SITE.key === "nas-storage" && !seedBrand) return null;
+  const [supabaseBrand, extras, sanityProfile, basicListing] = SITE.key === "nas-storage"
+    ? [null, null, null, null]
+    : await Promise.all([
+        getBrandBySlug(slug).catch(() => null),
+        getBrandProfileExtras(slug).catch(() => null),
+        fetchSanityProfile(buildBrandProfileQuery, slug),
+        fetchBasicListing("brand", slug),
+      ]);
+  const brand = supabaseBrand ? { ...supabaseBrand, ...(extras ?? {}) } : seedBrand;
+  const catalogueProducts = brand && !seedBrand
     ? await getPublishedProducts({ brandId: brand.id, limit: 100, sort: "name-asc" }).catch(() => [])
     : [];
-  return joinBrandDirectory({
+  const products = seedBrand
+    ? [...new Map([...catalogueProducts, ...getNasProductsByBrand(slug)].map((p) => [p.slug, p])).values()]
+    : catalogueProducts;
+  const joined = joinBrandDirectory({
     supabaseBrand: brand,
     sanityProfile,
     basicListing,
@@ -271,19 +304,35 @@ export async function getDirectoryBrand(slug) {
       model: p.model,
       slug: p.slug,
       href: `/products/${p.slug}`,
-      verificationStatus: p.verification_status,
+      verificationStatus: p.verification_status ?? p.verificationStatus,
     })),
   });
+  return joined && seedBrand ? {
+    ...joined,
+    tier: "detailed",
+    listingTier: "detailed",
+    indexable: true,
+    inSitemap: true,
+    evidenceTier: seedBrand.evidenceTier,
+    evidenceLabel: seedBrand.evidenceLabel,
+    verificationStatus: seedBrand.verificationStatus,
+    revalidationPending: false,
+    provenance: { ...joined.provenance, nasBatch1: true },
+  } : joined;
 }
 
 export async function getDirectoryProduct(slug, { deviceSpecs = null } = {}) {
   if (!isValidSlug(slug)) return null;
-  const [supabaseProduct, sanityProfile, basicListing] = await Promise.all([
-    getPublishedProductBySlug(slug).catch(() => null),
-    fetchSanityProfile(buildProductProfileQuery, slug),
-    fetchBasicListing("product", slug),
-  ]);
-  if (!supabaseProduct && !sanityProfile && !basicListing) return null;
+  const seedProduct = SITE.key === "nas-storage" ? getNasProductBySlug(slug) : null;
+  if (SITE.key === "nas-storage" && !seedProduct) return null;
+  const [supabaseProduct, sanityProfile, basicListing] = SITE.key === "nas-storage"
+    ? [null, null, null]
+    : await Promise.all([
+        getPublishedProductBySlug(slug).catch(() => null),
+        fetchSanityProfile(buildProductProfileQuery, slug),
+        fetchBasicListing("product", slug),
+      ]);
+  if (!supabaseProduct && !sanityProfile && !basicListing && !seedProduct) return null;
 
   let specs = [];
   let sources = [];
@@ -337,14 +386,29 @@ export async function getDirectoryProduct(slug, { deviceSpecs = null } = {}) {
         : compatibilitySummary({ applicableRules, verifiedSpecKeys });
   }
 
-  return joinProductDirectory({
-    supabaseProduct,
+  const joined = joinProductDirectory({
+    supabaseProduct: supabaseProduct ?? (seedProduct ? { ...seedProduct, status: "published" } : null),
     sanityProfile,
     basicListing,
-    specs,
-    sources,
+    specs: specs.length ? specs : seedProduct?.specs ?? [],
+    sources: sources.length ? sources : seedProduct?.sources ?? [],
     compatibility,
   });
+  return joined && seedProduct ? {
+    ...joined,
+    tier: "detailed",
+    listingTier: "detailed",
+    indexable: true,
+    inSitemap: true,
+    productTypeSlug: seedProduct.productTypeSlug,
+    identity: { ...joined.identity, productTypeSlug: seedProduct.productTypeSlug },
+    evidenceTier: seedProduct.evidenceTier,
+    evidenceLabel: seedProduct.evidenceLabel,
+    verificationStatus: seedProduct.verificationStatus,
+    revalidationPending: false,
+    pricePosition: seedProduct.pricePosition,
+    provenance: { ...joined.provenance, nasBatch1: true },
+  } : joined;
 }
 
 /**
@@ -353,25 +417,26 @@ export async function getDirectoryProduct(slug, { deviceSpecs = null } = {}) {
  * whole act — it appears here and in /api/v1/categories with no
  * code change. Sanity unreachable degrades to the seed taxonomy.
  */
-export async function getDirectoryCategories() {
-  const { SMART_HOME_TYPES } = await import("../smart-home.js");
+export async function getDirectoryCategories(siteKey = SITE.key) {
+  const site = getSiteConfig(siteKey);
   let sanityCategories = [];
   try {
-    const { query, params } = buildCategoriesQuery();
+    const { query, params } = buildCategoriesQuery(site.key);
     sanityCategories = (await getSanityClient().fetch(query, params)) ?? [];
   } catch {
     sanityCategories = [];
   }
   return joinCategories({
     sanityCategories,
-    fallbackTypes: SMART_HOME_TYPES,
+    fallbackTypes: site.types,
+    categorySlug: site.categorySlug,
   });
 }
 
 /** Published Sanity brand profiles (detailed tier), [] on failure. */
-export async function listSanityBrandProfiles() {
+export async function listSanityBrandProfiles(siteKey = SITE.key) {
   try {
-    const { query, params } = buildBrandProfilesQuery({ limit: 500 });
+    const { query, params } = buildBrandProfilesQuery({ limit: 500, siteKey });
     const rows = await getSanityClient().fetch(query, params, { next: { revalidate: 86400 } });
     return (Array.isArray(rows) ? rows : []).filter((r) => isValidSlug(r?.slug) && r?.title);
   } catch { return []; }
@@ -432,10 +497,10 @@ export function mergeBrandDirectory({ catalogueBrands = [], brandRows = [], sani
 }
 
 /** Fetch + merge all three brand sources for listing surfaces. */
-export async function getBrandDirectoryListing(catalogueBrands) {
+export async function getBrandDirectoryListing(catalogueBrands, { siteKey = SITE.key } = {}) {
   const [sanityProfiles, basicListings] = await Promise.all([
-    listSanityBrandProfiles(),
-    listBasicBrandListings(),
+    listSanityBrandProfiles(siteKey),
+    listBasicBrandListings({ siteKey }),
   ]);
   const slugs = [...sanityProfiles.map((p) => p.slug), ...basicListings.map((b) => b.slug)];
   const brandRows = await getBrandsBySlugs(slugs).catch(() => []);
@@ -443,7 +508,7 @@ export async function getBrandDirectoryListing(catalogueBrands) {
 }
 
 /** Published Sanity product profile summaries (detailed tier), [] on failure. */
-export async function listSanityProductProfiles({ brandSlug = null, slugs = null } = {}) {
+export async function listSanityProductProfiles({ brandSlug = null, slugs = null, siteKey = SITE.key } = {}) {
   try {
     const pageSize = 1000;
     const rows = [];
@@ -453,6 +518,7 @@ export async function listSanityProductProfiles({ brandSlug = null, slugs = null
         slugs: Array.isArray(slugs) && slugs.length ? slugs : null,
         limit: pageSize,
         offset,
+        siteKey,
       });
       const page = await getSanityClient().fetch(query, params, {
         next: { revalidate: 86400 },
@@ -511,10 +577,10 @@ export function mergeProductDirectory({ catalogueProducts = [], sanityProfiles =
 }
 
 /** Fetch + merge all three product sources for listing surfaces. */
-export async function getProductDirectoryListing(catalogueProducts, { brandSlug = null } = {}) {
+export async function getProductDirectoryListing(catalogueProducts, { brandSlug = null, siteKey = SITE.key } = {}) {
   const [sanityProfiles, basicListings] = await Promise.all([
-    listSanityProductProfiles({ brandSlug }),
-    listBasicProductListings(brandSlug ? { brandSlug } : undefined),
+    listSanityProductProfiles({ brandSlug, siteKey }),
+    listBasicProductListings({ ...(brandSlug ? { brandSlug } : {}), siteKey }),
   ]);
   return mergeProductDirectory({ catalogueProducts, sanityProfiles, basicListings });
 }

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { SITE } from "@/lib/site-config";
 import PolicyPage, {
   PolicyParagraph,
   PolicySection,
@@ -7,7 +8,7 @@ import PolicyPage, {
 export const metadata = {
   title: "TechBoto Terms & Conditions — Website Usage and Terms",
   description:
-    "The terms governing use of TechBoto Smart Home: an independent smart home information centre and directory — brand profiles, products, comparisons and compatibility, not a store.",
+    "The terms governing use of " + SITE.fullName + ": an independent " + SITE.name.toLowerCase() + " information centre and directory — brand profiles, products, comparisons and compatibility, not a store.",
   alternates: {
     canonical: "/terms",
   },
@@ -30,7 +31,7 @@ export default function TermsPage() {
     <PolicyPage
       eyebrow="Legal"
       title="Terms & Conditions"
-      intro="Welcome to TechBoto Smart Home. These Terms & Conditions govern your access to and use of the website, including its smart home brand and product directory, comparisons, compatibility tools, buying guides and other available features. By accessing or using the website, you agree to these terms to the extent permitted by applicable law."
+      intro={"Welcome to " + SITE.fullName + ". These Terms & Conditions govern your access to and use of the website, including its " + SITE.name.toLowerCase() + " brand and product directory, comparisons, compatibility tools, buying guides and other available features. By accessing or using the website, you agree to these terms to the extent permitted by applicable law."}
       effective="December 2026"
       updated="December 2026"
       toc={[
@@ -58,8 +59,8 @@ export default function TermsPage() {
     >
       <PolicySection id="about-techboto">1. About TechBoto</PolicySection>
       <PolicyParagraph>
-        TechBoto Smart Home is an independent smart home information
-        centre: worldwide brand profiles, smart home products,
+        {SITE.fullName} is an independent {SITE.name.toLowerCase()} information
+        centre: worldwide brand profiles, {SITE.name.toLowerCase()} products,
         specifications, comparisons, compatibility information,
         educational blogs, buying guides and related research
         resources. It does not sell products, take orders or handle

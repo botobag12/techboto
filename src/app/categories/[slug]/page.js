@@ -18,6 +18,8 @@ import {
   getPublishedProductCount,
 } from "@/lib/products/queries";
 import { categoryImage } from "@/lib/categories/images";
+import { SITE, IS_NAS_SITE } from "@/lib/site-config";
+import { NAS_CATEGORY, NAS_SEED_PRODUCTS, NAS_EVIDENCE_LABEL } from "@/lib/nas/catalogue";
 
 // Public pages are static with revalidation (ARCHITECTURE.md §4);
 // on-demand revalidation on admin publish arrives in Phase 4.
@@ -36,9 +38,11 @@ const VALID_SORTS = ["newest", "name-asc", "name-desc"];
 export async function generateStaticParams() {
   try {
     const categories = await getCategories();
-    return categories.map((category) => ({ slug: category.slug }));
+    const slugs = new Set(categories.map((category) => category.slug));
+    slugs.add(SITE.categorySlug);
+    return [...slugs].map((slug) => ({ slug }));
   } catch {
-    return [];
+    return [{ slug: SITE.categorySlug }];
   }
 }
 
@@ -51,11 +55,12 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }) {
   const { slug } = await params;
   try {
-    const category = await getCategoryBySlug(slug);
+    if (slug !== SITE.categorySlug) return { title: "Category not found", robots: { index: false, follow: true } };
+    const category = await getCategoryBySlug(slug).catch(() => null) ?? (IS_NAS_SITE ? NAS_CATEGORY : null);
     if (!category) return { title: "Category not found" };
     const description =
       category.description ||
-      `Browse ${category.name} smart home products on TechBoto Smart Home — compare specifications and check compatibility.`;
+      `Browse ${category.name} products on ${SITE.fullName} — compare specifications and check compatibility.`;
     return {
       title: category.name,
       description,
@@ -100,10 +105,17 @@ async function CategoryProducts({ category, searchParams }) {
   const basePath = `/categories/${category.slug}`;
 
   let productTypes = [];
-  try {
-    productTypes = await getProductTypes(category.id);
-  } catch {
-    productTypes = [];
+  if (!IS_NAS_SITE) {
+    try {
+      productTypes = await getProductTypes(category.id);
+    } catch {
+      productTypes = [];
+    }
+  }
+  if (IS_NAS_SITE) {
+    productTypes = SITE.types.map(([slug, name, description], index) => ({
+      id: slug, slug, name, description, category_id: SITE.categorySlug, sort_order: index,
+    }));
   }
 
   const activeType =
@@ -113,27 +125,44 @@ async function CategoryProducts({ category, searchParams }) {
   let total = 0;
   let productsError = false;
   try {
-    [products, total] = await Promise.all([
-      getPublishedProducts({
-        categoryId: category.id,
-        productTypeId: activeType ? activeType.id : undefined,
-        sort,
-        limit: PAGE_SIZE,
-        offset: (page - 1) * PAGE_SIZE,
-      }),
-      getPublishedProductCount({
-        categoryId: category.id,
-        productTypeId: activeType ? activeType.id : undefined,
-      }),
-    ]);
+    if (IS_NAS_SITE) {
+      let merged = [...NAS_SEED_PRODUCTS];
+      if (activeType) {
+        merged = merged.filter((product) =>
+          product.productTypeSlug === activeType.slug ||
+          product.product_type_id === activeType.id ||
+          product.product_type_id === activeType.slug);
+      }
+      merged.sort((a, b) => sort === "name-desc"
+        ? b.name.localeCompare(a.name)
+        : a.name.localeCompare(b.name));
+      total = merged.length;
+      products = merged.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE);
+    } else {
+      [products, total] = await Promise.all([
+        getPublishedProducts({
+          categoryId: category.id,
+          productTypeId: activeType ? activeType.id : undefined,
+          sort,
+          limit: PAGE_SIZE,
+          offset: (page - 1) * PAGE_SIZE,
+        }),
+        getPublishedProductCount({
+          categoryId: category.id,
+          productTypeId: activeType ? activeType.id : undefined,
+        }),
+      ]);
+    }
   } catch {
     products = [];
     total = 0;
     productsError = true;
   }
-  const cardProfiles = await listSanityProductProfiles({
-    slugs: products.map((product) => product.slug),
-  }).catch(() => []);
+  const cardProfiles = IS_NAS_SITE
+    ? products.map((product) => product.profile).filter(Boolean)
+    : await listSanityProductProfiles({
+        slugs: products.map((product) => product.slug),
+      }).catch(() => []);
   const profileBySlug = new Map(cardProfiles.map((profile) => [profile.slug, profile]));
   const totalPages = Math.max(1, Math.ceil(total / PAGE_SIZE));
 
@@ -203,7 +232,7 @@ async function CategoryProducts({ category, searchParams }) {
           ? "No products listed in this category yet."
           : `${total} product${total === 1 ? "" : "s"} in this category${
               activeType ? ` — ${activeType.name}` : ""
-            }.`}
+            }${IS_NAS_SITE ? ` — ${NAS_EVIDENCE_LABEL}` : ""}.`}
       </p>
 
       <div className="mt-4">
@@ -215,7 +244,7 @@ async function CategoryProducts({ category, searchParams }) {
                 delay={Math.min(index * 70, 350)}
                 className="h-full"
               >
-                <ProductCard product={product} profile={profileBySlug.get(product.slug) ?? null} />
+                <ProductCard product={product} profile={profileBySlug.get(product.slug) ?? product.profile ?? null} />
               </Reveal>
             ))}
           </div>
@@ -250,8 +279,9 @@ export default async function CategoryPage({ params, searchParams }) {
 
   let category = null;
   let loadError = false;
+  if (slug !== SITE.categorySlug) notFound();
   try {
-    category = await getCategoryBySlug(slug);
+    category = await getCategoryBySlug(slug).catch(() => null) ?? (IS_NAS_SITE ? NAS_CATEGORY : null);
   } catch {
     loadError = true;
   }
@@ -311,7 +341,7 @@ export default async function CategoryPage({ params, searchParams }) {
 
       <div className="mt-6 grid items-start gap-8 lg:grid-cols-[1fr_320px]">
         <div>
-          <p className="eyebrow">TechBoto Smart Home</p>
+          <p className="eyebrow">{SITE.fullName}</p>
           <h1 className="mt-2 text-3xl font-bold md:text-4xl">{category.name}</h1>
           {category.description ? (
             <p className="mt-3 max-w-2xl leading-relaxed text-muted">{category.description}</p>

@@ -670,6 +670,16 @@ export const seoFields = [
  */
 export const workflowFields = [
   defineField({
+    name: "siteSection",
+    title: "Site section",
+    group: "workflow",
+    description:
+      "Which TechBoto website this profile belongs to. NAS & Storage profiles must choose NAS & Storage; legacy Smart Home profiles without this field stay on Smart Home only and never appear on another site.",
+    type: "string",
+    options: { list: [{ title: "Smart Home", value: "smart-home" }, { title: "NAS & Storage", value: "nas-storage" }] },
+    initialValue: "smart-home",
+  }),
+  defineField({
     name: "workflowStatus",
     title: "Workflow status (backend only)",
     group: "workflow",
