@@ -174,6 +174,8 @@ test("generated SQL is deterministic, idempotent and non-destructive", () => {
   assert.match(first.get("03_spec_definitions.sql"), /max_network_speed_gbps/);
   assert.match(first.get("02_products.sql"), /DISABLE TRIGGER trg_products_guard_type/);
   assert.match(first.get("02_products.sql"), /ENABLE TRIGGER trg_products_guard_type/);
+  const sourceIds = [...first.get("04_sources.sql").matchAll(/\('([0-9a-f-]{36})', '/g)].map((m) => m[1]);
+  assert.equal(new Set(sourceIds).size, sourceIds.length);
 });
 
 test("interim pack is stamped do-not-run", () => {

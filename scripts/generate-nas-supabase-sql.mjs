@@ -330,7 +330,7 @@ export function buildPackData(catalogue) {
         .filter(Boolean)
         .join(" ");
       sources.push({
-        id: uuidv5(`source:${p.slug}:${url || title}`),
+        id: uuidv5(`source:${p.slug}:${url ?? ""}:${title}`),
         productSlug: p.slug,
         sourceType: mapped,
         title,
