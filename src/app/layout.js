@@ -38,7 +38,11 @@ export default function RootLayout({ children }) {
     <html lang="en">
       <body className="flex min-h-screen flex-col">
         <CompareProvider>
-          <Header />
+          <Header
+            fullName={SITE.fullName}
+            shortName={SITE.shortName}
+            searchPlaceholder={SITE.searchPlaceholder}
+          />
           <main className="flex-1">{children}</main>
           <CompareTray />
           <Footer />

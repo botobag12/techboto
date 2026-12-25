@@ -5,8 +5,8 @@ const read=(p)=>readFileSync(new URL(`../${p}`,import.meta.url),"utf8");
 test("nav has Home and Blog, logo links home, footer Explore has Blog",()=>{
  const h=read("src/components/layout/Header.js"),f=read("src/components/layout/Footer.js");
  assert.match(h,/label: "Home", href: "\/"/);assert.match(h,/label: "Blog", href: "\/blog"/);
- assert.match(h,/href="\/"[^>]*aria-label=\{`\$\{SITE\.fullName\} — home`\}/);
- assert.match(f,/title: "Explore"[\s\S]*label: "Blog", href: "\/blog"/);
+ assert.match(h,/href="\/"[^>]*aria-label=\{`\$\{fullName\} — home`\}/);
+ assert.match(h,/\{shortName\}/);assert.match(f,/title: "Explore"[\s\S]*label: "Blog", href: "\/blog"/);
 });
 test("blog gate hides legacy posts and future posts",()=>{
  const b=read("src/lib/sanity/blog.js");

@@ -24,7 +24,11 @@ const NAV_LINKS = [
  * always visible.
  * @returns {import("react").ReactElement}
  */
-export default function Header() {
+export default function Header({
+  fullName = SITE.fullName,
+  shortName = SITE.shortName,
+  searchPlaceholder = SITE.searchPlaceholder,
+}) {
   const [menuOpen, setMenuOpen] = useState(false);
   const pathname = usePathname();
 
@@ -35,9 +39,9 @@ export default function Header() {
     <header className="sticky top-0 z-40 bg-brand text-white shadow-md">
       <div className="mx-auto max-w-6xl px-4">
         <div className="flex items-center justify-between gap-4 py-3">
-          <Link href="/" className="flex shrink-0 items-center gap-2.5" aria-label={`${SITE.fullName} — home`} title={`${SITE.fullName} home`}>
+          <Link href="/" className="flex shrink-0 items-center gap-2.5" aria-label={`${fullName} — home`} title={`${fullName} home`}>
             <LogoMark className="h-9 w-9" />
-            <span className="whitespace-nowrap text-lg font-bold tracking-tight lg:text-xl">TechBoto <span className="font-semibold text-white/80">{SITE.shortName}</span></span>
+            <span className="whitespace-nowrap text-lg font-bold tracking-tight lg:text-xl">TechBoto <span className="font-semibold text-white/80">{shortName}</span></span>
           </Link>
 
           <nav aria-label="Primary" className="hidden items-center gap-1 md:flex">
@@ -56,7 +60,7 @@ export default function Header() {
           </nav>
 
           <div className="hidden w-52 shrink xl:block xl:w-72">
-            <SearchBar placeholder={SITE.searchPlaceholder} />
+            <SearchBar placeholder={searchPlaceholder} />
           </div>
 
           <button
@@ -71,7 +75,7 @@ export default function Header() {
         </div>
 
         <div className="pb-3 lg:hidden">
-          <SearchBar placeholder={SITE.searchPlaceholder} />
+          <SearchBar placeholder={searchPlaceholder} />
         </div>
       </div>
 
