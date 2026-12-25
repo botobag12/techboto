@@ -2,7 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import { getSiteConfig, resolveSiteKey } from "../src/lib/site-config.js";
-import { isProductionHost, shouldNoindexHost } from "../src/lib/seo/indexing.js";
+import { canonicalRedirectForUrl, isProductionHost, shouldNoindexHost } from "../src/lib/seo/indexing.js";
 import { siteSectionPredicate } from "../src/lib/directory/sanity-queries.js";
 import { isMissingSiteKeyError, listBasicListings } from "../src/lib/admin/directory.js";
 
@@ -66,4 +66,14 @@ test("admin NAS basic queue is unavailable rather than leaking legacy rows when 
   assert.equal(result.available, false);
   assert.equal(result.siteKeyUnavailable, true);
   assert.deepEqual(result.listings, []);
+});
+
+
+test("www NAS redirects to the canonical NAS host", () => {
+  assert.equal(
+    canonicalRedirectForUrl("https://www.nas.techboto.com/products?brand=synology"),
+    "https://nas.techboto.com/products?brand=synology",
+  );
+  assert.equal(canonicalRedirectForUrl("https://nas.techboto.com/products"), null);
+  assert.equal(canonicalRedirectForUrl("https://www.techboto.com/products"), null);
 });

@@ -55,6 +55,22 @@ export function shouldNoindexHost(value, siteKey) {
 }
 
 /**
+ * Canonical redirect target for a secondary production hostname.
+ * NAS is canonical on nas.techboto.com; www.nas.techboto.com exists
+ * only to catch typed links and must never serve duplicate pages.
+ * @param {string | URL} value - Request URL.
+ * @returns {string | null} Redirect URL, or null when already canonical.
+ */
+export function canonicalRedirectForUrl(value) {
+  const url = new URL(value);
+  if (normalizeHost(url.hostname) !== "www.nas.techboto.com") return null;
+  url.protocol = "https:";
+  url.hostname = "nas.techboto.com";
+  url.port = "";
+  return url.toString();
+}
+
+/**
  * Read the request host from headers. X-Forwarded-Host is checked first
  * for proxied local/preview runtimes; Cloudflare also supplies Host.
  * @param {Headers} headers - Request headers.
