@@ -746,6 +746,13 @@ BEGIN
   END IF;
 END $$;
 
+-- The database normally makes product_type_id immutable. Disable only
+-- that guard inside this transaction for the two exact legacy TrueNAS
+-- reclassifications above, then re-enable it immediately after the
+-- upsert. Any error rolls the whole transaction (including this DDL)
+-- back, so the guard cannot be left disabled by a failed run.
+ALTER TABLE public.products DISABLE TRIGGER trg_products_guard_type;
+
 INSERT INTO public.products
   (id, category_id, product_type_id, brand_id, name, model, slug,
    tagline, description, release_date, status, verification_status,
@@ -776,6 +783,8 @@ ON CONFLICT (slug) DO UPDATE SET
 -- primary_media_id. Product type changes only for the two exact
 -- legacy TrueNAS reclassifications guarded above. A rerun never
 -- unpublishes.
+
+ALTER TABLE public.products ENABLE TRIGGER trg_products_guard_type;
 
 SELECT count(*) AS catalogue_products_present,
        count(*) FILTER (WHERE p.status = 'published') AS already_published

@@ -172,6 +172,8 @@ test("generated SQL is deterministic, idempotent and non-destructive", () => {
   assert.match(first.get("02_products.sql"), /truenas-mini-x-plus/);
   assert.match(first.get("05_specs.sql"), /legacy TrueNAS spec has no home-server definition/);
   assert.match(first.get("03_spec_definitions.sql"), /max_network_speed_gbps/);
+  assert.match(first.get("02_products.sql"), /DISABLE TRIGGER trg_products_guard_type/);
+  assert.match(first.get("02_products.sql"), /ENABLE TRIGGER trg_products_guard_type/);
 });
 
 test("interim pack is stamped do-not-run", () => {
