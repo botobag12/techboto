@@ -8,12 +8,12 @@ unpublishes anything, and shared brands keep one row with existing
 profile fields preserved.
 
 Catalogue in this pack: **20 brands / 225 products**,
-123 spec definitions, 2254 spec rows,
+127 spec definitions, 2254 spec rows,
 331 sources, 225 product photos
 (0 products honestly without an exact image),
 20 brand logos (0 brands without a
 verified logo — no substitute is inserted).
-Manifest hash: `7234f3c27a05c0d58d46e06bdc4a482fb5922d74d33a1d628af5851bd70a5a56`
+Manifest hash: `fb5d376fcc0c7a7a0288f04078ef26e60a303230704e4a742919d2d31c02a7cb`
 
 ## Exact run order (Supabase SQL editor, one file at a time)
 
@@ -23,7 +23,7 @@ Manifest hash: `7234f3c27a05c0d58d46e06bdc4a482fb5922d74d33a1d628af5851bd70a5a56
 3. `00_preflight.sql` again — section 7 must now show every site_key.
 4. `01_taxonomy_brands.sql` — NAS category, 10 product types, 20 brands.
 5. `02_products.sql` — 225 products as draft/unverified.
-6. `03_spec_definitions.sql` — 123 definitions (legacy typed
+6. `03_spec_definitions.sql` — 127 definitions (legacy typed
    NAS-device keys keep their type; exact text uses `_detail` keys).
 7. `04_sources.sql` — 331 official sources.
 8. `05_specs.sql` — 2254 verified spec rows, source-linked.

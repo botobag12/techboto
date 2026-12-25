@@ -3,7 +3,7 @@
 -- Site key / category slug: 'nas-storage' (one database, one admin;
 -- Smart Home rows are untouched by this pack).
 -- Catalogue: 20 brands / 225 products.
--- Manifest hash: 7234f3c27a05c0d58d46e06bdc4a482fb5922d74d33a1d628af5851bd70a5a56
+-- Manifest hash: fb5d376fcc0c7a7a0288f04078ef26e60a303230704e4a742919d2d31c02a7cb
 -- Run files in exact order (see README.md). If any statement errors,
 -- STOP: do not run the next file; report the exact error.
 -- ============================================================================
@@ -261,7 +261,12 @@ BEGIN
   JOIN public.categories c ON c.id = p.category_id
   JOIN public.product_types pt ON pt.id = p.product_type_id
   JOIN nas_products n ON n.slug = p.slug
-  WHERE c.slug = 'nas-storage' AND pt.slug <> n.product_type_slug;
+  WHERE c.slug = 'nas-storage' AND pt.slug <> n.product_type_slug
+    AND NOT (
+      p.slug IN ('truenas-mini-r', 'truenas-mini-x-plus')
+      AND pt.slug = 'nas-device'
+      AND n.product_type_slug = 'home-server'
+    );
   IF v_bad IS NOT NULL THEN
     RAISE EXCEPTION 'existing NAS product has a different (immutable) type, stop: %', v_bad;
   END IF;
@@ -287,9 +292,16 @@ ON CONFLICT (slug) DO UPDATE SET
   brand_id = EXCLUDED.brand_id,
   release_date = COALESCE(public.products.release_date, EXCLUDED.release_date),
   price_position = EXCLUDED.price_position,
-  site_key = EXCLUDED.site_key;
+  site_key = EXCLUDED.site_key,
+  product_type_id = CASE
+    WHEN public.products.slug IN ('truenas-mini-r', 'truenas-mini-x-plus')
+      THEN EXCLUDED.product_type_id
+    ELSE public.products.product_type_id
+  END;
 -- Deliberately NOT updated on rerun: status, verification_status,
--- product_type_id, primary_media_id. A rerun never unpublishes.
+-- primary_media_id. Product type changes only for the two exact
+-- legacy TrueNAS reclassifications guarded above. A rerun never
+-- unpublishes.
 
 SELECT count(*) AS catalogue_products_present,
        count(*) FILTER (WHERE p.status = 'published') AS already_published

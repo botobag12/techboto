@@ -49,6 +49,16 @@ export const LEGACY_TYPED_NAS_DEVICE_KEYS = new Set([
   "noise_level_db",
 ]);
 
+/**
+ * Two legacy TrueNAS rows were seeded as nas-device before the NAS
+ * catalogue classified the Mini range as home-server. Only these exact
+ * transitions are reclassified; every other type mismatch still stops.
+ */
+export const LEGACY_TYPE_RECLASSIFICATIONS = [
+  { slug: "truenas-mini-r", from: "nas-device", to: "home-server" },
+  { slug: "truenas-mini-x-plus", from: "nas-device", to: "home-server" },
+];
+
 const DB_SOURCE_TYPES = new Set([
   "manufacturer_spec_sheet",
   "manufacturer_website",
@@ -242,6 +252,58 @@ export function buildPackData(catalogue) {
       if (dataType === "enum") {
         definitions.get(id).enumValues.add(String(s.value));
       }
+    }
+  }
+
+  // Preserve legacy TrueNAS specification rows during their exact
+  // nas-device -> home-server reclassification. These legacy keys
+  // are not used by current home-server catalogue specs, but adding
+  // matching definitions lets file 05 remap the existing rows instead
+  // of deleting or orphaning them.
+  for (const legacy of [
+    {
+      key: "supported_drive_types",
+      label: "Supported drive types",
+      area: "Storage",
+      dataType: "list",
+      unit: null,
+      displayOrder: 901,
+    },
+    {
+      key: "max_raw_capacity_tb",
+      label: "Maximum raw capacity",
+      area: "Storage",
+      dataType: "number",
+      unit: "TB",
+      displayOrder: 902,
+    },
+    {
+      key: "max_network_speed_gbps",
+      label: "Maximum network speed",
+      area: "Connectivity",
+      dataType: "number",
+      unit: "GbE",
+      displayOrder: 904,
+    },
+    {
+      key: "noise_level_db",
+      label: "Noise level",
+      area: "Hardware",
+      dataType: "number",
+      unit: "dB",
+      displayOrder: 903,
+    },
+  ]) {
+    const id = `home-server|${legacy.key}`;
+    if (!definitions.has(id)) {
+      definitions.set(id, {
+        productTypeSlug: "home-server",
+        canonicalKey: legacy.key,
+        isComparable: true,
+        isKeySpec: false,
+        enumValues: new Set(),
+        ...legacy,
+      });
     }
   }
 
@@ -673,7 +735,12 @@ BEGIN
   JOIN public.categories c ON c.id = p.category_id
   JOIN public.product_types pt ON pt.id = p.product_type_id
   JOIN nas_products n ON n.slug = p.slug
-  WHERE c.slug = '${NAS_SITE_KEY}' AND pt.slug <> n.product_type_slug;
+  WHERE c.slug = '${NAS_SITE_KEY}' AND pt.slug <> n.product_type_slug
+    AND NOT (
+      p.slug IN ('truenas-mini-r', 'truenas-mini-x-plus')
+      AND pt.slug = 'nas-device'
+      AND n.product_type_slug = 'home-server'
+    );
   IF v_bad IS NOT NULL THEN
     RAISE EXCEPTION 'existing NAS product has a different (immutable) type, stop: %', v_bad;
   END IF;
@@ -699,9 +766,16 @@ ON CONFLICT (slug) DO UPDATE SET
   brand_id = EXCLUDED.brand_id,
   release_date = COALESCE(public.products.release_date, EXCLUDED.release_date),
   price_position = EXCLUDED.price_position,
-  site_key = EXCLUDED.site_key;
+  site_key = EXCLUDED.site_key,
+  product_type_id = CASE
+    WHEN public.products.slug IN ('truenas-mini-r', 'truenas-mini-x-plus')
+      THEN EXCLUDED.product_type_id
+    ELSE public.products.product_type_id
+  END;
 -- Deliberately NOT updated on rerun: status, verification_status,
--- product_type_id, primary_media_id. A rerun never unpublishes.
+-- primary_media_id. Product type changes only for the two exact
+-- legacy TrueNAS reclassifications guarded above. A rerun never
+-- unpublishes.
 
 SELECT count(*) AS catalogue_products_present,
        count(*) FILTER (WHERE p.status = 'published') AS already_published
@@ -843,6 +917,77 @@ CREATE TEMP TABLE nas_specs (id uuid, product_slug text,
   value_display text, source_url text, source_title text)
   ON COMMIT DROP;
 ${insertChunks("nas_specs", specSqlRows)}
+
+-- Preserve legacy TrueNAS rows after their exact type reclassification:
+-- point each old nas-device definition at the same-key home-server
+-- definition. File 03 creates the legacy-only keys needed here.
+-- If a future legacy key has no equivalent, stop rather than orphan it.
+DO $$
+DECLARE v_bad text;
+BEGIN
+  SELECT string_agg(p.slug || '.' || d.key, '; ') INTO v_bad
+  FROM public.product_specifications ps
+  JOIN public.products p ON p.id = ps.product_id
+  JOIN public.specification_definitions d ON d.id = ps.spec_definition_id
+  JOIN public.product_types old_pt ON old_pt.id = d.product_type_id
+  WHERE p.slug IN ('truenas-mini-r', 'truenas-mini-x-plus')
+    AND old_pt.slug = 'nas-device'
+    AND NOT EXISTS (
+      SELECT 1
+      FROM public.categories c
+      JOIN public.product_types new_pt
+        ON new_pt.category_id = c.id AND new_pt.slug = 'home-server'
+      JOIN public.specification_definitions nd
+        ON nd.product_type_id = new_pt.id AND nd.key = d.key
+      WHERE c.slug = '${NAS_SITE_KEY}'
+    );
+  IF v_bad IS NOT NULL THEN
+    RAISE EXCEPTION 'legacy TrueNAS spec has no home-server definition, stop: %', v_bad;
+  END IF;
+END $$;
+
+UPDATE public.product_specifications ps
+SET spec_definition_id = nd.id,
+    product_type_id = p.product_type_id,
+    value_text = CASE
+      WHEN nd.data_type = 'text' AND d.data_type <> 'text' THEN
+        COALESCE(
+          ps.value_display,
+          ps.value_text,
+          ps.value_number::text,
+          (SELECT string_agg(elem, ', ')
+           FROM jsonb_array_elements_text(ps.value_json) AS elem)
+        )
+      ELSE ps.value_text
+    END,
+    value_number = CASE
+      WHEN nd.data_type = 'text' AND d.data_type <> 'text' THEN NULL
+      ELSE ps.value_number
+    END,
+    value_boolean = CASE
+      WHEN nd.data_type = 'text' AND d.data_type <> 'text' THEN NULL
+      ELSE ps.value_boolean
+    END,
+    value_json = CASE
+      WHEN nd.data_type = 'text' AND d.data_type <> 'text' THEN NULL
+      ELSE ps.value_json
+    END
+FROM public.products p,
+     public.specification_definitions d,
+     public.product_types old_pt,
+     public.categories c,
+     public.product_types new_pt,
+     public.specification_definitions nd
+WHERE ps.product_id = p.id
+  AND p.slug IN ('truenas-mini-r', 'truenas-mini-x-plus')
+  AND d.id = ps.spec_definition_id
+  AND old_pt.id = d.product_type_id
+  AND old_pt.slug = 'nas-device'
+  AND c.slug = '${NAS_SITE_KEY}'
+  AND new_pt.category_id = c.id
+  AND new_pt.slug = 'home-server'
+  AND nd.product_type_id = new_pt.id
+  AND nd.key = d.key;
 
 INSERT INTO public.product_specifications
   (id, product_id, product_type_id, spec_definition_id, value_text,

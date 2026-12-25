@@ -3,7 +3,7 @@
 -- Site key / category slug: 'nas-storage' (one database, one admin;
 -- Smart Home rows are untouched by this pack).
 -- Catalogue: 20 brands / 225 products.
--- Manifest hash: 7234f3c27a05c0d58d46e06bdc4a482fb5922d74d33a1d628af5851bd70a5a56
+-- Manifest hash: fb5d376fcc0c7a7a0288f04078ef26e60a303230704e4a742919d2d31c02a7cb
 -- Run files in exact order (see README.md). If any statement errors,
 -- STOP: do not run the next file; report the exact error.
 -- ============================================================================
@@ -139,7 +139,11 @@ INSERT INTO nas_defs VALUES
 ('nas-hard-drive', 'rpm_cache', 'RPM / cache', 'Specifications', 'text', NULL, NULL, NULL, TRUE, FALSE, 40),
 ('nas-hard-drive', 'bay_rating', 'Bay rating', 'Specifications', 'text', NULL, NULL, NULL, TRUE, FALSE, 44),
 ('nas-hard-drive', 'operating_temp', 'Operating temperature', 'Specifications', 'text', NULL, NULL, NULL, TRUE, FALSE, 45),
-('home-server', 'pcie_slots', 'PCIe', 'Specifications', 'text', NULL, NULL, NULL, TRUE, FALSE, 10);
+('home-server', 'pcie_slots', 'PCIe', 'Specifications', 'text', NULL, NULL, NULL, TRUE, FALSE, 10),
+('home-server', 'supported_drive_types', 'Supported drive types', 'Storage', 'list', NULL, NULL, 'text', TRUE, FALSE, 901),
+('home-server', 'max_raw_capacity_tb', 'Maximum raw capacity', 'Storage', 'number', 'TB', NULL, NULL, TRUE, FALSE, 902),
+('home-server', 'max_network_speed_gbps', 'Maximum network speed', 'Connectivity', 'number', 'GbE', NULL, NULL, TRUE, FALSE, 904),
+('home-server', 'noise_level_db', 'Noise level', 'Hardware', 'number', 'dB', NULL, NULL, TRUE, FALSE, 903);
 
 DO $$
 DECLARE v_bad text;

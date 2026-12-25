@@ -3,7 +3,7 @@
 -- Site key / category slug: 'nas-storage' (one database, one admin;
 -- Smart Home rows are untouched by this pack).
 -- Catalogue: 20 brands / 225 products.
--- Manifest hash: 7234f3c27a05c0d58d46e06bdc4a482fb5922d74d33a1d628af5851bd70a5a56
+-- Manifest hash: fb5d376fcc0c7a7a0288f04078ef26e60a303230704e4a742919d2d31c02a7cb
 -- Run files in exact order (see README.md). If any statement errors,
 -- STOP: do not run the next file; report the exact error.
 -- ============================================================================
@@ -2292,6 +2292,77 @@ INSERT INTO nas_specs VALUES
 ('8b32f3c0-f6db-529a-9c29-e8139a5f420a', 'zima-zimacube-2', 'home-server', 'pcie_slots', 'PCIe 4.0 x16 + PCIe 3.0 x8', NULL, NULL, NULL, NULL, 'https://www.zimaspace.com/docs/hardware/', 'Zima hardware comparison and specifications'),
 ('0a41b41c-0cc0-5e6b-aec4-f1f75ee4087f', 'zima-zimacube-2', 'home-server', 'operating_system', 'ZimaOS (Docker apps and VMs)', NULL, NULL, NULL, NULL, 'https://www.zimaspace.com/docs/hardware/', 'Zima hardware comparison and specifications'),
 ('41c61b68-de56-55b2-8b1e-7a0eaecbb3ad', 'zima-zimacube-2', 'home-server', 'supported_raid', 'Software RAID under your chosen OS; no hardware RAID controller', NULL, NULL, NULL, NULL, 'https://www.zimaspace.com/docs/hardware/', 'Zima hardware comparison and specifications');
+
+-- Preserve legacy TrueNAS rows after their exact type reclassification:
+-- point each old nas-device definition at the same-key home-server
+-- definition. File 03 creates the legacy-only keys needed here.
+-- If a future legacy key has no equivalent, stop rather than orphan it.
+DO $$
+DECLARE v_bad text;
+BEGIN
+  SELECT string_agg(p.slug || '.' || d.key, '; ') INTO v_bad
+  FROM public.product_specifications ps
+  JOIN public.products p ON p.id = ps.product_id
+  JOIN public.specification_definitions d ON d.id = ps.spec_definition_id
+  JOIN public.product_types old_pt ON old_pt.id = d.product_type_id
+  WHERE p.slug IN ('truenas-mini-r', 'truenas-mini-x-plus')
+    AND old_pt.slug = 'nas-device'
+    AND NOT EXISTS (
+      SELECT 1
+      FROM public.categories c
+      JOIN public.product_types new_pt
+        ON new_pt.category_id = c.id AND new_pt.slug = 'home-server'
+      JOIN public.specification_definitions nd
+        ON nd.product_type_id = new_pt.id AND nd.key = d.key
+      WHERE c.slug = 'nas-storage'
+    );
+  IF v_bad IS NOT NULL THEN
+    RAISE EXCEPTION 'legacy TrueNAS spec has no home-server definition, stop: %', v_bad;
+  END IF;
+END $$;
+
+UPDATE public.product_specifications ps
+SET spec_definition_id = nd.id,
+    product_type_id = p.product_type_id,
+    value_text = CASE
+      WHEN nd.data_type = 'text' AND d.data_type <> 'text' THEN
+        COALESCE(
+          ps.value_display,
+          ps.value_text,
+          ps.value_number::text,
+          (SELECT string_agg(elem, ', ')
+           FROM jsonb_array_elements_text(ps.value_json) AS elem)
+        )
+      ELSE ps.value_text
+    END,
+    value_number = CASE
+      WHEN nd.data_type = 'text' AND d.data_type <> 'text' THEN NULL
+      ELSE ps.value_number
+    END,
+    value_boolean = CASE
+      WHEN nd.data_type = 'text' AND d.data_type <> 'text' THEN NULL
+      ELSE ps.value_boolean
+    END,
+    value_json = CASE
+      WHEN nd.data_type = 'text' AND d.data_type <> 'text' THEN NULL
+      ELSE ps.value_json
+    END
+FROM public.products p,
+     public.specification_definitions d,
+     public.product_types old_pt,
+     public.categories c,
+     public.product_types new_pt,
+     public.specification_definitions nd
+WHERE ps.product_id = p.id
+  AND p.slug IN ('truenas-mini-r', 'truenas-mini-x-plus')
+  AND d.id = ps.spec_definition_id
+  AND old_pt.id = d.product_type_id
+  AND old_pt.slug = 'nas-device'
+  AND c.slug = 'nas-storage'
+  AND new_pt.category_id = c.id
+  AND new_pt.slug = 'home-server'
+  AND nd.product_type_id = new_pt.id
+  AND nd.key = d.key;
 
 INSERT INTO public.product_specifications
   (id, product_id, product_type_id, spec_definition_id, value_text,

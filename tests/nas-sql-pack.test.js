@@ -167,6 +167,11 @@ test("generated SQL is deterministic, idempotent and non-destructive", () => {
   assert.doesNotMatch(first.get("02_products.sql"), /price_amount|exact_price/);
   assert.match(first.get("README.md"), /Exact run order/);
   assert.match(first.get("README.md"), /0024_site_isolation\.sql/);
+  // Exact legacy TrueNAS reclassification only; other mismatches stop.
+  assert.match(first.get("02_products.sql"), /truenas-mini-r/);
+  assert.match(first.get("02_products.sql"), /truenas-mini-x-plus/);
+  assert.match(first.get("05_specs.sql"), /legacy TrueNAS spec has no home-server definition/);
+  assert.match(first.get("03_spec_definitions.sql"), /max_network_speed_gbps/);
 });
 
 test("interim pack is stamped do-not-run", () => {
