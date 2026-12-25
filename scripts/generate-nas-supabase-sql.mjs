@@ -1340,6 +1340,63 @@ ORDER BY site_key, status;
   );
 
   files.set(
+    "09_archive_legacy_extras.sql",
+    `${HEADER("09 archive legacy NAS extras", manifest, interim)}
+-- Archive only the four confirmed legacy rows outside the catalogue:
+-- two Buffalo duplicates superseded by terastation slugs and two
+-- ZimaCube rows superseded by the Zima catalogue entries. Nothing is
+-- deleted; specs, sources, media and history remain for audit.
+BEGIN;
+
+DO $$
+DECLARE v_count integer;
+BEGIN
+  SELECT count(*) INTO v_count
+  FROM public.products p
+  JOIN public.categories c ON c.id = p.category_id
+  WHERE c.slug = '${NAS_SITE_KEY}'
+    AND p.slug IN (
+      'buffalo-ts5420dn',
+      'buffalo-ts5820dn',
+      'zimacube-2-standard',
+      'zimacube-2-pro'
+    );
+  IF v_count <> 4 THEN
+    RAISE EXCEPTION 'expected exactly 4 legacy NAS extras, found %. Stop.', v_count;
+  END IF;
+END $$;
+
+UPDATE public.products p
+SET status = 'archived'
+FROM public.categories c
+WHERE c.id = p.category_id
+  AND c.slug = '${NAS_SITE_KEY}'
+  AND p.slug IN (
+    'buffalo-ts5420dn',
+    'buffalo-ts5820dn',
+    'zimacube-2-standard',
+    'zimacube-2-pro'
+  );
+
+-- ZimaCube was the legacy brand identity; the catalogue brand is Zima.
+UPDATE public.brands
+SET is_active = FALSE
+WHERE slug = 'zimacube';
+
+SELECT
+  count(*) FILTER (WHERE p.status = 'published') AS published_products,
+  count(DISTINCT p.brand_id) FILTER (WHERE p.status = 'published')
+    AS published_brands,
+  count(*) FILTER (WHERE p.status = 'archived') AS archived_products
+FROM public.products p
+JOIN public.categories c ON c.id = p.category_id
+WHERE c.slug = '${NAS_SITE_KEY}';
+
+COMMIT;
+`,
+  );
+
+  files.set(
     "README.md",
     `# NAS Supabase SQL pack — run sheet
 
@@ -1378,6 +1435,10 @@ Manifest hash: \`${manifest.hash}\`
     licence-override reason in the audit log.
 11. \`08_verification.sql\` — read-only proof. Smart Home counts must
     match the preflight baseline exactly.
+12. \`09_archive_legacy_extras.sql\` — archives only the four confirmed
+    legacy extras (two Buffalo duplicates and two ZimaCube rows), so
+    published NAS reconciles at ${manifest.products} products / ${manifest.brands} brands.
+    Nothing is deleted.
 
 ## Stop conditions
 

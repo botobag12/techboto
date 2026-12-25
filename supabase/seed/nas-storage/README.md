@@ -35,6 +35,10 @@ Manifest hash: `fb5d376fcc0c7a7a0288f04078ef26e60a303230704e4a742919d2d31c02a7cb
     licence-override reason in the audit log.
 11. `08_verification.sql` — read-only proof. Smart Home counts must
     match the preflight baseline exactly.
+12. `09_archive_legacy_extras.sql` — archives only the four confirmed
+    legacy extras (two Buffalo duplicates and two ZimaCube rows), so
+    published NAS reconciles at 225 products / 20 brands.
+    Nothing is deleted.
 
 ## Stop conditions
 

@@ -152,12 +152,16 @@ test("generated SQL is deterministic, idempotent and non-destructive", () => {
     "06_media_logos.sql",
     "07_verify_publish.sql",
     "08_verification.sql",
+    "09_archive_legacy_extras.sql",
   ]);
   for (const name of order.slice(1, 8)) {
     assert.match(first.get(name), /BEGIN;/, name);
     assert.match(first.get(name), /COMMIT;/, name);
     assert.match(first.get(name), /ON CONFLICT/, name);
   }
+  assert.match(first.get("09_archive_legacy_extras.sql"), /BEGIN;/);
+  assert.match(first.get("09_archive_legacy_extras.sql"), /COMMIT;/);
+  assert.match(first.get("09_archive_legacy_extras.sql"), /status = 'archived'/);
   // Licence truth is never upgraded; publish records the override.
   assert.match(first.get("06_media_logos.sql"), /FALSE/);
   assert.doesNotMatch(first.get("06_media_logos.sql"), /commercial_use_allowed = TRUE/);
