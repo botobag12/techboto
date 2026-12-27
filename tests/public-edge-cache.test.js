@@ -26,8 +26,8 @@ test("shell/detail page keys ignore params the server never reads", () => {
     assert.equal(publicEdgeCacheKey(new Request(url)), url.split("?")[0], url);
   }
   assert.equal(
-    publicEdgeCacheKey(new Request("https://www.techboto.com/categories/lighting?sort=name&page=2&utm_source=x")),
-    "https://www.techboto.com/categories/lighting?page=2&sort=name",
+    publicEdgeCacheKey(new Request("https://www.techboto.com/categories/lighting?sort=name-asc&page=2&utm_source=x")),
+    "https://www.techboto.com/categories/lighting?page=2&sort=name-asc",
   );
   assert.equal(
     publicEdgeCacheKey(new Request("https://www.techboto.com/brands/aqara?page=2&brand=x")),
@@ -92,7 +92,7 @@ test("private and authenticated requests are never edge-cached", () => {
 });
 
 test("catalogue detail pages get long edge TTLs, search stays short", () => {
-  assert.equal(publicEdgeTtlSeconds("/products/aqara-u100"), 30 * 86400);
+  assert.equal(publicEdgeTtlSeconds("/products/aqara-u100"), 7 * 86400);
   assert.equal(publicEdgeTtlSeconds("/search"), 3600);
   assert.equal(publicEdgeTtlSeconds("/admin"), 0);
 });
@@ -120,7 +120,7 @@ test("repeat public GET is served from edge without re-rendering", async () => {
     assert.equal(renders, 1);
     assert.equal(first.headers.get("x-techboto-edge-cache"), "MISS");
     assert.equal(second.headers.get("x-techboto-edge-cache"), "HIT");
-    assert.match(second.headers.get("cache-control"), /s-maxage=2592000/);
+    assert.match(second.headers.get("cache-control"), /s-maxage=604800/);
   } finally {
     delete globalThis.caches;
   }
@@ -227,12 +227,12 @@ test("non-200 non-404 responses are never stored", async () => {
   }
 });
 
-test("sitemap/robots/API TTLs are 7d, search 1h, private 0", () => {
-  assert.equal(publicEdgeTtlSeconds("/sitemap.xml"), 7 * 86400);
-  assert.equal(publicEdgeTtlSeconds("/robots.txt"), 7 * 86400);
-  assert.equal(publicEdgeTtlSeconds("/api/listings/products"), 7 * 86400);
+test("edge TTLs stay below ISR TTLs, search 1h, private 0", () => {
+  assert.equal(publicEdgeTtlSeconds("/sitemap.xml"), 86400);
+  assert.equal(publicEdgeTtlSeconds("/robots.txt"), 86400);
+  assert.equal(publicEdgeTtlSeconds("/api/listings/products"), 86400);
   assert.equal(publicEdgeTtlSeconds("/api/v1/search"), 3600);
-  assert.equal(publicEdgeTtlSeconds("/compare/a-vs-b"), 7 * 86400);
+  assert.equal(publicEdgeTtlSeconds("/compare/a-vs-b"), 86400);
   assert.equal(publicEdgeTtlSeconds("/api/admin/products"), 0);
 });
 
@@ -244,5 +244,32 @@ test("scanner paths are rejected before vinext", () => {
   ]) assert.equal(isScannerPath(p), true, p);
   for (const p of ["/products/aqara-u100", "/blog/php-guide", "/sitemap.xml"]) {
     assert.equal(isScannerPath(p), false, p);
+  }
+});
+
+test("junk/default/duplicate param values collapse to canonical key", () => {
+  const key = (u) => publicEdgeCacheKey(new Request(u));
+  const bare = "https://www.techboto.com/categories/lighting";
+  assert.equal(key(`${bare}?sort=random&type=!!!&page=1`), bare);
+  assert.equal(key(`${bare}?sort=newest&page=abc`), bare);
+  assert.equal(key(`${bare}?page=2&page=3`), `${bare}?page=2`);
+  assert.equal(key("https://www.techboto.com/api/v1/health?q=junk"), "https://www.techboto.com/api/v1/health");
+  assert.equal(key("https://www.techboto.com/api/listings/products?brandId=x&category=y"), "https://www.techboto.com/api/listings/products");
+});
+
+test("origin no-store is never edge-stored; HEAD body stripped on miss", async () => {
+  const store = mockEdgeCache();
+  try {
+    const handler = async () => new Response("secret", {
+      status: 404, headers: { "cache-control": "no-store" },
+    });
+    const res = await withPublicEdgeCache(
+      new Request("https://www.techboto.com/api/compatibility/products?slug=x", { method: "HEAD" }),
+      null, handler);
+    assert.equal(res.status, 404);
+    assert.equal(await res.text(), "");
+    assert.equal(store.size, 0);
+  } finally {
+    delete globalThis.caches;
   }
 });

@@ -96,7 +96,7 @@ Why the first fix was not enough:
 Fixes (branch cloudflare-do-fix2-2026-12-27): HEAD served from
 the edge entry; page keys keep only params the server reads
 (search q, category type/sort/page, brand page; APIs unchanged);
-sitemap/robots/API edge TTL 1d -> 7d; 404/410 negative-cached
+sitemap/robots/API edge TTL kept at 1d after audit (7d made publishing invisible too long); edge TTLs now strictly below ISR TTLs (detail edge 7d vs ISR 30d, listings/sitemap/API edge 1d vs data 7d); 404/410 negative-cached
 600s at the edge; WordPress/PHP scanner paths 404 in the Worker
 without reaching vinext.
 
@@ -142,7 +142,7 @@ Added on top of 2de479d, same branch, no unrelated refactor:
 Known limitation, stated plainly: Sanity webhook invalidation
 purges vinext/Response Store paths (max 4) but cannot purge
 `caches.default` entries in other colos. Edge entries therefore
-serve until their TTL (detail 30d, listings/API/sitemap 7d,
+serve until their TTL (detail 7d, listings/API/sitemap 1d,
 search 1h) with stale-while-revalidate. Publishing freshness at
 the edge is bounded by TTL, not instant. Shortening TTLs trades
 freshness against DO writes; owner decision after measurement.
@@ -213,3 +213,5 @@ product, sitemap on each host; expect 200 and
 - Decision only after Day 2: stay Free, further optimisation,
   architecture change, or Paid. Paid is not justified by quota
   exhaustion alone.
+
+Audit minimum fixes applied: param value normalisation (defaults/invalid/duplicate collapse, page clamp), unused/param-less API params dropped, segment-prefetch allowlist, origin no-store/private never stored, edge TTL capped at origin s-maxage, HEAD body stripped on all paths.

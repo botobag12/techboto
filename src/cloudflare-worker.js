@@ -48,7 +48,7 @@ const worker = {
     // each such render costs Worker CPU and can mint cache entries.
     const { pathname } = new URL(request.url);
     if (isScannerPath(pathname)) {
-      return new Response("Not found", {
+      return new Response(request.method === "HEAD" ? null : "Not found", {
         status: 404,
         headers: { "cache-control": "public, max-age=0, s-maxage=600" },
       });

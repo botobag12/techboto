@@ -38,8 +38,7 @@ const TRACKING_PARAMS = new Set([
 const MEANINGFUL_PARAMS = new Set([
   "q", "page", "perPage", "type", "sort", "brand", "protocol",
   "ecosystem", "price", "availability", "tier", "limit", "offset",
-  "slug", "view", "includeBasic", "category", "productTypeId",
-  "brandId",
+  "slug", "view", "includeBasic",
 ]);
 
 /**
@@ -106,15 +105,19 @@ const DAY = 86400;
 export function publicEdgeTtlSeconds(pathname) {
   if (PRIVATE_PREFIXES.some((p) => pathname === p || pathname.startsWith(`${p}/`))) return 0;
   if (pathname === "/search" || pathname === "/api/v1/search") return 3600;
-  if (pathname.startsWith("/compare/")) return 7 * DAY;
-  if (pathname.startsWith("/api/")) return 7 * DAY;
-  if (pathname === "/sitemap.xml" || pathname === "/robots.txt") return 7 * DAY;
+  // Edge TTL strictly shorter than ISR/data TTL (detail ISR 30d,
+  // listings/sitemap/data 7d) so an edge refill normally hits a
+  // fresh Response Store entry instead of forcing regeneration
+  // writes, and publishing invisibility is bounded in days.
+  if (pathname.startsWith("/compare/")) return DAY;
+  if (pathname.startsWith("/api/")) return DAY;
+  if (pathname === "/sitemap.xml" || pathname === "/robots.txt") return DAY;
   if (
     pathname.startsWith("/products/") ||
     pathname.startsWith("/brands/") ||
     pathname.startsWith("/categories/")
-  ) return 30 * DAY;
-  return 7 * DAY;
+  ) return 7 * DAY;
+  return DAY;
 }
 
 /**
@@ -147,14 +150,34 @@ export function isPublicEdgeCacheable(request) {
 export function publicEdgeCacheKey(request) {
   const url = new URL(request.url);
   const params = new URLSearchParams();
-  const allowed = url.pathname.startsWith("/api/")
-    ? MEANINGFUL_PARAMS
-    : pageParamsFor(url.pathname);
+  const paramlessApi =
+    /^\/api\/v1\/(health|categories)$/.test(url.pathname) ||
+    /^\/api\/v1\/directory\/(health|categories)$/.test(url.pathname) ||
+    /^\/api\/v1\/directory\/(brands|products)\/[^/]+$/.test(url.pathname) ||
+    /^\/api\/products\/[^/]+\/specifications$/.test(url.pathname);
+  const allowed = paramlessApi
+    ? new Set()
+    : url.pathname.startsWith("/api/")
+      ? MEANINGFUL_PARAMS
+      : pageParamsFor(url.pathname);
   const kept = [];
-  for (const [name, value] of url.searchParams) {
+  const seen = new Set();
+  for (const [name, rawValue] of url.searchParams) {
     if (name.startsWith("utm_") || TRACKING_PARAMS.has(name)) continue;
-    if (!allowed.has(name)) continue;
-    kept.push([name, value.slice(0, 200)]);
+    if (!allowed.has(name) || seen.has(name)) continue;
+    seen.add(name);
+    let value = rawValue.slice(0, 200);
+    // Normalise values the server treats as defaults/invalid, so
+    // junk variants cannot mint unbounded cache entries.
+    if (name === "page") {
+      const page = Number.parseInt(value, 10);
+      if (!Number.isInteger(page) || page <= 1) continue;
+      value = String(Math.min(page, 1000));
+    }
+    if (name === "sort" && !["name-asc", "name-desc"].includes(value)) continue;
+    if (name === "type" && !/^[a-z0-9-]{1,80}$/.test(value)) continue;
+    if (value === "") continue;
+    kept.push([name, value]);
   }
   kept.sort(([a, av], [b, bv]) => a.localeCompare(b) || av.localeCompare(bv));
   for (const [name, value] of kept) params.append(name, value);
@@ -165,7 +188,12 @@ export function publicEdgeCacheKey(request) {
     params.set("__tb_prefetch", "1");
   }
   const segmentPrefetch = request.headers.get("next-router-segment-prefetch");
-  if (segmentPrefetch) params.set("__tb_segment", segmentPrefetch.slice(0, 100));
+  if (segmentPrefetch) {
+    params.set(
+      "__tb_segment",
+      /^[A-Za-z0-9/_-]{1,100}$/.test(segmentPrefetch) ? segmentPrefetch : "invalid",
+    );
+  }
   const query = params.toString();
   return `${url.origin}${url.pathname}${query ? `?${query}` : ""}`;
 }
@@ -187,14 +215,20 @@ async function renderAndStore(key, request, ctx, handler) {
   });
   const response = await handler(canonical);
   if (response.headers.has("set-cookie")) return response;
+  const originCache = (response.headers.get("cache-control") || "").toLowerCase();
+  if (originCache.includes("no-store") || originCache.includes("private")) {
+    return response; // respect origin policy; never edge-store
+  }
   // Short negative cache: scanner/bot walks over nonexistent slugs
   // otherwise re-render a 404 through vinext in every colo. 600s
   // bounds the risk of masking a just-published page.
   const isNegative = response.status === 404 || response.status === 410;
   if (response.status !== 200 && !isNegative) return response;
-  const ttl = isNegative
+  let ttl = isNegative
     ? 600
     : publicEdgeTtlSeconds(new URL(request.url).pathname);
+  const originSMaxAge = /s-maxage=(\d+)/.exec(originCache);
+  if (originSMaxAge) ttl = Math.min(ttl, Number(originSMaxAge[1]));
   const stored = new Response(response.body, response);
   stored.headers.set(
     "cache-control",
