@@ -77,3 +77,54 @@ test("prefetch miss never renders through vinext", async () => {
     delete globalThis.caches;
   }
 });
+
+test("static-first rejects functional query, RSC variants and auth", () => {
+  for (const url of [
+    "https://www.techboto.com/categories/smart-home?page=2",
+    "https://www.techboto.com/brands/aqara?page=2",
+    "https://www.techboto.com/products?sort=name-asc",
+    "https://www.techboto.com/compatibility?device=aqara-u100",
+  ]) assert.equal(isStaticFirstEligible(new Request(url)), false, url);
+  // Tracking parameters do not change server HTML and may ride along.
+  assert.equal(
+    isStaticFirstEligible(new Request("https://www.techboto.com/products/x?utm_source=google&gclid=abc")),
+    true,
+  );
+  for (const headers of [
+    { accept: "text/x-component" },
+    { "next-action": "abc" },
+    { purpose: "prefetch" },
+    { cookie: "sb-project-auth-token=secret" },
+    { authorization: "Bearer x" },
+  ]) {
+    assert.equal(
+      isStaticFirstEligible(new Request("https://www.techboto.com/products/x", { headers })),
+      false,
+      JSON.stringify(headers),
+    );
+  }
+});
+
+test("versioned static assets and short freshness TTL", async () => {
+  assert.equal(staticAssetPath("/products/x", "2026-12-28a"), "/__static/2026-12-28a/products/x.html");
+  assert.equal(staticAssetPath("/", "v1"), "/__static/v1/index.html");
+  assert.equal(staticAssetPath("/products/x", "../evil"), "/__static/..evil/products/x.html");
+  let fetched = "";
+  const env = {
+    TECHBOTO_STATIC_VERSION: "v9",
+    ASSETS: {
+      async fetch(req) {
+        fetched = new URL(req.url).pathname;
+        return new Response("<html><title>V</title></html>", { status: 200 });
+      },
+    },
+  };
+  const hit = await tryStaticFirst(new Request("https://www.techboto.com/products/x"), env);
+  assert.equal(fetched, "/__static/v9/products/x.html");
+  assert.match(hit.headers.get("cache-control"), /s-maxage=3600/);
+  const head = await tryStaticFirst(
+    new Request("https://www.techboto.com/products/x", { method: "HEAD" }), env,
+  );
+  assert.equal(head.status, 200);
+  assert.equal(await head.text(), "");
+});
