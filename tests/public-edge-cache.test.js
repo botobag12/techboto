@@ -12,14 +12,58 @@ import {
   revalidatesDirectoryDatasets,
 } from "../src/lib/sanity/revalidate-paths.js";
 
-test("edge cache key strips tracking params and sorts meaningful ones", () => {
-  const a = new Request("https://www.techboto.com/products?utm_source=x&brand=aqara&page=2&fbclid=y");
-  const b = new Request("https://www.techboto.com/products?page=2&brand=aqara&utm_medium=z");
-  assert.equal(publicEdgeCacheKey(a), publicEdgeCacheKey(b));
+test("shell/detail page keys ignore params the server never reads", () => {
+  // 2026-12-27 second exhaustion: ?brand=/?page= variants of shell
+  // and detail pages each minted edge + Response Store entries for
+  // identical HTML. Only server-read params stay in the key.
+  for (const url of [
+    "https://www.techboto.com/products?utm_source=x&brand=aqara&page=2&fbclid=y",
+    "https://www.techboto.com/products/aqara-u100?brand=aqara",
+    "https://www.techboto.com/compatibility?product=aqara-u100",
+    "https://www.techboto.com/brands/basic/aqara?page=2",
+  ]) {
+    assert.equal(publicEdgeCacheKey(new Request(url)), url.split("?")[0], url);
+  }
   assert.equal(
-    publicEdgeCacheKey(a),
-    "https://www.techboto.com/products?brand=aqara&page=2",
+    publicEdgeCacheKey(new Request("https://www.techboto.com/categories/lighting?sort=name&page=2&utm_source=x")),
+    "https://www.techboto.com/categories/lighting?page=2&sort=name",
   );
+  assert.equal(
+    publicEdgeCacheKey(new Request("https://www.techboto.com/brands/aqara?page=2&brand=x")),
+    "https://www.techboto.com/brands/aqara?page=2",
+  );
+  assert.equal(
+    publicEdgeCacheKey(new Request("https://www.techboto.com/api/listings/products?brand=aqara&page=2&utm_source=x")),
+    "https://www.techboto.com/api/listings/products?brand=aqara&page=2",
+  );
+});
+
+test("HEAD uses the edge cache instead of bypassing to vinext", async () => {
+  const store = new Map();
+  globalThis.caches = {
+    default: {
+      async match(key) { return store.get(key)?.clone(); },
+      async put(key, response) { store.set(key, response); },
+    },
+  };
+  try {
+    let renders = 0;
+    const handler = async (req) => {
+      renders += 1;
+      assert.equal(req.method, "GET");
+      return new Response("<html>ok</html>", { headers: { "content-type": "text/html" } });
+    };
+    const head = await withPublicEdgeCache(
+      new Request("https://www.techboto.com/products/x", { method: "HEAD" }), null, handler);
+    assert.equal(head.status, 200);
+    assert.equal(await head.text(), "");
+    const get = await withPublicEdgeCache(
+      new Request("https://www.techboto.com/products/x"), null, handler);
+    assert.equal(renders, 1);
+    assert.equal(get.headers.get("x-techboto-edge-cache"), "HIT");
+  } finally {
+    delete globalThis.caches;
+  }
 });
 
 test("RSC and HTML representations never share an edge entry", () => {

@@ -21,6 +21,20 @@ const worker = {
    * @returns {Promise<Response>} Response, protected on preview hosts.
    */
   async fetch(request, env, ctx) {
+    // Scanner junk (WordPress/PHP probes) never reaches vinext:
+    // each such render costs Worker CPU and can mint cache entries.
+    const { pathname } = new URL(request.url);
+    if (
+      /\.(?:php|asp|aspx|jsp|cgi)$/i.test(pathname) ||
+      pathname.startsWith("/wp-") ||
+      pathname === "/xmlrpc.php" ||
+      pathname.startsWith("/.env")
+    ) {
+      return new Response("Not found", {
+        status: 404,
+        headers: { "cache-control": "public, max-age=0, s-maxage=600" },
+      });
+    }
     const canonicalRedirect = canonicalRedirectForUrl(request.url);
     if (canonicalRedirect) {
       return Response.redirect(canonicalRedirect, 301);

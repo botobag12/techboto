@@ -69,3 +69,41 @@ these fixes live, Workers Paid ($5/month) raises Durable Object
 limits — that is a spending decision for the owner, not a
 default. Do not bulk-publish or warm-cache the full catalogue
 on the free tier.
+
+## Second exhaustion 2026-12-27
+
+Blocked again until 2026-12-28 00:00 UTC despite 70bd7cf. Sites
+kept serving 200s from cache; only new cache writes were blocked.
+
+Why the first fix was not enough:
+
+1. `caches.default` is per-datacentre. Repeat requests landing in
+   different colos (verified live: DEN/MIA/SJC misses for the same
+   product URL) each reach vinext. Edge cache only removes
+   same-colo repeats; bot crawls are geographically distributed.
+2. The quota day (27 Dec UTC) started with the OLD code until the
+   ~03:40 UTC deploy, then two further deploys that day for the
+   contact-email/subject changes. Each deploy and each expiring
+   daily-TTL entry forces catalogue regeneration as crawlers walk
+   the sitemap: at an estimated 80-160 rows per cold page,
+   ~700-1,250 regenerated pages exhaust 100k rows. Both Workers
+   share the one account quota.
+3. HEAD requests bypassed the edge cache entirely (GET only).
+4. Shell/detail pages kept ?brand=/?page= etc. in the cache key
+   although the server ignores them, minting separate edge and
+   Response Store entries for identical HTML.
+
+Fixes (branch cloudflare-do-fix2-2026-12-27): HEAD served from
+the edge entry; page keys keep only params the server reads
+(search q, category type/sort/page, brand page; APIs unchanged);
+sitemap/robots/API edge TTL 1d -> 7d; 404/410 negative-cached
+600s at the edge; WordPress/PHP scanner paths 404 in the Worker
+without reaching vinext.
+
+Operating rules from here: batch changes into ONE deploy per day
+at most (deploy churn cold-starts regeneration), never warm the
+catalogue, and consider enabling Tiered Cache in the Cloudflare
+dashboard (zone-level, reduces per-colo misses; owner action).
+If rows still exceed the free tier on a normal single-deploy day,
+Workers Paid ($5, already in the owner's $25 hosting budget) is
+the remaining lever — owner approval required.

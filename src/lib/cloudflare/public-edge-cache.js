@@ -30,15 +30,37 @@ const TRACKING_PARAMS = new Set([
   "igshid", "ref", "ref_src", "source", "campaign",
 ]);
 
-/** Query params that can change a public response. Everything else
- * (utm_*, click ids, crawler junk) is dropped from the cache key
- * and from the request handed to vinext. */
+/**
+ * Query params that can change a public API response. Everything
+ * else (utm_*, click ids, crawler junk) is dropped from the cache
+ * key and from the request handed to vinext. */
 const MEANINGFUL_PARAMS = new Set([
   "q", "page", "perPage", "type", "sort", "brand", "protocol",
   "ecosystem", "price", "availability", "tier", "limit", "offset",
   "slug", "view", "includeBasic", "category", "productTypeId",
   "brandId",
 ]);
+
+/**
+ * Params a public PAGE actually reads on the server (2026-12-27
+ * incident, second exhaustion). Listing/compatibility shells and
+ * detail pages ignore searchParams server-side — filter state is
+ * applied in the browser via APIs — so keeping ?brand=, ?page= etc.
+ * in their key minted a separate edge entry AND a separate vinext
+ * Response Store entry (Durable Object rows) for identical HTML.
+ * Only these routes keep params; every other page key is the bare
+ * path. APIs keep MEANINGFUL_PARAMS above.
+ * @param {string} pathname
+ * @returns {Set<string>} Param names allowed in the key.
+ */
+function pageParamsFor(pathname) {
+  if (pathname === "/search") return new Set(["q"]);
+  if (/^\/categories\/[^/]+$/.test(pathname)) return new Set(["type", "sort", "page"]);
+  if (/^\/brands\/[^/]+$/.test(pathname) && !pathname.startsWith("/brands/basic/")) {
+    return new Set(["page"]);
+  }
+  return new Set();
+}
 
 const PRIVATE_PREFIXES = [
   "/admin", "/auth", "/studio", "/design-system",
@@ -58,10 +80,10 @@ const DAY = 86400;
  */
 export function publicEdgeTtlSeconds(pathname) {
   if (PRIVATE_PREFIXES.some((p) => pathname === p || pathname.startsWith(`${p}/`))) return 0;
-  if (pathname === "/search") return 3600;
+  if (pathname === "/search" || pathname === "/api/v1/search") return 3600;
   if (pathname.startsWith("/compare/")) return 7 * DAY;
-  if (pathname.startsWith("/api/")) return DAY;
-  if (pathname === "/sitemap.xml" || pathname === "/robots.txt") return DAY;
+  if (pathname.startsWith("/api/")) return 7 * DAY;
+  if (pathname === "/sitemap.xml" || pathname === "/robots.txt") return 7 * DAY;
   if (
     pathname.startsWith("/products/") ||
     pathname.startsWith("/brands/") ||
@@ -76,7 +98,9 @@ export function publicEdgeTtlSeconds(pathname) {
  * @returns {boolean}
  */
 export function isPublicEdgeCacheable(request) {
-  if (request.method !== "GET") return false;
+  // HEAD included: crawlers/uptime checks use it, and bypassing the
+  // edge sent every HEAD into vinext/Response Store (2026-12-27).
+  if (request.method !== "GET" && request.method !== "HEAD") return false;
   if (request.headers.get("authorization")) return false;
   const cookie = request.headers.get("cookie") || "";
   if (/(?:^|;\s*)sb-[^=]*auth-token/.test(cookie)) return false;
@@ -98,10 +122,13 @@ export function isPublicEdgeCacheable(request) {
 export function publicEdgeCacheKey(request) {
   const url = new URL(request.url);
   const params = new URLSearchParams();
+  const allowed = url.pathname.startsWith("/api/")
+    ? MEANINGFUL_PARAMS
+    : pageParamsFor(url.pathname);
   const kept = [];
   for (const [name, value] of url.searchParams) {
     if (name.startsWith("utm_") || TRACKING_PARAMS.has(name)) continue;
-    if (!MEANINGFUL_PARAMS.has(name)) continue;
+    if (!allowed.has(name)) continue;
     kept.push([name, value.slice(0, 200)]);
   }
   kept.sort(([a, av], [b, bv]) => a.localeCompare(b) || av.localeCompare(bv));
@@ -134,27 +161,45 @@ export async function withPublicEdgeCache(request, ctx, handler) {
   }
   const key = publicEdgeCacheKey(request);
   const cache = caches.default;
+  const isHead = request.method === "HEAD";
   const cached = await cache.match(key);
   if (cached) {
-    const hit = new Response(cached.body, cached);
+    const hit = new Response(isHead ? null : cached.body, cached);
     hit.headers.set("x-techboto-edge-cache", "HIT");
     return hit;
   }
-  const canonical = new Request(key, request);
+  // Render as GET even for HEAD so the stored entry serves both.
+  const canonical = new Request(key, {
+    method: "GET",
+    headers: request.headers,
+  });
   const response = await handler(canonical);
-  if (response.status !== 200 || response.headers.has("set-cookie")) {
-    return response;
-  }
-  const ttl = publicEdgeTtlSeconds(new URL(request.url).pathname);
+  if (response.headers.has("set-cookie")) return response;
+  // Short negative cache: scanner/bot walks over nonexistent slugs
+  // otherwise re-render a 404 through vinext in every colo. 600s
+  // bounds the risk of masking a just-published page.
+  const isNegative = response.status === 404 || response.status === 410;
+  if (response.status !== 200 && !isNegative) return response;
+  const ttl = isNegative
+    ? 600
+    : publicEdgeTtlSeconds(new URL(request.url).pathname);
   const stored = new Response(response.body, response);
   stored.headers.set(
     "cache-control",
-    `public, max-age=60, s-maxage=${ttl}, stale-while-revalidate=${7 * DAY}`,
+    isNegative
+      ? `public, max-age=0, s-maxage=${ttl}`
+      : `public, max-age=60, s-maxage=${ttl}, stale-while-revalidate=${7 * DAY}`,
   );
   stored.headers.delete("set-cookie");
   const put = cache.put(key, stored.clone());
   if (ctx?.waitUntil) ctx.waitUntil(put.catch(() => {}));
   else await put.catch(() => {});
   stored.headers.set("x-techboto-edge-cache", "MISS");
+  if (isHead) {
+    return new Response(null, {
+      status: stored.status,
+      headers: stored.headers,
+    });
+  }
   return stored;
 }
