@@ -41,6 +41,7 @@ export const SITE_CONFIGS = {
     name: "Smart Home",
     fullName: "TechBoto Smart Home",
     shortName: "Smart Home",
+    contactSubject: "[TechBoto Smart Home] Website enquiry",
     canonicalUrl: "https://www.techboto.com",
     productionHosts: ["www.techboto.com", "techboto.com"],
     workerName: "techboto-pilot",
@@ -65,6 +66,7 @@ export const SITE_CONFIGS = {
     name: "NAS & Storage",
     fullName: "TechBoto NAS & Storage",
     shortName: "NAS",
+    contactSubject: "[TechBoto NAS] Website enquiry",
     canonicalUrl: "https://nas.techboto.com",
     productionHosts: ["nas.techboto.com"],
     workerName: "techboto-nas",
@@ -100,3 +102,25 @@ export function getSiteConfig(value) {
 
 export const SITE = getSiteConfig();
 export const IS_NAS_SITE = SITE.key === "nas-storage";
+
+/**
+ * Shared contact inbox for every TechBoto site. The address is only
+ * ever used inside the mailto link (icon link, never printed as
+ * visible text); the pre-filled subject tag identifies which site
+ * the enquiry came from.
+ */
+export const CONTACT_EMAIL = "rahathussain.projects@gmail.com";
+
+/**
+ * Build the site-aware contact mailto link with a URL-encoded,
+ * site-tagged subject, e.g. "[TechBoto NAS] Website enquiry".
+ * @param {string} [value] Site key; defaults to the deployed site
+ *   (NEXT_PUBLIC_TECHBOTO_SITE / TECHBOTO_SITE), Smart Home if unset.
+ * @returns {string} mailto href for the contact icon link.
+ */
+export function getContactMailto(value) {
+  const site = getSiteConfig(value);
+  return `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(site.contactSubject)}`;
+}
+
+export const CONTACT_MAILTO = getContactMailto();
