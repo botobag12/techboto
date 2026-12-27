@@ -12,6 +12,8 @@ dist/
 .env
 .env.local
 .env.*.local
+.preview-secrets.env
+*-secrets.env
 
 # Logs
 *.log

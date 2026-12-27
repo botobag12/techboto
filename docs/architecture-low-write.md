@@ -413,13 +413,24 @@ title/H1, chunks/local images resolving, incomplete shells
 rejected, manifest written. Record counts. If it fails, stop;
 do not enable static-first for catalogue routes.
 
-Then build and deploy ONLY the preview Worker:
+Then deploy ONLY the preview Worker. A brand-new preview Worker
+has no secrets and `vinext-cloudflare deploy` has no
+`--secrets-file` passthrough, so use the guarded wrapper. First
+create `.preview-secrets.env` locally in the repo folder (gitignored,
+never paste values in chat, delete after deploy) with the three
+lines `NEXT_PUBLIC_SUPABASE_ANON_KEY=...`,
+`SUPABASE_SERVICE_ROLE_KEY=...`, `SANITY_REVALIDATE_SECRET=...`
+copied from the existing deployment environment/dashboard:
 
 ```cmd
-npm run build:vinext
 set TECHBOTO_PREVIEW_WORKER=techboto-lowwrite-preview
-npm run deploy:vinext
+npm run deploy:preview
+del .preview-secrets.env
 ```
+
+The wrapper refuses production Worker names and non-gitignored
+secrets files, checks required secret names only, builds with the
+preview name set, then runs `cf deploy --prebuilt --secrets-file`.
 
 Record the preview URL from deploy output. It must not be
 www.techboto.com, nas.techboto.com, techboto-pilot or
@@ -444,8 +455,7 @@ Incremental update + version rollback + kill switch test:
 node scripts\generate-static-assets.mjs --only=/products/<slug> --version=v2
 set TECHBOTO_STATIC_VERSION=v2
 set TECHBOTO_PREVIEW_WORKER=techboto-lowwrite-preview
-npm run build:vinext
-npm run deploy:vinext
+npm run deploy:preview
 ```
 
 Update one product in Supabase first, rebuild (`npm run build`),
