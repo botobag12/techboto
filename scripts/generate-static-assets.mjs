@@ -17,6 +17,7 @@
  * Usage (after `npm run build`, before the vinext deploy build):
  *   node scripts/generate-static-assets.mjs
  *   node scripts/generate-static-assets.mjs --require-catalogue
+ *   node scripts/generate-static-assets.mjs --require-catalogue --from-server=http://localhost:3000
  *   node scripts/generate-static-assets.mjs --only=/products/<slug>,/brands/<slug>
  *   node scripts/generate-static-assets.mjs --version=<publish-id>
  *
@@ -42,6 +43,7 @@ const argValue = (name) => {
 const only = argValue("--only")?.split(",").map((s) => s.trim()).filter(Boolean) ?? null;
 const version = (argValue("--version") || "").replace(/[^a-zA-Z0-9._-]/g, "");
 const requireCatalogue = args.includes("--require-catalogue");
+const fromServer = argValue("--from-server")?.replace(/\/$/, "") ?? null;
 
 const sourceRoot = path.resolve(".next/server/app");
 const staticRoot = path.resolve(".next/static");
@@ -103,10 +105,11 @@ function relFor(route) {
  * manufacturer CDNs) are recorded, not fetched: generation must
  * not fan out to third parties.
  * @param {string} rel
+ * @param {string|null} [suppliedHtml]
  * @returns {Promise<object>}
  */
-async function validateHtml(rel) {
-  const html = await readFile(path.join(sourceRoot, rel), "utf8");
+async function validateHtml(rel, suppliedHtml = null) {
+  const html = suppliedHtml ?? await readFile(path.join(sourceRoot, rel), "utf8");
   const problems = [];
   if (!/<title>[^<]+<\/title>/.test(html)) problems.push("missing <title>");
   if (!/<h1[\s>]/.test(html)) problems.push("missing <h1>");
@@ -136,12 +139,14 @@ try {
 
 if (requireCatalogue) {
   const configured = Boolean(
-    process.env.NEXT_PUBLIC_SUPABASE_URL && process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY,
+    process.env.NEXT_PUBLIC_SUPABASE_URL && process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY &&
+    process.env.NEXT_PUBLIC_SANITY_PROJECT_ID,
   );
   if (!configured) {
     console.error(
-      "--require-catalogue: NEXT_PUBLIC_SUPABASE_URL / NEXT_PUBLIC_SUPABASE_ANON_KEY " +
-      "not set for this build. Refusing to treat seed/empty output as the catalogue.",
+      "--require-catalogue: NEXT_PUBLIC_SUPABASE_URL / NEXT_PUBLIC_SUPABASE_ANON_KEY / " +
+      "NEXT_PUBLIC_SANITY_PROJECT_ID not set for this build. Detailed catalogue and blog " +
+      "live in Sanity; refusing to treat seed/empty output as the catalogue.",
     );
     process.exit(1);
   }
@@ -151,6 +156,46 @@ const allRel = (await walk(sourceRoot)).filter(
   (rel) => !skip.has(rel) && !skipPrefixes.some((p) => rel === p || rel.startsWith(p)),
 );
 const byRoute = new Map(allRel.map((rel) => [routeFor(rel), rel]));
+const serverHtml = new Map();
+if (fromServer) {
+  // Brand/category listings read searchParams behind Suspense, so
+  // Next prerenders only an incomplete shell (missing H1/listing).
+  // Capturing the bare route from the local production server gets
+  // the complete server-rendered page 1 exactly as production
+  // serves it; functional query variants still fall through
+  // static-first to vinext, preserving pagination/sort/filter.
+  // Routes come from the site's own sitemap (real catalogue +
+  // blog only, no invented URLs). Localhost only by convention:
+  // never point this at production (crawl cost).
+  const sitemapRes = await fetch(`${fromServer}/sitemap.xml`);
+  if (!sitemapRes.ok) {
+    console.error(`--from-server: sitemap fetch failed ${sitemapRes.status}`);
+    process.exit(1);
+  }
+  const sitemapXml = await sitemapRes.text();
+  const routes = [...new Set(
+    [...sitemapXml.matchAll(/<loc>([^<]+)<\/loc>/g)]
+      .map((m) => { try { return new URL(m[1]).pathname; } catch { return null; } })
+      .filter((r) => r && !r.startsWith("/compare")),
+  )];
+  const wanted = only ?? routes;
+  let cursor = 0;
+  // Bounded-concurrency local capture worker.
+  async function worker() {
+    while (cursor < wanted.length) {
+      const route = wanted[cursor++];
+      const res = await fetch(`${fromServer}${route}`, { redirect: "manual" });
+      if (res.status !== 200) {
+        console.error(`--from-server: ${route} returned ${res.status}, not captured`);
+        continue;
+      }
+      serverHtml.set(route, await res.text());
+      if (!byRoute.has(route)) byRoute.set(route, relFor(route));
+    }
+  }
+  await Promise.all(Array.from({ length: 4 }, worker));
+  console.log(`--from-server: captured ${serverHtml.size}/${wanted.length} sitemap routes from ${fromServer}`);
+}
 
 const counts = { products: 0, brands: 0, categories: 0, blog: 0, other: 0 };
 for (const route of byRoute.keys()) {
@@ -162,10 +207,13 @@ for (const route of byRoute.keys()) {
 }
 console.log(`Prerendered routes: ${JSON.stringify(counts)} total=${byRoute.size}`);
 
-if (requireCatalogue && (counts.products === 0 || counts.brands === 0 || counts.categories === 0)) {
+if (requireCatalogue && (counts.products === 0 || counts.brands === 0 || counts.categories === 0 || counts.blog === 0)) {
   console.error(
-    "--require-catalogue: product/brand/category detail pages were not prerendered. " +
-    "Build-time Supabase data did not reach generateStaticParams; not copying a shell-only set.",
+    "--require-catalogue: product/brand/category/blog detail pages were not generated. " +
+    "Check Supabase+Sanity env in the SAME CMD window, delete stale .next cache before " +
+    "building (empty Sanity/Supabase fetch results cache for 30d), and use " +
+    "--from-server=http://localhost:3000 for complete brand/category HTML. " +
+    "Not copying a shell-only set.",
   );
   process.exit(1);
 }
@@ -197,7 +245,7 @@ for (const route of targets) {
     if (only) console.log(`removed stale asset ${route} (no prerendered source)`);
     continue;
   }
-  const { html, problems, chunks, chunkRefs, internalLinks, externalImages } = await validateHtml(rel);
+  const { html, problems, chunks, chunkRefs, internalLinks, externalImages } = await validateHtml(rel, serverHtml.get(route) ?? null);
   if (problems.length) {
     failures.push(`${route}: ${problems.join("; ")}`);
     continue;

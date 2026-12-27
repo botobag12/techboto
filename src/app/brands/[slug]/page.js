@@ -12,7 +12,7 @@ import { brandLogoImage } from "@/lib/products/media";
 import NoProductsYet from "@/components/products/NoProductsYet";
 import DirectoryProfileSections from "@/components/directory/DirectoryProfileSections";
 import BasicListingCards from "@/components/directory/BasicListingCards";
-import { getProductDirectoryListing } from "@/lib/directory/service";
+import { getProductDirectoryListing, listSanityBrandProfiles } from "@/lib/directory/service";
 import { paginateItems } from "@/lib/directory/pagination";
 import { brandDisplayName } from "@/lib/brands/display";
 import { getSanityDirectoryProfile } from "@/lib/directory/profile";
@@ -43,7 +43,14 @@ const PAGE_SIZE = 12;
 export async function generateStaticParams() {
   try {
     if (IS_NAS_SITE) return NAS_SEED_BRANDS.map((brand) => ({ slug: brand.slug }));
-    const slugs = new Set((await getBrands()).map((brand) => brand.slug));
+    const [catalogueBrands, sanityProfiles] = await Promise.all([
+      getBrands().catch(() => []),
+      listSanityBrandProfiles().catch(() => []),
+    ]);
+    const slugs = new Set([
+      ...catalogueBrands.map((brand) => brand.slug),
+      ...sanityProfiles.map((profile) => profile.slug),
+    ]);
     return [...slugs].map((slug) => ({ slug }));
   } catch {
     return IS_NAS_SITE ? NAS_SEED_BRANDS.map((brand) => ({ slug: brand.slug })) : [];

@@ -382,14 +382,35 @@ set NEXT_PUBLIC_SANITY_PROJECT_ID=k9hdnqf8
 set NEXT_PUBLIC_SANITY_DATASET=production
 set NEXT_PUBLIC_TECHBOTO_SITE=
 set TECHBOTO_SITE=
+rmdir /s /q .next
 npm run build
-node scripts\generate-static-assets.mjs --require-catalogue
 ```
 
-Expected: `--require-catalogue` exits 0 only with actual product,
-brand and category detail pages prerendered, every HTML valid
+Deleting `.next` first is required: empty Sanity/Supabase fetch
+results cache for 30 days and caused blog=0 on 2026-12-27.
+Detailed catalogue is Supabase UNION Sanity profiles (products
+58 Supabase-only vs 1,534 detailed); static params now union both.
+Brand/category listings read searchParams behind Suspense, so
+their prerendered HTML is an incomplete shell: capture complete
+bare page-1 HTML from the local production server instead.
+Functional query variants (?page/?sort/?type) still fall through
+static-first to vinext, preserving pagination/sort/filter.
+
+Window 1 (leave running):
+```cmd
+npm run start
+```
+Window 2 (same folder, same env vars set again):
+```cmd
+node scripts\generate-static-assets.mjs --require-catalogue --from-server=http://localhost:3000
+```
+Then Ctrl+C window 1.
+
+Expected Smart Home counts approx: products 1534, brands 100,
+categories 1, blog 16, other 18. `--require-catalogue` exits 0
+only with product/brand/category/blog generated, every HTML valid
 title/H1, chunks/local images resolving, incomplete shells
-rejected, manifest written. Record the counts. If it fails, stop;
+rejected, manifest written. Record counts. If it fails, stop;
 do not enable static-first for catalogue routes.
 
 Then build and deploy ONLY the preview Worker:

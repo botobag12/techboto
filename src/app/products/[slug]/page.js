@@ -38,6 +38,7 @@ import DirectoryProfileSections from "@/components/directory/DirectoryProfileSec
 import SanityProductProfilePage from "@/components/directory/SanityProductProfilePage";
 import { sanityImageUrl } from "@/lib/sanity/images";
 import { getSanityDirectoryProfile } from "@/lib/directory/profile";
+import { listSanityProductProfiles } from "@/lib/directory/service";
 
 // Public pages are static with revalidation (ARCHITECTURE.md §4);
 // on-demand revalidation on admin publish arrives in Phase 4.
@@ -70,7 +71,18 @@ const SOURCE_TYPE_LABELS = {
 export async function generateStaticParams() {
   try {
     if (IS_NAS_SITE) return NAS_SEED_PRODUCTS.map((product) => ({ slug: product.slug }));
-    const slugs = new Set(await getPublishedProductSlugs());
+    // Detailed catalogue is Supabase UNION Sanity productProfiles.
+    // Supabase-only params prerendered 58 of 1,534 Smart Home
+    // products (2026-12-27); Sanity-only detailed profiles are real
+    // indexable product pages and must prerender too.
+    const [catalogueSlugs, sanityProfiles] = await Promise.all([
+      getPublishedProductSlugs().catch(() => []),
+      listSanityProductProfiles().catch(() => []),
+    ]);
+    const slugs = new Set([
+      ...catalogueSlugs,
+      ...sanityProfiles.map((profile) => profile.slug),
+    ]);
     return [...slugs].map((slug) => ({ slug }));
   } catch {
     return IS_NAS_SITE ? NAS_SEED_PRODUCTS.map((product) => ({ slug: product.slug })) : [];
@@ -114,7 +126,7 @@ export async function generateMetadata({ params }) {
           description,
           url: `/products/${slug}`,
           type: "website",
-          images: [{ url: imageUrl || DEFAULT_OG_IMAGE }],
+          images: [imageUrl ? { url: imageUrl } : DEFAULT_OG_IMAGE],
         },
       };
     }
