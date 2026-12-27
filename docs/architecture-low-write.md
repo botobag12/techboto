@@ -201,3 +201,136 @@ Low-write branch production deployment only after preview
 verification report (deploy-machine vinext build, catalogue
 generation with `--require-catalogue`, preview script pass,
 hydration check) and separate approval.
+
+## Remaining engineering / preview verification (2026-12-27 follow-up)
+
+Authorised scope: engineering, testing and preview only. No
+production low-write deployment. Fix2 deployment/measurement
+remains separate and uncombined.
+
+### Vinext build now verified in VM
+
+`npm ci` installed the locked dependency tree including vinext
+(previous "vinext absent" blocker was an incomplete
+node_modules). `npm run build:vinext` passes. Route table shows
+detail ISR 7776000s (90d), listings/home/blog/sitemap 2592000s
+(30d), search/compare dynamic, APIs lambda.
+
+### Critical defect found and fixed: chunk incompatibility
+
+Next.js prerendered HTML references `/_next/static/chunks/*`
+files that vinext does not emit (different names/paths), and
+vinext forbids a `public/_next` folder. Static-first pages would
+have been unstyled and never hydrated. Fix: generation rewrites
+references to `/__static-chunks/*`, copies the exact referenced
+CSS/JS into `public/__static-chunks/` (gitignored), and the
+Worker serves that prefix from Workers Static Assets with
+immutable caching (`tryStaticChunk`, traversal rejected, test
+added). Generation must run BEFORE the vinext build so assets
+are bundled. Verified: every chunk referenced by
+`/__static/about.html` exists in
+`.cloudflare/output/.../assets/__static-chunks/`.
+
+### Local preview Worker evidence (not production)
+
+`npm run start:vinext` local preview (missing-secret warning for
+Supabase/Sanity secrets; static/dynamic shell routes still
+served): `/about` 200 `x-techboto-delivery: static-asset`,
+preview `noindex, nofollow` protection applied. Preview script
+passed all routes `/, /products, /brands, /categories, /blog,
+/compatibility, /about` static-asset 200, 10-13 assets checked
+per page, RSC 307 / prefetch 204 / authenticated 200 /
+functional-query 404 / search 200 / API 200 all vinext/edge
+never static, missing product genuine 404. Dynamic checks:
+search/compare/compatibility/auth-login 200, admin 307,
+sitemap/robots 200, missing product 404. Playwright Chromium
+hydration: `/, /about, /products, /compatibility` 200, H1 and
+36-49 links present, zero console/page errors.
+
+SEO baseline versus production (title/canonical/OG/H1/JSON-LD
+count) identical for `/, /products, /brands, /categories, /blog,
+/about`. Robots differ only by intentional preview noindex
+protection; production baseline is index/follow. The preview
+script `--baseline` therefore reports robots drift on preview
+hosts by design; compare other fields or run baseline against a
+production-host deployment.
+
+### Catalogue generation blocker (exact)
+
+`--require-catalogue` correctly fails in this VM:
+`NEXT_PUBLIC_SUPABASE_URL / NEXT_PUBLIC_SUPABASE_ANON_KEY not
+set`. The Supabase connector credential must not be extracted
+into build environment variables, and no `.env.local` exists
+here. Prerendered counts remain products=0, brands=0,
+categories=1 (rejected missing H1), blog=0, other=18; 18 shell
+assets, 800 KiB, 16 copied chunks, 864 KiB. No invented records,
+no seed fallback treated as catalogue. Real product/brand/
+category static generation requires Rahat's deploy machine with
+Supabase/Sanity configuration.
+
+Incremental/version proof locally: `--only=/about
+--version=testv1` copied exactly 1 asset into the version tree;
+`--only=/products/definitely-missing-xyz` removed/no-op stale
+asset handling without regenerating others. One-product update
+path remains: update Supabase, rebuild/prerender, `--only` the
+product plus affected brand/category routes, redeploy assets or
+bump `TECHBOTO_STATIC_VERSION`.
+
+### Comparison: current vs fix2 vs low-write
+
+| Measure | Current production (measured 27 Dec) | fix2 (expected, unmeasured) | Low-write (expected/local) |
+|---|---|---|---|
+| DO rows written/day | 110.44k, over 100k limit | Target <20k combined | Near-zero stable static routes; dynamic only |
+| DO requests | 17.11k | Reduced by edge/canonical/HEAD/scanner | Further reduced where static assets serve |
+| Worker requests | 25,475 | Similar traffic, fewer renders | Static HTML/chunks asset-served; Worker still entrypoint |
+| Error rate | pilot 17.6%, NAS 5.0%, 0% 5xx | Handled 503/logging; measure | Prefetch/static bypass; measure |
+| Static delivery % | 0% static-first | 0% static-first | Local shell routes 100% static-asset in preview script; catalogue % unknown until generation |
+| Remaining runtime | vinext Response Store all public routes | vinext + edge cache | Search/compare/compatibility/API/admin/auth/revalidation |
+
+Expected is not measured. Fix2 two-day analytics and low-write
+preview/production analytics remain required.
+
+### Owner run sheet (deploy machine, preview only)
+
+Windows CMD, TechBoto repo folder. Do not deploy low-write to
+production. Preview Worker name/host must be clearly
+non-production; stop and paste exact error on any failure.
+
+```cmd
+git status
+git fetch origin
+git checkout architecture-low-write-2026-12-27
+git pull origin architecture-low-write-2026-12-27
+npm ci
+npm test
+set NEXT_PUBLIC_SUPABASE_URL=https://idbwlliiqnodtncugobg.supabase.co
+set NEXT_PUBLIC_SUPABASE_ANON_KEY=<paste anon key locally, never in chat>
+set NEXT_PUBLIC_SANITY_PROJECT_ID=k9hdnqf8
+set NEXT_PUBLIC_SANITY_DATASET=production
+npm run build
+node scripts\generate-static-assets.mjs --require-catalogue
+npm run build:vinext
+npm run start:vinext -- --port 4173 --host 127.0.0.1
+```
+
+In a second CMD window:
+
+```cmd
+node scripts\verify-static-preview.mjs --base=http://127.0.0.1:4173
+```
+
+Expected: `--require-catalogue` passes only if product, brand
+and category detail pages actually prerender; preview script
+passes; hydration checked in browser; then report before any
+production approval. Cloudflare preview Worker deployment
+requires Rahat's Cloudflare auth and a non-production Worker
+name; not attempted from VM.
+
+### Recommendation
+
+Fix2 deploy once after reset, measure 28-29 Dec separately.
+Low-write branch is preview-proven locally for shell routes and
+chunk/hydration compatibility, but catalogue static generation
+and Cloudflare preview Worker remain blocked on deploy-machine
+secrets/auth. No production low-write deployment until that
+preview report and separate approval.

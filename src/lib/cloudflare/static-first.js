@@ -123,3 +123,34 @@ export async function tryStaticFirst(request, env) {
     headers,
   });
 }
+
+/**
+ * Serve a copied Next.js chunk for static-first HTML. Generation
+ * rewrites /_next/static/* references to /__static-chunks/* because
+ * vinext emits different chunk names and forbids public/_next.
+ * @param {Request} request
+ * @param {object} env Worker bindings (ASSETS).
+ * @returns {Promise<Response|null>}
+ */
+export async function tryStaticChunk(request, env) {
+  if (!env?.ASSETS?.fetch) return null;
+  if (request.method !== "GET" && request.method !== "HEAD") return null;
+  const url = new URL(request.url);
+  if (!url.pathname.startsWith("/__static-chunks/")) return null;
+  if (/%2f|%5c|\.\./i.test(url.pathname)) return null;
+  let asset;
+  try {
+    asset = await env.ASSETS.fetch(new Request(url, { method: "GET" }));
+  } catch {
+    return null;
+  }
+  if (!asset || asset.status !== 200) return null;
+  const headers = new Headers(asset.headers);
+  headers.set("cache-control", "public, max-age=31536000, immutable");
+  headers.set("x-techboto-delivery", "static-chunk");
+  headers.delete("set-cookie");
+  return new Response(request.method === "HEAD" ? null : asset.body, {
+    status: 200,
+    headers,
+  });
+}

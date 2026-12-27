@@ -3,7 +3,7 @@
  * against a preview (or local) base URL; never defaults to
  * production. Proves, per route: status, delivery layer, SEO
  * output (title/canonical/robots/OG/H1/JSON-LD), that every
- * referenced /_next/static chunk and local image resolves, and
+ * referenced static chunk and local image resolves, and
  * that RSC/prefetch/authenticated/dynamic requests are NOT served
  * the static asset. With --baseline, SEO fields are compared
  * against another base (e.g. current production) and any drift
@@ -81,7 +81,7 @@ for (const route of routes) {
   // this is the CSS/JS chunk-path and image-loading proof.
   const refs = [...new Set(
     [...text.matchAll(/(?:src|href)="(\/[^"#?]+)"/g)].map((m) => m[1])
-      .filter((r) => r.startsWith("/_next/static/") || /\.(?:png|jpe?g|webp|avif|svg|css|js)$/i.test(r)),
+      .filter((r) => r.startsWith("/__static-chunks/") || /\.(?:png|jpe?g|webp|avif|svg|css|js)$/i.test(r)),
   )];
   for (const ref of refs) {
     const head = await fetch(new URL(ref, base), { method: "HEAD", redirect: "manual" });

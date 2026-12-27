@@ -124,7 +124,7 @@ async function validateHtml(rel) {
   const externalImages = [...new Set(
     [...html.matchAll(/src="(https?:\/\/[^"]+)"/g)].map((m) => m[1]),
   )].length;
-  return { html, problems, chunks: chunks.length, internalLinks, externalImages };
+  return { html, problems, chunks: chunks.length, chunkRefs: chunks, internalLinks, externalImages };
 }
 
 try {
@@ -197,19 +197,33 @@ for (const route of targets) {
     if (only) console.log(`removed stale asset ${route} (no prerendered source)`);
     continue;
   }
-  const { html, problems, chunks, internalLinks, externalImages } = await validateHtml(rel);
+  const { html, problems, chunks, chunkRefs, internalLinks, externalImages } = await validateHtml(rel);
   if (problems.length) {
     failures.push(`${route}: ${problems.join("; ")}`);
     continue;
   }
   await mkdir(path.dirname(to), { recursive: true });
-  await cp(path.join(sourceRoot, rel), to);
+  // Critical compatibility: Next.js prerendered HTML references
+  // /_next/static/chunks/* files that vinext does NOT emit (its own
+  // chunks have different names/paths), and vinext forbids a
+  // public/_next folder. Rewrite references to /__static-chunks/*
+  // and copy the exact referenced CSS/JS there for Workers Static
+  // Assets. Without this, static pages would be unstyled and never
+  // hydrate. Only asset URLs change; SEO content is untouched.
+  const rewritten = html.split("/_next/static/").join("/__static-chunks/");
+  await writeFile(to, rewritten);
+  for (const chunk of chunkRefs) {
+    const from = path.join(staticRoot, chunk.replace("/_next/static/", ""));
+    const dest = path.join(publicRoot, "__static-chunks", chunk.replace("/_next/static/", ""));
+    await mkdir(path.dirname(dest), { recursive: true });
+    await cp(from, dest);
+  }
   const size = (await stat(to)).size;
   bytes += size;
   copied += 1;
   manifest.routes[route] = {
     asset: `/${path.relative(publicRoot, to).split(path.sep).join("/")}`,
-    sha256: createHash("sha256").update(html).digest("hex"),
+    sha256: createHash("sha256").update(rewritten).digest("hex"),
     bytes: size,
     chunks,
     internalLinks: internalLinks.length,
@@ -228,4 +242,4 @@ if (failures.length) {
   console.error(`Validation failures (not copied):\n${failures.join("\n")}`);
   process.exit(1);
 }
-console.log("Note: HTML references /_next/static/* chunks; verify those assets exist in the deployed Worker (preview) before enabling static-first in production.");
+console.log("Referenced chunks rewritten to /__static-chunks/* and copied for Workers Static Assets; run generation BEFORE the vinext build so assets are bundled.");

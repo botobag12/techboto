@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import {
   isStaticFirstEligible,
   staticAssetPath,
+  tryStaticChunk,
   tryStaticFirst,
 } from "../src/lib/cloudflare/static-first.js";
 import { withPublicEdgeCache } from "../src/lib/cloudflare/public-edge-cache.js";
@@ -127,4 +128,18 @@ test("versioned static assets and short freshness TTL", async () => {
   );
   assert.equal(head.status, 200);
   assert.equal(await head.text(), "");
+});
+
+test("static chunks serve from assets, traversal rejected", async () => {
+  const env = { ASSETS: { async fetch(req) {
+    return new URL(req.url).pathname === "/__static-chunks/chunks/app.js"
+      ? new Response("js", { status: 200, headers: { "content-type": "text/javascript" } })
+      : new Response("no", { status: 404 });
+  } } };
+  const hit = await tryStaticChunk(new Request("https://www.techboto.com/__static-chunks/chunks/app.js"), env);
+  assert.equal(hit.status, 200);
+  assert.equal(hit.headers.get("x-techboto-delivery"), "static-chunk");
+  assert.match(hit.headers.get("cache-control"), /immutable/);
+  assert.equal(await tryStaticChunk(new Request("https://www.techboto.com/__static-chunks/../secret"), env), null);
+  assert.equal(await tryStaticChunk(new Request("https://www.techboto.com/products/x"), env), null);
 });
