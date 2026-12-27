@@ -33,7 +33,8 @@ const TRACKING_PARAMS = new Set([
 /**
  * Query params that can change a public API response. Everything
  * else (utm_*, click ids, crawler junk) is dropped from the cache
- * key and from the request handed to vinext. */
+ * key and from the request handed to vinext.
+ */
 const MEANINGFUL_PARAMS = new Set([
   "q", "page", "perPage", "type", "sort", "brand", "protocol",
   "ecosystem", "price", "availability", "tier", "limit", "offset",
@@ -54,12 +55,36 @@ const MEANINGFUL_PARAMS = new Set([
  * @returns {Set<string>} Param names allowed in the key.
  */
 function pageParamsFor(pathname) {
-  if (pathname === "/search") return new Set(["q"]);
+  if (pathname === "/search") return new Set(["q", "page"]);
   if (/^\/categories\/[^/]+$/.test(pathname)) return new Set(["type", "sort", "page"]);
   if (/^\/brands\/[^/]+$/.test(pathname) && !pathname.startsWith("/brands/basic/")) {
     return new Set(["page"]);
   }
   return new Set();
+}
+
+/**
+ * Scanner paths that must never reach vinext (WordPress/PHP probes
+ * etc.): each such render costs Worker CPU and can mint cache
+ * entries / Durable Object rows for content that does not exist.
+ * @param {string} pathname
+ * @returns {boolean}
+ */
+export function isScannerPath(pathname) {
+  return (
+    /\.(?:php|asp|aspx|jsp|cgi|sql|zip|bak|log|yml|yaml|ini|conf)$/i.test(pathname) ||
+    pathname.startsWith("/wp-") ||
+    pathname === "/xmlrpc.php" ||
+    pathname.startsWith("/.env") ||
+    pathname.startsWith("/.git") ||
+    pathname.startsWith("/.svn") ||
+    pathname.startsWith("/.aws") ||
+    pathname.startsWith("/vendor/") ||
+    pathname.startsWith("/cgi-bin/") ||
+    pathname.startsWith("/actuator") ||
+    pathname === "/phpmyadmin" ||
+    pathname.startsWith("/phpmyadmin/")
+  );
 }
 
 const PRIVATE_PREFIXES = [
@@ -146,32 +171,19 @@ export function publicEdgeCacheKey(request) {
 }
 
 /**
- * Serve a public GET from the edge cache when possible; otherwise
- * render through the handler with a canonicalised URL (so vinext's
- * own cache key is canonical too) and store the response at the
- * edge. Non-cacheable requests pass through untouched.
- * @param {Request} request
+ * Render one canonical request and store cacheable responses.
+ * @param {string} key Canonical cache key.
+ * @param {Request} request Original request (headers/pathname).
  * @param {object|undefined} ctx Worker execution context.
  * @param {(request: Request) => Promise<Response>} handler
- * @returns {Promise<Response>}
+ * @returns {Promise<Response>} Master response; callers clone it.
  */
-export async function withPublicEdgeCache(request, ctx, handler) {
-  if (!isPublicEdgeCacheable(request) || typeof caches === "undefined") {
-    return handler(request);
-  }
-  const key = publicEdgeCacheKey(request);
-  const cache = caches.default;
-  const isHead = request.method === "HEAD";
-  const cached = await cache.match(key);
-  if (cached) {
-    const hit = new Response(isHead ? null : cached.body, cached);
-    hit.headers.set("x-techboto-edge-cache", "HIT");
-    return hit;
-  }
+async function renderAndStore(key, request, ctx, handler) {
   // Render as GET even for HEAD so the stored entry serves both.
   const canonical = new Request(key, {
     method: "GET",
     headers: request.headers,
+    signal: request.signal,
   });
   const response = await handler(canonical);
   if (response.headers.has("set-cookie")) return response;
@@ -191,15 +203,50 @@ export async function withPublicEdgeCache(request, ctx, handler) {
       : `public, max-age=60, s-maxage=${ttl}, stale-while-revalidate=${7 * DAY}`,
   );
   stored.headers.delete("set-cookie");
-  const put = cache.put(key, stored.clone());
+  stored.headers.set("x-techboto-edge-cache", "MISS");
+  const put = caches.default.put(key, stored.clone());
   if (ctx?.waitUntil) ctx.waitUntil(put.catch(() => {}));
   else await put.catch(() => {});
-  stored.headers.set("x-techboto-edge-cache", "MISS");
+  return stored;
+}
+
+/**
+ * Serve a public GET from the edge cache when possible; otherwise
+ * render through the handler with a canonicalised URL (so vinext's
+ * own cache key is canonical too), and store the response at the edge. Non-cacheable requests pass
+ * through untouched.
+ * @param {Request} request
+ * @param {object|undefined} ctx Worker execution context.
+ * @param {(request: Request) => Promise<Response>} handler
+ * @returns {Promise<Response>}
+ */
+export async function withPublicEdgeCache(request, ctx, handler) {
+  if (!isPublicEdgeCacheable(request) || typeof caches === "undefined") {
+    return handler(request);
+  }
+  const key = publicEdgeCacheKey(request);
+  const isHead = request.method === "HEAD";
+  let cached;
+  try {
+    cached = await caches.default.match(key);
+  } catch {
+    cached = undefined; // edge cache failure must not 500 the page
+  }
+  if (cached) {
+    const hit = new Response(isHead ? null : cached.body, cached);
+    hit.headers.set("x-techboto-edge-cache", "HIT");
+    return hit;
+  }
+  // No single-flight sharing across requests: Cloudflare forbids
+  // performing I/O on behalf of a different request, so a shared
+  // render promise/body can itself throw uncaught errors. Per-colo
+  // edge entries + Tiered Cache are the safe deduplication layers.
+  const master = await renderAndStore(key, request, ctx, handler);
   if (isHead) {
     return new Response(null, {
-      status: stored.status,
-      headers: stored.headers,
+      status: master.status,
+      headers: master.headers,
     });
   }
-  return stored;
+  return master.clone();
 }

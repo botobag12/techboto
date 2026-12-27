@@ -94,7 +94,12 @@ export async function proxy(request) {
   // Reads (and refreshes, when needed) the session so the response
   // carries fresh cookies. The result is intentionally unused: the
   // guard in the admin layout decides access.
-  await supabase.auth.getUser();
+  try {
+    await supabase.auth.getUser();
+  } catch {
+    // Session refresh failure must not 500 admin/auth; the admin
+    // layout guard still decides access on the next check.
+  }
 
   return supabaseResponse;
 }

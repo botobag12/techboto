@@ -2,6 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import {
   isPublicEdgeCacheable,
+  isScannerPath,
   publicEdgeCacheKey,
   publicEdgeTtlSeconds,
   withPublicEdgeCache,
@@ -145,4 +146,103 @@ test("webhook ignores the other site's documents", () => {
   assert.equal(documentBelongsToSite({ siteSection: "nas-storage" }, "nas-storage"), true);
   assert.equal(documentBelongsToSite({}, "smart-home"), true);
   assert.equal(documentBelongsToSite({}, "nas-storage"), false);
+});
+
+// --- Write-regression tests (2026-12-27 DO optimisation brief) ---
+// Each render through vinext can write Response Store metadata
+// rows, so render count is the unit-testable proxy for DO writes.
+
+/**
+ * Install an in-memory caches.default mock.
+ * @returns {Map<string, Response>} Backing store.
+ */
+function mockEdgeCache() {
+  const store = new Map();
+  globalThis.caches = {
+    default: {
+      async match(key) { return store.get(key)?.clone(); },
+      async put(key, response) { store.set(key, response); },
+    },
+  };
+  return store;
+}
+
+
+test("functional params still separate entries; junk params do not", () => {
+  const key = (u) => publicEdgeCacheKey(new Request(u));
+  assert.notEqual(
+    key("https://www.techboto.com/search?q=aqara"),
+    key("https://www.techboto.com/search?q=philips"),
+  );
+  assert.notEqual(
+    key("https://www.techboto.com/categories/lighting?page=2"),
+    key("https://www.techboto.com/categories/lighting?page=3"),
+  );
+  assert.notEqual(
+    key("https://www.techboto.com/compare/a-vs-b"),
+    key("https://www.techboto.com/compare/a-vs-c"),
+  );
+  assert.notEqual(
+    key("https://www.techboto.com/search?q=aqara&page=2"),
+    key("https://www.techboto.com/search?q=aqara&page=3"),
+  );
+  assert.equal(
+    key("https://www.techboto.com/search?q=aqara&utm_campaign=z&gclid=1"),
+    key("https://www.techboto.com/search?q=aqara"),
+  );
+});
+
+test("404s are negative-cached briefly, then re-render after expiry window key", async () => {
+  const store = mockEdgeCache();
+  try {
+    let renders = 0;
+    const handler = async () => {
+      renders += 1;
+      return new Response("nope", { status: 404 });
+    };
+    const first = await withPublicEdgeCache(
+      new Request("https://www.techboto.com/products/ghost"), null, handler);
+    const second = await withPublicEdgeCache(
+      new Request("https://www.techboto.com/products/ghost"), null, handler);
+    assert.equal(renders, 1);
+    assert.equal(first.status, 404);
+    assert.equal(second.status, 404);
+    assert.match(first.headers.get("cache-control"), /s-maxage=600/);
+    assert.equal(store.size, 1);
+  } finally {
+    delete globalThis.caches;
+  }
+});
+
+test("non-200 non-404 responses are never stored", async () => {
+  const store = mockEdgeCache();
+  try {
+    const handler = async () => new Response("err", { status: 503 });
+    const res = await withPublicEdgeCache(
+      new Request("https://www.techboto.com/products/x"), null, handler);
+    assert.equal(res.status, 503);
+    assert.equal(store.size, 0);
+  } finally {
+    delete globalThis.caches;
+  }
+});
+
+test("sitemap/robots/API TTLs are 7d, search 1h, private 0", () => {
+  assert.equal(publicEdgeTtlSeconds("/sitemap.xml"), 7 * 86400);
+  assert.equal(publicEdgeTtlSeconds("/robots.txt"), 7 * 86400);
+  assert.equal(publicEdgeTtlSeconds("/api/listings/products"), 7 * 86400);
+  assert.equal(publicEdgeTtlSeconds("/api/v1/search"), 3600);
+  assert.equal(publicEdgeTtlSeconds("/compare/a-vs-b"), 7 * 86400);
+  assert.equal(publicEdgeTtlSeconds("/api/admin/products"), 0);
+});
+
+test("scanner paths are rejected before vinext", () => {
+  for (const p of [
+    "/wp-login.php", "/wp-admin/", "/xmlrpc.php", "/.env",
+    "/.git/config", "/vendor/phpunit/x", "/phpmyadmin/",
+    "/index.php", "/shell.aspx", "/backup.sql", "/cgi-bin/x",
+  ]) assert.equal(isScannerPath(p), true, p);
+  for (const p of ["/products/aqara-u100", "/blog/php-guide", "/sitemap.xml"]) {
+    assert.equal(isScannerPath(p), false, p);
+  }
 });

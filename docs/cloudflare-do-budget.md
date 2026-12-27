@@ -107,3 +107,109 @@ dashboard (zone-level, reduces per-colo misses; owner action).
 If rows still exceed the free tier on a normal single-deploy day,
 Workers Paid ($5, already in the owner's $25 hosting budget) is
 the remaining lever — owner approval required.
+
+## Pre-deployment repair pass 2026-12-27 (fix2 + single-flight)
+
+Added on top of 2de479d, same branch, no unrelated refactor:
+
+- Single-flight sharing was evaluated and REJECTED: Cloudflare
+  forbids performing I/O on behalf of a different request, so a
+  shared render promise/body across concurrent requests can itself
+  throw uncaught errors. Per-colo edge entries plus Tiered Cache
+  (owner dashboard decision) are the safe deduplication layers.
+  Canonical requests now pass `request.signal` so client
+  disconnects cancel renders instead of completing DO writes
+  into dead streams.
+- Scanner-path rejection extracted to `isScannerPath` (adds
+  `/.git`, `/vendor/`, `/phpmyadmin`) with unit tests.
+- Edge-cache `match` failure no longer 500s the page.
+- Worker entrypoint catches handler exceptions, logs one
+  structured JSON line (`worker_uncaught`, method, pathname,
+  host, colo, error name/message; never query/cookies) for
+  Workers Logs, and returns handled 503 + Retry-After with
+  `no-store` instead of an uncaught exception. `ctx.waitUntil`
+  is wrapped so vinext background regeneration/cache-store
+  rejections log as `worker_background` instead of invisible
+  uncaught exceptions. Method gate: non-GET/HEAD only for
+  `/api/*`, `/admin`, `/auth`. Proxy session refresh failure no
+  longer throws. Exception routes become identifiable without
+  paid observability; errors are logged, not hidden.
+- Write-regression tests: render count is the proxy for DO
+  writes. Tracking variants, functional-param
+  separation, negative caching, non-200 non-storage, TTL table,
+  scanner paths, HEAD, RSC separation, webhook narrowness.
+
+Known limitation, stated plainly: Sanity webhook invalidation
+purges vinext/Response Store paths (max 4) but cannot purge
+`caches.default` entries in other colos. Edge entries therefore
+serve until their TTL (detail 30d, listings/API/sitemap 7d,
+search 1h) with stale-while-revalidate. Publishing freshness at
+the edge is bounded by TTL, not instant. Shortening TTLs trades
+freshness against DO writes; owner decision after measurement.
+
+## Monitoring thresholds (combined both Workers, per UTC day)
+
+| Rows written/day | Status |
+|---|---|
+| Under 10k | Excellent |
+| 10k-20k | Acceptable target |
+| 20k-30k | Investigate |
+| 30k-50k | Serious warning |
+| Above 50k | Critical |
+| Above 80k | Emergency investigation |
+
+Record daily from Cloudflare dashboard (Workers > Durable
+Objects, and each Worker's Metrics): rows written/read, DO
+requests, duration, Worker requests, error rate, uncaught
+exceptions, per Worker and combined. Cache hit ratio: sample
+`x-techboto-edge-cache` header on representative URLs; true
+ratio needs dashboard Cache analytics if available. No paid
+observability without owner approval.
+
+## One-deploy run sheet (after 2026-12-28 00:00 UTC reset)
+
+Windows CMD, from the TechBoto repo folder. One deploy of both
+Workers, then no further production deploys for two measurement
+days unless emergency. Rollback point: main 8776a98 / previous
+Worker versions in Cloudflare dashboard (Workers > techboto-pilot
+/ techboto-nas > Deployments > rollback).
+
+```cmd
+git status
+git fetch origin
+git checkout cloudflare-do-fix2-2026-12-27
+git pull origin cloudflare-do-fix2-2026-12-27
+npm install
+npm test
+set NEXT_PUBLIC_TECHBOTO_SITE=
+set TECHBOTO_SITE=
+npm run deploy:vinext
+set NEXT_PUBLIC_TECHBOTO_SITE=nas-storage
+set TECHBOTO_SITE=nas-storage
+npm run deploy:vinext
+set NEXT_PUBLIC_TECHBOTO_SITE=
+set TECHBOTO_SITE=
+```
+
+Stop and paste the exact error if: git status shows local
+changes, tests fail, or either deploy errors. Do not re-run a
+failed deploy repeatedly; one retry maximum after reading the
+error. After deploy, minimal live checks only (homepage, one
+product, sitemap on each host; expect 200 and
+`x-techboto-edge-cache` MISS then HIT on repeat).
+
+## Two-day measurement plan
+
+- Day 1 (28 Dec UTC, deploy day): record baseline table fields
+  at end of UTC day. Deploy-day regeneration is expected; this
+  day proves the ceiling, not steady state.
+- Day 2 (29 Dec UTC, no deploy, no bulk publish): steady-state
+  verdict day. Target under 20k rows written combined.
+- Compare with 27 Dec baseline (110.44k written, 123.56k read,
+  17.11k DO requests, 132 GB-sec, 25,475 Worker requests;
+  pilot 17.6% errors / ~7.24k uncaught, NAS 5.0% / ~133).
+  Note baseline was a partial day with old code until ~03:40
+  UTC plus two extra deploys, so comparison is directional.
+- Decision only after Day 2: stay Free, further optimisation,
+  architecture change, or Paid. Paid is not justified by quota
+  exhaustion alone.
