@@ -4,7 +4,7 @@ import EditorialCard from "@/components/sanity/EditorialCard";
 import { SITE } from "@/lib/site-config";
 import { getPublishedBlogPosts } from "@/lib/sanity/blog";
 export const metadata={title:`${SITE.name} Blog`,description:`${SITE.fullName} blog: detailed brand and product articles — how to choose, why to choose, why not to choose, features, compatibility and our recommendation.`,alternates:{canonical:"/blog"}};
-export const revalidate = 86400;
+export const revalidate = 604800; // 7d, see public-edge-cache.js incident note
 /** Blog listing. Empty until first researched, approved Smart Home article publishes in Sanity. @returns {Promise<import("react").ReactElement>} */
 export default async function BlogPage(){
  const posts=await getPublishedBlogPosts();

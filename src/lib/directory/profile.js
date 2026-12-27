@@ -18,7 +18,7 @@ export async function getSanityDirectoryProfile(entityType, slug) {
     const builder =
       entityType === "brand" ? buildBrandProfileQuery : buildProductProfileQuery;
     const { query, params } = builder(slug);
-    return (await getSanityClient().fetch(query, params, { next: { revalidate: 86400 } })) ?? null;
+    return (await getSanityClient().fetch(query, params, { next: { revalidate: 604800 } })) ?? null;
   } catch {
     return null;
   }

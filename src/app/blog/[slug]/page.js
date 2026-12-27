@@ -6,7 +6,7 @@ import { getPublishedBlogPost, getPublishedBlogPosts } from "@/lib/sanity/blog";
 import { sanityImageUrl } from "@/lib/sanity/images";
 import { formatPublishedDate, postCategoryLabel } from "@/lib/sanity/urls";
 
-export const revalidate = 86400;
+export const revalidate = 604800; // 7d, see public-edge-cache.js incident note
 export async function generateStaticParams() {
   const posts = await getPublishedBlogPosts();
   return posts.map((post) => ({ slug: post.slug }));

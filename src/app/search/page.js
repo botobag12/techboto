@@ -17,6 +17,7 @@ import { searchQuerySchema } from "@/lib/utils/validation";
 // pages, and indexing them would create the low-value pages the SEO
 // plan (PROJECT_REQUIREMENTS.md §14) explicitly avoids. They are
 // still followed, so crawlers reach the products they list.
+export const dynamic = "force-dynamic"; // query variants must not mint Response Store entries; edge cache covers repeats
 export const metadata = {
   title: "Search",
   description:

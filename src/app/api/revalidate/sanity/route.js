@@ -1,6 +1,10 @@
 import { timingSafeEqual } from "node:crypto";
 import { revalidatePath, revalidateTag } from "next/cache";
-import { revalidationTargets } from "@/lib/sanity/revalidate-paths";
+import {
+  documentBelongsToSite,
+  revalidationTargets,
+  revalidatesDirectoryDatasets,
+} from "@/lib/sanity/revalidate-paths";
 import { SITE } from "@/lib/site-config";
 
 export const dynamic = "force-dynamic";
@@ -29,14 +33,24 @@ export async function POST(request) {
   }
   let doc = {};
   try { doc = await request.json(); } catch { doc = {}; }
+  // Both Workers receive every webhook from the shared Sanity
+  // project; ignore documents belonging to the other site so a
+  // NAS publish never invalidates Smart Home (and vice versa).
+  if (!documentBelongsToSite(doc, SITE.key)) {
+    return Response.json({ ok: true, revalidated: [], skipped: "other-site" });
+  }
   const targets = revalidationTargets(doc);
   for (const t of targets) revalidatePath(t.path, t.type);
-  // Merged listing/compatibility datasets live in the data cache
-  // under these tags; a publish marks them stale (SWR) alongside
-  // the page paths so filtered views refresh too.
-  revalidateTag(`${SITE.cachePrefix}-directory-listings`, "max");
-  revalidateTag(`${SITE.cachePrefix}-compatibility-products`, "max");
-  revalidateTag("directory-listings", "max");
-  revalidateTag("compatibility-products", "max");
+  // Only directory documents feed the merged listing/compatibility
+  // datasets; a blog publish must not stale them (each stale
+  // dataset a crawler refreshes rewrites Durable Object rows).
+  if (revalidatesDirectoryDatasets(doc)) {
+    revalidateTag(`${SITE.cachePrefix}-directory-listings`, "max");
+    revalidateTag(`${SITE.cachePrefix}-compatibility-products`, "max");
+    if (SITE.key === "smart-home") {
+      revalidateTag("directory-listings", "max");
+      revalidateTag("compatibility-products", "max");
+    }
+  }
   return Response.json({ ok: true, revalidated: targets.map((t) => t.path) });
 }

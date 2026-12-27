@@ -6,7 +6,9 @@ import { withSanityWebhookGuard } from "../src/lib/cloudflare/sanity-webhook-gua
 
 test("post publish revalidates blog listing, detail, sitemap, homepage", () => {
   const paths = revalidationTargets({ _type: "post", slug: { current: "x" } }).map(t => t.path);
-  for (const p of ["/", "/blog", "/blog/[slug]", "/blog/x", "/sitemap.xml", "/brands", "/products"]) assert.ok(paths.includes(p), p);
+  for (const p of ["/", "/blog", "/blog/x", "/sitemap.xml"]) assert.ok(paths.includes(p), p);
+  assert.ok(!paths.includes("/blog/[slug]"), "no page-wide purge");
+  assert.ok(!paths.includes("/products"), "blog publish must not stale listings");
 });
 test("brand/product profiles revalidate their listings and details", () => {
   assert.ok(revalidationTargets({ _type: "brandProfile", slug: "aqara" }).some(t => t.path === "/brands/aqara"));

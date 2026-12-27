@@ -210,7 +210,7 @@ function loadListingDatasetsCached(siteKey) {
     () => loadListingDatasetsUncached({ requireComplete: true, siteKey: site.key }),
     [`${site.cachePrefix}-directory-listings-merged-v3`],
     {
-      revalidate: 86400,
+      revalidate: 604800,
       tags: [
         `${site.cachePrefix}-directory-listings`,
         `${site.cachePrefix}-supabase-public`,

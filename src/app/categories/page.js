@@ -13,7 +13,7 @@ import {
   parseListingFilters,
 } from "@/lib/directory/listing-filters";
 
-export const revalidate = 86400;
+export const revalidate = 604800; // 7d, see public-edge-cache.js incident note
 export const metadata = {
   title: `${SITE.name} Categories`,
   description:

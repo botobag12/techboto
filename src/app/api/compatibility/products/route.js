@@ -40,7 +40,7 @@ export async function GET(request) {
       const headers = {
         "Content-Type": "application/json; charset=utf-8",
         "Cache-Control":
-          "public, max-age=86400, s-maxage=86400, stale-while-revalidate=604800",
+          "public, max-age=60, s-maxage=604800, stale-while-revalidate=86400",
         ETag: index.etag,
       };
       if (request.headers.get("if-none-match") === index.etag) {
@@ -61,7 +61,7 @@ export async function GET(request) {
         {
           headers: {
             "Cache-Control":
-              "public, max-age=86400, s-maxage=86400, stale-while-revalidate=3600",
+              "public, max-age=60, s-maxage=604800, stale-while-revalidate=86400",
           },
         },
       );
@@ -85,7 +85,7 @@ export async function GET(request) {
       {
         headers: {
           "Cache-Control":
-            "public, max-age=86400, s-maxage=86400, stale-while-revalidate=3600",
+            "public, max-age=60, s-maxage=604800, stale-while-revalidate=86400",
         },
       },
     );

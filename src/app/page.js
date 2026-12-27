@@ -24,7 +24,7 @@ import { loadListingDatasets } from "@/lib/directory/listing-datasets";
 
 // Public pages are static with revalidation (ARCHITECTURE.md §4);
 // on-demand revalidation on admin publish arrives in Phase 4.
-export const revalidate = 86400;
+export const revalidate = 604800; // 7d, see public-edge-cache.js incident note
 
 export const metadata = {
   alternates: {

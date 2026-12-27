@@ -34,7 +34,11 @@ import { NAS_CATEGORY, NAS_PRODUCT_TYPE, NAS_SPEC_DEFINITIONS, buildNasCompariso
 // sitemap. Public pages are static with revalidation
 // (ARCHITECTURE.md §4); on-demand revalidation on admin publish
 // arrives in Phase 4.
-export const revalidate = 86400;
+// User-generated combinations are unbounded: caching each combo in
+// the Response Store wrote Durable Object rows per visitor combo.
+// Render on demand; repeat views are served by the public edge
+// cache in the Worker (7d TTL), which writes no DO rows.
+export const dynamic = "force-dynamic";
 export const dynamicParams = true;
 
 const COMPARE_ROBOTS = { index: false, follow: true };

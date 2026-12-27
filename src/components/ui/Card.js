@@ -41,6 +41,7 @@ export default function Card({
   if (href) {
     return (
       <Link
+        prefetch={false}
         href={href}
         className={`${classes} group block h-full hover:-translate-y-0.5 hover:border-brand/50 hover:shadow-md`}
       >

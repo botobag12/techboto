@@ -4,7 +4,7 @@ import {
   canonicalRedirectForUrl,
   getRequestHost,
 } from "./lib/seo/indexing.js";
-import { withCompatibilityProductsEdgeCache } from "./lib/cloudflare/public-api-cache.js";
+import { withPublicEdgeCache } from "./lib/cloudflare/public-edge-cache.js";
 import { withSanityWebhookGuard } from "./lib/cloudflare/sanity-webhook-guard.js";
 
 /**
@@ -26,7 +26,7 @@ const worker = {
       return Response.redirect(canonicalRedirect, 301);
     }
     const response = await withSanityWebhookGuard(request, env, (guarded) =>
-      withCompatibilityProductsEdgeCache(guarded, ctx, (cacheRequest) =>
+      withPublicEdgeCache(guarded, ctx, (cacheRequest) =>
         handler.fetch(cacheRequest, env, ctx),
       ),
     );

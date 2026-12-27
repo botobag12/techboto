@@ -23,7 +23,7 @@ import { NAS_SEED_BRANDS, NAS_SEED_PRODUCTS } from "@/lib/nas/catalogue";
 // this file was generated — Google ignores the field site-wide when
 // it is not consistently accurate. Static pages have no stored
 // change date, so they omit it rather than claim a false one.
-export const revalidate = 86400;
+export const revalidate = 604800; // 7d, see public-edge-cache.js incident note
 
 /**
  * @returns {Promise<Array<{ url: string, lastModified?: Date }>>}
@@ -69,7 +69,7 @@ export default async function sitemap() {
     if (IS_NAS_SITE) throw new Error("NAS catalogue only");
     const { query, params } = buildDirectorySitemapQuery();
     sanityDirectory =
-      (await getSanityClient().fetch(query, params, { next: { revalidate: 86400 } })) ?? sanityDirectory;
+      (await getSanityClient().fetch(query, params, { next: { revalidate: 604800 } })) ?? sanityDirectory;
   } catch {
     // Sanity unreachable: catalogue sitemap only, never invented URLs.
   }

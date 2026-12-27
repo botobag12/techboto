@@ -62,6 +62,7 @@ export default function ProductCard({ product, profile = null, brandName: brandN
     // top-right corner; it never navigates to the product page.
     <div className="relative h-full">
       <Link
+        prefetch={false}
         href={`/products/${product.slug}`}
         className="group block h-full rounded-xl border border-line bg-white p-3 shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:border-brand/50 hover:shadow-md"
       >

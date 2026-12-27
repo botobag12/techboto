@@ -24,7 +24,7 @@ export const metadata = {
   },
 };
 
-export const revalidate = 86400;
+export const revalidate = 604800; // 7d, see public-edge-cache.js incident note
 
 /**
  * /compatibility — pick a product, answer a few questions about

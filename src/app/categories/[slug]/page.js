@@ -23,7 +23,7 @@ import { NAS_CATEGORY, NAS_SEED_PRODUCTS, NAS_EVIDENCE_LABEL } from "@/lib/nas/c
 
 // Public pages are static with revalidation (ARCHITECTURE.md §4);
 // on-demand revalidation on admin publish arrives in Phase 4.
-export const revalidate = 86400;
+export const revalidate = 2592000; // 30d: publishing invalidates; daily expiry rewrote the whole catalogue in the DO cache
 export const dynamicParams = true;
 
 const PAGE_SIZE = 12;
