@@ -251,9 +251,11 @@ SEO baseline versus production (title/canonical/OG/H1/JSON-LD
 count) identical for `/, /products, /brands, /categories, /blog,
 /about`. Robots differ only by intentional preview noindex
 protection; production baseline is index/follow. The preview
-script `--baseline` therefore reports robots drift on preview
-hosts by design; compare other fields or run baseline against a
-production-host deployment.
+script `--baseline` accepts stricter preview robots
+(`noindex, nofollow` against production `index, follow` or a
+tool's `noindex, follow`) as protection, not drift, while still
+failing any loosening of baseline restrictions and any drift in
+other SEO fields.
 
 ### Catalogue generation blocker (exact)
 

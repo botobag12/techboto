@@ -7,7 +7,9 @@
  * that RSC/prefetch/authenticated/dynamic requests are NOT served
  * the static asset. With --baseline, SEO fields are compared
  * against another base (e.g. current production) and any drift
- * fails the run.
+ * fails the run, except intentional preview robots tightening:
+ * preview must be noindex and may be stricter than baseline, but
+ * must never loosen a baseline restriction.
  *
  * Usage:
  *   node scripts/verify-static-preview.mjs --base=https://<preview-host>
@@ -15,6 +17,8 @@
  *     --baseline=https://www.techboto.com \
  *     --routes=/,/products,/brands,/categories,/blog,/compatibility
  */
+import { previewRobotsAcceptable } from "./preview-seo-compare.mjs";
+
 const args = process.argv.slice(2);
 const argValue = (name) => {
   const hit = args.find((a) => a.startsWith(`${name}=`));
@@ -92,6 +96,16 @@ for (const route of routes) {
     const other = await get(new URL(route, baseline));
     const otherSeo = seoFields(other.text);
     for (const field of Object.keys(seo)) {
+      if (field === "robots") {
+        // Intentional preview protection: noindex/nofollow on a
+        // preview host is stricter than production index/follow
+        // (or noindex/follow tools) and is not SEO drift. Any
+        // loosening of baseline restrictions still fails.
+        if (!previewRobotsAcceptable(seo.robots, otherSeo.robots)) {
+          fail(`${route} SEO drift robots: preview=${seo.robots} baseline=${otherSeo.robots}`);
+        }
+        continue;
+      }
       // Canonical/OG may legitimately carry the host; compare paths.
       const norm = (v) => (typeof v === "string" ? v.replace(/^https?:\/\/[^/]+/, "") : v);
       if (norm(seo[field]) !== norm(otherSeo[field])) {
