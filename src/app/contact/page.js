@@ -45,7 +45,7 @@ export default function ContactPage() {
 
       <div className="mt-8 grid gap-4 sm:grid-cols-3">
         <a
-          href="mailto:botobag47@gmail.com"
+          href="mailto:rahathussain.projects@gmail.com"
           aria-label="Email TechBoto"
           className="flex flex-col items-center gap-2 rounded-lg border border-line bg-white p-5 text-center shadow-sm transition-colors hover:border-brand"
         >
