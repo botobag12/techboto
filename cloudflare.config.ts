@@ -8,10 +8,26 @@ import { createWorkersResponseStoreSelfContainedConfig } from "@vinext/cloudflar
 const siteKey =
   process.env.NEXT_PUBLIC_TECHBOTO_SITE || process.env.TECHBOTO_SITE;
 const isNas = siteKey === "nas-storage";
-const workerName = isNas ? "techboto-nas" : "techboto-pilot";
-const cacheBucket = isNas
-  ? "techboto-nas-response-store-cache-bodies"
-  : "techboto-pilot-response-store-cache-bodies";
+// Preview safety: TECHBOTO_PREVIEW_WORKER=<name> deploys to a clearly
+// separate non-production Worker (own response-store bucket) so a
+// preview can never overwrite techboto-pilot/techboto-nas. Unset =
+// production names unchanged. Preview names must contain "preview".
+const previewWorker = process.env.TECHBOTO_PREVIEW_WORKER?.trim();
+if (
+  previewWorker &&
+  (!/^[a-z0-9-]+$/.test(previewWorker) || !previewWorker.includes("preview"))
+) {
+  throw new Error(
+    'TECHBOTO_PREVIEW_WORKER must be lowercase letters/digits/hyphens and contain "preview"',
+  );
+}
+const workerName =
+  previewWorker || (isNas ? "techboto-nas" : "techboto-pilot");
+const cacheBucket = previewWorker
+  ? `${previewWorker}-response-store-cache-bodies`
+  : isNas
+    ? "techboto-nas-response-store-cache-bodies"
+    : "techboto-pilot-response-store-cache-bodies";
 
 const cache = await createWorkersResponseStoreSelfContainedConfig({
   worker: workerName,
@@ -44,6 +60,14 @@ export default defineConfig({
       NEXT_PUBLIC_SANITY_API_VERSION: bindings.text("2025-01-01"),
       SANITY_REVALIDATE_SECRET: bindings.secret(),
       DIRECTORY_DISCOVERY_SOURCES: bindings.text(""),
+      // Static-first kill switch / version, set at deploy time.
+      // Defaults: enabled, unversioned asset tree.
+      TECHBOTO_STATIC_FIRST: bindings.text(
+        process.env.TECHBOTO_STATIC_FIRST === "0" ? "0" : "1",
+      ),
+      TECHBOTO_STATIC_VERSION: bindings.text(
+        process.env.TECHBOTO_STATIC_VERSION?.trim() || "",
+      ),
     },
   }),
 });

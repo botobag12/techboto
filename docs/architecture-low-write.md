@@ -334,3 +334,137 @@ chunk/hydration compatibility, but catalogue static generation
 and Cloudflare preview Worker remain blocked on deploy-machine
 secrets/auth. No production low-write deployment until that
 preview report and separate approval.
+
+### Final preview verification attempt 2026-12-27 (VM blockers, exact)
+
+Attempted in this VM, not faked:
+
+- No `.env.local`; no Supabase/Sanity build environment variables in
+  the process environment (names checked, values never read).
+  `node scripts/generate-static-assets.mjs --require-catalogue`
+  exits 1: Supabase URL/anon key not set, refusing seed/empty
+  catalogue. Counts unchanged: products=0, brands=0,
+  categories=1 (rejected, missing H1), blog=0, other=18;
+  18 shell assets, 800 KiB. Real catalogue generation therefore
+  still requires Rahat's deployment machine.
+- No Cloudflare auth in this VM, and `cloudflare.config.ts`
+  previously hardcoded production Worker names
+  (`techboto-pilot`/`techboto-nas`), so any deploy from here would
+  have targeted production. Fixed on this branch:
+  `TECHBOTO_PREVIEW_WORKER=<name-containing-preview>` selects a
+  separate non-production Worker with its own response-store
+  bucket; invalid/non-preview names throw. Unset = production
+  names unchanged. `TECHBOTO_STATIC_FIRST` (kill switch, `0`
+  disables) and `TECHBOTO_STATIC_VERSION` are now deploy-time
+  bindings; defaults enabled/unversioned, empty version verified
+  safe in `staticAssetPath`.
+- Tests 611/611 pass. Fix2 deployment/measurement remains
+  separate and uncombined. No production deployment, Paid, DNS,
+  data deletion or intentional SEO change.
+
+### Owner CMD run sheet: real catalogue + Cloudflare preview Worker
+
+Windows CMD, TechBoto repo folder, deployment machine only.
+Stop and paste the exact error on any failure; never paste keys
+in chat. Preview Worker only; production deployment is NOT
+authorised by this sheet.
+
+```cmd
+git status
+git fetch origin
+git checkout architecture-low-write-2026-12-27
+git pull origin architecture-low-write-2026-12-27
+npm ci
+npm test
+set NEXT_PUBLIC_SUPABASE_URL=https://idbwlliiqnodtncugobg.supabase.co
+set NEXT_PUBLIC_SUPABASE_ANON_KEY=<paste anon key locally, never in chat>
+set NEXT_PUBLIC_SANITY_PROJECT_ID=k9hdnqf8
+set NEXT_PUBLIC_SANITY_DATASET=production
+set NEXT_PUBLIC_TECHBOTO_SITE=
+set TECHBOTO_SITE=
+npm run build
+node scripts\generate-static-assets.mjs --require-catalogue
+```
+
+Expected: `--require-catalogue` exits 0 only with actual product,
+brand and category detail pages prerendered, every HTML valid
+title/H1, chunks/local images resolving, incomplete shells
+rejected, manifest written. Record the counts. If it fails, stop;
+do not enable static-first for catalogue routes.
+
+Then build and deploy ONLY the preview Worker:
+
+```cmd
+npm run build:vinext
+set TECHBOTO_PREVIEW_WORKER=techboto-lowwrite-preview
+npm run deploy:vinext
+```
+
+Record the preview URL from deploy output. It must not be
+www.techboto.com, nas.techboto.com, techboto-pilot or
+techboto-nas. Then verify (second CMD window, same folder):
+
+```cmd
+node scripts\verify-static-preview.mjs --base=https://<preview-host> --baseline=https://www.techboto.com
+```
+
+Expected: static routes 200 with `x-techboto-delivery:
+static-asset`, chunks/images resolve, RSC/prefetch/authenticated/
+functional-query/search/API never static, missing product genuine
+404, preview noindex present, SEO fields match production except
+intentional preview robots. Open one product, brand and category
+page in the browser: CSS/JS/images load, hydration works, no
+console errors, internal links work. Check search, compare,
+compatibility, auth login, admin redirect and APIs dynamic.
+
+Incremental update + version rollback + kill switch test:
+
+```cmd
+node scripts\generate-static-assets.mjs --only=/products/<slug> --version=v2
+set TECHBOTO_STATIC_VERSION=v2
+set TECHBOTO_PREVIEW_WORKER=techboto-lowwrite-preview
+npm run build:vinext
+npm run deploy:vinext
+```
+
+Update one product in Supabase first, rebuild (`npm run build`),
+regenerate only that product plus genuinely affected brand/
+category routes with `--only=`, confirm manifest shows only those
+assets changed, preview serves new specification. Rollback:
+redeploy preview with `TECHBOTO_STATIC_VERSION=` (empty) and
+confirm previous generation serves. Kill switch: redeploy preview
+with `set TECHBOTO_STATIC_FIRST=0` and confirm pages still 200 via
+vinext with no `static-asset` delivery header; restore with
+`set TECHBOTO_STATIC_FIRST=1`.
+
+### Final preview report template (complete before production approval)
+
+- Branch/commit tested:
+- `--require-catalogue` result and exit code:
+- Prerender counts: products / brands / categories / blog / other:
+- Rejected incomplete shells (routes + reason):
+- Manifest route count, total static KiB, chunk count/KiB:
+- Cloudflare preview Worker name and URL:
+- Static delivery evidence (`x-techboto-delivery` per route type):
+- CSS/JS/image/hydration browser result, console errors:
+- Dynamic routes result (search/compare/compatibility/API/auth/admin):
+- RSC/prefetch/functional-query/authenticated never-static result:
+- Missing product status (must be genuine 404):
+- Preview noindex confirmed:
+- SEO baseline comparison (title/canonical/robots/OG/H1/JSON-LD/
+  breadcrumbs/internal links/sitemap/redirects), unexplained drift:
+- One-product update: routes regenerated, unrelated assets untouched:
+- Version switch and rollback result:
+- Kill switch (`TECHBOTO_STATIC_FIRST=0`) result:
+- Errors/exceptions observed in preview logs:
+- Remaining limitations:
+- Recommendation: initial static-first routes (shell + verified
+  product/brand/category detail only; search/compare/API/admin/
+  auth never static), production approval requested separately:
+
+Initial-route recommendation stands: enable static-first first
+for verified shell pages and, only after `--require-catalogue`
+passes on the deployment machine, product/brand/category detail
+pages. Blog/editorial after Sanity generation counts are proven.
+Search, compare, compatibility calculation, APIs, admin and auth
+remain dynamic permanently.
