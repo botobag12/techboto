@@ -13,7 +13,7 @@ import {
   parseListingFilters,
 } from "@/lib/directory/listing-filters";
 
-export const revalidate = 604800; // 7d, see public-edge-cache.js incident note
+export const revalidate = 2592000; // 30d safety TTL, targeted invalidation; see docs/architecture-low-write.md
 export const metadata = {
   title: `${SITE.name} Categories`,
   description:

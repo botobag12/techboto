@@ -9,6 +9,7 @@ import {
   withPublicEdgeCache,
 } from "./lib/cloudflare/public-edge-cache.js";
 import { withSanityWebhookGuard } from "./lib/cloudflare/sanity-webhook-guard.js";
+import { tryStaticFirst } from "./lib/cloudflare/static-first.js";
 
 /**
  * Cloudflare entrypoint. Delegates to vinext, then applies per-request
@@ -84,6 +85,16 @@ const worker = {
       props: ctx.props,
     } : ctx;
     try {
+      // Static-first: pre-generated stable pages serve from
+      // Workers Static Assets without vinext/Response Store/DO
+      // writes. Missing assets fall through unchanged.
+      const staticResponse = await tryStaticFirst(request, env);
+      if (staticResponse) {
+        return applyPreviewIndexingProtection(
+          staticResponse,
+          getRequestHost(request.headers),
+        );
+      }
       const response = await withSanityWebhookGuard(request, env, (guarded) =>
         withPublicEdgeCache(guarded, wrappedCtx, (cacheRequest) =>
           handler.fetch(cacheRequest, env, wrappedCtx),

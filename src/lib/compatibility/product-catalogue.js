@@ -87,7 +87,7 @@ function loadCompatibilityCatalogueCached(siteKey) {
     () => loadCompatibilityCatalogueUncached({ requireSanity: true, siteKey: site.key }),
     [`${site.cachePrefix}-compatibility-products-merged-v3`],
     {
-      revalidate: 604800,
+      revalidate: 2592000,
       tags: [
         `${site.cachePrefix}-compatibility-products`,
         `${site.cachePrefix}-supabase-public`,
@@ -156,7 +156,7 @@ function loadCompatibilityIndexCached(siteKey) {
     async () => indexPayload(await loadCompatibilityCatalogue(site.key)),
     [`${site.cachePrefix}-compatibility-products-index-v3`],
     {
-      revalidate: 604800,
+      revalidate: 2592000,
       tags: [
         `${site.cachePrefix}-compatibility-products`,
         `${site.cachePrefix}-supabase-public`,

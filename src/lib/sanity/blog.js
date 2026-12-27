@@ -36,7 +36,7 @@ export async function getPublishedBlogPosts() {
       (await getSanityClient().fetch(
         `*[_type == "post" && ${BLOG_GATE}] | order(publishedAt desc) ${SUMMARY}`,
         {},
-        { next: { revalidate: 604800 } },
+        { next: { revalidate: 2592000 } },
       )) ?? []
     );
   } catch {
@@ -53,7 +53,7 @@ export async function getPublishedBlogPost(slug) {
     return await getSanityClient().fetch(
       `*[_type == "post" && ${BLOG_GATE} && slug.current == $slug][0] ${DETAIL}`,
       { slug },
-      { next: { revalidate: 604800 } },
+      { next: { revalidate: 2592000 } },
     );
   } catch {
     return null;

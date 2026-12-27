@@ -8,7 +8,7 @@ import { getBasicProductListing, getDirectoryProduct } from "@/lib/directory/ser
 // detailed profile is published. On-demand rendering; a slug with
 // no approved basic listing 404s, and a slug that has graduated
 // to a detailed profile redirects to it.
-export const revalidate = 2592000; // 30d: publishing invalidates; daily expiry rewrote the whole catalogue in the DO cache
+export const revalidate = 7776000; // 90d safety TTL: targeted publishing invalidates; periodic regeneration rewrote catalogue DO metadata
 export const dynamicParams = true;
 
 const BASIC_ROBOTS = { index: false, follow: true };

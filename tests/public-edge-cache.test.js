@@ -92,7 +92,7 @@ test("private and authenticated requests are never edge-cached", () => {
 });
 
 test("catalogue detail pages get long edge TTLs, search stays short", () => {
-  assert.equal(publicEdgeTtlSeconds("/products/aqara-u100"), 7 * 86400);
+  assert.equal(publicEdgeTtlSeconds("/products/aqara-u100"), 30 * 86400);
   assert.equal(publicEdgeTtlSeconds("/search"), 3600);
   assert.equal(publicEdgeTtlSeconds("/admin"), 0);
 });
@@ -120,7 +120,7 @@ test("repeat public GET is served from edge without re-rendering", async () => {
     assert.equal(renders, 1);
     assert.equal(first.headers.get("x-techboto-edge-cache"), "MISS");
     assert.equal(second.headers.get("x-techboto-edge-cache"), "HIT");
-    assert.match(second.headers.get("cache-control"), /s-maxage=604800/);
+    assert.match(second.headers.get("cache-control"), /s-maxage=2592000/);
   } finally {
     delete globalThis.caches;
   }

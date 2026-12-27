@@ -105,19 +105,22 @@ const DAY = 86400;
 export function publicEdgeTtlSeconds(pathname) {
   if (PRIVATE_PREFIXES.some((p) => pathname === p || pathname.startsWith(`${p}/`))) return 0;
   if (pathname === "/search" || pathname === "/api/v1/search") return 3600;
-  // Edge TTL strictly shorter than ISR/data TTL (detail ISR 30d,
-  // listings/sitemap/data 7d) so an edge refill normally hits a
+  // Edge TTL strictly shorter than ISR/data safety TTL (detail
+  // 90d, listings/data 30d) so an edge refill normally hits a
   // fresh Response Store entry instead of forcing regeneration
-  // writes, and publishing invisibility is bounded in days.
+  // writes. Publishing invisibility at the edge is bounded by
+  // these TTLs because webhook invalidation cannot purge every
+  // colo; static-first assets are the long-term freshness path.
   if (pathname.startsWith("/compare/")) return DAY;
   if (pathname.startsWith("/api/")) return DAY;
   if (pathname === "/sitemap.xml" || pathname === "/robots.txt") return DAY;
   if (
     pathname.startsWith("/products/") ||
     pathname.startsWith("/brands/") ||
-    pathname.startsWith("/categories/")
-  ) return 7 * DAY;
-  return DAY;
+    pathname.startsWith("/categories/") ||
+    pathname.startsWith("/blog/")
+  ) return 30 * DAY;
+  return 7 * DAY;
 }
 
 /**
@@ -275,6 +278,16 @@ export async function withPublicEdgeCache(request, ctx, handler) {
   // performing I/O on behalf of a different request, so a shared
   // render promise/body can itself throw uncaught errors. Per-colo
   // edge entries + Tiered Cache are the safe deduplication layers.
+  // Prefetch must never mint a Response Store entry for an
+  // unvisited page. Edge hits above still serve; a miss returns
+  // 204 and Next.js fetches normally on actual navigation.
+  if (request.headers.get("next-router-prefetch") === "1" ||
+      request.headers.get("next-router-segment-prefetch")) {
+    return new Response(null, {
+      status: 204,
+      headers: { "cache-control": "no-store", "x-techboto-edge-cache": "PREFETCH-SKIP" },
+    });
+  }
   const master = await renderAndStore(key, request, ctx, handler);
   if (isHead) {
     return new Response(null, {

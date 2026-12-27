@@ -41,7 +41,7 @@ import { getSanityDirectoryProfile } from "@/lib/directory/profile";
 
 // Public pages are static with revalidation (ARCHITECTURE.md §4);
 // on-demand revalidation on admin publish arrives in Phase 4.
-export const revalidate = 2592000; // 30d: publishing invalidates; daily expiry rewrote the whole catalogue in the DO cache
+export const revalidate = 7776000; // 90d safety TTL: targeted publishing invalidates; periodic regeneration rewrote catalogue DO metadata
 export const dynamicParams = true;
 
 const VERIFICATION_LABELS = {
