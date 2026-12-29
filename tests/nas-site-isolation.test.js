@@ -2,7 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import { getSiteConfig, resolveSiteKey } from "../src/lib/site-config.js";
-import { canonicalRedirectForUrl, isProductionHost, shouldNoindexHost } from "../src/lib/seo/indexing.js";
+import { canonicalRedirectForUrl, isProductionHost, NAS_BLOG_REDIRECTS, shouldNoindexHost } from "../src/lib/seo/indexing.js";
 import { siteSectionPredicate } from "../src/lib/directory/sanity-queries.js";
 import { isMissingSiteKeyError, listBasicListings } from "../src/lib/admin/directory.js";
 
@@ -75,5 +75,29 @@ test("www NAS redirects to the canonical NAS host", () => {
     "https://nas.techboto.com/products?brand=synology",
   );
   assert.equal(canonicalRedirectForUrl("https://nas.techboto.com/products"), null);
+  assert.equal(canonicalRedirectForUrl("https://www.techboto.com/products"), null);
+});
+
+test("NAS blog URLs on the Smart Home host redirect to the NAS host", () => {
+  for (const [slug, target] of NAS_BLOG_REDIRECTS) {
+    assert.equal(
+      canonicalRedirectForUrl(`https://www.techboto.com/blog/${slug}`),
+      `https://nas.techboto.com/blog/${target}`,
+      slug,
+    );
+    // Already canonical on the NAS host: never loop.
+    assert.equal(canonicalRedirectForUrl(`https://nas.techboto.com/blog/${target}`), null);
+  }
+  assert.equal(
+    canonicalRedirectForUrl("https://www.techboto.com/blog/what-is-nas/"),
+    "https://nas.techboto.com/blog/what-is-nas",
+  );
+  assert.equal(
+    canonicalRedirectForUrl("https://techboto.com/blog/hdd-vs-ssd-for-nas?utm_source=x"),
+    "https://nas.techboto.com/blog/hdd-vs-ssd-for-nas?utm_source=x",
+  );
+  // Smart Home articles and other routes stay untouched.
+  assert.equal(canonicalRedirectForUrl("https://www.techboto.com/blog/what-is-usb-power-delivery"), null);
+  assert.equal(canonicalRedirectForUrl("https://www.techboto.com/blog"), null);
   assert.equal(canonicalRedirectForUrl("https://www.techboto.com/products"), null);
 });

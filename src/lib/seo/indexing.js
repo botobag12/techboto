@@ -55,19 +55,64 @@ export function shouldNoindexHost(value, siteKey) {
 }
 
 /**
+ * NAS-topic blog articles that were first published/indexed on the
+ * Smart Home host before the NAS subdomain existed. Their canonical
+ * home is nas.techboto.com (Sanity siteSection "nas-storage"); the
+ * Smart Home host no longer serves them, so the old www URLs must
+ * permanently redirect instead of returning 404 and losing the
+ * impressions they had earned. Keys are the old www slug, values
+ * the canonical NAS slug (identical except the legacy Plex slug).
+ */
+export const NAS_BLOG_REDIRECTS = new Map([
+  ["best-2-bay-nas", "best-2-bay-nas"],
+  ["best-4-bay-nas", "best-4-bay-nas"],
+  ["best-all-flash-nas", "best-all-flash-nas"],
+  ["best-nas-for-home-backup", "best-nas-for-home-backup"],
+  ["best-nas-for-plex", "best-nas-for-plex-and-jellyfin"],
+  ["best-nas-for-plex-and-jellyfin", "best-nas-for-plex-and-jellyfin"],
+  ["hdd-vs-ssd-for-nas", "hdd-vs-ssd-for-nas"],
+  ["how-much-nas-storage-do-i-need", "how-much-nas-storage-do-i-need"],
+  ["nas-drives-cmr-vs-smr", "nas-drives-cmr-vs-smr"],
+  ["nas-raid-levels-explained", "nas-raid-levels-explained"],
+  ["nas-vs-cloud-storage", "nas-vs-cloud-storage"],
+  ["nas-vs-das-vs-home-server", "nas-vs-das-vs-home-server"],
+  [
+    "synology-vs-qnap-vs-ugreen-vs-terramaster-vs-asustor",
+    "synology-vs-qnap-vs-ugreen-vs-terramaster-vs-asustor",
+  ],
+  ["what-is-nas", "what-is-nas"],
+]);
+
+/**
  * Canonical redirect target for a secondary production hostname.
  * NAS is canonical on nas.techboto.com; www.nas.techboto.com exists
  * only to catch typed links and must never serve duplicate pages.
+ * NAS-topic blog URLs on the Smart Home host redirect to the same
+ * article on the NAS host. Every other URL is left untouched.
  * @param {string | URL} value - Request URL.
  * @returns {string | null} Redirect URL, or null when already canonical.
  */
 export function canonicalRedirectForUrl(value) {
   const url = new URL(value);
-  if (normalizeHost(url.hostname) !== "www.nas.techboto.com") return null;
-  url.protocol = "https:";
-  url.hostname = "nas.techboto.com";
-  url.port = "";
-  return url.toString();
+  const host = normalizeHost(url.hostname);
+  if (host === "www.nas.techboto.com") {
+    url.protocol = "https:";
+    url.hostname = "nas.techboto.com";
+    url.port = "";
+    return url.toString();
+  }
+  if (host === "www.techboto.com" || host === "techboto.com") {
+    const match = url.pathname.match(/^\/blog\/([a-z0-9-]+)\/?$/);
+    const targetSlug = match ? NAS_BLOG_REDIRECTS.get(match[1]) : undefined;
+    if (targetSlug) {
+      url.protocol = "https:";
+      url.hostname = "nas.techboto.com";
+      url.port = "";
+      url.pathname = `/blog/${targetSlug}`;
+      return url.toString();
+    }
+  }
+  return null;
 }
 
 /**
