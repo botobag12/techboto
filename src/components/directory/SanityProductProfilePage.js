@@ -8,6 +8,7 @@ import CompatibilityModal from "@/components/compatibility/CompatibilityModal";
 import { getSmartHomeWorkflow } from "@/lib/compatibility/smart-home";
 import { getNasStorageWorkflow } from "@/lib/compatibility/nas-storage";
 import { SITE, IS_NAS_SITE } from "@/lib/site-config";
+import ProductEnhancement from "@/components/products/ProductEnhancement";
 
 /**
  * Detailed product page for a published Sanity productProfile that
@@ -132,6 +133,7 @@ export default function SanityProductProfilePage({ profile }) {
       </div>
 
       <DirectoryProfileSections profile={profile} name={profile.title} />
+      <ProductEnhancement slug={profile.slug} name={profile.title} />
     </div>
   );
 }

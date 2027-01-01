@@ -36,6 +36,7 @@ import { mediaDisplay, productImageSrc } from "@/lib/products/media";
 import ImageProvenance from "@/components/products/ImageProvenance";
 import DirectoryProfileSections from "@/components/directory/DirectoryProfileSections";
 import SanityProductProfilePage from "@/components/directory/SanityProductProfilePage";
+import ProductEnhancement from "@/components/products/ProductEnhancement";
 import { sanityImageUrl } from "@/lib/sanity/images";
 import { getSanityDirectoryProfile } from "@/lib/directory/profile";
 import { listSanityProductProfiles } from "@/lib/directory/service";
@@ -401,6 +402,7 @@ export default async function ProductPage({ params }) {
       </div>
 
       <DirectoryProfileSections profile={profile} name={product.name} />
+      <ProductEnhancement slug={product.slug} name={product.name} />
 
       {keyFeatures.length > 0 ? (
         <Reveal>

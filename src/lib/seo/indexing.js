@@ -84,6 +84,20 @@ export const NAS_BLOG_REDIRECTS = new Map([
 ]);
 
 /**
+ * Legacy Smart Home product slugs still earning Search Console
+ * impressions but now returning 404 after catalogue renames.
+ * Redirect each to the canonical detailed product page so the
+ * enhanced page, not a dead URL, receives the visit.
+ */
+export const PRODUCT_REDIRECTS = new Map([
+  ["ecobee-premium-warranty", "ecobee-smart-thermostat-premium"],
+  ["ecobee-premium-thermostat", "ecobee-smart-thermostat-premium"],
+  ["ecobee-motion-sensor", "ecobee-smartsensor"],
+  ["amazon-echo-dot", "amazon-echo-dot-5th-gen"],
+  ["emporia-smart-home-energy-monitor", "emporia-vue-3-home-energy-monitor"],
+]);
+
+/**
  * Canonical redirect target for a secondary production hostname.
  * NAS is canonical on nas.techboto.com; www.nas.techboto.com exists
  * only to catch typed links and must never serve duplicate pages.
@@ -109,6 +123,17 @@ export function canonicalRedirectForUrl(value) {
       url.hostname = "nas.techboto.com";
       url.port = "";
       url.pathname = `/blog/${targetSlug}`;
+      return url.toString();
+    }
+    const productMatch = url.pathname.match(/^\/products\/([a-z0-9-]+)\/?$/);
+    const productTarget = productMatch
+      ? PRODUCT_REDIRECTS.get(productMatch[1])
+      : undefined;
+    if (productTarget) {
+      url.protocol = "https:";
+      url.hostname = "www.techboto.com";
+      url.port = "";
+      url.pathname = `/products/${productTarget}`;
       return url.toString();
     }
   }
